@@ -1,0 +1,121 @@
+/* Scene actions use the same binding as the character sheets. */
+.scene-time-event-card { --dialog-sign: var(--hb-icon-clock); }
+.scene-poll-dialog { --dialog-sign: var(--hb-icon-scroll); }
+.scene-transition-dialog { --dialog-sign: var(--hb-icon-map); }
+.scene-inventory-card { --dialog-sign: var(--hb-icon-coin); }
+.scene-trade-card { --dialog-sign: var(--hb-icon-bag); }
+
+:is(.scene-time-event-card, .scene-poll-dialog, .scene-transition-dialog,
+    .scene-inventory-card, .scene-trade-card) {
+  grid-template-columns: minmax(0, 1fr);
+  & :is(.scene-time-dialog-panel label, .scene-time-dialog-panel label > span,
+        .scene-transition-dialog-body label, .scene-poll-dialog-body label,
+        .scene-inventory-body label > span:first-child, .scene-trade-fields label > span:first-child) {
+    font: 600 .89rem/1.35 var(--handbook-text);
+    color: var(--handbook-muted);
+    text-transform: none;
+    letter-spacing: normal;
+  }
+  & :is(.scene-time-event-card-body, .scene-poll-dialog-body, .scene-transition-dialog-body, .scene-inventory-body) {
+    min-width: 0;
+    overscroll-behavior: contain;
+    scroll-padding-block: .9rem;
+  }
+  & :is(.scene-time-event-buttons, footer > div:last-child) { flex-wrap: wrap; }
+  & :is(.scene-time-preset-btn, .scene-rest-type, .scene-money-quick button, .scene-inventory-segments button,
+        .scene-rest-participant-tools button, .scene-poll-vote-options button) {
+    color: var(--handbook-ink);
+    border: 1px solid var(--handbook-page-rule);
+    border-radius: 0;
+    background: #fffaf080;
+    font: 600 .9rem/1.35 var(--handbook-text);
+    letter-spacing: normal;
+    text-transform: none;
+    min-width: 0;
+    box-shadow: none;
+    &:is(.active, [aria-pressed=true], :hover:not(:disabled)) {
+      color: #442b17;
+      border-color: #895b21;
+      background: var(--hb-tab-selected);
+      box-shadow: inset 0 -2px #8f5924;
+    }
+  }
+}
+
+.scene-time-event-card .scene-time-dialog-panel,
+.scene-transition-dialog .scene-transition-target-section,
+.scene-poll-dialog .scene-poll-dialog-body section,
+.scene-inventory-card .scene-money-preview {
+  background: #fffaf05c;
+  border-color: #bda17299;
+  border-radius: 0;
+}
+.scene-time-preset-btn .scene-time-preset-mark { background: transparent; border: 0; color: var(--handbook-wine); }
+.scene-time-event-card .scene-time-event-buttons button.primary {
+  background: var(--hb-tab-dark);
+  color: #fff1d2;
+  border-image: var(--hb-tab-frame);
+}
+.scene-rest-card .scene-rest-heading-icon { border: 0; border-radius: 0; background: none; box-shadow: none; }
+.scene-rest-card :is(.scene-rest-type, .scene-rest-heading-icon) img { object-fit: contain; border-radius: 0; max-height: 3rem; }
+.scene-rest-card .scene-rest-type strong {
+  font: 700 1.28rem/1.15 var(--handbook-display);
+  letter-spacing: normal;
+  text-transform: none;
+}
+.scene-rest-card .scene-rest-type small { color: var(--handbook-muted); font: 400 .86rem/1.4 var(--handbook-text); }
+.scene-rest-card .scene-rest-participant { display: grid; border-color: #bda17299; background: #fffcf67a; }
+.scene-rest-card .scene-rest-participant :is(.scene-rest-participant-portrait, .scene-rest-participant-copy) { display: grid; margin: 0; }
+.scene-rest-card .scene-rest-participant-copy :is(small, strong) { white-space: normal; }
+.scene-time-event-panel .scene-time-event-icon, .scene-poll .scene-poll-icon {
+  border: none;
+  background: none;
+  box-shadow: none;
+}
+.scene-time-event-icon img, .scene-time-preset-mark img, .scene-poll .scene-poll-icon img { object-fit: contain; }
+.scene-time-event .scene-time-event-title { font: 700 1.3rem/1.2 var(--handbook-display); }
+.scene-time-event :is(.scene-time-event-kicker, .scene-time-event-meta) { font: 600 .8rem/1.4 var(--handbook-text); letter-spacing: .03em; }
+.scene-rest-card .scene-rest-participant:has(input:checked) { border-color: var(--handbook-rim); background: #f0dfbba6; }
+.scene-poll-dialog .scene-poll-dialog-body section { padding: .65rem; }
+.scene-poll-dialog .scene-poll-dialog-body section > p { font: .9rem/1.45 var(--handbook-text); color: var(--handbook-muted); }
+.scene-poll-dialog .scene-poll-preview { padding: 0; }
+.scene-poll-dialog .scene-poll-check { display: flex; align-items: center; gap: .45rem; }
+.scene-poll :is(.scene-poll-option-label, .scene-poll-summary-title, .scene-poll-kicker, .scene-poll-voter-title, .scene-poll-results-title) {
+  font: 600 .84rem/1.4 var(--handbook-text);
+  letter-spacing: .03em;
+}
+.scene-transition-dialog .scene-transition-step-heading h3,
+.scene-trade-card :is(.scene-trade-panel-heading, .scene-trade-cart-heading) h3 {
+  color: var(--handbook-wine);
+  font: 700 1.3rem/1.25 var(--handbook-display);
+}
+.scene-transition-dialog .scene-transition-step-heading b { background: var(--hb-key-light); color: var(--handbook-ink); border: none; border-radius: 0; }
+.scene-transition-dialog .scene-transition-target-browser { background: #fffaf066; border-color: var(--handbook-page-rule); }
+.scene-inventory-card .scene-money-quick { flex-wrap: wrap; }
+.scene-inventory-card .scene-money-equivalents dt { font-size: .82rem; }
+.scene-inventory-card .scene-inventory-body { background: transparent; }
+.scene-trade-card .scene-trade-header-actions button { min-width: 2.4rem; height: 2.4rem; padding: 0; }
+.scene-trade-header-actions button:first-child { color: var(--handbook-ink); background: var(--hb-key-light); border: none; }
+.scene-trade-card :is(.scene-trade-tabs, .scene-trade-mobile-nav) button { padding: .46rem .8rem; }
+.scene-trade-card :is(.scene-trade-catalog, .scene-trade-cart) {
+  border: 1px solid var(--handbook-page-rule);
+  background: #fffaf068;
+  border-radius: 0;
+}
+.scene-trade-card .scene-trade-product { border-color: #c1a77b99; }
+.scene-trade-card .scene-trade-product:hover { background-color: #efdba24d; }
+.scene-trade-card .scene-trade-product > button,
+.scene-trade-card .scene-trade-quantity button {
+  background: var(--hb-key-light);
+  color: var(--handbook-ink);
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+@media (max-width: 640px) {
+  .scene-trade-card .scene-trade-tabs button { padding-inline: .5rem; }
+  .scene-poll-dialog .scene-poll-dialog-body { padding: .65rem; }
+  .scene-poll-dialog .scene-poll-dialog-options { grid-template-columns: minmax(0, 1fr); }
+  .scene-rest-card .scene-rest-type { grid-template-columns: 2.5rem minmax(0, 1fr); }
+  :is(.scene-inventory-card, .scene-poll-dialog, .scene-transition-dialog) footer > div:last-child { justify-content: flex-end; }
+}

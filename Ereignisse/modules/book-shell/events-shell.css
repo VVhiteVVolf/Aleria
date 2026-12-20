@@ -106,7 +106,7 @@
   .events-layout { grid-template-columns: 1fr; gap: 32px; }
   .events-register-sticky { position: static; }
   .events-register-title { padding-bottom: 12px; }
-  .events-register nav { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 16px; margin-top: 6px; }
+  .events-register nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(92px, 1fr)); gap: 0 16px; margin-top: 6px; }
   .events-register nav a { gap: 7px; font-size: 12px; }
   .events-register nav a > span { width: auto; font-size: 10px; }
   .events-register nav small, .events-register-note, .events-register-sticky > .events-text-link { display: none; }

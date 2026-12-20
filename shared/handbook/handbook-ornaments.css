@@ -5,6 +5,7 @@
 @property --hb-paper-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
 @property --hb-cover-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
 @property --hb-frame-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --hb-tab-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
 @property --hb-key-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
 @property --hb-key-light-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
 @property --hb-key-gold-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
@@ -70,6 +71,12 @@
   --hb-sheet: linear-gradient(#fff9eb85, #fff5dd6b), var(--hb-paper);
   --hb-cover: var(--hb-cover-image) center / 520px auto repeat var(--handbook-cover);
   --hb-frame: var(--hb-frame-image) 22% 15% / 22px / 0 stretch;
+  /* The 16px corner fittings stay square on long, wrapping labels. */
+  --hb-tab-image: url("../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/akte-registerrahmen-v1.svg");
+  --hb-tab-frame: var(--hb-tab-image) 16 / 14px / 0 stretch;
+  --hb-tab-face: linear-gradient(#fff7df73, #d7a85a40), var(--hb-paper);
+  --hb-tab-selected: linear-gradient(#f5da9770, #cd994d50), var(--hb-paper);
+  --hb-tab-dark: linear-gradient(#3c211730, #21120a50), var(--hb-cover);
   --hb-key: var(--hb-key-image) center / 100% 100% no-repeat border-box #362015;
   --hb-key-light: var(--hb-key-light-image) center / 100% 100% no-repeat border-box #f6deb1;
   --hb-key-gold: var(--hb-key-gold-image) center / 100% 100% no-repeat border-box #dca449;

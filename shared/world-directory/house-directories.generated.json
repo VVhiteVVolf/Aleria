@@ -331,6 +331,42 @@
             "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Chamois/chamois-wappen-v1.png"
           },
           {
+            "name": "Haus Carn",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Gwynthor",
+            "liege": "Haus Gafyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-carn",
+            "familyId": "haus-carn",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Carn/carn-wappen-v2.png"
+          },
+          {
+            "name": "Haus Clogwyn",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Gwynthor (weiterer Sitz)",
+            "liege": "Haus Gafyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-clogwyn",
+            "familyId": "haus-clogwyn",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Clogwyn/clogwyn-wappen-v2.png"
+          },
+          {
+            "name": "Haus Corn",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Gwynthor",
+            "liege": "Haus Gafyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-corn",
+            "familyId": "haus-corn",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Corn/corn-wappen-v2.png"
+          },
+          {
+            "name": "Haus Craig",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Gwynthor",
+            "liege": "Haus Gafyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-craig",
+            "familyId": "haus-craig",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Craig/craig-wappen-v2.png"
+          },
+          {
             "name": "Haus Clawdd",
             "rank": "Ritterherr",
             "seat": "Gwynthor",
@@ -1464,6 +1500,22 @@
         ]
       }
     ],
+    "morddwr": [
+      {
+        "title": "Ritterhäuser",
+        "items": [
+          {
+            "name": "Haus Clogwyn",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Morddwr",
+            "liege": "Haus Gafyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-clogwyn",
+            "familyId": "haus-clogwyn",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Clogwyn/clogwyn-wappen-v2.png"
+          }
+        ]
+      }
+    ],
     "gwaulwyn": [
       {
         "title": "Weitere Häuser",
@@ -1505,6 +1557,38 @@
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-gostyn",
             "familyId": "haus-gostyn",
             "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-gostyn.png"
+          }
+        ]
+      }
+    ],
+    "mwyncairn": [
+      {
+        "title": "Ritterhäuser",
+        "items": [
+          {
+            "name": "Haus Corn",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Mwyncairn (weiterer Sitz)",
+            "liege": "Haus Gafyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-corn",
+            "familyId": "haus-corn",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Corn/corn-wappen-v2.png"
+          }
+        ]
+      }
+    ],
+    "carregfael": [
+      {
+        "title": "Ritterhäuser",
+        "items": [
+          {
+            "name": "Haus Craig",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Carregfael (weiterer Sitz)",
+            "liege": "Haus Gafyr",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-craig",
+            "familyId": "haus-craig",
+            "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Craig/craig-wappen-v2.png"
           }
         ]
       }
@@ -6982,6 +7066,46 @@
             "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Chamois/chamois-wappen-v1.png",
             "imageAlt": "Wappen Haus Chamois",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-chamois"
+          },
+          {
+            "id": "haus-carn",
+            "name": "Haus Carn",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Gwynthor",
+            "liege": "Haus Gafyr",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Carn/carn-wappen-v2.png",
+            "imageAlt": "Wappen Haus Carn",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-carn"
+          },
+          {
+            "id": "haus-clogwyn",
+            "name": "Haus Clogwyn",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Morddwr",
+            "liege": "Haus Gafyr",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Clogwyn/clogwyn-wappen-v2.png",
+            "imageAlt": "Wappen Haus Clogwyn",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-clogwyn"
+          },
+          {
+            "id": "haus-corn",
+            "name": "Haus Corn",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Gwynthor",
+            "liege": "Haus Gafyr",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Corn/corn-wappen-v2.png",
+            "imageAlt": "Wappen Haus Corn",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-corn"
+          },
+          {
+            "id": "haus-craig",
+            "name": "Haus Craig",
+            "rank": "Einfache Ritterfamilie",
+            "seat": "Gwynthor",
+            "liege": "Haus Gafyr",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Craig/craig-wappen-v2.png",
+            "imageAlt": "Wappen Haus Craig",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-craig"
           },
           {
             "id": "haus-clawdd",

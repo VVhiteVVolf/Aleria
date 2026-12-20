@@ -32,7 +32,7 @@
           "Gwynthor"
         ],
         "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=bedwyr-gwenithen",
-        "fingerprint": "{\"name\":\"Bedwyr Gwenithen\",\"title\":\"Becher und Löffel sortieren\",\"birth\":\"1731\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhunedd-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd\",\"name\":\"Rhunedd Gwenithen\"},{\"personId\":\"rhunedd-ehefrau\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd-ehefrau\",\"name\":\"Rhunedds Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Bedwyr Gwenithen\",\"title\":\"Becher und Löffel sortieren\",\"birth\":\"1731\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhunedd-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd\",\"name\":\"Rhunedd Gwenithen\"},{\"personId\":\"rhunedd-ehefrau\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd-ehefrau\",\"name\":\"Maelin Gwenithen\"}],\"partners\":[],\"children\":[]}}",
         "score": 1000
       }
     ],
@@ -61,6 +61,7 @@
       "documentIds": [
         "caer-ysgellfor-bedwyr-gwenithen",
         "caer-ysgellfor-bedwyr-gwenithen",
+        "caer-ysgellfor-bedwyr-gwenithen",
         "caer-ysgellfor-bedwyr-gwenithen"
       ],
       "documents": [
@@ -73,6 +74,11 @@
           "documentId": "caer-ysgellfor-bedwyr-gwenithen",
           "createdAt": "",
           "updatedAt": "2026-11-29T15:35:20.000Z"
+        },
+        {
+          "documentId": "caer-ysgellfor-bedwyr-gwenithen",
+          "createdAt": "",
+          "updatedAt": "2026-12-20T15:35:41.244Z"
         }
       ]
     },
@@ -88,14 +94,15 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/bedwyr-gwenithen.json",
-    "sourceExportedAt": "2026-11-29T15:35:20.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/bedwyr-gwenithen.json",
+    "sourceExportedAt": "2026-12-20T15:35:41.244Z",
     "sourceDocumentIds": [
+      "caer-ysgellfor-bedwyr-gwenithen",
       "caer-ysgellfor-bedwyr-gwenithen",
       "caer-ysgellfor-bedwyr-gwenithen",
       "caer-ysgellfor-bedwyr-gwenithen"
     ],
-    "contentHash": "9e630bdbd9606613f6ca13156352a94ded885e626b96928e2f041b9c8ff78760"
+    "contentHash": "f584f2b1d8b3fee3368c901621d003bce4299b9d9f9a0ccf79dc1bf37135c860"
   },
   "local": {
     "notes": "",
@@ -344,6 +351,57 @@
             "label": "Unsicher"
           }
         ]
+      },
+      {
+        "id": "caer-ysgellfor-bedwyr-gwenithen",
+        "name": "Bedwyr Gwenithen",
+        "updatedAt": "2026-12-20T15:35:41.244Z",
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-bedwyr-gwenithen",
+          "sources": [
+            {
+              "familyId": "haus-gwenithen",
+              "personId": "bedwyr-gwenithen",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-29T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=bedwyr-gwenithen",
+              "fingerprint": "{\"name\":\"Bedwyr Gwenithen\",\"title\":\"Becher und Löffel sortieren\",\"birth\":\"1731\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhunedd-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd\",\"name\":\"Rhunedd Gwenithen\"},{\"personId\":\"rhunedd-ehefrau\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd-ehefrau\",\"name\":\"Maelin Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "sex": "male",
+          "status": "alive",
+          "birth": "1731",
+          "death": "",
+          "houseId": "house-gwenithen",
+          "houseName": "Familie Gwenithen",
+          "familyRole": "core",
+          "portraitPlaceholder": "child",
+          "tags": [],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "rhunedd-gwenithen",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-rhunedd",
+                "name": "Rhunedd Gwenithen"
+              },
+              {
+                "personId": "rhunedd-ehefrau",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-rhunedd-ehefrau",
+                "name": "Maelin Gwenithen"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        }
       }
     ]
   },
@@ -375,7 +433,7 @@
           "importedAt": "2026-11-29T00:00:00.000Z",
           "lastSyncedAt": "2026-11-29T00:00:00.000Z",
           "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=bedwyr-gwenithen",
-          "fingerprint": "{\"name\":\"Bedwyr Gwenithen\",\"title\":\"Becher und Löffel sortieren\",\"birth\":\"1731\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhunedd-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd\",\"name\":\"Rhunedd Gwenithen\"},{\"personId\":\"rhunedd-ehefrau\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd-ehefrau\",\"name\":\"Rhunedds Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Bedwyr Gwenithen\",\"title\":\"Becher und Löffel sortieren\",\"birth\":\"1731\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhunedd-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd\",\"name\":\"Rhunedd Gwenithen\"},{\"personId\":\"rhunedd-ehefrau\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd-ehefrau\",\"name\":\"Maelin Gwenithen\"}],\"partners\":[],\"children\":[]}}"
         }
       ],
       "sex": "male",
@@ -403,7 +461,7 @@
             "legitimacy": "legitimate",
             "certainty": "confirmed",
             "worldPersonId": "caer-ysgellfor-rhunedd-ehefrau",
-            "name": "Rhunedds Ehefrau"
+            "name": "Maelin Gwenithen"
           }
         ],
         "partners": [],

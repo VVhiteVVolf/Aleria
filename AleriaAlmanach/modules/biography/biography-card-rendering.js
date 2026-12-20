@@ -141,7 +141,7 @@
     const documents = data.documents?.length ? `<div class="biography-ability-list documents">${data.documents.map(item => {
       const link = href(item.link);
       const title = escape(item.title || item.text || item.link || '');
-      return `<div class="biography-ability document"><div class="biography-ability-icon">${renderIcon(item.icon || '▧', presentation)}</div><div><strong>${link ? `<a href="${link}" target="_blank" rel="noopener noreferrer">${title}</a>` : title}</strong>${item.title && item.text ? `<span>${escape(item.text)}</span>` : ''}</div></div>`;
+      return `<div class="biography-ability document"><div class="biography-ability-icon${item.icon ? '' : ' is-document-placeholder'}">${renderIcon(item.icon || '▧', presentation)}</div><div><strong>${link ? `<a href="${link}" target="_blank" rel="noopener noreferrer">${title}</a>` : title}</strong>${item.title && item.text ? `<span>${escape(item.text)}</span>` : ''}</div></div>`;
     }).join('')}</div>` : '';
     const right = section(data.triviaTitle, lines(data.trivia)) + section(data.quotesTitle, lines(data.quotes, 'quotes'))
       + section(data.connectionsTitle, connections) + section(data.documentsTitle, documents);

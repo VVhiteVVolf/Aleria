@@ -1,4 +1,4 @@
-import { getCombatResourceIconPresentation } from '../combat-resource-icons.js?v=20261215-combat-icons-v1';
+import { renderCombatResourceSign } from './combat-resource-sign.js';
 import { COMBAT_ACTION_RESOURCE_DEFINITIONS } from '../combat-action-economy.js?v=20260905-resource-balance-v2';
 import { getSpellSlotLevel, isSpellSlotResource as isConfiguredSpellSlotResource } from '../combat-spell-slots.js?v=20260803-character-creation-v1';
 
@@ -87,8 +87,7 @@ export function classifyPaymentResourceCards(cards = [], actor = {}, magic = fal
 }
 
 function renderResourceIcon(resource = {}) {
-  const icon = getCombatResourceIconPresentation(resource);
-  return `<span class="combat-payment-icon" aria-hidden="true"><b>${escapeHtml(icon.fallback)}</b>${icon.source ? `<img src="${escapeHtml(icon.source)}" alt="" loading="lazy" decoding="async">` : ''}</span>`;
+  return renderCombatResourceSign(resource, 'combat-payment-icon');
 }
 
 export function renderPaymentResourceCard(card = {}) {

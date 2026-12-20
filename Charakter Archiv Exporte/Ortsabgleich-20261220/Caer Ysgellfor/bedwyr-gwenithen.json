@@ -1,0 +1,58 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/bedwyr-gwenithen.json",
+  "character": {
+    "id": "caer-ysgellfor-bedwyr-gwenithen",
+    "name": "Bedwyr Gwenithen",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-bedwyr-gwenithen",
+      "sources": [
+        {
+          "familyId": "haus-gwenithen",
+          "personId": "bedwyr-gwenithen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=bedwyr-gwenithen",
+          "fingerprint": "{\"name\":\"Bedwyr Gwenithen\",\"title\":\"Becher und Löffel sortieren\",\"birth\":\"1731\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhunedd-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd\",\"name\":\"Rhunedd Gwenithen\"},{\"personId\":\"rhunedd-ehefrau\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd-ehefrau\",\"name\":\"Maelin Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1731",
+      "death": "",
+      "houseId": "house-gwenithen",
+      "houseName": "Familie Gwenithen",
+      "familyRole": "core",
+      "portraitPlaceholder": "child",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "rhunedd-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-rhunedd",
+            "name": "Rhunedd Gwenithen"
+          },
+          {
+            "personId": "rhunedd-ehefrau",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-rhunedd-ehefrau",
+            "name": "Maelin Gwenithen"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    }
+  }
+}

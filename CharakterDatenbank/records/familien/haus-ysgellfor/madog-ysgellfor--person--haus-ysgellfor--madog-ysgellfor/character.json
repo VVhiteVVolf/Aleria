@@ -32,7 +32,7 @@
           "Gwynthor"
         ],
         "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=madog-ysgellfor",
-        "fingerprint": "{\"name\":\"Madog Ysgellfor\",\"title\":\"Burgvogt und Leiter der Vorratsannahme\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-ysgellfor\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgellfor--idwal-ysgellfor\",\"name\":\"Idwal Ysgellfor\"},{\"personId\":\"spouse-idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-idwal-ysgellfor\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"angharad-spouse-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--angharad-spouse-ysgellfor\",\"name\":\"Angharad\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}",
+        "fingerprint": "{\"name\":\"Madog Ysgellfor\",\"title\":\"Burgvogt und Leiter der Vorratsannahme\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-ysgellfor\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgellfor--idwal-ysgellfor\",\"name\":\"Idwal Ysgellfor\"},{\"personId\":\"spouse-idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-idwal-ysgellfor\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"angharad-spouse-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--angharad-spouse-ysgellfor\",\"name\":\"Angharad Ysgellfor\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}",
         "score": 1000
       }
     ],
@@ -60,6 +60,7 @@
       "documentId": "person--haus-ysgellfor--madog-ysgellfor",
       "documentIds": [
         "person--haus-ysgellfor--madog-ysgellfor",
+        "person--haus-ysgellfor--madog-ysgellfor",
         "person--haus-ysgellfor--madog-ysgellfor"
       ],
       "documents": [
@@ -72,6 +73,11 @@
           "documentId": "person--haus-ysgellfor--madog-ysgellfor",
           "createdAt": "",
           "updatedAt": "2026-11-29T15:35:20.000Z"
+        },
+        {
+          "documentId": "person--haus-ysgellfor--madog-ysgellfor",
+          "createdAt": "",
+          "updatedAt": "2026-12-20T15:35:41.244Z"
         }
       ]
     },
@@ -87,14 +93,15 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/madog-ysgellfor.json",
-    "sourceExportedAt": "2026-11-29T15:35:20.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/madog-ysgellfor.json",
+    "sourceExportedAt": "2026-12-20T15:35:41.244Z",
     "sourceUpdatedAt": "2026-11-28T00:00:00.000Z",
     "sourceDocumentIds": [
       "person--haus-ysgellfor--madog-ysgellfor",
+      "person--haus-ysgellfor--madog-ysgellfor",
       "person--haus-ysgellfor--madog-ysgellfor"
     ],
-    "contentHash": "a75e70082844af0ad098f96931371bfba91520a9abfeb6d117daffec4b9cc385"
+    "contentHash": "1e448259ff8f5cd2c332f4d78da40637f291c9aecd94a3b6ab31319b92b31cba"
   },
   "local": {
     "notes": "",
@@ -391,6 +398,83 @@
             "label": "Unsicher"
           }
         ]
+      },
+      {
+        "id": "person--haus-ysgellfor--madog-ysgellfor",
+        "name": "Madog Ysgellfor",
+        "updatedAt": "2026-12-20T15:35:41.244Z",
+        "genealogy": {
+          "worldPersonId": "person--haus-ysgellfor--madog-ysgellfor",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1693",
+          "death": "",
+          "houseId": "house-ysgellfor",
+          "houseName": "Familie Ysgellfor",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-ysgellfor",
+              "personId": "madog-ysgellfor",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=madog-ysgellfor",
+              "fingerprint": "{\"name\":\"Madog Ysgellfor\",\"title\":\"Burgvogt und Leiter der Vorratsannahme\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-ysgellfor\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgellfor--idwal-ysgellfor\",\"name\":\"Idwal Ysgellfor\"},{\"personId\":\"spouse-idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-idwal-ysgellfor\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"angharad-spouse-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--angharad-spouse-ysgellfor\",\"name\":\"Angharad Ysgellfor\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "idwal-ysgellfor",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-ysgellfor--idwal-ysgellfor",
+                "name": "Idwal Ysgellfor"
+              },
+              {
+                "personId": "spouse-idwal-ysgellfor",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "unknown",
+                "worldPersonId": "person--family-tree--spouse-idwal-ysgellfor",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "angharad-spouse-ysgellfor",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor",
+                "name": "Angharad Ysgellfor"
+              }
+            ],
+            "children": [
+              {
+                "personId": "gwenonwy-ysgellfor",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-ysgellfor--gwenonwy-ysgellfor",
+                "name": "Gwenonwy Ysgellfor"
+              },
+              {
+                "personId": "iorwerth-ysgellfor",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-ysgellfor--iorwerth-ysgellfor",
+                "name": "Iorwerth Ysgellfor"
+              }
+            ]
+          }
+        }
       }
     ]
   },
@@ -617,7 +701,7 @@
           "importedAt": "2026-11-28T00:00:00.000Z",
           "lastSyncedAt": "2026-11-28T00:00:00.000Z",
           "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=madog-ysgellfor",
-          "fingerprint": "{\"name\":\"Madog Ysgellfor\",\"title\":\"Burgvogt und Leiter der Vorratsannahme\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-ysgellfor\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgellfor--idwal-ysgellfor\",\"name\":\"Idwal Ysgellfor\"},{\"personId\":\"spouse-idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-idwal-ysgellfor\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"angharad-spouse-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--angharad-spouse-ysgellfor\",\"name\":\"Angharad\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}"
+          "fingerprint": "{\"name\":\"Madog Ysgellfor\",\"title\":\"Burgvogt und Leiter der Vorratsannahme\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-ysgellfor\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-ysgellfor--idwal-ysgellfor\",\"name\":\"Idwal Ysgellfor\"},{\"personId\":\"spouse-idwal-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--spouse-idwal-ysgellfor\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"angharad-spouse-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--family-tree--angharad-spouse-ysgellfor\",\"name\":\"Angharad Ysgellfor\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}"
         }
       ],
       "relationships": {
@@ -646,7 +730,7 @@
             "status": "active",
             "certainty": "confirmed",
             "worldPersonId": "person--family-tree--angharad-spouse-ysgellfor",
-            "name": "Angharad"
+            "name": "Angharad Ysgellfor"
           }
         ],
         "children": [

@@ -1,0 +1,113 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/nerys.json",
+  "character": {
+    "id": "caer-ysgellfor-nerys",
+    "name": "Nerys Brynlaeth",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "bio": "Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof. Geburtsfamilie Ffynnonlas.",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-nerys",
+      "sources": [
+        {
+          "familyId": "haus-brynlaeth",
+          "personId": "nerys-brynlaeth",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynlaeth&mode=view&person=nerys-brynlaeth",
+          "fingerprint": "{\"name\":\"Nerys Brynlaeth\",\"title\":\"Torwächterin\",\"birth\":\"1709\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-ffynnonlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"guto-brynlaeth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-guto\",\"name\":\"Guto Brynlaeth\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "janor-ffynnonlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ffynnonlas--janor-ffynnonlas",
+            "name": "Janor Ffynnonlas"
+          },
+          {
+            "personId": "cyra-ffynnonlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ffynnonlas--cyra-ffynnonlas",
+            "name": "Cyra Ffynnonlas"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "guto-brynlaeth",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-guto",
+            "name": "Guto Brynlaeth"
+          }
+        ],
+        "children": []
+      },
+      "sex": "female",
+      "status": "alive",
+      "birth": "1709",
+      "death": "",
+      "houseId": "house-ffynnonlas",
+      "houseName": "Familie Ffynnonlas",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Nerys Brynlaeth",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Nerys Brynlaeth"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "31 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Torwächterin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Viehhof und Koppel"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+        "biographyTitle": "Torwächterin",
+        "biographyText": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof. Geburtsfamilie Ffynnonlas.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          },
+          {
+            "title": "Viehhof und Koppel",
+            "text": "Stallarbeit und Viehversorgung am Ortsrand",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof"
+          }
+        ]
+      }
+    }
+  }
+}

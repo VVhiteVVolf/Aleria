@@ -1,4 +1,5 @@
 import { resolveCombatProfile } from '../../../AleriaAlmanach/modules/combat/combat-profile-resolver.js';
+import { getCombatResourceIconPresentation } from '../../../AleriaAlmanach/modules/combat/combat-resource-icons.js?v=20261218-oekonomie-v1';
 import { sanitizeCreature } from '../../../AleriaAlmanach/modules/creatures/creature-model.js';
 import { BESTIARY_ENCOUNTER_CARDS } from '../../../AleriaAlmanach/modules/creatures/catalog/bestiary-encounter-cards.js';
 import { ENCOUNTER_GROUPS, encounterIcon } from '../../../AleriaAlmanach/modules/creatures/catalog/encounter-card-model.js';
@@ -15,13 +16,27 @@ function actionFacts(action) {
   const harm = (action.effects || []).filter(effect => effect.type === 'damage').map(effect => `${dice(effect.formula)} ${effect.damageType}`);
   const check = action.resolutionMode === 'saving-throw' ? `${attribute[action.saveAttribute] || 'Rettung'} SG ${action.spellSaveDc}`
     : /-attack$/.test(action.resolutionMode) ? `${signed(action.attackModifier)} Angriff` : '';
-  const abilityCosts = (action.costs || []).map(cost => `${cost.amount} ${actionLabels[cost.resourceId] || cost.name || cost.resourceId}`);
   return [check, ...(harm.length ? harm : action.formula ? [`${dice(action.formula)} ${action.weapon?.damageType || ''}`] : []),
-    action.maximumTargets > 1 ? `bis ${action.maximumTargets} Ziele` : '', action.weapon?.range, ...abilityCosts].filter(Boolean);
+    action.maximumTargets > 1 ? `bis ${action.maximumTargets} Ziele` : '', action.weapon?.range].filter(Boolean);
+}
+
+function renderCost({ resourceId, amount, name }) {
+  const { source } = getCombatResourceIconPresentation({ id: resourceId, name });
+  const icon = source ? `<img src="${e(source)}" alt="" width="22" height="22" loading="lazy">` : '';
+  return `<span class="encounter-cost">${icon}${e(amount)} ${e(actionLabels[resourceId] || name || resourceId)}</span>`;
 }
 
 function renderAction(action) {
-  return `<li><strong>${e(action.name)}</strong><small>${e(actionFacts(action).join(' · '))}</small>${action.weapon?.notes ? `<p>${e(action.weapon.notes)}</p>` : ''}</li>`;
+  const facts = actionFacts(action).map(fact => `<span>${e(fact)}</span>`);
+  const costs = (action.costs || []).map(renderCost);
+  const costList = costs.length ? `<span class="encounter-costs">${costs.join('')}</span>` : '';
+  const notes = action.weapon?.notes;
+  const effect = notes ? `<details><summary>Wirkung und Regeln</summary><p>${e(notes)}</p></details>` : '';
+  return `<li>
+    <div class="encounter-action-title"><strong>${e(action.name)}</strong>${costList}</div>
+    ${facts.length ? `<div class="encounter-facts">${facts.join('')}</div>` : ''}
+    ${effect}
+  </li>`;
 }
 
 function traits(profile) {
@@ -37,6 +52,7 @@ function renderCard(card) {
     && ['weapon', 'technique', 'ability', 'spell', 'prayer', 'song'].includes(action.kind));
   const magical = actions.filter(action => ['spell', 'prayer', 'song'].includes(action.kind));
   const normal = actions.filter(action => !magical.includes(action));
+  const features = traits(profile);
   const affinities = profile.damageAffinities.map(item => `<span data-affinity="${e(item.response)}">${e(damageLabels[item.damageType] || item.damageType)} ${item.response === 'resistant' ? '½' : '×2'}</span>`).join('');
   const loading = card.groupId === ENCOUNTER_GROUPS[0].id ? 'eager' : 'lazy';
   return `<article class="encounter-card" id="${e(card.artId)}" data-encounter-card aria-labelledby="${e(id)}-name">
@@ -53,14 +69,14 @@ function renderCard(card) {
       </div>
       <figure class="encounter-art"><img src="${e(scene)}" alt="${e(name)} in seiner Umgebung, Ganzkörperansicht" width="1024" height="1536" loading="${loading}" decoding="async"></figure>
     </div>
-    <div class="encounter-card-back" data-card-back id="${e(id)}-powers" hidden>
-      <h3>Angriffe und Kräfte <span>${e(name)}</span></h3>
+    <div class="encounter-card-back" data-card-back tabindex="0" role="region" aria-label="Angriffe und Kräfte von ${e(name)}" id="${e(id)}-powers" hidden>
+      <h3>${e(name)} <span>Angriffe und Kräfte</span></h3>
       <ul class="encounter-actions">${normal.map(renderAction).join('')}</ul>
       ${magical.length ? `<h4>Magie</h4><ul class="encounter-actions">${magical.map(renderAction).join('')}</ul>` : ''}
-      <h4>Merkmale</h4><ul class="encounter-actions">${traits(profile)}</ul>
+      ${features ? `<h4>Merkmale</h4><ul class="encounter-actions">${features}</ul>` : ''}
     </div>
-    <footer class="encounter-card-footer"><button type="button" data-card-flip aria-expanded="false" aria-controls="${e(id)}-powers"><span aria-hidden="true">↻</span> <span data-flip-label>Angriffe &amp; Kräfte</span></button>
-      ${creature.bestiaryReference ? `<a href="${e(creature.bestiaryReference.url)}">Artprofil</a>` : ''}<a href="../../AleriaAlmanach/AleriaAlmanach.html?creatureTemplate=${encodeURIComponent(id)}">Vorlage übernehmen ↗</a></footer>
+    <footer class="encounter-card-footer"><button type="button" data-card-flip aria-expanded="false" aria-controls="${e(id)}-powers"><span data-flip-label>Angriffe &amp; Kräfte</span></button>
+      ${creature.bestiaryReference ? `<a href="${e(creature.bestiaryReference.url)}">Artprofil</a>` : ''}<a href="../../AleriaAlmanach/AleriaAlmanach.html?creatureTemplate=${encodeURIComponent(id)}">Vorlage übernehmen</a></footer>
   </article>`;
 }
 
@@ -79,6 +95,7 @@ function mountEncounterCards(root) {
     const back = card.querySelector('[data-card-back]');
     const showBack = back.hidden;
     back.hidden = !showBack;
+    if (showBack) back.scrollTop = 0;
     card.querySelector('[data-card-front]').hidden = showBack;
     card.dataset.flipped = String(showBack);
     control.setAttribute('aria-expanded', String(showBack));

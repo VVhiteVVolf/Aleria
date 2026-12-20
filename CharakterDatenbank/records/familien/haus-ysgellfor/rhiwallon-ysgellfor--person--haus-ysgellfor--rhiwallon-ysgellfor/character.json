@@ -60,6 +60,7 @@
       "documentId": "person--haus-ysgellfor--rhiwallon-ysgellfor",
       "documentIds": [
         "person--haus-ysgellfor--rhiwallon-ysgellfor",
+        "person--haus-ysgellfor--rhiwallon-ysgellfor",
         "person--haus-ysgellfor--rhiwallon-ysgellfor"
       ],
       "documents": [
@@ -72,6 +73,11 @@
           "documentId": "person--haus-ysgellfor--rhiwallon-ysgellfor",
           "createdAt": "",
           "updatedAt": "2026-11-29T15:35:20.000Z"
+        },
+        {
+          "documentId": "person--haus-ysgellfor--rhiwallon-ysgellfor",
+          "createdAt": "",
+          "updatedAt": "2026-12-20T15:35:41.244Z"
         }
       ]
     },
@@ -87,14 +93,15 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/rhiwallon-ysgellfor.json",
-    "sourceExportedAt": "2026-11-29T15:35:20.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/rhiwallon-ysgellfor.json",
+    "sourceExportedAt": "2026-12-20T15:35:41.244Z",
     "sourceUpdatedAt": "2026-11-28T00:00:00.000Z",
     "sourceDocumentIds": [
       "person--haus-ysgellfor--rhiwallon-ysgellfor",
+      "person--haus-ysgellfor--rhiwallon-ysgellfor",
       "person--haus-ysgellfor--rhiwallon-ysgellfor"
     ],
-    "contentHash": "09502f6c7602323d8c86a7909249d8a5ce9df586d7e1ba7cd61fa011f9c4c6f7"
+    "contentHash": "d5b4a84759fd83bb5333e7102767721c909693419258d92956ba5dd9234d0655"
   },
   "local": {
     "notes": "",
@@ -383,6 +390,11 @@
             "label": "Unsicher"
           }
         ]
+      },
+      {
+        "id": "person--haus-ysgellfor--rhiwallon-ysgellfor",
+        "name": "Rhiwallon Ysgellfor",
+        "updatedAt": "2026-12-20T15:35:41.244Z"
       }
     ]
   },

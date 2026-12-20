@@ -1,0 +1,383 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-sattlerei",
+      "title": "Sattlerei und Riemerei",
+      "subtitle": "Sättel, Zaumzeug und Zuggeschirr",
+      "type": "Lederwerkstatt",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/sattlerei.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/sattlerei.webp",
+      "icon": "⌂",
+      "symbol": "/Karten/assets/icons/orte/ledererpin.png",
+      "stamp": "Sattlerei und Riemerei",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "caer-ysgellfor-oenella",
+        "caer-ysgellfor-helian"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Sattlerei und Riemerei",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/sattlerei.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Zuständig",
+              "Oenella Rhoslan"
+            ],
+            [
+              "Aufgabe",
+              "Sättel, Zaumzeug und Zuggeschirr"
+            ],
+            [
+              "Werkstatt",
+              "Zwischen Fuhrstelle und nordöstlichem Zollhaus"
+            ],
+            [
+              "Kundschaft",
+              "Gestüt, Fuhrleute und Reisende"
+            ],
+            [
+              "Arbeiten",
+              "Maßnehmen, Nähen, Ausbessern"
+            ],
+            [
+              "Wohnort der Familie",
+              "Am Gestüt der Burg"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Zwischen Fuhrstelle und nordöstlichem Zollhaus lassen die Fuhrleute gerissene Zugriemen ersetzen. Oenella Rhoslan passt die Sättel an, ihr Sohn Helian näht die Zäume. Beide wohnen am Gestüt.</p><p>Am Fenster hängen die Zäume immer paarweise. Jeder gehört zu einem der Gespanne, die Celyn für die Warenfahrt zur Burg braucht. Oft bringt sie das Pferd gleich mit, damit Oenella das Geschirr unter Zug prüfen kann. Zum Anpassen der Reitsättel geht Oenella selbst hinüber zum Gestüt.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-rhoslan&amp;mode=view\">Zum Stammbaum der Rhoslan</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet\">Gestüt der Burg</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede\">Schmiede und Stellmacherei</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-sattlerei&amp;thread=caer-ysgellfor-sattlerei%3A%3Asession%3Acaer-ysgellfor-sattlerei\">An der Sattlerbank</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Sattlerei und Riemerei",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Sattlerei und Riemerei",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Sättel, Zaumzeug und Zuggeschirr",
+            "emblem": "/Karten/assets/icons/orte/ledererpin.png",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Lederwerkstatt",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/sattlerei.webp",
+            "description": "<p>Oenella beurteilt Sattellage und Passform. Helian bereitet das Leder vor, näht die Zäume und erneuert verschlissene Zugriemen.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Zuständig",
+                "value": "Oenella Rhoslan"
+              },
+              {
+                "label": "Aufgabe",
+                "value": "Sättel, Zaumzeug und Zuggeschirr"
+              },
+              {
+                "label": "Werkstatt",
+                "value": "Zwischen Fuhrstelle und nordöstlichem Zollhaus"
+              },
+              {
+                "label": "Kundschaft",
+                "value": "Gestüt, Fuhrleute und Reisende"
+              },
+              {
+                "label": "Arbeiten",
+                "value": "Maßnehmen, Nähen, Ausbessern"
+              },
+              {
+                "label": "Wohnort der Familie",
+                "value": "Am Gestüt der Burg"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "sattlerei",
+                "label": "Sattlerei und Riemerei",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Sattlermeisterin",
+                    "nodes": [
+                      {
+                        "id": "sattlerei-oenella",
+                        "title": "Oenella Rhoslan",
+                        "subtitle": "Sattlermeisterin und Riemerin",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oenella.webp",
+                        "text": "<p>Oenella passt die Reitsättel für die Pferde ihres Mannes Janric an. Mit Celyn prüft sie am Wagen, wie die Zuggeschirre sitzen. Ihr jüngerer Bruder Abaelor führt den Hundezwinger neben dem Gestüt. Geburtsfamilie Cwmderi.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-oenella\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-rhoslan&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Riemen und Zaumzeug",
+                    "nodes": [
+                      {
+                        "id": "sattlerei-helian",
+                        "title": "Helian Rhoslan",
+                        "subtitle": "Riemergeselle",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helian.webp",
+                        "text": "<p>Bei seiner Mutter Oenella näht Helian Zäume und setzt gerissene Zugriemen für die Fuhrstelle instand. Nach Feierabend gehen beide zur Stube am Gestüt zurück.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-helian\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-rhoslan&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "sattlerei-gueter",
+          "pageTitle": "Sättel und Zaumzeug",
+          "tradeCatalogPage": true,
+          "tradeCatalog": {
+            "headerIcon": "./assets/gwynthor-horse-studs/saddlery/sattlerei-reitsattel-v1.png",
+            "title": "Sättel und Zaumzeug",
+            "subtitle": "Handarbeit von Oenella und Helian",
+            "allLabel": "Ganzes Angebot",
+            "searchPlaceholder": "Im Angebot suchen …",
+            "categories": [
+              {
+                "id": "sattlerei",
+                "label": "Pferdezubehör"
+              }
+            ],
+            "noteTitle": "Anprobe",
+            "noteText": "Bringt für die Anprobe das Pferd mit. Zuggeschirre werden am jeweiligen Wagen angepasst.",
+            "items": [
+              {
+                "status": "available",
+                "unit": "1 Sattel",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 280,
+                "definitionCategory": "werkzeuge",
+                "descriptionTitle": "Die Ware",
+                "featuresTitle": "Pferdeakte",
+                "originTitle": "Herkunft und Aufzucht",
+                "usageTitle": "Eignung",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Vor der Übergabe",
+                "attributes": [],
+                "priceMin": "480",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-zubehoer-reitsattel",
+                "title": "Reitsattel",
+                "category": "sattlerei",
+                "definitionKind": "shared",
+                "image": "./assets/gwynthor-horse-studs/saddlery/sattlerei-reitsattel-v1.png",
+                "badge": "Sattlerarbeit",
+                "subtitle": "Leder, Holz, Wolle und geschmiedetes Eisen",
+                "description": "<p>Hölzerner Sattelbaum, lederner Sitz und wollene Polsterung; für alltägliche Reisen.</p>",
+                "features": [
+                  {
+                    "icon": "*",
+                    "text": "1 Sattel"
+                  }
+                ],
+                "origin": "Werkstatt der Rhoslan zwischen Fuhrstelle und Zollhaus",
+                "tags": [
+                  "Pferdezubehör",
+                  "Sattlerei"
+                ],
+                "usageTags": [
+                  "Reiten",
+                  "Ausrüstung"
+                ],
+                "priceNote": "Für die angegebene Einheit. Änderungen nach Absprache.",
+                "conditions": "Vor der Übergabe prüft Oenella Größe und Sitz am Pferd."
+              },
+              {
+                "status": "available",
+                "unit": "1 Satz",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 280,
+                "definitionCategory": "werkzeuge",
+                "descriptionTitle": "Die Ware",
+                "featuresTitle": "Pferdeakte",
+                "originTitle": "Herkunft und Aufzucht",
+                "usageTitle": "Eignung",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Vor der Übergabe",
+                "attributes": [],
+                "priceMin": "145",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-zubehoer-zaumzeug",
+                "title": "Zaumzeug mit Zügeln",
+                "category": "sattlerei",
+                "definitionKind": "shared",
+                "image": "./assets/gwynthor-horse-studs/saddlery/sattlerei-zaumzeug-v1.png",
+                "badge": "Sattlerarbeit",
+                "subtitle": "Leder, Holz, Wolle und geschmiedetes Eisen",
+                "description": "<p>Genähtes Lederzaumzeug mit einfachem eisernem Gebiss und einem Paar Zügel.</p>",
+                "features": [
+                  {
+                    "icon": "*",
+                    "text": "1 Satz"
+                  }
+                ],
+                "origin": "Werkstatt der Rhoslan zwischen Fuhrstelle und Zollhaus",
+                "tags": [
+                  "Pferdezubehör",
+                  "Sattlerei"
+                ],
+                "usageTags": [
+                  "Reiten",
+                  "Ausrüstung"
+                ],
+                "priceNote": "Für die angegebene Einheit. Änderungen nach Absprache.",
+                "conditions": "Vor der Übergabe prüft Oenella Größe und Sitz am Pferd."
+              },
+              {
+                "status": "available",
+                "unit": "1 Stück",
+                "imageFormat": "square",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 280,
+                "definitionCategory": "werkzeuge",
+                "descriptionTitle": "Die Ware",
+                "featuresTitle": "Pferdeakte",
+                "originTitle": "Herkunft und Aufzucht",
+                "usageTitle": "Eignung",
+                "priceTitle": "Kaufpreis",
+                "priceFill": 35,
+                "priceOptions": [],
+                "conditionsTitle": "Vor der Übergabe",
+                "attributes": [],
+                "priceMin": "55",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "ysgellfor-zubehoer-sattelgurt",
+                "title": "Sattelgurt",
+                "category": "sattlerei",
+                "definitionKind": "shared",
+                "image": "./assets/gwynthor-horse-studs/saddlery/sattlerei-sattelgurt-v1.png",
+                "badge": "Sattlerarbeit",
+                "subtitle": "Leder, Holz, Wolle und geschmiedetes Eisen",
+                "description": "<p>Breites festes Gurtband mit Lederenden und geschmiedeten Schnallen.</p>",
+                "features": [
+                  {
+                    "icon": "*",
+                    "text": "1 Stück"
+                  }
+                ],
+                "origin": "Werkstatt der Rhoslan zwischen Fuhrstelle und Zollhaus",
+                "tags": [
+                  "Pferdezubehör",
+                  "Sattlerei"
+                ],
+                "usageTags": [
+                  "Reiten",
+                  "Ausrüstung"
+                ],
+                "priceNote": "Für die angegebene Einheit. Änderungen nach Absprache.",
+                "conditions": "Vor der Übergabe prüft Oenella Größe und Sitz am Pferd."
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "sattlerei-dienste",
+          "pageTitle": "Anprobe und Riemenarbeit",
+          "guildServicesPage": true,
+          "guildServices": {
+            "title": "Anprobe und Riemenarbeit",
+            "introduction": "<p>Mit dem Pferd kommt ihr an das Tor zum Werkhof.</p>",
+            "services": [
+              {
+                "title": "Sattel anpassen",
+                "description": "<p>Oenella prüft Rückenlage, Polster und Gurt und passt den Sitz nach einer kurzen Probe an.</p>",
+                "icon": "./assets/caer-ysgellfor/services/sattelprobe-v1.webp",
+                "scope": "Ein Sattel am zugehörigen Pferd",
+                "terms": "Umfang und Preis nach der Anprobe"
+              },
+              {
+                "title": "Zuggeschirr instand setzen",
+                "description": "<p>Helian trennt die schadhafte Naht auf und setzt einen neuen Riemen ein. Oenella prüft die Länge am Gespann.</p>",
+                "icon": "./assets/caer-ysgellfor/services/zugriemen-v1.webp",
+                "scope": "Zugriemen, Schnallen und Nähte",
+                "terms": "Nach Lederbedarf und Arbeitsaufwand"
+              }
+            ],
+            "process": "<p>Bringt beide Seiten des Geschirrs mit, damit der neue Riemen zum Gegenstück passt.</p>",
+            "conditions": "<p>Für die letzte Probe am Wagen vereinbart Oenella einen Termin mit der Fuhrstelle.</p>"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "An der Sattlerbank",
+          "commentThreadKey": "caer-ysgellfor-sattlerei",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/sattlerei.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-oenella",
+            "caer-ysgellfor-helian"
+          ],
+          "sessionIntro": "<p>Ein Zugriemen liegt längs über der Werkbank. Helian biegt das Leder unter der Schnalle und ein zweiter Riss öffnet sich. Oenella schiebt den Sattel beiseite. „Zeigt mir den Riemen von der anderen Seite. Wie weit soll der Wagen heute noch?“</p><p><strong>Hier anzutreffen</strong> Oenella Rhoslan, Helian Rhoslan.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Lederwerkstatt · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,4 +1,5 @@
 import { GWYNTHOR_BANNKREIS_PATH } from '../gwynthor-geography/gwynthor-section-layout.mjs';
+import { YSGELLFOR_KIN_FAMILIES } from '../../../Stammbäume/assets/js/data/caer-ysgellfor/kin-families.js';
 import { GWENITHEN_LOCALITY } from '../../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
 import { YSGELLFOR_NEW_FAMILIES } from '../../../Stammbäume/assets/js/data/caer-ysgellfor/resident-families.js';
 import { getRegisteredFamily } from '../../../Stammbäume/assets/js/data/families.registry.js';
@@ -9,6 +10,7 @@ import { ysgellforPerson, ysgellforPersonActorId } from './ysgellfor-people.mjs'
 import { ysgellforHouseholdAt } from './ysgellfor-residences.mjs';
 import { YSGELLFOR_ART, YSGELLFOR_MAP, YSGELLFOR_MAP_IMAGE, YSGELLFOR_SCENES, ysgellforSceneDestination, ysgellforSceneImage } from './ysgellfor-scenes.mjs';
 import { buildYsgellforStoreTradePages } from './ysgellfor-store-trade.mjs';
+import { workshopPages } from './ysgellfor-workshop-pages.mjs';
 import { buildYsgellforHerbergeTradePages, buildYsgellforSchmiedeTradePages } from './ysgellfor-trade.mjs';
 
 export const YSGELLFOR_SECTION_PATH = Object.freeze([...GWYNTHOR_BANNKREIS_PATH, 'Caer Ysgellfor']);
@@ -23,6 +25,7 @@ const link = (href, text) => `<a href="${escapeText(href)}">${escapeText(text)}<
 const articleLink = location => `${archive}?entry=${location.id}`;
 
 const additionalPages = {
+  ...workshopPages,
   burg: () => [familyOverviewPage()],
   herberge: buildYsgellforHerbergeTradePages,
   schmiede: buildYsgellforSchmiedeTradePages,
@@ -41,9 +44,10 @@ function familyOverviewPage() {
     schemaVersion: 1, pageTitle: 'Familien von Caer Ysgellfor', commentThreadKey: 'familien',
     familyDirectoryPage: true,
     description: '<h3>Nachbarschaft und Arbeit</h3>' + paragraphs([
-      'Ifan und Guto helfen einander mit den Tieren und leihen sich Futter, wenn eine Lieferung ausbleibt. In der Ährengarbe arbeiten Llinos und Aderys bei Wäsche und Gästekammern zusammen.',
+      'Seit der Hochzeit mit Llinos ist Ifan Gutos Schwager. Die beiden helfen einander mit den Tieren und leihen sich Futter, wenn eine Lieferung ausbleibt. In der Ährengarbe arbeiten Llinos und Aderys bei Wäsche und Gästekammern zusammen.',
       'Eifion, Rhobert, Rhunon und Stig halten sich unter den Waffenknechten zusammen. Nach der Ausgabe sitzen sie oft noch am Tisch in der Wachunterkunft.',
-      'Cyrwen trifft Brenwyn und Elen nach der Arbeit in der Ährengarbe. Avelin ist mit Guto und Nerys befreundet. Thalen hält sich nach der letzten Fuhre gern bei Iorwerth und Tegan auf.'
+      'Zwei Familien teilen sich die Arbeit zwischen ihren Betrieben. Oenella und Helian gehen vom Stall der Rhoslan zur Sattlerei. Gwenia und Peren bringen aus der Windmühle der Nanthelyn das erste Mehl zur Backstube.',
+      'Cyrwen trifft Brenwyn und Elen nach der Arbeit in der Ährengarbe. Avelin ist mit Guto und Nerys befreundet. Thalen Rhoslan hält sich nach der letzten Fuhre gern bei Iorwerth und Tegan auf.'
     ]),
     familyDirectory: {
       families: [
@@ -51,7 +55,9 @@ function familyOverviewPage() {
         familyTile('haus-maesren', 'Anwen führt den Krämerladen mit ihrem Bruder Rhufan und ihrer Tochter Tegan.'),
         familyTile(GWENITHEN_LOCALITY.familyId, GWENITHEN_LOCALITY.description),
         familyTile('haus-argall', 'Hauptmann Rhydric und sein Sohn Perwyn leben auf der Burg. Der Stammsitz liegt in Llysfaen.'),
-        ...YSGELLFOR_NEW_FAMILIES.map(({ locality }) => familyTile(locality.familyId, locality.description))
+        ...YSGELLFOR_NEW_FAMILIES.map(({ locality }) => familyTile(locality.familyId, locality.description)),
+        ...YSGELLFOR_KIN_FAMILIES.filter(({ document }) => document.houseProfile.seat === 'Caer Ysgellfor' || document.id === 'haus-rhoslan')
+          .map(({ document }) => familyTile(document.id, document.description))
       ],
       postings: ['selydr', 'aerwych', 'gweirlun', 'talyfer', 'helygae'].map(key => {
         const person = ysgellforPerson(key);
@@ -85,11 +91,13 @@ function picturedScene(id) {
 function overviewPage(location, scenes) {
   const rooms = scenes.map(scene => `<li>${link(ysgellforSceneDestination(scene.id).href, scene.title)}</li>`).join('');
   const isBurg = location.key === 'burg';
-  const household = ysgellforHouseholdAt(location.key);
+  const family = ysgellforHouseholdAt(location.key)?.locality || (location.family && {
+    familyId: 'haus-' + location.family.toLowerCase(), surname: location.family
+  });
   const furtherReading = (location.relatedPlaces || []).map(([id, label]) => link(`${archive}?entry=${id}`, label));
   const navigation = [link(YSGELLFOR_MAP, 'Zur interaktiven Ortskarte'),
     ...(isBurg ? [] : [link(`${archive}?entry=${baseModuleId}`, 'Zur Burg und Ortsübersicht')]),
-    ...(household ? [link(familySource(household.locality.familyId), `Zum Stammbaum der ${household.locality.surname}`)] : []),
+    ...(family ? [link(familySource(family.familyId), `Zum Stammbaum der ${family.surname}`)] : []),
     ...furtherReading];
   const otherLocations = YSGELLFOR_LOCATIONS.filter(other => other.id !== location.id)
     .map(other => `<li>${link(articleLink(other), other.title)} · ${escapeText(other.summary)}</li>`);
@@ -164,7 +172,7 @@ function buildLocation(location) {
   const scenes = YSGELLFOR_SCENES[location.key];
   const isBurg = location.key === 'burg';
   const picture = isBurg ? YSGELLFOR_MAP_IMAGE : ysgellforSceneImage(scenes[0].id);
-  const symbol = ysgellforIcon(location.key);
+  const symbol = location.symbol || ysgellforIcon(location.key);
   const roster = new Set(location.hierarchy.flatMap(tree => tree.levels.flatMap(([, members]) => members.map(hierarchyPersonKey).filter(Boolean))));
   const animals = new Set(scenes.flatMap(scene => ysgellforAnimalsForScene(scene.id).map(animal => animal.id)));
   return {

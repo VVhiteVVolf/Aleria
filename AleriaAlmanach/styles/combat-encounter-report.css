@@ -1,0 +1,227 @@
+/* Begegnungen im Szenenverlauf und die Vorschau des Abschlussdialogs. */
+:is(.combat-encounter-event, .combat-encounter-active-panel, .combat-encounter-card) {
+  --encounter-rule: #b98c4f73;
+  --encounter-faded: #644a2e;
+  --encounter-wash: #fffaf17d;
+  --encounter-gilt: #bb852318;
+  font: 400 .96rem/1.48 var(--handbook-text);
+  color: var(--handbook-ink);
+  overflow-wrap: anywhere;
+}
+.encounter-sign {
+  display: inline-block;
+  flex: none;
+  width: 1.45rem;
+  height: 1.45rem;
+  vertical-align: middle;
+  object-fit: contain;
+}
+.combat-encounter-event {
+  container: encounter / inline-size;
+  box-sizing: border-box;
+  width: min(880px, 96%);
+  margin: 1.1rem auto;
+  padding: clamp(.95rem, 1.65vw, 1.45rem);
+  flex-shrink: 0;
+  background: var(--hb-sheet);
+  border: 4px solid transparent;
+  border-image: var(--hb-frame);
+  box-shadow: 0 3px 10px #5635161c;
+}
+.encounter-heading {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .85rem;
+  padding: 0 0 .85rem;
+  border-bottom: 1px solid var(--encounter-rule);
+}
+.encounter-heading > .encounter-sign { width: 3.2rem; height: 3.2rem; }
+.encounter-heading small, .combat-encounter-active-panel small {
+  display: block;
+  font: 700 .79rem/1.3 var(--handbook-display);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  color: #774615;
+}
+.encounter-heading strong {
+  display: block;
+  margin-top: .13rem;
+  font: 700 1.66rem/1.12 var(--handbook-display);
+  color: #422817;
+}
+.encounter-tools { display: flex; gap: .4rem; }
+.encounter-tools button {
+  display: grid;
+  place-items: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  padding: 0;
+  border: 0;
+  cursor: pointer;
+  background: var(--hb-key-light);
+}
+.encounter-tools button::before { content: ""; width: 1.25rem; height: 1.25rem; background: var(--tool) center / contain no-repeat; }
+.combat-encounter-event-edit { --tool: var(--hb-icon-quill); }
+.combat-encounter-event-delete { --tool: url('../public/assets/archive-handbook/werkzeuge/akte-loeschen-v1.svg'); }
+.encounter-tools button:hover { filter: brightness(1.06); }
+.encounter-tools .combat-encounter-event-delete:hover { outline: 1px solid var(--handbook-wine); }
+.encounter-narrative {
+  font: italic 1.05rem/1.58 var(--handbook-text);
+  color: #483320;
+  margin: .85rem 0 0;
+  white-space: pre-line;
+}
+
+.combat-encounter-roster {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: .85rem;
+  margin-top: .9rem;
+}
+.combat-encounter-roster.is-duel { grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); align-items: center; }
+.combat-encounter-vs { font: 700 .85rem var(--handbook-display); letter-spacing: .09em; text-transform: uppercase; color: var(--handbook-wine); }
+.combat-encounter-party {
+  min-width: 0;
+  padding: .8rem 1rem;
+  background: linear-gradient(110deg, var(--encounter-gilt), var(--encounter-wash));
+  border: 1px solid var(--encounter-rule);
+  border-block-color: #b8874e;
+}
+.combat-encounter-party h4 {
+  font: 700 1.1rem/1.3 var(--handbook-display);
+  color: var(--handbook-wine);
+  margin: 0 0 .55rem;
+}
+.combat-encounter-party h4 img { margin-right: .42rem; }
+.combat-encounter-party ul, .combat-encounter-start-effects { margin: 0; list-style: none; padding: 0; }
+.combat-encounter-party li {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .5rem;
+}
+.combat-encounter-party li + li { margin-top: .65rem; padding-top: .65rem; border-top: 1px solid var(--encounter-rule); }
+.combat-encounter-start-effects li { margin-top: .7rem; font-size: .88rem; color: var(--encounter-faded); }
+.encounter-fighter { display: flex; min-width: 0; gap: .7rem; align-items: center; }
+.combat-encounter-party .encounter-fighter { flex: 1 1 10.1rem; }
+.encounter-portrait {
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  flex: none;
+  width: 3.2rem;
+  height: 3.2rem;
+  background: var(--hb-tab-selected);
+  border: 2px solid #945e22;
+  outline: 1px solid #c4a060;
+  outline-offset: 1px;
+  border-radius: 50%;
+  color: #593717;
+  font: 700 1.45rem var(--handbook-display);
+}
+.encounter-portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 27%; }
+.encounter-identity { display: grid; min-width: 0; text-align: left; }
+.encounter-identity strong { color: #392514; font: 700 1.22rem/1.16 var(--handbook-display); }
+.encounter-identity small {
+  font: 400 .82rem/1.42 var(--handbook-text);
+  color: var(--encounter-faded);
+  margin-top: .12rem;
+}
+.encounter-fighter[data-status="defeated"] small:first-of-type { color: #832c24; }
+.encounter-winner { display: inline-block; vertical-align: -.1em; background: var(--hb-icon-crown) center / contain no-repeat; width: 1em; height: 1em; margin-left: .25em; }
+.encounter-start-hp { font-size: .86rem; font-weight: 600; white-space: nowrap; }
+.encounter-start-hp .combat-stat-icon { width: 1.3rem; height: 1.3rem; margin-right: .12rem; }
+.encounter-health {
+  display: block;
+  margin: .35rem 0 .16rem;
+  width: 100%;
+  height: .42rem;
+  background-color: #d7bc8f63;
+  box-shadow: inset 0 0 0 1px #88552257;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.encounter-health > span { display: block; height: 100%; background: linear-gradient(#b95543, #842d27); }
+
+.combat-encounter-active-panel {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: .6rem;
+  flex-shrink: 0;
+  padding: .65rem 1rem;
+  border-block: 1px solid var(--handbook-page-rule);
+  background: var(--hb-sheet);
+}
+.combat-encounter-active-panel details { flex: 1 1 14rem; min-width: 0; }
+.combat-encounter-active-panel summary { cursor: pointer; display: flex; align-items: center; gap: .55rem; }
+.combat-encounter-active-panel summary::-webkit-details-marker { display: none; }
+.combat-encounter-active-panel summary::after {
+  content: "";
+  flex: none;
+  width: 1rem;
+  height: 1rem;
+  background: var(--hb-icon-arrow) center / contain no-repeat;
+  transform: rotate(90deg);
+}
+.combat-encounter-active-panel details[open] summary::after { transform: rotate(-90deg); }
+.combat-encounter-active-panel summary span { min-width: 0; }
+.combat-encounter-active-panel strong { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font: 700 1.15rem/1.15 var(--handbook-display); }
+.combat-encounter-active-panel p { margin: .15rem 0 0; color: var(--encounter-faded); font-size: .85rem; max-height: 3.1em; overflow-y: auto; }
+.combat-encounter-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.combat-encounter-event > .combat-encounter-actions { padding-top: .85rem; justify-content: flex-end; }
+.combat-encounter-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .4rem;
+  min-height: 2.45rem;
+  padding: .4rem .8rem;
+  border: 2px solid transparent;
+  border-image: var(--hb-tab-frame);
+  background: var(--hb-tab-face);
+  color: var(--handbook-ink);
+  font: 600 .9rem/1.25 var(--handbook-text);
+  cursor: pointer;
+}
+.combat-encounter-actions button:hover { background: var(--hb-tab-selected); }
+:is(.combat-encounter-event, .combat-encounter-card, .combat-encounter-active-panel) :is(button, summary):focus-visible {
+  outline: 2px solid var(--handbook-wine);
+  outline-offset: 2px;
+}
+@container encounter (max-width: 680px) {
+  .combat-encounter-roster.is-duel { grid-template-columns: minmax(0,1fr); gap: .33rem; }
+  .combat-encounter-vs { text-align: center; font-size: .75rem; }
+  .combat-encounter-actions button { flex: 1 1 10rem; }
+}
+@container encounter (max-width: 470px) {
+  .encounter-heading { gap: .6rem; grid-template-columns: auto minmax(0,1fr); }
+  .encounter-heading > div:first-of-type { display: contents; }
+  .encounter-heading > .encounter-sign { grid-column: 1; width: 2.1rem; height: 2.1rem; }
+  .encounter-heading small { grid-column: 2; grid-row: 1; padding-right: 4.8rem; font-size: .74rem; }
+  .encounter-heading strong { grid-column: 1 / -1; grid-row: 2; font-size: 1.4rem; }
+  .encounter-tools { grid-column: 2; grid-row: 1; justify-self: end; }
+  .encounter-heading:not(:has(.encounter-tools)) small { padding-right: 0; }
+  .encounter-narrative { font-size: .96rem; }
+  .combat-encounter-party { padding: .7rem; }
+  .encounter-portrait { width: 2.55rem; height: 2.55rem; }
+  .encounter-identity strong { font-size: 1.1rem; }
+  .combat-encounter-party .encounter-fighter { flex-basis: 8.2rem; }
+  .encounter-start-hp { font-size: .79rem; }
+  .encounter-start-hp .combat-stat-icon { width: 1.1rem; height: 1.1rem; }
+}
+@media (max-width: 660px) {
+  .combat-encounter-event { width: 100%; }
+  .combat-encounter-active-panel { padding: .3rem .6rem; gap: .32rem; flex-wrap: nowrap; }
+  .combat-encounter-active-panel small { font-size: .72rem; letter-spacing: .04em; }
+  .combat-encounter-active-panel strong { font-size: 1rem; }
+  .combat-encounter-active-panel summary { gap: .35rem; }
+  .combat-encounter-active-panel .combat-encounter-actions { flex: none; gap: .3rem; }
+  .combat-encounter-active-panel button { width: 2.45rem; height: 2.45rem; padding: 0; background: var(--hb-key-light); border: 0; }
+  .combat-encounter-active-panel button span { display: none; }
+  .combat-encounter-active-panel details[open] p { max-height: 3em; }
+}

@@ -5,7 +5,7 @@ import { openVenueBrowserPreview } from './support/venue-browser-preview.mjs';
 import { DEVELOPMENT_TRAITS } from '../modules/character-development/development-traits.js';
 
 const {characters} = JSON.parse(await readFile(new URL('../modules/gwynthor-seven/source/character-plan.json',import.meta.url),'utf8'));
-const preview = await openVenueBrowserPreview('character-setup-redesign-20261102');
+const preview = await openVenueBrowserPreview('character-setup-handbook', { localOnly: true });
 const {page} = preview;
 try {
   const rianna = characters.find(c=>c.name==='Rianna Wyrm');
@@ -14,7 +14,13 @@ try {
   await page.locator('[data-combat-action="open-character-setup"]').click();
   const dialog = page.locator('[data-character-creation-root]');
   assert.equal(await dialog.locator('[data-creation-action="go-step"]').count(),7);
-  assert.equal(await dialog.locator('.development-window').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(25, 27, 24)');
+  const paper = await dialog.locator('.development-window').evaluate(el => {
+    const style = getComputedStyle(el);
+    return { scheme: style.colorScheme, image: style.backgroundImage };
+  });
+  assert.equal(paper.scheme, 'light');
+  assert.match(paper.image, /archive-handbook\/kartenseite-/);
+  assert.equal(await dialog.locator('[aria-current="step"]').count(), 1);
   await dialog.locator('[data-creation-field="classId"]').selectOption('helwyr');
   await dialog.locator('[data-creation-action="go-step"][data-step="2"]').click();
   assert.equal(await dialog.locator('[data-creation-skill-check="perception"]').isChecked(),false);
@@ -86,6 +92,9 @@ try {
   await preview.decodeImages('.development-trait img');await preview.capture('symbiose-phone');
   await dialog.locator('[data-creation-action="go-step"][data-step="5"]').click();
   await dialog.locator('summary').filter({hasText:'Vorräte individuell anpassen'}).click();
+  await preview.decodeImages('.cp-level-up-resources img');
+  const resources = dialog.locator('.cp-level-up-resources');
+  assert.equal(await resources.evaluate(el => el.scrollWidth <= el.clientWidth + 2), true);
   await dialog.locator('[data-level-up-resource="mana-focus"][data-level-up-resource-property="maximum"]').fill('7');
   await dialog.locator('[data-creation-action="go-step"][data-step="6"]').click();
   assert.equal(await dialog.locator('[data-creation-action="apply"]').isEnabled(),true);

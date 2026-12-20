@@ -1,0 +1,298 @@
+{
+  "familyId": "clogwyn",
+  "author": "Patrick",
+  "archive": {
+    "path": "Stammbäume/assets/data/source-inventories/clogwyn-20261220/clogwyn.zip",
+    "sha256": "2639a91a4ad6f3968ab5dd85cf912cefa3e35fa7f099b5f38cafa9380de724a8",
+    "bytes": 5055681
+  },
+  "family": {
+    "path": "Stammbäume/assets/data/family-sources/cenyr/clogwyn.json",
+    "sha256": "6104427a3a0d57adaf7f9f063faf5bee083265047b45d64bf7b82c4e7177cc85",
+    "bytes": 22377
+  },
+  "manifest": {
+    "path": "Stammbäume/assets/data/source-inventories/clogwyn-20261220/manifest.json",
+    "sha256": "c77e91df76474e58e7c908625b91c92c5b339d150c983030ec22bb1e6dfaa7de",
+    "bytes": 4114
+  },
+  "html": {
+    "path": "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Clogwyn/animexx-original.html",
+    "sha256": "d05e02cf06e1a69f9a44579b029499450db0d152dac05b8c8095e0012eefbb97",
+    "bytes": 28499
+  },
+  "counts": {
+    "persons": 22,
+    "partnerships": 7,
+    "parentages": 14,
+    "houses": 2,
+    "cadetBranches": 0,
+    "timeJumps": 1
+  },
+  "images": [
+    {
+      "kind": "document.emblem",
+      "ownerId": "clogwyn",
+      "source": "https://i.imgur.com/R4UYnTf.jpeg",
+      "zipPath": "images/document-emblem.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "bc60cef7a3364fa70e0fce0ae0e9993cee1763dc1228aaf1c31c6d83ab447b4a",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "original": "Stammbäume/assets/data/source-inventories/clogwyn-20261220/clogwyn-wappen.jpg"
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1pk087a-g2-1",
+      "source": "https://i.imgur.com/H77O9lu.jpeg",
+      "zipPath": "images/person-template-person-1pk087a-g2-1.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "0ee3db89f3fea9deef9dc49114cdd30094ded0f7c82152b89ea5ffa067ca53dc",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Morfan",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1pk087a-g3-2",
+      "source": "https://i.imgur.com/J4Iihdc.jpeg",
+      "zipPath": "images/person-template-person-1pk087a-g3-2.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "cd1c951c160e40730f167fc9335e58648222bab1366aa9db5ba2715c3fa9e739",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Madryn",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1pk087a-g2-3",
+      "source": "https://i.imgur.com/sXqXNJd.jpeg",
+      "zipPath": "images/person-template-person-1pk087a-g2-3.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "3d41c65086c7182ceecbf05d0173c20f2e757060ef42a37ad6c7736942fc37d9",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Eirlys",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-4b237742",
+      "source": "https://i.imgur.com/t7u7XHM.jpeg",
+      "zipPath": "images/person-person-4b237742.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2ab0de13ab884e3329e32da101ba65c7fe70a37ce63cd2ae5727a2a6d2df9244",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Ceredwyn",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-bf7ed945",
+      "source": "https://i.imgur.com/hxmwRrC.jpeg",
+      "zipPath": "images/person-person-bf7ed945.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "ab1445358dd2c8faa4145defe522dcc3b54c12c60ef5995a92925f92fcab34b1",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Meleri",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-ba34bb5b",
+      "source": "https://i.imgur.com/GDEQZEq.jpeg",
+      "zipPath": "images/person-person-ba34bb5b.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "24c4e7f6186edebb0faf60a9e05a398fd7cde75d1e963d84d3eb6574753af205",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Bleddyn",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-20977d08",
+      "source": "https://i.imgur.com/plfyIzB.jpeg",
+      "zipPath": "images/person-person-20977d08.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f55978a401ae97fe9b482fb134c97d1ec5fa6811e49ec8c9b7a3a26966e1aa93",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Gwerfina",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-69acd3a1",
+      "source": "https://i.imgur.com/H85XESd.jpeg",
+      "zipPath": "images/person-person-69acd3a1.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "e39a7f632282c2169ffb126034e1903e6fc9debabbd4b844c80fa92713c80f63",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Gwern",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-5ada744e",
+      "source": "https://i.imgur.com/BqYgRBF.jpeg",
+      "zipPath": "images/person-person-5ada744e.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "6e25a6a0815ea5b93d1ce32f4c059a0efd4b1f9adc1e0668889eb3bac70d5d13",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Heledd",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-93aaf989",
+      "source": "https://i.imgur.com/hZiXlxb.jpeg",
+      "zipPath": "images/person-person-93aaf989.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "889b80f59c5ef1a8d5417496dccf2096c09d116ef03f4bcfd1c0c47c29987753",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Gwyddyl",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-b1a0b866",
+      "source": "https://i.imgur.com/6f9svhk.jpeg",
+      "zipPath": "images/person-person-b1a0b866.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "eed02de31a7383ba3b2eef5cbd05fc14065865e54bdd2b6de190aad66f9b8c01",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Eirian",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-a721addb",
+      "source": "https://i.imgur.com/wpXgaHf.jpeg",
+      "zipPath": "images/person-person-a721addb.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "b71a9ce5c0cb8956d2cdf0c7c671413df401a7306d7fa0e642782621856fbd38",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Aled",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-0656ad1d",
+      "source": "https://i.imgur.com/M00XQUa.jpeg",
+      "zipPath": "images/person-person-0656ad1d.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "e0a1dd2ebca70cf76d4eb46d9f1004de6236300c506011bead69ed8d2e7027bb",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Gwennan",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-49465f6a",
+      "source": "https://i.imgur.com/t6NRWoY.jpeg",
+      "zipPath": "images/person-person-49465f6a.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f6f726029c060afd464ba7f729da7b84036c94c7a7010dfba970210cb6d8e1f7",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Rhunedd",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-a0b010c7",
+      "source": "https://i.imgur.com/hlAacsN.jpeg",
+      "zipPath": "images/person-person-a0b010c7.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "cdaf06f243223c7bcae1fc015f4cc42fa554fae479b1eefe5e86aa6e089c623e",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Anwen",
+      "corrected": false
+    },
+    {
+      "kind": "house.emblem",
+      "ownerId": "house-clogwyn",
+      "source": "https://i.imgur.com/R4UYnTf.jpeg",
+      "zipPath": "images/document-emblem.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "bc60cef7a3364fa70e0fce0ae0e9993cee1763dc1228aaf1c31c6d83ab447b4a",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "kind": "house.emblem",
+      "ownerId": "template-unknown-house-1pk087a-g2-1",
+      "source": "assets/images/placeholders/neutral-crest.png",
+      "zipPath": "images/house-template-unknown-house-1pk087a-g2-1.png",
+      "contentType": "image/png",
+      "sha256": "364f2028ac04af9d4ba4fab934218b74558f3871cf3e7b68ea4c482a6a60cf0e",
+      "dimensions": [
+        500,
+        500
+      ]
+    }
+  ],
+  "correctedPortrait": null,
+  "unnamed": [
+    "clogwyn-gruender",
+    "clogwyn-gruenderin"
+  ],
+  "unknownHouses": [
+    "template-unknown-house-1pk087a-g2-1"
+  ],
+  "withoutPortrait": [
+    "clogwyn-gruender",
+    "clogwyn-gruenderin",
+    "person-2c8402d6",
+    "person-58c81339",
+    "person-a2de0707",
+    "person-06215afe",
+    "person-3af40f1c"
+  ]
+}

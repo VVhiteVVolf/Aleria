@@ -27,16 +27,17 @@ import { openCombatEntryEditor } from '../combat/ui/combat-entry-editor.js?v=202
 import { describeCombatAttributeValue } from '../combat/combat-attribute-effects.js';
 import { getSpellManaCost } from '../combat/combat-resource-progression.js';
 import { renderCreatureRuleSummary } from './creature-rule-presentation.js';
-import { renderCreatureDossier } from './creature-dossier.js?v=20261013-draig-breeds-v2';
+import { renderCreatureDossier } from './creature-dossier.js?v=20261218-oekonomie-v1';
 import { renderCreatureBestiaryReference } from './creature-bestiary-view.js?v=20261013-draig-breeds-v2';
-import { getCombatResourceIconPresentation } from '../combat/combat-resource-icons.js?v=20260803-composer-design-v1';
+import { getCombatResourceIconPresentation } from '../combat/combat-resource-icons.js?v=20261218-oekonomie-v1';
+import { renderSpellGradeSeal } from '../combat-sheet/spell-grade-seal.js';
 import {
   findSpellSlotResourceId,
   getOrderedSpellSlotResources,
   getSpellLevelLabel,
   getSpellSlotLevel,
   isSpellSlotResource
-} from '../combat/combat-spell-slots.js?v=20260803-character-creation-v1';
+} from '../combat/combat-spell-slots.js?v=20261218-siegel-v1';
 import {
   CREATURE_ARCHIVE_EXPORT_TYPE,
   CREATURE_SCHEMA_VERSION,
@@ -546,7 +547,7 @@ function renderCreatureMagic(profile) {
   const spellSlots = getOrderedSpellSlotResources(profile.resources, profile.magic.slotResourceIds);
   return `<section class="creature-sheet-section creature-magic-section">
     <div class="creature-section-head"><div class="creature-section-title"><span>M</span> Magie & Zauberformeln</div><div><label class="creature-active-toggle"><input type="checkbox" data-creature-profile-path="magic.enabled"${profile.magic.enabled ? ' checked' : ''}> Magie aktiv</label><button type="button" data-creature-action="add-spell">+ Zauber</button></div></div>
-    ${spellSlots.length ? `<div class="creature-spell-slot-grid">${spellSlots.map(resource => `<label data-creature-resource-id="${escapeHtml(resource.id)}"><span>${escapeHtml(getSpellLevelLabel(getSpellSlotLevel(resource)))}</span><div><input type="number" min="0" max="9999" data-resource-field="current" value="${resource.current}" aria-label="${escapeHtml(resource.name)} aktuell"><i>/</i><input type="number" min="0" max="9999" data-resource-field="maximum" value="${resource.maximum}" aria-label="${escapeHtml(resource.name)} maximum"></div></label>`).join('')}</div>` : ''}
+    ${spellSlots.length ? `<div class="creature-spell-slot-grid">${spellSlots.map(resource => `<label data-creature-resource-id="${escapeHtml(resource.id)}">${renderSpellGradeSeal(getSpellSlotLevel(resource))}<div><input type="number" min="0" max="9999" data-resource-field="current" value="${resource.current}" aria-label="${escapeHtml(resource.name)} aktuell"><i>/</i><input type="number" min="0" max="9999" data-resource-field="maximum" value="${resource.maximum}" aria-label="${escapeHtml(resource.name)} maximum"></div></label>`).join('')}</div>` : ''}
     <div class="creature-spell-list">${profile.magic.spells.map((spell, index) => `<div data-spell-index="${index}"><input data-spell-field="name" value="${escapeHtml(spell.name)}" placeholder="Zauber"><select data-spell-field="level" aria-label="Zaubergrad">${renderCreatureSpellLevelOptions(spell.level)}</select><input data-spell-field="rollFormula" value="${escapeHtml(spell.rollFormula)}" placeholder="1d8"><input type="number" min="0" max="999" data-spell-field="manaCost" value="${getSpellManaCost(spell.level)}" aria-label="Mana" readonly title="Kosten nach Wirkungsgrad; Zaubertricks kosten ebenfalls Mana"><select data-spell-field="presentationKind"><option value="spell"${spell.presentationKind === 'spell' ? ' selected' : ''}>Zauberformel</option><option value="prayer"${spell.presentationKind === 'prayer' ? ' selected' : ''}>Gebet</option><option value="song"${spell.presentationKind === 'song' ? ' selected' : ''}>Gesang</option></select><select data-spell-field="resolutionType"><option value="spell-attack"${spell.resolutionType === 'spell-attack' ? ' selected' : ''}>Zauberangriff</option><option value="saving-throw"${spell.resolutionType === 'saving-throw' ? ' selected' : ''}>Zauber-SG</option><option value="automatic"${spell.resolutionType === 'automatic' ? ' selected' : ''}>Automatisch</option></select><button type="button" data-creature-action="edit-detail" data-collection="magic.spells" data-entry-kind="spell" data-item-id="${escapeHtml(spell.id)}">Regeln</button><button type="button" class="creature-row-remove" data-creature-action="remove-spell" data-index="${index}">×</button><textarea rows="2" data-spell-field="description" placeholder="Wirkung">${escapeHtml(spell.description)}</textarea></div>`).join('') || '<div class="creature-table-empty">Noch keine Zauberformel.</div>'}</div>
   </section>`;
 }
@@ -732,7 +733,11 @@ function openSheet(id = '', { template = null } = {}) {
   const overlay = getOverlay();
   overlay?.classList.add('open');
   overlay?.setAttribute('aria-hidden', 'false');
-  overlay?.focus({ preventScroll: true });
+  if (overlay && globalThis.activateDialog) {
+    globalThis.activateDialog(overlay.id, { initialFocus: '.creature-profile-close' });
+  } else {
+    overlay?.focus({ preventScroll: true });
+  }
   document.body.classList.add('creature-profile-open');
 }
 
@@ -757,6 +762,7 @@ function closeSheet() {
   const overlay = getOverlay();
   overlay?.classList.remove('open');
   overlay?.setAttribute('aria-hidden', 'true');
+  if (overlay) globalThis.deactivateDialog?.(overlay.id);
   document.body.classList.remove('creature-profile-open');
   state.editingId = '';
   state.draft = null;

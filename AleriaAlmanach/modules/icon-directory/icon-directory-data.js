@@ -1,6 +1,2364 @@
 // Generated from ../IconOrdner. Refresh with: node ./AleriaAlmanach/tools/update-icon-directory.mjs
 const ALERIA_ICON_DIRECTORY = [
   {
+    "name": "Trefferwurf · W20",
+    "fileName": "roll-d20.png",
+    "folder": "Handbuch · Kampf",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/roll-d20.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Schaden · Schwert",
+    "fileName": "attack-melee.png",
+    "folder": "Handbuch · Kampf",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/attack-melee.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verteidigung · Rüstungsklasse",
+    "fileName": "shield.png",
+    "folder": "Handbuch · Kampf",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/shield.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Trefferpunkte · Herz",
+    "fileName": "hit-points.png",
+    "folder": "Handbuch · Kampf",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/hit-points.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Rettungswurf",
+    "fileName": "saving-throw.webp",
+    "folder": "Handbuch · Kampf",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/saving-throw.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Wirkung",
+    "fileName": "effect.webp",
+    "folder": "Handbuch · Kampf",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/effect.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Konter",
+    "fileName": "counter.webp",
+    "folder": "Handbuch · Kampf",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/counter.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Dauer · Minuten",
+    "fileName": "duration.png",
+    "folder": "Handbuch · Kampf",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/duration.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kampfhandlung",
+    "fileName": "szenenkampf-v1.svg",
+    "folder": "Handbuch · Kampf",
+    "path": "../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/szenenkampf-v1.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Bogen · Fernkampf",
+    "fileName": "bow.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/bow.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Einhandwaffe · Schwert",
+    "fileName": "one-handed.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/one-handed.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Speer",
+    "fileName": "spear.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/spear.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Waffenübergreifend",
+    "fileName": "universal.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/universal.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Zweihandwaffe",
+    "fileName": "two-handed.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/two-handed.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Waffenlos",
+    "fileName": "unarmed.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/unarmed.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Rundschild",
+    "fileName": "shield.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/shield.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Zauberbuch",
+    "fileName": "magic.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/magic.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Axt",
+    "fileName": "axe.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/axe.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Dolch",
+    "fileName": "dagger.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/dagger.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Streitkolben",
+    "fileName": "mace.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/mace.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Zwei Klingen",
+    "fileName": "paired.webp",
+    "folder": "Handbuch · Waffen",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/paired.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Amulett",
+    "fileName": "Amulett.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Amulett.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Handschuhe",
+    "fileName": "Handschuhe.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Handschuhe.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Helm",
+    "fileName": "Helm.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Helm.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Instrument",
+    "fileName": "Instrument.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Instrument.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kleidung",
+    "fileName": "Kleidung.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Kleidung.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Ring",
+    "fileName": "Ring.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Ring.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Rüstung",
+    "fileName": "Ruestungstyp.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Ruestungstyp.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Umhang",
+    "fileName": "Umhang.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Umhang.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Gewicht",
+    "fileName": "Gewicht.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Gewicht.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Gold",
+    "fileName": "Goldmünze.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Goldmünze.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Silber",
+    "fileName": "Silbermünze.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Silbermünze.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kupfer",
+    "fileName": "Kupfermünze.png",
+    "folder": "Handbuch · Ausrüstung",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Kupfermünze.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Bewegungsreichweite",
+    "fileName": "Bewegungsreichweite.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Bewegungsreichweite.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Hast",
+    "fileName": "Hast.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Hast.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Initiative",
+    "fileName": "Initiative.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Initiative.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Rückzug",
+    "fileName": "Rueckzug.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Rueckzug.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Schubsen",
+    "fileName": "Schubsen.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Schubsen.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Springen",
+    "fileName": "Springen.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Springen.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Spurten",
+    "fileName": "Spurten.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Spurten.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verstecken",
+    "fileName": "Verstecken.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Verstecken.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Werfen",
+    "fileName": "Werfen.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Werfen.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Gelegenheitsangriff",
+    "fileName": "Opportunity_Attack.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Opportunity_Attack.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Improvisieren",
+    "fileName": "Improvisieren.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Improvisieren.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Helfen",
+    "fileName": "helfen.png",
+    "folder": "Handbuch · Manöver",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/helfen.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Achtung",
+    "fileName": "Achtung.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Achtung.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Unbekannt",
+    "fileName": "Fragezeichen.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Fragezeichen.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Blitz",
+    "fileName": "Blitz.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Blitz.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Blutend",
+    "fileName": "Blutend.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Blutend.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Eid",
+    "fileName": "Eid.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Eid.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Eintauchen",
+    "fileName": "Eintauchen.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Eintauchen.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Feuer",
+    "fileName": "Feuer.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Feuer.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Finesse",
+    "fileName": "Finesse.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Finesse.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Geübt · Kompetenz",
+    "fileName": "Geübt.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Geübt.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Heilung",
+    "fileName": "Heilung.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Heilung.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Radius",
+    "fileName": "Radius.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Radius.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Tatendrang",
+    "fileName": "Tatendrang.png",
+    "folder": "Handbuch · Merkmale",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Tatendrang.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Zauberplatz leer",
+    "fileName": "spell-slot-empty.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../AleriaAlmanach/public/assets/combat-profile-icons/spell-slot-empty.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Zauberplatz voll",
+    "fileName": "spell-slot-full.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../AleriaAlmanach/public/assets/combat-profile-icons/spell-slot-full.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Vorteil",
+    "fileName": "Vorteil.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Vorteil.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Nachteil",
+    "fileName": "Nachteil.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Nachteil.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Auftreten",
+    "fileName": "Auftreten.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Auftreten.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Magische Handlung",
+    "fileName": "magic-action.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../AleriaAlmanach/public/assets/combat-profile-icons/magic-action.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Fernangriff",
+    "fileName": "NormalerFernangriff.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/NormalerFernangriff.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Einhändig",
+    "fileName": "Einhändig.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Einhändig.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Schnelligkeit",
+    "fileName": "Schnelligkeit.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Schnelligkeit.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Wurf",
+    "fileName": "Wurf.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Wurf.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Waffentyp",
+    "fileName": "Waffentype.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Waffentype.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verzauberung",
+    "fileName": "Verzauberung.png",
+    "folder": "Handbuch · Aktionen",
+    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Verzauberung.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verflucht",
+    "fileName": "bane.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/bane.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Berserkergang",
+    "fileName": "berserk.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/berserk.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Gesegnet",
+    "fileName": "blessed.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/blessed.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Blind",
+    "fileName": "blinded.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/blinded.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Blutstaub-Rausch",
+    "fileName": "blutstaub-intoxication.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/blutstaub-intoxication.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verbrannt",
+    "fileName": "burned.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/burned.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Brennend",
+    "fileName": "burning.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/burning.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kanalisierung",
+    "fileName": "channeling.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/channeling.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Bezaubert",
+    "fileName": "charmed.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/charmed.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Unterkühlt",
+    "fileName": "chilled.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/chilled.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Zustand",
+    "fileName": "condition.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/condition.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Benommen",
+    "fileName": "dazed.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/dazed.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Tot",
+    "fileName": "dead.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/dead.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Taub",
+    "fileName": "deafened.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/deafened.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Entwaffnet",
+    "fileName": "disarmed.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/disarmed.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Betrunken",
+    "fileName": "drunk.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/drunk.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verstrickt",
+    "fileName": "entangled.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/entangled.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Erschöpft",
+    "fileName": "exhausted.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/exhausted.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verängstigt",
+    "fileName": "fear.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/fear.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Frostbrand",
+    "fileName": "frostburn.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/frostburn.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Eingefroren",
+    "fileName": "frozen.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/frozen.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verkatert",
+    "fileName": "hangover.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/hangover.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Festgehalten",
+    "fileName": "held.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/held.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Unsichtbar",
+    "fileName": "invisible.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/invisible.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kriss-Rausch",
+    "fileName": "kriss-intoxication.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/kriss-intoxication.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Markiert",
+    "fileName": "marked.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/marked.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Gelähmt",
+    "fileName": "paralyzed.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/paralyzed.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Versteinert",
+    "fileName": "petrified.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/petrified.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Vergiftet",
+    "fileName": "poisoned.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/poisoned.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Liegend",
+    "fileName": "prone.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/prone.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Geschützt",
+    "fileName": "protected.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/protected.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Gefesselt",
+    "fileName": "restrained.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/restrained.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verstummt",
+    "fileName": "silenced.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/silenced.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Schlafend",
+    "fileName": "sleeping.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/sleeping.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verlangsamt",
+    "fileName": "slowed.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/slowed.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Smaragdflux-Rausch",
+    "fileName": "smaragdflux-intoxication.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/smaragdflux-intoxication.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Betäubt",
+    "fileName": "stunned.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/stunned.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Überrascht",
+    "fileName": "surprised.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/surprised.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Tenebrium",
+    "fileName": "tenebrium.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/tenebrium.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Bewusstlos",
+    "fileName": "unconscious.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/unconscious.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Geschwächt",
+    "fileName": "weakened.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/weakened.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Nass",
+    "fileName": "wet.webp",
+    "folder": "Handbuch · Zustände",
+    "path": "../AleriaAlmanach/public/assets/combat-status/diamonds-v2/wet.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Säure",
+    "fileName": "Acid_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Acid_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Wucht",
+    "fileName": "Bludgeoning_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Bludgeoning_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kälte",
+    "fileName": "Cold_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Cold_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Feuerschaden",
+    "fileName": "Fire_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Fire_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Energie",
+    "fileName": "Force_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Force_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Nekrotisch",
+    "fileName": "Necrotic_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Necrotic_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Stich",
+    "fileName": "Piercing_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Piercing_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Gift",
+    "fileName": "Poison_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Poison_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Psychisch",
+    "fileName": "Psychic_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Psychic_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Strahlend",
+    "fileName": "Radiant_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Radiant_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Hieb",
+    "fileName": "Slashing_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Slashing_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Donner",
+    "fileName": "Thunder_Damage_Icon.png",
+    "folder": "Handbuch · Schadensarten",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Thunder_Damage_Icon.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Rettungswurf Kraft",
+    "fileName": "Rettungswurf Staerke.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Staerke.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Rettungswurf Geschicklichkeit",
+    "fileName": "Rettungswurf Geschicklichkeit.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Geschicklichkeit.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Rettungswurf Konstitution",
+    "fileName": "Rettungswurf Konstitution.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Konstitution.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Rettungswurf Intelligenz",
+    "fileName": "Rettungswurf Intelligenz.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Intelligenz.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Rettungswurf Weisheit",
+    "fileName": "Rettungswurf Weisheit.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Weisheit.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Rettungswurf Charisma",
+    "fileName": "Rettungswurf Charisma.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Charisma.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Sofort",
+    "fileName": "Sofort.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Dauer/Sofort.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Runden",
+    "fileName": "Ganze Runde.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Aktionskosten/Ganze Runde.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Stunden",
+    "fileName": "Stunden.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Dauer/Stunden.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Tage",
+    "fileName": "Tage.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Dauer/Tage.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Dauerhaft",
+    "fileName": "Dauerhaft.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Dauer/Dauerhaft.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Passiv",
+    "fileName": "Passiv.svg",
+    "folder": "Handbuch · Rettung und Dauer",
+    "path": "../IconOrdner/Zauberkarten Icons/Aktionskosten/Passiv.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Säure",
+    "fileName": "D4_Acid.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Acid.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Kälte",
+    "fileName": "D4_Cold.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Cold.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Feuer",
+    "fileName": "D4_Fire.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Fire.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Energie",
+    "fileName": "D4_Force.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Force.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Heilung",
+    "fileName": "D4_Healing.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Healing.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Blitz",
+    "fileName": "D4_Lightning.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Lightning.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Nekrotisch",
+    "fileName": "D4_Necrotic.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Necrotic.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Physisch",
+    "fileName": "D4_Physical.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Physical.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Gift",
+    "fileName": "D4_Poison.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Poison.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Psychisch",
+    "fileName": "D4_Psychic.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Psychic.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Strahlend",
+    "fileName": "D4_Radiant.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Radiant.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Donner",
+    "fileName": "D4_Thunder.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D4_Thunder.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Säure",
+    "fileName": "D6_Acid.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Acid.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Kälte",
+    "fileName": "D6_Cold.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Cold.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Feuer",
+    "fileName": "D6_Fire.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Fire.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Energie",
+    "fileName": "D6_Force.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Force.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Heilung",
+    "fileName": "D6_Healing.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Healing.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Blitz",
+    "fileName": "D6_Lightning.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Lightning.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Nekrotisch",
+    "fileName": "D6_Necrotic.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Necrotic.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Physisch",
+    "fileName": "D6_Physical.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Physical.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Gift",
+    "fileName": "D6_Poison.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Poison.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Psychisch",
+    "fileName": "D6_Psychic.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Psychic.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Strahlend",
+    "fileName": "D6_Radiant.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Radiant.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Donner",
+    "fileName": "D6_Thunder.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D6_Thunder.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Säure",
+    "fileName": "D8_Acid.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Acid.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Kälte",
+    "fileName": "D8_Cold.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Cold.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Feuer",
+    "fileName": "D8_Fire.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Fire.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Energie",
+    "fileName": "D8_Force.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Force.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Heilung",
+    "fileName": "D8_Healing.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Healing.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Blitz",
+    "fileName": "D8_Lightning.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Lightning.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Nekrotisch",
+    "fileName": "D8_Necrotic.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Necrotic.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Physisch",
+    "fileName": "D8_Physical.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Physical.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Gift",
+    "fileName": "D8_Poison.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Poison.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Psychisch",
+    "fileName": "D8_Psychic.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Psychic.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Strahlend",
+    "fileName": "D8_Radiant.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Radiant.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Donner",
+    "fileName": "D8_Thunder.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D8_Thunder.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Säure",
+    "fileName": "D10_Acid.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Acid.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Kälte",
+    "fileName": "D10_Cold.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Cold.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Feuer",
+    "fileName": "D10_Fire.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Fire.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Energie",
+    "fileName": "D10_Force.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Force.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Heilung",
+    "fileName": "D10_Healing.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Healing.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Blitz",
+    "fileName": "D10_Lightning.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Lightning.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Nekrotisch",
+    "fileName": "D10_Necrotic.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Necrotic.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Physisch",
+    "fileName": "D10_Physical.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Physical.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Gift",
+    "fileName": "D10_Poison.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Poison.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Psychisch",
+    "fileName": "D10_Psychic.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Psychic.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Strahlend",
+    "fileName": "D10_Radiant.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Radiant.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Donner",
+    "fileName": "D10_Thunder.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D10_Thunder.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Säure",
+    "fileName": "D12_Acid.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Acid.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Kälte",
+    "fileName": "D12_Cold.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Cold.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Feuer",
+    "fileName": "D12_Fire.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Fire.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Energie",
+    "fileName": "D12_Force.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Force.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Heilung",
+    "fileName": "D12_Healing.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Healing.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Blitz",
+    "fileName": "D12_Lightning.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Lightning.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Nekrotisch",
+    "fileName": "D12_Necrotic.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Necrotic.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Physisch",
+    "fileName": "D12_Physical.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Physical.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Gift",
+    "fileName": "D12_Poison.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Poison.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Psychisch",
+    "fileName": "D12_Psychic.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Psychic.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Strahlend",
+    "fileName": "D12_Radiant.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Radiant.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Donner",
+    "fileName": "D12_Thunder.png",
+    "folder": "Handbuch · Würfel",
+    "path": "../IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Thunder.png",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kritischer Treffer",
+    "fileName": "critical.webp",
+    "folder": "Handbuch · Kampfergebnisse",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/critical.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verfehlt",
+    "fileName": "miss.webp",
+    "folder": "Handbuch · Kampfergebnisse",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/miss.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Patzer",
+    "fileName": "failure.webp",
+    "folder": "Handbuch · Kampfergebnisse",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/failure.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Selbstwirkung",
+    "fileName": "self.webp",
+    "folder": "Handbuch · Kampfergebnisse",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/self.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Unterstützung",
+    "fileName": "support.webp",
+    "folder": "Handbuch · Kampfergebnisse",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/support.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Treffer",
+    "fileName": "hit.webp",
+    "folder": "Handbuch · Kampfergebnisse",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/hit.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W10 · Magie",
+    "fileName": "d10-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/d10-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W12 · Magie",
+    "fileName": "d12-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/d12-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W4 · Magie",
+    "fileName": "d4-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/d4-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W6 · Magie",
+    "fileName": "d6-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/d6-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "W8 · Magie",
+    "fileName": "d8-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/d8-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Mana",
+    "fileName": "mana-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Reichweite",
+    "fileName": "range-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/range-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Konzentration",
+    "fileName": "concentration-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/concentration-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Aktion",
+    "fileName": "action-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Aura-Fokus",
+    "fileName": "aura-focus-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/aura-focus-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Bonusaktion",
+    "fileName": "bonus-action-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/bonus-action-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Reaktion",
+    "fileName": "reaction-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/reaction-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Besondere Aktion",
+    "fileName": "special-action-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Fokus",
+    "fileName": "focus-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/focus-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Inspiration",
+    "fileName": "inspiration-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/inspiration-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Ritual",
+    "fileName": "ritual-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/ritual-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Celestiale Punkte",
+    "fileName": "celestial-points-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/celestial-points-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Infernale Punkte",
+    "fileName": "infernal-points-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/infernal-points-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Paktpunkte",
+    "fileName": "pact-points-v1.webp",
+    "folder": "Handbuch · Magie und Ressourcen",
+    "path": "../Magie/assets/zauberzeichen/zeichen/pact-points-v1.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Fliegen",
+    "fileName": "Fliegen.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Bewegung/Fliegen.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Teleportation",
+    "fileName": "Teleport.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Bewegung/Teleport.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Materialverbrauch",
+    "fileName": "Material Verbraucht.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Komponenten/Material Verbraucht.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Material",
+    "fileName": "Material.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Komponenten/Material.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verbale Komponente",
+    "fileName": "Verbal.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Komponenten/Verbal.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Berührung",
+    "fileName": "Beruehrung.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Beruehrung.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kreatur",
+    "fileName": "Ziel Kreatur.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Ziel Kreatur.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Mehrere Ziele",
+    "fileName": "Ziel Mehrere.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Ziel Mehrere.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Gegenstand",
+    "fileName": "Ziel Objekt.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Ziel Objekt.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Aufladungen",
+    "fileName": "Aufladungen.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Ressourcen/Aufladungen.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Klassenressource",
+    "fileName": "Klassenressource.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Ressourcen/Klassenressource.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Schutzladungen",
+    "fileName": "Ward Ladungen.svg",
+    "folder": "Handbuch · Komponenten und Ziele",
+    "path": "../IconOrdner/Zauberkarten Icons/Ressourcen/Ward Ladungen.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Halber Schaden bei Erfolg",
+    "fileName": "Halber Schaden Bei Erfolg.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Halber Schaden Bei Erfolg.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kein Effekt bei Erfolg",
+    "fileName": "Kein Effekt Bei Erfolg.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Kein Effekt Bei Erfolg.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Charakterstufe",
+    "fileName": "Charakterstufe.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Sonstiges/Charakterstufe.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Einmaleffekt",
+    "fileName": "Einmaleffekt.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Sonstiges/Einmaleffekt.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Munition",
+    "fileName": "Munition.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Sonstiges/Munition.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Vorbereitet",
+    "fileName": "Vorbereitet.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Sonstiges/Vorbereitet.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Immunität",
+    "fileName": "Immunitaet.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Verteidigung/Immunitaet.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Resistenz",
+    "fileName": "Resistenz.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Verteidigung/Resistenz.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Verwundbarkeit",
+    "fileName": "Verwundbarkeit.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Verteidigung/Verwundbarkeit.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Arkaner Fokus",
+    "fileName": "Arkaner Fokus.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Waffentypen/Arkaner Fokus.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Armbrust",
+    "fileName": "Armbrust.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Waffentypen/Armbrust.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Feuerwaffe",
+    "fileName": "Feuerwaffe.svg",
+    "folder": "Handbuch · Schutz und Ausstattung",
+    "path": "../IconOrdner/Zauberkarten Icons/Waffentypen/Feuerwaffe.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kegel",
+    "fileName": "Kegel.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Wirkungsbereich/Kegel.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kreis",
+    "fileName": "Kreis.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Wirkungsbereich/Kreis.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kugel",
+    "fileName": "Kugel.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Wirkungsbereich/Kugel.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Linie",
+    "fileName": "Linie.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Wirkungsbereich/Linie.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Würfel",
+    "fileName": "Wuerfel.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Wirkungsbereich/Wuerfel.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Zylinder",
+    "fileName": "Zylinder.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Wirkungsbereich/Zylinder.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Besondere Waffen",
+    "fileName": "Besonders.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Waffenausbildung/Besonders.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kriegerische Waffen",
+    "fileName": "Kriegerisch.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Waffenausbildung/Kriegerisch.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Schlichte Waffen",
+    "fileName": "Schlicht.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Waffenausbildung/Schlicht.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Natürlicher Angriff",
+    "fileName": "Natuerlicher Angriff.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Waffentypen/Natuerlicher Angriff.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Stab",
+    "fileName": "Stab.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Waffentypen/Stab.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Stangenwaffe",
+    "fileName": "Stangenwaffe.svg",
+    "folder": "Handbuch · Formen und Waffen",
+    "path": "../IconOrdner/Zauberkarten Icons/Waffentypen/Stangenwaffe.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Passive Wahrnehmung",
+    "fileName": "Passive Wahrnehmung.svg",
+    "folder": "Handbuch · Fertigkeitsproben",
+    "path": "../IconOrdner/Zauberkarten Icons/Verteidigung/Passive Wahrnehmung.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Sichtweite",
+    "fileName": "Sicht.svg",
+    "folder": "Handbuch · Fertigkeitsproben",
+    "path": "../IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Sicht.svg",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Erfolg",
+    "fileName": "check-pass.webp",
+    "folder": "Handbuch · Fertigkeitsproben",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/check-pass.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kritischer Erfolg",
+    "fileName": "check-critical.webp",
+    "folder": "Handbuch · Fertigkeitsproben",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/check-critical.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Fehlschlag",
+    "fileName": "check-fail.webp",
+    "folder": "Handbuch · Fertigkeitsproben",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/check-fail.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
+    "name": "Kritischer Fehlschlag",
+    "fileName": "check-fumble.webp",
+    "folder": "Handbuch · Fertigkeitsproben",
+    "path": "../AleriaAlmanach/public/assets/combat-arsenal-icons/check-fumble.webp",
+    "width": 192,
+    "height": 192,
+    "ratio": "square"
+  },
+  {
     "name": "Legend_Banner_Map_Icon",
     "fileName": "Legend_Banner_Map_Icon.png",
     "folder": "Banner",
@@ -5995,69 +8353,6 @@ const ALERIA_ICON_DIRECTORY = [
     "ratio": "square"
   },
   {
-    "name": "1w10",
-    "fileName": "1w10.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/1w10.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "1w12",
-    "fileName": "1w12.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/1w12.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "1w4",
-    "fileName": "1w4.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/1w4.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "1w6",
-    "fileName": "1w6.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/1w6.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "1w8",
-    "fileName": "1w8.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/1w8.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Achtung",
-    "fileName": "Achtung.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Achtung.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Amulett",
-    "fileName": "Amulett.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Amulett.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
     "name": "Banner",
     "fileName": "Banner.png",
     "folder": "IconsCharakterbogen/BG Icons",
@@ -6065,123 +8360,6 @@ const ALERIA_ICON_DIRECTORY = [
     "width": 986,
     "height": 206,
     "ratio": "banner"
-  },
-  {
-    "name": "Bewegungsreichweite",
-    "fileName": "Bewegungsreichweite.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Bewegungsreichweite.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Blitz",
-    "fileName": "Blitz.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Blitz.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "blue-8w",
-    "fileName": "blue-8w.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/blue-8w.png",
-    "width": 26,
-    "height": 29,
-    "ratio": "square"
-  },
-  {
-    "name": "Blutend",
-    "fileName": "Blutend.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Blutend.png",
-    "width": 30,
-    "height": 30,
-    "ratio": "square"
-  },
-  {
-    "name": "Dauer",
-    "fileName": "Dauer.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Dauer.png",
-    "width": 25,
-    "height": 25,
-    "ratio": "square"
-  },
-  {
-    "name": "Eid",
-    "fileName": "Eid.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Eid.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Einhand",
-    "fileName": "Einhand.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Einhand.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Einhändig",
-    "fileName": "Einhändig.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Einhändig.png",
-    "width": 25,
-    "height": 25,
-    "ratio": "square"
-  },
-  {
-    "name": "Eintauchen",
-    "fileName": "Eintauchen.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Eintauchen.png",
-    "width": 300,
-    "height": 300,
-    "ratio": "square"
-  },
-  {
-    "name": "Fernkampf",
-    "fileName": "Fernkampf.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Fernkampf.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Feuer",
-    "fileName": "Feuer.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Feuer.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "Finesse",
-    "fileName": "Finesse.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Finesse.png",
-    "width": 25,
-    "height": 25,
-    "ratio": "square"
-  },
-  {
-    "name": "Fragezeichen",
-    "fileName": "Fragezeichen.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Fragezeichen.png",
-    "width": 626,
-    "height": 626,
-    "ratio": "square"
   },
   {
     "name": "GeschwindigkeitHintergrund",
@@ -6193,129 +8371,12 @@ const ALERIA_ICON_DIRECTORY = [
     "ratio": "square"
   },
   {
-    "name": "Geübt",
-    "fileName": "Geübt.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Geübt.png",
-    "width": 18,
-    "height": 22,
-    "ratio": "square"
-  },
-  {
-    "name": "Gewicht",
-    "fileName": "Gewicht.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Gewicht.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Gold",
-    "fileName": "Gold.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Gold.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Goldmünze",
-    "fileName": "Goldmünze.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Goldmünze.png",
-    "width": 1024,
-    "height": 1024,
-    "ratio": "square"
-  },
-  {
-    "name": "green-10w",
-    "fileName": "green-10w.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/green-10w.png",
-    "width": 29,
-    "height": 30,
-    "ratio": "square"
-  },
-  {
-    "name": "Handschuhe",
-    "fileName": "Handschuhe.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Handschuhe.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "Hast",
-    "fileName": "Hast.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Hast.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "Heilung",
-    "fileName": "Heilung.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Heilung.png",
-    "width": 25,
-    "height": 25,
-    "ratio": "square"
-  },
-  {
-    "name": "helfen",
-    "fileName": "helfen.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/helfen.png",
-    "width": 300,
-    "height": 300,
-    "ratio": "square"
-  },
-  {
-    "name": "Helm",
-    "fileName": "Helm.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Helm.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "Herz",
-    "fileName": "Herz.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Herz.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
     "name": "Hintergrund",
     "fileName": "Hintergrund.png",
     "folder": "IconsCharakterbogen/BG Icons",
     "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Hintergrund.png",
     "width": 800,
     "height": 800,
-    "ratio": "square"
-  },
-  {
-    "name": "Improvisieren",
-    "fileName": "Improvisieren.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Improvisieren.png",
-    "width": 300,
-    "height": 300,
-    "ratio": "square"
-  },
-  {
-    "name": "Initiative",
-    "fileName": "Initiative.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Initiative.png",
-    "width": 20,
-    "height": 20,
     "ratio": "square"
   },
   {
@@ -6328,42 +8389,6 @@ const ALERIA_ICON_DIRECTORY = [
     "ratio": "square"
   },
   {
-    "name": "Instrument",
-    "fileName": "Instrument.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Instrument.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "Kleidung",
-    "fileName": "Kleidung.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Kleidung.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "konzentration",
-    "fileName": "konzentration.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/konzentration.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "Kupfermünze",
-    "fileName": "Kupfermünze.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Kupfermünze.png",
-    "width": 1024,
-    "height": 1024,
-    "ratio": "square"
-  },
-  {
     "name": "LebenspunkteHintergrund",
     "fileName": "LebenspunkteHintergrund.png",
     "folder": "IconsCharakterbogen/BG Icons",
@@ -6373,111 +8398,12 @@ const ALERIA_ICON_DIRECTORY = [
     "ratio": "wide"
   },
   {
-    "name": "Mana",
-    "fileName": "Mana.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Mana.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
     "name": "ManaHintergrund",
     "fileName": "ManaHintergrund.png",
     "folder": "IconsCharakterbogen/BG Icons",
     "path": "../IconOrdner/IconsCharakterbogen/BG Icons/ManaHintergrund.png",
     "width": 465,
     "height": 537,
-    "ratio": "square"
-  },
-  {
-    "name": "Normaler Angriff",
-    "fileName": "Normaler Angriff.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Normaler Angriff.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "NormalerFernangriff",
-    "fileName": "NormalerFernangriff.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/NormalerFernangriff.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Opportunity_Attack",
-    "fileName": "Opportunity_Attack.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Opportunity_Attack.png",
-    "width": 300,
-    "height": 300,
-    "ratio": "square"
-  },
-  {
-    "name": "purple-12w",
-    "fileName": "purple-12w.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/purple-12w.png",
-    "width": 29,
-    "height": 30,
-    "ratio": "square"
-  },
-  {
-    "name": "Radius",
-    "fileName": "Radius.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Radius.png",
-    "width": 25,
-    "height": 25,
-    "ratio": "square"
-  },
-  {
-    "name": "Red-4W",
-    "fileName": "Red-4W.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Red-4W.png",
-    "width": 31,
-    "height": 30,
-    "ratio": "square"
-  },
-  {
-    "name": "Reichweite",
-    "fileName": "Reichweite.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Reichweite.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Ring",
-    "fileName": "Ring.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Ring.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "rot1w8",
-    "fileName": "rot1w8.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/rot1w8.png",
-    "width": 27,
-    "height": 30,
-    "ratio": "square"
-  },
-  {
-    "name": "Rueckzug",
-    "fileName": "Rueckzug.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Rueckzug.png",
-    "width": 300,
-    "height": 300,
     "ratio": "square"
   },
   {
@@ -6490,165 +8416,12 @@ const ALERIA_ICON_DIRECTORY = [
     "ratio": "square"
   },
   {
-    "name": "Ruestungsklassenwappen",
-    "fileName": "Ruestungsklassenwappen.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Ruestungsklassenwappen.png",
-    "width": 1024,
-    "height": 1024,
-    "ratio": "square"
-  },
-  {
-    "name": "Ruestungstyp",
-    "fileName": "Ruestungstyp.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Ruestungstyp.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
     "name": "RüstungsklasseHintergrund",
     "fileName": "RüstungsklasseHintergrund.png",
     "folder": "IconsCharakterbogen/BG Icons",
     "path": "../IconOrdner/IconsCharakterbogen/BG Icons/RüstungsklasseHintergrund.png",
     "width": 515,
     "height": 484,
-    "ratio": "square"
-  },
-  {
-    "name": "Schild",
-    "fileName": "Schild.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Schild.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "Schnelligkeit",
-    "fileName": "Schnelligkeit.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Schnelligkeit.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "Schubsen",
-    "fileName": "Schubsen.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Schubsen.png",
-    "width": 300,
-    "height": 300,
-    "ratio": "square"
-  },
-  {
-    "name": "Silbermünze",
-    "fileName": "Silbermünze.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Silbermünze.png",
-    "width": 1024,
-    "height": 1024,
-    "ratio": "square"
-  },
-  {
-    "name": "Springen",
-    "fileName": "Springen.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Springen.png",
-    "width": 300,
-    "height": 300,
-    "ratio": "square"
-  },
-  {
-    "name": "Spurten",
-    "fileName": "Spurten.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Spurten.png",
-    "width": 300,
-    "height": 300,
-    "ratio": "square"
-  },
-  {
-    "name": "Tatendrang",
-    "fileName": "Tatendrang.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Tatendrang.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "Umhang",
-    "fileName": "Umhang.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Umhang.png",
-    "width": 20,
-    "height": 20,
-    "ratio": "square"
-  },
-  {
-    "name": "Verstecken",
-    "fileName": "Verstecken.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Verstecken.png",
-    "width": 300,
-    "height": 300,
-    "ratio": "square"
-  },
-  {
-    "name": "Verzauberung",
-    "fileName": "Verzauberung.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Verzauberung.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "W20",
-    "fileName": "W20.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/W20.png",
-    "width": 27,
-    "height": 30,
-    "ratio": "square"
-  },
-  {
-    "name": "Waffentype",
-    "fileName": "Waffentype.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Waffentype.png",
-    "width": 48,
-    "height": 48,
-    "ratio": "square"
-  },
-  {
-    "name": "Werfen",
-    "fileName": "Werfen.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Werfen.png",
-    "width": 25,
-    "height": 25,
-    "ratio": "square"
-  },
-  {
-    "name": "Wurf",
-    "fileName": "Wurf.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Wurf.png",
-    "width": 300,
-    "height": 300,
-    "ratio": "square"
-  },
-  {
-    "name": "yellow-6w",
-    "fileName": "yellow-6w.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/yellow-6w.png",
-    "width": 27,
-    "height": 30,
     "ratio": "square"
   },
   {
@@ -6677,15 +8450,6 @@ const ALERIA_ICON_DIRECTORY = [
     "width": 471,
     "height": 530,
     "ratio": "square"
-  },
-  {
-    "name": "Zweihänder",
-    "fileName": "Zweihänder.png",
-    "folder": "IconsCharakterbogen/BG Icons",
-    "path": "../IconOrdner/IconsCharakterbogen/BG Icons/Zweihänder.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
   },
   {
     "name": "CHA",
@@ -6739,132 +8503,6 @@ const ALERIA_ICON_DIRECTORY = [
     "path": "../IconOrdner/IconsCharakterbogen/IconsAttribute/WEI.png",
     "width": 1024,
     "height": 1024,
-    "ratio": "square"
-  },
-  {
-    "name": "Aktion",
-    "fileName": "Aktion.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Aktion.png",
-    "width": 459,
-    "height": 463,
-    "ratio": "square"
-  },
-  {
-    "name": "Auftreten",
-    "fileName": "Auftreten.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Auftreten.png",
-    "width": 500,
-    "height": 500,
-    "ratio": "square"
-  },
-  {
-    "name": "Aura Punkt",
-    "fileName": "Aura Punkt.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Aura Punkt.png",
-    "width": 835,
-    "height": 835,
-    "ratio": "square"
-  },
-  {
-    "name": "Besonderes",
-    "fileName": "Besonderes.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Besonderes.png",
-    "width": 504,
-    "height": 495,
-    "ratio": "square"
-  },
-  {
-    "name": "Bonusaktion",
-    "fileName": "Bonusaktion.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Bonusaktion.png",
-    "width": 463,
-    "height": 400,
-    "ratio": "square"
-  },
-  {
-    "name": "Mana Punkt",
-    "fileName": "Mana Punkt.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Mana Punkt.png",
-    "width": 813,
-    "height": 813,
-    "ratio": "square"
-  },
-  {
-    "name": "Mana",
-    "fileName": "Mana.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Mana.png",
-    "width": 967,
-    "height": 967,
-    "ratio": "square"
-  },
-  {
-    "name": "Nachteil",
-    "fileName": "Nachteil.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Nachteil.png",
-    "width": 68,
-    "height": 52,
-    "ratio": "wide"
-  },
-  {
-    "name": "Reaktion",
-    "fileName": "Reaktion.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Reaktion.png",
-    "width": 444,
-    "height": 562,
-    "ratio": "square"
-  },
-  {
-    "name": "Vorteil",
-    "fileName": "Vorteil.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Vorteil.png",
-    "width": 72,
-    "height": 52,
-    "ratio": "wide"
-  },
-  {
-    "name": "Zauberplatz",
-    "fileName": "Zauberplatz.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Zauberplatz.png",
-    "width": 0,
-    "height": 0,
-    "ratio": "unknown"
-  },
-  {
-    "name": "Zauberslot Leer",
-    "fileName": "Zauberslot Leer.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Zauberslot Leer.png",
-    "width": 819,
-    "height": 819,
-    "ratio": "square"
-  },
-  {
-    "name": "Zauberslot Voll",
-    "fileName": "Zauberslot Voll.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Zauberslot Voll.png",
-    "width": 825,
-    "height": 825,
-    "ratio": "square"
-  },
-  {
-    "name": "Zauberslot",
-    "fileName": "Zauberslot.png",
-    "folder": "IconsCharakterbogen/Interaktionen",
-    "path": "../IconOrdner/IconsCharakterbogen/Interaktionen/Zauberslot.png",
-    "width": 25,
-    "height": 25,
     "ratio": "square"
   },
   {

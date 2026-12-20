@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/dyric.json",
+  "character": {
+    "id": "caer-ysgellfor-dyric",
+    "name": "Dyric Porthonnen",
+    "title": "Küfermeister und Werkstattinhaber",
+    "role": "Küfermeister und Werkstattinhaber",
+    "gender": "männlich",
+    "age": 35,
+    "birth": "1705",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyric.webp",
+    "bio": "Dyric lernte das Fassbinden am Hafen von Gwynthor. Auch an einem dichten Fass tauscht er einen angefaulten Boden aus. Seine ältere Schwester Briallen nimmt die Fässer am Lagerhof ab.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-dyric"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-dyric",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Dyric Porthonnen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Dyric Porthonnen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "35 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Küfermeister und Werkstattinhaber"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Küferei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Küferei"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyric.webp",
+        "biographyTitle": "Küfermeister und Werkstattinhaber",
+        "biographyText": "<p>Dyric lernte das Fassbinden am Hafen von Gwynthor. Auch an einem dichten Fass tauscht er einen angefaulten Boden aus. Seine ältere Schwester Briallen nimmt die Fässer am Lagerhof ab.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Küferei",
+            "text": "Fässer und Bottiche",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kueferei"
+          }
+        ]
+      }
+    }
+  }
+}

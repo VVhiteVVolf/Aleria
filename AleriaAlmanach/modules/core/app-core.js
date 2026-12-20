@@ -254,15 +254,7 @@ function sanitizeModulePage(page, fallbackTitle = '') {
   if (Object.prototype.hasOwnProperty.call(page, 'image')) {
     next.image = String(page.image || '').trim() || null;
   }
-  const imageTabs = (Array.isArray(page.imageTabs) ? page.imageTabs : [])
-    .map(item => ({
-      label: String(item?.label || '').trim(),
-      image: String(item?.image || '').trim()
-    }))
-    .filter(item => item.image);
-  if (imageTabs.length) next.imageTabs = imageTabs;
-  const imageTabLabel = String(page.imageTabLabel || '').trim();
-  if (imageTabLabel) next.imageTabLabel = imageTabLabel;
+  if (page.imageTabs || page.imageTabLabel) Object.assign(next, sanitizeModuleImageTabs(page));
   if (page.imageWidth != null) {
     const width = Number(page.imageWidth);
     const maxImageWidth = page.castePage || page.landingPage || page.characterInventoryPage ? 160 : 70;

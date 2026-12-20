@@ -1,0 +1,101 @@
+/* The form and the rendered page share a frame, but never a typography scope. */
+.module-editor-card {
+  --dialog-sign: var(--hb-icon-quill);
+  & .module-editor-head { padding: .68rem 1.15rem; }
+  & .module-editor-gate-card {
+    background: var(--hb-sheet);
+    border: 5px solid transparent;
+    border-image: var(--hb-frame);
+    padding: 1.5rem;
+    width: min(32rem, 100%);
+    --dialog-sign: var(--hb-icon-key);
+  }
+  & .module-editor-gate-card .module-editor-title {
+    font: 700 1.4rem/1.2 var(--handbook-display);
+    text-transform: none;
+    letter-spacing: normal;
+    color: var(--handbook-ink);
+  }
+  & .module-editor-gate { overflow-y: auto; align-items: safe center; }
+  & .module-editor-body.visible { grid-template-columns: minmax(27rem, 43%) minmax(0, 1fr); }
+  & .module-editor-main {
+    padding: 0 clamp(.85rem, 1.4vw, 1.5rem) 1rem;
+    border-right: 1px solid var(--handbook-rim);
+    scroll-padding-block: 1rem;
+  }
+  & .module-editor-side { background: #e6d6b580; }
+  & .module-editor-side .module-editor-preview-stage { background: var(--hb-paper); }
+  & .module-editor-side .module-editor-section > .module-editor-inline { gap: .35rem; }
+  & :is(.module-editor-kicker, .module-page-title) {
+    font: 700 1.38rem/1.18 var(--handbook-display);
+    color: var(--handbook-wine);
+    text-transform: none;
+    letter-spacing: .015em;
+  }
+  & .module-editor-kicker::before {
+    content: "";
+    display: inline-block;
+    width: 1.4rem;
+    height: 1.4rem;
+    margin-right: .42rem;
+    vertical-align: middle;
+    background: var(--section-sign, var(--hb-icon-scroll)) center / contain no-repeat;
+  }
+  & .module-editor-side { --section-sign: var(--hb-icon-book); }
+  & .module-editor-section[data-module-editor-scope] { --section-sign: var(--hb-icon-compass); }
+  & :is(.module-editor-field label, .module-editor-field label span, .module-character-pill-name,
+        .module-editor-preview-meta, .module-comment-block-title, .module-scene-block-title) {
+    color: var(--handbook-muted);
+    font: 600 .87rem/1.4 var(--handbook-text);
+    letter-spacing: .01em;
+    text-transform: none;
+  }
+  & :is(.module-editor-help, .module-editor-status, .module-editor-gate-note, .module-character-pill small,
+        .module-character-selected-empty, .module-editor-preview-empty) {
+    color: var(--handbook-muted);
+    font: .9rem/1.45 var(--handbook-text);
+    letter-spacing: normal;
+  }
+  & .module-page-card {
+    background: #fffcf478;
+    border-color: var(--handbook-page-rule);
+    min-width: 0;
+  }
+  & .module-page-card.active { border-left: 3px solid var(--handbook-wine); }
+  & :is(.module-editor-field, .module-editor-grid, .module-page-actions, .module-editor-inline,
+         .module-character-browser-top, .module-editor-field > *) { min-width: 0; max-width: 100%; }
+  & .module-editor-inline { flex-wrap: wrap; }
+  & .module-editor-field .module-rich-editor {
+    background: #fffcf4;
+    font: 1rem/1.55 var(--handbook-text);
+    color: var(--handbook-ink);
+  }
+  & :is(.module-editor-mini-btn-danger, .module-editor-danger) { color: #7b2c21; }
+  & .module-editor-footer-actions { justify-content: flex-end; gap: .55rem; }
+  & [data-module-editor-action=save]::before {
+    content: "";
+    display: inline-block;
+    vertical-align: middle;
+    width: 1.1rem;
+    height: 1.1rem;
+    margin-right: .42rem;
+    background: var(--hb-icon-quill) center / contain no-repeat;
+  }
+  @media (max-width: 900px) {
+    & .module-editor-body.visible { display: block; overflow-y: auto; }
+    & .module-editor-main { overflow: visible; border-right: 0; }
+    & .module-editor-side { height: max(26rem, 72dvh); padding: 0; overflow: hidden; }
+    & .module-editor-head { padding: .5rem .85rem; }
+    & .module-editor-footer { padding: .58rem .75rem; }
+    & .module-editor-footer-actions { width: 100%; }
+    & .module-editor-footer-actions button { width: auto; flex: 1 1 8rem; }
+  }
+}
+@container module-content (max-width: 500px) {
+  .module-editor-main .module-page-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.5rem), 1fr));
+  }
+  .module-editor-main .module-editor-grid { grid-template-columns: minmax(0, 1fr); }
+  .module-editor-main .module-character-list { grid-template-columns: minmax(0, 1fr); }
+}

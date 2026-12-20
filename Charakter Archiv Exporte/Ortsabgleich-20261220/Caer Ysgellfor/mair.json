@@ -1,0 +1,132 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/mair.json",
+  "character": {
+    "id": "caer-ysgellfor-mair",
+    "name": "Mair Caeonwydd",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-mair",
+      "sources": [
+        {
+          "familyId": "haus-caeonwydd",
+          "personId": "mair-caeonwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caeonwydd&mode=view&person=mair-caeonwydd",
+          "fingerprint": "{\"name\":\"Mair Caeonwydd\",\"title\":\"Bäuerin am Ackerhof\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-caeonwydd\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"vater-caeonwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-caeonwydd--vater-caeonwydd\",\"name\":\"Unbekannter Vater\"},{\"personId\":\"mutter-caeonwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--mutter-caeonwydd\",\"name\":\"Unbekannte Mutter\"}],\"partners\":[{\"personId\":\"brenor-caeonwydd\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-brenor\",\"name\":\"Brenor Caeonwydd\"}],\"children\":[{\"personId\":\"gwenella-caeonwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenella\",\"name\":\"Gwenella Caeonwydd\"},{\"personId\":\"brenwyn-caeonwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-brenwyn\",\"name\":\"Brenwyn Caeonwydd\"},{\"personId\":\"iwrban-caeonwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-iwrban\",\"name\":\"Iwrban Caeonwydd\"}]}}"
+        }
+      ],
+      "sex": "female",
+      "status": "alive",
+      "birth": "1694",
+      "death": "",
+      "houseId": "house-caeonwydd",
+      "houseName": "Familie Caeonwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "vater-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-caeonwydd--vater-caeonwydd",
+            "name": "Unbekannter Vater"
+          },
+          {
+            "personId": "mutter-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--mutter-caeonwydd",
+            "name": "Unbekannte Mutter"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "brenor-caeonwydd",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-brenor",
+            "name": "Brenor Caeonwydd"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwenella-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-gwenella",
+            "name": "Gwenella Caeonwydd"
+          },
+          {
+            "personId": "brenwyn-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-brenwyn",
+            "name": "Brenwyn Caeonwydd"
+          },
+          {
+            "personId": "iwrban-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-iwrban",
+            "name": "Iwrban Caeonwydd"
+          }
+        ]
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Mair Caeonwydd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Mair Caeonwydd"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "46 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Bäuerin am Ackerhof"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Ackerhof bei den Feldern"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Ackerhof bei den Feldern"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
+        "biographyTitle": "Bäuerin am Ackerhof",
+        "biographyText": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt. Sie lebt mit Brenor und ihren drei Kindern am Ackerhof.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Ackerhof bei den Feldern",
+            "text": "Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof"
+          }
+        ]
+      }
+    }
+  }
+}

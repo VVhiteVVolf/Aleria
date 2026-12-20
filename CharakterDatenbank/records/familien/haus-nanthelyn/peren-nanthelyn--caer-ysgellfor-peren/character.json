@@ -1,0 +1,281 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-peren",
+  "slug": "peren-nanthelyn",
+  "identity": {
+    "name": "Peren Nanthelyn",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-peren"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-nanthelyn",
+      "label": "Familie Nanthelyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-nanthelyn",
+        "familyTitle": "Familie Nanthelyn",
+        "personId": "peren-nanthelyn",
+        "worldPersonId": "caer-ysgellfor-peren",
+        "houseId": "house-nanthelyn",
+        "houseName": "Familie Nanthelyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=peren-nanthelyn",
+        "fingerprint": "{\"name\":\"Peren Nanthelyn\",\"title\":\"Bäckergeselle\",\"birth\":\"1720\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-nanthelyn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/peren.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"neddric-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-neddric\",\"name\":\"Neddric Nanthelyn\"},{\"personId\":\"gwenia-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenia\",\"name\":\"Gwenia Nanthelyn\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-peren",
+      "documentIds": [
+        "caer-ysgellfor-peren"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-peren",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-nanthelyn",
+        "personId": "peren-nanthelyn",
+        "worldPersonId": "caer-ysgellfor-peren",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=peren-nanthelyn"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/peren.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-peren"
+    ],
+    "contentHash": "a410be4bf080b20ba2a04e4638ddff7b43d8e4b39c5a23a8334079492f9a937f"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-peren",
+        "name": "Peren Nanthelyn",
+        "title": "Bäckergeselle",
+        "role": "Bäckergeselle",
+        "gender": "männlich",
+        "age": 20,
+        "birth": "1720",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/peren.webp",
+        "bio": "Peren heizt den Ofen für seine Mutter Gwenia. Das Reisebrot vertraut sie ihm ganz an. Er hofft, eines Tages die Backstube zu übernehmen.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-peren"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-peren",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Peren Nanthelyn",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Peren Nanthelyn"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "20 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Bäckergeselle"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Bäckerei"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Windmühle des Müllers"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/peren.webp",
+            "biographyTitle": "Bäckergeselle",
+            "biographyText": "<p>Peren heizt den Ofen für seine Mutter Gwenia. Das Reisebrot vertraut sie ihm ganz an. Er hofft, eines Tages die Backstube zu übernehmen.</p>",
+            "documentsTitle": "Arbeitsort und Wohnort",
+            "documents": [
+              {
+                "title": "Bäckerei",
+                "text": "Brot für die Burg und die Reisenden",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-baeckerei"
+              },
+              {
+                "title": "Windmühle des Müllers",
+                "text": "Getreide zu Mehl mahlen",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-peren",
+    "name": "Peren Nanthelyn",
+    "title": "Bäckergeselle",
+    "role": "Bäckergeselle",
+    "gender": "männlich",
+    "age": 20,
+    "birth": "1720",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/peren.webp",
+    "bio": "Peren heizt den Ofen für seine Mutter Gwenia. Das Reisebrot vertraut sie ihm ganz an. Er hofft, eines Tages die Backstube zu übernehmen.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-peren"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-peren",
+      "sources": [
+        {
+          "familyId": "haus-nanthelyn",
+          "personId": "peren-nanthelyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=peren-nanthelyn",
+          "fingerprint": "{\"name\":\"Peren Nanthelyn\",\"title\":\"Bäckergeselle\",\"birth\":\"1720\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-nanthelyn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/peren.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"neddric-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-neddric\",\"name\":\"Neddric Nanthelyn\"},{\"personId\":\"gwenia-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenia\",\"name\":\"Gwenia Nanthelyn\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "houseId": "house-nanthelyn",
+      "houseName": "Familie Nanthelyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "neddric-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-neddric",
+            "name": "Neddric Nanthelyn"
+          },
+          {
+            "personId": "gwenia-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-gwenia",
+            "name": "Gwenia Nanthelyn"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Peren Nanthelyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Peren Nanthelyn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "20 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Bäckergeselle"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Bäckerei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Windmühle des Müllers"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/peren.webp",
+        "biographyTitle": "Bäckergeselle",
+        "biographyText": "<p>Peren heizt den Ofen für seine Mutter Gwenia. Das Reisebrot vertraut sie ihm ganz an. Er hofft, eines Tages die Backstube zu übernehmen.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Bäckerei",
+            "text": "Brot für die Burg und die Reisenden",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-baeckerei"
+          },
+          {
+            "title": "Windmühle des Müllers",
+            "text": "Getreide zu Mehl mahlen",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

@@ -4,6 +4,7 @@ import { getCombatDamagePreview, getExplicitAttackSequencePreview, getPreparedCo
 import { getActionCategoryPresentation, compareArsenalChoices, getActionWeaponSections, getArsenalClassIds } from './combat-action-taxonomy.js?v=20261015-scenarios-v2';
 import { renderCombatStatIcon } from './combat-presentation-icons.js?v=20261215-combat-icons-v1';
 import { combatTooltipAttributes } from './combat-presentation-markup.js';
+import { renderCombatResourceSign } from './combat-resource-sign.js';
 
 function escapeHtml(value) {
   return String(value ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;')
@@ -101,7 +102,9 @@ export function renderActionOptions(actor = {}, selectedId = '', groups = getAct
 export function renderActionMetadata(actor = {}) {
   if (!actor.selectedAction) return '';
   const { group, minimumLevel } = getActionPresentation(actor);
-  return `<small class="combat-action-meta"><span>${escapeHtml(group)}</span>${minimumLevel ? `<span>ab Stufe ${minimumLevel}</span>` : ''}<span>${escapeHtml(activationLabel(actor.selectedAction?.activationType))}</span></small>`;
+  const activation = actor.selectedAction.activationType || 'action';
+  const sign = activation === 'passive' ? '' : renderCombatResourceSign({ id: activation });
+  return `<small class="combat-action-meta"><span>${escapeHtml(group)}</span>${minimumLevel ? `<span>ab Stufe ${minimumLevel}</span>` : ''}<span>${sign}${escapeHtml(activationLabel(activation))}</span></small>`;
 }
 
 export function renderActionDetails(actor = {}, { open = false } = {}) {

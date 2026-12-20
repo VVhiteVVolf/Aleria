@@ -42,7 +42,8 @@
       }
       if (characterId && /^[\w:.-]{1,180}$/.test(characterId)) {
         await loadCharacters();
-        if (getCharacterById(characterId)) openCharProfile(characterId);
+        const character = getCharacterById(characterId);
+        if (character) openCharProfile(character.id, parameters.get('view') === 'biography' ? 'biography' : 'info');
         else showAppStatus('Diese Figur wurde nicht gefunden.', 'info');
       }
       if (creatureId && /^[\w:.-]{1,180}$/.test(creatureId)) {

@@ -56,6 +56,67 @@ test('explicit Unique markers survive repeated sanitization without guessing fro
   assert.equal(Object.hasOwn(items[2], 'definitionKind'), false);
 });
 
+test('additional catalog images round-trip as one offer, leaving ordinary items unchanged', async () => {
+  const context = await editor();
+  const items = context.sanitizeTradeCatalogItems([
+    { id: 'plain', title: 'Hemd', image: './hemd.png' },
+    { id: 'set', title: 'Garnitur', image: './torso.png', imageTabLabel: ' Torso ', priceMin: '15',
+      unit: '1 Garnitur', currencyLabel: 'Kupfertaler', imageTabs: [
+        null, { label: 'Leer', image: ' ' }, { label: ' Hut & Feder ', image: ' ./hut.png ' },
+        { image: './handschuhe.png' }, { label: 'Stiefel', image: './schuhe.png' }
+      ] }
+  ]);
+  const host = form(context.buildTradeCatalogItemRows(items));
+  const [plainItem, set] = plain(context.sanitizeTradeCatalogItems(context.collectTradeCatalogItems(host)));
+  assert.equal(Object.hasOwn(plainItem, 'imageTabLabel'), false);
+  assert.equal(Object.hasOwn(plainItem, 'imageTabs'), false);
+  assert.equal(set.imageTabLabel, 'Torso');
+  assert.deepEqual(set.imageTabs, [
+    { label: 'Hut & Feder', image: './hut.png' },
+    { label: '', image: './handschuhe.png' },
+    { label: 'Stiefel', image: './schuhe.png' }
+  ]);
+  const project = item => buildModuleOffers([{ id: 'shop', title: 'Laden',
+    pages: [{ tradeCatalogPage: true, tradeCatalog: { items: [item] } }] }]);
+  const { imageTabs, imageTabLabel, ...withoutGallery } = set;
+  assert.equal(project(set).length, 1);
+  assert.deepEqual(project(set), project(withoutGallery));
+  assert.equal(set.image, './torso.png');
+  assert.equal(set.priceMin, '15');
+  assert.equal(set.unit, '1 Garnitur');
+});
+
+test('inline image edits stay local to the item even while another image is incomplete', async () => {
+  const context = await editor();
+  const items = context.sanitizeTradeCatalogItems([
+    { id: 'a', title: 'Hemd' },
+    { id: 'b', title: 'Garnitur', image: './torso.png', imageTabs: [
+      { label: 'Hut', image: './hut.png' }, { label: 'Stiefel', image: './alt.png' }
+    ] }
+  ]);
+  context.draft = { tradeCatalog: { items: plain(items) } };
+  vm.runInContext('function getInlineDraftPage() { return draft; }', context);
+  const markup = context.buildTradeCatalogItemRows(items, 'inline');
+  assert.match(markup, /data-inline-action="update-trade-image-tabs"/);
+  const panel = form(markup).querySelectorAll('.trade-editor-image-tabs')[1];
+  panel.dataset = { tradeIndex: '1' };
+  const edit = () => context.editInlineTradeCatalogImageTabs({ dataset: { inlineAction: 'update-trade-image-tabs' }, closest: () => panel });
+  const [first, second] = panel.querySelectorAll('.trade-image-tab-image');
+  first.value = '';
+  second.value = './neu.png';
+  edit();
+  assert.deepEqual(plain(context.draft.tradeCatalog.items[1].imageTabs), [{ label: 'Stiefel', image: './neu.png' }]);
+  first.value = './muetze.png';
+  edit();
+  assert.equal(context.draft.tradeCatalog.items[0].imageTabs, undefined);
+  assert.deepEqual(plain(context.draft.tradeCatalog.items[1].imageTabs), [
+    { label: 'Hut', image: './muetze.png' }, { label: 'Stiefel', image: './neu.png' }
+  ]);
+  first.value = second.value = '';
+  edit();
+  assert.equal(context.draft.tradeCatalog.items[1].imageTabs, undefined);
+});
+
 test('a descriptive availability label and price range survive both editors without projecting a fixed offer', async () => {
   const context = await editor();
   const item = context.sanitizeTradeCatalogItems([{

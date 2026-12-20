@@ -61,7 +61,7 @@ export function ensureSceneRestDialog() {
     <div class="scene-time-event-card scene-rest-card">
       <div class="scene-time-event-card-head">
         <div class="scene-rest-heading">
-          <span class="scene-rest-heading-icon"><img src="${SCENE_REST_ICON_URL}" alt=""></span>
+          <span class="scene-rest-heading-icon"><img src="./public/assets/archive-handbook/werkzeuge/lantern-v1.webp" alt=""></span>
           <div><div class="scene-time-event-dialog-kicker">Szenenerholung</div><h2 id="scene-rest-dialog-title">Rast einlegen</h2></div>
         </div>
         <button class="scene-time-event-close" type="button" data-scene-rest-action="close" aria-label="Rastdialog schließen">×</button>
@@ -71,13 +71,13 @@ export function ensureSceneRestDialog() {
           <label>Art der Erholung</label>
           <div class="scene-rest-type-grid">
             <button type="button" class="scene-rest-type active" data-scene-rest-action="select-type" data-rest-type="short" aria-pressed="true">
-              <img src="${SCENE_REST_ICON_URL}" alt=""><span><strong>Kurze Rast</strong><small>Standard: 1 Stunde · TP und Kurzrast-Ressourcen</small></span>
+              <img src="./public/assets/archive-handbook/werkzeuge/clock-v1.webp" alt=""><span><strong>Kurze Rast</strong><small>Standard: 1 Stunde · TP und Kurzrast-Ressourcen</small></span>
             </button>
             <button type="button" class="scene-rest-type" data-scene-rest-action="select-type" data-rest-type="long" aria-pressed="false">
-              <img src="${SCENE_REST_ICON_URL}" alt=""><span><strong>Lange Rast</strong><small>Standard: 8 Stunden · TP, Langrast- und Tagesressourcen</small></span>
+              <img src="./public/assets/archive-handbook/werkzeuge/lantern-v1.webp" alt=""><span><strong>Lange Rast</strong><small>Standard: 8 Stunden · TP, Langrast- und Tagesressourcen</small></span>
             </button>
             <button type="button" class="scene-rest-type" data-scene-rest-action="select-type" data-rest-type="regenerate" aria-pressed="false">
-              <img src="${SCENE_REST_ICON_URL}" alt=""><span><strong>Voll regenerieren</strong><small>Sofort · ohne Zeitsprung, Szeneneintrag oder Benachrichtigung</small></span>
+              <img src="./public/assets/archive-handbook/werkzeuge/heart-v1.svg" alt=""><span><strong>Voll regenerieren</strong><small>Sofort · ohne Zeitsprung, Szeneneintrag oder Benachrichtigung</small></span>
             </button>
           </div>
           <input type="hidden" id="scene-rest-type" value="short">

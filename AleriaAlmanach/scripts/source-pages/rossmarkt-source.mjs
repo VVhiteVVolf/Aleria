@@ -1,5 +1,11 @@
 import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
 import { text, attr } from './source-page-text.mjs';
+
+// Only the physical source moved. Existing snapshots use the original sourcePage as provenance.
+export function readRossmarktSource() {
+  return readFile(new URL('../../../Markt/Legacy/Rossmarkt/Rossmarkt.html', import.meta.url), 'utf8');
+}
 
 // Both the goods register and character archive consume these authoritative rows.
 export function extractRossmarktEntries(horseHtml) {

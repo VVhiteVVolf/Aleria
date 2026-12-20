@@ -1526,6 +1526,18 @@ function sanitizeTradeCatalogPriceOptions(value = []) {
   })).filter(row => row.label && row.unit).slice(0, 8);
 }
 
+// Module pages and individual offers share the main image + additional views contract.
+function sanitizeModuleImageTabs(item) {
+  const imageTabLabel = String(item?.imageTabLabel || '').trim();
+  const imageTabs = (Array.isArray(item?.imageTabs) ? item.imageTabs : [])
+    .map(tab => ({ label: String(tab?.label || '').trim(), image: String(tab?.image || '').trim() }))
+    .filter(tab => tab.image);
+  return {
+    ...(imageTabs.length ? { imageTabs } : {}),
+    ...(imageTabLabel ? { imageTabLabel } : {})
+  };
+}
+
 function sanitizeTradeCatalogItems(items = []) {
   return (Array.isArray(items) ? items : [])
     .map((item, index) => ({
@@ -1539,6 +1551,7 @@ function sanitizeTradeCatalogItems(items = []) {
       ...(item?.status === 'unavailable' && typeof item.unavailableLabel === 'string' && item.unavailableLabel.trim()
         ? { unavailableLabel: item.unavailableLabel.trim() } : {}),
       image: String(item?.image || '').trim(),
+      ...sanitizeModuleImageTabs(item),
       imageFormat: sanitizeTradeCatalogImageFormat(item?.imageFormat),
       imageFit: sanitizeTradeCatalogImageFit(item?.imageFit),
       imagePosition: sanitizeTradeCatalogImagePosition(item?.imagePosition),

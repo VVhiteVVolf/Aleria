@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 48" width="96" height="48">
+  <!-- Schnitt bei 16 px. Nur die geraden Linien zwischen den Eckbeschlägen dehnen sich. -->
+  <defs>
+    <linearGradient id="leaf" x2=".8" y2="1">
+      <stop stop-color="#ffeabb"/><stop offset=".35" stop-color="#b78035"/>
+      <stop offset=".65" stop-color="#f6ce7b"/><stop offset="1" stop-color="#92602c"/>
+    </linearGradient>
+    <g id="corner" fill="url(#leaf)" stroke="#75451d" stroke-width=".8" stroke-linejoin="round">
+      <path d="M1 1H15L11 3.5L9 3L6 5L5 6L3 9L3.5 11L1 15Z"/>
+      <path d="M4 4Q13 3 12 7Q10 9 8 6L6 6Q10 11 6 12Q3 11 4 4Z"/>
+      <path d="M2 4L4 2L6 4L4 6Z" fill="#ffefae"/>
+      <path d="M7 7L11 11L8 10Z"/>
+      <path d="M2 2H10M2 2V10" fill="none" stroke="#ffe8aa" stroke-width=".65"/>
+    </g>
+  </defs>
+  <g fill="none">
+    <rect x=".5" y=".5" width="95" height="47" stroke="#856233"/>
+    <rect x="1.5" y="1.5" width="93" height="45" stroke="#ffedba" stroke-opacity=".86"/>
+    <rect x="3.5" y="3.5" width="89" height="41" stroke="#b48b50" stroke-opacity=".67"/>
+  </g>
+  <use href="#corner"/>
+  <use href="#corner" transform="translate(96 0) scale(-1 1)"/>
+  <use href="#corner" transform="translate(0 48) scale(1 -1)"/>
+  <use href="#corner" transform="translate(96 48) scale(-1 -1)"/>
+</svg>

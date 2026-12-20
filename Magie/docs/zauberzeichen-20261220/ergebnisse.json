@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 3 columns × 2 rows = 6 emblems. Canvas aspect ratio 3:2. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all six new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 40 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All six emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit these references into a family of six new combat result signs. Keep the rim identical. Replace every symbol inside. \nRow 1, left to right:\n1. Critical hit: A long bright gold sword striking through a blazing golden sunburst, orange and red rays, dramatic and legible.\n2. Miss: An arrow with light blue fletching flying off to the upper right, missing a small round red and ivory archery target at lower left by a clear gap. Arrow above the target.\n3. Critical failure: a cracked crimson die split in two with a small white impact burst, no pips or letters.\nRow 2 left to right:\n4. Self: dark blue hooded bust of a wanderer, one little gold curved arrow curling inward pointing at their chest.\n5. Support: pair of hands cupped to cradle a bright emerald green heart.\n6. Hit: a silver sword striking directly into the red center of an archery target.\nKeep the copper rims identical across all six emblems. Exact 3 columns in EACH of the 2 rows. Uniform spacing.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/ergebnisse-v1.png",
+    "sha256": "7b39c1bf61c5f571f3b2f94791014e3510624f3651aa6199f4a57239cd03d5f9",
+    "width": 1536,
+    "height": 1024
+  },
+  "cols": 3,
+  "rows": 2,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "critical",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/critical.webp",
+      "crop": [
+        42,
+        12,
+        454,
+        454
+      ],
+      "sha256": "608f617a89090296c23d9594153d2c4f71abefd950165554a64f5499a22f1cdf"
+    },
+    {
+      "id": "miss",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/miss.webp",
+      "crop": [
+        532,
+        12,
+        453,
+        452
+      ],
+      "sha256": "8163d24903b0554a2d98526c0ed96107c5fbfc4db2bf51ced6fbc4e663a70c3f"
+    },
+    {
+      "id": "failure",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/failure.webp",
+      "crop": [
+        1038,
+        13,
+        451,
+        451
+      ],
+      "sha256": "36f6c3806636f40d84526cbb3c6b816147cdd2a8eb3e9064f4892dd9ca34742a"
+    },
+    {
+      "id": "self",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/self.webp",
+      "crop": [
+        40,
+        504,
+        455,
+        458
+      ],
+      "sha256": "f06801f7fc73cdb882770445f23a5de6971f27f6119cccdd98ecbfa61b4b2a0e"
+    },
+    {
+      "id": "self",
+      "file": "IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Selbst.svg",
+      "crop": [
+        40,
+        504,
+        455,
+        458
+      ],
+      "sha256": "c674a93880622a3993b9a973aef37219d1004317115f0497721c579e2d958e5e"
+    },
+    {
+      "id": "support",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/support.webp",
+      "crop": [
+        531,
+        505,
+        454,
+        456
+      ],
+      "sha256": "d6485e53e3dc2e2971ea184463950d78c2c8f3f7d43a681401d1d21fc3c180f3"
+    },
+    {
+      "id": "hit",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/hit.webp",
+      "crop": [
+        1036,
+        506,
+        456,
+        456
+      ],
+      "sha256": "cd5b3bfcc922559d11f560690b8974c7927388a97d0abe87687a52cee9467e42"
+    }
+  ]
+}

@@ -60,3 +60,28 @@ Fachprüfungen: `character-directory.test.mjs`, `character-register-views.test.m
 `genealogy-import-catalog.test.mjs` und vorhandene Nachbarprüfungen. Der echte
 Browserlauf `tests/register-overview.browser.mjs` verwendet 5.000 künstliche
 Figuren, einen lokalen In-Memory-Schreibadapter und blockiert externe Requests.
+
+## Figurenbögen im Handbuch
+
+Die Register, die Aktionsleiste und das Profil gehören zu
+[`character-handbook.css`](character-handbook.css). Biographie und Avatar-Sets
+haben eigene Stylesheets im selben Verzeichnis. Die Fachansichten liegen bei
+[`combat-sheet`](../combat-sheet/combat-handbook.css),
+[`character-inventory`](../character-inventory/inventory-handbook.css) und
+[`creatures`](../creatures/creature-handbook.css). Der Inventarbogen ist
+in beiden Dialogen eingebettet.
+
+Die neun [Vektorsymbole](../../public/assets/archive-handbook/werkzeuge/)
+`akte-*-v1.svg` vom 18. Dezember 2026 sind direkt gezeichnete SVG-Quellen
+und zugleich die Webfassungen. Profil, Chronik, Masken, Gepäck und Klingen
+kennzeichnen die fünf Register. Stammbaum, Import, Export und Löschen ergänzen
+die Werkzeuge. Beide Dialoge beziehen sie über die `--folio-*`-Variablen.
+Die nutzenden Stylesheets liegen auf derselben Verzeichnistiefe.
+Papier, Leder, Tasten, Rahmen und weitere Zeichen stammen aus dem
+[Handbuch vom 15. Dezember](../../docs/art/almanach-handbuch-20261215/README.md).
+Porträts und Gegenstandsbilder kommen weiterhin aus den jeweiligen Akten.
+
+Der eigene [Registerrahmen](../../public/assets/archive-handbook/werkzeuge/akte-registerrahmen-v1.svg)
+wird bei 16 Pixeln geteilt. Nur die geraden Randstücke wachsen mit der Taste.
+Das Siegel der Zaubergrade und die Ressourcen stammen aus der
+[Zauberzeichensammlung](../../../Magie/docs/zauberzeichen-20261218/README.md).

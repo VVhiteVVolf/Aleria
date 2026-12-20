@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261220/aktionen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Each is a distinct individual pictogram. Large, rich color, chunky warm outlines.\nTop row left to right:\n1. a single raised ivory feathered wing with gold tips.\n2. a small turquoise spiral portal with a gold arrow traveling through it.\n3. a glowing red magic crystal crumbling into golden embers.\n4. a small teal cloth pouch spilling two pink magic crystals.\nMiddle row left to right:\n5. an open singing mouth in profile emitting two small curved golden sound waves.\n6. an extended index fingertip touching a tiny yellow spark.\n7. a single snarling grey wolf head in profile.\n8. three blue silhouettes of people clustered together.\nBottom row left to right:\n9. one closed wood and brass treasure chest.\n10. a golden lightning bolt over three sky blue diamonds.\n11. a purple heraldic pennant with a gold sun emblem.\n12. a blue heater shield with three luminous white gems on its face.\nKeep the copper rims identical across all twelve emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/zauberbedarf-v1.png",
+    "sha256": "7847b8ed60b8cb8658a2c56467110051e55ed001c2bd51f048974c52afc53ba8",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "flight",
+      "file": "IconOrdner/Zauberkarten Icons/Bewegung/Fliegen.svg",
+      "crop": [
+        46,
+        17,
+        308,
+        323
+      ],
+      "sha256": "aa5138506d61fd38f389e2c861ffffe2fa5e31bac8c7769a71f2f4a3b6d0aed5"
+    },
+    {
+      "id": "teleport",
+      "file": "IconOrdner/Zauberkarten Icons/Bewegung/Teleport.svg",
+      "crop": [
+        397,
+        17,
+        310,
+        322
+      ],
+      "sha256": "e7f28821bee2902ba26b39bacd797e486d2f6e15242499bb5d8af1c657a274b3"
+    },
+    {
+      "id": "consumed",
+      "file": "IconOrdner/Zauberkarten Icons/Komponenten/Material Verbraucht.svg",
+      "crop": [
+        745,
+        17,
+        313,
+        322
+      ],
+      "sha256": "67850ab6aeedc966cf0a5dd2c852b369759c11c5bed9702f85566a9d0224d251"
+    },
+    {
+      "id": "material",
+      "file": "IconOrdner/Zauberkarten Icons/Komponenten/Material.svg",
+      "crop": [
+        1096,
+        17,
+        312,
+        322
+      ],
+      "sha256": "0e6c6666fec82f8b3f6c87bb500cc4e8e4053b93368714c385cd21abeced2ecb"
+    },
+    {
+      "id": "voice",
+      "file": "IconOrdner/Zauberkarten Icons/Komponenten/Verbal.svg",
+      "crop": [
+        47,
+        373,
+        308,
+        322
+      ],
+      "sha256": "6af6d31f6c406701e46d6dba0da3aa69440f78ef4214e85472a90f3d3e3e0205"
+    },
+    {
+      "id": "touch",
+      "file": "IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Beruehrung.svg",
+      "crop": [
+        398,
+        375,
+        308,
+        320
+      ],
+      "sha256": "6fac650545dae9dbc79d23b168ebd353ab99a82547d8b8ebca5e7e6a18489b3d"
+    },
+    {
+      "id": "creature",
+      "file": "IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Ziel Kreatur.svg",
+      "crop": [
+        743,
+        373,
+        317,
+        322
+      ],
+      "sha256": "7e4f91ec9454f99a4e7eee5f35b4acf9615080f4d8f22467a818e8bf8c0e11f7"
+    },
+    {
+      "id": "multiple",
+      "file": "IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Ziel Mehrere.svg",
+      "crop": [
+        1095,
+        373,
+        317,
+        323
+      ],
+      "sha256": "0e4ffdce62ba668487f282950a308b592e646e6d47a3d8488a6f260de1089c1e"
+    },
+    {
+      "id": "object",
+      "file": "IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Ziel Objekt.svg",
+      "crop": [
+        46,
+        729,
+        308,
+        324
+      ],
+      "sha256": "6e693729fb5660a258e8027a91bee8c152ae59356c68101a9eb359f14fcff5d7"
+    },
+    {
+      "id": "charges",
+      "file": "IconOrdner/Zauberkarten Icons/Ressourcen/Aufladungen.svg",
+      "crop": [
+        398,
+        729,
+        308,
+        324
+      ],
+      "sha256": "780a6d00dca626a5b25682be3c29d7a28d4dc122a72a2c202507651fe3ffaea4"
+    },
+    {
+      "id": "class-resource",
+      "file": "IconOrdner/Zauberkarten Icons/Ressourcen/Klassenressource.svg",
+      "crop": [
+        746,
+        730,
+        314,
+        324
+      ],
+      "sha256": "ff428d8c3814e9f69dc672d210d1ca7d22e25fc4bf32b54a7337f22e89dc735e"
+    },
+    {
+      "id": "ward",
+      "file": "IconOrdner/Zauberkarten Icons/Ressourcen/Ward Ladungen.svg",
+      "crop": [
+        1096,
+        730,
+        316,
+        323
+      ],
+      "sha256": "d91c5f6ef9f083da4114befb042634dcf7b4a64eb0918e99e0aedae5edecba7b"
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-thalyn",
+  "slug": "thalyn-rhoslan",
+  "identity": {
+    "name": "Thalyn Rhoslan",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-thalyn"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-rhoslan",
+      "label": "Familie Rhoslan"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-rhoslan",
+        "familyTitle": "Familie Rhoslan",
+        "personId": "thalyn-rhoslan",
+        "worldPersonId": "caer-ysgellfor-thalyn",
+        "houseId": "house-rhoslan",
+        "houseName": "Familie Rhoslan",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=thalyn-rhoslan",
+        "fingerprint": "{\"name\":\"Thalyn Rhoslan\",\"title\":\"Stallhilfe\",\"birth\":\"1724\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-rhoslan\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalyn.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"janric-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-janric\",\"name\":\"Janric Rhoslan\"},{\"personId\":\"oenella-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-oenella\",\"name\":\"Oenella Rhoslan\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-thalyn",
+      "documentIds": [
+        "caer-ysgellfor-thalyn"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-thalyn",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-rhoslan",
+        "personId": "thalyn-rhoslan",
+        "worldPersonId": "caer-ysgellfor-thalyn",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=thalyn-rhoslan"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/thalyn.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-thalyn"
+    ],
+    "contentHash": "7a7681619dfe4275941ac81da28ad1bf0b01085aac7ec5309d177844ee2f6ee9"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-thalyn",
+        "name": "Thalyn Rhoslan",
+        "title": "Stallhilfe",
+        "role": "Stallhilfe",
+        "gender": "weiblich",
+        "age": 16,
+        "birth": "1724",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalyn.webp",
+        "bio": "Thalyn hilft ihrem Vater beim Füttern, Tränken und Striegeln. Am liebsten begleitet sie ihn zu den Fohlen, deren Pflege sie gerade lernt.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-thalyn"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-thalyn",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Thalyn Rhoslan",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Thalyn Rhoslan"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "16 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Stallhilfe"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Gestüt der Burg"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Gestüt der Burg"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalyn.webp",
+            "biographyTitle": "Stallhilfe",
+            "biographyText": "<p>Thalyn hilft ihrem Vater beim Füttern, Tränken und Striegeln. Am liebsten begleitet sie ihn zu den Fohlen, deren Pflege sie gerade lernt.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Gestüt der Burg",
+                "text": "Aufzucht und Pflege der Pferde",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-thalyn",
+    "name": "Thalyn Rhoslan",
+    "title": "Stallhilfe",
+    "role": "Stallhilfe",
+    "gender": "weiblich",
+    "age": 16,
+    "birth": "1724",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalyn.webp",
+    "bio": "Thalyn hilft ihrem Vater beim Füttern, Tränken und Striegeln. Am liebsten begleitet sie ihn zu den Fohlen, deren Pflege sie gerade lernt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-thalyn"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-thalyn",
+      "sources": [
+        {
+          "familyId": "haus-rhoslan",
+          "personId": "thalyn-rhoslan",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=thalyn-rhoslan",
+          "fingerprint": "{\"name\":\"Thalyn Rhoslan\",\"title\":\"Stallhilfe\",\"birth\":\"1724\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-rhoslan\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalyn.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"janric-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-janric\",\"name\":\"Janric Rhoslan\"},{\"personId\":\"oenella-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-oenella\",\"name\":\"Oenella Rhoslan\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "female",
+      "status": "alive",
+      "birth": "1724",
+      "death": "",
+      "houseId": "house-rhoslan",
+      "houseName": "Familie Rhoslan",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "janric-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-janric",
+            "name": "Janric Rhoslan"
+          },
+          {
+            "personId": "oenella-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-oenella",
+            "name": "Oenella Rhoslan"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Thalyn Rhoslan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Thalyn Rhoslan"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "16 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Stallhilfe"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt der Burg"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Gestüt der Burg"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalyn.webp",
+        "biographyTitle": "Stallhilfe",
+        "biographyText": "<p>Thalyn hilft ihrem Vater beim Füttern, Tränken und Striegeln. Am liebsten begleitet sie ihn zu den Fohlen, deren Pflege sie gerade lernt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Gestüt der Burg",
+            "text": "Aufzucht und Pflege der Pferde",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

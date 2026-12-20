@@ -1,4 +1,4 @@
-import { getActionCostPresentation } from './combat-action-choice.js?v=20261215-combat-icons-v1';
+import { getActionCostPresentation } from './combat-action-choice.js?v=20261218-oekonomie-v1';
 
 export function actionDescription({ action, entry = {} }) {
   return String(entry.effect || entry.description || action.weapon?.notes || '');

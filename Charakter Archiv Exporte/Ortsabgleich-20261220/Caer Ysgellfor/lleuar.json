@@ -1,0 +1,98 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/lleuar.json",
+  "character": {
+    "id": "caer-ysgellfor-lleuar",
+    "name": "Lleuar Porthonnen",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-lleuar",
+      "sources": [
+        {
+          "familyId": "haus-porthonnen",
+          "personId": "lleuar-porthonnen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=lleuar-porthonnen",
+          "fingerprint": "{\"name\":\"Lleuar Porthonnen\",\"title\":\"Lagerwart\",\"birth\":\"1709\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-porthonnen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/lleuar.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"vater-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-porthonnen--vater-porthonnen\",\"name\":\"Unbekannter Vater\"},{\"personId\":\"mutter-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--mutter-porthonnen\",\"name\":\"Unbekannte Mutter\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1709",
+      "death": "",
+      "houseId": "house-porthonnen",
+      "houseName": "Familie Porthonnen",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "vater-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-porthonnen--vater-porthonnen",
+            "name": "Unbekannter Vater"
+          },
+          {
+            "personId": "mutter-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--mutter-porthonnen",
+            "name": "Unbekannte Mutter"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Lleuar Porthonnen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Lleuar Porthonnen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "31 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Lagerwart"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Vorratshof und Speicher"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Vorratshof und Speicher"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/lleuar.webp",
+        "biographyTitle": "Lagerwart",
+        "biographyText": "<p>Lleuar ist Briallens jüngerer Bruder. Er hält die Gänge im Speicher frei, legt Unterlagen aus und rückt die Ware für anstehende Fuhren in Griffweite.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Vorratshof und Speicher",
+            "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+          }
+        ]
+      }
+    }
+  }
+}

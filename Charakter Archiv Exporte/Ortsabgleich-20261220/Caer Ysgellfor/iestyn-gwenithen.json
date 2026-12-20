@@ -1,0 +1,58 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/iestyn-gwenithen.json",
+  "character": {
+    "id": "caer-ysgellfor-iestyn-gwenithen",
+    "name": "Iestyn Gwenithen",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-iestyn-gwenithen",
+      "sources": [
+        {
+          "familyId": "haus-gwenithen",
+          "personId": "iestyn-gwenithen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=iestyn-gwenithen",
+          "fingerprint": "{\"name\":\"Iestyn Gwenithen\",\"title\":\"Servietten falten\",\"birth\":\"1733\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/iestyn-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"rhunedd-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd\",\"name\":\"Rhunedd Gwenithen\"},{\"personId\":\"rhunedd-ehefrau\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd-ehefrau\",\"name\":\"Maelin Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1733",
+      "death": "",
+      "houseId": "house-gwenithen",
+      "houseName": "Familie Gwenithen",
+      "familyRole": "core",
+      "portraitPlaceholder": "child",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "rhunedd-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-rhunedd",
+            "name": "Rhunedd Gwenithen"
+          },
+          {
+            "personId": "rhunedd-ehefrau",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-rhunedd-ehefrau",
+            "name": "Maelin Gwenithen"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    }
+  }
+}

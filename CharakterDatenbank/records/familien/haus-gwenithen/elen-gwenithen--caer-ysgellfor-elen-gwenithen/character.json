@@ -32,7 +32,7 @@
           "Gwynthor"
         ],
         "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=elen-gwenithen",
-        "fingerprint": "{\"name\":\"Elen Gwenithen\",\"title\":\"Kalte Küche und Küchendienst\",\"birth\":\"1724\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/elen-gwenithen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Sioneds Ehemann\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Elen Gwenithen\",\"title\":\"Kalte Küche und Küchendienst\",\"birth\":\"1724\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/elen-gwenithen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Dyren Gwenithen\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}",
         "score": 1000
       }
     ],
@@ -61,6 +61,7 @@
       "documentIds": [
         "caer-ysgellfor-elen-gwenithen",
         "caer-ysgellfor-elen-gwenithen",
+        "caer-ysgellfor-elen-gwenithen",
         "caer-ysgellfor-elen-gwenithen"
       ],
       "documents": [
@@ -73,6 +74,11 @@
           "documentId": "caer-ysgellfor-elen-gwenithen",
           "createdAt": "",
           "updatedAt": "2026-11-29T15:35:20.000Z"
+        },
+        {
+          "documentId": "caer-ysgellfor-elen-gwenithen",
+          "createdAt": "",
+          "updatedAt": "2026-12-20T15:35:41.244Z"
         }
       ]
     },
@@ -88,14 +94,15 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/elen-gwenithen.json",
-    "sourceExportedAt": "2026-11-29T15:35:20.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/elen-gwenithen.json",
+    "sourceExportedAt": "2026-12-20T15:35:41.244Z",
     "sourceDocumentIds": [
+      "caer-ysgellfor-elen-gwenithen",
       "caer-ysgellfor-elen-gwenithen",
       "caer-ysgellfor-elen-gwenithen",
       "caer-ysgellfor-elen-gwenithen"
     ],
-    "contentHash": "0dcda72e47817af43218cb38a378f35abca2dc662751c5028f85bd17c709e596"
+    "contentHash": "30b17bd94e91cdfc587026b9c5176fb330b730764f4f34f7a4c69e99ae9469be"
   },
   "local": {
     "notes": "",
@@ -344,6 +351,57 @@
             "label": "Unsicher"
           }
         ]
+      },
+      {
+        "id": "caer-ysgellfor-elen-gwenithen",
+        "name": "Elen Gwenithen",
+        "updatedAt": "2026-12-20T15:35:41.244Z",
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-elen-gwenithen",
+          "sources": [
+            {
+              "familyId": "haus-gwenithen",
+              "personId": "elen-gwenithen",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-29T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=elen-gwenithen",
+              "fingerprint": "{\"name\":\"Elen Gwenithen\",\"title\":\"Kalte Küche und Küchendienst\",\"birth\":\"1724\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/elen-gwenithen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Dyren Gwenithen\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "sex": "female",
+          "status": "alive",
+          "birth": "1724",
+          "death": "",
+          "houseId": "house-gwenithen",
+          "houseName": "Familie Gwenithen",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "sioned-ehemann",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-sioned-ehemann",
+                "name": "Dyren Gwenithen"
+              },
+              {
+                "personId": "sioned-gwenithen",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-sioned",
+                "name": "Sioned Gwenithen"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        }
       }
     ]
   },
@@ -375,7 +433,7 @@
           "importedAt": "2026-11-29T00:00:00.000Z",
           "lastSyncedAt": "2026-11-29T00:00:00.000Z",
           "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=elen-gwenithen",
-          "fingerprint": "{\"name\":\"Elen Gwenithen\",\"title\":\"Kalte Küche und Küchendienst\",\"birth\":\"1724\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/elen-gwenithen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Sioneds Ehemann\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Elen Gwenithen\",\"title\":\"Kalte Küche und Küchendienst\",\"birth\":\"1724\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/elen-gwenithen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Dyren Gwenithen\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}"
         }
       ],
       "sex": "female",
@@ -395,7 +453,7 @@
             "legitimacy": "legitimate",
             "certainty": "confirmed",
             "worldPersonId": "caer-ysgellfor-sioned-ehemann",
-            "name": "Sioneds Ehemann"
+            "name": "Dyren Gwenithen"
           },
           {
             "personId": "sioned-gwenithen",

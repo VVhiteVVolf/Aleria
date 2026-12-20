@@ -117,7 +117,7 @@
 
 .comment-combat-profile-close {
   position: absolute;
-  inset: .7rem .8rem auto auto;
+  inset: .7rem .5rem auto auto;
   z-index: 7;
   width: 2rem;
   height: 2rem;
@@ -137,7 +137,7 @@
   width: 100%;
   max-height: min(620px, 70dvh);
   min-height: 8rem;
-  padding: .8rem 2.4rem .85rem 1rem;
+  padding: .8rem 2.6rem .85rem 1rem;
   overflow: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
@@ -410,11 +410,26 @@
 .comment-combat-profile-panel .comment-combat-profile-section h4 { color: var(--mini-profile-gold); font: 650 .83rem/1.3 Georgia, serif; margin: 0 0 .3rem; }
 .comment-combat-profile-panel .comment-combat-profile-section-head h4 { margin: 0; }
 .comment-combat-profile-panel .comment-combat-profile-section h4 span { color: var(--mini-profile-muted); }
-.comment-combat-profile-panel .comment-combat-profile-resources { grid-template-columns: repeat(auto-fit,minmax(min(100%,122px),1fr)); gap: .34rem; margin-top: .32rem; }
+.comment-combat-profile-panel .comment-combat-profile-resources { grid-template-columns: repeat(auto-fit,minmax(min(100%,145px),1fr)); gap: .34rem; margin-top: .32rem; }
 .comment-combat-profile-panel .comment-combat-profile-resources li { border-color: var(--mini-profile-line); border-radius: 2px; background: var(--mini-profile-inset); }
 .comment-combat-profile-panel .comment-combat-profile-resources li > span { white-space: normal; overflow-wrap: anywhere; }
 .comment-combat-profile-panel .comment-combat-profile-resources small { color: #822c23; display: block; }
 .comment-combat-profile-panel .comment-combat-profile-resources :is(.is-depleted, .is-blocked) { color: #7b3029; background: #e8c5ac; }
+.comment-combat-profile-panel [data-profile-details-key="spell-slots"] .comment-combat-profile-resources {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 172px), 1fr));
+}
+.comment-combat-profile-panel [data-profile-details-key="spell-slots"] li {
+  --resource-sign-width: 2rem;
+  grid-template-columns: var(--resource-sign-width) minmax(0, 1fr) auto;
+}
+.comment-combat-profile-panel .comment-combat-profile-resources .spell-grade-seal {
+  width: var(--resource-sign-width);
+  height: var(--resource-sign-width);
+  padding: .08rem .04rem 0 0;
+  font-size: .85rem;
+  white-space: nowrap;
+}
+.comment-combat-profile-panel .spell-grade-seal:is([data-digits="3"], [data-digits="4"]) { font-size: .66rem; }
 .comment-combat-profile-panel .comment-combat-card-regular { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .comment-combat-profile-panel .comment-combat-card-regular li { grid-template-columns: 22px minmax(0, 1fr); gap: .075rem .3rem; font-size: .82rem; }
 .comment-combat-profile-panel .comment-combat-card-regular b { grid-column: 2; grid-row: 1; justify-self: end; }
@@ -446,14 +461,23 @@
   .comment-combat-card-columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .85rem; }
   .comment-combat-card-details { grid-template-columns: repeat(auto-fit, minmax(min(100%, 188px), 1fr)); }
 }
-@container (max-width: 280px) {
+@container (max-width: 350px) {
+  .comment-combat-profile-panel [data-profile-details-key="spell-slots"] .comment-combat-profile-resources {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .comment-combat-profile-panel [data-profile-details-key="spell-slots"] li { grid-template-columns: var(--resource-sign-width) minmax(0, 1fr); }
+  .comment-combat-profile-panel [data-profile-details-key="spell-slots"] li > span:not(.spell-grade-seal) { grid-column: 1 / -1; }
+  .comment-combat-profile-panel [data-profile-details-key="spell-slots"] b { grid-column: 2; grid-row: 1; justify-self: end; }
+}
+@container (max-width: 295px) {
+  .comment-combat-profile-panel .comment-combat-card-regular { grid-template-columns: 1fr 1.28fr 1fr; }
   .comment-combat-profile-panel .comment-combat-profile-resources li {
-    grid-template-columns: 22px minmax(0, 1fr);
+    grid-template-columns: var(--resource-sign-width, 22px) minmax(0, 1fr);
     gap: .075rem .24rem;
     padding-inline: .24rem;
     font-size: .76rem;
   }
-  .comment-combat-profile-panel .comment-combat-profile-resources li > span { grid-column: 1 / -1; }
+  .comment-combat-profile-panel .comment-combat-profile-resources li > span:not(.spell-grade-seal) { grid-column: 1 / -1; }
   .comment-combat-profile-panel .comment-combat-profile-resources b { grid-column: 2; grid-row: 1; justify-self: end; }
   .comment-combat-profile-panel .comment-combat-profile-section-head > button { padding-inline: .3rem; font-size: .76rem; }
 }

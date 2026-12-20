@@ -1,0 +1,113 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/cefin.json",
+  "character": {
+    "id": "caer-ysgellfor-cefin",
+    "name": "Cefin Haelarn",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-cefin",
+      "sources": [
+        {
+          "familyId": "haus-haelarn",
+          "personId": "cefin-haelarn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-haelarn&mode=view&person=cefin-haelarn",
+          "fingerprint": "{\"name\":\"Cefin Haelarn\",\"title\":\"Waffenmeister der Burg\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-haelarn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"vater-haelarn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-haelarn--vater-haelarn\",\"name\":\"Unbekannter Vater\"},{\"personId\":\"mutter-haelarn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--mutter-haelarn\",\"name\":\"Unbekannte Mutter\"}],\"partners\":[{\"personId\":\"mutter-cyrwen-haelarn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--mutter-cyrwen-haelarn\",\"name\":\"Unbekannte Mutter\"}],\"children\":[{\"personId\":\"cyrwen-haelarn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-cyrwen\",\"name\":\"Cyrwen Haelarn\"}]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1693",
+      "death": "",
+      "houseId": "house-haelarn",
+      "houseName": "Familie Haelarn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "vater-haelarn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-haelarn--vater-haelarn",
+            "name": "Unbekannter Vater"
+          },
+          {
+            "personId": "mutter-haelarn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--mutter-haelarn",
+            "name": "Unbekannte Mutter"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "mutter-cyrwen-haelarn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--mutter-cyrwen-haelarn",
+            "name": "Unbekannte Mutter"
+          }
+        ],
+        "children": [
+          {
+            "personId": "cyrwen-haelarn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-cyrwen",
+            "name": "Cyrwen Haelarn"
+          }
+        ]
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cefin Haelarn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Cefin Haelarn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "47 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Waffenmeister der Burg"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+        "biographyTitle": "Waffenmeister der Burg",
+        "biographyText": "<p>Cefin stammt aus Cenyr. Er führt Bestand und Ausgabe des Dienstgeräts und hat die sechs Waffenknechte unter sich. In der Wachunterkunft nimmt er Schäden und Fehlbestände entgegen.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    },
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

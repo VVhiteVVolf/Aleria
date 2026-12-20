@@ -4,12 +4,12 @@
   "moneyUnit": "Kupfertaler",
   "method": "Interne Konsistenzprüfung einer fiktiven Wirtschaft. Vergleichsskala: 24 KT sparsamer Vierpersonenbedarf + 3 KT freie Mittel; 27 KT Hafenlohn bei sechs Diensttagen. Keine historische Preisstatistik.",
   "summary": {
-    "rows": 1778,
+    "rows": 1784,
     "adjusted": 139,
-    "retained": 1422,
+    "retained": 1428,
     "notOffered": 205,
     "unavailable": 12,
-    "eligibleVenues": 31,
+    "eligibleVenues": 33,
     "horseAndLivestockPriceChanges": 0
   },
   "limitations": [
@@ -673,6 +673,118 @@
       ],
       "eligible": true,
       "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "caer-ysgellfor-gestuet",
+      "title": "Gestüt der Burg",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-sattlerei",
+      "title": "Sattlerei und Riemerei",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "caer-ysgellfor-baeckerei",
+      "title": "Bäckerei",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "caer-ysgellfor-kueferei",
+      "title": "Küferei",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-schafott",
+      "title": "Schafott und Pranger",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-lagerhaus-bau",
+      "title": "Großes Lagerhaus im Bau",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-zimmerei",
+      "title": "Zimmerer und Baumeister",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-muehle",
+      "title": "Windmühle des Müllers",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
     },
     {
       "id": "castell-ysgellfor",
@@ -36221,6 +36333,144 @@
       "after": [
         0.75,
         0.75
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Sattlerei und Riemerei",
+      "moduleId": "caer-ysgellfor-sattlerei",
+      "pageIndex": 2,
+      "itemIndex": 0,
+      "id": "ysgellfor-zubehoer-reitsattel",
+      "optionIndex": 0,
+      "name": "Reitsattel",
+      "unit": "1 Sattel",
+      "price": {
+        "minCopper": 480,
+        "maxCopper": 480
+      },
+      "category": "sattlerei",
+      "status": "available",
+      "before": null,
+      "after": [
+        480,
+        480
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Sattlerei und Riemerei",
+      "moduleId": "caer-ysgellfor-sattlerei",
+      "pageIndex": 2,
+      "itemIndex": 1,
+      "id": "ysgellfor-zubehoer-zaumzeug",
+      "optionIndex": 0,
+      "name": "Zaumzeug mit Zügeln",
+      "unit": "1 Satz",
+      "price": {
+        "minCopper": 145,
+        "maxCopper": 145
+      },
+      "category": "sattlerei",
+      "status": "available",
+      "before": null,
+      "after": [
+        145,
+        145
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Sattlerei und Riemerei",
+      "moduleId": "caer-ysgellfor-sattlerei",
+      "pageIndex": 2,
+      "itemIndex": 2,
+      "id": "ysgellfor-zubehoer-sattelgurt",
+      "optionIndex": 0,
+      "name": "Sattelgurt",
+      "unit": "1 Stück",
+      "price": {
+        "minCopper": 55,
+        "maxCopper": 55
+      },
+      "category": "sattlerei",
+      "status": "available",
+      "before": null,
+      "after": [
+        55,
+        55
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bäckerei",
+      "moduleId": "caer-ysgellfor-baeckerei",
+      "pageIndex": 2,
+      "itemIndex": 0,
+      "id": "nanthelyn-landbrot",
+      "optionIndex": 0,
+      "name": "Gwynthorer Landbrot",
+      "unit": "Ein Laib · etwa 700 g",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 2
+      },
+      "category": "brot",
+      "status": "available",
+      "before": null,
+      "after": [
+        2,
+        2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bäckerei",
+      "moduleId": "caer-ysgellfor-baeckerei",
+      "pageIndex": 2,
+      "itemIndex": 1,
+      "id": "nanthelyn-roggenlaib",
+      "optionIndex": 0,
+      "name": "Dunkler Roggenlaib",
+      "unit": "Ein Laib · etwa 800 g",
+      "price": {
+        "minCopper": 2,
+        "maxCopper": 2
+      },
+      "category": "brot",
+      "status": "available",
+      "before": null,
+      "after": [
+        2,
+        2
+      ],
+      "decision": "beibehalten",
+      "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."
+    },
+    {
+      "source": "Bäckerei",
+      "moduleId": "caer-ysgellfor-baeckerei",
+      "pageIndex": 2,
+      "itemIndex": 2,
+      "id": "nanthelyn-hartbrot",
+      "optionIndex": 0,
+      "name": "Hartbrot für den Weg",
+      "unit": "Vier kleine Stücke im Leinenstreifen",
+      "price": {
+        "minCopper": 0.35,
+        "maxCopper": 0.35
+      },
+      "category": "brot",
+      "status": "available",
+      "before": null,
+      "after": [
+        0.35,
+        0.35
       ],
       "decision": "beibehalten",
       "reason": "Im Verhältnis zu einfachen Waren, gelernter Arbeit, Qualität und Luxusangeboten vertretbar. Nachfrage und Einkaufsverträge bleiben Modellannahmen."

@@ -23,6 +23,27 @@ function preview({ width = 800, height = 600 } = {}) {
   return { context, nodes };
 }
 
+test('leaving a live text input preserves the preview click target but still syncs change-only edits', () => {
+  const { context, nodes } = preview();
+  const listeners = {};
+  nodes['module-editor-body'] = { dataset: {}, addEventListener(name, fn) { listeners[name] = fn; } };
+  let renders = 0;
+  context.syncModuleJsonPreview = () => { renders++; };
+  context.updateModuleEditorDirtyState = () => {};
+  context.bindModuleEditorLiveSync();
+  const target = { value: './stiefel.png', matches: () => true, closest: () => true };
+  listeners.input({ target });
+  listeners.change({ target });
+  assert.equal(renders, 1);
+  target.value = './hut.png';
+  listeners.change({ target });
+  assert.equal(renders, 2);
+  listeners.input({ target });
+  target.value = './hut-v2.png';
+  listeners.change({ target });
+  assert.equal(renders, 4);
+});
+
 test('long previews keep the available reading dimensions instead of shrinking the text', () => {
   const { context, nodes } = preview();
   for (const description of ['Kurz', '<p>Ein langer Absatz.</p>'.repeat(300)]) {

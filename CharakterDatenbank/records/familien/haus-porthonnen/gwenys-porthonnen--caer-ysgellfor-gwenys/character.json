@@ -1,0 +1,263 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-gwenys",
+  "slug": "gwenys-porthonnen",
+  "identity": {
+    "name": "Gwenys Porthonnen",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-gwenys"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-porthonnen",
+      "label": "Familie Porthonnen"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-porthonnen",
+        "familyTitle": "Familie Porthonnen",
+        "personId": "gwenys-porthonnen",
+        "worldPersonId": "caer-ysgellfor-gwenys",
+        "houseId": "house-porthonnen",
+        "houseName": "Familie Porthonnen",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=gwenys-porthonnen",
+        "fingerprint": "{\"name\":\"Gwenys Porthonnen\",\"title\":\"Tochter von Dyric und Avelena\",\"birth\":\"1733\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-porthonnen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenys.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"dyric-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-dyric\",\"name\":\"Dyric Porthonnen\"},{\"personId\":\"avelena-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-avelena\",\"name\":\"Avelena Porthonnen\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-gwenys",
+      "documentIds": [
+        "caer-ysgellfor-gwenys"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-gwenys",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-porthonnen",
+        "personId": "gwenys-porthonnen",
+        "worldPersonId": "caer-ysgellfor-gwenys",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=gwenys-porthonnen"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/gwenys.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-gwenys"
+    ],
+    "contentHash": "0164185fe0479ca9d1ba785ac723945e545aa69ab705d39014dc282fde02e95c"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-gwenys",
+        "name": "Gwenys Porthonnen",
+        "title": "Tochter von Dyric und Avelena",
+        "role": "Tochter von Dyric und Avelena",
+        "gender": "weiblich",
+        "age": 7,
+        "birth": "1733",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenys.webp",
+        "bio": "Gwenys lebt mit ihren Eltern an der Küferei. Wenn sie ihre Tante Briallen am Lagerhof besucht, zeigt ihr diese, woran man die verschiedenen Gewichte an der Waage erkennt.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-gwenys"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-gwenys",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Gwenys Porthonnen",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Gwenys Porthonnen"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "7 Jahre"
+            },
+            {
+              "label": "Familie",
+              "value": "Tochter von Dyric und Avelena"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Küferei"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenys.webp",
+            "biographyTitle": "Tochter von Dyric und Avelena",
+            "biographyText": "<p>Gwenys lebt mit ihren Eltern an der Küferei. Wenn sie ihre Tante Briallen am Lagerhof besucht, zeigt ihr diese, woran man die verschiedenen Gewichte an der Waage erkennt.</p>",
+            "documentsTitle": "Wohnort",
+            "documents": [
+              {
+                "title": "Küferei",
+                "text": "Fässer und Bottiche",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kueferei"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-gwenys",
+    "name": "Gwenys Porthonnen",
+    "title": "Tochter von Dyric und Avelena",
+    "role": "Tochter von Dyric und Avelena",
+    "gender": "weiblich",
+    "age": 7,
+    "birth": "1733",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenys.webp",
+    "bio": "Gwenys lebt mit ihren Eltern an der Küferei. Wenn sie ihre Tante Briallen am Lagerhof besucht, zeigt ihr diese, woran man die verschiedenen Gewichte an der Waage erkennt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-gwenys"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-gwenys",
+      "sources": [
+        {
+          "familyId": "haus-porthonnen",
+          "personId": "gwenys-porthonnen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=gwenys-porthonnen",
+          "fingerprint": "{\"name\":\"Gwenys Porthonnen\",\"title\":\"Tochter von Dyric und Avelena\",\"birth\":\"1733\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-porthonnen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenys.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"dyric-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-dyric\",\"name\":\"Dyric Porthonnen\"},{\"personId\":\"avelena-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-avelena\",\"name\":\"Avelena Porthonnen\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "female",
+      "status": "alive",
+      "birth": "1733",
+      "death": "",
+      "houseId": "house-porthonnen",
+      "houseName": "Familie Porthonnen",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "dyric-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-dyric",
+            "name": "Dyric Porthonnen"
+          },
+          {
+            "personId": "avelena-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-avelena",
+            "name": "Avelena Porthonnen"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Gwenys Porthonnen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Gwenys Porthonnen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "7 Jahre"
+        },
+        {
+          "label": "Familie",
+          "value": "Tochter von Dyric und Avelena"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Küferei"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenys.webp",
+        "biographyTitle": "Tochter von Dyric und Avelena",
+        "biographyText": "<p>Gwenys lebt mit ihren Eltern an der Küferei. Wenn sie ihre Tante Briallen am Lagerhof besucht, zeigt ihr diese, woran man die verschiedenen Gewichte an der Waage erkennt.</p>",
+        "documentsTitle": "Wohnort",
+        "documents": [
+          {
+            "title": "Küferei",
+            "text": "Fässer und Bottiche",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kueferei"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

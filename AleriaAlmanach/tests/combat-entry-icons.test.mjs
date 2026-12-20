@@ -24,7 +24,10 @@ test('ordnet Zauber, Zustände und Regelwerte ihren Bildbibliotheken zu', () => 
   assert.match(decodedPath(getCombatEntryIconPresentation('spell', { name: 'Flammenlanze' }).source), /Oblivion Style\/OB-icon-Fire\.png$/);
   assert.match(decodedPath(getCombatEntryIconPresentation('condition', { name: 'Brennend' }).source), /Condition Icons\/Burning_Condition_Icon\.webp$/);
   assert.match(decodedPath(getDamageTypeIconSource('Feuerschaden')), /Schadensarten\/Fire_Damage_Icon\.png$/);
-  assert.match(decodedPath(getActivationIconSource('bonus-action')), /Zauberkarten Icons\/Aktionskosten\/Bonusaktion\.svg$/);
+  for (const id of ['action', 'bonus-action', 'reaction', 'special-action', 'aura-focus']) {
+    assert.ok(decodedPath(getActivationIconSource(id)).endsWith(`/Magie/assets/zauberzeichen/zeichen/${id}-v1.webp`));
+  }
+  assert.match(decodedPath(getActivationIconSource('passive')), /Aktionskosten\/Passiv\.svg$/);
   assert.match(decodedPath(getRollIconSource('2W6', 'Feuer')), /Würfel Icons\/D6_Fire\.png$/);
 });
 

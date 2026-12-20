@@ -3,11 +3,12 @@ import { getEncounterValidationError, prepareEncounterParticipants } from '../co
 import { buildCombatEncounterSummary } from '../combat/combat-encounter-summary.js';
 import { suggestEncounterOutcome } from '../combat/combat-encounter-outcome.js';
 import { collectSceneActorIds, buildEncounterCandidates, readEncounterParticipants, captureEncounterCandidateDraft } from './combat-encounter-candidates.js?v=20260928-equipment-art-v4';
-import { renderActiveEncounterPanel } from './combat-encounter-panel.js?v=20260928-equipment-art-v4';
+import { sortEncounterLedger } from './combat-encounter-ledger.js';
+import { renderActiveEncounterPanel } from './combat-encounter-panel.js?v=20261220-kampfbericht-v1';
 import { commitSceneCombatStatus } from '../combat-status/combat-status-controller.js?v=20260928-equipment-art-v4';
 import { ensureCombatEncounterDialog, filterEncounterCandidates, renderCombatEncounterComment, renderEncounterCandidates,
   renderOperationButtons, setEncounterEndControls, setEncounterStatus, setEncounterSubmitting, updateEncounterCount,
-  setEncounterMode, setEncounterPreview } from './combat-encounter-ui.js?v=20260928-equipment-art-v4';
+  setEncounterMode, setEncounterPreview } from './combat-encounter-ui.js?v=20261220-kampfbericht-v1';
 
 // This dialog owns its draft; changing tabs never rewrites encounter history.
 let dialog = null;
@@ -209,6 +210,7 @@ document.addEventListener('click', event => {
   const trigger = event.target?.closest?.('[data-combat-encounter-action]');
   if (!trigger || dialog?.submitting) return;
   const action = trigger.dataset.combatEncounterAction;
+  if (action === 'sort') sortEncounterLedger(trigger);
   if (action === 'open') openDialog(trigger.dataset.operation, trigger);
   if (action === 'close') closeDialog();
   if (action === 'cheat-reset') void cheatResetSelected();

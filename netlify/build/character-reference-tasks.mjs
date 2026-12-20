@@ -29,6 +29,8 @@ export const CHARACTER_REFERENCE_TASKS = [{
   label: 'Weapon baselines, cultural origins, public character archive and individual ability artwork',
   inputs: [
     'AleriaAlmanach/modules/weapon-standards/', 'Markt/WaffenRüstungen/',
+    'Markt/Legacy/WaffenRüstungen/scripts/shop.js', 'Markt/Legacy/Rossmarkt/Rossmarkt.html',
+    'AleriaAlmanach/scripts/source-pages/rossmarkt-source.mjs',
     'AleriaAlmanach/scripts/build-weapon-standards.mjs',
     'AleriaAlmanach/scripts/build-item-register.mjs',
     'AleriaAlmanach/scripts/prepare-weapon-standard-art.ps1',

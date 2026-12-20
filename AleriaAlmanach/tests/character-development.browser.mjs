@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { openVenueBrowserPreview } from './support/venue-browser-preview.mjs';
 import { DEVELOPMENT_TRAITS } from '../modules/character-development/development-traits.js';
 const {characters}=JSON.parse(await readFile(new URL('../modules/gwynthor-seven/source/character-plan.json',import.meta.url),'utf8'));
-const preview=await openVenueBrowserPreview('character-development-20261102');
+const preview=await openVenueBrowserPreview('character-development-handbook', {localOnly:true});
 const {page}=preview;
 try {
  const rianna=characters.find(c=>c.name==='Rianna Wyrm');
@@ -16,7 +16,10 @@ try {
  await page.locator('[data-level-up-path="purchaseClass"]').selectOption('selected');
  assert.equal(await page.locator('[data-development-purchase]:checked').count(),1);
  assert.equal(await page.locator('[data-combat-action="apply-level-up"]').isEnabled(),false);
- await page.locator('[data-development-purchase]:checked').uncheck();
+ // Der Filter „Gewählte Käufe“ entfernt die Zeile unmittelbar beim Abwählen.
+ await page.locator('[data-development-purchase]:checked').click();
+ assert.equal(await page.locator('[data-development-purchase]:checked').count(),0);
+ assert.equal(await page.locator('[data-combat-action="apply-level-up"]').isEnabled(),true);
  await page.locator('[data-level-up-path="purchaseClass"]').selectOption('own');await page.locator('[data-level-up-path="targetLevel"]').fill('5');
  await page.locator('[data-development-purchase]').first().check();
  await page.getByText('Balance und Preise anpassen',{exact:true}).click();
@@ -25,7 +28,9 @@ try {
  await page.locator('[data-development-trait="development-trait-naturkind"]').check();
  await page.locator('[data-development-trait="development-trait-feuer-phobie"]').check();
  assert.equal(await page.locator('[data-development-trait]').count(),DEVELOPMENT_TRAITS.length);
- await page.locator('[data-level-up-path="traitGroup"]').selectOption('aptitude');assert.equal(await page.locator('[data-development-trait]').count(),10);
+ await page.locator('[data-level-up-path="traitGroup"]').selectOption('aptitude');
+ const aptitudes = DEVELOPMENT_TRAITS.filter(t => t.tags.split(' · ').includes('Begabung')).map(t => t.id);
+ assert.deepEqual(await page.locator('[data-development-trait]').evaluateAll(inputs => inputs.map(el => el.dataset.developmentTrait)), aptitudes);
  await page.locator('[data-development-trait="development-trait-zahlenintuition"]').check();
  await preview.capture('aptitudes');
  await page.locator('[data-level-up-path="traitGroup"]').selectOption('unique');assert.equal(await page.locator('[data-development-trait]').count(),20);
@@ -52,7 +57,11 @@ try {
  await page.locator('[data-level-up-path="traitSearch"]').fill('Gelenkig');assert.equal(await page.locator('[data-development-trait]').count(),1);
  await page.locator('[data-level-up-path="traitSearch"]').fill('');await page.locator('[data-level-up-path="traitGroup"]').selectOption('all');
  await page.locator('[data-level-up-path="traitSearch"]').focus();
- assert.equal(await page.locator('[data-level-up-path="traitSearch"]').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(32, 38, 26)');
+ const search = await page.locator('[data-level-up-path="traitSearch"]').evaluate(el => {
+   const style = getComputedStyle(el);
+   return { scheme: style.colorScheme, ink: style.color, focused: el.matches(':focus') };
+ });
+ assert.deepEqual(search, {scheme: 'light', ink: 'rgb(48, 38, 25)', focused: true});
  assert.equal(await page.locator('[data-development-trait="development-trait-naturkind"]').isChecked(),true);
  await preview.decodeImages('.development-trait img');
  assert.equal(await page.locator('[data-combat-action="apply-level-up"]').isEnabled(),true);
@@ -79,6 +88,6 @@ try {
  assert.deepEqual(reloaded.techniques.map(t=>t.id),result.techniques.map(t=>t.id));
  assert.deepEqual(reloaded.quirks.map(t=>t.id),result.quirks.map(t=>t.id));
  assert.deepEqual(preview.errors,[]);
- await writeFile(resolve(preview.output,'report.json'),JSON.stringify({passed:true,views,level:result.progression.level,attacks:result.techniques.length,traits:8,aptitudeFilter:10,uniqueFilter:20,bloodlineFilter:10,therianthropyFilter:8,symbiosisFilter:4,clanEmblems:4,negativeBalanceAllowed:true,existingEquipmentPreserved:true,externalWritesBlocked:true,errors:preview.errors},null,2)+'\n');
+ await writeFile(resolve(preview.output,'report.json'),JSON.stringify({passed:true,views,level:result.progression.level,attacks:result.techniques.length,traits:8,aptitudeFilter:aptitudes.length,uniqueFilter:20,bloodlineFilter:10,therianthropyFilter:8,symbiosisFilter:4,clanEmblems:4,negativeBalanceAllowed:true,existingEquipmentPreserved:true,externalWritesBlocked:true,errors:preview.errors},null,2)+'\n');
  console.log(JSON.stringify({passed:true,output:preview.output,views}));
 }finally{await preview.close();}

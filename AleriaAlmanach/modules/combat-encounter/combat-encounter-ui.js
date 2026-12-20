@@ -1,11 +1,14 @@
 import { normalizeCombatEncounterEvent, getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
 import { collectClaimedLootActorIds } from '../loot/loot-model.js?v=20260807-loot-v1';
 import { ENCOUNTER_STATUS_LABELS, ENCOUNTER_TYPE_LABELS, ENCOUNTER_OUTCOME_LABELS, ENCOUNTER_REASON_LABELS } from '../combat/combat-encounter-outcome.js';
-import { renderEncounterSummary, escapeEncounterMarkup as escapeMarkup } from './combat-encounter-summary-ui.js';
-import { renderEncounterActions } from './combat-encounter-panel.js?v=20260928-equipment-art-v4';
-import { renderCombatEncounterStartApplications } from './combat-encounter-start-ui.js';
+import { renderEncounterSummary } from './combat-encounter-summary-ui.js?v=20261220-kampfbericht-v1';
+import { escapeCombatHtml as escapeMarkup } from '../combat/ui/combat-presentation-markup.js';
+import { encounterIcon, renderRoster } from './combat-encounter-roster.js';
+import { sortEncounterLedger } from './combat-encounter-ledger.js';
+import { renderEncounterActions } from './combat-encounter-panel.js?v=20261220-kampfbericht-v1';
+import { renderCombatEncounterStartApplications } from './combat-encounter-start-ui.js?v=20261220-kampfbericht-v1';
 
-export const COMBAT_ENCOUNTER_ICON_URL = './public/assets/archive-handbook/werkzeuge/szenenkampf-v1.svg';
+export const COMBAT_ENCOUNTER_ICON_URL = './public/assets/combat-encounter/auftakt-v1.webp';
 
 const options = labels => Object.entries(labels).map(([value, label]) => `<option value="${value}">${label}</option>`).join('');
 
@@ -57,7 +60,7 @@ export function renderOperationButtons(active, operation) {
   const operations = active
     ? [['add', 'Kämpfer hinzufügen'], ['remove', 'Kämpfer entfernen'], ['end', 'Kampf abschließen']]
     : [['start', 'Kampf beginnen']];
-  host.innerHTML = operations.map(([id, label]) => `<button type="button" data-combat-encounter-action="operation" data-operation="${id}" class="${operation === id ? 'active' : ''}" aria-pressed="${operation === id}">${label}</button>`).join('');
+  host.innerHTML = operations.map(([id, label]) => `<button type="button" data-combat-encounter-action="operation" data-operation="${id}" class="${operation === id ? 'active' : ''}" aria-pressed="${operation === id}">${encounterIcon(eventLabels[id][1])}${label}</button>`).join('');
 }
 
 export function renderEncounterCandidates(candidates = [], operation = 'start') {
@@ -132,7 +135,21 @@ export function setEncounterMode(operation, outcome = '') {
 
 export function setEncounterPreview(event) {
   const host = document.querySelector('[data-combat-encounter-preview]');
-  if (host) host.innerHTML = renderEncounterSummary(event, { preview: true });
+  if (!host) return;
+  const sameEncounter = host.dataset.previewEncounter === event.encounterId;
+  const open = new Set([...host.querySelectorAll('details[open]')].map(fold => fold.dataset.encounterSection));
+  const sorted = host.querySelector('th[aria-sort]');
+  const field = sorted?.querySelector('button')?.dataset.field;
+  host.dataset.previewEncounter = event.encounterId;
+  host.innerHTML = renderEncounterSummary(event, { preview: true });
+  if (!sameEncounter) return;
+  for (const fold of host.querySelectorAll('details[data-encounter-section]')) {
+    fold.open = open.has(fold.dataset.encounterSection);
+  }
+  if (field) {
+    const trigger = [...host.querySelectorAll('[data-field]')].find(button => button.dataset.field === field);
+    if (trigger) sortEncounterLedger(trigger, sorted.getAttribute('aria-sort'));
+  }
 }
 
 export function setEncounterStatus(message = '', type = 'info') {
@@ -149,83 +166,60 @@ export function setEncounterSubmitting(submitting) {
   button.textContent = submitting ? 'Wird gespeichert …' : button.dataset.idleLabel || 'Eintragen';
 }
 
-const STATUS_LABELS = ENCOUNTER_STATUS_LABELS;
-
-function renderRosterRow(participant) {
-  const initial = escapeMarkup((participant.name || '?').slice(0, 1));
-  return `<li data-status="${escapeMarkup(participant.status)}">
-    <span class="combat-encounter-roster-portrait">${participant.portrait ? `<img src="${escapeMarkup(participant.portrait)}" alt="">` : initial}</span>
-    <span class="combat-encounter-roster-name">${escapeMarkup(participant.name)}</span>
-    <span class="combat-encounter-roster-level">Stufe ${escapeMarkup(participant.level || 1)}</span>
-    <span class="combat-encounter-roster-status">${STATUS_LABELS[participant.status] || participant.status}</span>
-  </li>`;
-}
-
-function groupParticipantsByParty(participants = []) {
-  const order = [];
-  const byParty = new Map();
-  participants.forEach(participant => {
-    const key = participant.partyId || 'neutral';
-    if (!byParty.has(key)) {
-      byParty.set(key, { partyId: key, partyName: participant.partyName || key, members: [] });
-      order.push(key);
-    }
-    byParty.get(key).members.push(participant);
-  });
-  return order.map(key => byParty.get(key));
-}
-
-function renderRoster(participants = []) {
-  const parties = groupParticipantsByParty(participants);
-  if (!parties.length) return '';
-  const columns = parties.map(party => `<div class="combat-encounter-party">
-    <h4>${escapeMarkup(party.partyName)}</h4>
-    <ul>${party.members.map(renderRosterRow).join('')}</ul>
-  </div>`);
-  const withDividers = columns.reduce((acc, column, i) => (
-    i === 0 ? [column] : [...acc, '<span class="combat-encounter-vs">gegen</span>', column]
-  ), []);
-  return `<div class="combat-encounter-roster">${withDividers.join('')}</div>`;
-}
-
 function isCreaturePersistence(persistence = {}) {
   return persistence?.kind === 'creature' || persistence?.kind === 'scene-creature';
 }
 
-function renderLootRow(event, comment) {
+function renderLootRow(event, comment, history) {
   if (event.operation !== 'end') return '';
   const defeated = event.participants.filter(participant => participant.status === 'defeated' && isCreaturePersistence(participant.persistence));
   if (!defeated.length) return '';
-  const history = globalThis.getCachedCommentsForThread?.(comment.entryId) || [];
   const claimed = collectClaimedLootActorIds(history, event.encounterId);
   const lootable = defeated.filter(participant => !claimed.has(String(participant.actorId)));
   if (!lootable.length) return '';
   return `<div class="combat-encounter-loot-row">
-    <span class="combat-encounter-loot-label">Beute verfügbar</span>
+    <span class="combat-encounter-loot-label">${encounterIcon('beute')} Beute verfügbar</span>
     <div class="combat-encounter-loot-avatars">
       ${lootable.map(participant => `<button type="button" class="combat-encounter-loot-avatar" data-action="open-creature-loot" data-entry-id="${escapeMarkup(comment.entryId || '')}" data-encounter-id="${escapeMarkup(event.encounterId)}" data-actor-id="${escapeMarkup(participant.actorId)}" data-actor-name="${escapeMarkup(participant.name)}" data-actor-portrait="${escapeMarkup(participant.portrait || '')}" data-persistence-kind="${escapeMarkup(participant.persistence?.kind || '')}" data-persistence-record-id="${escapeMarkup(participant.persistence?.recordId || '')}" data-persistence-source-creature-id="${escapeMarkup(participant.persistence?.sourceCreatureId || '')}" title="Beute von ${escapeMarkup(participant.name)}" aria-label="Beute von ${escapeMarkup(participant.name)} öffnen">
         ${participant.portrait ? `<img src="${escapeMarkup(participant.portrait)}" alt="">` : escapeMarkup((participant.name || '?').slice(0, 1))}
-        <span class="combat-encounter-loot-badge" aria-hidden="true">🎒</span>
       </button>`).join('')}
     </div>
   </div>`;
 }
 
+const eventLabels = {
+  start: ['Kampf beginnt', 'auftakt'],
+  add: ['Verstärkung', 'verstaerkung'],
+  remove: ['Kampfliste geändert', 'abgang'],
+  end: ['Kampf beendet', 'abschluss']
+};
+
+function renderEventTools(event, comment) {
+  if (!comment.id) return '';
+  const id = escapeMarkup(comment.id);
+  return `<div class="encounter-tools">
+    <button type="button" class="combat-encounter-event-edit" data-action="edit-combat-encounter-text" data-comment-id="${id}" data-entry-id="${escapeMarkup(comment.entryId || '')}" data-title="${escapeMarkup(event.title)}" data-body="${escapeMarkup(event.body)}" title="Titel/Text bearbeiten" aria-label="Titel/Text bearbeiten"></button>
+    <button type="button" class="combat-encounter-event-delete" data-action="undo-mechanical-comment" data-comment-id="${id}" title="Löschen und zurücksetzen" aria-label="Löschen und zurücksetzen"></button>
+  </div>`;
+}
+
 export function renderCombatEncounterComment(comment = {}, index = 0) {
   const event = normalizeCombatEncounterEvent(comment.combatEncounter || comment);
-  const labels = { start: 'Kampf beginnt', add: 'Verstärkung', remove: 'Kampfliste geändert', end: 'Kampf beendet' };
-  const awards = event.experience.awards.map(award => `<li><b>${escapeMarkup(award.name)}</b><span>+${award.experience} EP · ${award.beforeExperience}→${award.afterExperience}${award.levelUpAvailable ? ` · Stufe ${award.availableLevel} verfügbar` : ''}</span></li>`).join('');
+  const [label, motif] = eventLabels[event.operation];
+  const comments = ['start', 'end'].includes(event.operation) ? globalThis.getCachedCommentsForThread?.(comment.entryId) || [] : [];
+  const active = event.operation === 'start' && getActiveCombatEncounter(comments)?.encounterId === event.encounterId;
   const divider = index > 0 ? '<div class="comment-divider"><span class="comment-divider-icon">*</span></div>' : '';
   return `${divider}<section class="combat-encounter-event" data-operation="${event.operation}">
-    <header><img src="${COMBAT_ENCOUNTER_ICON_URL}" alt=""><span>${labels[event.operation]}</span><strong>${escapeMarkup(event.title)}</strong>${comment.id ? `<button type="button" class="combat-encounter-event-edit" data-action="edit-combat-encounter-text" data-comment-id="${escapeMarkup(comment.id)}" data-entry-id="${escapeMarkup(comment.entryId || '')}" data-title="${escapeMarkup(event.title)}" data-body="${escapeMarkup(event.body)}" title="Titel/Text bearbeiten" aria-label="Titel/Text bearbeiten">✎</button><button type="button" class="combat-encounter-event-delete" data-action="undo-mechanical-comment" data-comment-id="${escapeMarkup(comment.id)}" title="Löschen und zurücksetzen" aria-label="Löschen und zurücksetzen">×</button>` : ''}</header>
-    ${event.body ? `<p>${escapeMarkup(event.body)}</p>` : ''}
-    ${event.operation === 'end' ? renderEncounterSummary(event, { comments: globalThis.getCachedCommentsForThread?.(comment.entryId) || [] }) : ''}
-    ${renderRoster(event.participants)}
+    <header class="encounter-heading">
+      ${encounterIcon(motif)}
+      <div><small>${label} · ${ENCOUNTER_TYPE_LABELS[event.combatType]}</small><strong>${escapeMarkup(event.title)}</strong></div>
+      ${renderEventTools(event, comment)}
+    </header>
+    ${event.body ? `<p class="encounter-narrative">${escapeMarkup(event.body)}</p>` : ''}
+    ${event.operation === 'end' ? renderEncounterSummary(event, { comments }) : renderRoster(event.participants, event.operation)}
     ${renderCombatEncounterStartApplications(event)}
-    ${awards ? `<div class="combat-encounter-awards"><strong>${event.experience.total} EP aus dem Sieg</strong><ul>${awards}</ul></div>` : ''}
-    ${event.operation === 'end' && !awards ? '<small>Es wurden keine EP vergeben.</small>' : ''}
-    ${renderLootRow(event, comment)}
-    ${event.operation === 'start' && getActiveCombatEncounter(globalThis.getCachedCommentsForThread?.(comment.entryId) || [])?.encounterId === event.encounterId ? renderEncounterActions(event, comment.entryId) : ''}
+    ${renderLootRow(event, comment, comments)}
+    ${active ? renderEncounterActions(event, comment.entryId) : ''}
   </section>`;
 }
 

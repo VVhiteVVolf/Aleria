@@ -1,0 +1,224 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-muehle",
+      "title": "Windmühle des Müllers",
+      "subtitle": "Getreide zu Mehl mahlen",
+      "type": "Verpachtete Windmühle",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/muehle.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/muehle.webp",
+      "icon": "⌂",
+      "symbol": "/Karten/assets/icons/hoforte/muehle-pin-v1.png",
+      "stamp": "Windmühle des Müllers",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "caer-ysgellfor-neddric",
+        "caer-ysgellfor-sairin"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Windmühle des Müllers",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/muehle.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Zuständig",
+              "Neddric Nanthelyn"
+            ],
+            [
+              "Aufgabe",
+              "Getreide zu Mehl mahlen"
+            ],
+            [
+              "Lage",
+              "Westlich der Palisade, jenseits des Bachs"
+            ],
+            [
+              "Verpächter",
+              "Burg Caer Ysgellfor"
+            ],
+            [
+              "Antrieb",
+              "Windflügel"
+            ],
+            [
+              "Herkunft des Korns",
+              "Ackerhöfe im Umland"
+            ],
+            [
+              "Wohnstube",
+              "Neddric, Gwenia, Peren und Sairin"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Westlich der Palisade mahlt Neddric das Korn der umliegenden Höfe. Sairin kennzeichnet die Säcke. Von hier bringen die Fuhrleute das Mehl durch das Südwesttor zur Bäckerei. Die ganze Familie wohnt an der Mühle.</p><p>Neddric kannte den Mahlgang schon als Junge, als sein Vater Maelor hier als Müllerknecht arbeitete. Heute pachtet er die Mühle von der Burg. Bei gutem Wind gehen die ersten Mehlsäcke noch am selben Tag mit den Wagen der Fuhrstelle durch das Südwesttor zu Gwenia und Peren.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-nanthelyn&amp;mode=view\">Zum Stammbaum der Nanthelyn</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof\">Ackerhof bei den Feldern</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-baeckerei\">Backstube von Gwenia</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof\">Annahme und Waage</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle&amp;thread=caer-ysgellfor-muehle%3A%3Asession%3Acaer-ysgellfor-muehle\">Vor der Mühlentür</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Windmühle des Müllers",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Windmühle des Müllers",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Getreide zu Mehl mahlen",
+            "emblem": "/Karten/assets/icons/hoforte/muehle-pin-v1.png",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Verpachtete Windmühle",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/muehle.webp",
+            "description": "<p>Neddric prüft das Korn und stellt die Steine ein. Unter seiner Anleitung lernt Sairin, die Lieferungen bis zur Rückgabe des Mehls auseinanderzuhalten.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Zuständig",
+                "value": "Neddric Nanthelyn"
+              },
+              {
+                "label": "Aufgabe",
+                "value": "Getreide zu Mehl mahlen"
+              },
+              {
+                "label": "Lage",
+                "value": "Westlich der Palisade, jenseits des Bachs"
+              },
+              {
+                "label": "Verpächter",
+                "value": "Burg Caer Ysgellfor"
+              },
+              {
+                "label": "Antrieb",
+                "value": "Windflügel"
+              },
+              {
+                "label": "Herkunft des Korns",
+                "value": "Ackerhöfe im Umland"
+              },
+              {
+                "label": "Wohnstube",
+                "value": "Neddric, Gwenia, Peren und Sairin"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "muehle",
+                "label": "Windmühle des Müllers",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Pacht und Mahlgang",
+                    "nodes": [
+                      {
+                        "id": "muehle-neddric",
+                        "title": "Neddric Nanthelyn",
+                        "subtitle": "Müller und Pächter der Windmühle",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddric.webp",
+                        "text": "<p>Als Junge begleitete Neddric seinen Vater Maelor zur Windmühle. Heute pachtet er sie von der Burg. Er kennt das Korn der umliegenden Höfe und lässt seine Tochter Sairin jede Fuhre kennzeichnen. Mit Gwenia und beiden Kindern wohnt er an der Mühle.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-neddric\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-nanthelyn&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Annahme und Sackzeichen",
+                    "nodes": [
+                      {
+                        "id": "muehle-sairin",
+                        "title": "Sairin Nanthelyn",
+                        "subtitle": "Müllerlehrling",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sairin.webp",
+                        "text": "<p>Sairin lernt bei ihrem Vater Neddric das Müllerhandwerk. Sie versieht die Säcke mit dem Zeichen des abliefernden Hofes und gleicht es bei der Abholung mit den Fuhrleuten ab.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-sairin\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-nanthelyn&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "muehle-dienste",
+          "pageTitle": "Korn und Mahlgang",
+          "guildServicesPage": true,
+          "guildServices": {
+            "title": "Korn und Mahlgang",
+            "introduction": "<p>Die Höfe bringen ihr Getreide in Säcken zur Mühlentür.</p>",
+            "services": [
+              {
+                "title": "Korn mahlen",
+                "description": "<p>Neddric prüft das angelieferte Korn und stellt die Mühlsteine für das Mehl der Backstube ein.</p>",
+                "icon": "./assets/caer-ysgellfor/services/mahlgang-v1.webp",
+                "scope": "Eine Lieferung des Hofes",
+                "terms": "Mahllohn nach Absprache mit Neddric"
+              },
+              {
+                "title": "Säcke kennzeichnen und ausgeben",
+                "description": "<p>Sairin ordnet der Fuhre das Zeichen des Hofes zu. Vor der Abfahrt gleicht sie jeden Mehlsack mit dem Fuhrmann ab.</p>",
+                "icon": "./assets/caer-ysgellfor/services/sackmarken-v1.webp",
+                "scope": "Annahme und Rückgabe derselben Lieferung",
+                "terms": "Mit dem Mahlauftrag vereinbaren"
+              }
+            ],
+            "process": "<p>Gebt bei der Abgabe an, wer das Mehl abholt und welche Säcke zur Backstube gehen.</p>",
+            "conditions": "<p>Bei Flaute ruht der Mahlgang. Den Abholtag bestätigt Neddric, sobald der Wind wieder trägt.</p>"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Vor der Mühlentür",
+          "commentThreadKey": "caer-ysgellfor-muehle",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/muehle.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-neddric",
+            "caer-ysgellfor-sairin"
+          ],
+          "sessionIntro": "<p>Die Flügel drehen sich wieder. Neddric zieht einen Sack unter das Vordach, während Sairin zwei hölzerne Zeichen nebeneinanderlegt. Die Einkerbungen stimmen überein. „Wem gehört denn der zweite Sack? Der Wagen vom Ackerhof ist gerade erst fort.“</p><p><strong>Hier anzutreffen</strong> Neddric Nanthelyn, Sairin Nanthelyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Verpachtete Windmühle · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

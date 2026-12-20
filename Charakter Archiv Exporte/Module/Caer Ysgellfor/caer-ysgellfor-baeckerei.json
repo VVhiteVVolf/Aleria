@@ -1,0 +1,344 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-baeckerei",
+      "title": "Bäckerei",
+      "subtitle": "Brot für die Burg und die Reisenden",
+      "type": "Backstube mit Verkauf",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/baeckerei.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/baeckerei.webp",
+      "icon": "⌂",
+      "symbol": "/Karten/assets/icons/orte/b-cker.png",
+      "stamp": "Bäckerei",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "caer-ysgellfor-gwenia",
+        "caer-ysgellfor-peren"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Bäckerei",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/baeckerei.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Zuständig",
+              "Gwenia Nanthelyn"
+            ],
+            [
+              "Aufgabe",
+              "Brot für die Burg und die Reisenden"
+            ],
+            [
+              "Lage",
+              "Hauptstraße östlich des Schafotts"
+            ],
+            [
+              "Mehl",
+              "Windmühle der Nanthelyn"
+            ],
+            [
+              "Abgabe",
+              "Burgküche und Verkauf am Backtisch"
+            ],
+            [
+              "Wohnort der Familie",
+              "An der Windmühle"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Gwenia Nanthelyn backt am Rand der Hauptstraße die Laibe für die Burgküche. Ihr Sohn Peren bereitet haltbares Brot für Reisende zu. Das Mehl kommt von der Windmühle vor der Palisade.</p><p>Noch im Dunkeln gehen Gwenia und Peren von der Windmühle durch das Südwesttor. Die erste Ofenhitze gehört den großen Laiben. Wenn Eluned das Brot für die Burgküche geholt hat, schiebt Peren die flachen Stücke Reisebrot zum Trocknen nach.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-nanthelyn&amp;mode=view\">Zum Stammbaum der Nanthelyn</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle\">Windmühle der Familie</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kraemerladen\">Maesrens Reisebedarf</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-baeckerei&amp;thread=caer-ysgellfor-baeckerei%3A%3Asession%3Acaer-ysgellfor-baeckerei\">Am heißen Backofen</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Bäckerei",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Bäckerei",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Brot für die Burg und die Reisenden",
+            "emblem": "/Karten/assets/icons/orte/b-cker.png",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Backstube mit Verkauf",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/baeckerei.webp",
+            "description": "<p>Gwenia legt mit Eluned den Bedarf der Küche fest, setzt den Teig an und bedient am Tisch. Ihr Sohn Peren heizt den Ofen und verantwortet das Reisebrot.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Zuständig",
+                "value": "Gwenia Nanthelyn"
+              },
+              {
+                "label": "Aufgabe",
+                "value": "Brot für die Burg und die Reisenden"
+              },
+              {
+                "label": "Lage",
+                "value": "Hauptstraße östlich des Schafotts"
+              },
+              {
+                "label": "Mehl",
+                "value": "Windmühle der Nanthelyn"
+              },
+              {
+                "label": "Abgabe",
+                "value": "Burgküche und Verkauf am Backtisch"
+              },
+              {
+                "label": "Wohnort der Familie",
+                "value": "An der Windmühle"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "baeckerei",
+                "label": "Bäckerei",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Meisterin und Inhaberin",
+                    "nodes": [
+                      {
+                        "id": "baeckerei-gwenia",
+                        "title": "Gwenia Nanthelyn",
+                        "subtitle": "Bäckermeisterin und Inhaberin der Backstube",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenia.webp",
+                        "text": "<p>Auf dem Hof ihrer Eltern lernte Gwenia, aus derselben Ernte kräftiges Alltagsbrot und haltbares Reisebrot zu backen. Früh geht sie von der Mühle durch das Südwesttor zur Backstube. Den Bedarf der Burgküche bespricht sie mit ihrer Schwägerin Eluned. Geburtsfamilie Talwrn.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-gwenia\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-nanthelyn&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Ofen und Reisebrot",
+                    "nodes": [
+                      {
+                        "id": "baeckerei-peren",
+                        "title": "Peren Nanthelyn",
+                        "subtitle": "Bäckergeselle",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/peren.webp",
+                        "text": "<p>Peren heizt den Ofen für seine Mutter Gwenia. Das Reisebrot vertraut sie ihm ganz an. Er hofft, eines Tages die Backstube zu übernehmen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-peren\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-nanthelyn&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "baeckerei-gueter",
+          "pageTitle": "Brot und Reiseproviant",
+          "tradeCatalogPage": true,
+          "tradeCatalog": {
+            "headerIcon": "./assets/zum-honigtoertchen/food/landbrot.png",
+            "title": "Brot und Reiseproviant",
+            "subtitle": "Aus der Backstube der Nanthelyn",
+            "allLabel": "Ganzes Angebot",
+            "searchPlaceholder": "Im Angebot suchen …",
+            "categories": [
+              {
+                "id": "brot",
+                "label": "Brot"
+              }
+            ],
+            "noteTitle": "Am Backtisch",
+            "noteText": "Gwenia stellt die bestellten Laibe für die Küche der Burg beiseite. Peren packt das hart gebackene Brot für die Reise in Leinen.",
+            "items": [
+              {
+                "priceMin": "2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "nanthelyn-landbrot",
+                "title": "Gwynthorer Landbrot",
+                "category": "brot",
+                "definitionCategory": "speisen",
+                "subtitle": "Brot aus Caer Ysgellfor",
+                "unit": "Ein Laib · etwa 700 g",
+                "status": "available",
+                "image": "./assets/zum-honigtoertchen/food/landbrot.png",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "imageFormat": "square",
+                "badge": "Backstube Nanthelyn",
+                "descriptionTitle": "Aus der Backstube",
+                "description": "<p>Ein runder Mischbrotlaib mit kräftig ausgebackener Kruste und weicher, unregelmäßiger Krume. Der Sauerteig ruht über Nacht; im heißen Backofen springt der eingeschnittene Laib weit auf. Ein alltägliches Brot für die Familientafel und den Reisebeutel.</p>",
+                "featuresTitle": "Zutaten & Ausführung",
+                "features": [
+                  {
+                    "text": "Weizen, Roggen, Sauerteig, Wasser und Salz"
+                  },
+                  {
+                    "text": "Ein Laib · etwa 700 g"
+                  }
+                ],
+                "originTitle": "Herkunft",
+                "origin": "Gwenia und Peren Nanthelyn · Mehl von der Windmühle vor der Palisade",
+                "usageTitle": "Genießen & Aufbewahren",
+                "usageTags": [
+                  "Am Backtag knusprig; später kräftig rösten oder zur Suppe reichen."
+                ],
+                "priceTitle": "Preis für die genannte Einheit",
+                "priceFill": 15,
+                "priceOptions": [],
+                "priceNote": "Für die angegebene Menge am Backtisch.",
+                "conditionsTitle": "Bestellung & Vorrat",
+                "conditions": "Nach Tagesvorrat. Größere Mengen mit Gwenia absprechen.",
+                "attributes": [],
+                "tags": [
+                  "Brot",
+                  "Nanthelyn"
+                ]
+              },
+              {
+                "priceMin": "2",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "nanthelyn-roggenlaib",
+                "title": "Dunkler Roggenlaib",
+                "category": "brot",
+                "definitionCategory": "speisen",
+                "subtitle": "Brot aus Caer Ysgellfor",
+                "unit": "Ein Laib · etwa 800 g",
+                "status": "available",
+                "image": "./assets/zum-honigtoertchen/food/roggenlaib.png",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageHeight": 320,
+                "imageFormat": "square",
+                "badge": "Backstube Nanthelyn",
+                "descriptionTitle": "Aus der Backstube",
+                "description": "<p>Dichtes, saftiges Roggenbrot mit dunkler Rinde und mild säuerlichem Duft. Der Laib wird erst nach dem Auskühlen angeschnitten, damit die Krume zusammenhält. Dünne Scheiben tragen Butter, Käse oder einen Löffel Honig.</p>",
+                "featuresTitle": "Zutaten & Ausführung",
+                "features": [
+                  {
+                    "text": "Roggen, Sauerteig, Wasser, Salz und wenig Kümmel"
+                  },
+                  {
+                    "text": "Ein Laib · etwa 800 g"
+                  }
+                ],
+                "originTitle": "Herkunft",
+                "origin": "Gwenia und Peren Nanthelyn · Mehl von der Windmühle vor der Palisade",
+                "usageTitle": "Genießen & Aufbewahren",
+                "usageTags": [
+                  "Kühl und trocken im Tuch verwahren; als haltbareres Tagesbrot geeignet."
+                ],
+                "priceTitle": "Preis für die genannte Einheit",
+                "priceFill": 15,
+                "priceOptions": [],
+                "priceNote": "Für die angegebene Menge am Backtisch.",
+                "conditionsTitle": "Bestellung & Vorrat",
+                "conditions": "Nach Tagesvorrat. Größere Mengen mit Gwenia absprechen.",
+                "attributes": [],
+                "tags": [
+                  "Brot",
+                  "Nanthelyn"
+                ]
+              },
+              {
+                "status": "available",
+                "imageFit": "contain",
+                "imagePosition": "center",
+                "imageFormat": "square",
+                "imageHeight": 290,
+                "descriptionTitle": "Beschreibung",
+                "originTitle": "Bezug",
+                "usageTitle": "Gebrauch",
+                "priceTitle": "Preis",
+                "priceFill": 25,
+                "conditionsTitle": "Verfügbarkeit",
+                "conditions": "Nach Tagesvorrat. Größere Mengen mit Gwenia absprechen.",
+                "priceMin": "0,35",
+                "priceMax": "",
+                "currencyCode": "KT",
+                "currencyLabel": "Kupfertaler",
+                "currencyIcon": "◈",
+                "id": "nanthelyn-hartbrot",
+                "title": "Hartbrot für den Weg",
+                "category": "brot",
+                "definitionCategory": "speisen",
+                "subtitle": "Brot aus Caer Ysgellfor",
+                "unit": "Vier kleine Stücke im Leinenstreifen",
+                "image": "./assets/caer-ysgellfor/goods/kraemerladen-hartbrot-v3.webp",
+                "description": "<p>Dichtes, trocken ausgebackenes Getreidebrot mit kräftiger Kruste. Die Stücke werden für den Weg in Leinen eingeschlagen.</p>",
+                "usageTags": [
+                  "Als Wegzehrung"
+                ],
+                "origin": "Gwenia und Peren Nanthelyn · Mehl von der Windmühle vor der Palisade",
+                "badge": "Backstube Nanthelyn",
+                "tags": [
+                  "Brot",
+                  "Nanthelyn"
+                ],
+                "priceNote": "Für die angegebene Menge am Backtisch."
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Am heißen Backofen",
+          "commentThreadKey": "caer-ysgellfor-baeckerei",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/baeckerei.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-gwenia",
+            "caer-ysgellfor-peren"
+          ],
+          "sessionIntro": "<p>Die Krusten der frischen Laibe knacken noch. Peren bricht ein Stück Reisebrot und legt die beiden Hälften auf das Leinentuch. „Probiert einmal.“ Gwenia zeigt auf den Korb neben der Tür. „Der geht zur Burgküche. Wie viele Tage seid ihr unterwegs?“</p><p><strong>Hier anzutreffen</strong> Gwenia Nanthelyn, Peren Nanthelyn.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Backstube mit Verkauf · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

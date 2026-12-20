@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261215/zeichen.json",
+  "prompt": "Create exactly ONE stand-alone EMPTY antique copper circular spell icon border for our Aleria handbook, square image, true transparent background. Match the precise two-tipped ring shared by the six emblems in reference one and around the mana drop in reference two. Use the same fine sepia outline, gleaming copper metal and ivory gold highlights, hand-painted illuminated spell book style, same thickness, SAME up-right and lower-left tapered ornamental tips, round proportions. Keep the ring completely empty. Entire inner opening must be pure transparency, so we can typeset a Roman numeral there later. All space outside the ring must be transparent too. One single isolated circular openwork copper rim centred; outside diameter about 84 percent of image width. No fill, no backing disc, no symbols, no number or text or letter, no gem, no blue, no leaf, no flame, no scroll, no feathers. No grid or multiples, no background, no cast shadows, no additional elements. Just one of the clean metal rings from the references.",
+  "styleReferences": [
+    "Magie/docs/zauberzeichen-20261218/originals/ressourcen-v1.png",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261218/originals/zaubergrad-v1.png",
+    "sha256": "ba6f08b6fb166b48e6d00f5777059f143e54fa1055351f360b982c6e03fdc255",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 1,
+  "rows": 1,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "spell-grade",
+      "motif": "open copper frame for Roman numerals",
+      "file": "Magie/assets/zauberzeichen/zeichen/spell-grade-v1.webp",
+      "crop": [
+        75,
+        44,
+        1064,
+        1100
+      ],
+      "sha256": "06d6efaaede5849f5d94eb0692234b7bc5924e9c499d0197858fa28a41804752"
+    }
+  ]
+}

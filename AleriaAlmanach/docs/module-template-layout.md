@@ -31,6 +31,25 @@ Arbeitskopie vorhanden ist, unter `AleriaAlmanach/modules/gestuet-caerthwyn/`
 die README und die Quellen `caerthwyn-rosters.mjs`, `caerthwyn-services.mjs`,
 `caerthwyn-horse-goods.mjs` und `caerthwyn-scenes.mjs` heranziehen.
 
+## Eine Garnitur mit mehreren Bildern
+
+Im Template „Handelsgut & Tiere“ (`trade-catalog`) hat die komplette Garnitur
+einen Eintrag in `tradeCatalog.items`. Seine Kennung entspricht der Set-Kennung.
+Die einzelnen Itembilder bleiben in der Bildsammlung separat zugeordnet.
+Einheit, Beschreibung, Preis und Kaufaktion gehören zur Garnitur.
+
+Das Feld „Bild“ enthält das Hauptbild (`image`). Unter „Weitere Bilder“
+lassen sich im Modul- und im Inline-Editor der Name des Hauptbilds
+(`imageTabLabel`) und zusätzliche Ansichten (`imageTabs`, jeweils `label`
+und `image`) eintragen. Für Kleidung zuerst den Torso zeigen, dann
+Kopfbedeckung und Handschuhe, soweit vorhanden, zuletzt das Paar Schuhe
+oder Stiefel. Ausgelassene Teile brauchen keine leeren Einträge.
+
+Ab zwei gültigen Bildern erscheinen die nummerierten Reiter unter dem Bild.
+Ein Klick auf das Bild öffnet die Itemkarte mit der ausgewählten Ansicht.
+Die Katalogsuche berücksichtigt die Bildnamen. Die Auswahl ist lokal und
+ändert weder das Hauptbild des Angebots noch den Kaufgegenstand.
+
 ## Zuständigkeiten
 
 - `modules/modal/modal-navigation.{js,css}`: Navigation und Aktionsmenü für Leseransicht und Inline-Bearbeitung. Bereits behandelte Tastaturereignisse eines Templates werden vom Modal nicht erneut verarbeitet.

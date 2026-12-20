@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/rhunon.json",
+  "character": {
+    "id": "caer-ysgellfor-rhunon",
+    "name": "Rhunon Cefnlas",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-rhunon",
+      "sources": [
+        {
+          "familyId": "haus-cefnlas",
+          "personId": "rhunon-cefnlas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-cefnlas&mode=view&person=rhunon-cefnlas",
+          "fingerprint": "{\"name\":\"Rhunon Cefnlas\",\"title\":\"Waffenknecht\",\"birth\":\"1718\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-cefnlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brenan-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--brenan-cefnlas\",\"name\":\"Brenan Cefnlas\"},{\"personId\":\"elleth-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--elleth-cefnlas\",\"name\":\"Elleth Cefnlas\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1718",
+      "death": "",
+      "houseId": "house-cefnlas",
+      "houseName": "Familie Cefnlas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "brenan-cefnlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cefnlas--brenan-cefnlas",
+            "name": "Brenan Cefnlas"
+          },
+          {
+            "personId": "elleth-cefnlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cefnlas--elleth-cefnlas",
+            "name": "Elleth Cefnlas"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhunon Cefnlas",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhunon Cefnlas"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "22 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Waffenknecht"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
+        "biographyTitle": "Waffenknecht",
+        "biographyText": "<p>Rhunon stammt aus Cenyr und ist ledig. Er meldet abgenutztes Dienstgerät bei Cefin und bringt kleinere Reparaturaufträge in die Werkstatt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    },
+    "taxonomyPath": "Cenyr"
+  }
+}

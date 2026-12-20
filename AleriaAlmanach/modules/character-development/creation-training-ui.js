@@ -34,7 +34,7 @@ export function renderCreationSkillsStep(draft,profile,preview) {
 
 function classIcon(template) {
   const icon=getCharacterArchiveEntryIconPresentation({kind:'class',name:template.label,data:template}).source;
-  return icon?`<img src="${escape(icon)}" alt="" loading="lazy" width="42" height="42">`:'';
+  return icon ? `<img src="${escape(icon)}" data-archive-icon-fallback="./public/assets/archive-handbook/werkzeuge/akte-klingen-v1.svg" alt="" loading="lazy" width="42" height="42">` : '';
 }
 function proficiencyChoices(draft,kind,suggested) {
   const own=draft.trainingChoices.proficiencies[kind]||[];

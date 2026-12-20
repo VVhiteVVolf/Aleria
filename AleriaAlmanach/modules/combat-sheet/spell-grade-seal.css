@@ -1,0 +1,15 @@
+.spell-grade-seal {
+  display: inline-grid;
+  place-items: center;
+  justify-self: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  padding: .2rem .08rem 0 0;
+  background: url("../../../Magie/assets/zauberzeichen/zeichen/spell-grade-v1.webp") center / contain no-repeat;
+  color: #48270f;
+  font: 700 1.28rem/1 Georgia, serif;
+  letter-spacing: -.04em;
+  text-shadow: 0 1px #fff3cc;
+}
+.spell-grade-seal:is([data-digits="3"], [data-digits="4"]) { font-size: 1rem; }
+.spell-grade-seal[data-digits="4"] { font-size: .88rem; }

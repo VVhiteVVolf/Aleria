@@ -1,0 +1,16 @@
+@import url("../../shared/handbook/handbook-ornaments.css");
+body { margin: 0; background: var(--hb-sheet); color: var(--handbook-ink); font: 1rem/1.5 var(--handbook-text); }
+a { color: inherit; text-decoration: none; }
+header { display: flex; justify-content: space-between; padding: 1rem max(1rem, (100% - 78rem)/2); background: var(--hb-cover); color: var(--handbook-light); }
+header a:hover { text-decoration: underline; }
+main { width: min(78rem, 94%); margin: 2rem auto; }
+h1, h2 { font: 700 clamp(2.1rem, 5vw, 3.4rem)/1.1 var(--handbook-display); margin: 0; }
+p { margin: .4rem 0 1rem; color: var(--handbook-muted); }
+nav { display: flex; gap: .35rem; flex-wrap: wrap; }
+nav a { font-size: .88rem; background: var(--hb-tab-face); padding: .35rem 1rem; border: 2px solid transparent; border-image: var(--hb-tab-frame); }
+h2 { display: flex; align-items: center; gap: .6rem; font-size: 1.65rem; padding: 1.4rem 0 .75rem; }
+h2::after { content: ''; flex: 1; height: 1px; background: #b89a66; }
+h2 a { order: 1; font-size: 1.1rem; padding: .2rem .75rem; }
+section div { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 8.15rem), 1fr)); gap: .45rem; }
+section div a { display: grid; align-content: start; justify-items: center; gap: .4rem; text-align: center; font-size: .87rem; background: #fffaf066; padding: .7rem .35rem; border: 1px solid #b68b474d; overflow-wrap: anywhere; }
+main a:is(:hover, :focus-visible) { background: var(--hb-tab-selected); outline: 1px solid #875a1e; }

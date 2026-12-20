@@ -1,0 +1,171 @@
+/* Die Buchseiten der Biographie bleiben auf den Charakterdialog begrenzt. */
+.cp-biography-panel {
+  --chapter-sign: var(--folio-biography);
+  padding: var(--folio-gutter);
+  gap: .55rem;
+}
+.cp-biography-toolbar {
+  align-items: center;
+  background: none;
+  border: 0;
+  padding: 0 0 .65rem;
+  border-bottom: 1px solid var(--handbook-page-rule);
+}
+.cp-biography-toolbar .char-field-hint { margin-top: .25rem; }
+.cp-biography-actions { min-width: 0; flex-shrink: 0; }
+@media (min-width: 1100px) and (min-height: 621px) {
+  .cp-biography-panel:has(.cp-biography-view) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+  .cp-biography-panel:has(.cp-biography-view) .cp-biography-toolbar {
+    padding: 0;
+    border: 0;
+  }
+  .cp-biography-editor:has(.cp-biography-view),
+  .cp-biography-view { display: contents; }
+  .cp-biography-view-toolbar { align-items: center; }
+  .cp-biography-view-render { grid-column: 1 / -1; }
+}
+.cp-biography-editor [data-cp-biography-action="import"] { --sign: var(--folio-import); }
+.cp-biography-editor [data-cp-biography-action="toggle-preview"] { --sign: var(--folio-biography); }
+.cp-biography-editor [data-cp-biography-action="toggle-maximize"] { --sign: var(--hb-icon-search); }
+.cp-biography-editor .char-save-btn:is([data-cp-biography-action="edit"], [data-cp-biography-action="create"]) {
+  --sign: var(--hb-icon-quill);
+}
+.cp-biography-editor .char-save-btn[data-cp-biography-action="finish"] { --sign: var(--hb-icon-check); }
+.cp-biography-empty {
+  overflow: auto;
+  justify-content: safe center;
+  background: var(--hb-sheet);
+  border: solid transparent 1px;
+  border-image: var(--hb-frame);
+}
+.cp-biography-empty h3 { font: 700 1.65rem/1.1 var(--handbook-display); }
+.cp-biography-empty p { color: var(--handbook-muted); opacity: 1; }
+.cp-biography-empty-icon {
+  width: 4.3rem;
+  flex: 0 0 4.3rem;
+  background: var(--folio-biography) center/contain no-repeat;
+}
+.cp-biography-view-render,
+.cp-biography-edit-body {
+  border: 1px solid var(--handbook-page-rule);
+  background: var(--hb-sheet);
+  box-shadow: 0 3px 10px #51290e10;
+}
+.cp-biography-view-render .biography-page {
+  min-height: 0;
+  background: transparent;
+}
+.cp-biography-view-render :is(.biography-left, .biography-right) {
+  background: #d3b5721f;
+  border-color: var(--handbook-page-rule);
+}
+.cp-biography-editor .biography-portrait {
+  border: 4px double var(--handbook-rim);
+  box-shadow: 0 3px 6px #40240e22;
+  flex-shrink: 0;
+}
+.cp-biography-editor .biography-section-title,
+.cp-biography-editor .biography-side-label {
+  font: 700 1.35rem/1.2 var(--handbook-display);
+  color: var(--handbook-ink);
+  text-transform: none;
+  letter-spacing: normal;
+}
+.cp-biography-editor .biography-side-label { font-size: 1.16rem; }
+.cp-biography-editor .biography-info-row {
+  grid-template-columns: minmax(0, .75fr) minmax(0, 1fr);
+}
+.cp-biography-editor .biography-info-row span {
+  color: var(--handbook-muted);
+  letter-spacing: normal;
+  text-transform: none;
+  font: 600 .84rem/1.3 var(--handbook-text);
+}
+.cp-biography-editor :is(.biography-ability, .biography-connection) strong {
+  font: 700 1.14rem/1.25 var(--handbook-display);
+}
+.cp-biography-editor .is-document-placeholder {
+  font-size: 0;
+  border: 0;
+  background: var(--hb-icon-scroll) center/contain no-repeat;
+}
+.cp-biography-editor .biography-ability strong a {
+  color: var(--handbook-wine);
+  text-underline-offset: .15em;
+}
+.cp-biography-edit-preview .biography-page { background: none; }
+.cp-biography-edit-divider { background: var(--hb-cover); }
+.cp-biography-edit-divider span {
+  color: var(--handbook-light);
+  font-size: .73rem;
+  opacity: 1;
+}
+.cp-biography-edit-form .biography-editor-group {
+  border-radius: 0;
+  border-color: var(--handbook-page-rule);
+  background: #fffaf066;
+}
+.cp-biography-edit-form .biography-editor-group > summary {
+  font: 700 1.15rem/1.25 var(--handbook-display);
+  color: var(--handbook-ink);
+}
+.cp-biography-edit-form .biography-editor-group[open] > summary { background: var(--hb-paper); }
+.cp-biography-edit-form :is(.inline-edit-input, .inline-edit-select, .inline-edit-textarea),
+.cp-biography-edit-form .module-editor-field :is(input, select, textarea, .module-rich-editor) {
+  min-width: 0;
+  background: #fffaf0a6;
+  color: var(--handbook-ink);
+  font: 400 .95rem/1.5 var(--handbook-text);
+}
+.cp-biography-edit-form :is(.module-editor-field label, .inline-edit-label) {
+  color: var(--handbook-muted);
+  font: 600 .86rem/1.3 var(--handbook-text);
+  text-transform: none;
+  letter-spacing: normal;
+}
+.cp-biography-edit-form .text-format-toolbar {
+  flex-wrap: wrap;
+  gap: .22rem;
+  background: var(--hb-paper);
+}
+.cp-biography-edit-form .text-format-btn {
+  height: 2rem;
+  min-width: 2rem;
+  padding: .18rem .34rem;
+  font-family: var(--handbook-text);
+  font-size: .82rem;
+  color: var(--handbook-ink);
+  border-color: var(--handbook-page-rule);
+  background: #fff8df75;
+}
+.cp-biography-edit-form .text-format-btn:hover {
+  border-color: var(--handbook-rim);
+  background: var(--handbook-panel);
+}
+@media (max-width: 900px) {
+  .cp-biography-panel { padding: .65rem; }
+  .cp-biography-toolbar { gap: .45rem; }
+  .cp-biography-actions,
+  .cp-biography-edit-toolbar {
+    flex-wrap: wrap;
+    gap: .35rem;
+  }
+  .cp-biography-actions button,
+  .cp-biography-editor .cp-biography-edit-toolbar button {
+    flex: 1 1 7rem;
+    padding: .28rem .4rem;
+    min-width: 0;
+    font-size: .95rem;
+  }
+  .cp-biography-edit-form { padding: .45rem; }
+  .cp-biography-edit-form .biography-editor-group__body { padding: .65rem; }
+  .cp-biography-edit-form .text-format-toolbar { position: static; }
+}
+@media (max-height: 680px) and (max-width: 900px), (max-height: 520px), (max-width: 640px) {
+  .cp-biography-panel { overflow-y: auto; }
+  .cp-biography-editor { flex: 1 0 19rem; }
+}

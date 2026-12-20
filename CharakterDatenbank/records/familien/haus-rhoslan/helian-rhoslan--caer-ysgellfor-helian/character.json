@@ -1,0 +1,281 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-helian",
+  "slug": "helian-rhoslan",
+  "identity": {
+    "name": "Helian Rhoslan",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-helian"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-rhoslan",
+      "label": "Familie Rhoslan"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-rhoslan",
+        "familyTitle": "Familie Rhoslan",
+        "personId": "helian-rhoslan",
+        "worldPersonId": "caer-ysgellfor-helian",
+        "houseId": "house-rhoslan",
+        "houseName": "Familie Rhoslan",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=helian-rhoslan",
+        "fingerprint": "{\"name\":\"Helian Rhoslan\",\"title\":\"Riemergeselle\",\"birth\":\"1721\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-rhoslan\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/helian.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"janric-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-janric\",\"name\":\"Janric Rhoslan\"},{\"personId\":\"oenella-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-oenella\",\"name\":\"Oenella Rhoslan\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-helian",
+      "documentIds": [
+        "caer-ysgellfor-helian"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-helian",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-rhoslan",
+        "personId": "helian-rhoslan",
+        "worldPersonId": "caer-ysgellfor-helian",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=helian-rhoslan"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/helian.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-helian"
+    ],
+    "contentHash": "880b34bc01023646106d9b875274d4cd4257cfac9bf049fc9120bfd48b1d4fe5"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-helian",
+        "name": "Helian Rhoslan",
+        "title": "Riemergeselle",
+        "role": "Riemergeselle",
+        "gender": "männlich",
+        "age": 19,
+        "birth": "1721",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helian.webp",
+        "bio": "Bei seiner Mutter Oenella näht Helian Zäume und setzt gerissene Zugriemen für die Fuhrstelle instand. Nach Feierabend gehen beide zur Stube am Gestüt zurück.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-helian"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-helian",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Helian Rhoslan",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Helian Rhoslan"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "19 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Riemergeselle"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Sattlerei und Riemerei"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Gestüt der Burg"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helian.webp",
+            "biographyTitle": "Riemergeselle",
+            "biographyText": "<p>Bei seiner Mutter Oenella näht Helian Zäume und setzt gerissene Zugriemen für die Fuhrstelle instand. Nach Feierabend gehen beide zur Stube am Gestüt zurück.</p>",
+            "documentsTitle": "Arbeitsort und Wohnort",
+            "documents": [
+              {
+                "title": "Sattlerei und Riemerei",
+                "text": "Sättel, Zaumzeug und Zuggeschirr",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-sattlerei"
+              },
+              {
+                "title": "Gestüt der Burg",
+                "text": "Aufzucht und Pflege der Pferde",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-helian",
+    "name": "Helian Rhoslan",
+    "title": "Riemergeselle",
+    "role": "Riemergeselle",
+    "gender": "männlich",
+    "age": 19,
+    "birth": "1721",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helian.webp",
+    "bio": "Bei seiner Mutter Oenella näht Helian Zäume und setzt gerissene Zugriemen für die Fuhrstelle instand. Nach Feierabend gehen beide zur Stube am Gestüt zurück.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-helian"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-helian",
+      "sources": [
+        {
+          "familyId": "haus-rhoslan",
+          "personId": "helian-rhoslan",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=helian-rhoslan",
+          "fingerprint": "{\"name\":\"Helian Rhoslan\",\"title\":\"Riemergeselle\",\"birth\":\"1721\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-rhoslan\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/helian.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"janric-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-janric\",\"name\":\"Janric Rhoslan\"},{\"personId\":\"oenella-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-oenella\",\"name\":\"Oenella Rhoslan\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1721",
+      "death": "",
+      "houseId": "house-rhoslan",
+      "houseName": "Familie Rhoslan",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "janric-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-janric",
+            "name": "Janric Rhoslan"
+          },
+          {
+            "personId": "oenella-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-oenella",
+            "name": "Oenella Rhoslan"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Helian Rhoslan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Helian Rhoslan"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "19 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Riemergeselle"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Sattlerei und Riemerei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Gestüt der Burg"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helian.webp",
+        "biographyTitle": "Riemergeselle",
+        "biographyText": "<p>Bei seiner Mutter Oenella näht Helian Zäume und setzt gerissene Zugriemen für die Fuhrstelle instand. Nach Feierabend gehen beide zur Stube am Gestüt zurück.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Sattlerei und Riemerei",
+            "text": "Sättel, Zaumzeug und Zuggeschirr",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-sattlerei"
+          },
+          {
+            "title": "Gestüt der Burg",
+            "text": "Aufzucht und Pflege der Pferde",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

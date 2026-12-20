@@ -67,6 +67,17 @@ function focusDialogInitialElement(dialog, selector) {
   if (focusTarget instanceof HTMLElement) focusTarget.focus({ preventScroll: true });
 }
 
+// A dialog may have been opened while the loading screen still held the focus.
+function restoreTopDialogFocus() {
+  const dialog = getTopActiveDialog();
+  if (!dialog) return false;
+  if (!dialog.contains(document.activeElement)) {
+    const state = _dialogFocusStack.find(item => item.id === dialog.id);
+    focusDialogInitialElement(dialog, state?.initialFocus || DIALOG_CONFIGS[dialog.id]?.initialFocus);
+  }
+  return true;
+}
+
 function activateDialog(overlayId, options = {}) {
   const dialog = document.getElementById(overlayId);
   if (!dialog) return;
@@ -81,7 +92,7 @@ function activateDialog(overlayId, options = {}) {
   if (!dialog.hasAttribute('aria-label') && config.label) dialog.setAttribute('aria-label', config.label);
 
   _dialogFocusStack = _dialogFocusStack.filter(item => item.id !== overlayId);
-  _dialogFocusStack.push({ id: overlayId, previousFocus });
+  _dialogFocusStack.push({ id: overlayId, previousFocus, initialFocus: options.initialFocus });
 
   const delay = Number.isFinite(options.delay) ? options.delay : 20;
   window.setTimeout(() => {

@@ -33,7 +33,10 @@ openSceneTradeDialog({threadId:model.state.threadId,entry,actorCharacterId:'pers
     plugin.onLoad({ filter: /.*/, namespace: 'trade-test' }, () => ({ contents: 'export function createSceneTradeService(){return globalThis.__tradeService;}', loader: 'js' }));
   } }] });
 await writeFile(resolve(output, 'layout-fixture.html'), `<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="/shared/handbook/handbook-ornaments.css">
 <link rel="stylesheet" href="/AleriaAlmanach/styles.css"><link rel="stylesheet" href="/AleriaAlmanach/styles/modal.css"><link rel="stylesheet" href="/AleriaAlmanach/styles/comments.css"><link rel="stylesheet" href="/AleriaAlmanach/styles/scene-trade.css">
+<link rel="stylesheet" href="/AleriaAlmanach/modules/dashboard/handbook/handbook-dialogs.css">
+<link rel="stylesheet" href="/AleriaAlmanach/modules/scene-elements/scene-dialogs-handbook.css">
 <title>Lokale Handelsfenster-Prüfung</title><main id="unchanged-scene">Die Szene bleibt hier unverändert.</main><script src="./layout-controller.js"></script></html>`);
 const server = await startChartQualityServer(root);
 let browser;

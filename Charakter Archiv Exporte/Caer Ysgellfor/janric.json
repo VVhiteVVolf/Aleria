@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/janric.json",
+  "character": {
+    "id": "caer-ysgellfor-janric",
+    "name": "Janric Rhoslan",
+    "title": "Gestütsmeister der Burg",
+    "role": "Gestütsmeister der Burg",
+    "gender": "männlich",
+    "age": 46,
+    "birth": "1694",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/janric.webp",
+    "bio": "Bei den Fuhrleuten seiner Familie lernte Janric, welche Pferde vor einem schweren Wagen ruhig bleiben. Er betreut die Reit- und Zugpferde der Burg und wohnt mit seiner Familie in der Stube am Stall.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-janric"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-janric",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Janric Rhoslan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Janric Rhoslan"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "46 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Gestütsmeister der Burg"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt der Burg"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Gestüt der Burg"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/janric.webp",
+        "biographyTitle": "Gestütsmeister der Burg",
+        "biographyText": "<p>Bei den Fuhrleuten seiner Familie lernte Janric, welche Pferde vor einem schweren Wagen ruhig bleiben. Er betreut die Reit- und Zugpferde der Burg und wohnt mit seiner Familie in der Stube am Stall.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Gestüt der Burg",
+            "text": "Aufzucht und Pflege der Pferde",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+          }
+        ]
+      }
+    }
+  }
+}

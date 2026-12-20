@@ -1,0 +1,273 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--craig--person-d5d7ade1",
+  "slug": "delyth-craig",
+  "identity": {
+    "name": "Delyth Craig",
+    "aliases": [],
+    "worldPersonId": "person--craig--person-d5d7ade1"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-craig",
+      "label": "Haus Craig"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-craig",
+        "familyTitle": "Haus Craig",
+        "personId": "person-d5d7ade1",
+        "worldPersonId": "person--craig--person-d5d7ade1",
+        "houseId": "house-craig",
+        "houseName": "Haus Craig",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-craig&mode=view&person=person-d5d7ade1",
+        "fingerprint": "{\"name\":\"Delyth Craig\",\"title\":\"\",\"birth\":\"1717\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-craig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craig/person-d5d7ade1-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-15bdeef7\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craig--person-15bdeef7\",\"name\":\"Sion Craig\"},{\"personId\":\"person-e6bd8a5b\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craig--person-e6bd8a5b\",\"name\":\"Rhael\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--craig--person-d5d7ade1",
+      "documentIds": [
+        "person--craig--person-d5d7ade1"
+      ],
+      "documents": [
+        {
+          "documentId": "person--craig--person-d5d7ade1",
+          "createdAt": "2026-12-19T23:54:49.915Z",
+          "updatedAt": "2026-12-19T23:54:49.915Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-craig",
+        "personId": "person-d5d7ade1",
+        "worldPersonId": "person--craig--person-d5d7ade1",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-craig&mode=view&person=person-d5d7ade1"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Craig-20261220/haus-craig/person-d5d7ade1.json",
+    "sourceExportedAt": "2026-12-19T23:54:49.915Z",
+    "sourceUpdatedAt": "2026-12-19T23:54:49.915Z",
+    "sourceDocumentIds": [
+      "person--craig--person-d5d7ade1"
+    ],
+    "contentHash": "7385bffd6e751f5156f66e37ccbd6e124e7e51417dac5ffecbf0182d4e6594b4"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "craig-almanach-20261220"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Delyth Craig",
+        "title": "",
+        "fraktion": "Haus Craig",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Gwynthor",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-19T23:54:49.915Z",
+        "updatedAt": "2026-12-19T23:54:49.915Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craig/person-d5d7ade1-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-craig/person-d5d7ade1-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-12-19T23:54:49.915Z",
+            "updatedAt": "2026-12-19T23:54:49.915Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--craig--person-d5d7ade1"
+        },
+        "genealogy": {
+          "worldPersonId": "person--craig--person-d5d7ade1",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1717",
+          "death": "",
+          "houseId": "house-craig",
+          "houseName": "Haus Craig",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-craig",
+              "personId": "person-d5d7ade1",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-19T23:54:49.915Z",
+              "lastSyncedAt": "2026-12-19T23:54:49.915Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-craig&mode=view&person=person-d5d7ade1",
+              "fingerprint": "{\"name\":\"Delyth Craig\",\"title\":\"\",\"birth\":\"1717\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-craig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craig/person-d5d7ade1-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-15bdeef7\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craig--person-15bdeef7\",\"name\":\"Sion Craig\"},{\"personId\":\"person-e6bd8a5b\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craig--person-e6bd8a5b\",\"name\":\"Rhael\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "person-15bdeef7",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--craig--person-15bdeef7",
+                "name": "Sion Craig"
+              },
+              {
+                "personId": "person-e6bd8a5b",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--craig--person-e6bd8a5b",
+                "name": "Rhael"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--craig--person-d5d7ade1",
+        "gender": "female",
+        "age": 23
+      }
+    ]
+  },
+  "character": {
+    "name": "Delyth Craig",
+    "title": "",
+    "fraktion": "Haus Craig",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-19T23:54:49.915Z",
+    "updatedAt": "2026-12-19T23:54:49.915Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-craig/person-d5d7ade1-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craig/person-d5d7ade1-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-12-19T23:54:49.915Z",
+        "updatedAt": "2026-12-19T23:54:49.915Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--craig--person-d5d7ade1"
+    },
+    "genealogy": {
+      "worldPersonId": "person--craig--person-d5d7ade1",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1717",
+      "death": "",
+      "houseId": "house-craig",
+      "houseName": "Haus Craig",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-craig",
+          "personId": "person-d5d7ade1",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-19T23:54:49.915Z",
+          "lastSyncedAt": "2026-12-19T23:54:49.915Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-craig&mode=view&person=person-d5d7ade1",
+          "fingerprint": "{\"name\":\"Delyth Craig\",\"title\":\"\",\"birth\":\"1717\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-craig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craig/person-d5d7ade1-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-15bdeef7\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craig--person-15bdeef7\",\"name\":\"Sion Craig\"},{\"personId\":\"person-e6bd8a5b\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craig--person-e6bd8a5b\",\"name\":\"Rhael\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "person-15bdeef7",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craig--person-15bdeef7",
+            "name": "Sion Craig"
+          },
+          {
+            "personId": "person-e6bd8a5b",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craig--person-e6bd8a5b",
+            "name": "Rhael"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--craig--person-d5d7ade1",
+    "gender": "female",
+    "age": 23
+  }
+}

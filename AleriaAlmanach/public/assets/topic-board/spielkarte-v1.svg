@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="90" viewBox="0 0 144 90" fill="none">
+  <!-- Neunteiliger Rahmen, Schnitt bei 30 px. Die mittleren Streifen tragen nur gerade Linien. -->
+  <defs>
+    <linearGradient id="gold" x2=".8" y2="1">
+      <stop stop-color="#fff1b7"/><stop offset=".33" stop-color="#c88c3f"/>
+      <stop offset=".59" stop-color="#ffe2a0"/><stop offset="1" stop-color="#9a642b"/>
+    </linearGradient>
+    <g id="ecke" stroke="#785023" stroke-linecap="round" stroke-linejoin="round" stroke-width=".9">
+      <path d="M1 1H28L20 3.6L13 3.2L9.2 7.5L7.5 9.2L3.2 13L3.6 20L1 28Z" fill="url(#gold)"/>
+      <path d="M8 9Q13 3 19 6Q23 8 25 6Q21 11 15 8Q16 10 14 12Q12 8 8 9ZM9 8Q3 13 6 19Q8 23 6 25Q11 21 8 15Q10 16 12 14Q8 12 9 8Z" fill="url(#gold)"/>
+      <path d="M7.6 8Q16 5 19 7M8 7.6Q5 16 7 19" stroke="#845422" stroke-width=".65"/>
+      <path d="M2.5 2.5L8 3.2L11 7L7 11L3.2 8Z" fill="url(#gold)"/>
+      <path d="M4.6 4.6L8.7 5.9L6 8.7Z" fill="#913a23"/>
+      <path d="M11 11L14 12L15 15L12 14Z" fill="url(#gold)"/>
+    </g>
+  </defs>
+  <rect x=".6" y=".6" width="142.8" height="88.8" stroke="#916636" stroke-width="1.2"/>
+  <rect x="1.8" y="1.8" width="140.4" height="86.4" stroke="#ffedba" stroke-width="1.2"/>
+  <path d="M13 4.5H131L139.5 13V77L131 85.5H13L4.5 77V13Z" stroke="#c29b62" stroke-width=".9"/>
+  <use href="#ecke"/>
+  <use href="#ecke" transform="translate(144 0) scale(-1 1)"/>
+  <use href="#ecke" transform="translate(0 90) scale(1 -1)"/>
+  <use href="#ecke" transform="translate(144 90) scale(-1 -1)"/>
+</svg>

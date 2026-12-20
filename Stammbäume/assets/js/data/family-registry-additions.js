@@ -1,6 +1,10 @@
 // Datum der ersten Aufnahme einer ausgearbeiteten Akte ins Projektregister.
 // Bei neuen Familien ergänzen, bei Überarbeitungen den bisherigen Eintrag beibehalten.
 const registeredOn = {
+  'haus-carn': '2026-12-20',
+  'haus-clogwyn': '2026-12-20',
+  'haus-corn': '2026-12-20',
+  'haus-craig': '2026-12-20',
   'haus-branwydd': '2026-12-15',
   'haus-glynnaer': '2026-12-08',
   'haus-llethwyn': '2026-12-08',

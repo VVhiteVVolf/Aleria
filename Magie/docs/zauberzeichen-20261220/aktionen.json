@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Each is a distinct individual pictogram. Large, rich color, chunky warm outlines.\nTop row left to right:\n1. empty spell slot, a vacant octagonal iron and pale blue gem socket with a clearly hollow middle.\n2. full spell slot, the same octagonal gold socket with a glowing light cyan gemstone fitted into it.\n3. single chunky polished emerald green arrow pointing straight UP.\n4. single chunky ruby red arrow pointing straight DOWN.\nMiddle row left to right:\n5. a pair of greek stage masks, a golden smiling mask and an ivory frowning mask.\n6. one open hand casting a bright golden star of magic floating over its palm.\n7. a single burning red arrow with a gold arrowhead flying diagonally up to the right, trailing fire.\n8. palm of one single open leather gloved hand, fingers upwards.\nBottom row left to right:\n9. a white hawk in fast flight with three short blue speed lines.\n10. a single tumbling bone white six-sided die with black pips.\n11. a single silver longsword pointing up against a horizontal wooden longbow.\n12. a golden rod glowing with three purple sparks around its tip.\nKeep the copper rims identical across all twelve emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/aktionen-v1.png",
+    "sha256": "a91c46935de09c9a4d3ee3b256502bb96bb8ce1d02b2cec6ab839dfc80d4544e",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "slot-empty",
+      "file": "AleriaAlmanach/public/assets/combat-profile-icons/spell-slot-empty.png",
+      "crop": [
+        28,
+        19,
+        319,
+        326
+      ],
+      "sha256": "7b1b04ab79046181b990b1271b0811d47fcdd5aaa81df6f8dd8424ed678cc58f"
+    },
+    {
+      "id": "slot-empty",
+      "file": "IconOrdner/IconsCharakterbogen/Interaktionen/Zauberslot Leer.png",
+      "crop": [
+        28,
+        19,
+        319,
+        326
+      ],
+      "sha256": "7b1b04ab79046181b990b1271b0811d47fcdd5aaa81df6f8dd8424ed678cc58f"
+    },
+    {
+      "id": "slot-full",
+      "file": "AleriaAlmanach/public/assets/combat-profile-icons/spell-slot-full.png",
+      "crop": [
+        390,
+        19,
+        319,
+        326
+      ],
+      "sha256": "1827a50fa9cafd43c2d45da2b80b4e4388cac66fbb7b81b2de0102760ef1dc36"
+    },
+    {
+      "id": "slot-full",
+      "file": "IconOrdner/IconsCharakterbogen/Interaktionen/Zauberplatz.png",
+      "crop": [
+        390,
+        19,
+        319,
+        326
+      ],
+      "sha256": "1827a50fa9cafd43c2d45da2b80b4e4388cac66fbb7b81b2de0102760ef1dc36"
+    },
+    {
+      "id": "slot-full",
+      "file": "IconOrdner/IconsCharakterbogen/Interaktionen/Zauberslot Voll.png",
+      "crop": [
+        390,
+        19,
+        319,
+        326
+      ],
+      "sha256": "1827a50fa9cafd43c2d45da2b80b4e4388cac66fbb7b81b2de0102760ef1dc36"
+    },
+    {
+      "id": "slot-full",
+      "file": "IconOrdner/IconsCharakterbogen/Interaktionen/Zauberslot.png",
+      "crop": [
+        390,
+        19,
+        319,
+        326
+      ],
+      "sha256": "1827a50fa9cafd43c2d45da2b80b4e4388cac66fbb7b81b2de0102760ef1dc36"
+    },
+    {
+      "id": "slot-full",
+      "file": "IconOrdner/Zauberkarten Icons/Ressourcen/Zauberslot.svg",
+      "crop": [
+        390,
+        19,
+        319,
+        326
+      ],
+      "sha256": "56eee62c875b1467ebc6b977b930ff91405a74322c58f7f8d62d48d1dad02d68"
+    },
+    {
+      "id": "advantage",
+      "file": "IconOrdner/IconsCharakterbogen/Interaktionen/Vorteil.png",
+      "crop": [
+        752,
+        19,
+        319,
+        326
+      ],
+      "sha256": "abd219a874402cbe16e7c8dd668c2b592b082875275a2b9ac44c2a771efa3de3"
+    },
+    {
+      "id": "advantage",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/advantage.webp",
+      "crop": [
+        752,
+        19,
+        319,
+        326
+      ],
+      "sha256": "ec8589f4641b2a34846d20cca2f0b7dd07e152282a4fb7519e58ab4de29903a5"
+    },
+    {
+      "id": "disadvantage",
+      "file": "IconOrdner/IconsCharakterbogen/Interaktionen/Nachteil.png",
+      "crop": [
+        1113,
+        19,
+        320,
+        326
+      ],
+      "sha256": "47ac0d739352a62d3ad72006ebb7b7b003b6e43d0347bf6bd9946fcc896dc943"
+    },
+    {
+      "id": "disadvantage",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/disadvantage.webp",
+      "crop": [
+        1113,
+        19,
+        320,
+        326
+      ],
+      "sha256": "6f1a50082f9097fde064b7e83a045f62ee307d5b7a82cbd376ebf1f5c88c33b8"
+    },
+    {
+      "id": "performance",
+      "file": "IconOrdner/IconsCharakterbogen/Interaktionen/Auftreten.png",
+      "crop": [
+        28,
+        381,
+        319,
+        326
+      ],
+      "sha256": "3c87952c0e9e5c6b75561bcfefbdac38cba51438d8e1d36e6c0f4c74d348d3f1"
+    },
+    {
+      "id": "magic-action",
+      "file": "AleriaAlmanach/public/assets/combat-profile-icons/magic-action.png",
+      "crop": [
+        390,
+        381,
+        319,
+        328
+      ],
+      "sha256": "ae37b68bc1c7f61c15f35c2b6a9066942e5061dc285b8816b59e4bd0defee034"
+    },
+    {
+      "id": "ranged-attack",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/NormalerFernangriff.png",
+      "crop": [
+        752,
+        381,
+        319,
+        328
+      ],
+      "sha256": "0c279d4d25a5f0a73a141eea5e2418b7ae873caae69b8bbb8f11836baec50071"
+    },
+    {
+      "id": "ranged-attack",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Angriff Fernkampf.svg",
+      "crop": [
+        752,
+        381,
+        319,
+        328
+      ],
+      "sha256": "147b398954b867aad5ed00991aecc18468e470dd2efd48cc29642d40faa2b088"
+    },
+    {
+      "id": "one-hand",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Einhändig.png",
+      "crop": [
+        1114,
+        381,
+        319,
+        328
+      ],
+      "sha256": "eba9b56210758d35228f1a26ca95e4d8abf758f6625c7d5178f6d11b2d55a872"
+    },
+    {
+      "id": "speed",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Schnelligkeit.png",
+      "crop": [
+        29,
+        743,
+        318,
+        326
+      ],
+      "sha256": "a3d6e640cd7647d3355811df19b0e402d239529e3b3b9a479b39c905d46086fd"
+    },
+    {
+      "id": "roll",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Wurf.png",
+      "crop": [
+        390,
+        743,
+        319,
+        326
+      ],
+      "sha256": "8ee21dde17b832b98be2db5932d97e4e5ef48213c9560e2888ba1358092210f1"
+    },
+    {
+      "id": "weapon-type",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Waffentype.png",
+      "crop": [
+        752,
+        743,
+        319,
+        326
+      ],
+      "sha256": "1e1c8b5e06af52903e518c95a02b47d4373de64957f2313bd337bdb5abffa2f6"
+    },
+    {
+      "id": "enchantment",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Verzauberung.png",
+      "crop": [
+        1115,
+        743,
+        318,
+        326
+      ],
+      "sha256": "8a2f94ab78848dc970aba546530993892ecfa132dbb7dc172c80f51c6e0797b0"
+    }
+  ]
+}

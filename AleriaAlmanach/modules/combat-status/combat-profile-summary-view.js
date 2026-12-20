@@ -1,5 +1,6 @@
-import { getCombatResourceIconPresentation } from '../combat/combat-resource-icons.js';
-import { renderCombatArsenalSummary } from './combat-profile-actions-view.js';
+import { getCombatResourceIconPresentation } from '../combat/combat-resource-icons.js?v=20261218-oekonomie-v1';
+import { renderSpellGradeSeal } from '../combat-sheet/spell-grade-seal.js';
+import { renderCombatArsenalSummary } from './combat-profile-actions-view.js?v=20261218-oekonomie-v1';
 import { renderCombatProfileAttributes, renderCombatProfileTraits } from './combat-profile-details-view.js';
 import { getCombatWeaponLoadout } from '../combat/combat-weapon-loadout.js';
 import { getDroppedCombatWeapon } from '../combat/combat-weapon-availability.js';
@@ -11,10 +12,11 @@ import { getCombatConditionGroups } from './combat-status-model.js?v=20260906-ef
 import { escapeCombatMarkup as e, formatCombatModifier as modifier, renderCombatIcon as image, renderCombatCondition as renderMiniProfileCondition } from '../combat-status/combat-status-view.js?v=20260906-effect-rolls-v1';
 export { escapeCombatMarkup, safeCombatImage } from '../combat-status/combat-status-view.js?v=20260906-effect-rolls-v1';
 
-export function renderCombatProfileResource(resource, { blocked = false, diamond = '' } = {}) {
+export function renderCombatProfileResource(resource, { blocked = false } = {}) {
   const icon = getCombatResourceIconPresentation(resource);
+  const sign = 'spellLevel' in icon ? renderSpellGradeSeal(icon.spellLevel) : image(icon.source, icon.fallback);
   return `<li class="${Number(resource.current) <= 0 ? 'is-depleted' : ''}${blocked ? ' is-blocked' : ''}" title="${e(resource.name)}${blocked ? ' · gesperrt' : ''}">
-    ${image(diamond || icon.source, icon.fallback)}<span>${e(resource.name)}${blocked ? '<small>Gesperrt</small>' : ''}</span><b>${e(resource.current)}/${e(resource.maximum)}</b></li>`;
+    ${sign}<span>${e(resource.name)}${blocked ? '<small>Gesperrt</small>' : ''}</span><b>${e(resource.current)}/${e(resource.maximum)}</b></li>`;
 }
 const renderResource = resource => renderCombatProfileResource(resource);
 

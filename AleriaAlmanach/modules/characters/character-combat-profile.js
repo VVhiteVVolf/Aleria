@@ -1,8 +1,8 @@
 import { refreshLearningBrowser } from '../character-development/learning-browser.js';
 import { renderAttributeIcon } from '../skill-checks/attribute-icon-registry.js?v=20261015-check-options-v1';
-import { renderCombatSheetHeader, renderCombatSheetPages } from '../combat-sheet/combat-sheet-pages.js';
+import { renderCombatSheetHeader, renderCombatSheetPages } from '../combat-sheet/combat-sheet-pages.js?v=20261218-handbuch-v1';
 import { renderCombatConditionPresetOptions, selectCombatConditionPreset } from '../combat-status/combat-condition-authoring.js';
-import { createCombatSheetWorkspace } from '../combat-sheet/combat-sheet-workspace.js';
+import { createCombatSheetWorkspace } from '../combat-sheet/combat-sheet-workspace.js?v=20261218-handbuch-v1';
 import { getEarnedClassPassiveFeatures } from '../classes/combat-passives/class-passive-curriculum.js';
 import { getDerwynFocusWeapons } from '../classes/combat-passives/derwyn-passives.js';
 const sheetWorkspace = createCombatSheetWorkspace();
@@ -13,8 +13,8 @@ import { describeCombatTriggerRule } from '../combat/ui/combat-rule-presentation
 const SKILL_PROFICIENCY_LABELS={none:'Ungeübt',trained:'Geübt',expertise:'Expertise'};
 import { renderDevelopmentShop, refreshDevelopmentShop } from '../character-development/development-ui.js';
 import { findDevelopmentArchiveDuplicate } from '../character-development/development-entry-reference.js';
-import { isCommittedDevelopmentSearch, updateDevelopmentPlan } from '../character-development/development-plan-input.js';
-import { renderDevelopmentOverview, handleDevelopmentAction } from '../character-development/development-overview.js';
+import { isCommittedDevelopmentInput, updateDevelopmentPlan } from '../character-development/development-plan-input.js?v=20261218-ausbildung-v1';
+import { renderDevelopmentOverview, handleDevelopmentAction } from '../character-development/development-overview.js?v=20261218-ausbildung-v1';
 import { describeConditionalEquipmentDefense } from '../character-equipment/equipment-stat-description.js';
 import {
   COMBAT_ATTRIBUTE_DEFINITIONS,
@@ -36,7 +36,7 @@ import {
   sanitizeCharacterCombatProfile
 } from '../combat/combat-profile-model.js?v=20260928-equipment-art-v4';
 import { openCombatEntryEditor } from '../combat/ui/combat-entry-editor.js?v=20261215-handbuch-v2';
-import { getCharacterSpellPresentation } from './character-spell-presentation.js?v=20260928-equipment-art-v4';
+import { getCharacterSpellPresentation } from './character-spell-presentation.js?v=20261220-zauberkarten-v1';
 import { renderEquipmentArtwork } from '../character-equipment/equipment-artwork-view.js?v=20260928-equipment-art-v4';
 import { projectEquipmentArtwork } from '../character-equipment/equipment-artwork.js?v=20260928-equipment-art-v4';
 import { updateCharacterSpellPresentations } from './character-spell-view.js?v=20260928-equipment-art-v4';
@@ -45,7 +45,8 @@ import {
   createCharacterLevelUpPlan,
   previewCharacterLevelUp
 } from '../combat/combat-level-up-model.js?v=20260928-equipment-art-v4';
-import { getCombatResourceIconPresentation } from '../combat/combat-resource-icons.js?v=20260803-composer-design-v1';
+import { getCombatResourceIconPresentation } from '../combat/combat-resource-icons.js?v=20261218-oekonomie-v1';
+import { renderSpellGradeSeal } from '../combat-sheet/spell-grade-seal.js';
 import { renderActionPoolProgression, renderLevelUpActionPools } from '../combat/ui/combat-action-progression-ui.js?v=20260905-resource-balance-v2';
 import { describeTechniqueDamage, resolveTechniqueDamageFormula } from '../combat/combat-technique-damage.js?v=20260905-party-combat-v1';
 import {
@@ -54,7 +55,7 @@ import {
   getRangeIconSource,
   getResolutionIconSource,
   getRollIconSource
-} from '../combat/combat-entry-icons.js?v=20260810-zauberkarten-icons-v1';
+} from '../combat/combat-entry-icons.js?v=20261218-oekonomie-v1';
 import { getCharacterSheetEntryIconPresentation } from '../character-archive/character-archive-icons.js?v=20260928-equipment-art-v4';
 import {
   findSpellSlotResourceId,
@@ -62,8 +63,8 @@ import {
   getSpellLevelLabel,
   getSpellSlotLevel,
   isSpellSlotResource
-} from '../combat/combat-spell-slots.js?v=20260803-character-creation-v1';
-import { openCharacterCombatSetup } from './character-combat-setup.js?v=20260928-equipment-art-v4';
+} from '../combat/combat-spell-slots.js?v=20261218-siegel-v1';
+import { openCharacterCombatSetup } from './character-combat-setup.js?v=20261218-ausbildung-v1';
 import { getCenyrCharacterClassSummary } from '../classes/cenyr/cenyr-class-sheet.js?v=20260909-dragon-parent-v2';
 import { getAutofilledCenyrCombatProfile } from '../classes/cenyr/cenyr-combat-profile-autofill.js?v=20260928-equipment-art-v4';
 import { resolveCenyrTechniqueWeaponRules } from '../classes/cenyr/cenyr-technique-weapon-rules.js?v=20260909-dragon-parent-v2';
@@ -74,7 +75,7 @@ import {
   synchronizeEquipmentFromInventory
 } from '../character-equipment/character-equipment-sync.js?v=20260905-draig-equipment-v1';
 
-import { mountCharacterCombatStatus } from './character-combat-status.js?v=20260928-equipment-art-v4';
+import { mountCharacterCombatStatus } from './character-combat-status.js?v=20261218-oekonomie-v1';
 import { renderCharacterGameplayGuideLink } from './gameplay-guide-link.js';
 import { renderCharacterSkillIcon, updateCharacterSkillIcon } from './character-skill-icons.js?v=20261015-skill-icons-v1';
 
@@ -333,10 +334,10 @@ function renderLevelUpDialog(profile) {
           <div><small>Aktuell</small><strong>Stufe ${preview.before?.level ?? 30}</strong></div>
           <span aria-hidden="true">→</span>
           <div><small>Danach</small><strong data-development-role="target-level">${preview.after ? (preview.after.levelKind === 'special' ? `Gesamt ${preview.after.level} · Sonder ${preview.after.specialLevels}` : `Stufe ${preview.after.level}`) : 'Maximum erreicht'}</strong></div>
-          <p>Der Vorgang ändert zunächst nur den Entwurf. Dauerhaft wird er erst über <b>Figur speichern</b>. <button type="button" data-learning-jump>Zum Punktekauf ↓</button></p>
+          <p>Der Vorgang ändert zunächst nur den Entwurf. Dauerhaft wird er erst über <b>Figur speichern</b>. <button type="button" data-learning-jump>Zum Punktekauf</button></p>
         </section>
 
-        <section class="cp-level-up-section">
+        <section class="cp-level-up-section cp-level-up-progress">
           <div class="cp-level-up-section-head"><div><span>Fortschritt</span><h4>Erfahrung &amp; Trefferpunkte</h4></div><small>TP werden vor dem Anwenden vollständig vorgerechnet.</small></div>
           <div class="cp-level-up-fields">
             <label><span>Ziel-Gesamtstufe (auch mehrere auf einmal)</span><input type="number" min="${preview.before.level}" max="30" data-level-up-path="targetLevel" value="${plan.targetLevel}"><small>Gleiche Stufe: nur Ausbildung und Traits bearbeiten.</small></label>
@@ -348,21 +349,35 @@ function renderLevelUpDialog(profile) {
           </div>
         </section>
 
-        <section class="cp-level-up-section">
+        <section class="cp-level-up-section cp-level-up-gains">
           <div class="cp-level-up-section-head"><div><span>Freie Steigerung</span><h4>Attribute</h4></div><small>Empfehlung und freie Verteilung</small></div>
           <p data-development-role="attributes">Empfehlung: ${attributePointAllowance} Punkte. Die Verteilung ist frei und kann von der Empfehlung abweichen.</p>
-          <div class="cp-level-up-attributes">${profile.attributes.map(attribute => `<label><span>${escapeMarkup(attribute.label)} <b>${attribute.score}</b></span><input type="number" min="0" max="10" data-level-up-attribute="${attribute.key}" value="${plan.attributeIncreases[attribute.key]}"><small>+ Punkte</small></label>`).join('')}</div>
+          <div class="cp-level-up-attributes">
+            ${profile.attributes.map(attribute => `<label>
+              ${renderAttributeIcon(attribute, { className: 'cp-level-up-medallion', size: 40 })}
+              <span>${escapeMarkup(attribute.label)} <b>${attribute.score}</b></span>
+              <input type="number" min="0" max="10" data-level-up-attribute="${attribute.key}" value="${plan.attributeIncreases[attribute.key]}">
+              <small>+ Punkte</small>
+            </label>`).join('')}
+          </div>
         </section>
 
         ${renderLevelUpActionPools(preview)}
-        ${profile.resources.length ? `<section class="cp-level-up-section">
+        ${profile.resources.length ? `<section class="cp-level-up-section cp-level-up-supplies">
           <div class="cp-level-up-section-head"><div><span>Kernressourcen</span><h4>Vorräte steigern</h4></div><small>Aktuell und Maximum können getrennt wachsen.</small></div>
-          <div class="cp-level-up-resources">${profile.resources.filter(resource => !isSpellSlotResource(resource, profile.magic.slotResourceIds) && !["action", "bonus-action", "reaction", "special-action", "aura-focus"].includes(resource.id)).map(resource => `<div><strong>${escapeMarkup(resource.name)}</strong><small>${resource.current} / ${resource.maximum}</small><label>Aktuell +<input type="number" min="-9999" max="9999" data-level-up-resource="${escapeMarkup(resource.id)}" data-level-up-resource-property="current" value="${plan.resourceIncreases[resource.id]?.current ?? 0}"></label><label>Maximum +<input type="number" min="-9999" max="9999" data-level-up-resource="${escapeMarkup(resource.id)}" data-level-up-resource-property="maximum" value="${plan.resourceIncreases[resource.id]?.maximum ?? 0}"></label></div>`).join('')}</div>
+          <div class="cp-level-up-resources">
+            ${profile.resources.filter(resource => !isSpellSlotResource(resource, profile.magic.slotResourceIds) && !["action", "bonus-action", "reaction", "special-action", "aura-focus"].includes(resource.id)).map(resource => `<div>
+              <strong>${renderResourceIcon(resource)}${escapeMarkup(resource.name)}</strong>
+              <small>${resource.current} / ${resource.maximum}</small>
+              <label>Aktuell +<input type="number" min="-9999" max="9999" data-level-up-resource="${escapeMarkup(resource.id)}" data-level-up-resource-property="current" value="${plan.resourceIncreases[resource.id]?.current ?? 0}"></label>
+              <label>Maximum +<input type="number" min="-9999" max="9999" data-level-up-resource="${escapeMarkup(resource.id)}" data-level-up-resource-property="maximum" value="${plan.resourceIncreases[resource.id]?.maximum ?? 0}"></label>
+            </div>`).join('')}
+          </div>
         </section>` : ''}
 
         ${renderDevelopmentShop(profile, preview)}
 
-        <section class="cp-level-up-section">
+        <section class="cp-level-up-section cp-level-up-manual">
           <div class="cp-level-up-section-head"><div><span>Optional</span><h4>Neue Freischaltungen</h4></div><small>Leere Namen werden ignoriert.</small></div>
           <div class="cp-level-up-unlocks">
             <details><summary>Neue Fertigkeit</summary><div class="cp-level-up-fields">
@@ -665,15 +680,6 @@ function getActivationLabel(value) {
   })[value] || value || 'Aktion';
 }
 
-function getResolutionLabel(spell) {
-  if (spell.resolutionType === 'saving-throw') {
-    const attribute = COMBAT_ATTRIBUTE_DEFINITIONS.find(entry => entry.key === spell.saveAttribute)?.label || 'Attribut';
-    return `${attribute}-Rettungswurf${spell.halfDamageOnSave ? ' · halber Schaden bei Erfolg' : ''}`;
-  }
-  if (spell.resolutionType === 'automatic') return 'Automatische Wirkung';
-  return 'Zauberangriff';
-}
-
 function renderCardProperty(iconSource, label, value, valueRole = '') {
   if (!String(value || '').trim()) return '';
   return `<div class="cp-card-property">${renderPropertyIcon(iconSource)}<div><span>${escapeMarkup(label)}</span><strong${valueRole ? ` data-role="${escapeMarkup(valueRole)}"` : ''}>${escapeMarkup(value)}</strong></div></div>`;
@@ -816,19 +822,24 @@ function renderCheats(profile) {
   </section>`;
 }
 
+function renderSpellGrade(resource) {
+  const level = getSpellSlotLevel(resource);
+  const available = resource.maximum > 0;
+  return `<article class="cp-sheet-spell-grade" data-spell-slot-level="${level ?? ''}" data-available="${available}">
+    ${renderSpellGradeSeal(level)}
+    <strong>${available ? 'Freigeschaltet' : 'Noch gesperrt'}</strong>
+  </article>`;
+}
+
 function renderSpellSlotProfile(profile) {
   const slots = getOrderedSpellSlotResources(profile.resources, profile.magic.slotResourceIds);
   const manaName = profile.resources.find(resource => resource.id === profile.magic.manaResourceId)?.name || 'Mana';
   return `<section class="cp-sheet-spell-slots" aria-label="Freigeschaltete Zaubergrade">
     <div class="cp-sheet-subhead"><div><strong>Zaubergrade I–X</strong><small>Freischaltung durch die Charakterstufe · Anwendungen kosten ${escapeMarkup(manaName)}</small></div></div>
     <div class="cp-sheet-spell-slot-grid"><div class="cp-sheet-cantrip-slot" data-spell-slot-level="0">
-      <span class="cp-sheet-resource-icon-frame" aria-hidden="true"><span class="cp-sheet-resource-icon-fallback">∞</span></span>
+      ${renderSpellGradeSeal(0)}
       <span>Zaubertricks</span><strong>1 ${escapeMarkup(manaName)} je Anwendung</strong>
-    </div>${slots.map(resource => `<article class="cp-sheet-spell-grade" data-spell-slot-level="${getSpellSlotLevel(resource) || ''}">
-      ${renderResourceIcon(resource)}
-      <span>${escapeMarkup(getSpellLevelLabel(getSpellSlotLevel(resource)))}</span>
-      <strong>${resource.maximum > 0 ? 'Freigeschaltet' : 'Noch gesperrt'}</strong>
-    </article>`).join('')}</div>
+    </div>${slots.map(renderSpellGrade).join('')}</div>
   </section>`;
 }
 
@@ -855,7 +866,7 @@ function renderSpellCard(spell, manaName, profile) {
       <section><h5>Eigenschaften</h5><div class="cp-card-property-grid cp-spell-property-grid">
         ${renderCardProperty(getActivationIconSource(spell.activationType), 'Kosten', costLabel, 'spell-cost-value')}
         ${renderCardProperty(getRollIconSource(presentation.damage.formula, presentation.damage.damageType), 'Wirkung / Wurf', presentation.damage.label, 'spell-damage-value')}
-        ${renderCardProperty(getResolutionIconSource(spell), 'Auflösung', getResolutionLabel(spell))}
+        ${renderCardProperty(getResolutionIconSource(spell), 'Auflösung', presentation.resolution)}
         ${renderCardProperty(getRangeIconSource(), 'Reichweite', spell.range || 'Zauberreichweite')}
         ${renderCardProperty(getDurationIconSource(spell), 'Dauer', [spell.duration, spell.concentration ? 'Konzentration' : ''].filter(Boolean).join(' · ') || 'Sofort')}
       </div></section>
@@ -1307,7 +1318,7 @@ document.addEventListener('input', event => {
 document.addEventListener('change', event => {
   const target = event.target;
   if (!target?.closest?.('#cp-tab-combat')) return;
-  if (isCommittedDevelopmentSearch(levelUpState?.plan, target)) return;
+  if (isCommittedDevelopmentInput(levelUpState?.plan, target)) return;
   if (target.matches('[data-combat-condition-preset]')) {
     const id = target.dataset.combatConditionPreset;
     const index = draftProfile.conditions.findIndex(condition => condition.id === id);

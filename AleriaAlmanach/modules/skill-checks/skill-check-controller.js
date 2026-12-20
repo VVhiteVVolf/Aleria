@@ -1,10 +1,9 @@
 import { getChallengeCheckRule } from '../herausforderung/herausforderung-check-policy.js?v=20261016-check-policy-v1';
 import { withClassPassivePeriods } from '../classes/combat-passives/class-passive-periods.js';
 import { withResolvedChallengeTarget } from '../herausforderung/herausforderung-target.js?v=20261016-check-policy-v1';
-import { renderChallengeManeuverReceipts, formatChallengeStandaloneRewards } from '../herausforderung/herausforderung-maneuver-receipts-view.js';
-import { getChallengeNarration, isChallengeResolution } from '../herausforderung/herausforderung-narration.js';
-import { renderSkillAttemptHeader, renderSkillAttemptBreakdown, renderSkillRecordedRoll } from './skill-attempt-view.js?v=20261016-check-policy-v1';
-import { renderSkillSaveContext, describeSkillSaveContext } from './skill-save-context-view.js';
+import { renderSkillEvaluation } from './skill-evaluation-view.js';
+import { renderSkillAttemptHeader, renderSkillAttemptBreakdown } from './skill-attempt-view.js?v=20261016-check-policy-v1';
+import { renderSkillSaveContext } from './skill-save-context-view.js';
 import { collectSkillSupportOptions, selectSkillSupportDefaults, skillSupportOptionKey } from './skill-support-options.js?v=20261119-animal-speech-v1';
 import { getCheckDescription } from './skill-check-guidance.js?v=20261015-check-options-v1';
 import { describeCheckModifierSource } from './attribute-check-model.js?v=20261015-check-options-v1';
@@ -31,7 +30,6 @@ import {
   getSkillDefinition,
   getChecksForCommentKind,
   getCheckDefinition,
-  isSuccessfulSkillOutcome,
   normalizeMechanicMode,
   normalizeSkillChallenge,
   normalizeSkillCheckSettings,
@@ -743,65 +741,6 @@ async function narrateCommittedMechanics(mechanics = {}) {
   return narrations;
 }
 
-function getOutcomeLabel(outcome) {
-  if (outcome === 'critical-success') return 'Kritischer Erfolg';
-  if (outcome === 'success') return 'Erfolg';
-  if (outcome === 'critical-failure') return 'Kritischer Fehlschlag';
-  return 'Fehlschlag';
-}
-
-const HERAUSFORDERUNG_TIER_LABELS = {
-  'kritischer-erfolg': 'Kritischer Erfolg',
-  erfolg: 'Erfolg',
-  knapp: 'Knappes Scheitern',
-  deutlich: 'Deutliches Scheitern'
-};
-
-function renderEvaluation(source = {}) {
-  const resolution = source.skillResolution || source.resolution;
-  if (!resolution?.resolutionId) return '';
-  const outcomeLabel = resolution.herausforderungLabel || HERAUSFORDERUNG_TIER_LABELS[resolution.herausforderungTier] || getOutcomeLabel(resolution.outcome);
-  const sourceLabel = resolution.narration?.source === 'aleria-gpt' ? 'AleriaGPT-Auswertung' : 'Systemauswertung · ohne KI';
-  const affinity = Number(resolution.affinityModifier || 0);
-  const rewardReceipt = formatChallengeStandaloneRewards(resolution.herausforderungReward, resolution.herausforderungCombatResults);
-  const challenge = isChallengeResolution(resolution);
-  const narrative = challenge ? getChallengeNarration(resolution) : resolution.narration?.text || '';
-  const custom = Number(resolution.customModifier || 0);
-  const ruleModifier = Number(resolution.ruleModifier || 0);
-  const challengeModifier = Number(resolution.challengeModifier || 0);
-  const ruleLedger = (Array.isArray(resolution.ruleApplications) ? resolution.ruleApplications : []).map(rule => (
-    `<span class="skill-rule-ledger"><b>${escapeHtml(rule.sourceActorName || 'Regelquelle')} · ${escapeHtml(rule.ruleName)}</b><small>${escapeHtml(rule.before?.total ?? rule.before?.modifier ?? '')} → ${escapeHtml(rule.after?.total ?? rule.after?.modifier ?? '')}</small></span>`
-  )).join('');
-  const ruleCosts = (Array.isArray(resolution.ruleResourceSnapshots) ? resolution.ruleResourceSnapshots : []).flatMap(snapshot => (snapshot.changes || []).map(change => `<span>${escapeHtml(snapshot.sourceActorName || 'Unterstützung')} · ${escapeHtml(change.name || 'Ressource')}: <b>${escapeHtml(change.before)} → ${escapeHtml(change.after)}</b></span>`)).join('');
-  const abilityCosts = (Array.isArray(resolution.ruleAbilitySnapshots) ? resolution.ruleAbilitySnapshots : []).map(snapshot => `<span>${escapeHtml(snapshot.change?.name || 'Fähigkeit')}: <b>${escapeHtml(snapshot.change?.before ?? '')} → ${escapeHtml(snapshot.change?.after ?? '')}</b> Nutzungen</span>`).join('');
-  const opposedDefense = resolution.opposedDefense
-    ? `<span>Gegenprobe: <b>${escapeHtml(resolution.opposedDefense.actorName)} · passive ${escapeHtml(resolution.opposedDefense.skillName)} ${escapeHtml(resolution.opposedDefense.passiveTotal)}</b></span>`
-    : '';
-  return `
-    <aside class="skill-evaluation${challenge ? ' is-challenge' : ''}" data-state="${escapeHtml(resolution.herausforderungTier || resolution.outcome || 'failure')}" aria-label="Fertigkeitsauswertung">
-      <div class="skill-evaluation-heading"><span>Probenauswertung</span><strong>${escapeHtml(outcomeLabel)}</strong></div>
-      ${resolution.animalSpeechAdvantage ? '<div class="skill-animal-speech-note">Tiersprache · Vorteil auf Mit Tieren umgehen</div>' : ''}
-      <p>${escapeHtml(narrative)}</p>
-      ${challenge ? '<details class="skill-evaluation-details"><summary>Wurf &amp; Auswirkungen ansehen</summary>' : ''}
-      <div class="skill-evaluation-mechanics">
-        ${renderSkillRecordedRoll(resolution)}
-        ${describeSkillSaveContext(resolution) ? `<span>${escapeHtml(describeSkillSaveContext(resolution))}</span>` : ''}
-        <span><b>${escapeHtml(resolution.total)}</b> ${escapeHtml(resolution.skillName)}</span>
-        <span>gegen <b>SG ${escapeHtml(resolution.difficulty)}</b></span>
-        ${opposedDefense}
-        <span>Bogen ${Number(resolution.profileModifier) >= 0 ? '+' : ''}${escapeHtml(resolution.profileModifier)}${custom ? ` · frei ${custom >= 0 ? '+' : ''}${escapeHtml(custom)}` : ''}${affinity ? ` · Lösung ${affinity >= 0 ? '+' : ''}${escapeHtml(affinity)}` : ''}${ruleModifier ? ` · Regeln ${ruleModifier >= 0 ? '+' : ''}${escapeHtml(ruleModifier)}` : ''}</span>
-        ${challengeModifier ? `<span>Ansatz-Malus: <b>${escapeHtml(challengeModifier)}</b> · ${escapeHtml(resolution.challengeModifierReason || 'Vom Ersteller festgelegt')}</span>` : ''}
-        ${ruleLedger}
-        ${ruleCosts}
-        ${abilityCosts}
-        ${rewardReceipt ? `<span class="skill-reward-receipt">${isSuccessfulSkillOutcome(resolution.outcome) ? 'Belohnung' : 'Folgen'}: <b>${escapeHtml(rewardReceipt)}</b></span>` : ''}
-      </div>
-      ${renderChallengeManeuverReceipts(resolution.herausforderungCombatResults)}
-      <div class="skill-evaluation-source">${escapeHtml(sourceLabel)}</div>
-      ${challenge ? '</details>' : ''}
-    </aside>`;
-}
-
 function renderChallengeStatus(segment = {}) {
   const challenge = normalizeSkillChallenge(segment.skillChallenge);
   if (!challenge?.id) return '';
@@ -878,7 +817,7 @@ globalThis.AleriaSkillChecks = Object.freeze({
     finally { closeResolutionDialog(); }
   },
   narrateCommittedMechanics,
-  renderEvaluation,
+  renderEvaluation: source => renderSkillEvaluation(source, escapeHtml),
   renderChallengeStatus,
   setRenderContext(comments = []) {
     revealedChallengeIds = collectRevealedChallengeIds(comments);

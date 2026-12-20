@@ -13,11 +13,13 @@ export const CELTIGERNS_WACHT_REGION_EMBLEMS = Object.freeze({
     Rhosmere: 'assets/images/regions/rhosmere.png',
     // Neue Sitz-Wappen liegen in einer nach der Orts-Hierarchie verschachtelten Ordnerstruktur.
     Aberllan: 'assets/images/regions/Cenyr/Celtigerns Wacht/Camruisge/Aberllan.png',
+    'Caer Gwaunhir': 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Gwaunhir.png',
     Gwaulwyn: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Gwaulwyn.png',
     Lynthor: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Lynthor.png',
     Llysfaen: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Llysfaen.png',
-    'Caer Gwaunhir': 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Gwaunhir.png',
+    Morddwr: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morddwr.png',
     Morfaen: 'assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Morfaen.png',
+    'Tŵr Traethlan': 'assets/images/houses/Llamreis Ankunft/haus-cymrath-o-traethlan.png',
     // Antike, längst verfallene Sitze der Crannath-Clans tragen dasselbe Ruinen-Icon.
     Lycath: 'assets/images/regions/AntikeIcon.png',
     'Antikes Gwynthor': 'assets/images/regions/AntikeIcon.png'

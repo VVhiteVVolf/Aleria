@@ -1,0 +1,1365 @@
+{
+  "schema": "aleria.family-tree",
+  "schemaVersion": 1,
+  "document": {
+    "id": "craig",
+    "title": "Craig",
+    "motto": "",
+    "description": "In der Aleria-Stammbaum-Werkstatt angelegte Familienakte.",
+    "emblem": "https://i.imgur.com/hOvBaWk.jpeg",
+    "houseProfile": {
+      "rankId": "unknown",
+      "seat": "",
+      "barony": "",
+      "county": "",
+      "kingdom": "",
+      "secondarySeats": [],
+      "liegeHouseId": "",
+      "liegeHouseName": "",
+      "regionEmblems": {
+        "seat": "",
+        "barony": "",
+        "county": "",
+        "kingdom": ""
+      }
+    }
+  },
+  "persons": [
+    {
+      "id": "craig-gruender",
+      "worldPersonId": "person--craig--craig-gruender",
+      "name": "Unbekannter Gründer",
+      "title": "Gründer des Hauses",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [
+        "Gründerfamilie"
+      ],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "craig-gruenderin",
+      "worldPersonId": "person--craig--craig-gruenderin",
+      "name": "Unbekannter Partner",
+      "title": "Gründerin des Hauses",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [
+        "Gründerfamilie"
+      ],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g2-1",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g2-1",
+      "name": "Deiniol",
+      "title": "Schatten des Ritterfürsten",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1605",
+      "death": "",
+      "portrait": "https://i.imgur.com/8XCYihg.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g2-2",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g2-2",
+      "name": "Llewelyn",
+      "title": "Baumeister/Familiengeschäft",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1667",
+      "death": "",
+      "portrait": "https://i.imgur.com/yiEh7Wh.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g2-3",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g2-3",
+      "name": "Morys",
+      "title": "Ritter/Spion",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1670",
+      "death": "",
+      "portrait": "https://i.imgur.com/0VIzYod.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g3-1",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g3-1",
+      "name": "Collen",
+      "title": "Ritter/Spion",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1696",
+      "death": "",
+      "portrait": "https://i.imgur.com/VzJ6Irv.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g3-2",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g3-2",
+      "name": "Nia",
+      "title": "Spion",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1702",
+      "death": "",
+      "portrait": "https://i.imgur.com/1aDF1Jh.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g2-5",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g2-5",
+      "name": "Derith",
+      "title": "",
+      "sex": "female",
+      "status": "unknown",
+      "birth": "1673",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g3-5",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g3-5",
+      "name": "Iudith",
+      "title": "Ritterin/Spion",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1690",
+      "death": "",
+      "portrait": "https://i.imgur.com/qX0s9x6.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g2-6",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g2-6",
+      "name": "Arianrhod",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1669",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g3-6",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g3-6",
+      "name": "Merlyn",
+      "title": "Ritter/Spion",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1691",
+      "death": "",
+      "portrait": "https://i.imgur.com/J4UcEtu.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g3-7",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g3-7",
+      "name": "Benwyn",
+      "title": "Baumeister",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1699",
+      "death": "",
+      "portrait": "https://i.imgur.com/tCKEu6d.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g2-7",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g2-7",
+      "name": "Rhoddwen",
+      "title": "",
+      "sex": "female",
+      "status": "unknown",
+      "birth": "1670",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g3-10",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g3-10",
+      "name": "Meghan",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g3-12",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g3-12",
+      "name": "Meical",
+      "title": "",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1629",
+      "death": "1681",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "template-unknown-house-1wdgm0x-g3-1",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g3-13",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g3-13",
+      "name": "Gwennifer",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1wdgm0x-g3-14",
+      "worldPersonId": "person--craig--template-person-1wdgm0x-g3-14",
+      "name": "Seren",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-c7fe6335",
+      "worldPersonId": "person--craig--person-c7fe6335",
+      "name": "Dalwyn Craig",
+      "title": "Ritter / Spion",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1689",
+      "death": "",
+      "portrait": "https://i.imgur.com/X6Ub2AM.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-36b87a9f",
+      "worldPersonId": "person--craig--person-36b87a9f",
+      "name": "Osiana",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-15bdeef7",
+      "worldPersonId": "person--craig--person-15bdeef7",
+      "name": "Sion",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1693",
+      "death": "",
+      "portrait": "https://i.imgur.com/i1LURUe.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-e6bd8a5b",
+      "worldPersonId": "person--craig--person-e6bd8a5b",
+      "name": "Rhael",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-cc944bc0",
+      "worldPersonId": "person--craig--person-cc944bc0",
+      "name": "Bryce",
+      "title": "Ritter/Spion",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1693",
+      "death": "",
+      "portrait": "https://i.imgur.com/YvrYYjj.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-8c7202ae",
+      "worldPersonId": "person--craig--person-8c7202ae",
+      "name": "Tegwen",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-32648d23",
+      "worldPersonId": "person--craig--person-32648d23",
+      "name": "Iorwerth",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-73a71244",
+      "worldPersonId": "person--craig--person-73a71244",
+      "name": "Siorwyn",
+      "title": "Ritter/Spion",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1715",
+      "death": "",
+      "portrait": "https://i.imgur.com/2mWwctI.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-9c4bb5b0",
+      "worldPersonId": "person--craig--person-9c4bb5b0",
+      "name": "Efa",
+      "title": "Ritter/Spion",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1718",
+      "death": "",
+      "portrait": "https://i.imgur.com/7BO0IOT.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-92902938",
+      "worldPersonId": "person--craig--person-92902938",
+      "name": "Aaon",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "portrait": "https://i.imgur.com/4MjsQCz.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-9310a81e",
+      "worldPersonId": "person--craig--person-9310a81e",
+      "name": "Taron",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1721",
+      "death": "",
+      "portrait": "https://i.imgur.com/5KUkTij.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-0c43bca7",
+      "worldPersonId": "person--craig--person-0c43bca7",
+      "name": "Rhoswyn",
+      "title": "Ritter/Spion",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1716",
+      "death": "",
+      "portrait": "https://i.imgur.com/fCHvVKF.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-21509c43",
+      "worldPersonId": "person--craig--person-21509c43",
+      "name": "Lia",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1718",
+      "death": "",
+      "portrait": "https://i.imgur.com/sN8eKI1.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-1181e2c1",
+      "worldPersonId": "person--craig--person-1181e2c1",
+      "name": "Prys",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-d5d7ade1",
+      "worldPersonId": "person--craig--person-d5d7ade1",
+      "name": "Delyth",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1717",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-b04a2496",
+      "worldPersonId": "person--craig--person-b04a2496",
+      "name": "Iago",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1723",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-e7aa7bd0",
+      "worldPersonId": "person--craig--person-e7aa7bd0",
+      "name": "Bryn",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1728",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-f075c54a",
+      "worldPersonId": "person--craig--person-f075c54a",
+      "name": "Alun",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1722",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-craig",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "partnerships": [
+    {
+      "id": "marriage-craig-founders",
+      "participantIds": [
+        "craig-gruender",
+        "craig-gruenderin"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "Gründerehe des Hauses.",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-1wdgm0x-g2-1",
+      "participantIds": [
+        "template-person-1wdgm0x-g2-3",
+        "template-person-1wdgm0x-g2-5"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1635",
+      "end": "1665",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-1wdgm0x-g2-2",
+      "participantIds": [
+        "template-person-1wdgm0x-g2-1",
+        "template-person-1wdgm0x-g2-6"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1631",
+      "end": "1674",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-1wdgm0x-g2-3",
+      "participantIds": [
+        "template-person-1wdgm0x-g2-2",
+        "template-person-1wdgm0x-g2-7"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1633",
+      "end": "1661",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-1wdgm0x-g3-1",
+      "participantIds": [
+        "template-person-1wdgm0x-g3-1",
+        "template-person-1wdgm0x-g3-10"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1661",
+      "end": "1691",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-1wdgm0x-g3-3",
+      "participantIds": [
+        "template-person-1wdgm0x-g3-5",
+        "template-person-1wdgm0x-g3-12"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1657",
+      "end": "1681",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-1wdgm0x-g3-4",
+      "participantIds": [
+        "template-person-1wdgm0x-g3-6",
+        "template-person-1wdgm0x-g3-13"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1659",
+      "end": "1687",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-1wdgm0x-g3-5",
+      "participantIds": [
+        "template-person-1wdgm0x-g3-7",
+        "template-person-1wdgm0x-g3-14"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1661",
+      "end": "1697",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {
+        "chartAlignParentPairOverChildPersonId": "person-f075c54a",
+        "chartAutomaticSingleChildAlignment": true
+      }
+    },
+    {
+      "id": "partnership-36f4c06a",
+      "participantIds": [
+        "person-c7fe6335",
+        "person-36b87a9f"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-821ba6fc",
+      "participantIds": [
+        "person-15bdeef7",
+        "person-e6bd8a5b"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-55064566",
+      "participantIds": [
+        "person-cc944bc0",
+        "person-8c7202ae"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-e37014ad",
+      "participantIds": [
+        "template-person-1wdgm0x-g3-2",
+        "person-32648d23"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "parentages": [
+    {
+      "id": "parentage-template-person-1wdgm0x-g2-1",
+      "childId": "template-person-1wdgm0x-g2-1",
+      "parentIds": [
+        "craig-gruender",
+        "craig-gruenderin"
+      ],
+      "partnershipId": "marriage-craig-founders",
+      "type": "claimed",
+      "legitimacy": "unknown",
+      "certainty": "probable",
+      "visibility": "public",
+      "notes": "Nach dem Zeitsprung wieder belegte Linie.",
+      "extensions": {
+        "timeJumpId": "template-time-jump-1wdgm0x-g1-1"
+      }
+    },
+    {
+      "id": "parentage-template-person-1wdgm0x-g2-2",
+      "childId": "template-person-1wdgm0x-g2-2",
+      "parentIds": [
+        "craig-gruender",
+        "craig-gruenderin"
+      ],
+      "partnershipId": "marriage-craig-founders",
+      "type": "claimed",
+      "legitimacy": "unknown",
+      "certainty": "probable",
+      "visibility": "public",
+      "notes": "Nach dem Zeitsprung wieder belegte Linie.",
+      "extensions": {
+        "timeJumpId": "template-time-jump-1wdgm0x-g1-1"
+      }
+    },
+    {
+      "id": "parentage-template-person-1wdgm0x-g2-3",
+      "childId": "template-person-1wdgm0x-g2-3",
+      "parentIds": [
+        "craig-gruender",
+        "craig-gruenderin"
+      ],
+      "partnershipId": "marriage-craig-founders",
+      "type": "claimed",
+      "legitimacy": "unknown",
+      "certainty": "probable",
+      "visibility": "public",
+      "notes": "Nach dem Zeitsprung wieder belegte Linie.",
+      "extensions": {
+        "timeJumpId": "template-time-jump-1wdgm0x-g1-1"
+      }
+    },
+    {
+      "id": "parentage-template-person-1wdgm0x-g3-1",
+      "childId": "template-person-1wdgm0x-g3-1",
+      "parentIds": [
+        "template-person-1wdgm0x-g2-3",
+        "template-person-1wdgm0x-g2-5"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g2-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-template-person-1wdgm0x-g3-2",
+      "childId": "template-person-1wdgm0x-g3-2",
+      "parentIds": [
+        "template-person-1wdgm0x-g2-3",
+        "template-person-1wdgm0x-g2-5"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g2-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-template-person-1wdgm0x-g3-5",
+      "childId": "template-person-1wdgm0x-g3-5",
+      "parentIds": [
+        "template-person-1wdgm0x-g2-1",
+        "template-person-1wdgm0x-g2-6"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g2-2",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-template-person-1wdgm0x-g3-6",
+      "childId": "template-person-1wdgm0x-g3-6",
+      "parentIds": [
+        "template-person-1wdgm0x-g2-2",
+        "template-person-1wdgm0x-g2-7"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g2-3",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-template-person-1wdgm0x-g3-7",
+      "childId": "template-person-1wdgm0x-g3-7",
+      "parentIds": [
+        "template-person-1wdgm0x-g2-2",
+        "template-person-1wdgm0x-g2-7"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g2-3",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-cdcb9551",
+      "childId": "person-c7fe6335",
+      "parentIds": [
+        "template-person-1wdgm0x-g2-1",
+        "template-person-1wdgm0x-g2-6"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g2-2",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-bb3f14b8",
+      "childId": "person-15bdeef7",
+      "parentIds": [
+        "template-person-1wdgm0x-g2-1",
+        "template-person-1wdgm0x-g2-6"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g2-2",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-1139645b",
+      "childId": "person-cc944bc0",
+      "parentIds": [
+        "template-person-1wdgm0x-g2-1",
+        "template-person-1wdgm0x-g2-6"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g2-2",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-01ad36a1",
+      "childId": "person-73a71244",
+      "parentIds": [
+        "person-c7fe6335",
+        "person-36b87a9f"
+      ],
+      "partnershipId": "partnership-36f4c06a",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-53c99cad",
+      "childId": "person-9c4bb5b0",
+      "parentIds": [
+        "person-c7fe6335",
+        "person-36b87a9f"
+      ],
+      "partnershipId": "partnership-36f4c06a",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-3805911b",
+      "childId": "person-92902938",
+      "parentIds": [
+        "template-person-1wdgm0x-g3-6",
+        "template-person-1wdgm0x-g3-13"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g3-4",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-12d229d7",
+      "childId": "person-9310a81e",
+      "parentIds": [
+        "template-person-1wdgm0x-g3-1",
+        "template-person-1wdgm0x-g3-10"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g3-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-e06cbd63",
+      "childId": "person-0c43bca7",
+      "parentIds": [
+        "template-person-1wdgm0x-g3-6",
+        "template-person-1wdgm0x-g3-13"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g3-4",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-04a7a5c9",
+      "childId": "person-21509c43",
+      "parentIds": [
+        "person-cc944bc0",
+        "person-8c7202ae"
+      ],
+      "partnershipId": "partnership-55064566",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-8556fe13",
+      "childId": "person-1181e2c1",
+      "parentIds": [
+        "person-cc944bc0",
+        "person-8c7202ae"
+      ],
+      "partnershipId": "partnership-55064566",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-acf0200b",
+      "childId": "person-d5d7ade1",
+      "parentIds": [
+        "person-15bdeef7",
+        "person-e6bd8a5b"
+      ],
+      "partnershipId": "partnership-821ba6fc",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-b438edc8",
+      "childId": "person-b04a2496",
+      "parentIds": [
+        "person-15bdeef7",
+        "person-e6bd8a5b"
+      ],
+      "partnershipId": "partnership-821ba6fc",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-86495dc2",
+      "childId": "person-e7aa7bd0",
+      "parentIds": [
+        "template-person-1wdgm0x-g3-1",
+        "template-person-1wdgm0x-g3-10"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g3-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-6877f6ba",
+      "childId": "person-f075c54a",
+      "parentIds": [
+        "template-person-1wdgm0x-g3-7",
+        "template-person-1wdgm0x-g3-14"
+      ],
+      "partnershipId": "template-partnership-1wdgm0x-g3-5",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "houses": [
+    {
+      "id": "house-craig",
+      "name": "Craig",
+      "motto": "",
+      "emblem": "https://i.imgur.com/hOvBaWk.jpeg",
+      "status": "active"
+    },
+    {
+      "id": "template-unknown-house-1wdgm0x-g2-1",
+      "name": "Unbekanntes Haus",
+      "motto": "",
+      "emblem": "assets/images/placeholders/neutral-crest.png",
+      "status": "unknown"
+    },
+    {
+      "id": "template-unknown-house-1wdgm0x-g3-1",
+      "name": "Unbekanntes Haus",
+      "motto": "",
+      "emblem": "assets/images/placeholders/neutral-crest.png",
+      "status": "unknown"
+    },
+    {
+      "id": "template-unknown-house-1wdgm0x-g3-2",
+      "name": "Unbekanntes Haus",
+      "motto": "",
+      "emblem": "assets/images/placeholders/neutral-crest.png",
+      "status": "unknown"
+    }
+  ],
+  "cadetBranches": [
+    {
+      "id": "template-married-away-1wdgm0x-g3-1",
+      "name": "Unbekanntes Haus",
+      "subtitle": "Wegverheiratete Linie",
+      "linkType": "married-away",
+      "parentPartnershipId": "template-partnership-1wdgm0x-g3-3",
+      "parentPersonId": "",
+      "childIds": [],
+      "houseId": "template-unknown-house-1wdgm0x-g3-1",
+      "emblem": "",
+      "emblemScale": 0.86,
+      "crestFrame": "gold",
+      "frameScale": 1,
+      "founded": "1657",
+      "targetFamilyId": "haus-unbekannt",
+      "notes": "",
+      "extensions": {
+        "chartAlignBelowPartnership": true
+      }
+    }
+  ],
+  "timeJumps": [
+    {
+      "id": "template-time-jump-1wdgm0x-g1-1",
+      "parentPartnershipId": "marriage-craig-founders",
+      "sharedParentPartnershipIds": [],
+      "parentPersonId": "",
+      "childIds": [
+        "template-person-1wdgm0x-g2-1",
+        "template-person-1wdgm0x-g2-2",
+        "template-person-1wdgm0x-g2-3"
+      ],
+      "years": 0,
+      "fromYear": "????",
+      "toYear": "????",
+      "label": "Nicht einzeln überlieferte Generationen",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "lineage": {
+    "founderPartnershipId": "marriage-craig-founders",
+    "houseId": "house-craig",
+    "crestSubtitle": "",
+    "crestEmblemScale": 0.86,
+    "crestFrame": "gold",
+    "crestFrameScale": 1,
+    "timeGap": {
+      "enabled": false,
+      "years": 0,
+      "fromYear": "",
+      "toYear": "",
+      "label": ""
+    },
+    "originHouse": {
+      "enabled": false,
+      "id": "lineage-origin-house",
+      "houseId": "",
+      "name": "Ursprungshaus",
+      "subtitle": "",
+      "emblem": "",
+      "emblemScale": 0.86,
+      "crestFrame": "gold",
+      "frameScale": 1,
+      "childIds": [],
+      "targetFamilyId": "",
+      "notes": "",
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      }
+    }
+  },
+  "presentation": {
+    "relationshipColors": {
+      "marriage": "#326c4a",
+      "engagement": "#b88b37",
+      "union": "#8e2724",
+      "affair": "#704485",
+      "concubinage": "#704485",
+      "political": "#9d7d48",
+      "forced": "#c7a974",
+      "biological": "#8e2724",
+      "adoptive": "#2f75a8",
+      "foster": "#2f75a8",
+      "step": "#7eb4d7",
+      "magical": "#704485",
+      "claimed": "#62615e"
+    }
+  },
+  "view": {
+    "focusPersonId": "craig-gruender",
+    "orientation": "vertical",
+    "ancestorDepth": 8,
+    "descendantDepth": 8,
+    "limitGenerations": false,
+    "showSiblings": true
+  },
+  "extensions": {
+    "generatorTemplate": {
+      "version": 2,
+      "templateId": "structure",
+      "generationCount": 3,
+      "seed": "craig-struktur-0",
+      "currentYear": 1740
+    },
+    "registryTombstones": {
+      "persons": [
+        "person-54ac67f8",
+        "person-dcc9131e",
+        "template-person-1wdgm0x-g2-4",
+        "template-person-1wdgm0x-g3-8",
+        "template-person-1wdgm0x-g3-15",
+        "template-person-1wdgm0x-g3-9",
+        "template-person-1wdgm0x-g3-4",
+        "template-person-1wdgm0x-g3-11",
+        "template-person-1wdgm0x-g3-3",
+        "person-3c69d904",
+        "person-fb0e4559",
+        "template-person-1wdgm0x-g2-8",
+        "person-f0863187"
+      ],
+      "parentages": [
+        "parentage-daec0992",
+        "parentage-8e40df6f",
+        "parentage-template-person-1wdgm0x-g2-4",
+        "parentage-template-person-1wdgm0x-g3-8",
+        "parentage-template-person-1wdgm0x-g3-9",
+        "parentage-template-person-1wdgm0x-g3-4",
+        "parentage-template-person-1wdgm0x-g3-3",
+        "parentage-0fc074e4",
+        "parentage-579142b8",
+        "parentage-3fb671af"
+      ],
+      "partnerships": [
+        "template-partnership-1wdgm0x-g2-4",
+        "template-partnership-1wdgm0x-g3-6",
+        "template-partnership-1wdgm0x-g3-2"
+      ],
+      "cadetBranches": [
+        "template-married-away-1wdgm0x-g2-1",
+        "template-married-away-1wdgm0x-g3-2"
+      ]
+    }
+  }
+}

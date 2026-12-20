@@ -1,0 +1,317 @@
+{
+  "familyId": "carn",
+  "author": "Patrick",
+  "archive": {
+    "path": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/carn/carn.zip",
+    "sha256": "027b378fdf3d12a2ed2b23cef41de1e57e5854af249d30278498f80796b36203",
+    "bytes": 5308520
+  },
+  "family": {
+    "path": "Stammbäume/assets/data/family-sources/cenyr/carn.json",
+    "sha256": "2edebee5a81c1449161f25e506914efc8ee6bf3577ecb2184c74d36ccd3817bd",
+    "bytes": 23146
+  },
+  "manifest": {
+    "path": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/carn/manifest.json",
+    "sha256": "3dd2d0efe210dbf751c4f597e257266285092ae3f609710f0d4119b7bcf869a6",
+    "bytes": 4229
+  },
+  "html": {
+    "path": "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Carn/animexx-original.html",
+    "sha256": "cb2597e486ba0c32f34ce12cf1414ec4cc2be33c875adff18614d8ad7809476b",
+    "bytes": 24596
+  },
+  "counts": {
+    "persons": 24,
+    "partnerships": 7,
+    "parentages": 16,
+    "houses": 1,
+    "cadetBranches": 0,
+    "timeJumps": 1
+  },
+  "images": [
+    {
+      "kind": "document.emblem",
+      "ownerId": "carn",
+      "source": "https://i.imgur.com/fkXdODs.jpeg",
+      "zipPath": "images/document-emblem.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "c06486733b62a09e400ae0dbcabd64cd67c4be1412c68b5d0ed56f1067489cf6",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "original": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/carn/carn-wappen.jpg"
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-7t0d5b-g2-1",
+      "source": "https://i.imgur.com/76ktf2L.jpeg",
+      "zipPath": "images/person-template-person-7t0d5b-g2-1.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "ee0a7c144602b828704967dfcfa09a8d1972cc8b0fd61ab7800175dbf8ae8545",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Gwrgan",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-24310772",
+      "source": "https://i.imgur.com/KIXCUxf.jpeg",
+      "zipPath": "images/person-person-24310772.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "3355d44c5ede4c2aec8a79cc07fbbc6a79fdc5522b6721e4534facb84f10ec8e",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Eurgwen March",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-c189147d",
+      "source": "https://i.imgur.com/pINsSwC.jpeg",
+      "zipPath": "images/person-person-c189147d.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "01643a55bb6814104512b7ff1090d27ad8a1d3666b7cf58e1fc2a063f506b4a7",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Rhydwallon",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-b5b8ec93",
+      "source": "https://i.imgur.com/vnjfe2p.jpeg",
+      "zipPath": "images/person-person-b5b8ec93.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "d22a118231298d16c4da98d230ce3685e15f9374aa3c764e7e47828f5d741d4c",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Meirchion",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-5bc32c10",
+      "source": "https://i.imgur.com/HDb6bZU.jpeg",
+      "zipPath": "images/person-person-5bc32c10.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "4b73ad335916f055d91dc9ec6b2118fd589b0313372ebeb1bc605cca330aca6e",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Sir Brochfael",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-a6266070",
+      "source": "https://i.imgur.com/KMIWoVj.jpeg",
+      "zipPath": "images/person-person-a6266070.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "25f7e6a99dc9a77f6b4acf7776ea301d706512525dfb0648a683c37c71c8fe4e",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Eliffer",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-7380fe61",
+      "source": "https://i.imgur.com/j8qMXIF.jpeg",
+      "zipPath": "images/person-person-7380fe61.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "6f865020f5d0c7ebcea832ba3d5c8c646270a07d41e24f813fe0d6bb0bab28ce",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Gwenabwy",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-e1a63ccb",
+      "source": "https://i.imgur.com/ZMHrHgp.jpeg",
+      "zipPath": "images/person-person-e1a63ccb.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "b9e59763aed865395684531aa03591abdf4386e6731bab3fc1827b42dff06464",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Gwrhyr",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-b4ada6dd",
+      "source": "https://i.imgur.com/hAhStRs.jpeg",
+      "zipPath": "images/person-person-b4ada6dd.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2107edfc0af8a313b56d6a396afa2d749c45ced774a0ab0522867126444ea676",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Gwenddydd",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-d38cc02d",
+      "source": "https://i.imgur.com/PPw2aTB.jpeg",
+      "zipPath": "images/person-person-d38cc02d.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "6d4692fc748a410cb9c5842ed6780c0a307d6f4f02bcf301919fb27a00e107b8",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Marchudd",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-eafb3fa4",
+      "source": "https://i.imgur.com/SYVq1H0.jpeg",
+      "zipPath": "images/person-person-eafb3fa4.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "5cbd9de15b930dd8830131688553adc5e7ea5bc1cdd893a3d58d9e5c756c1cf0",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Clydno",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-3c6acb83",
+      "source": "https://i.imgur.com/hnusQKr.jpeg",
+      "zipPath": "images/person-person-3c6acb83.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "ca5aaeec8f47c0db82845bec619c0511ce1787781ea5693acfdfd8ce9782497c",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Cwriad",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-546b6c54",
+      "source": "https://i.imgur.com/C6hcET7.jpeg",
+      "zipPath": "images/person-person-546b6c54.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "7ea53b08770f6f432c20aaba48e38d54c94339f993680c3f6a5d6fcf4f936484",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Gwennant",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-3b2942df",
+      "source": "https://i.imgur.com/NC0wmNo.jpeg",
+      "zipPath": "images/person-person-3b2942df.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "d75fb593a988d0f23ced0c39988176947cbb7e6b8329c79a16e2d101434ae511",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Rhael",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-b0d7cabe",
+      "source": "https://i.imgur.com/qTZzfzW.jpeg",
+      "zipPath": "images/person-person-b0d7cabe.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f7bc76ef33de250be86f827d1260fa2def7af8e5c185d202550b01833cbc576c",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Anhun",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-6602570f",
+      "source": "https://i.imgur.com/Gclm91N.jpeg",
+      "zipPath": "images/person-person-6602570f.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "18a528a8dc3e7f0a5bedbd85cdbb56d0a9eefe34cd4963e0bc38fc0af1165d8a",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Tudwal",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-64885cb1",
+      "source": "https://i.imgur.com/yyPnHtV.jpeg",
+      "zipPath": "images/person-person-64885cb1.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "d71e20792285314e31dc53622b13f4f0a867815cdf92fe39df71b410f50ab31a",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Eirianell",
+      "corrected": false
+    },
+    {
+      "kind": "house.emblem",
+      "ownerId": "house-carn",
+      "source": "https://i.imgur.com/fkXdODs.jpeg",
+      "zipPath": "images/document-emblem.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "c06486733b62a09e400ae0dbcabd64cd67c4be1412c68b5d0ed56f1067489cf6",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    }
+  ],
+  "correctedPortrait": null,
+  "unnamed": [
+    "carn-gruender",
+    "carn-gruenderin",
+    "person-832909f6",
+    "person-7c537967",
+    "person-38f827db",
+    "person-1f806675",
+    "person-a45e3b2b"
+  ],
+  "unknownHouses": [],
+  "withoutPortrait": [
+    "carn-gruender",
+    "carn-gruenderin",
+    "person-832909f6",
+    "person-7c537967",
+    "person-38f827db",
+    "person-1f806675",
+    "person-a45e3b2b"
+  ]
+}

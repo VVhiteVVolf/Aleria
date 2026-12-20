@@ -1,4 +1,4 @@
-import { COMBAT_SHEET_PAGES } from './combat-sheet-pages.js';
+import { COMBAT_SHEET_PAGES } from './combat-sheet-pages.js?v=20261218-handbuch-v1';
 const normalize = value => String(value || '').normalize('NFD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase('de');
 
 // Presentation state only. Every form stays mounted and its draft stays with

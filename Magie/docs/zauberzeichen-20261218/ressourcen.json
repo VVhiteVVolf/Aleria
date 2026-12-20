@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261215/zeichen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 3 columns × 2 rows = 6 emblems. Canvas aspect ratio 3:2. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all six new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 40 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All six emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nRow 1 left to right, exactly three:\n1. Inspiration: one elegant curved IVORY feather with gold shaft, diagonal, and one tiny gold glint next to the feather.\n2. Focus: sapphire-blue faceted upright hexagonal crystal prism, with one white star glint at the center.\n3. Aura: a round teal emerald cabochon at center surrounded by four pointed turquoise compass rays in the shape of a cross, like a focus target.\nRow 2 left to right, exactly three:\n4. Celestial: a radiant gold sun with a small bright white core, simple thick triangular rays and a fine oval gold halo hovering above it.\n5. Infernal: a single dramatic curved crimson and orange flame with two dark red horns at the sides.\n6. Pact: a tiny rolled ivory parchment contract tied at the middle with a prominent purple wax seal, no letters.\nKeep the copper rims identical across all six emblems. Exact 3 columns in EACH of the 2 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261218/originals/ressourcen-v1.png",
+    "sha256": "484cb35c52bd42cbf565ff2795bb1437a68144d2199d919ba77c446057c9a44e",
+    "width": 1536,
+    "height": 1024
+  },
+  "cols": 3,
+  "rows": 2,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "inspiration",
+      "motif": "ivory feather and glint",
+      "file": "Magie/assets/zauberzeichen/zeichen/inspiration-v1.webp",
+      "crop": [
+        72,
+        30,
+        419,
+        425
+      ],
+      "sha256": "b7999ae66614e05b48d334aa1c619512d7cf86aa91a9d133ed3a087fda4386d1"
+    },
+    {
+      "id": "focus",
+      "motif": "sapphire prism with white star",
+      "file": "Magie/assets/zauberzeichen/zeichen/focus-v1.webp",
+      "crop": [
+        551,
+        30,
+        421,
+        425
+      ],
+      "sha256": "acc629fb76528cb10842912f8224e041777937bdf427b62d6c4888674457e7c3"
+    },
+    {
+      "id": "aura-focus",
+      "motif": "turquoise compass with teal emerald",
+      "file": "Magie/assets/zauberzeichen/zeichen/aura-focus-v1.webp",
+      "crop": [
+        1031,
+        31,
+        421,
+        424
+      ],
+      "sha256": "26248e06a84af2ddcdff158a74eb6ae087f448aa7acc0a2f26635759dbfa6e83"
+    },
+    {
+      "id": "celestial-points",
+      "motif": "radiant sun and halo",
+      "file": "Magie/assets/zauberzeichen/zeichen/celestial-points-v1.webp",
+      "crop": [
+        72,
+        542,
+        420,
+        425
+      ],
+      "sha256": "34a565fe0815ca3cd813bd947641d938177b3e788ce9191d948e7e5c5231f4e3"
+    },
+    {
+      "id": "infernal-points",
+      "motif": "horned flame",
+      "file": "Magie/assets/zauberzeichen/zeichen/infernal-points-v1.webp",
+      "crop": [
+        551,
+        542,
+        421,
+        425
+      ],
+      "sha256": "80ba84e010620cc745aabdc6d756b35b41d5cd3cdcff9e84707d81214e605772"
+    },
+    {
+      "id": "pact-points",
+      "motif": "parchment and purple wax seal",
+      "file": "Magie/assets/zauberzeichen/zeichen/pact-points-v1.webp",
+      "crop": [
+        1031,
+        542,
+        421,
+        425
+      ],
+      "sha256": "9c8a2af388d4f15ea4a5245cd0d313248359976e94029ca66433220ca021ebad"
+    }
+  ]
+}

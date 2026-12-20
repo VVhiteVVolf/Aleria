@@ -216,7 +216,7 @@ function getCharacterInventoryUiIconSource(name) {
     register: './public/assets/inventory-ui/icons/notizbuch-v1.webp',
     wallet: './public/assets/inventory-ui/icons/goldtaler-v1.webp',
     rules: './public/assets/combat-arsenal-icons/roll-d20.png',
-    close: './public/assets/combat-arsenal-icons/counter.webp'
+    close: './public/assets/archive-handbook/werkzeuge/close-v1.svg'
   };
   return Object.hasOwn(icons, name) ? icons[name] : icons.other;
 }

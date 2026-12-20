@@ -1,3 +1,6 @@
+import { householdHistory } from './family-stories.js';
+import { addBirthBranch } from './family-links.js';
+import { GWENITHEN_FAMILY } from './gwenithen-family.js';
 import { createFamilyPerson, createMarriage, createParentages } from '../family-record-builders.js';
 import { createGwynthorRuralFamily } from '../gwynthor-fleischsammler/family-foundation.js';
 
@@ -39,7 +42,7 @@ const parents = createMarriage('marriage-maelren-maesren', father.id, mother.id,
 });
 
 export const MAESREN_LOCAL_PERSONS = Object.freeze([anwen, rhufan, tegan]);
-export const MAESREN_FAMILY = createGwynthorRuralFamily({
+const base = createGwynthorRuralFamily({
   locality, description: 'Bürgerliche Rheunwaith-Familie, die den Krämerladen an der Hauptstraße von Caer Ysgellfor führt.',
   focusPersonId: anwen.id,
   people: [anwen, rhufan, tegan, spouse], partnerships: [marriage],
@@ -51,8 +54,13 @@ export const MAESREN_FAMILY = createGwynthorRuralFamily({
     sourceNote: 'Ortsauftrag vom 28. November 2026. Die Rollen, Altersangaben und nahen Verwandtschaften von Anwen, Rhufan und Tegan beruhen auf dem Auftrag. Historische Personen und genaue Heirats- und Sterbejahre sind Entwurf.'
   },
   biographyText: '<p>Die Maesren führen einen kleinen Krämerladen an der Hauptstraße. Reisende finden dort schlichten Bedarf für die nächste Etappe. Die nahen Höfe kommen für ihre täglichen Einkäufe.</p>',
-  historyText: '<p>Anwen Maesren führt nach dem Tod ihres Mannes den Laden. Ihr Bruder Rhufan kümmert sich um Packen und Lager. Ihre Tochter Tegan steht an der Theke und führt die Warenlisten.</p>',
+  historyText: householdHistory('Maesren', '<p>Anwen Maesren führt nach dem Tod ihres Mannes den Laden. Ihr Bruder Rhufan kümmert sich um Packen und Lager. Ihre Tochter Tegan steht an der Theke und führt die Warenlisten. Anwens und Rhufans jüngere Schwester Maelin lebt mit Rhunedd Gwenithen in der Ährengarbe.</p>'),
   documents: [{ title: 'Familie Maesren · Hausseite', text: 'Der Familienbetrieb und seine Angehörigen.',
     link: '../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-maesren' }],
   works: ['Reisebedarf und alltägliche Waren bereithalten.', 'Lieferungen annehmen und die Vorräte zählen.', 'Kleine Einkäufe und vorbestellte Waren ausgeben.']
+});
+
+export const MAESREN_FAMILY = Object.freeze({
+  ...addBirthBranch(base, parents.id, GWENITHEN_FAMILY, 'marriage-gwenithen-rhunedd'),
+  extensions: { ...base.extensions, sourceRevision: 3, registryManagedEntitySourceRevision: 2 }
 });

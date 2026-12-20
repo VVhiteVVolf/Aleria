@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-19T23:54:49.915Z",
+  "sourcePath": "Charakter Archiv Exporte/Craig-20261220/haus-craig/person-f075c54a.json",
+  "character": {
+    "name": "Alun Craig",
+    "title": "",
+    "fraktion": "Haus Craig",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-19T23:54:49.915Z",
+    "updatedAt": "2026-12-19T23:54:49.915Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-craig/person-f075c54a-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-craig/person-f075c54a-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-12-19T23:54:49.915Z",
+        "updatedAt": "2026-12-19T23:54:49.915Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--craig--person-f075c54a"
+    },
+    "genealogy": {
+      "worldPersonId": "person--craig--person-f075c54a",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1722",
+      "death": "",
+      "houseId": "house-craig",
+      "houseName": "Haus Craig",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-craig",
+          "personId": "person-f075c54a",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-19T23:54:49.915Z",
+          "lastSyncedAt": "2026-12-19T23:54:49.915Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-craig&mode=view&person=person-f075c54a",
+          "fingerprint": "{\"name\":\"Alun Craig\",\"title\":\"\",\"birth\":\"1722\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-craig\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-craig/person-f075c54a-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"template-person-1wdgm0x-g3-7\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craig--template-person-1wdgm0x-g3-7\",\"name\":\"Benwyn Craig\"},{\"personId\":\"template-person-1wdgm0x-g3-14\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--craig--template-person-1wdgm0x-g3-14\",\"name\":\"Seren\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "template-person-1wdgm0x-g3-7",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craig--template-person-1wdgm0x-g3-7",
+            "name": "Benwyn Craig"
+          },
+          {
+            "personId": "template-person-1wdgm0x-g3-14",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--craig--template-person-1wdgm0x-g3-14",
+            "name": "Seren"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--craig--person-f075c54a",
+    "gender": "male",
+    "age": 18
+  }
+}

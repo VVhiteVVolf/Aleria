@@ -1,0 +1,35 @@
+{
+  "familyId": "haus-carn",
+  "source": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/carn/carn-wappen.jpg",
+  "sourceSha256": "c06486733b62a09e400ae0dbcabd64cd67c4be1412c68b5d0ed56f1067489cf6",
+  "previous": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/carn/carn-wappen.jpg",
+  "active": "Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Carn/carn-wappen-v2.png",
+  "activeSha256": "1bbb0d93b8a59f42dfe26cf3b401a9eca9509da1ce824cdd6cedb2b657153b59",
+  "dimensions": [
+    1258,
+    1258
+  ],
+  "sourceDimensions": [
+    1254,
+    1254
+  ],
+  "padding": [
+    2,
+    2
+  ],
+  "silhouetteBounds": [
+    10,
+    16,
+    1242,
+    1249
+  ],
+  "opaquePixels": 1178209,
+  "sourceMatte": "white",
+  "rgbUnchanged": true,
+  "alphaValues": [
+    0,
+    255
+  ],
+  "processing": "prepare-celtigerns-wacht-crests.py / prepare, normalize_emblem_alpha",
+  "whiteMatteFloor": 240
+}

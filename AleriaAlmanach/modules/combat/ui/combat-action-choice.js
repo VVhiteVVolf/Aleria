@@ -1,5 +1,6 @@
 import { getActionPaymentCosts } from '../combat-action-economy.js?v=20260905-resource-balance-v2';
-import { getCombatResourceIconPresentation } from '../combat-resource-icons.js?v=20261215-combat-icons-v1';
+import { getCombatResourceIconPresentation } from '../combat-resource-icons.js?v=20261218-oekonomie-v1';
+import { renderCombatResourceSign } from './combat-resource-sign.js';
 import { escapeCombatHtml as escapeActionHtml } from './combat-presentation-markup.js';
 import { renderCombatChoiceIcon } from './combat-presentation-icons.js?v=20261215-combat-icons-v1';
 export { escapeActionHtml };
@@ -18,7 +19,9 @@ export function getActionCostPresentation(actor = {}, action = {}) {
 export function renderActionCosts(actor, action) {
   const costs = getActionCostPresentation(actor, action);
   const label = costs.map(({ resource, amount }) => `${amount} ${resource.name || resource.id}`).join(' + ') || 'Kostenlos';
-  return `<span class="combat-mini-costs" aria-label="${escapeActionHtml(label)}" title="${escapeActionHtml(label)}">${costs.map(({ amount, icon }) => `<span class="combat-mini-cost"><span class="combat-mini-cost-icon" aria-hidden="true"><b>${escapeActionHtml(icon.fallback)}</b>${icon.source ? `<img src="${escapeActionHtml(icon.source)}" alt="" loading="lazy" data-combat-picker-image>` : ''}</span><span aria-hidden="true">${amount}</span></span>`).join('') || 'Kostenlos'}</span>`;
+  const signs = costs.map(({ amount, resource, icon }) =>
+    `<span class="combat-mini-cost">${renderCombatResourceSign(resource, 'combat-mini-cost-icon', icon)}<span aria-hidden="true">${amount}</span></span>`);
+  return `<span class="combat-mini-costs" aria-label="${escapeActionHtml(label)}" title="${escapeActionHtml(label)}">${signs.join('') || 'Kostenlos'}</span>`;
 }
 
 export function renderActionChoice(actor, choice, selectedId, { detailed = false } = {}) {

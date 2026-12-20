@@ -33,7 +33,7 @@ export function renderSceneItemComposer(segment) {
   const draft = segment.sceneItemDraft;
   const input = (key, label, type = 'text', extra = '') => `<label>${label}<input data-scene-field="${key}" type="${type}" value="${escape(draft[key])}" ${extra}></label>`;
   return `<section class="scene-item-editor" data-scene-editor="${escape(segment.id)}">
-    <header><h3>Gegenstand Einfügen</h3><p>Registervorlage wählen oder einen eigenen Fund gestalten. Nach dem Eintragen ist er über „Interagieren“ aufnehmbar.</p></header>
+    <header><h3>Gegenstand einfügen</h3><p>Wähle eine Vorlage aus dem Register oder gestalte einen eigenen Fund. Anschließend lässt er sich in der Szene über „Interagieren“ aufheben.</p></header>
     <label>Vorlage aus dem Handelsregister<select data-scene-field="template">${templateOptions(draft.template)}</select></label>
     <button type="button" data-scene-build-item>Item-Builder · Definition, Variante oder Unikat</button>
     <div class="scene-item-fields">${input('name', 'Name', 'text', 'maxlength="160" required')}

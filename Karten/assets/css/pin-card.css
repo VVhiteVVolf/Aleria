@@ -225,7 +225,8 @@
 [data-image-position="bottom"] .sv-location-image { object-position: center bottom; }
 [data-image-position="full"] .sv-location-image { object-fit: contain; }
 .sv-body--compact .sv-img-wrap { min-height: 9rem; }
-.sv-figure[data-image-kind="placeholder"] .sv-location-image { object-fit: cover; object-position: center top; }
+.sv-figure[data-image-kind="placeholder"] .sv-location-image { object-position: center top; }
+[data-image-position="full"] .sv-figure .sv-location-image { object-position: center; }
 .sv-img-ph { display: grid; position: absolute; inset: 0; place-items: center; padding: 1rem; color: var(--sv-muted); font-style: italic; }
 .sv-image-label {
   display: flex;
@@ -326,6 +327,17 @@
 .sv-transition a:hover { background: #dbc497; }
 .editor-preview-card { width: min(var(--map-card-width), 100%); margin: 0 auto; overflow: hidden; box-shadow: 0 10px 24px #24160c40; }
 
+/* Im Querformat bleibt die vollständige Ansicht beim Lesen langer Tabellen im Bild. */
+@container pin-card (min-width: 651px) {
+  [data-map-profile="place"] .sv-body[data-image-position="full"] {
+    grid-template-columns: clamp(32%, 100dvh - 15rem, 44%) minmax(0, 1fr);
+  }
+  [data-map-profile="place"] .sv-body[data-image-position="full"] .sv-figure {
+    position: sticky;
+    top: .65rem;
+    max-height: max(14rem, 100dvh - 13.5rem);
+  }
+}
 @container pin-card (max-width: 650px) {
   .sv-header { padding-right: 3rem; }
   .sv-emblem-content {
@@ -344,7 +356,7 @@
   .sv-body { grid-template-columns: minmax(0, 1fr); }
   .sv-img-wrap { height: clamp(135px, 50cqi, 235px); min-height: 0; }
   .sv-figure[data-image-kind="placeholder"] .sv-location-image { object-position: center; }
-  [data-image-position="full"] .sv-figure[data-image-kind="scene"] .sv-img-wrap { height: min(70cqi, 275px); }
+  [data-image-position="full"] .sv-figure:is([data-image-kind="scene"], [data-image-kind="placeholder"]) .sv-img-wrap { height: min(75cqi, 320px); }
   .sv-table th, .sv-table td { padding-inline: .5rem; }
   .sv-table th { width: 36%; }
   [data-map-profile="place"] .sv-body--facts-only .sv-table th { width: 36%; }

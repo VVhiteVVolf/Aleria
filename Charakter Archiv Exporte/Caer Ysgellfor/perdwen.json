@@ -6,8 +6,11 @@
   "mergeStrategy": "replace-exported-fields",
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/perdwen.json",
   "character": {
+    "aliases": [
+      "Perdwen Nanthelyn"
+    ],
     "id": "caer-ysgellfor-perdwen",
-    "name": "Perdwen",
+    "name": "Perdwen Penllan",
     "title": "Hausmagd",
     "role": "Hausmagd",
     "gender": "weiblich",
@@ -17,23 +20,54 @@
     "origin": "Rheunwaith · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/perdwen.webp",
-    "bio": "Perdwen besorgt Wäsche, saubere Decken und Wasser für die Amts- und Wachräume. Beschädigte Leinensachen legt sie beiseite und bringt sie nach der Arbeit in Ordnung.",
+    "bio": "Perdwen besorgt Wäsche, saubere Decken und Wasser für die Amts- und Wachräume. Beschädigte Leinensachen legt sie beiseite und bringt sie nach der Arbeit in Ordnung. Seit 1740 ist sie mit Idwal Penllan verheiratet. Während seines Wachdienstes wohnt sie weiter bei ihrer Tante Eluned und ihrer Cousine Neryn.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-perdwen"
     },
     "genealogy": {
       "worldPersonId": "caer-ysgellfor-perdwen",
-      "sources": []
+      "sources": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "ellric-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-nanthelyn--ellric-nanthelyn",
+            "name": "Ellric Nanthelyn"
+          },
+          {
+            "personId": "unbekannte-mutter-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-nanthelyn--unbekannte-mutter-nanthelyn",
+            "name": "Unbekannte Mutter"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "idwal-penllan",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-idwal",
+            "name": "Idwal Penllan"
+          }
+        ],
+        "children": []
+      }
     },
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
-      "pageTitle": "Perdwen",
+      "pageTitle": "Perdwen Penllan",
       "stats": [
         {
           "label": "Name",
-          "value": "Perdwen"
+          "value": "Perdwen Penllan"
         },
         {
           "label": "Alter 1740",
@@ -51,7 +85,7 @@
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/perdwen.webp",
         "biographyTitle": "Hausmagd",
-        "biographyText": "<p>Perdwen besorgt Wäsche, saubere Decken und Wasser für die Amts- und Wachräume. Beschädigte Leinensachen legt sie beiseite und bringt sie nach der Arbeit in Ordnung.</p>",
+        "biographyText": "<p>Perdwen besorgt Wäsche, saubere Decken und Wasser für die Amts- und Wachräume. Beschädigte Leinensachen legt sie beiseite und bringt sie nach der Arbeit in Ordnung. Seit 1740 ist sie mit Idwal Penllan verheiratet. Während seines Wachdienstes wohnt sie weiter bei ihrer Tante Eluned und ihrer Cousine Neryn.</p>",
         "documentsTitle": "Arbeitsort",
         "documents": [
           {

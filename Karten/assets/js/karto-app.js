@@ -369,8 +369,15 @@ window.KartoRuntime = {
     return {width:imgW, height:imgH};
   },
   recoverConfiguredMapImage,
-  mapViewportSize(){
-    return {width:mapWrap.clientWidth, height:mapWrap.clientHeight};
+  mapViewportSize({ aboveCategoryBar = false } = {}){
+    const viewport = { width: mapWrap.clientWidth, height: mapWrap.clientHeight };
+    if (!aboveCategoryBar) return viewport;
+    const categories = document.getElementById('cat-bar-wrap')?.getBoundingClientRect();
+    const bounds = mapWrap.getBoundingClientRect();
+    if (categories?.height && categories.top > bounds.top && categories.top < bounds.bottom) {
+      viewport.height = Math.min(viewport.height, categories.top - bounds.top);
+    }
+    return viewport;
   },
   mapTransform(){
     return {x:vx, y:vy, z:vz};

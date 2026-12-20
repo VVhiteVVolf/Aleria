@@ -1,0 +1,297 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-neddric",
+  "slug": "neddric-nanthelyn",
+  "identity": {
+    "name": "Neddric Nanthelyn",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-neddric"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-nanthelyn",
+      "label": "Familie Nanthelyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-nanthelyn",
+        "familyTitle": "Familie Nanthelyn",
+        "personId": "neddric-nanthelyn",
+        "worldPersonId": "caer-ysgellfor-neddric",
+        "houseId": "house-nanthelyn",
+        "houseName": "Familie Nanthelyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=neddric-nanthelyn",
+        "fingerprint": "{\"name\":\"Neddric Nanthelyn\",\"title\":\"Müller und Pächter der Windmühle\",\"birth\":\"1686\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-nanthelyn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddric.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"maelor-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-nanthelyn--maelor-nanthelyn\",\"name\":\"Maelor Nanthelyn\"},{\"personId\":\"brena-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-nanthelyn--brena-nanthelyn\",\"name\":\"Brena Nanthelyn\"}],\"partners\":[{\"personId\":\"gwenia-nanthelyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenia\",\"name\":\"Gwenia Nanthelyn\"}],\"children\":[{\"personId\":\"peren-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-peren\",\"name\":\"Peren Nanthelyn\"},{\"personId\":\"sairin-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sairin\",\"name\":\"Sairin Nanthelyn\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-neddric",
+      "documentIds": [
+        "caer-ysgellfor-neddric"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-neddric",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-nanthelyn",
+        "personId": "neddric-nanthelyn",
+        "worldPersonId": "caer-ysgellfor-neddric",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=neddric-nanthelyn"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/neddric.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-neddric"
+    ],
+    "contentHash": "48ac8f39cb9606458b308ec3915635063f2a6d7a09ff5ff30d3c385712360c60"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-neddric",
+        "name": "Neddric Nanthelyn",
+        "title": "Müller und Pächter der Windmühle",
+        "role": "Müller und Pächter der Windmühle",
+        "gender": "männlich",
+        "age": 54,
+        "birth": "1686",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddric.webp",
+        "bio": "Als Junge begleitete Neddric seinen Vater Maelor zur Windmühle. Heute pachtet er sie von der Burg. Er kennt das Korn der umliegenden Höfe und lässt seine Tochter Sairin jede Fuhre kennzeichnen. Mit Gwenia und beiden Kindern wohnt er an der Mühle.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-neddric"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-neddric",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Neddric Nanthelyn",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Neddric Nanthelyn"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "54 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Müller und Pächter der Windmühle"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Windmühle des Müllers"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Windmühle des Müllers"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddric.webp",
+            "biographyTitle": "Müller und Pächter der Windmühle",
+            "biographyText": "<p>Als Junge begleitete Neddric seinen Vater Maelor zur Windmühle. Heute pachtet er sie von der Burg. Er kennt das Korn der umliegenden Höfe und lässt seine Tochter Sairin jede Fuhre kennzeichnen. Mit Gwenia und beiden Kindern wohnt er an der Mühle.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Windmühle des Müllers",
+                "text": "Getreide zu Mehl mahlen",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-neddric",
+    "name": "Neddric Nanthelyn",
+    "title": "Müller und Pächter der Windmühle",
+    "role": "Müller und Pächter der Windmühle",
+    "gender": "männlich",
+    "age": 54,
+    "birth": "1686",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddric.webp",
+    "bio": "Als Junge begleitete Neddric seinen Vater Maelor zur Windmühle. Heute pachtet er sie von der Burg. Er kennt das Korn der umliegenden Höfe und lässt seine Tochter Sairin jede Fuhre kennzeichnen. Mit Gwenia und beiden Kindern wohnt er an der Mühle.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-neddric"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-neddric",
+      "sources": [
+        {
+          "familyId": "haus-nanthelyn",
+          "personId": "neddric-nanthelyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=neddric-nanthelyn",
+          "fingerprint": "{\"name\":\"Neddric Nanthelyn\",\"title\":\"Müller und Pächter der Windmühle\",\"birth\":\"1686\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-nanthelyn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddric.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"maelor-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-nanthelyn--maelor-nanthelyn\",\"name\":\"Maelor Nanthelyn\"},{\"personId\":\"brena-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-nanthelyn--brena-nanthelyn\",\"name\":\"Brena Nanthelyn\"}],\"partners\":[{\"personId\":\"gwenia-nanthelyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenia\",\"name\":\"Gwenia Nanthelyn\"}],\"children\":[{\"personId\":\"peren-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-peren\",\"name\":\"Peren Nanthelyn\"},{\"personId\":\"sairin-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sairin\",\"name\":\"Sairin Nanthelyn\"}]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1686",
+      "death": "",
+      "houseId": "house-nanthelyn",
+      "houseName": "Familie Nanthelyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "maelor-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-nanthelyn--maelor-nanthelyn",
+            "name": "Maelor Nanthelyn"
+          },
+          {
+            "personId": "brena-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-nanthelyn--brena-nanthelyn",
+            "name": "Brena Nanthelyn"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "gwenia-nanthelyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-gwenia",
+            "name": "Gwenia Nanthelyn"
+          }
+        ],
+        "children": [
+          {
+            "personId": "peren-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-peren",
+            "name": "Peren Nanthelyn"
+          },
+          {
+            "personId": "sairin-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-sairin",
+            "name": "Sairin Nanthelyn"
+          }
+        ]
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Neddric Nanthelyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Neddric Nanthelyn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "54 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Müller und Pächter der Windmühle"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Windmühle des Müllers"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Windmühle des Müllers"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddric.webp",
+        "biographyTitle": "Müller und Pächter der Windmühle",
+        "biographyText": "<p>Als Junge begleitete Neddric seinen Vater Maelor zur Windmühle. Heute pachtet er sie von der Burg. Er kennt das Korn der umliegenden Höfe und lässt seine Tochter Sairin jede Fuhre kennzeichnen. Mit Gwenia und beiden Kindern wohnt er an der Mühle.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Windmühle des Müllers",
+            "text": "Getreide zu Mehl mahlen",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

@@ -44,6 +44,22 @@ test('Suche, Sammlungen und typübergreifende Auswahl funktionieren zusammen', (
   assert.equal(iconPage({ kind: 'attack' }).entries[0].group, 'Attacken');
 });
 
+test('Alte Ressourcenzeichen in Entwürfen zeigen dieselben Bilder wie die neue Auswahl', () => {
+  const category = 'Aktionen & Ressourcen';
+  assert.equal(iconPage({ category, search: 'Reaktion' }).total, 1);
+  assert.ok(iconIdForSource('IconOrdner/Zauber Icons/Baldurs Gate/Ressourcen/Reaction_Icon.png'));
+  for (const name of ['action', 'bonus-action', 'reaction', 'special-action', 'aura-focus', 'mana']) {
+    const id = iconIdForSource('AleriaAlmanach/public/assets/combat-profile-icons/' + name + '.png');
+    const modern = iconIdForSource('Magie/assets/zauberzeichen/zeichen/' + name + '-v1.webp');
+    assert.ok(id && modern);
+    assert.deepEqual(iconFor('attack', id), iconFor('attack', modern));
+    assert.equal(iconPage({ category, search: name }).entries.filter(icon => icon.id === modern).length, 1);
+  }
+  for (const name of ['Paktpunkte', 'Inspiration', 'Celestiale Punkte', 'Infernale Punkte', 'Zaubergrad']) {
+    assert.ok(iconPage({ category, search: name }).entries.some(icon => icon.label === name));
+  }
+});
+
 test('Die Seiten decken den gesamten Katalog mit eindeutigen lokalen Bildquellen ab', () => {
   const ids = new Set();
   const total = iconCategories().reduce((sum, item) => sum + item.count, 0);

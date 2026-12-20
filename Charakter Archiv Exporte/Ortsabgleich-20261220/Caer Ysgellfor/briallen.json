@@ -1,0 +1,107 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/briallen.json",
+  "character": {
+    "id": "caer-ysgellfor-briallen",
+    "name": "Briallen Porthonnen",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-briallen",
+      "sources": [
+        {
+          "familyId": "haus-porthonnen",
+          "personId": "briallen-porthonnen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=briallen-porthonnen",
+          "fingerprint": "{\"name\":\"Briallen Porthonnen\",\"title\":\"Waage und Lagerdienst\",\"birth\":\"1702\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-porthonnen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"vater-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-porthonnen--vater-porthonnen\",\"name\":\"Unbekannter Vater\"},{\"personId\":\"mutter-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--mutter-porthonnen\",\"name\":\"Unbekannte Mutter\"}],\"partners\":[{\"personId\":\"iwrwyn-porthonnen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-iwrwyn\",\"name\":\"Iwrwyn Porthonnen\"}],\"children\":[]}}"
+        }
+      ],
+      "sex": "female",
+      "status": "alive",
+      "birth": "1702",
+      "death": "",
+      "houseId": "house-porthonnen",
+      "houseName": "Familie Porthonnen",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "vater-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-porthonnen--vater-porthonnen",
+            "name": "Unbekannter Vater"
+          },
+          {
+            "personId": "mutter-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--mutter-porthonnen",
+            "name": "Unbekannte Mutter"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "iwrwyn-porthonnen",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-iwrwyn",
+            "name": "Iwrwyn Porthonnen"
+          }
+        ],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Briallen Porthonnen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Briallen Porthonnen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "38 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Waage und Lagerdienst"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Vorratshof und Speicher"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Vorratshof und Speicher"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
+        "biographyTitle": "Waage und Lagerdienst",
+        "biographyText": "<p>Briallen prüft Gewicht und Zustand eingehender Lieferungen. Bei nassen Säcken oder offenen Kisten verständigt sie Angharad und hält eine Abweichung für die Buchführung fest. Ihr Mann Iwrwyn und ihr Bruder Lleuar wohnen mit ihr am Vorratshof.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Vorratshof und Speicher",
+            "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+          }
+        ]
+      }
+    }
+  }
+}

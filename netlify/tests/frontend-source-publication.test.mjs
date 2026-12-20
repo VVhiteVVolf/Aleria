@@ -1,8 +1,91 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { access, readFile } from 'node:fs/promises';
+import { runInNewContext } from 'node:vm';
 import { shouldPublish } from '../build/site-publish.mjs';
 import { isAuthoringArchive } from '../build/publication-policy.mjs';
+
+test('the Almanach replaces the six shop pages while their data and both active markets still ship', async () => {
+  const index = await readFile(new URL('../../SeitenIndex/index.html', import.meta.url), 'utf8');
+  assert.ok(index.includes('href="../AleriaAlmanach/AleriaAlmanach.html#markt"'));
+  const shops = [
+    ['Alchemist', 'alchemy-data.js'], ['Arkanist', 'arcane-data.js'],
+    ['Gemischtwarenhändler', 'goods-data.js'], ['Taverne', 'tavern-data.js'],
+    ['WaffenRüstungen', 'shop-data.js'], ['Rossmarkt', 'kontext-pferde.js']
+  ];
+  for (const [shop, data] of shops) {
+    const page = shop === 'Rossmarkt' ? 'Rossmarkt.html' : 'index.html';
+    const archived = `Markt/Legacy/${shop}/${page}`;
+    const source = `Markt/${shop}/data/${data}`;
+    await access(new URL(`../../${archived}`, import.meta.url));
+    await access(new URL(`../../${source}`, import.meta.url));
+    await assert.rejects(access(new URL(`../../Markt/${shop}/${page}`, import.meta.url)), { code: 'ENOENT' });
+    assert.equal(shouldPublish(archived), false, archived);
+    assert.equal(shouldPublish(source), true, source);
+    assert.ok(!index.includes(`../Markt/${shop}/`), shop);
+  }
+  assert.ok(!index.includes('../Markt/Legacy/'));
+  for (const file of ['Markt/Viehmarkt/index.html', 'Markt/Schwarzmarkt/index.html']) {
+    await access(new URL(`../../${file}`, import.meta.url));
+    assert.ok(index.includes(`href="../${file}"`), file);
+    assert.equal(shouldPublish(file), true, file);
+  }
+});
+
+test('Legacy views stay local while the biography bridge, bestiary and spell symbols ship', async () => {
+  const local = [
+    'Legacy/Drachenritter/TestSeite.html', 'Legacy/Taverne.html',
+    'Legacy/Steckbriefe/steckbrief.html', 'Legacy/Steckbriefe/assets/js/steckbrief-loader.js',
+    'Legacy/Gallerien/GallerieVersion2.html', 'Legacy/Drachenritter/DrachenritterLager.html',
+    'Legacy/MuseumMyrddin/index.html', 'Legacy/MuseumMyrddin/scripts/museum.js',
+    ...['GawainDraig', 'GuinevereNeidr', 'FreyaSkald', 'fenrirVarulv'].map(name => `Legacy/Steckbriefe/${name}Steckbrief.html`),
+    'Magie/scripts/build-spell-icon-overview.mjs', 'Magie/scripts/fire-spell-preview.mjs',
+    'Magie/docs/zauberzeichen-20261220/verzeichnis.json'
+  ];
+  const active = [
+    'Steckbriefe/steckbrief.html', 'Bestiarium/index.html', 'Bestiarium/kreaturenkarten/index.html',
+    'Steckbriefe/biographie.js',
+    'IconOrdner/Zauberkarten Icons/Zauberkarten-Vorschau.html', 'IconOrdner/Zauberkarten Icons/vorschau.css',
+    'IconOrdner/Zauberkarten Icons/vorschau.js', 'Vorschau/shared/clan-workbench-handbook.css',
+    'Bestiarium/tiere/pferde/zuchtbuch/index.html', 'IconOrdner/Zauberkarten Icons/Uebersicht.html',
+    'IconOrdner/Zauberkarten Icons/Verteidigung/Trefferpunkte.svg', 'AleriaAlmanach/public/assets/combat-arsenal-icons/check-pass.webp'
+  ];
+  for (const file of [...local, ...active]) {
+    await access(new URL(`../../${file}`, import.meta.url));
+    assert.equal(shouldPublish(file), active.includes(file), file);
+  }
+  const index = await readFile(new URL('../../SeitenIndex/index.html', import.meta.url), 'utf8');
+  assert.doesNotMatch(index, /GallerieVersion2|DrachenritterLager|MuseumMyrddin|\/Legacy\/|\/Taverne\.html|TestSeite|\/Steckbriefe\//);
+  const bridge = await readFile(new URL('../../Steckbriefe/steckbrief.html', import.meta.url), 'utf8');
+  assert.match(bridge, /biographie\.js/);
+  assert.doesNotMatch(bridge, /steckbrief-loader|steckbrief-firebase/);
+});
+
+test('old profile links select the same Almanach biography by registry ID, slug or fragment', async () => {
+  const registry = await readFile(new URL('../../Legacy/Steckbriefe/steckbriefe.registry.js', import.meta.url), 'utf8');
+  const bridge = await readFile(new URL('../../Steckbriefe/biographie.js', import.meta.url), 'utf8');
+  const redirects = await readFile(new URL('../../netlify.toml', import.meta.url), 'utf8');
+  const window = {};
+  runInNewContext(registry, { window });
+  const destinations = new Set();
+  for (const { id, slug, name } of window.STECKBRIEF_REGISTRY) {
+    assert.ok(redirects.includes('/Steckbriefe/steckbrief.html?id=' + slug));
+    let target;
+    for (const query of ['?id=' + id, '?charakter=' + slug, '#' + slug, '?id=' + encodeURIComponent(name)]) {
+      const location = new URL('https://example.test/Steckbriefe/steckbrief.html' + query);
+      let destination;
+      location.replace = url => { destination = new URL(url); };
+      runInNewContext(bridge, { location, URL, URLSearchParams });
+      assert.equal(destination.pathname, '/AleriaAlmanach/AleriaAlmanach.html');
+      assert.equal(destination.searchParams.get('view'), 'biography');
+      assert.ok(destination.searchParams.get('character'));
+      target ??= destination.href;
+      assert.equal(destination.href, target);
+    }
+    destinations.add(target);
+  }
+  assert.equal(destinations.size, 4);
+});
 
 test('incidental-speaker generation originals stay out of the static package while active portraits remain public', () => {
   assert.equal(shouldPublish('assets/source/comment-foreign-voice/2026-11-12/originals/knight-v1.png'), false);

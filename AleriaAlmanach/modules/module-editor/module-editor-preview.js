@@ -11,12 +11,18 @@ function bindModuleEditorLiveSync() {
     updateModuleEditorDirtyState();
   };
 
-  body.addEventListener('input', event => {
-    maybeSync(event.target);
+  // A text field's change on blur can replace a preview button between pointerdown
+  // and click. Only re-render when this value hasn't already been sent by input.
+  const liveValues = new WeakMap();
+  body.addEventListener('input', ({ target }) => {
+    if (target.matches('input[type="text"], input[type="url"], textarea')) liveValues.set(target, target.value);
+    maybeSync(target);
   });
 
-  body.addEventListener('change', event => {
-    maybeSync(event.target);
+  body.addEventListener('change', ({ target }) => {
+    const alreadySynced = liveValues.has(target) && liveValues.get(target) === target.value;
+    liveValues.delete(target);
+    if (!alreadySynced) maybeSync(target);
   });
 
   body.addEventListener('focusin', event => {

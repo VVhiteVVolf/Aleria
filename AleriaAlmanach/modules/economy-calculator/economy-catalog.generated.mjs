@@ -27992,11 +27992,11 @@ export const ECONOMY_EXAMPLES = [
         "salesChannelIds": []
       },
       {
-        "id": "person-sioneds-ehemann",
+        "id": "person-dyren-gwenithen",
         "label": "",
         "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
         "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-        "name": "Sioneds Ehemann",
+        "name": "Dyren Gwenithen",
         "role": "Hof, Lieferungen und Brennholz",
         "areas": [
           "Wirtsfamilie Gwenithen"
@@ -28084,11 +28084,11 @@ export const ECONOMY_EXAMPLES = [
         "salesChannelIds": []
       },
       {
-        "id": "person-rhunedds-ehefrau",
+        "id": "person-maelin-gwenithen",
         "label": "",
         "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
         "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-        "name": "Rhunedds Ehefrau",
+        "name": "Maelin Gwenithen",
         "role": "Zimmer und Abrechnung",
         "areas": [
           "Wirtsfamilie Gwenithen"
@@ -28153,11 +28153,11 @@ export const ECONOMY_EXAMPLES = [
         "salesChannelIds": []
       },
       {
-        "id": "person-ifan",
+        "id": "person-ifan-penllan",
         "label": "",
         "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
         "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-        "name": "Ifan",
+        "name": "Ifan Penllan",
         "role": "Angestellter Stallwart",
         "areas": [
           "Angestellte"
@@ -28176,11 +28176,11 @@ export const ECONOMY_EXAMPLES = [
         "salesChannelIds": []
       },
       {
-        "id": "person-llinos",
+        "id": "person-llinos-penllan",
         "label": "",
         "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
         "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-        "name": "Llinos",
+        "name": "Llinos Penllan",
         "role": "Angestellte Schank- und Kammermagd",
         "areas": [
           "Angestellte"
@@ -28549,11 +28549,11 @@ export const ECONOMY_EXAMPLES = [
     "openDays": 9,
     "workers": [
       {
-        "id": "person-mabon",
+        "id": "person-mabon-haelarn",
         "label": "",
         "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
         "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-        "name": "Mabon",
+        "name": "Mabon Haelarn",
         "role": "Schmiedemeister",
         "areas": [
           "Werkstattbetrieb"
@@ -28572,11 +28572,11 @@ export const ECONOMY_EXAMPLES = [
         "salesChannelIds": []
       },
       {
-        "id": "person-celyn",
+        "id": "person-celyn-haelarn",
         "label": "",
         "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
         "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-        "name": "Celyn",
+        "name": "Celyn Haelarn",
         "role": "Stellmachermeisterin",
         "areas": [
           "Werkstattbetrieb"
@@ -28595,11 +28595,11 @@ export const ECONOMY_EXAMPLES = [
         "salesChannelIds": []
       },
       {
-        "id": "person-brenwyn",
+        "id": "person-brenwyn-caeonwydd",
         "label": "",
         "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
         "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-        "name": "Brenwyn",
+        "name": "Brenwyn Caeonwydd",
         "role": "Schmiedelehrling",
         "areas": [
           "Werkstattbetrieb"
@@ -28618,11 +28618,11 @@ export const ECONOMY_EXAMPLES = [
         "salesChannelIds": []
       },
       {
-        "id": "person-cyrwen",
+        "id": "person-cyrwen-haelarn",
         "label": "",
         "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
         "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-        "name": "Cyrwen",
+        "name": "Cyrwen Haelarn",
         "role": "Stellmacherlehrling",
         "areas": [
           "Werkstattbetrieb"
@@ -29307,6 +29307,318 @@ export const ECONOMY_EXAMPLES = [
         "maxWeekly": null,
         "stockUnits": null,
         "unit": "Eine kleine Dose mit Deckel"
+      }
+    ],
+    "overheads": [
+      {
+        "id": "operations",
+        "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+        "note": "",
+        "source": "",
+        "weeklyCopper": 15
+      }
+    ],
+    "rentWeekly": 10,
+    "levyRate": 0.02,
+    "guildWeekly": 0,
+    "badDebtRate": 0,
+    "churchEnabled": false,
+    "churchRate": 0.1,
+    "churchBasis": "surplus",
+    "debt": 0,
+    "annualInterestRate": 0.08,
+    "principalWeekly": 0,
+    "replacementWeekly": 5,
+    "householdWeekly": 0,
+    "assetValuesKnown": false,
+    "assets": {
+      "cash": 0,
+      "receivables": 0,
+      "building": 0,
+      "equipment": 0,
+      "inventory": 0
+    },
+    "coverage": []
+  },
+  {
+    "id": "caer-ysgellfor-sattlerei",
+    "title": "Sattlerei und Riemerei",
+    "tier": "Örtlicher Verkaufsbetrieb · erste Annahmen",
+    "contextId": "",
+    "introduction": "Betriebskalkulation für Sattlerei und Riemerei. Angebot und Rollen stammen aus diesem Modul; Absatz, Lohnverträge und Kosten sind einzeln ausgewiesene Modellannahmen. Neuer Verkaufsort: Absatz, Personalverträge und Kosten müssen an diesen Betrieb angepasst werden.",
+    "assumptions": [
+      "Testmodell, keine bereits festgelegte Steuer- oder Lohnordnung. Die örtliche Rechts-, Besitz- und Pachtordnung muss aus dem jeweiligen Weltkontext stammen.",
+      "Kartenpreise stammen aus dem jeweiligen Modul und sind selbst vorläufig. Absatz, Einkaufskostensätze, Löhne, Pacht, Besitzwerte und Kreditbedingungen sind veränderbare Annahmen.",
+      "Eine Woche umfasst neun Tage, ein Monat vier Wochen und ein Jahr 52 Wochen. Gesellschaftliche Orientierung: drei Tage Arbeit, ein Tag frei, drei Tage Arbeit, zwei Tage frei. Reguläre Modellstellen rechnen mit sechs Diensttagen; Teilzeit und Ausbildung gesondert. Verträge und Ablösungen sind Modellannahmen.",
+      "Kopfzahlen sind keine Vollzeitstellen: Ältere Angehörige, Kinder und Lehrlinge haben eigene Diensttage. Die Rechnung ersetzt keinen überschneidungsfreien Dienstplan; Familie und Ablösungen müssen tatsächliche Ruhezeiten ermöglichen.",
+      "Geldlohn wird zusätzlich zu ausgewiesener Kost und einfachem Schlafplatz gezahlt. Kostansätze sind Einkaufskosten, keine verkauften Restaurantmahlzeiten.",
+      "Der Einkaufsanteil enthält Anlieferung und vorgelagerte Einfuhrkosten. Verderb, Fassreste und Bruch erhöhen den Einkauf; örtliche Botengänge stehen gesondert unter Sachkosten.",
+      "2 % auf Einnahmen und 10 % optionaler Kirchenbeitrag sind reine Testansätze, keine festgelegte Steuerordnung. Pacht und persönliche Abgaben werden getrennt geprüft; eine Weiterverpflichtung des Empfängers belastet den ursprünglichen Zahler nicht automatisch erneut.",
+      "Zinsen sind Aufwand, Tilgung vermindert Schulden. Die Erneuerungsrücklage wird im Gewinn als Wertverzehr und in der Kasse einmal als gebundenes Geld gezeigt.",
+      "Trinkgeld ist mangels belegter Hausregel nicht eingeplant. Familienentnahmen sind private Verwendung des Überschusses, keine zweite Lohnzahlung.",
+      "Schwache und gute Wochen ändern die Nachfrage auf 70 % bzw. 125 %. Das sind Szenarien, keine statistischen Vertrauensintervalle; Kalenderhochrechnungen sind Jahresdurchschnitte.",
+      "Dieses Szenario wird aus der aktuellen Güterliste und Hierarchie dieses Orts aufgebaut. Freie Posten kosten keinen Lohn, unbenannte tatsächliche Rollen hingegen schon. Mehrfach genannte Personen werden einmal vergütet.",
+      "Gelernte Rollen erhalten höhere Modelllöhne. Sie sind keine bestätigten Verträge. Sechs Diensttage und die betriebliche Öffnung werden getrennt gerechnet; Kost und Logis versorgen jeweils die einzelne Person.",
+      "Preisspannen verwenden als offenen Ansatz die geometrische Mitte, niemals automatisch den Höchstpreis. Stückzahlen sind Absatzannahmen und keine behaupteten Verkäufe.",
+      "Die Sachkosten, Pacht, Gebühren und Erneuerung sind offene Wochenansätze. Eine feste Kreditaufnahme oder ein Immobilienvermögen wird ohne belegte Beträge nicht erfunden.",
+      "Neuer Verkaufsort: Absatz, Personalverträge und Kosten müssen an diesen Betrieb angepasst werden."
+    ],
+    "seats": 30,
+    "turns": 1,
+    "occupancy": 0.7,
+    "openDays": 9,
+    "workers": [
+      {
+        "id": "person-oenella-rhoslan",
+        "label": "",
+        "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+        "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+        "name": "Oenella Rhoslan",
+        "role": "Sattlermeisterin und Riemerin",
+        "areas": [
+          "Sattlerei und Riemerei"
+        ],
+        "kind": "employee",
+        "count": 1,
+        "days": 6,
+        "dailyCash": 9,
+        "boardDays": 9,
+        "boardDaily": 0.5,
+        "lodgingWeekly": 1,
+        "fairDaily": 9,
+        "ownerShare": 0,
+        "anonymous": false,
+        "salesShare": 0,
+        "salesChannelIds": []
+      },
+      {
+        "id": "person-helian-rhoslan",
+        "label": "",
+        "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+        "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+        "name": "Helian Rhoslan",
+        "role": "Riemergeselle",
+        "areas": [
+          "Sattlerei und Riemerei"
+        ],
+        "kind": "employee",
+        "count": 1,
+        "days": 6,
+        "dailyCash": 7,
+        "boardDays": 9,
+        "boardDaily": 0.5,
+        "lodgingWeekly": 1,
+        "fairDaily": 7,
+        "ownerShare": 0,
+        "anonymous": false,
+        "salesShare": 0,
+        "salesChannelIds": []
+      }
+    ],
+    "channels": [
+      {
+        "id": "goods-2-0",
+        "label": "Reitsattel",
+        "note": "",
+        "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-reitsattel",
+        "basis": "visits",
+        "quantity": 0.16666666666666666,
+        "occupancy": 1,
+        "days": 9,
+        "unitCopper": 480,
+        "materialRatio": 0.64,
+        "lossRate": 0,
+        "maxWeekly": null,
+        "stockUnits": null,
+        "unit": "1 Sattel"
+      },
+      {
+        "id": "goods-2-1",
+        "label": "Zaumzeug mit Zügeln",
+        "note": "",
+        "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-zaumzeug",
+        "basis": "visits",
+        "quantity": 0.16666666666666666,
+        "occupancy": 1,
+        "days": 9,
+        "unitCopper": 145,
+        "materialRatio": 0.64,
+        "lossRate": 0,
+        "maxWeekly": null,
+        "stockUnits": null,
+        "unit": "1 Satz"
+      },
+      {
+        "id": "goods-2-2",
+        "label": "Sattelgurt",
+        "note": "",
+        "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-sattelgurt",
+        "basis": "visits",
+        "quantity": 0.16666666666666666,
+        "occupancy": 1,
+        "days": 9,
+        "unitCopper": 55,
+        "materialRatio": 0.64,
+        "lossRate": 0,
+        "maxWeekly": null,
+        "stockUnits": null,
+        "unit": "1 Stück"
+      }
+    ],
+    "overheads": [
+      {
+        "id": "operations",
+        "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+        "note": "",
+        "source": "",
+        "weeklyCopper": 15
+      }
+    ],
+    "rentWeekly": 10,
+    "levyRate": 0.02,
+    "guildWeekly": 0,
+    "badDebtRate": 0,
+    "churchEnabled": false,
+    "churchRate": 0.1,
+    "churchBasis": "surplus",
+    "debt": 0,
+    "annualInterestRate": 0.08,
+    "principalWeekly": 0,
+    "replacementWeekly": 5,
+    "householdWeekly": 0,
+    "assetValuesKnown": false,
+    "assets": {
+      "cash": 0,
+      "receivables": 0,
+      "building": 0,
+      "equipment": 0,
+      "inventory": 0
+    },
+    "coverage": []
+  },
+  {
+    "id": "caer-ysgellfor-baeckerei",
+    "title": "Bäckerei",
+    "tier": "Örtlicher Verkaufsbetrieb · erste Annahmen",
+    "contextId": "",
+    "introduction": "Betriebskalkulation für Bäckerei. Angebot und Rollen stammen aus diesem Modul; Absatz, Lohnverträge und Kosten sind einzeln ausgewiesene Modellannahmen. Neuer Verkaufsort: Absatz, Personalverträge und Kosten müssen an diesen Betrieb angepasst werden.",
+    "assumptions": [
+      "Testmodell, keine bereits festgelegte Steuer- oder Lohnordnung. Die örtliche Rechts-, Besitz- und Pachtordnung muss aus dem jeweiligen Weltkontext stammen.",
+      "Kartenpreise stammen aus dem jeweiligen Modul und sind selbst vorläufig. Absatz, Einkaufskostensätze, Löhne, Pacht, Besitzwerte und Kreditbedingungen sind veränderbare Annahmen.",
+      "Eine Woche umfasst neun Tage, ein Monat vier Wochen und ein Jahr 52 Wochen. Gesellschaftliche Orientierung: drei Tage Arbeit, ein Tag frei, drei Tage Arbeit, zwei Tage frei. Reguläre Modellstellen rechnen mit sechs Diensttagen; Teilzeit und Ausbildung gesondert. Verträge und Ablösungen sind Modellannahmen.",
+      "Kopfzahlen sind keine Vollzeitstellen: Ältere Angehörige, Kinder und Lehrlinge haben eigene Diensttage. Die Rechnung ersetzt keinen überschneidungsfreien Dienstplan; Familie und Ablösungen müssen tatsächliche Ruhezeiten ermöglichen.",
+      "Geldlohn wird zusätzlich zu ausgewiesener Kost und einfachem Schlafplatz gezahlt. Kostansätze sind Einkaufskosten, keine verkauften Restaurantmahlzeiten.",
+      "Der Einkaufsanteil enthält Anlieferung und vorgelagerte Einfuhrkosten. Verderb, Fassreste und Bruch erhöhen den Einkauf; örtliche Botengänge stehen gesondert unter Sachkosten.",
+      "2 % auf Einnahmen und 10 % optionaler Kirchenbeitrag sind reine Testansätze, keine festgelegte Steuerordnung. Pacht und persönliche Abgaben werden getrennt geprüft; eine Weiterverpflichtung des Empfängers belastet den ursprünglichen Zahler nicht automatisch erneut.",
+      "Zinsen sind Aufwand, Tilgung vermindert Schulden. Die Erneuerungsrücklage wird im Gewinn als Wertverzehr und in der Kasse einmal als gebundenes Geld gezeigt.",
+      "Trinkgeld ist mangels belegter Hausregel nicht eingeplant. Familienentnahmen sind private Verwendung des Überschusses, keine zweite Lohnzahlung.",
+      "Schwache und gute Wochen ändern die Nachfrage auf 70 % bzw. 125 %. Das sind Szenarien, keine statistischen Vertrauensintervalle; Kalenderhochrechnungen sind Jahresdurchschnitte.",
+      "Dieses Szenario wird aus der aktuellen Güterliste und Hierarchie dieses Orts aufgebaut. Freie Posten kosten keinen Lohn, unbenannte tatsächliche Rollen hingegen schon. Mehrfach genannte Personen werden einmal vergütet.",
+      "Gelernte Rollen erhalten höhere Modelllöhne. Sie sind keine bestätigten Verträge. Sechs Diensttage und die betriebliche Öffnung werden getrennt gerechnet; Kost und Logis versorgen jeweils die einzelne Person.",
+      "Preisspannen verwenden als offenen Ansatz die geometrische Mitte, niemals automatisch den Höchstpreis. Stückzahlen sind Absatzannahmen und keine behaupteten Verkäufe.",
+      "Die Sachkosten, Pacht, Gebühren und Erneuerung sind offene Wochenansätze. Eine feste Kreditaufnahme oder ein Immobilienvermögen wird ohne belegte Beträge nicht erfunden.",
+      "Neuer Verkaufsort: Absatz, Personalverträge und Kosten müssen an diesen Betrieb angepasst werden."
+    ],
+    "seats": 30,
+    "turns": 1,
+    "occupancy": 0.7,
+    "openDays": 9,
+    "workers": [
+      {
+        "id": "person-gwenia-nanthelyn",
+        "label": "",
+        "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+        "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+        "name": "Gwenia Nanthelyn",
+        "role": "Bäckermeisterin und Inhaberin der Backstube",
+        "areas": [
+          "Bäckerei"
+        ],
+        "kind": "employee",
+        "count": 1,
+        "days": 6,
+        "dailyCash": 9,
+        "boardDays": 9,
+        "boardDaily": 0.5,
+        "lodgingWeekly": 1,
+        "fairDaily": 9,
+        "ownerShare": 0,
+        "anonymous": false,
+        "salesShare": 0,
+        "salesChannelIds": []
+      },
+      {
+        "id": "person-peren-nanthelyn",
+        "label": "",
+        "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+        "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+        "name": "Peren Nanthelyn",
+        "role": "Bäckergeselle",
+        "areas": [
+          "Bäckerei"
+        ],
+        "kind": "employee",
+        "count": 1,
+        "days": 6,
+        "dailyCash": 7,
+        "boardDays": 9,
+        "boardDaily": 0.5,
+        "lodgingWeekly": 1,
+        "fairDaily": 7,
+        "ownerShare": 0,
+        "anonymous": false,
+        "salesShare": 0,
+        "salesChannelIds": []
+      }
+    ],
+    "channels": [
+      {
+        "id": "goods-2-0",
+        "label": "Gwynthorer Landbrot",
+        "note": "",
+        "source": "Bäckerei · Güterregister · nanthelyn-landbrot",
+        "basis": "visits",
+        "quantity": 0.16666666666666666,
+        "occupancy": 1,
+        "days": 9,
+        "unitCopper": 2,
+        "materialRatio": 0.64,
+        "lossRate": 0,
+        "maxWeekly": null,
+        "stockUnits": null,
+        "unit": "Ein Laib · etwa 700 g"
+      },
+      {
+        "id": "goods-2-1",
+        "label": "Dunkler Roggenlaib",
+        "note": "",
+        "source": "Bäckerei · Güterregister · nanthelyn-roggenlaib",
+        "basis": "visits",
+        "quantity": 0.16666666666666666,
+        "occupancy": 1,
+        "days": 9,
+        "unitCopper": 2,
+        "materialRatio": 0.64,
+        "lossRate": 0,
+        "maxWeekly": null,
+        "stockUnits": null,
+        "unit": "Ein Laib · etwa 800 g"
+      },
+      {
+        "id": "goods-2-2",
+        "label": "Hartbrot für den Weg",
+        "note": "",
+        "source": "Bäckerei · Güterregister · nanthelyn-hartbrot",
+        "basis": "visits",
+        "quantity": 0.16666666666666666,
+        "occupancy": 1,
+        "days": 9,
+        "unitCopper": 0.35,
+        "materialRatio": 0.64,
+        "lossRate": 0,
+        "maxWeekly": null,
+        "stockUnits": null,
+        "unit": "Vier kleine Stücke im Leinenstreifen"
       }
     ],
     "overheads": [

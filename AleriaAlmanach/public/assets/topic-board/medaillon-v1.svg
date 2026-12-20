@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" fill="none">
+  <defs>
+    <linearGradient id="rand" x2=".74" y2="1"><stop stop-color="#8f5221"/><stop offset=".28" stop-color="#ffe49c"/><stop offset=".58" stop-color="#bb7f32"/><stop offset=".8" stop-color="#ffe19c"/><stop offset="1" stop-color="#995522"/></linearGradient>
+    <path id="niet" d="M31 5L36 .8L41 5L36 9Z" fill="url(#rand)" stroke="#623c18"/>
+  </defs>
+  <circle cx="36" cy="36" r="31.6" stroke="#69451e" stroke-width="5.5"/>
+  <circle cx="36" cy="36" r="31.6" stroke="url(#rand)" stroke-width="3.3"/>
+  <circle cx="36" cy="36" r="31.6" stroke="#834b25" stroke-width=".85" stroke-dasharray="1 3"/>
+  <use href="#niet"/><use href="#niet" transform="rotate(90 36 36)"/>
+  <use href="#niet" transform="rotate(180 36 36)"/><use href="#niet" transform="rotate(270 36 36)"/>
+</svg>

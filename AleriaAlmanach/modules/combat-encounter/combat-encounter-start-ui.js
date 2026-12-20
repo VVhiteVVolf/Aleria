@@ -1,4 +1,4 @@
-import { escapeEncounterMarkup as escape } from './combat-encounter-summary-ui.js';
+import { escapeCombatHtml as escape } from '../combat/ui/combat-presentation-markup.js';
 
 export function renderCombatEncounterStartApplications(event = {}) {
   if (!['start', 'add'].includes(event.operation) || !event.startApplications?.length) return '';

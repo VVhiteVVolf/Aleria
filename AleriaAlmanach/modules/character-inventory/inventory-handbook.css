@@ -1,0 +1,322 @@
+/* Inventory sheets and the standalone scene dialog render the same item card. */
+:is(.cp-inventory-panel, .creature-sheet-section) .character-inventory-page,
+.scene-item-card-dialog {
+  --ci-ink: var(--handbook-ink);
+  --ci-muted: var(--handbook-muted);
+  --ci-accent: var(--handbook-wine);
+  --ci-line: var(--handbook-page-rule);
+  --ci-paper: var(--handbook-panel);
+  --ci-shadow: #66451a24;
+  --ci-wash: #fffaf080;
+  color: var(--ci-ink);
+  background: var(--hb-sheet);
+  font: .94rem/1.45 var(--handbook-text);
+  overflow-wrap: anywhere;
+  scrollbar-color: var(--handbook-rim) transparent;
+
+  & .ci-profile-overlay {
+    --ci-ink: inherit;
+    --ci-muted: inherit;
+    --ci-line: inherit;
+    --ci-paper: inherit;
+    --ink: var(--ci-ink);
+    --ink-faded: var(--ci-muted);
+    --parchment: var(--ci-paper);
+    --gold: var(--ci-accent);
+  }
+
+  & .ci-profile-overlay::backdrop { background: #281a10a6; }
+  & .ci-ui-icon, & .ci-money-summary-item img { filter: drop-shadow(0 1px 1px #54341245); }
+  & .ci-item-tools .ci-section-icon { content: var(--folio-inventory, var(--hb-icon-bag)); }
+  & .ci-live-head .ci-ui-icon { content: var(--hb-icon-book); }
+  & .ci-card-open .ci-ui-icon { content: var(--hb-icon-scroll); }
+  & .ci-header h2 { font: 700 clamp(1.35rem, 2cqi, 1.95rem)/1.12 var(--handbook-display); }
+  & :is(.ci-header h2, .ci-card-title h3, .ci-money-summary-item strong, .ci-companion-heading strong,
+    .ci-item-select strong, .ci-item-quantity, .ci-card-facts dd, .ci-card-lore p, .ci-card-rules strong,
+    .ci-card-rules p) {
+    color: var(--ci-ink);
+    text-shadow: none;
+  }
+
+  & :is(.ci-section-kicker, .ci-tab-count, .ci-item-state, .ci-item-select small, .ci-companion-heading span,
+    .ci-money-head p, .ci-money-summary-item span, .ci-card-heading, .ci-card-status, .ci-card-title p,
+    .ci-card-diagram > small, .ci-card-facts dt) {
+    color: var(--ci-muted);
+    font-size: .8rem;
+  }
+
+  & :is(.ci-item-tools, .ci-section-heading, .ci-money-head) h3 {
+    color: var(--ci-ink);
+    font: 700 1.35rem/1.15 var(--handbook-display);
+  }
+
+  & :is(.ci-overview strong, .ci-money-head > strong, .ci-item-price, .ci-companion-heading small, .ci-card-rules h4) {
+    color: var(--ci-accent);
+  }
+
+  & :is(.ci-item-tools, .ci-section-heading, .ci-money-head, .ci-card-heading, .ci-card-lore, .ci-card-facts, .ci-card-footer) {
+    border-color: var(--ci-line);
+  }
+
+  /* An empty collection has no selection to display in the right column. */
+  & .ci-live-preview:is(:empty, :has(.ci-live-empty)) { display: none; }
+  & .ci-layout:has(.ci-live-preview:empty, .ci-live-empty) { grid-template-columns: minmax(0, 1fr); }
+
+  @container character-inventory (min-width: 920px) {
+    & .ci-layout:has(.ci-live-preview:empty, .ci-live-empty) .ci-main-column {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+
+      & > :not(.ci-money-panel, .ci-companions) { grid-column: 1 / -1; }
+    }
+  }
+
+  & :is(.ci-center, .ci-companions, .ci-money-panel, .ci-live-preview) {
+    border-color: var(--ci-line);
+    background: var(--ci-wash);
+    outline: none;
+    box-shadow: inset 0 0 0 3px #fffaefad, inset 0 0 0 4px #a676322b;
+    scrollbar-color: var(--handbook-rim) transparent;
+  }
+
+  & :is(.ci-money-summary-item, .ci-companion-card, .ci-owner-avatar, .ci-item-icon,
+    .ci-companion-image, .ci-section-count, .ci-card-diagram > summary) {
+    border-color: var(--ci-line);
+    color: var(--ci-ink);
+    background: #bd893713;
+    outline-color: var(--ci-line);
+    box-shadow: none;
+  }
+
+  & .ci-search {
+    border-color: var(--ci-line);
+    background: #fffdf6;
+    box-shadow: inset 0 1px 3px var(--ci-shadow);
+
+    & .ci-ui-icon { content: var(--hb-icon-search); width: 20px; height: 20px; }
+    & input { color: var(--ci-ink); background: transparent; }
+    & input::placeholder { color: var(--ci-muted); }
+  }
+
+  & :is(.ci-tabs button, .ci-card-footer button, .ci-card-open, .ci-overview button, .ci-item-card-button, .ci-modal-close) {
+    border-color: var(--ci-line);
+    background: var(--ci-wash);
+    color: var(--ci-ink);
+    font-weight: 600;
+    box-shadow: none;
+  }
+
+  & :is(.ci-card-open, .ci-overview button) {
+    min-height: 41px;
+    padding-inline: 1.6rem;
+    background: var(--folio-button-face);
+    border-image: var(--folio-button-frame);
+  }
+
+  & :is(.ci-item-card-button, .ci-modal-close) { background: var(--hb-key-light); }
+  & .ci-modal-close .ci-ui-icon { content: var(--hb-icon-close); }
+  & .ci-item-card-button .ci-ui-icon { content: var(--hb-icon-scroll); }
+
+  & :is(.ci-tabs button:hover:not(.active), .ci-card-footer button:hover, .ci-companion-card:hover,
+    .ci-card-diagram > summary:hover, .ci-item-row:hover) {
+    color: var(--ci-ink);
+    background: var(--ci-paper);
+    border-color: var(--handbook-rim);
+  }
+
+  & :is(.ci-card-open, .ci-overview button, .ci-item-card-button, .ci-modal-close):hover {
+    color: var(--ci-accent);
+    border-color: var(--handbook-rim);
+    box-shadow: inset 0 0 0 1px var(--handbook-rim);
+  }
+
+  & :is(.ci-tabs button.active, .ci-item-state.is-equipped, .ci-item-row.is-selected) {
+    color: var(--ci-accent);
+    border-color: var(--handbook-rim);
+    background: linear-gradient(90deg, #eddbb6, #f8eed8);
+    box-shadow: inset 2px 0 var(--ci-accent);
+  }
+
+  & .ci-tabs button { gap: .3rem; }
+  & .ci-tabs .ci-ui-icon { width: 28px; height: 28px; }
+  & .ci-tabs button.active { box-shadow: inset 0 -2px var(--ci-accent); }
+  & .ci-tabs button.active .ci-tab-count { color: inherit; }
+  & :is(.ci-item-head, .ci-live-head) {
+    border-color: var(--ci-line);
+    color: var(--ci-muted);
+    background: #c7994621;
+    font: 600 .78rem/1.45 var(--handbook-text);
+    letter-spacing: .01em;
+  }
+
+  & .ci-item-select { color: var(--ci-ink); background: none; }
+  & .ci-item-select strong { font-weight: 600; }
+  & .ci-item-row { border-bottom-color: var(--ci-shadow); }
+  & .ci-item-state.is-equipped { font-weight: 600; }
+  & .ci-item-head > span:nth-child(n+3) { text-align: center; }
+  & .ci-info-row em { font: 600 .8rem/1.35 var(--handbook-text); color: var(--ci-muted); }
+  & .ci-companions h3 { text-transform: none; letter-spacing: normal; border: 0; padding: 0; }
+  & .ci-card-open { width: fit-content; max-width: calc(100% - 1.6rem); margin-inline: auto; }
+
+  @container character-inventory (width > 1000px) {
+    & :is(.ci-item-head, .ci-item-row) { grid-template-columns: minmax(0, 1fr) 6.5rem 6.5rem 3.5rem 32px; }
+  }
+  @container character-inventory (420px < width <= 1000px) {
+    & :is(.ci-item-head, .ci-item-row) { grid-template-columns: minmax(0, 1fr) 6rem 3.25rem 32px; }
+  }
+
+  /* One shared item sheet for the selection, full card and companion. */
+  & .ci-card-modal {
+    border-color: var(--handbook-rim);
+    outline-color: var(--ci-line);
+    color: var(--ci-ink);
+    background: var(--hb-paper);
+    box-shadow: none;
+  }
+
+  & .ci-item-card {
+    --card-accent: var(--ci-accent);
+    color: var(--ci-ink);
+  }
+
+  & .ci-card-image {
+    border-color: var(--ci-line);
+    outline: none;
+    background: var(--hb-sheet);
+
+    &::after { inset: 0; border-image: var(--hb-frame); }
+  }
+
+  & .ci-card-art { filter: drop-shadow(1px 2px 2px #56341442); }
+  & .ci-card-title h3 { font: 700 1.45rem/1.2 var(--handbook-display); }
+  & .ci-card-kicker { font: 600 .85rem/1.4 var(--handbook-text); letter-spacing: normal; }
+  & .ci-radar text { fill: var(--ci-ink); font-family: var(--handbook-text); text-transform: none; }
+  & .ci-card-facts > div { border-color: var(--ci-shadow); }
+  & .ci-card-lore p { font-family: var(--handbook-text); }
+  & .ci-card-rules {
+    border-color: var(--ci-line);
+    background: var(--ci-wash);
+    box-shadow: inset 2px 0 var(--handbook-rim);
+  }
+
+  & .ci-card-footer { background: transparent; }
+  & :is(button, input, textarea, select, summary):focus-visible {
+    outline: 2px solid var(--ci-accent);
+    outline-offset: 2px;
+  }
+
+  @container character-inventory (max-width: 480px) {
+    & .ci-tabs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 7.7rem), 1fr));
+    }
+    & .ci-tabs button { justify-content: flex-start; font-size: .82rem; padding-inline: .35rem; }
+    & .ci-tabs .ci-ui-icon { width: 24px; height: 24px; }
+    & .ci-tab-count { margin-inline-start: auto; }
+    & .ci-money-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    & .ci-card-image::after { border-image-width: 16px; }
+  }
+}
+
+/* Character-only editing tools. The embedded module preview is narrower than
+   the profile itself, so adapt the fields to their actual pane width. */
+.cp-inventory-panel {
+  --chapter-sign: var(--folio-inventory);
+  color: var(--handbook-ink);
+  font-family: var(--handbook-text);
+
+  & :is(.cp-inventory-toolbar, .ci-editor-pane, .ci-preview-pane) {
+    border-color: var(--handbook-page-rule);
+    background: var(--hb-sheet);
+    scrollbar-color: var(--handbook-rim) transparent;
+  }
+
+  & .cp-inventory-toolbar { max-height: 45%; overflow: auto; }
+  & .cp-inventory-view { display: grid; }
+  & .cp-inventory-editor { container: inventory-editor / inline-size; }
+  & .ci-editor-pane { container: inventory-fields / inline-size; overflow-wrap: anywhere; }
+  & .ci-preview-frame .modal-navigation { display: none; }
+  & .ci-editor-splitter { background: linear-gradient(transparent, var(--handbook-page-rule), transparent); }
+
+  & :is(.ci-editor-section h4, .ci-preview-head, .ci-nested-editor h5, .module-editor-kicker, .ci-editor-quick-actions strong) {
+    font: 700 1.18rem/1.2 var(--handbook-display);
+    color: var(--handbook-ink);
+    letter-spacing: normal;
+    text-transform: none;
+  }
+
+  & :is(.ci-editor-section-head, .ci-editor-quick-actions, .ci-editor-card-head) { flex-wrap: wrap; }
+  & .ci-editor-quick-actions > div { flex: 1 1 13rem; }
+  & :is(.char-field-hint, .module-editor-help, .ci-editor-quick-actions span) {
+    font: .84rem/1.4 var(--handbook-text);
+    color: var(--handbook-muted);
+  }
+  & :is(.ci-editor-section, .ci-editor-quick-actions, .ci-editor-card) {
+    border-color: var(--handbook-page-rule);
+    background: #fffcf473;
+  }
+  & :is(.ci-editor-grid, .ci-editor-row) span {
+    color: var(--handbook-muted);
+    font: 600 .83rem/1.35 var(--handbook-text);
+    letter-spacing: normal;
+    text-transform: none;
+  }
+  & .ci-editor-pane :is(label, select, input, textarea, .ci-editor-card) { min-width: 0; }
+  & .ci-editor-pane :is(select, input:not([type=checkbox]), textarea) {
+    width: 100%;
+    background: #fffcf5;
+    color: var(--handbook-ink);
+    border-color: var(--handbook-page-rule);
+    font: .93rem/1.4 var(--handbook-text);
+  }
+
+  & :is(.cp-inventory-template-tools, .cp-inventory-actions .comment-btn-cancel, .ci-editor-pane button) {
+    border: 1px solid var(--handbook-page-rule);
+    background: #fffaf0a6;
+    color: var(--handbook-ink);
+    font: 600 .85rem/1.35 var(--handbook-text);
+    text-transform: none;
+    white-space: normal;
+    letter-spacing: normal;
+    padding: .38rem .6rem;
+    max-width: 100%;
+  }
+  & .cp-inventory-template-tools > summary { font: inherit; }
+  & .ci-editor-pane .ci-editor-register-btn {
+    background: var(--folio-button-face);
+    border-image: var(--folio-button-frame);
+    padding-inline: 1.8rem;
+  }
+  & .ci-editor-pane [data-module-editor-action^="remove-ci"] { color: var(--handbook-wine); }
+  & :is(.cp-inventory-actions button, .ci-editor-pane button):hover { border-color: var(--handbook-rim); background-color: var(--handbook-panel); }
+  & :is(.cp-inventory-actions, .ci-editor-pane) :focus-visible { outline: 2px solid var(--handbook-wine); outline-offset: 2px; }
+  & [data-char-profile-action="export-inventory-template"] { --tool-icon: var(--folio-export); }
+  & :is(.cp-inventory-edit-action, [data-char-profile-action="export-inventory-template"])::before {
+    content: '';
+    display: inline-block;
+    width: 1.12rem;
+    height: 1.12rem;
+    margin-inline-end: .32rem;
+    vertical-align: middle;
+    background: var(--tool-icon, var(--hb-icon-quill)) center / contain no-repeat;
+  }
+
+  @media (max-width: 900px) {
+    & { overflow: auto; gap: .55rem; padding: .5rem; }
+    & .cp-inventory-toolbar { max-height: none; overflow: visible; gap: .5rem; padding: .5rem; }
+    & .cp-inventory-editor { flex: none; overflow: visible; }
+  }
+
+  @container inventory-editor (width < 920px) {
+    & .ci-full-editor { grid-template-columns: minmax(0, 1fr); height: auto; }
+    & .ci-editor-pane { max-height: 75dvh; }
+    & .ci-editor-splitter { display: none; }
+  }
+  @container inventory-fields (width < 580px) {
+    & :is(.ci-editor-grid, .ci-editor-row) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    & .ci-editor-row { padding-block: .5rem; border-top: 1px solid var(--handbook-page-rule); }
+  }
+  @container inventory-fields (width < 375px) {
+    & :is(.ci-editor-grid, .ci-editor-row) { grid-template-columns: minmax(0, 1fr); }
+    & :is(.ci-editor-section, .ci-editor-card, .ci-editor-quick-actions) { padding: .45rem; }
+  }
+}

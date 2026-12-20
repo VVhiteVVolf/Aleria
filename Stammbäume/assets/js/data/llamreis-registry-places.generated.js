@@ -2,7 +2,12 @@
 export const LLAMREIS_REGISTRY_PLACES = [
   {
     "name": "Brawneth",
-    "description": "Ruine"
+    "description": "Siedlungsruine",
+    "icon": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/brawneth-wappen-v1.webp",
+    "aliases": [
+      "bannkreis-brawneth",
+      "brawneth-bannkreis"
+    ]
   },
   {
     "name": "Bronfelen",
@@ -31,11 +36,25 @@ export const LLAMREIS_REGISTRY_PLACES = [
   },
   {
     "name": "Conbryn",
-    "description": "Ruine"
+    "description": "Turmruine",
+    "icon": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/conbryn-wappen-v1.webp",
+    "aliases": [
+      "bannkreis-conbryn",
+      "conbryn-bannkreis"
+    ]
   },
   {
     "name": "Conmar",
     "description": "Ruine"
+  },
+  {
+    "name": "Côr Cwmfaen",
+    "description": "Klostersiedlung",
+    "icon": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/cor-cwmfaen-wappen-v1.webp",
+    "aliases": [
+      "bannkreis-cor-cwmfaen",
+      "cor-cwmfaen-bannkreis"
+    ]
   },
   {
     "name": "Côr Ffynnonfaen",
@@ -83,7 +102,12 @@ export const LLAMREIS_REGISTRY_PLACES = [
   },
   {
     "name": "Lycath",
-    "description": "Ruine"
+    "description": "Festungsruine",
+    "icon": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/lycath-wappen-v1.webp",
+    "aliases": [
+      "bannkreis-lycath",
+      "lycath-bannkreis"
+    ]
   },
   {
     "name": "Lynthor",
@@ -119,8 +143,13 @@ export const LLAMREIS_REGISTRY_PLACES = [
     "icon": "/Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Mwynfaen.png"
   },
   {
-    "name": "Nyth Conraich",
-    "description": "Ruine"
+    "name": "Nyth-Conraich",
+    "description": "Stadtruine",
+    "icon": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/nyth-conraich-wappen-v1.webp",
+    "aliases": [
+      "bannkreis-nyth-conraich",
+      "nyth-conraich-bannkreis"
+    ]
   },
   {
     "name": "Perlentaucherin",
@@ -133,8 +162,21 @@ export const LLAMREIS_REGISTRY_PLACES = [
   },
   {
     "name": "Tŵr Brynmawr",
-    "description": "Turm",
-    "icon": "/Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Brynmawr.png"
+    "description": "Turmsiedlung",
+    "icon": "/Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Brynmawr.png",
+    "aliases": [
+      "bannkreis-twr-brynmawr",
+      "twr-brynmawr-bannkreis"
+    ]
+  },
+  {
+    "name": "Tŵr Craigffordd",
+    "description": "Turmsiedlung",
+    "icon": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-craigffordd-wappen-v1.webp",
+    "aliases": [
+      "bannkreis-twr-craigffordd",
+      "twr-craigffordd-bannkreis"
+    ]
   },
   {
     "name": "Tŵr Dragwyn",
@@ -142,8 +184,13 @@ export const LLAMREIS_REGISTRY_PLACES = [
   },
   {
     "name": "Tŵr Gwyntstorm",
-    "description": "Turm",
-    "icon": "/Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Gwyntstorm.png"
+    "description": "Turmsiedlung",
+    "icon": "/Stammbäume/assets/images/regions/Cenyr/Celtigerns Wacht/Llamreis Ankunft/Tŵr Gwyntstorm.png",
+    "aliases": [
+      "twr-gwynstorm",
+      "bannkreis-twr-gwyntstorm",
+      "twr-gwyntstorm-bannkreis"
+    ]
   },
   {
     "name": "Tŵr Rhewgorn",
@@ -152,8 +199,12 @@ export const LLAMREIS_REGISTRY_PLACES = [
   },
   {
     "name": "Tŵr Traethlan",
-    "description": "Turm",
-    "icon": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-cymrath-o-traethlan.png"
+    "description": "Turmsitz",
+    "icon": "/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-traethlan-wappen-v1.webp",
+    "aliases": [
+      "bannkreis-twr-traethlan",
+      "twr-traethlan-bannkreis"
+    ]
   },
   {
     "name": "Wetterspalte",
@@ -186,6 +237,18 @@ export const LLAMREIS_REGISTRY_PLACES = [
     "name": "Anwesen der Cludwyr",
     "description": "Anwesen",
     "icon": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-cludwyr.png"
+  },
+  {
+    "parent": "Gwynthor",
+    "name": "Anwesen der Corn",
+    "description": "Anwesen",
+    "icon": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Corn/corn-wappen-v2.png"
+  },
+  {
+    "parent": "Gwynthor",
+    "name": "Anwesen der Craig",
+    "description": "Anwesen",
+    "icon": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Craig/craig-wappen-v2.png"
   },
   {
     "parent": "Gwynthor",
@@ -363,6 +426,18 @@ export const LLAMREIS_REGISTRY_PLACES = [
     "name": "Hof Maesglas",
     "description": "Einfacher Hof",
     "icon": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Pert/pert-emblem.png"
+  },
+  {
+    "parent": "Gwynthor",
+    "name": "Holzhof am Eschenrain",
+    "description": "Holzfällerlager",
+    "icon": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynnaer/glynnaer-wappen-v1.png"
+  },
+  {
+    "parent": "Gwynthor",
+    "name": "Jagdhaus am Stillen Horst",
+    "description": "Jagdhaus",
+    "icon": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynnaer/glynnaer-wappen-v1.png"
   },
   {
     "parent": "Gwynthor",

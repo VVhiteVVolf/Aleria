@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataPath": "Cenyr/celtigerns-wacht/data.json",
-  "revision": 12,
-  "updatedAt": "2026-12-10T17:27:36.497Z",
+  "revision": 13,
+  "updatedAt": "2026-12-20T15:03:45.221Z",
   "state": {
     "pins": [
       {
@@ -1227,15 +1227,15 @@
         "table": [
           {
             "k": "Name",
-            "v": ""
+            "v": "Morddwr"
           },
           {
             "k": "Typ",
-            "v": ""
+            "v": "Fischersiedlung mit Hafen"
           },
           {
             "k": "Gewerbe",
-            "v": ""
+            "v": "Fischfang, Räuchereien, Salzereien und Schiffbau"
           },
           {
             "k": "Regierungstyp",
@@ -1243,11 +1243,11 @@
           },
           {
             "k": "Führung",
-            "v": ""
+            "v": "Sir Madryn Clogwyn, Hauptmann von Morddwr"
           },
           {
             "k": "Lehensherr",
-            "v": ""
+            "v": "Haus Gafyr"
           },
           {
             "k": "Bevölkerung",
@@ -1259,24 +1259,24 @@
           },
           {
             "k": "Bekannte Familien",
-            "v": ""
+            "v": "Haus Clogwyn"
           },
           {
             "k": "Gefahren",
-            "v": ""
+            "v": "Piraterie und Schmuggel"
           },
           {
             "k": "Ressourcen",
             "v": ""
           }
         ],
-        "text": "Morddwr ist eine Fischersiedlung unter der Herrschaft der Gafyr, gelegen an den nördlichen Küsten der Grafschaft. Die Siedlung lebt vom Fischfang und der Verarbeitung von Meeresfrüchten, die eine wichtige Nahrungsquelle für die Grenzregionen darstellen. Morddwr ist bekannt für seine erfahrenen Fischer und seine enge Verbindung zum Meer, was es zu einem wichtigen Bestandteil der Versorgung der Gafyr-Ländereien macht.",
+        "text": "Morddwr ist eine Fischersiedlung unter der Herrschaft der Gafyr, gelegen an den nördlichen Küsten der Grafschaft. Die Siedlung lebt vom Fischfang und der Verarbeitung von Meeresfrüchten, die eine wichtige Nahrungsquelle für die Grenzregionen darstellen. Morddwr ist bekannt für seine erfahrenen Fischer und seine enge Verbindung zum Meer, was es zu einem wichtigen Bestandteil der Versorgung der Gafyr-Ländereien macht.\n\nAuf der Klippe über dem Hafen steht das befestigte Herrenhaus der Clogwyn. Von hier aus schützen ihre Ritter die Küste im Dienst der Gafyr. Sir Madryn Clogwyn ist Hauptmann der Siedlung. Die kleine Werft der Familie baut und repariert Fischerboote und Küstenwachschiffe.",
         "secret": false,
-        "region": "",
-        "house": "",
+        "region": "Llamreis Ankunft · Celtigerns Wacht",
+        "house": "Haus Clogwyn",
         "imgLink": "",
-        "crest": "",
-        "crestLink": "",
+        "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Clogwyn/clogwyn-wappen-v2.png",
+        "crestLink": "/Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clogwyn",
         "banner": "https://i.imgur.com/3NC5pb0.png",
         "bannerLink": "",
         "faction": "",

@@ -1,5 +1,6 @@
 import { getCombatTechniqueIconSource } from '../combat-styles/combat-technique-icons.js?v=20261215-combat-icons-v1';
 import { resolveCombatImageSource } from './combat-image-sources.js';
+import { getCombatResourceIconPresentation } from './combat-resource-icons.js?v=20261218-oekonomie-v1';
 import { getCharacterAbilityIconSource } from '../character-archive/character-archive-ability-icons.js';
 import { getCombatConditionIconId, getCombatConditionIconSource } from '../combat-status/combat-condition-icons.js';
 
@@ -172,14 +173,11 @@ export function getDamageTypeIconSource(damageType) {
 }
 
 export function getActivationIconSource(activationType) {
-  const fileName = {
-    action: 'Aktionskosten/Aktion.svg',
-    'bonus-action': 'Aktionskosten/Bonusaktion.svg',
-    reaction: 'Aktionskosten/Reaktion.svg',
-    'special-action': 'Aktionskosten/Besondere Aktion.svg',
-    passive: 'Aktionskosten/Passiv.svg'
-  }[String(activationType || '').toLocaleLowerCase('de')] || 'Aktionskosten/Aktion.svg';
-  return cardIconUrl(fileName);
+  const id = String(activationType || '').toLowerCase();
+  if (id === 'passive') return cardIconUrl('Aktionskosten/Passiv.svg');
+  const base = new URL('../../', import.meta.url);
+  return getCombatResourceIconPresentation({ id }, base).source
+    || getCombatResourceIconPresentation({ id: 'action' }, base).source;
 }
 
 // "Auflösung" beschreibt WIE ein Zauber/eine Technik entschieden wird (Zauberangriff vs.

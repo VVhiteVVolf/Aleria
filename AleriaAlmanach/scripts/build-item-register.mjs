@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { resolve, dirname } from 'node:path';
 import vm from 'node:vm';
 import { parsePrice } from '../modules/item-register/item-register-money.js';
-import { extractRossmarktEntries } from './source-pages/rossmarkt-source.mjs';
+import { extractRossmarktEntries, readRossmarktSource } from './source-pages/rossmarkt-source.mjs';
 import { reconcileMarketItems } from './source-pages/market-reconciliation.mjs';
 import { withRegisterGameplayDefaults } from '../modules/item-register/item-register-gameplay-defaults.js';
 import { resolveStandardItemImage } from '../modules/item-register/item-register-standard-artwork.js';
@@ -30,7 +30,7 @@ function authoredWeaponWeight(item) {
     ? authoredArmoryWeights.get(source.sourceId) ?? null : null;
 }
 const candidates = vm.runInContext('itemDbCollectMarketCandidates()', context);
-const mounts = extractRossmarktEntries(await readFile(resolve(root, 'Markt/Rossmarkt/Rossmarkt.html'), 'utf8'));
+const mounts = extractRossmarktEntries(await readRossmarktSource());
 const slug = value => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-');
 // Correct transliterations in prose only; source IDs and asset paths stay stable.
 const transcribedWords = new Set(`Aerger Albenfuersten Armbrustschuetzen Autoritaet Boegen Einschuechterung Fellruestung Flaeche Flexibilitaet Fuer Fusskaempfer Gelaende Genuegsam Geschaeft Gewoehnlich Grenzjaegern Groesse Gruenes Haengen Hoehen Hueten Identitaet Jaegern Kaelte Kaempfer Kaempfergilde Kaempfern Kettenruestung Koennen Koerper Kostenguenstig Kraeuter Lamellenruestung Lederruestung Luecken Maenner Maersche Maeuse Maeusen Oberkoerper Pfluege Plaetzchen Plattenruestung Praezisionsruestung Prunkstueck Raeuber Raeumen Rattenpruegel Ritterplattenruestung Rueckgrat Ruestung Ruestungen Ruestungsbrecher Schaedlingskontrolle Schildwaelle Schlaege Soeldner Soeldners Stabilitaet Stahlkuerass Stoffruestung Sueden Traeger Traegermaterial Trueffel Turnierruestung Ueberlebenswerkzeug Uebung Ungewoehnlich Verstaerkte Verstaerkter Vorruecken Wachgefluegel Waerme Woelfe Zaehigkeit aeltere anstaendigen auffaellig bewaehrt daempft dafuer fuehren fuehrt fuer fuerstliche gefaehrlich gefuehrt gehaertetes genuegsam genuegsamen geschuetzte guenstig haelt herkoemmlichen klueger koennen kraeftig kraeftiger laendlichen laesst moegen noerdlichen nuetzlich nuetzlicher schlaegt schoen schuetzt stoerrischer suedlichen taeglich traegt ueberall ueberlappenden ueberreicht unauffaellig ungeschuetzte verkaeuflich verlaessliche verlaesslichste vernaeht verschnuert verstaerkte vollstaendig waehrend waermt wuerzig zaeh zuverlaessig`.split(' '));

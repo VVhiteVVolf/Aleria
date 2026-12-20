@@ -69,6 +69,7 @@ const COMMENT_FORM_CLICK_ACTIONS = new Set([
   'toggle-comment-quick-tools',
   'toggle-comment-preview',
   'toggle-session-focus-mode',
+  'toggle-session-panel',
   'jump-to-latest-comment-author',
   'scroll-comments',
   'set-comment-page',
@@ -379,6 +380,13 @@ function handleCommentFormActionClick(event) {
   }
   if (action === 'toggle-comment-preview') {
     toggleCommentPreviewPanel(trigger.dataset.previewMode || '', trigger);
+    return;
+  }
+  if (action === 'toggle-session-panel') {
+    const expand = trigger.getAttribute('aria-expanded') !== 'true';
+    for (const control of trigger.closest('.session-panel-switches').querySelectorAll('button')) {
+      control.setAttribute('aria-expanded', String(control === trigger && expand));
+    }
     return;
   }
   if (action === 'toggle-session-focus-mode') {

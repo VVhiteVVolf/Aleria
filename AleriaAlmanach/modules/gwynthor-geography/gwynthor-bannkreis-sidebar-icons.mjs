@@ -27,6 +27,14 @@ export const BANNKREIS_ENTRY_ICONS = Object.freeze({
   'caer-ysgellfor-ackerhof': caerHouse('caeonwydd'),
   'caer-ysgellfor-viehhof': caerHouse('brynlaeth'),
   'caer-ysgellfor-kraemerladen': caerHouse('maesren'),
+  'caer-ysgellfor-gestuet': caerHouse('rhoslan'),
+  'caer-ysgellfor-sattlerei': caerHouse('rhoslan'),
+  'caer-ysgellfor-baeckerei': caerHouse('nanthelyn'),
+  'caer-ysgellfor-muehle': caerHouse('nanthelyn'),
+  'caer-ysgellfor-kueferei': caerHouse('porthonnen'),
+  'caer-ysgellfor-zimmerei': ysgellfor,
+  'caer-ysgellfor-lagerhaus-bau': ysgellfor,
+  'caer-ysgellfor-schafott': ysgellfor,
   'castell-ysgellfor': './assets/gwynthor-sidebar-icons/caer-ysgellfor-innenhof-v1.webp'
 });
 

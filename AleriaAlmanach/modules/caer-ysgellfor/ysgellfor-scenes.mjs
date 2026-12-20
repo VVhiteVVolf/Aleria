@@ -1,3 +1,4 @@
+import { YSGELLFOR_WORK_LOCATIONS } from './ysgellfor-worksites.mjs';
 import { YSGELLFOR_MILITARY_INVESTIGATOR } from './ysgellfor-assigned-services.mjs';
 import { YSGELLFOR_INN_SCENES } from './ysgellfor-inn.mjs';
 import { YSGELLFOR_LOCATIONS } from './ysgellfor-locations.mjs';
@@ -6,7 +7,7 @@ import { YSGELLFOR_ARMS_STAFF } from './ysgellfor-watch.mjs';
 export const YSGELLFOR_ART = '/AleriaAlmanach/assets/caer-ysgellfor';
 export const YSGELLFOR_MAP_ID = 'caer-ysgellfor';
 export const YSGELLFOR_MAP = `/Karten/karte.html?map=${YSGELLFOR_MAP_ID}`;
-export const YSGELLFOR_MAP_IMAGE = '/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp';
+export const YSGELLFOR_MAP_IMAGE = '/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v7.webp';
 
 export const YSGELLFOR_SCENES = {
   burg: [
@@ -75,7 +76,8 @@ export const YSGELLFOR_SCENES = {
   kraemerladen: [
     { id: 'maesren-kraemerladen', title: 'Ladenstube von Maesrens Reisebedarf', people: ['anwen', 'rhufan', 'tegan'],
       intro: 'Am offenen Straßenrand bei der nordöstlichen Durchfahrt gibt Rhufan die gepackte Ware über den Tresen. Tegan streicht den Verkauf in ihrer Liste an und zeigt Anwen, welches Fach leer wird. Anwen möchte die nächste vorbeikommende Fuhre für den Nachschub nutzen und spricht einen Fuhrmann am Tresen darauf an.' }
-  ]
+  ],
+  ...Object.fromEntries(YSGELLFOR_WORK_LOCATIONS.map(({ key, scene }) => [key, [scene]]))
 };
 
 export function ysgellforSceneImage(id) {

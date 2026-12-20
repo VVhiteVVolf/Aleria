@@ -5,9 +5,9 @@
   "assignedTab": "Gwynthor",
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/angharad-spouse-ysgellfor.json",
   "character": {
-    "name": "Angharad",
+    "name": "Angharad Ysgellfor",
     "title": "Hofmeierin für Lager und Ausgabe",
-    "fraktion": "",
+    "fraktion": "Familie Glanfaen",
     "role": "Hofmeierin für Lager und Ausgabe",
     "status": "active",
     "relevance": "",
@@ -17,7 +17,7 @@
     "plotNode": "",
     "profileLink": "",
     "playerOwner": "",
-    "bio": "44 Jahre. Madogs Ehefrau. Führt die Bestandslisten, organisiert die Einlagerung und bestätigt die Ausgabe. Ihre Herkunftsfamilie ist nicht überliefert.",
+    "bio": "44 Jahre. Madogs Ehefrau. Führt die Bestandslisten, organisiert die Einlagerung und bestätigt die Ausgabe. Geburtsfamilie Glanfaen.",
     "aliases": [],
     "archived": false,
     "createdAt": "2026-11-28T00:00:00.000Z",
@@ -40,8 +40,8 @@
       "status": "alive",
       "birth": "1696",
       "death": "",
-      "houseId": "",
-      "houseName": "",
+      "houseId": "house-glanfaen",
+      "houseName": "Familie Glanfaen",
       "familyRole": "married",
       "portraitPlaceholder": "auto",
       "tags": [],
@@ -54,11 +54,28 @@
           "importedAt": "2026-11-28T00:00:00.000Z",
           "lastSyncedAt": "2026-11-28T00:00:00.000Z",
           "url": "../Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view&person=angharad-spouse-ysgellfor",
-          "fingerprint": "{\"name\":\"Angharad\",\"title\":\"Hofmeierin für Lager und Ausgabe\",\"birth\":\"1696\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"madog-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--madog-ysgellfor\",\"name\":\"Madog Ysgellfor\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}"
+          "fingerprint": "{\"name\":\"Angharad Ysgellfor\",\"title\":\"Hofmeierin für Lager und Ausgabe\",\"birth\":\"1696\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glanfaen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"madog-ysgellfor\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--madog-ysgellfor\",\"name\":\"Madog Ysgellfor\"}],\"children\":[{\"personId\":\"gwenonwy-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--gwenonwy-ysgellfor\",\"name\":\"Gwenonwy Ysgellfor\"},{\"personId\":\"iorwerth-ysgellfor\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-ysgellfor--iorwerth-ysgellfor\",\"name\":\"Iorwerth Ysgellfor\"}]}}"
         }
       ],
       "relationships": {
-        "parents": [],
+        "parents": [
+          {
+            "personId": "ellian-glanfaen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-glanfaen--ellian-glanfaen",
+            "name": "Ellian Glanfaen"
+          },
+          {
+            "personId": "iwrin-glanfaen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-glanfaen--iwrin-glanfaen",
+            "name": "Iwrin Glanfaen"
+          }
+        ],
         "partners": [
           {
             "personId": "madog-ysgellfor",

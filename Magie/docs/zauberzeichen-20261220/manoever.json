@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Each is a distinct individual pictogram. Large, rich color, chunky warm outlines.\nTop row left to right:\n1. one ochre leather walking boot from the side, small green wing at the heel.\n2. bright golden winged sandal with brilliant ivory wings and speed lines.\n3. an upright raised arm with a shining, burning torch.\n4. two curved golden arrows pointing away from each other in opposing directions.\nMiddle row left to right:\n5. two open palms pushing toward the viewer.\n6. a black ink silhouette of a leaping man over a small rocky ledge, ochre cloak flying.\n7. dark blue silhouette of a running man passing three golden speed streaks.\n8. watchful green eye peering from a dark hood.\nBottom row left to right:\n9. open hand tossing an ivory stone diagonally up to the right, curved arc trail.\n10. sword striking a red target with a gold flash at the point of impact.\n11. a rough wooden stool held at a jaunty angle, one bright gold impact spark.\n12. a pair of clasped hands, one reaching down to pull the other up.\nKeep the copper rims identical across all twelve emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/manoever-v1.png",
+    "sha256": "9dce381483788389e9113013d9d9ee666c6e315812cbaf021b49bdb81285cc48",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "movement",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Bewegungsreichweite.png",
+      "crop": [
+        52,
+        25,
+        303,
+        316
+      ],
+      "sha256": "3d7f19b82915617d85a5f48b24661e55fd45f558a44fbd2ca977e2cd7a4237c8"
+    },
+    {
+      "id": "movement",
+      "file": "IconOrdner/Zauberkarten Icons/Bewegung/Bewegungsrate.svg",
+      "crop": [
+        52,
+        25,
+        303,
+        316
+      ],
+      "sha256": "7789ae75f2ba9ca186935442d3d3e99d1f4c0ddb25d18df7fca20aa0853cc730"
+    },
+    {
+      "id": "haste",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Hast.png",
+      "crop": [
+        396,
+        26,
+        305,
+        315
+      ],
+      "sha256": "d2d121fb04981a4a4747a54540ed9b51be5d6c0d1b3d29c4223504c58cb1fba3"
+    },
+    {
+      "id": "initiative",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Initiative.png",
+      "crop": [
+        743,
+        25,
+        305,
+        316
+      ],
+      "sha256": "1cb097a016bd5b1be255ecf8ac8b574a96649b8fe9f6a0df8d58e5e28c4af83c"
+    },
+    {
+      "id": "initiative",
+      "file": "IconOrdner/Zauberkarten Icons/Verteidigung/Initiative.svg",
+      "crop": [
+        743,
+        25,
+        305,
+        316
+      ],
+      "sha256": "7646a5829e5eb85191da8f2fb2c7289599599e3e5198b7b4c84445a047f12a8d"
+    },
+    {
+      "id": "withdraw",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Rueckzug.png",
+      "crop": [
+        1089,
+        25,
+        304,
+        315
+      ],
+      "sha256": "043e2b79804b64368bc8c28df9279c1049ae7ff1fd0702c44d328997a9354de8"
+    },
+    {
+      "id": "shove",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Schubsen.png",
+      "crop": [
+        51,
+        376,
+        303,
+        317
+      ],
+      "sha256": "1b5a29e8ab41be469673a9b915f13dcb01959525dd1dade42e0716a459dc4b39"
+    },
+    {
+      "id": "jump",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Springen.png",
+      "crop": [
+        398,
+        377,
+        302,
+        318
+      ],
+      "sha256": "9230687f46ee887139a61b78abc285a5e2a2bcfbf844ac0723803904153754a4"
+    },
+    {
+      "id": "jump",
+      "file": "IconOrdner/Zauberkarten Icons/Bewegung/Sprung.svg",
+      "crop": [
+        398,
+        377,
+        302,
+        318
+      ],
+      "sha256": "f068b519ff590028bfabb3f59fd17be49742e5e8eb10550d2834e077098ba10d"
+    },
+    {
+      "id": "dash",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Spurten.png",
+      "crop": [
+        742,
+        376,
+        304,
+        319
+      ],
+      "sha256": "4e00f9b31f7ae8b924039d4722b450182114f73b87ad3935799137ccd3e5d004"
+    },
+    {
+      "id": "hide",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Verstecken.png",
+      "crop": [
+        1088,
+        378,
+        304,
+        317
+      ],
+      "sha256": "fdad113117649f87756d5b9b6d02a36c9b5e70743f0db6a6a8a169896d3df42c"
+    },
+    {
+      "id": "throw",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Werfen.png",
+      "crop": [
+        50,
+        730,
+        303,
+        318
+      ],
+      "sha256": "4e30c74c493b5139b8f76b2d434daf500704d2ec1ab53726738a0ae00cf17efa"
+    },
+    {
+      "id": "opportunity",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Opportunity_Attack.png",
+      "crop": [
+        394,
+        730,
+        307,
+        316
+      ],
+      "sha256": "5783781948dd29b79987ca773680d52629ead7a4bc1197c87fadf42881503887"
+    },
+    {
+      "id": "improvise",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Improvisieren.png",
+      "crop": [
+        740,
+        730,
+        306,
+        316
+      ],
+      "sha256": "a78b3cb955935680e9526e596d6a96876fc144cc387c3f6b01e594f14de1c441"
+    },
+    {
+      "id": "improvise",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Improvisiert.svg",
+      "crop": [
+        740,
+        730,
+        306,
+        316
+      ],
+      "sha256": "e40e0d0d1cc247cef88ecb7fae0d8ac814c96a86c4385d46f95a986e4f82435e"
+    },
+    {
+      "id": "help",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/helfen.png",
+      "crop": [
+        1088,
+        731,
+        303,
+        317
+      ],
+      "sha256": "153f32b7f63d268488ad53b508b7ad837ddb6f02186af79adaf1530785d0742f"
+    }
+  ]
+}

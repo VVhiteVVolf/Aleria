@@ -1,0 +1,121 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/rhunedd-ehefrau.json",
+  "character": {
+    "id": "caer-ysgellfor-rhunedd-ehefrau",
+    "name": "Maelin Gwenithen",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "bio": "Maelin prüft mit Llinos, ob die Gästekammer bereit ist, und gleicht nach dem Abendessen die Zimmerkosten und offenen Rechnungen mit Rhunedds Einträgen im Hausbuch ab. Geburtsfamilie Maesren.",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-rhunedd-ehefrau",
+      "sources": [
+        {
+          "familyId": "haus-gwenithen",
+          "personId": "rhunedd-ehefrau",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=rhunedd-ehefrau",
+          "fingerprint": "{\"name\":\"Maelin Gwenithen\",\"title\":\"Zimmer und Abrechnung\",\"birth\":\"1703\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-maesren\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunedd-ehefrau.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"rhunedd-gwenithen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunedd\",\"name\":\"Rhunedd Gwenithen\"}],\"children\":[{\"personId\":\"bedwyr-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-bedwyr-gwenithen\",\"name\":\"Bedwyr Gwenithen\"},{\"personId\":\"iestyn-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-iestyn-gwenithen\",\"name\":\"Iestyn Gwenithen\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "maelren-maesren",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-maesren--maelren-maesren",
+            "name": "Maelren Maesren"
+          },
+          {
+            "personId": "spouse-maelren-maesren",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--spouse-maelren-maesren",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "rhunedd-gwenithen",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-rhunedd",
+            "name": "Rhunedd Gwenithen"
+          }
+        ],
+        "children": [
+          {
+            "personId": "bedwyr-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-bedwyr-gwenithen",
+            "name": "Bedwyr Gwenithen"
+          },
+          {
+            "personId": "iestyn-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-iestyn-gwenithen",
+            "name": "Iestyn Gwenithen"
+          }
+        ]
+      },
+      "sex": "female",
+      "status": "alive",
+      "birth": "1703",
+      "death": "",
+      "houseId": "house-maesren",
+      "houseName": "Familie Maesren",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Maelin Gwenithen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Maelin Gwenithen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "37 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Zimmer und Abrechnung"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Zur Ährengarbe"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunedd-ehefrau.webp",
+        "biographyTitle": "Zimmer und Abrechnung",
+        "biographyText": "<p>Maelin prüft mit Llinos, ob die Gästekammer bereit ist, und gleicht nach dem Abendessen die Zimmerkosten und offenen Rechnungen mit Rhunedds Einträgen im Hausbuch ab. Geburtsfamilie Maesren.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Zur Ährengarbe",
+            "text": "Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge"
+          }
+        ]
+      }
+    }
+  }
+}

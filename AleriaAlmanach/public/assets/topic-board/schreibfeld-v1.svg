@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="40" viewBox="0 0 64 40" fill="none">
+  <!-- Neunteiliger Rahmen, Schnitt bei 9 px. Die mittleren Streifen tragen nur gerade Linien. -->
+  <defs>
+    <linearGradient id="gold" x2=".8" y2="1">
+      <stop stop-color="#fff1b7"/><stop offset=".33" stop-color="#c88c3f"/>
+      <stop offset=".59" stop-color="#ffe2a0"/><stop offset="1" stop-color="#9a642b"/>
+    </linearGradient>
+    <g id="ecke" stroke="#785023" stroke-linecap="round" stroke-linejoin="round" stroke-width=".9">
+      <path d="M.6 8V.6H8L5.5 2L2 5.5Z" fill="url(#gold)" stroke-width=".6"/>
+    </g>
+  </defs>
+  <rect x=".5" y=".5" width="63" height="39" stroke="#9e7b4c"/>
+  <path d="M5 2.5H59L61.5 5V35L59 37.5H5L2.5 35V5Z" stroke="#d6b987" stroke-opacity=".75"/>
+  <use href="#ecke"/>
+  <use href="#ecke" transform="translate(64 0) scale(-1 1)"/>
+  <use href="#ecke" transform="translate(0 40) scale(1 -1)"/>
+  <use href="#ecke" transform="translate(64 40) scale(-1 -1)"/>
+</svg>

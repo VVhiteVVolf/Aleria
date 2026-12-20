@@ -1,6 +1,16 @@
 // Authoring sources remain in the source repository. Their public counterparts
 // (crests, previews, production images and explicit original downloads) stay live.
 const SOURCE_ARCHIVE_ROOTS = [
+  'Legacy/',
+  'Markt/Legacy/',
+  'Magie/docs/zauberzeichen-20261218/',
+  'Magie/docs/zauberzeichen-20261220/',
+  'Charakter Archiv Exporte/Ortsabgleich-20261220/',
+  'Charakter Archiv Exporte/Clogwyn-20261220/',
+  'Charakter Archiv Exporte/Craig-20261220/',
+  'Stammbäume/assets/data/source-inventories/clogwyn-20261220/',
+  'Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/',
+  'AleriaAlmanach/docs/art/craig-portraets-20261220/portrait-series-v1.json',
   'AleriaAlmanach/docs/art/gestuet-caerthwyn-20261205/',
   'AleriaAlmanach/docs/art/gwynthor-waisenhaus-20261206/',
   'AleriaAlmanach/docs/art/hyfryd-20261206/',
@@ -149,6 +159,8 @@ function isHouseSourceArchive(file) {
 export function isAuthoringArchive(file) {
   return file.startsWith('diagnostics/')
     || file.startsWith('Stammbäume/docs/art/barbas/')
+    || file === 'Magie/scripts/build-spell-icon-overview.mjs'
+    || file === 'Magie/scripts/fire-spell-preview.mjs'
     || file.startsWith('Charakter Archiv Exporte/Gwynthorer Handwerksfamilien/')
     || file.startsWith('Charakter Archiv Exporte/Module/Gwynthorer Handwerksfamilien/')
     || file === 'shared/world-directory/source-reader.mjs'

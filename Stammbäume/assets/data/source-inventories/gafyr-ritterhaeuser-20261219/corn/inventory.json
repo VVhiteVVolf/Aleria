@@ -1,0 +1,191 @@
+{
+  "familyId": "corn1",
+  "author": "Patrick",
+  "archive": {
+    "path": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/corn/corn1.zip",
+    "sha256": "a70e7303ccf823197ebaed5f1426b2aa1f2e852faebd8e39c71b691e010a5e27",
+    "bytes": 2374936
+  },
+  "family": {
+    "path": "Stammbäume/assets/data/family-sources/cenyr/corn1.json",
+    "sha256": "b164e3fb3b6e9ae767cceb9c0548dc31517613bc4d5c4cc308e6d967df4a4b91",
+    "bytes": 13869
+  },
+  "manifest": {
+    "path": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/corn/manifest.json",
+    "sha256": "4bdfafe2b31ad88adf1a786ec1aa0377ed9c3cefebf266c49a6ec280914ea368",
+    "bytes": 2326
+  },
+  "html": {
+    "path": "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Corn/animexx-original.html",
+    "sha256": "02b76da4f7fc9c7c09fa426d19e93bc6f69d0abc3a13836ce78b57abd6aa6b0b",
+    "bytes": 23403
+  },
+  "counts": {
+    "persons": 12,
+    "partnerships": 4,
+    "parentages": 7,
+    "houses": 2,
+    "cadetBranches": 0,
+    "timeJumps": 1
+  },
+  "images": [
+    {
+      "kind": "document.emblem",
+      "ownerId": "corn1",
+      "source": "https://i.imgur.com/XLr8KVZ.jpeg",
+      "zipPath": "images/document-emblem.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2ca5d87662696c240d2d45185a687a833215df3699a4471618114e8cd8b14634",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "original": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/corn/corn-wappen.jpg"
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-z0nufa-g2-1",
+      "source": "https://i.imgur.com/TS7yGCk.jpeg",
+      "zipPath": "images/person-template-person-z0nufa-g2-1.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "8ecd520e35c5fe19e98f353cc4cf14dee8ee9278d6b7d8ee702088c07d0259a8",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Cadfan",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-z0nufa-g3-1",
+      "source": "https://i.imgur.com/rLoi2Wn.jpeg",
+      "zipPath": "images/person-template-person-z0nufa-g3-1.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "8150c004311753b7019c4865a282ee4438fdb81ad9a1e68e9a1c7495d294769e",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Maelgwn",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-z0nufa-g3-2",
+      "source": "https://i.imgur.com/a4vXWo9.jpeg",
+      "zipPath": "images/person-template-person-z0nufa-g3-2.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "b30cff5098e1c188a65d613c6e79b8353b992a9fbdc66f9f99ae84c878370ab4",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Ceredig",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-a4b7272d",
+      "source": "https://i.imgur.com/LKRSdCF.jpeg",
+      "zipPath": "images/person-person-a4b7272d.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f2869bd5155716cbc29464d315d8a06d64a1a0cdd4ecea90e5b64dd640e82bfe",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Cynwal",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-22ba737d",
+      "source": "https://i.imgur.com/gTcgjG7.jpeg",
+      "zipPath": "images/person-person-22ba737d.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2230fcbf554878134375f3d06929636d87ff9f327b774571840380b585fb203f",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Efrddyl",
+      "corrected": true
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-93bd1f87",
+      "source": "https://i.imgur.com/TtJq7be.jpeg",
+      "zipPath": "images/person-person-93bd1f87.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "cef4f30d03243109b207bcc0489f929c166ca07f3fc65639eca521335a6bf8a5",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Morfydd",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-c6273455",
+      "source": "https://i.imgur.com/ODaZCEU.jpeg",
+      "zipPath": "images/person-person-c6273455.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "867c3cffde45f22cf94f6d0a9a13f0b7de8ea0ed41e95d7199a35dd11f82c663",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Cwrgi",
+      "corrected": false
+    },
+    {
+      "kind": "house.emblem",
+      "ownerId": "house-corn1",
+      "source": "https://i.imgur.com/XLr8KVZ.jpeg",
+      "zipPath": "images/document-emblem.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2ca5d87662696c240d2d45185a687a833215df3699a4471618114e8cd8b14634",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "kind": "house.emblem",
+      "ownerId": "template-unknown-house-z0nufa-g3-1",
+      "source": "assets/images/placeholders/neutral-crest.png",
+      "zipPath": "images/house-template-unknown-house-z0nufa-g3-1.png",
+      "contentType": "image/png",
+      "sha256": "364f2028ac04af9d4ba4fab934218b74558f3871cf3e7b68ea4c482a6a60cf0e",
+      "dimensions": [
+        500,
+        500
+      ]
+    }
+  ],
+  "correctedPortrait": {
+    "path": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/corn/Korrigiertes Bild.png",
+    "sha256": "234e70fd6f34323687a723ca5f9acdb17854b0eb2bd0ecd1bca0db895fa42b78",
+    "bytes": 2534826
+  },
+  "unnamed": [
+    "corn1-gruender",
+    "corn1-gruenderin",
+    "template-person-z0nufa-g2-3",
+    "template-person-z0nufa-g3-5",
+    "template-person-z0nufa-g3-6"
+  ],
+  "unknownHouses": [
+    "template-unknown-house-z0nufa-g3-1"
+  ],
+  "withoutPortrait": [
+    "corn1-gruender",
+    "corn1-gruenderin",
+    "template-person-z0nufa-g2-3",
+    "template-person-z0nufa-g3-5",
+    "template-person-z0nufa-g3-6"
+  ]
+}

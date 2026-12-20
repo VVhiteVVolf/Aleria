@@ -1,3 +1,4 @@
+@import url('./skill-evaluation.css');
 @import url('../../shared/handbook/handbook-ornaments.css');
 
 @import url('./skill-icons.css?v=20261016-guided-checks-v1');
@@ -220,7 +221,6 @@
 .skill-challenge-skills label { display: flex; align-items: center; gap: 0.25rem; font-size: 0.68rem; }
 .skill-challenge-skills input { width: auto; }
 
-.skill-evaluation,
 .skill-challenge-status {
   width: min(34rem, calc(100% - 2rem));
   margin: 0.55rem auto 1rem;
@@ -229,60 +229,6 @@
   box-shadow: 0 5px 16px rgba(52, 40, 12, 0.14);
   color: #493711;
 }
-
-.skill-evaluation-heading {
-  display: flex;
-  justify-content: center;
-  align-items: baseline;
-  gap: 0.75rem;
-  padding: 0.42rem 0.75rem;
-  border-left: 5px solid #796120; background: var(--hb-cover);
-  color: #fff0bd;
-  font-family: var(--handbook-display);
-  text-align: center;
-}
-
-.skill-evaluation-heading span { font-size: 0.58rem; letter-spacing: 0.14em; text-transform: uppercase; }
-.skill-evaluation-heading strong { font-size: 0.86rem; }
-.skill-evaluation[data-state="success"] .skill-evaluation-heading { border-left: 5px solid #486d3b; background: var(--hb-cover); }
-.skill-evaluation[data-state="critical-success"] .skill-evaluation-heading { border-left: 5px solid #23654f; background: var(--hb-cover); }
-.skill-evaluation[data-state="failure"] .skill-evaluation-heading { border-left: 5px solid #7b3a35; background: var(--hb-cover); }
-.skill-evaluation[data-state="critical-failure"] .skill-evaluation-heading { border-left: 5px solid #5b2028; background: var(--hb-cover); }
-.skill-evaluation[data-state="erfolg"] .skill-evaluation-heading { border-left: 5px solid #486d3b; background: var(--hb-cover); }
-.skill-evaluation[data-state="kritischer-erfolg"] .skill-evaluation-heading { border-left: 5px solid #23654f; background: var(--hb-cover); }
-.skill-evaluation[data-state="knapp"] .skill-evaluation-heading { border-left: 5px solid #8a5a1f; background: var(--hb-cover); }
-.skill-evaluation[data-state="deutlich"] .skill-evaluation-heading { border-left: 5px solid #7b3a35; background: var(--hb-cover); }
-.skill-evaluation > p { margin: 0; padding: 0.65rem 0.8rem 0.35rem; text-align: center; font-style: italic; }
-
-.skill-evaluation.is-challenge { width: min(64rem, calc(100% - 2rem)); }
-.skill-evaluation.is-challenge > p {
-  max-width: 75ch;
-  margin-inline: auto;
-  padding: 1rem 1.2rem;
-  text-align: left;
-  line-height: 1.65;
-}
-.skill-evaluation-details > summary {
-  padding: 0.6rem 0.85rem;
-  border-top: 1px solid rgba(85, 64, 15, 0.2);
-  color: #71501e;
-  font-size: 0.78rem;
-  cursor: pointer;
-}
-.skill-evaluation-details[open] > summary { border-bottom: 1px solid rgba(85, 64, 15, 0.14); }
-
-.skill-evaluation-mechanics {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.35rem 0.9rem;
-  padding: 0.4rem 0.75rem 0.55rem;
-  font-size: 0.7rem;
-}
-.skill-evaluation-mechanics .skill-rule-ledger { display: grid; flex-basis: 100%; justify-items: center; padding-top: .28rem; border-top: 1px solid rgba(85, 64, 15, .14); }
-.skill-evaluation-mechanics .skill-rule-ledger small { color: #806f52; font-size: .65rem; }
-
-.skill-evaluation-source { padding: 0.3rem 0.75rem; border-top: 1px solid rgba(85, 64, 15, 0.16); text-align: center; color: #7d6730; font-size: 0.58rem; letter-spacing: 0.06em; text-transform: uppercase; }
 
 .skill-challenge-status {
   display: grid;

@@ -47,6 +47,22 @@ function updateInlineTradeCatalogListField(input) {
   scheduleInlineModuleLivePreviewRefresh();
 }
 
+function editInlineTradeCatalogImageTabs(control) {
+  const panel = control.closest('.trade-editor-image-tabs');
+  const page = getInlineDraftPage();
+  if (!panel || !page) return;
+  const action = control.dataset.inlineAction;
+  if (action === 'add-trade-list-row') return appendTradeCatalogImageTab(control, 'inline');
+  const index = Number(panel.dataset.tradeIndex);
+  const data = getInlineTradeCatalogDataForEdit(page);
+  if (!data.items[index]) return;
+  if (action === 'remove-trade-list-row') control.closest('.trade-image-tab-row')?.remove();
+  // Keep unfinished rows in the open form while only complete images enter the preview.
+  data.items[index].imageTabs = collectTradeCatalogImageTabs(panel);
+  page.tradeCatalog = sanitizeTradeCatalogData(data);
+  scheduleInlineModuleLivePreviewRefresh();
+}
+
 function addInlineTradeCatalogRow(listName, index = 0) {
   const page = getInlineDraftPage();
   if (!page || !listName) return;

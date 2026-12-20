@@ -1,0 +1,31 @@
+{
+  "sourceFolder": "Neue Caer Ysgellfor Karte",
+  "importedAt": "2026-12-20",
+  "encoding": "Verlustfreies WebP mit den Originalmaßen und unveränderten RGBA-Pixeln. Beide Ansichten verwenden dieselbe Grundkarte.",
+  "images": [
+    {
+      "layer": "normal",
+      "version": 7,
+      "sourceFile": "Caer Ysgellfor - In Gwynthor Bannkreis.png",
+      "sourceArchive": "AleriaAlmanach/docs/art/caer-ysgellfor-inkarnate/originals/Caer Ysgellfor - In Gwynthor Bannkreis.png",
+      "file": "caer-ysgellfor-v7.webp",
+      "imageSize": [
+        4096,
+        3032
+      ],
+      "sourceSha256": "2ce2f5b739edd907d24137263a4894f0d9f6fa10cb8ffeb1dab8d42d2fc9804a",
+      "sha256": "1dcf4ac7fa8930a4fadb3e966cf0c0c8216eaddc41dc12a02787c023e2977604",
+      "rgbaSha256": "6679568b2946e62565ad72464a4d9ed75d6a663def4802313d440a8650832825",
+      "pixelEqual": true,
+      "display": {
+        "file": "display/caer-ysgellfor-v7-2048.webp",
+        "imageSize": [
+          2048,
+          1516
+        ],
+        "sha256": "1cade769f3464a07dbf390e94e9da04436ea021562f575331d40f7cf2b92f2f1",
+        "encoding": "WebP Q91, Lanczos"
+      }
+    }
+  ]
+}

@@ -9,25 +9,33 @@ const guides = SITE_BUILD_TASKS.find(value => value.id === 'gameplay-guides');
 const now = Date.parse('2026-11-03T12:00:00Z');
 const options = { now, runtime: 'node/test', siteId: 'reference-catalog-test' };
 const blob = (file, revision = 'a') => ({ file, object: `100644 blob ${revision.repeat(40)}` });
-const samples = [
+const guideDefinitions = [
   'AleriaAlmanach/modules/weapon-standards/weapon-standard-catalog.js',
-  'Markt/WaffenRüstungen/data/shop-data.js',
+  'AleriaAlmanach/modules/character-archive/character-archive-ability-icons.js',
+  'AleriaAlmanach/modules/weapon-standards/weapon-standard-presentation.js'
+];
+const unrelatedToGuides = [
   'AleriaAlmanach/public/assets/weapon-standards/rapier.png',
   'AleriaAlmanach/docs/art/weapon-standards/sources/rapier.png',
   'AleriaAlmanach/scripts/prepare-weapon-standard-art.ps1',
-  'AleriaAlmanach/modules/character-origins/cultural-origin-catalog.js',
   'AleriaAlmanach/public/assets/character-origins/alben.png',
   'AleriaAlmanach/modules/character-archive/character-archive-query.js',
-  'AleriaAlmanach/modules/character-archive/character-archive-ability-icons.js',
+  'AleriaAlmanach/docs/art/ability-icons/sources/durchschnaufen.png'
+];
+const samples = [
+  ...guideDefinitions, ...unrelatedToGuides,
+  'Markt/WaffenRüstungen/data/shop-data.js',
+  'Markt/Legacy/WaffenRüstungen/scripts/shop.js',
+  'Markt/Legacy/Rossmarkt/Rossmarkt.html',
+  'AleriaAlmanach/scripts/source-pages/rossmarkt-source.mjs',
+  'AleriaAlmanach/modules/character-origins/cultural-origin-catalog.js',
   'AleriaAlmanach/tools/character-library/public-character-library-source.mjs',
   'CharakterDatenbank/generated/characters.snapshot.json',
   'CharakterDatenbank/records/public/example/character.json',
   'AleriaAlmanach/modules/character-trait-review/reviewed-character-traits.js',
-  'AleriaAlmanach/docs/art/ability-icons/sources/durchschnaufen.png',
   'AleriaAlmanach/scripts/check-ability-icons.mjs',
   'AleriaAlmanach/modules/combat/combat-weapon-profile-family.js',
-  'AleriaAlmanach/tests/weapon-standard-expansion.test.mjs',
-  'AleriaAlmanach/modules/weapon-standards/weapon-standard-presentation.js'
+  'AleriaAlmanach/tests/weapon-standard-expansion.test.mjs'
 ];
 const tree = samples.map(file => blob(file));
 const baseline = { version: 1, siteId: options.siteId, commit: 'a'.repeat(40),
@@ -59,8 +67,8 @@ test('country dependencies follow documented origin sources and artwork without 
 });
 
 test('gameplay guides watch their imported definitions without coupling unrelated archive UI or image changes', () => {
-  for (const file of [samples[0], samples[8], samples.at(-1)]) assert.ok(isTaskInput(guides, file), file);
-  for (const file of [samples[2], samples[3], samples[4], samples[6], samples[7], samples[13]]) {
+  for (const file of guideDefinitions) assert.ok(isTaskInput(guides, file), file);
+  for (const file of unrelatedToGuides) {
     assert.equal(isTaskInput(guides, file), false, file);
     assert.ok(!selected(tree.map(row => row.file === file ? blob(file, 'b') : row)).includes(guides.id), file);
   }

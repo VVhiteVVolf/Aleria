@@ -1,4 +1,4 @@
-import { isItemRegisterRoute } from './item-register-navigation.js?v=20261104-startup-v1';
+import { isItemRegisterRoute } from './item-register-navigation.js?v=20261218-markt-v1';
 
 // Only an explicit register URL loads the full register while the homepage is
 // starting. Ordinary entry points remain the existing open/picker functions.

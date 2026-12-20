@@ -111,6 +111,27 @@ test('Termine kennen bevorstehend, laufend und überfällig relativ zum Seitenda
   assert.equal(states[1].daysUntilEnd, 1);
 });
 
+test('das Kalenderblatt zeigt Tag und Monatsnamen und behält das vollständige Datum zum Vorlesen', () => {
+  const { renderBadge } = loadScheduleUi().AleriaTopicBoardScheduleUI;
+  const badge = renderBadge({ startDate: { year: 1740, month: 3, day: 10 } });
+  assert.match(badge, /topic-board-schedule-calendar" aria-hidden="true">10<\/span>/);
+  assert.match(badge, /Morgen fällig/);
+  assert.match(badge, /topic-board-visually-hidden">10\. Lichtkehr 1740</);
+  assert.match(badge, /<small aria-hidden="true">Lichtkehr 1740</);
+  assert.doesNotMatch(badge, />M3</);
+});
+
+test('offene und archivierte Ideen haben eigene Zeichen und erhalten kein fiktives Datum', () => {
+  const { renderBadge } = loadScheduleUi().AleriaTopicBoardScheduleUI;
+  const open = renderBadge({});
+  const past = renderBadge({}, { archived: true });
+  assert.match(open, /data-topic-sign="draft"/);
+  assert.match(open, /Termin offen/);
+  assert.match(past, /data-topic-sign="check"/);
+  assert.match(past, /Ohne festen Termin/);
+  assert.doesNotMatch(open + past, /topic-board-schedule-calendar|1740/);
+});
+
 test('der Editor startet am Seitendatum und bietet relative Schnelltermine', () => {
   const context = loadScheduleUi();
   const markup = vm.runInContext('AleriaTopicBoardScheduleUI.renderEditor()', context);

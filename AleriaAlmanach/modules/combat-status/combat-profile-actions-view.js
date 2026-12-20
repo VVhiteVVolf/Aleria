@@ -1,5 +1,6 @@
 import { escapeCombatMarkup as escape } from './combat-status-view.js';
-import { getActionCostPresentation } from '../combat/ui/combat-action-choice.js';
+import { getActionCostPresentation } from '../combat/ui/combat-action-choice.js?v=20261218-oekonomie-v1';
+import { renderCombatResourceSign } from '../combat/ui/combat-resource-sign.js';
 import { withCombatActionWeaponAvailability } from '../combat/combat-weapon-availability.js';
 import { getCombatActionAvailability } from '../combat/ui/combat-action-availability.js';
 
@@ -16,8 +17,11 @@ export function renderCombatArsenalSummary(profile, { personalOnly = false } = {
     const sourceKind = String(action.id).startsWith('ability:') ? 'ability' : ['spell', 'song', 'prayer'].includes(action.kind) ? 'spell' : action.kind;
     const entry = entries.get(`${sourceKind}:${action.sourceId}`) || action;
     const status = getCombatActionAvailability(profile, action).reason;
-    const costs = price.map(cost => `${cost.amount > 1 ? cost.amount + '× ' : ''}${cost.resource.name || cost.resource.id}`).join(' + ') || 'Kostenlos';
-    return `<li class="comment-combat-condition"><div><strong>${escape(action.name)}</strong><small>${escape(costs)} · ${escape(status)}${sourceKind === 'ability' && entry.usesMaximum > 0 ? ` · Nutzungen ${Number(entry.usesCurrent) || 0}/${entry.usesMaximum}` : ''}</small><small>${escape(entry.description || entry.effect || entry.notes || '')}</small>${entry.requirements ? `<small>${escape(entry.requirements)}</small>` : ''}${action.requiresVoice || entry.requiresVoice ? '<small>Eigene Stimme erforderlich</small>' : ''}</div></li>`;
+    const costs = price.map(({ resource, amount, icon }) => {
+      const label = `${amount > 1 ? amount + '× ' : ''}${resource.name || resource.id}`;
+      return `${renderCombatResourceSign(resource, '', icon)} ${escape(label)}`;
+    }).join(' + ') || 'Kostenlos';
+    return `<li class="comment-combat-condition"><div><strong>${escape(action.name)}</strong><small>${costs} · ${escape(status)}${sourceKind === 'ability' && entry.usesMaximum > 0 ? ` · Nutzungen ${Number(entry.usesCurrent) || 0}/${entry.usesMaximum}` : ''}</small><small>${escape(entry.description || entry.effect || entry.notes || '')}</small>${entry.requirements ? `<small>${escape(entry.requirements)}</small>` : ''}${action.requiresVoice || entry.requiresVoice ? '<small>Eigene Stimme erforderlich</small>' : ''}</div></li>`;
   }).join('')}</ul>`;
   return `${actions.length ? `<details data-profile-details-key="personal-techniques"><summary>Persönliche Techniken (${actions.length})</summary>${list(actions)}</details>` : ''}${otherActions.length ? `<details data-profile-details-key="arsenal"><summary>Weiteres Arsenal (${otherActions.length})</summary>${list(otherActions)}</details>` : ''}`;
 }

@@ -100,7 +100,7 @@
   .faith-symbol { height: auto; margin: 0; align-self: center; }
   .faith-symbol img { width: 80px; height: 90px; }
   .symbol-ornament { display: none; }
-  .faith-card-copy { align-items: flex-start; }
+  .faith-card-copy { align-items: flex-start; overflow-wrap: anywhere; hyphens: auto; }
   .faith-card h3 { font-size: 22px; }
   .faith-card-action { justify-content: flex-start; padding-top: 14px; }
   .pantheon-grid .faith-card-link { display: grid; grid-template-columns: 80px minmax(0, 1fr); text-align: left; padding: 22px 15px; }

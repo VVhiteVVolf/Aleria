@@ -227,7 +227,8 @@ export function resolveRegisteredFamilyUpgrade(registeredInput, localInput) {
   const mergedHouseProfile = mergeRegisteredManagedFields(
     registered.document.houseProfile,
     local.document.houseProfile,
-    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedHouseProfileFields')
+    metadataFieldsForUpgrade(registered, localRevision, 'registryManagedHouseProfileFields'),
+    registered.extensions?.registryManagedHouseProfileFieldPreviousValues
   );
   const mergedDocument = mergeRegisteredManagedFields(
     registered.document,
@@ -262,6 +263,7 @@ export function resolveRegisteredFamilyUpgrade(registeredInput, localInput) {
     'registryManagedExtensionFieldRevisions',
     'registryManagedHouseProfileFields',
     'registryManagedHouseProfileFieldRevisions',
+    'registryManagedHouseProfileFieldPreviousValues',
     'registryManagedLineageFields',
     'registryManagedLineageFieldRevisions',
     'registryManagedLineageFieldPreviousValues',

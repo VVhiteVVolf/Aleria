@@ -1,0 +1,95 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:06:55.299Z",
+  "sourcePath": "Charakter Archiv Exporte/Clogwyn-20261220/haus-clogwyn/person-b1a0b866.json",
+  "character": {
+    "name": "Eirian Clogwyn",
+    "title": "Ritterin",
+    "fraktion": "Haus Clogwyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Morddwr",
+    "currentLocation": "Morddwr",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-20T15:06:55.299Z",
+    "updatedAt": "2026-12-20T15:06:55.299Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clogwyn/person-b1a0b866-v1.jpg",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clogwyn/person-b1a0b866-v1.jpg",
+        "emotes": [],
+        "createdAt": "2026-12-20T15:06:55.299Z",
+        "updatedAt": "2026-12-20T15:06:55.299Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--clogwyn--person-b1a0b866"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clogwyn--person-b1a0b866",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "houseId": "house-clogwyn",
+      "houseName": "Haus Clogwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-clogwyn",
+          "personId": "person-b1a0b866",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T15:06:55.299Z",
+          "lastSyncedAt": "2026-12-20T15:06:55.299Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-clogwyn&mode=view&person=person-b1a0b866",
+          "fingerprint": "{\"name\":\"Eirian Clogwyn\",\"title\":\"Ritterin\",\"birth\":\"1720\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clogwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clogwyn/person-b1a0b866-v1.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-4b237742\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-4b237742\",\"name\":\"Ceredwyn Clogwyn\"},{\"personId\":\"person-58c81339\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-58c81339\",\"name\":\"Ffion\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "person-4b237742",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clogwyn--person-4b237742",
+            "name": "Ceredwyn Clogwyn"
+          },
+          {
+            "personId": "person-58c81339",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clogwyn--person-58c81339",
+            "name": "Ffion"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--clogwyn--person-b1a0b866",
+    "gender": "female",
+    "age": 20
+  }
+}

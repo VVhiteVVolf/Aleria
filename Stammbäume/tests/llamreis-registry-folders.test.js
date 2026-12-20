@@ -21,7 +21,8 @@ test('Llamreis Ankunft zeigt eigenständige Orte und öffnet Bannkreisorte an ih
   assert.equal(resolveRegistryLocation(families, [...root, 'Llysfaen', 'Hof Glyn']).name, 'Hof Glyn');
   assert.equal(resolveRegistryLocation(families, [...root, 'Bronhir', 'Maesrudd-Hof']).name, 'Maesrudd-Hof');
   assert.equal(resolveRegistryLocation(families, [...root, 'Lysfaen']).name, 'Llysfaen');
-  assert.match(resolveRegistryLocation(families, [...root, 'Tŵr Traethlan']).icon, /haus-cymrath-o-traethlan\.png$/u);
+  assert.equal(resolveRegistryLocation(families, [...root, 'Tŵr Traethlan']).icon,
+    '/AleriaAlmanach/assets/cenyr-play-regions/territory-icons/twr-traethlan-wappen-v1.webp');
 });
 
 test('Die geöffneten Gwynthorer Unterorte zeigen genau die anhand ihrer Sitze zugeordneten Familien', () => {
@@ -39,7 +40,13 @@ test('Die geöffneten Gwynthorer Unterorte zeigen genau die anhand ihrer Sitze z
   assert.equal(resolveRegistryLocation(families, [...root, 'Bannkreis Gwynthor', 'Der Bradrhith-Hof']).name, 'Bradrhith Hof');
   assert.deepEqual(resolveRegistryLocation(families, [...gwynthor, 'Tirfelyn-Hof']).records.map(record => record.id), ['haus-tirfelyn']);
   assert.deepEqual(resolveRegistryLocation(families, [...gwynthor, 'Brauerhof Bragwen & Eiddfer']).records.map(record => record.id), ['haus-bragwen', 'haus-eiddfer']);
-  assert.equal(resolveRegistryLocation(families, [...gwynthor, 'Caer Ysgellfor']).directCount, 7);
+  const caer = resolveRegistryLocation(families, [...gwynthor, 'Caer Ysgellfor']);
+  const households = [
+    'brynlaeth', 'caeonwydd', 'coedlas', 'cwmderi', 'gwenithen', 'haelarn',
+    'maesren', 'nanthelyn', 'penllan', 'penrhos', 'porthonnen', 'ysgellfor'
+  ];
+  assert.equal(caer.directCount, households.length);
+  assert.deepEqual(caer.records.map(record => record.id).sort(), households.map(name => 'haus-' + name));
   assert.ok(resolveRegistryLocation(families, gwynthor).records.some(record => record.id === 'haus-penrudd'));
 });
 

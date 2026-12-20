@@ -30,6 +30,30 @@ function locators(markup, pageIndex) {
   });
 }
 
+test('Bildreiter einer Garnitur bilden eine einzige Kaufposition und nummerieren nur sichere Bilder', async () => {
+  const context = await renderers();
+  for (const file of ['core/content-safety.js', 'rendering/module-renderer.js']) {
+    vm.runInContext(await readFile(new URL(`../modules/${file}`, import.meta.url), 'utf8'), context);
+  }
+  context.sanitizeContentHtml = escape;
+  const garment = { id: 'Set-A', title: 'Garnitur', image: './kleid.png', imageTabLabel: 'Kleid',
+    priceMin: '15', currencyLabel: 'KT', unit: '1 Garnitur', imageTabs: [
+      { image: 'javascript:ignored', label: 'Ungültig' }, { image: './stiefel.png', label: 'Stiefel & <Spitze>' }
+    ] };
+  const entry = { id: 'laden', title: 'Schneiderei', pages: [{ tradeCatalogPage: true, tradeCatalog: { items: [garment] } }] };
+  const render = () => context.buildTradeCatalogPage(entry.pages[0], entry, 0, 1);
+  const markup = render();
+  const rows = locators(markup, 0);
+  assert.equal(rows.length, 1);
+  assert.equal(matchCatalogPurchaseOffers(buildModuleOffers([entry]), rows[0]).length, 1);
+  assert.equal(markup.match(/data-action="catalog-purchase"/g).length, 1);
+  assert.equal(markup.match(/data-portrait-tab="/g).length, 2);
+  assert.match(markup, /aria-label="\[2\] Stiefel &amp; &lt;Spitze&gt;"/);
+  assert.doesNotMatch(markup, /javascript:ignored|Ungültig|<Spitze>/);
+  garment.imageTabs.pop();
+  assert.doesNotMatch(render(), /data-portrait-tab|data-role="trade-item-gallery"/);
+});
+
 test('Echte Güterkarten kaufen nach ursprünglicher Quellkennung, auch ohne ID oder mit anders normalisiertem Anzeigenamen', async () => {
   const entry = { id: 'shop', title: 'Laden', pages: [{ tradeCatalogPage: true, tradeCatalog: { items: [
     { title: 'Becher ohne Quell-ID', priceMin: '2', currencyLabel: 'KT' },

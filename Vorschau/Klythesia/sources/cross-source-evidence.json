@@ -38,8 +38,8 @@
     },
     {
       "id": "xanathos-market",
-      "path": "Markt/Rossmarkt/Rossmarkt.html",
-      "type": "Öffentliche Marktübersicht",
+      "path": "Markt/Legacy/Rossmarkt/Rossmarkt.html",
+      "type": "Archivierte Rossmarktübersicht",
       "section": "horse-row[data-name=xanathos]"
     },
     {
@@ -230,7 +230,7 @@
       "kind": "Weltwissen",
       "scope": "Regionaler pferdekundlicher Herkunftshinweis",
       "source": {
-        "path": "Markt/Rossmarkt/Rossmarkt.html",
+        "path": "Markt/Legacy/Rossmarkt/Rossmarkt.html",
         "section": "horse-row[data-name=xanathos] / col-origin"
       },
       "relatedSources": [
@@ -266,7 +266,7 @@
         "section": "Ergänzend sections / koerperbau und temperament"
       },
       "relatedSources": [
-        { "path": "Markt/Rossmarkt/Rossmarkt.html", "section": "horse-row[data-name=xanathos] / horse-desc" }
+        { "path": "Markt/Legacy/Rossmarkt/Rossmarkt.html", "section": "horse-row[data-name=xanathos] / horse-desc" }
       ],
       "limits": "Der Xanathos ist kein exklusiv klythesisches Nationaltier und seine Zucht ist keinem belegten klythesischen Haus zugeordnet."
     },
@@ -300,7 +300,7 @@
         "pointer": "/sections/4"
       },
       "relatedSources": [
-        { "path": "Markt/Rossmarkt/Rossmarkt.html", "section": "horse-row[data-name=xanathos] / horse-desc" }
+        { "path": "Markt/Legacy/Rossmarkt/Rossmarkt.html", "section": "horse-row[data-name=xanathos] / horse-desc" }
       ],
       "limits": "Keine klythesische Kriegerklasse, reguläre Kavallerieordnung oder verbindliche Landespräferenz für Sarkal oder Shahzad daraus ableiten."
     }
@@ -323,7 +323,7 @@
       "sources": [
         { "path": "Bestiarium/tiere/pferde/art.json", "pointer": "/atlas/groups/1/entries/3/description" },
         { "path": "Bestiarium/tiere/pferde/xanathos/profil.json", "section": "summary; sections / staerken-schwaechen und haltung-pflege" },
-        { "path": "Markt/Rossmarkt/Rossmarkt.html", "section": "horse-row[data-name=xanathos] / horse-desc" }
+        { "path": "Markt/Legacy/Rossmarkt/Rossmarkt.html", "section": "horse-row[data-name=xanathos] / horse-desc" }
       ],
       "handling": "Für den knappen Landesüberblick nur die von Detailprofil und Markt gemeinsam gestützte Arbeitsnutzung verwenden. Die abweichende Listenkarte bleibt als offene redaktionelle Quellenabweichung erhalten."
     },
@@ -334,7 +334,7 @@
       "sources": [
         { "path": "Markt/Rossmarkt/kontext_pferde.md", "section": "XANATHOS / Herkunft und Kosten" },
         { "path": "Bestiarium/tiere/pferde/xanathos/profil.json", "pointer": "/market/price" },
-        { "path": "Markt/Rossmarkt/Rossmarkt.html", "section": "horse-row[data-name=xanathos]" }
+        { "path": "Markt/Legacy/Rossmarkt/Rossmarkt.html", "section": "horse-row[data-name=xanathos]" }
       ],
       "handling": "Keine Landeswährung aus diesen Pferdepreisen bestimmen; den Preis für die Landesvorbereitung auslassen."
     }

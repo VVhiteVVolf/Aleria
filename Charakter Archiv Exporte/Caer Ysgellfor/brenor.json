@@ -7,7 +7,7 @@
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/brenor.json",
   "character": {
     "id": "caer-ysgellfor-brenor",
-    "name": "Brenor",
+    "name": "Brenor Caeonwydd",
     "title": "Metzgermeister",
     "role": "Metzgermeister",
     "gender": "männlich",
@@ -17,23 +17,79 @@
     "origin": "Rheunwaith · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
-    "bio": "Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit ein. Nach Dienstschluss kehrt er zu Mair und den Kindern auf den Ackerhof zurück.",
+    "bio": "Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit ein. Nach Dienstschluss kehrt er zu Mair und den Kindern auf den Ackerhof zurück. Geburtsfamilie Talwrn.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-brenor"
     },
     "genealogy": {
       "worldPersonId": "caer-ysgellfor-brenor",
-      "sources": []
+      "sources": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "saithor-talwrn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-talwrn--saithor-talwrn",
+            "name": "Saithor Talwrn"
+          },
+          {
+            "personId": "gweneth-talwrn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-talwrn--gweneth-talwrn",
+            "name": "Gweneth Talwrn"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "mair-caeonwydd",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-mair",
+            "name": "Mair Caeonwydd"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwenella-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-gwenella",
+            "name": "Gwenella Caeonwydd"
+          },
+          {
+            "personId": "brenwyn-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-brenwyn",
+            "name": "Brenwyn Caeonwydd"
+          },
+          {
+            "personId": "iwrban-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-iwrban",
+            "name": "Iwrban Caeonwydd"
+          }
+        ]
+      }
     },
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
-      "pageTitle": "Brenor",
+      "pageTitle": "Brenor Caeonwydd",
       "stats": [
         {
           "label": "Name",
-          "value": "Brenor"
+          "value": "Brenor Caeonwydd"
         },
         {
           "label": "Alter 1740",
@@ -55,7 +111,7 @@
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
         "biographyTitle": "Metzgermeister",
-        "biographyText": "<p>Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit ein. Nach Dienstschluss kehrt er zu Mair und den Kindern auf den Ackerhof zurück.</p>",
+        "biographyText": "<p>Brenor führt die kleine Nebenstube der Burgküche. Mit Eluned bespricht er ihren Bedarf, mit Tegid die Anlieferung von Wildbret. Er führt den Vorrat der Metzgerei und teilt die Arbeit ein. Nach Dienstschluss kehrt er zu Mair und den Kindern auf den Ackerhof zurück. Geburtsfamilie Talwrn.</p>",
         "documentsTitle": "Arbeitsort und Wohnort",
         "documents": [
           {

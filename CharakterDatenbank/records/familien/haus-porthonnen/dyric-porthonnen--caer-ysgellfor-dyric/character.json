@@ -1,0 +1,289 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-dyric",
+  "slug": "dyric-porthonnen",
+  "identity": {
+    "name": "Dyric Porthonnen",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-dyric"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-porthonnen",
+      "label": "Familie Porthonnen"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-porthonnen",
+        "familyTitle": "Familie Porthonnen",
+        "personId": "dyric-porthonnen",
+        "worldPersonId": "caer-ysgellfor-dyric",
+        "houseId": "house-porthonnen",
+        "houseName": "Familie Porthonnen",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=dyric-porthonnen",
+        "fingerprint": "{\"name\":\"Dyric Porthonnen\",\"title\":\"Küfermeister und Werkstattinhaber\",\"birth\":\"1705\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-porthonnen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyric.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"vater-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-porthonnen--vater-porthonnen\",\"name\":\"Unbekannter Vater\"},{\"personId\":\"mutter-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--mutter-porthonnen\",\"name\":\"Unbekannte Mutter\"}],\"partners\":[{\"personId\":\"avelena-porthonnen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-avelena\",\"name\":\"Avelena Porthonnen\"}],\"children\":[{\"personId\":\"gwenys-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenys\",\"name\":\"Gwenys Porthonnen\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-dyric",
+      "documentIds": [
+        "caer-ysgellfor-dyric"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-dyric",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-porthonnen",
+        "personId": "dyric-porthonnen",
+        "worldPersonId": "caer-ysgellfor-dyric",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=dyric-porthonnen"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/dyric.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-dyric"
+    ],
+    "contentHash": "bd9b7261836a6709dd65754621da38313791e114d959f235f71f7223a0f790f6"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-dyric",
+        "name": "Dyric Porthonnen",
+        "title": "Küfermeister und Werkstattinhaber",
+        "role": "Küfermeister und Werkstattinhaber",
+        "gender": "männlich",
+        "age": 35,
+        "birth": "1705",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyric.webp",
+        "bio": "Dyric lernte das Fassbinden am Hafen von Gwynthor. Auch an einem dichten Fass tauscht er einen angefaulten Boden aus. Seine ältere Schwester Briallen nimmt die Fässer am Lagerhof ab.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-dyric"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-dyric",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Dyric Porthonnen",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Dyric Porthonnen"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "35 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Küfermeister und Werkstattinhaber"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Küferei"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Küferei"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyric.webp",
+            "biographyTitle": "Küfermeister und Werkstattinhaber",
+            "biographyText": "<p>Dyric lernte das Fassbinden am Hafen von Gwynthor. Auch an einem dichten Fass tauscht er einen angefaulten Boden aus. Seine ältere Schwester Briallen nimmt die Fässer am Lagerhof ab.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Küferei",
+                "text": "Fässer und Bottiche",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kueferei"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-dyric",
+    "name": "Dyric Porthonnen",
+    "title": "Küfermeister und Werkstattinhaber",
+    "role": "Küfermeister und Werkstattinhaber",
+    "gender": "männlich",
+    "age": 35,
+    "birth": "1705",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyric.webp",
+    "bio": "Dyric lernte das Fassbinden am Hafen von Gwynthor. Auch an einem dichten Fass tauscht er einen angefaulten Boden aus. Seine ältere Schwester Briallen nimmt die Fässer am Lagerhof ab.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-dyric"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-dyric",
+      "sources": [
+        {
+          "familyId": "haus-porthonnen",
+          "personId": "dyric-porthonnen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=dyric-porthonnen",
+          "fingerprint": "{\"name\":\"Dyric Porthonnen\",\"title\":\"Küfermeister und Werkstattinhaber\",\"birth\":\"1705\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-porthonnen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyric.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"vater-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-porthonnen--vater-porthonnen\",\"name\":\"Unbekannter Vater\"},{\"personId\":\"mutter-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--mutter-porthonnen\",\"name\":\"Unbekannte Mutter\"}],\"partners\":[{\"personId\":\"avelena-porthonnen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-avelena\",\"name\":\"Avelena Porthonnen\"}],\"children\":[{\"personId\":\"gwenys-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenys\",\"name\":\"Gwenys Porthonnen\"}]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1705",
+      "death": "",
+      "houseId": "house-porthonnen",
+      "houseName": "Familie Porthonnen",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "vater-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-porthonnen--vater-porthonnen",
+            "name": "Unbekannter Vater"
+          },
+          {
+            "personId": "mutter-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--mutter-porthonnen",
+            "name": "Unbekannte Mutter"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "avelena-porthonnen",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-avelena",
+            "name": "Avelena Porthonnen"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwenys-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-gwenys",
+            "name": "Gwenys Porthonnen"
+          }
+        ]
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Dyric Porthonnen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Dyric Porthonnen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "35 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Küfermeister und Werkstattinhaber"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Küferei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Küferei"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyric.webp",
+        "biographyTitle": "Küfermeister und Werkstattinhaber",
+        "biographyText": "<p>Dyric lernte das Fassbinden am Hafen von Gwynthor. Auch an einem dichten Fass tauscht er einen angefaulten Boden aus. Seine ältere Schwester Briallen nimmt die Fässer am Lagerhof ab.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Küferei",
+            "text": "Fässer und Bottiche",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kueferei"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

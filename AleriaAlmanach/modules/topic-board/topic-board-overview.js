@@ -1,10 +1,10 @@
 /* The overview owns the board shell and its read-only planning presentation. */
 (() => {
   const focuses = [
-    { id: 'all', label: 'Alle Plays', count: 'open', icon: 'book' },
+    { id: 'all', label: 'Alle Plays', count: 'open', icon: 'pages' },
     { id: 'relevant', label: 'Jetzt relevant', count: 'relevant', icon: 'clock' },
     { id: 'upcoming', label: 'Demnächst', count: 'upcoming', icon: 'calendar' },
-    { id: 'unscheduled', label: 'Ohne Termin', count: 'unscheduled', icon: 'quill' }
+    { id: 'unscheduled', label: 'Ohne Termin', count: 'unscheduled', icon: 'draft' }
   ];
 
   function renderShell() {
@@ -23,24 +23,28 @@
       <div class="topic-board-workspace">
         <div class="topic-board-overview">
           <aside class="topic-board-rail" aria-label="Spielplan-Übersicht">
-            <div class="topic-board-world-date"><span class="topic-board-rail-label">Heute in Aleria</span><strong data-topic-board-world-date></strong><small>Termine folgen eurer Spielweltzeit.</small></div>
+            <div class="topic-board-world-date">
+              <span data-topic-sign="today" aria-hidden="true"></span>
+              <span class="topic-board-rail-label">Heute in Aleria</span>
+              <strong data-topic-board-world-date></strong>
+            </div>
             <nav class="topic-board-tabs" aria-label="Play-Status">
-              <button type="button" data-topic-board-action="set-view" data-topic-board-view="open"><span data-topic-sign="scroll" aria-hidden="true"></span> Offene Plays <strong data-topic-board-open-count>0</strong></button>
-              <button type="button" data-topic-board-action="set-view" data-topic-board-view="archived"><span data-topic-sign="check" aria-hidden="true"></span> Archiv <strong data-topic-board-archive-count>0</strong></button>
+              <button type="button" data-topic-board-action="set-view" data-topic-board-view="open"><span data-topic-sign="book" aria-hidden="true"></span> Offene Plays <strong data-topic-board-open-count>0</strong></button>
+              <button type="button" data-topic-board-action="set-view" data-topic-board-view="archived"><span data-topic-sign="archive" aria-hidden="true"></span> Archiv <strong data-topic-board-archive-count>0</strong></button>
             </nav>
             <div class="topic-board-focus-panel" data-topic-board-focus-panel>
               <span class="topic-board-rail-label">Im Blick behalten</span>
               <div class="topic-board-focuses" role="group" aria-label="Plays nach Termin filtern">${focuses.map(focus => `<button type="button" data-topic-board-action="set-focus" data-topic-board-focus="${focus.id}" aria-pressed="false"><span class="topic-board-focus-icon" data-topic-sign="${focus.icon}" aria-hidden="true"></span><span>${focus.label}</span><strong data-topic-board-focus-count="${focus.count}">0</strong></button>`).join('')}</div>
             </div>
             <div class="topic-board-rail-note"><span data-topic-sign="lantern" aria-hidden="true"></span><p>Eine Idee reicht für den Anfang.<br>Den Rest plant ihr gemeinsam.</p></div>
-            <button class="topic-board-sync" type="button" data-topic-board-sync data-topic-board-action="retry-sync"></button>
+            <button class="topic-board-sync" type="button" data-topic-board-sync data-topic-board-action="retry-sync"><span data-topic-sign="sync" aria-hidden="true"></span><span data-topic-board-sync-label></span></button>
           </aside>
           <main class="topic-board-main">
             <div class="topic-board-list-heading"><div><span class="topic-board-rail-label" data-topic-board-list-eyebrow>Euer gemeinsamer Spielplan</span><h3 data-topic-board-list-title>Was spielen wir als Nächstes?</h3></div><span class="topic-board-result-count" data-topic-board-result-count aria-live="polite"></span></div>
             <div class="topic-board-list-controls">
               <label class="topic-board-list-search"><span data-topic-sign="search" aria-hidden="true"></span><span class="topic-board-visually-hidden">Plays durchsuchen</span><input type="search" data-topic-board-list-field="query" placeholder="Play, Ort oder Figur suchen …" autocomplete="off"></label>
-              <label><span class="topic-board-visually-hidden">Kategorie filtern</span><select data-topic-board-list-field="category"><option value="all">Alle Themenarten</option>${TOPIC_BOARD_CATEGORIES.map(category => `<option value="${category.id}">${topicBoardEscape(category.label)}</option>`).join('')}</select></label>
-              <label><span class="topic-board-visually-hidden">Plays sortieren</span><select data-topic-board-list-field="sort"><option value="due">Nach Spielwelttermin</option><option value="played" hidden>Zuletzt gespielt</option><option value="votes">Nach euren Stimmen</option><option value="newest">Zuletzt bearbeitet</option><option value="title">Nach Titel</option></select></label>
+              <label><span data-topic-sign="category" aria-hidden="true"></span><span class="topic-board-visually-hidden">Kategorie filtern</span><select data-topic-board-list-field="category"><option value="all">Alle Themenarten</option>${TOPIC_BOARD_CATEGORIES.map(category => `<option value="${category.id}">${topicBoardEscape(category.label)}</option>`).join('')}</select></label>
+              <label><span data-topic-sign="sort" aria-hidden="true"></span><span class="topic-board-visually-hidden">Plays sortieren</span><select data-topic-board-list-field="sort"><option value="due">Nach Spielwelttermin</option><option value="played" hidden>Zuletzt gespielt</option><option value="votes">Nach euren Stimmen</option><option value="newest">Zuletzt bearbeitet</option><option value="title">Nach Titel</option></select></label>
             </div>
             <div class="topic-board-active-filters" data-topic-board-active-filters hidden><span data-topic-board-filter-description></span><button type="button" data-topic-board-action="clear-list-filters">Filter zurücksetzen <span data-topic-sign="close" aria-hidden="true"></span></button></div>
             <div class="topic-board-list" data-topic-board-list></div>
@@ -92,7 +96,7 @@
       connecting: 'Verbindung wird hergestellt …'
     };
     sync.dataset.state = state.syncState || 'connecting';
-    sync.textContent = labels[state.syncState] || labels.connecting;
+    sync.querySelector('[data-topic-board-sync-label]').textContent = labels[state.syncState] || labels.connecting;
     sync.title = state.syncError || 'Online-Verbindung erneut prüfen';
   }
 
@@ -103,7 +107,7 @@
     const groups = [
       { id: 'relevant', title: 'Jetzt relevant', note: 'Heute, laufend & noch offene frühere Termine', icon: 'clock' },
       { id: 'upcoming', title: 'Die nächsten Kapitel', note: 'Nach Spielwelttermin geordnet', icon: 'calendar' },
-      { id: 'unscheduled', title: 'Noch Raum für eine Idee', note: 'Diese Plays haben noch keinen festen Termin', icon: 'quill' }
+      { id: 'unscheduled', title: 'Noch Raum für eine Idee', note: 'Diese Plays haben noch keinen festen Termin', icon: 'draft' }
     ];
     return groups.map(group => {
       const items = globalThis.AleriaTopicBoardPlanning.filterProposals(proposals, group.id, date);

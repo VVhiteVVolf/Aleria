@@ -122,6 +122,15 @@ try {
   await page.waitForFunction(() => [...document.querySelectorAll('[data-topic-board-card="reise"] img')].every(image => image.complete && image.naturalWidth > 0));
   checks.push('Local theme PNG and Idwal portrait decode successfully before first capture; missing portraits display initials.');
   await assertOverviewFits(1600);
+  const summary = page.locator('[data-topic-board-card="reise"] .topic-board-card-summary');
+  await summary.hover();
+  const hover = await summary.evaluate(element => ({
+    background: getComputedStyle(element).backgroundImage,
+    frame: getComputedStyle(element.closest('.topic-board-card'), '::after').borderImageSource
+  }));
+  assert.match(hover.frame, /spielkarte-[^/]+\.svg/);
+  assert.doesNotMatch(hover.background, /url\(/, 'Hover must not stretch a button image over the play.');
+  checks.push('Hover keeps the frame around the full play without covering the summary with a button image.');
   await shot('board-desktop');
   checks.push('Overview opens with editor closed and all six fixture plays.');
   const focus = name => page.locator(`[data-topic-board-action="set-focus"][data-topic-board-focus="${name}"]`);
@@ -253,7 +262,7 @@ try {
   assert.equal(await page.locator('[name="scheduleStartDay"]').inputValue(), '11');
   await page.locator('[data-topic-board-action="close-editor"]').first().click();
   checks.push('Undated ideas can be created, edited without gaining a date, and explicitly scheduled using a relative date.');
-  for (const width of [390, 768, 1100]) {
+  for (const width of [320, 390, 768, 1100]) {
     await page.setViewportSize({ width, height: 900 });
     await page.locator('.topic-board-overview, .topic-board-main').evaluateAll(elements => elements.forEach(element => element.scrollTo({ top: 0 })));
     await assertOverviewFits(width);
@@ -305,9 +314,9 @@ try {
   await page.evaluate(() => { globalThis.boardFixtures = boardFixtureOriginals; renderTopicBoard(); });
   assert.deepEqual(errors, []);
   assert.deepEqual(resourceFailures, []);
-  checks.push('Existing editor, participant selection, travel/date save, missing cast, keyboard and escape checks passed at 1600, 390, 768 and 1100 pixels.');
-  if (process.env.TOPIC_BOARD_REPORT) await writeFile(process.env.TOPIC_BOARD_REPORT, JSON.stringify({ status: 'passed', method: 'Current real Almanach controllers with local fixtures, GET-only loopback browser network and optional local replay of page font bytes; no production writes.', viewports: [1600, 390, 768, 1100], checks, geometry, fontVerification, topicBoardPageErrors: errors, topicBoardResourceFailures: resourceFailures, screenshots, visualReview: 'pending' }, null, 2));
-  console.log('Themenwand: planning filters, search/focus, sorting, details, votes/archive/restore, editor/participants/travel, keyboard and four responsive viewports passed.');
+  checks.push('Existing editor, participant selection, travel/date save, missing cast, keyboard and escape checks passed at 1600, 320, 390, 768 and 1100 pixels.');
+  if (process.env.TOPIC_BOARD_REPORT) await writeFile(process.env.TOPIC_BOARD_REPORT, JSON.stringify({ status: 'passed', method: 'Current real Almanach controllers with local fixtures, GET-only loopback browser network and optional local replay of page font bytes; no production writes.', viewports: [1600, 320, 390, 768, 1100], checks, geometry, fontVerification, topicBoardPageErrors: errors, topicBoardResourceFailures: resourceFailures, screenshots, visualReview: 'pending' }, null, 2));
+  console.log('Themenwand: planning filters, search/focus, sorting, details, votes/archive/restore, editor/participants/travel, keyboard and five responsive viewports passed.');
 } catch (error) {
   await shot('failure').catch(() => {});
   throw error;

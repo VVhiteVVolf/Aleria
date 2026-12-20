@@ -72,8 +72,8 @@ import {
   mountCombatComposer,
   renderCombatEvaluation,
   setCombatResolutionStatus
-} from './ui/combat-ui.js?v=20261215-combat-icons-v1';
-import { filterCombatTargets } from './ui/combat-composer-view-state.js?v=20261215-combat-icons-v1';
+} from './ui/combat-ui.js?v=20261218-oekonomie-v1';
+import { filterCombatTargets } from './ui/combat-composer-view-state.js?v=20261218-oekonomie-v1';
 import {
   collectCombatTriggerRules,
   deriveCombatRuleFrequencyKeys

@@ -12,6 +12,7 @@
     window.KartoPinRenderer?.hideTooltip({ immediate: true });
     renderScrollView(pin);
     document.getElementById('scroll-mo').classList.add('open');
+    document.getElementById('scroll-content').scrollTop = 0;
   }
 
   function close(){

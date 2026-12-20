@@ -2,10 +2,20 @@ import { escapeCombatHtml as escape, combatTooltipAttributes } from './combat-pr
 import { getCombatTechniqueIconSource } from '../../combat-styles/combat-technique-icons.js?v=20261215-combat-icons-v1';
 import { getCombatEntryIconPresentation } from '../combat-entry-icons.js?v=20261215-combat-icons-v1';
 import { resolveCombatImageSource } from '../combat-image-sources.js';
+import { getCombatConditionIconSource } from '../../combat-status/combat-condition-icons.js';
 import { getActionWeaponPresentation } from './combat-action-taxonomy.js?v=20261015-scenarios-v2';
 
 const crestFiles = new Set(['bow', 'one-handed', 'spear', 'universal', 'two-handed', 'unarmed', 'shield', 'magic', 'axe', 'dagger', 'mace', 'paired']);
-const statFiles = Object.freeze({ attack: ['roll-d20.png', 'W20'], damage: ['attack-melee.png', 'Schaden'], defense: ['shield.png', 'RK'], hp: ['hit-points.png', 'TP'], save: ['roll-d20.png', 'SG'], effect: ['magic.webp', 'Wirkung'], counter: ['counter.webp', 'Konter'], duration: ['duration.png', 'Dauer'] });
+const statFiles = Object.freeze({
+  attack: 'roll-d20.png',
+  damage: 'attack-melee.png',
+  defense: 'shield.png',
+  hp: 'hit-points.png',
+  save: 'saving-throw.webp',
+  effect: 'effect.webp',
+  counter: 'counter.webp',
+  duration: 'duration.png'
+});
 
 function crestUrl(weapon = {}) {
   const id = crestFiles.has(weapon.icon) ? weapon.icon : 'universal';
@@ -13,8 +23,8 @@ function crestUrl(weapon = {}) {
 }
 
 export function combatHandbookIcon(magic) {
-  const file = magic ? 'book-v1.webp' : 'szenenkampf-v1.svg';
-  return new URL(`../../../public/assets/archive-handbook/werkzeuge/${file}`, import.meta.url).href;
+  return magic ? crestUrl({ icon: 'magic' })
+    : new URL('../../../public/assets/archive-handbook/werkzeuge/szenenkampf-v1.svg', import.meta.url).href;
 }
 
 export function renderEquipmentIcon(item, kind = item.weaponType) {
@@ -62,8 +72,17 @@ export function handleCombatImageError({ target: image }) {
   image.src = fallback;
 }
 
-export function renderCombatStatIcon(kind) {
-  const [file] = statFiles[kind] || statFiles.attack;
-  const url = new URL(`../../../public/assets/combat-arsenal-icons/${file}`, import.meta.url).href;
+function statImage(url) {
   return `<img class="combat-stat-icon" src="${escape(url)}" width="24" height="24" alt="" aria-hidden="true" loading="lazy" decoding="async">`;
+}
+
+export function renderCombatStatIcon(kind) {
+  const file = Object.hasOwn(statFiles, kind) ? statFiles[kind] : statFiles.attack;
+  return statImage(new URL(`../../../public/assets/combat-arsenal-icons/${file}`, import.meta.url).href);
+}
+
+export function renderCombatEffectIcon({ counter, condition }) {
+  if (counter) return renderCombatStatIcon('counter');
+  const source = condition && resolveCombatImageSource(getCombatConditionIconSource(condition));
+  return source ? statImage(source) : renderCombatStatIcon('effect');
 }

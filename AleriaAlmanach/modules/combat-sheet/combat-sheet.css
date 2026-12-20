@@ -97,7 +97,7 @@
 .creature-dossier-heading > strong { color: #733336; border-color: #a88a52; }
 .creature-dossier-body { grid-template-columns: minmax(150px, 23%) minmax(0, 1fr); gap: 1rem; padding: 1rem; }
 .creature-dossier-body figure img { max-height: 310px; background: #ecdbb5; }
-.creature-dossier-vitals > span, .creature-dossier-resources span, .creature-dossier-attacks section { padding: .6rem; background: #fff8e8; }
+.creature-dossier-vitals > span, .creature-dossier-resources > span, .creature-dossier-attacks section { padding: .6rem; background: #fff8e8; }
 .creature-dossier-vitals b, .creature-dossier h3, .creature-dossier-attacks section > div b { color: #704d27; }
 .creature-dossier-trait { background: #f5e8c9; border-color: #8d774d; }
 .creature-dossier-notes summary { background: #e6d2aa; color: #704d27; }

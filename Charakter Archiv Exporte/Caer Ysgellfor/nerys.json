@@ -7,7 +7,7 @@
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/nerys.json",
   "character": {
     "id": "caer-ysgellfor-nerys",
-    "name": "Nerys",
+    "name": "Nerys Brynlaeth",
     "title": "Torwächterin",
     "role": "Torwächterin",
     "gender": "weiblich",
@@ -17,23 +17,54 @@
     "origin": "Östlicher Bannkreis Gwynthor · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
-    "bio": "Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof.",
+    "bio": "Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof. Geburtsfamilie Ffynnonlas.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-nerys"
     },
     "genealogy": {
       "worldPersonId": "caer-ysgellfor-nerys",
-      "sources": []
+      "sources": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "janor-ffynnonlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ffynnonlas--janor-ffynnonlas",
+            "name": "Janor Ffynnonlas"
+          },
+          {
+            "personId": "cyra-ffynnonlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ffynnonlas--cyra-ffynnonlas",
+            "name": "Cyra Ffynnonlas"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "guto-brynlaeth",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-guto",
+            "name": "Guto Brynlaeth"
+          }
+        ],
+        "children": []
+      }
     },
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
-      "pageTitle": "Nerys",
+      "pageTitle": "Nerys Brynlaeth",
       "stats": [
         {
           "label": "Name",
-          "value": "Nerys"
+          "value": "Nerys Brynlaeth"
         },
         {
           "label": "Alter 1740",
@@ -55,7 +86,7 @@
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
         "biographyTitle": "Torwächterin",
-        "biographyText": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof.</p>",
+        "biographyText": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof. Geburtsfamilie Ffynnonlas.</p>",
         "documentsTitle": "Arbeitsort und Wohnort",
         "documents": [
           {

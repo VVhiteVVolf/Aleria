@@ -34,7 +34,7 @@ const limitedRule = collectCombatTriggerRules(base).find(r => r.frequency === 's
 assert.ok(limitedRule);
 const spentKey = getCombatRuleApplicationKey({ actorId }, limitedRule) + '@scene:' + threadId;
 const fixture = `<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./styles/comments.css"><link rel="stylesheet" href="./styles/comment-bubbles.css"><link rel="stylesheet" href="./styles/comment-combat-mini-profile.css"><link rel="stylesheet" href="./styles/combat-status.css">
+<link rel="stylesheet" href="../shared/handbook/handbook-ornaments.css"><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./styles/comments.css"><link rel="stylesheet" href="./styles/comment-bubbles.css"><link rel="stylesheet" href="./styles/comment-combat-mini-profile.css"><link rel="stylesheet" href="./styles/combat-status.css">
 <style>body{margin:20px;background:#ecdcba;color:#382b20;font-family:Georgia}main{display:flex;gap:25px}.comment-entry{display:flex;gap:18px;max-width:100%}.comment-content{flex:1;min-width:0}.comment-portrait-placeholder{background:#493225;color:#ead4a8;border:1px solid #a78440}*{box-sizing:border-box}</style>
 <body><main class="comments-scroll comment-tools-visible"><div class="comment-entry left" id="entry"></div></main><script type="module">
 let records=${JSON.stringify([record])}, history=${JSON.stringify([initial])};
@@ -92,9 +92,10 @@ try {
   assert.match(await panel.innerText(), /Einmaliger Konter/);
   assert.match(await panel.innerText(), /Angriff -1/);
   assert.match(await panel.locator('li').filter({hasText:'Aktion'}).first().innerText(), /0\/1/);
+  await page.locator('[data-action="expand-comment-combat-profile"]').click();
   await panel.locator('[data-profile-details-key="item-rules"]').evaluate(el=>el.open=true);
   await panel.locator('[data-profile-details-key="condition:prepared"]').evaluate(el=>el.open=true);
-  assert.match(await panel.innerText(), /Szene: verfügbar/);
+  assert.match(await panel.innerText(), /Szene · verfügbar/);
   await panel.evaluate(el=>el.scrollTop=160);
   await page.evaluate(()=>new Promise(done=>requestAnimationFrame(done)));
   const scroll=await panel.evaluate(el=>el.scrollTop);
@@ -111,7 +112,7 @@ try {
   assert.ok(await panel.locator('[data-profile-details-key="item-rules"]').evaluate(el=>el.open));
   assert.ok(await panel.locator('[data-profile-details-key="condition:prepared"]').evaluate(el=>el.open));
   assert.ok(Math.abs(await panel.evaluate(el=>el.scrollTop)-scroll)<3);
-  assert.match(await panel.innerText(), /Szene: verbraucht/);
+  assert.match(await panel.innerText(), /Szene · verbraucht/);
   await panel.locator('[data-profile-details-key="activity"]').evaluate(el=>el.open=true);
   assert.match(await panel.innerText(), /Konter · Wolfsbeil/);
   assert.match(await panel.innerText(), /TP 28 → 0/);
@@ -130,16 +131,16 @@ try {
   const restored=[initial,{id:'recovered',serverValidatedMechanics:true,combatStatus:{actorId,operation:'reset',after:{current:41,maximum:base.maximumHitPoints,temporaryConditions:[]}}}];
   await page.evaluate(next=>window.updateScene(next,'aleria:creatures-changed'),restored);
   await panel.getByText('41/'+base.maximumHitPoints,{exact:true}).waitFor();
-  await panel.getByText('Keine temporären Effekte',{exact:true}).waitFor();
+  await panel.getByText('Keine aktiven Szenenzustände',{exact:true}).waitFor();
   await page.evaluate(()=>window.mutateProfile());
   await panel.getByText('12 m',{exact:true}).waitFor();
   const inventory = await page.evaluate(() => window.setInventory({ id: 'purchase', name: 'Neuer Kauf' }, { id: 'old', name: 'Alter Besitz' }));
   assert.deepEqual(inventory, { live: ['purchase'], historic: ['old'] });
   await page.evaluate(() => window.queueWard());
   await page.waitForFunction(() => window.wardRequested);
-  assert.equal(await panel.getByText('Prüfamulett · 3 weniger magischer Schaden').count(), 0);
+  assert.equal(await panel.getByText('−3 Schaden · Prüfamulett').count(), 0);
   await page.evaluate(() => window.deliverWard());
-  await panel.getByText('Prüfamulett · 3 weniger magischer Schaden', { exact: true }).waitFor();
+  await panel.getByText('−3 Schaden · Prüfamulett', { exact: true }).waitFor();
   await panel.evaluate(element => { element.scrollTop = 0; });
   await page.screenshot({ path: resolve(out, 'mobile-loaded-item-effect.png') });
   const limitedAbilities = panel.locator('[data-profile-details-key="abilities"]');
@@ -167,7 +168,10 @@ try {
       const count = item.querySelector('b').getBoundingClientRect();
       const text = document.createRange();
       text.selectNodeContents(label);
-      return [...text.getClientRects()].some(line => line.right > count.left) ? [label.textContent] : [];
+      // In schmalen Karten steht die Beschriftung unter dem Zähler.
+      const overlaps = [...text.getClientRects()].some(line =>
+        line.top < count.bottom && line.bottom > count.top && line.left < count.right && line.right > count.left);
+      return overlaps ? [label.textContent] : [];
     }));
     assert.deepEqual(collisions, [], `Ressourcenbeschriftungen bei ${width}px`);
     const labelLines = await daily.locator('span:nth-child(2)').evaluate(label => {

@@ -73,7 +73,7 @@ test('existing map pins retain their positions and link the free farm to the inn
   const map = JSON.parse(await readFile(new URL('../../Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/data.json', import.meta.url), 'utf8'));
   const farm = map.state.pins.find(pin => pin.id === PENRUDD_HOLDINGS.farm.pinId);
   const inn = map.state.pins.find(pin => pin.id === PENRUDD_HOLDINGS.inn.pinId);
-  assert.equal(map.state.pins.length, 170);
+  assert.equal(map.state.pins.length, 172); // Einschließlich der beiden Stadtanwesen der Corn und Craig.
   assert.deepEqual([farm.x, farm.y], [0.526123046875, 0.18236190476190478]);
   assert.deepEqual([inn.x, inn.y], [0.4755859375, 0.382]);
   assert.equal(farm.title, 'Penrudd-Hof');

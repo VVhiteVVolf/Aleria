@@ -187,7 +187,7 @@ body.world-codex {
     --codex-gutters: calc(var(--aleria-layout-gutter) * 2);
   }
 
-  .world-codex :is(.herrschaft-copy, .kingdom-main-column, .orte-place-prose) > :is(p, ul, ol) {
+  .world-codex :is(.herrschaft-copy, .kingdom-main-column) > :is(p, ul, ol) {
     max-inline-size: var(--aleria-reading-width);
   }
 }

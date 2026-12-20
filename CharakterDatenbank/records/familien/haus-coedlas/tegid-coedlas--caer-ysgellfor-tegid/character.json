@@ -1,0 +1,773 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-tegid",
+  "slug": "tegid-coedlas",
+  "identity": {
+    "name": "Tegid Coedlas",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-tegid"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-coedlas",
+      "label": "Familie Coedlas"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-coedlas",
+        "familyTitle": "Familie Coedlas",
+        "personId": "tegid-coedlas",
+        "worldPersonId": "caer-ysgellfor-tegid",
+        "houseId": "house-coedlas",
+        "houseName": "Familie Coedlas",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-coedlas&mode=view&person=tegid-coedlas",
+        "fingerprint": "{\"name\":\"Tegid Coedlas\",\"title\":\"Jäger und Lieferant\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-coedlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cyran-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--cyran-coedlas\",\"name\":\"Cyran Coedlas\"},{\"personId\":\"neria-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--neria-coedlas\",\"name\":\"Neria Coedlas\"}],\"partners\":[{\"personId\":\"partner-tegid-coedlas\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--partner-tegid-coedlas\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"firen-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--firen-coedlas\",\"name\":\"Firen Coedlas\"},{\"personId\":\"brenyn-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--brenyn-coedlas\",\"name\":\"Brenyn Coedlas\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-tegid",
+      "documentIds": [
+        "caer-ysgellfor-tegid",
+        "caer-ysgellfor-tegid",
+        "caer-ysgellfor-tegid"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-tegid",
+          "createdAt": "",
+          "updatedAt": ""
+        },
+        {
+          "documentId": "caer-ysgellfor-tegid",
+          "createdAt": "",
+          "updatedAt": "2026-11-29T15:35:20.000Z"
+        },
+        {
+          "documentId": "caer-ysgellfor-tegid",
+          "createdAt": "",
+          "updatedAt": "2026-12-20T15:35:41.244Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-coedlas",
+        "personId": "tegid-coedlas",
+        "worldPersonId": "caer-ysgellfor-tegid",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-coedlas&mode=view&person=tegid-coedlas"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/tegid.json",
+    "sourceExportedAt": "2026-12-20T15:35:41.244Z",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-tegid",
+      "caer-ysgellfor-tegid",
+      "caer-ysgellfor-tegid"
+    ],
+    "contentHash": "d970ce02f42ad160faf81bd9be9c93259c2319dc849157da882a35b6e9cead56"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-tegid",
+        "name": "Tegid",
+        "title": "Jäger und Lieferant",
+        "role": "Jäger und Lieferant",
+        "gender": "männlich",
+        "age": 39,
+        "birth": "1701",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+        "bio": "Tegid liefert gelegentlich Wildbret und Felle zur Waage. Bei kleineren Fuhren hilft er beim Tragen. Er arbeitet für eigene Rechnung und kennt die Wege zu den verstreuten Höfen.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-tegid"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-tegid",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Tegid",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Tegid"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "39 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Jäger und Lieferant"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Vorratshof und Speicher"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+            "biographyTitle": "Jäger und Lieferant",
+            "biographyText": "<p>Tegid liefert gelegentlich Wildbret und Felle zur Waage. Bei kleineren Fuhren hilft er beim Tragen. Er arbeitet für eigene Rechnung und kennt die Wege zu den verstreuten Höfen.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Vorratshof und Speicher",
+                "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "caer-ysgellfor-tegid",
+        "name": "Tegid",
+        "updatedAt": "2026-11-29T15:35:20.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-02",
+            "name": "Set 02 · Gespräch und Kommunikation",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-01.webp",
+                "label": "Redend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-02.webp",
+                "label": "Gedanke"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-03.webp",
+                "label": "Zuflüsternd"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-04.webp",
+                "label": "Schelmisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-05.webp",
+                "label": "Rufen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-06.webp",
+                "label": "Verkünden"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-07.webp",
+                "label": "Schreiend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-08.webp",
+                "label": "Flirtend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-09.webp",
+                "label": "Zeigend"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-03",
+            "name": "Set 03 · Zusätzliche Emotionen",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-01.webp",
+                "label": "Verlegen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-02.webp",
+                "label": "Überheblich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-03.webp",
+                "label": "Fassungslos"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-04.webp",
+                "label": "Verschmitzt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-05.webp",
+                "label": "Triumphierend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-06.webp",
+                "label": "Traurig"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-07.webp",
+                "label": "Angewidert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-08.webp",
+                "label": "Bittend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-09.webp",
+                "label": "Schadenfroh"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ]
+      },
+      {
+        "id": "caer-ysgellfor-tegid",
+        "name": "Tegid Coedlas",
+        "updatedAt": "2026-12-20T15:35:41.244Z",
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-tegid",
+          "sources": [
+            {
+              "familyId": "haus-coedlas",
+              "personId": "tegid-coedlas",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-coedlas&mode=view&person=tegid-coedlas",
+              "fingerprint": "{\"name\":\"Tegid Coedlas\",\"title\":\"Jäger und Lieferant\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-coedlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cyran-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--cyran-coedlas\",\"name\":\"Cyran Coedlas\"},{\"personId\":\"neria-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--neria-coedlas\",\"name\":\"Neria Coedlas\"}],\"partners\":[{\"personId\":\"partner-tegid-coedlas\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--partner-tegid-coedlas\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"firen-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--firen-coedlas\",\"name\":\"Firen Coedlas\"},{\"personId\":\"brenyn-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--brenyn-coedlas\",\"name\":\"Brenyn Coedlas\"}]}}"
+            }
+          ],
+          "sex": "male",
+          "status": "alive",
+          "birth": "1701",
+          "death": "",
+          "houseId": "house-coedlas",
+          "houseName": "Familie Coedlas",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "cyran-coedlas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-coedlas--cyran-coedlas",
+                "name": "Cyran Coedlas"
+              },
+              {
+                "personId": "neria-coedlas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-coedlas--neria-coedlas",
+                "name": "Neria Coedlas"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "partner-tegid-coedlas",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-coedlas--partner-tegid-coedlas",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "children": [
+              {
+                "personId": "firen-coedlas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-coedlas--firen-coedlas",
+                "name": "Firen Coedlas"
+              },
+              {
+                "personId": "brenyn-coedlas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-coedlas--brenyn-coedlas",
+                "name": "Brenyn Coedlas"
+              }
+            ]
+          }
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Tegid Coedlas",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Tegid Coedlas"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "39 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Jäger und Lieferant"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Vorratshof und Speicher"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+            "biographyTitle": "Jäger und Lieferant",
+            "biographyText": "<p>Tegid liefert gelegentlich Wildbret und Felle zur Waage. Bei kleineren Fuhren hilft er beim Tragen. Er arbeitet für eigene Rechnung und kennt die Wege zu den verstreuten Höfen.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Vorratshof und Speicher",
+                "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+              }
+            ]
+          }
+        },
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-tegid",
+    "name": "Tegid Coedlas",
+    "title": "Jäger und Lieferant",
+    "role": "Jäger und Lieferant",
+    "gender": "männlich",
+    "age": 39,
+    "birth": "1701",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+    "bio": "Tegid liefert gelegentlich Wildbret und Felle zur Waage. Bei kleineren Fuhren hilft er beim Tragen. Er arbeitet für eigene Rechnung und kennt die Wege zu den verstreuten Höfen.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-tegid"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-tegid",
+      "sources": [
+        {
+          "familyId": "haus-coedlas",
+          "personId": "tegid-coedlas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-coedlas&mode=view&person=tegid-coedlas",
+          "fingerprint": "{\"name\":\"Tegid Coedlas\",\"title\":\"Jäger und Lieferant\",\"birth\":\"1701\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-coedlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"cyran-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--cyran-coedlas\",\"name\":\"Cyran Coedlas\"},{\"personId\":\"neria-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--neria-coedlas\",\"name\":\"Neria Coedlas\"}],\"partners\":[{\"personId\":\"partner-tegid-coedlas\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--partner-tegid-coedlas\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"firen-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--firen-coedlas\",\"name\":\"Firen Coedlas\"},{\"personId\":\"brenyn-coedlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-coedlas--brenyn-coedlas\",\"name\":\"Brenyn Coedlas\"}]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1701",
+      "death": "",
+      "houseId": "house-coedlas",
+      "houseName": "Familie Coedlas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "cyran-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--cyran-coedlas",
+            "name": "Cyran Coedlas"
+          },
+          {
+            "personId": "neria-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--neria-coedlas",
+            "name": "Neria Coedlas"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-tegid-coedlas",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--partner-tegid-coedlas",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": [
+          {
+            "personId": "firen-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--firen-coedlas",
+            "name": "Firen Coedlas"
+          },
+          {
+            "personId": "brenyn-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--brenyn-coedlas",
+            "name": "Brenyn Coedlas"
+          }
+        ]
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Tegid Coedlas",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Tegid Coedlas"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "39 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Jäger und Lieferant"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Vorratshof und Speicher"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+        "biographyTitle": "Jäger und Lieferant",
+        "biographyText": "<p>Tegid liefert gelegentlich Wildbret und Felle zur Waage. Bei kleineren Fuhren hilft er beim Tragen. Er arbeitet für eigene Rechnung und kennt die Wege zu den verstreuten Höfen.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Vorratshof und Speicher",
+            "text": "Waage, Zwischenlager und Wagenremise innerhalb der Befestigung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "imageSetSchemaVersion": 1,
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-02",
+        "name": "Set 02 · Gespräch und Kommunikation",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-01.webp",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-02.webp",
+            "label": "Gedanke"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-03.webp",
+            "label": "Zuflüsternd"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-04.webp",
+            "label": "Schelmisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-05.webp",
+            "label": "Rufen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-06.webp",
+            "label": "Verkünden"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-07.webp",
+            "label": "Schreiend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-08.webp",
+            "label": "Flirtend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-02-v1-09.webp",
+            "label": "Zeigend"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-03",
+        "name": "Set 03 · Zusätzliche Emotionen",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-01.webp",
+            "label": "Verlegen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-02.webp",
+            "label": "Überheblich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-03.webp",
+            "label": "Fassungslos"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-04.webp",
+            "label": "Verschmitzt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-05.webp",
+            "label": "Triumphierend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-06.webp",
+            "label": "Traurig"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-07.webp",
+            "label": "Angewidert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-08.webp",
+            "label": "Bittend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/tegid/set-03-v1-09.webp",
+            "label": "Schadenfroh"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      }
+    ],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

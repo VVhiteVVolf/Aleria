@@ -165,7 +165,7 @@ function innStandardGood({ id, imageVersion = 1, usage = 'Am Tresen', origin, co
   };
 }
 
-function goodsPage(key, pageTitle, subtitle, headerIcon, categories, noteTitle, noteText, items) {
+export function goodsPage(key, pageTitle, subtitle, headerIcon, categories, noteTitle, noteText, items) {
   return {
     schemaVersion: 1,
     commentThreadKey: `${key}-gueter`,
@@ -185,7 +185,7 @@ function goodsPage(key, pageTitle, subtitle, headerIcon, categories, noteTitle, 
   };
 }
 
-function servicesPage(key, pageTitle, introduction, records, process, conditions) {
+export function servicesPage(key, pageTitle, introduction, records, process, conditions) {
   return {
     schemaVersion: 1,
     commentThreadKey: `${key}-dienste`,
@@ -194,8 +194,8 @@ function servicesPage(key, pageTitle, introduction, records, process, conditions
     guildServices: {
       title: pageTitle,
       introduction: `<p>${introduction}</p>`,
-      services: records.map(({ id, title, description, scope, terms }) => ({
-        title, description: `<p>${description}</p>`, icon: serviceImage(id), scope, terms
+      services: records.map(({ id, title, description, icon = serviceImage(id), scope, terms }) => ({
+        title, description: `<p>${description}</p>`, icon, scope, terms
       })),
       process: `<p>${process}</p>`,
       conditions: `<p>${conditions}</p>`

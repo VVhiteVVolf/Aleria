@@ -7,16 +7,16 @@
 .book-metadata dt { color: var(--muted); }
 .book-metadata dd { margin: 0; text-align: right; }
 .book-reader { position: relative; --book-width: 440px; --book-height: 660px; }
-.book-reader button { min-height: 44px; border: 1px solid var(--line); background: #f4ead6; padding: 10px 17px; }
+.book-reader button { border: 2px solid transparent; border-image: var(--hb-tab-frame); background: var(--hb-tab-face); color: var(--ink); padding: 9px 16px; min-height: 44px; }
 .book-reader button:focus-visible, .book-reader [tabindex]:focus-visible, .book-reader summary:focus-visible, .book-reader a:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 .book-reader button:hover { background-color: #e3d2b0; }
 .book-reader button:disabled { opacity: .4; cursor: default; }
 .book-toolbar { display: flex; align-items: center; gap: 20px; padding: 13px 0; border-block: 3px double var(--line); }
 .book-view-switch { display: flex; }
 .book-view-switch button { font-size: 12px; }
-.book-view-switch button[aria-pressed="true"] { background: #514333; color: #faf0d9; border-color: #514333; }
+.book-view-switch button[aria-pressed="true"] { background: var(--hb-tab-dark); color: #fff3dc; }
 .book-edition { margin-left: auto; color: var(--muted); font-size: 11px; font-style: italic; }
-.book-toolbar > button { background: transparent; border-color: transparent; font-size: 12px; }
+.book-toolbar > button { font-size: .9rem; }
 .book-contents { margin: 14px 0; font-size: 12px; }
 .book-contents summary { width: fit-content; cursor: pointer; min-height: 44px; align-content: center; color: var(--red); }
 .book-contents nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px 24px; padding: 12px 20px; border: 1px solid var(--line-soft); background: #f8efdd; }
@@ -66,7 +66,7 @@
 .book-reader .book-corner:hover { background-color: #dfc58b45; }
 .book-mount[data-open="false"] .book-corner { background: transparent; }
 .book-controls { max-width: 950px; display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 27px auto 0; }
-.book-controls button { min-width: 112px; background: transparent; font-size: 13px; }
+.book-controls button { min-width: 110px; font-size: .92rem; }
 .book-controls p { color: #735a3d; text-align: center; font-size: 12px; font-variant-numeric: tabular-nums; }
 .book-help { text-align: center; margin: 17px auto 26px; color: #806a50; font-size: 10px; line-height: 1.7; }
 .book-reader .book-cover { color: #d3b77a; background: radial-gradient(ellipse at 75% 20%, #74513955, transparent 65%), repeating-linear-gradient(23deg, #b3916208 0 1px, transparent 1px 4px), #412d24; border: 3px solid #2c1b16; border-radius: 3px 7px 7px 3px; box-shadow: inset 12px 0 8px -8px #100704c7, inset 17px 0 1px -15px #ba986254, inset 0 0 40px #1309068c; }

@@ -1,0 +1,329 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-avelena",
+  "slug": "avelena-porthonnen",
+  "identity": {
+    "name": "Avelena Porthonnen",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-avelena"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-porthonnen",
+      "label": "Familie Porthonnen"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-porthonnen",
+        "familyTitle": "Familie Porthonnen",
+        "personId": "avelena-porthonnen",
+        "worldPersonId": "caer-ysgellfor-avelena",
+        "houseId": "house-coedlas",
+        "houseName": "Familie Coedlas",
+        "familyRole": "married",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=avelena-porthonnen",
+        "fingerprint": "{\"name\":\"Avelena Porthonnen\",\"title\":\"Küferin und Werkstattinhaberin\",\"birth\":\"1705\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-coedlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelena.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"dyric-porthonnen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-dyric\",\"name\":\"Dyric Porthonnen\"}],\"children\":[{\"personId\":\"gwenys-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenys\",\"name\":\"Gwenys Porthonnen\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-avelena",
+      "documentIds": [
+        "caer-ysgellfor-avelena"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-avelena",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-porthonnen",
+        "personId": "avelena-porthonnen",
+        "worldPersonId": "caer-ysgellfor-avelena",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=avelena-porthonnen"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/avelena.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-avelena"
+    ],
+    "contentHash": "5ebbe4b6d214dd71d686f9459ea489a1c266bd99d768f72cb04edf2b3ba9d432"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-avelena",
+        "name": "Avelena Porthonnen",
+        "title": "Küferin und Werkstattinhaberin",
+        "role": "Küferin und Werkstattinhaberin",
+        "gender": "weiblich",
+        "age": 35,
+        "birth": "1705",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelena.webp",
+        "bio": "Die jüngste Tochter von Cyran und Neria Coedlas kennt sich mit Holz aus. Sie sucht die Dauben für die Fässer aus und setzt kleinere Bottiche selbst zusammen. Die Küferei gehört ihr und ihrem Mann Dyric. Geburtsfamilie Coedlas.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-avelena"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-avelena",
+          "sources": [],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "cyran-coedlas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-coedlas--cyran-coedlas",
+                "name": "Cyran Coedlas"
+              },
+              {
+                "personId": "neria-coedlas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-coedlas--neria-coedlas",
+                "name": "Neria Coedlas"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "dyric-porthonnen",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-dyric",
+                "name": "Dyric Porthonnen"
+              }
+            ],
+            "children": [
+              {
+                "personId": "gwenys-porthonnen",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-gwenys",
+                "name": "Gwenys Porthonnen"
+              }
+            ]
+          }
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Avelena Porthonnen",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Avelena Porthonnen"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "35 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Küferin und Werkstattinhaberin"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Küferei"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Küferei"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelena.webp",
+            "biographyTitle": "Küferin und Werkstattinhaberin",
+            "biographyText": "<p>Die jüngste Tochter von Cyran und Neria Coedlas kennt sich mit Holz aus. Sie sucht die Dauben für die Fässer aus und setzt kleinere Bottiche selbst zusammen. Die Küferei gehört ihr und ihrem Mann Dyric. Geburtsfamilie Coedlas.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Küferei",
+                "text": "Fässer und Bottiche",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kueferei"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-avelena",
+    "name": "Avelena Porthonnen",
+    "title": "Küferin und Werkstattinhaberin",
+    "role": "Küferin und Werkstattinhaberin",
+    "gender": "weiblich",
+    "age": 35,
+    "birth": "1705",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelena.webp",
+    "bio": "Die jüngste Tochter von Cyran und Neria Coedlas kennt sich mit Holz aus. Sie sucht die Dauben für die Fässer aus und setzt kleinere Bottiche selbst zusammen. Die Küferei gehört ihr und ihrem Mann Dyric. Geburtsfamilie Coedlas.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-avelena"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-avelena",
+      "sources": [
+        {
+          "familyId": "haus-porthonnen",
+          "personId": "avelena-porthonnen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-porthonnen&mode=view&person=avelena-porthonnen",
+          "fingerprint": "{\"name\":\"Avelena Porthonnen\",\"title\":\"Küferin und Werkstattinhaberin\",\"birth\":\"1705\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-coedlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelena.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"dyric-porthonnen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-dyric\",\"name\":\"Dyric Porthonnen\"}],\"children\":[{\"personId\":\"gwenys-porthonnen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenys\",\"name\":\"Gwenys Porthonnen\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "cyran-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--cyran-coedlas",
+            "name": "Cyran Coedlas"
+          },
+          {
+            "personId": "neria-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--neria-coedlas",
+            "name": "Neria Coedlas"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "dyric-porthonnen",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-dyric",
+            "name": "Dyric Porthonnen"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwenys-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-gwenys",
+            "name": "Gwenys Porthonnen"
+          }
+        ]
+      },
+      "sex": "female",
+      "status": "alive",
+      "birth": "1705",
+      "death": "",
+      "houseId": "house-coedlas",
+      "houseName": "Familie Coedlas",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Avelena Porthonnen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Avelena Porthonnen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "35 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Küferin und Werkstattinhaberin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Küferei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Küferei"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelena.webp",
+        "biographyTitle": "Küferin und Werkstattinhaberin",
+        "biographyText": "<p>Die jüngste Tochter von Cyran und Neria Coedlas kennt sich mit Holz aus. Sie sucht die Dauben für die Fässer aus und setzt kleinere Bottiche selbst zusammen. Die Küferei gehört ihr und ihrem Mann Dyric. Geburtsfamilie Coedlas.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Küferei",
+            "text": "Fässer und Bottiche",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kueferei"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

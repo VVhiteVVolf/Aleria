@@ -3,17 +3,27 @@ function getSceneTimeSafeEvent(commentOrEvent) {
 }
 
 function renderSceneTimeIcon(event) {
-  if (event.iconUrl) {
-    return `<img src="${sanitizeImageSrc(event.iconUrl)}" alt="" loading="lazy" decoding="async">`;
-  }
-  return `<span>${escapeHtml(event.iconMark || '')}</span>`;
+  // Use local illustrations for built-in presets without modifying stored events or custom art.
+  const preset = getSceneTimeEventPreset(event.presetKey || event.key);
+  const tools = './public/assets/archive-handbook/werkzeuge/';
+  const artwork = {
+    morning: tools + 'sun-v1.webp',
+    noon: '../IconOrdner/Sonnenlicht.PNG',
+    evening: '../IconOrdner/Kerzenlicht.PNG',
+    night: '../IconOrdner/Nacht.PNG',
+    'next-day': tools + 'calendar-v1.svg',
+    'time-skip': '../IconOrdner/Etablissement Icons/Sanduhr.PNG',
+    'short-rest': tools + 'clock-v1.webp',
+    'long-rest': tools + 'lantern-v1.webp'
+  };
+  const custom = event.iconUrl && event.iconUrl !== preset.iconUrl;
+  const src = sanitizeImageSrc(custom ? event.iconUrl : artwork[preset.key] || preset.iconUrl);
+  return src ? `<img src="${src}" alt="" loading="lazy" decoding="async">`
+    : `<span>${escapeHtml(event.iconMark || '')}</span>`;
 }
 
 function renderSceneTimePresetMark(preset) {
-  if (preset.iconUrl) {
-    return `<img src="${sanitizeImageSrc(preset.iconUrl)}" alt="" loading="lazy" decoding="async">`;
-  }
-  return `<span>${escapeHtml(preset.iconMark)}</span>`;
+  return renderSceneTimeIcon(preset);
 }
 
 function renderSceneTimeEventBlock(eventInput, options = {}) {
@@ -128,10 +138,10 @@ function ensureSceneTimeEventDialog() {
     <div class="scene-time-event-card">
       <div class="scene-time-event-card-head">
         <div>
-          <div class="scene-time-event-dialog-kicker">Erzaehlerereignis</div>
-          <h2 id="scene-time-event-title">Szenenzeit ankuendigen</h2>
+          <div class="scene-time-event-dialog-kicker">Erzählerereignis</div>
+          <h2 id="scene-time-event-title">Szenenzeit ankündigen</h2>
         </div>
-        <button class="scene-time-event-close" type="button" data-scene-time-action="close-dialog" aria-label="Zeitereignis schliessen">x</button>
+        <button class="scene-time-event-close" type="button" data-scene-time-action="close-dialog" aria-label="Zeitereignis schließen">x</button>
       </div>
       <div class="scene-time-event-card-body">
         <div class="scene-time-dialog-hint" data-scene-time-mode-hint style="display:none;">

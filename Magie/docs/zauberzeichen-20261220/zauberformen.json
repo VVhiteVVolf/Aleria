@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261220/aktionen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Each is a distinct individual pictogram. Large, rich color, chunky warm outlines.\nTop row left to right:\n1. one solid teal geometric cone with a round golden base, pointed top.\n2. one flat blue circular ground area disk in perspective with a gold contour, like a flat ellipse.\n3. a spherical blue orb with golden latitude and longitude lines.\n4. one perfectly straight radiant diagonal cyan ray of light across the center with gold endpoints.\nMiddle row left to right:\n5. an isometric translucent blue cube with straight gilded edges, no pips.\n6. a vertical geometric blue cylinder with a gold ellipse at the top and the bottom.\n7. a golden ceremonial helmet with a large red horsehair crest.\n8. crossed sword and axe above a red shield.\nBottom row left to right:\n9. a simple knotted oak club on a diagonal.\n10. a brown bear paw with three long ivory claws.\n11. oak wizard staff, twisted gnarled wood crowned with a small turquoise stone, diagonal.\n12. a large steel halberd axe head with a long steel spike atop an oak shaft, diagonal.\nKeep the copper rims identical across all twelve emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/zauberformen-v1.png",
+    "sha256": "571f817e559420c00ea00499e35c3e8032af6dd3e90b7ad9af57aebcf7c6b0e2",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "cone",
+      "file": "IconOrdner/Zauberkarten Icons/Wirkungsbereich/Kegel.svg",
+      "crop": [
+        18,
+        14,
+        338,
+        339
+      ],
+      "sha256": "7fe2269fa6cc7e9d06098e114f282beed4d767251e8601f6bbf1f4960ae76e11"
+    },
+    {
+      "id": "disc",
+      "file": "IconOrdner/Zauberkarten Icons/Wirkungsbereich/Kreis.svg",
+      "crop": [
+        379,
+        14,
+        341,
+        341
+      ],
+      "sha256": "e1917afc2d3a3bcf7fc9e28f5be637b091026b59a332c64e7e2063b3f254b25e"
+    },
+    {
+      "id": "sphere",
+      "file": "IconOrdner/Zauberkarten Icons/Wirkungsbereich/Kugel.svg",
+      "crop": [
+        743,
+        14,
+        337,
+        341
+      ],
+      "sha256": "c557eeacdfe7c060c67dda5d9bad2c644d5efd686102176b80f01154ec1de5ba"
+    },
+    {
+      "id": "line",
+      "file": "IconOrdner/Zauberkarten Icons/Wirkungsbereich/Linie.svg",
+      "crop": [
+        1106,
+        14,
+        342,
+        341
+      ],
+      "sha256": "08e9f437f12237ecb4bcbc18993be667bb71ca682744eb7d1e11658b57b46082"
+    },
+    {
+      "id": "cube",
+      "file": "IconOrdner/Zauberkarten Icons/Wirkungsbereich/Wuerfel.svg",
+      "crop": [
+        19,
+        375,
+        337,
+        338
+      ],
+      "sha256": "af63209edb4e803207dfe47346bd936f26f62de791b33324be1a41f9662286f6"
+    },
+    {
+      "id": "cylinder",
+      "file": "IconOrdner/Zauberkarten Icons/Wirkungsbereich/Zylinder.svg",
+      "crop": [
+        382,
+        376,
+        336,
+        337
+      ],
+      "sha256": "f93df224e5ca92a78ef7a16b58f792c0acdc0e5e9a923d45016f81b4240fb99f"
+    },
+    {
+      "id": "martial-rare",
+      "file": "IconOrdner/Zauberkarten Icons/Waffenausbildung/Besonders.svg",
+      "crop": [
+        743,
+        375,
+        337,
+        338
+      ],
+      "sha256": "d14bb4e2a176c7e19dcb96c635b9c669d79859a05698d8c19f1fdceb27d7bfe8"
+    },
+    {
+      "id": "martial",
+      "file": "IconOrdner/Zauberkarten Icons/Waffenausbildung/Kriegerisch.svg",
+      "crop": [
+        1106,
+        375,
+        341,
+        338
+      ],
+      "sha256": "2b63a1f80c65a5ecbf08f73b168b64c62fb29e01a7def3ebac60b91f97535c57"
+    },
+    {
+      "id": "simple",
+      "file": "IconOrdner/Zauberkarten Icons/Waffenausbildung/Schlicht.svg",
+      "crop": [
+        19,
+        737,
+        336,
+        337
+      ],
+      "sha256": "9e3823d839c5050802f3d81cd6ea7310815ae49856f4cba9a36dc87bc450e859"
+    },
+    {
+      "id": "natural",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Natuerlicher Angriff.svg",
+      "crop": [
+        382,
+        735,
+        337,
+        339
+      ],
+      "sha256": "b8e359e07bf32cccf38a8df557e61e15ff5533d9c5c1032b8300279a3588d9df"
+    },
+    {
+      "id": "staff",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Stab.svg",
+      "crop": [
+        742,
+        738,
+        338,
+        336
+      ],
+      "sha256": "76e2ec0d514b832e0169924bc5ee0c08f0bf3606dd42599f300da5cf55026c0f"
+    },
+    {
+      "id": "polearm",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Stangenwaffe.svg",
+      "crop": [
+        1106,
+        738,
+        342,
+        336
+      ],
+      "sha256": "21b7a0ea885155b18d5464eebaaa9cd8eadbc26e9c2ba077aaa310002f9e14fd"
+    }
+  ]
+}

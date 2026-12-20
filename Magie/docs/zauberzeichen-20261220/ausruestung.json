@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Each is a distinct individual pictogram. Large, rich color, chunky warm outlines.\nTop row left to right:\n1. a golden pendant set with a large teardrop emerald on a short loop of chain.\n2. pair of ochre leather gauntlets.\n3. blue steel great helm, black T-shaped visor and red plume.\n4. small amber lute tilted right with dark strings.\nMiddle row left to right:\n5. forest green tunic with gold embroidered collar and a belt.\n6. single tilted thick gold finger ring bearing a ruby.\n7. silver steel breastplate with golden trim and shoulder plates.\n8. sweeping scarlet travelling cloak, hood up and gold brooch, no body.\nBottom row left to right:\n9. dark iron trapezoidal weight with top brass ring handle.\n10. one solid bright gold coin embossed with a sun.\n11. a single silver coin embossed with a crescent moon.\n12. a single copper coin embossed with a stylised oak leaf.\nKeep the copper rims identical across all twelve emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/ausruestung-v1.png",
+    "sha256": "77ea6134d04c7da166cf3ef6baf9bf508ebaa97ec3a2274a06a341a3681aaa37",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "amulet",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Amulett.png",
+      "crop": [
+        52,
+        18,
+        312,
+        333
+      ],
+      "sha256": "234cd4a7ea929a791762afef6970c919bfb2d4f46f71c5cf851b4807143c932b"
+    },
+    {
+      "id": "gloves",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Handschuhe.png",
+      "crop": [
+        398,
+        19,
+        309,
+        330
+      ],
+      "sha256": "55f34e9469f3576c1bf2961ae0088746097c3ba6574d38ed35f871e3316b47d8"
+    },
+    {
+      "id": "helmet",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Helm.png",
+      "crop": [
+        742,
+        20,
+        310,
+        329
+      ],
+      "sha256": "0aa20079504b73b6f032d079de4bddb14fff02697f64cbf5c792b138b9d9f166"
+    },
+    {
+      "id": "instrument",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Instrument.png",
+      "crop": [
+        1086,
+        19,
+        311,
+        331
+      ],
+      "sha256": "109f0294340de72ef4e4d0f470ecf1340cff7ff1fed9ba26eb72f9fb83df54f1"
+    },
+    {
+      "id": "clothing",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Kleidung.png",
+      "crop": [
+        53,
+        374,
+        310,
+        331
+      ],
+      "sha256": "0e5b7c87ac101f7be852bbe8a4c687453227ab781e00ca646942a0fc9c4ff11b"
+    },
+    {
+      "id": "ring",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Ring.png",
+      "crop": [
+        398,
+        374,
+        309,
+        329
+      ],
+      "sha256": "dd04cde988917a167bed90ec329b706f6648cc31e911d62642f0c77aab12173b"
+    },
+    {
+      "id": "armor",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Ruestungstyp.png",
+      "crop": [
+        742,
+        374,
+        310,
+        333
+      ],
+      "sha256": "672392224c226e7bfb10dd4cdb0e60fca1129fcab5b97d6f7c4a5309f9281140"
+    },
+    {
+      "id": "cape",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Umhang.png",
+      "crop": [
+        1087,
+        375,
+        310,
+        330
+      ],
+      "sha256": "96418a940962797f24cb2e07da52eca10ff2678c1dc55f8b7006a801c3d9ecee"
+    },
+    {
+      "id": "weight",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Gewicht.png",
+      "crop": [
+        53,
+        730,
+        311,
+        329
+      ],
+      "sha256": "f36f4c0a42c80fc22dcfd227e421c0893094875b6d246d86ac1b8f4aba65f01a"
+    },
+    {
+      "id": "gold",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Goldmünze.png",
+      "crop": [
+        398,
+        730,
+        310,
+        329
+      ],
+      "sha256": "84df336944c88d07b0ab9c5b57750be1c75e93e36ea7f7d03379edb7296c4be6"
+    },
+    {
+      "id": "gold",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Gold.png",
+      "crop": [
+        398,
+        730,
+        310,
+        329
+      ],
+      "sha256": "84df336944c88d07b0ab9c5b57750be1c75e93e36ea7f7d03379edb7296c4be6"
+    },
+    {
+      "id": "silver",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Silbermünze.png",
+      "crop": [
+        743,
+        730,
+        309,
+        330
+      ],
+      "sha256": "971a5f4bee725911934d0c469e899434639881183da9759cfba5cd34eab751f6"
+    },
+    {
+      "id": "copper",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Kupfermünze.png",
+      "crop": [
+        1086,
+        730,
+        312,
+        329
+      ],
+      "sha256": "37c71b2673e79a22e30883327dbb283289b9786148f16683f1d5e13817cd5b4d"
+    }
+  ]
+}

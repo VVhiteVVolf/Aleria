@@ -52,7 +52,7 @@ function renderTopicBoardTravelCard(input) {
     ? `${formatTopicBoardTravelNumber(travel.dailyDistance)} ${unit} pro Reisetag`
     : '';
   return `<section class="topic-board-travel-card">
-    <header><span aria-hidden="true">⌁</span><div><small>Optionale Reiseplanung</small><strong>${route.length ? topicBoardTravelEscape(route.join(' → ')) : 'Route noch offen'}</strong></div></header>
+    <header><span data-topic-sign="map" aria-hidden="true"></span><div><small>Optionale Reiseplanung</small><strong>${route.length ? topicBoardTravelEscape(route.join(' → ')) : 'Route noch offen'}</strong></div></header>
     ${stats.length ? `<div class="topic-board-travel-stats">${stats.map(stat => `<div><small>${stat.label}</small><strong>${topicBoardTravelEscape(stat.value)}</strong></div>`).join('')}</div>` : '<p class="topic-board-travel-pending">Reisedaten sind noch nicht vollständig geplant.</p>'}
     ${pace ? `<p class="topic-board-travel-pace">Grundlage: ${topicBoardTravelEscape(pace)}${travel.calculationMode === 'manual' ? ' · Reisetage manuell festgelegt' : ''}</p>` : ''}
     ${travel.stopovers.length ? `<ol class="topic-board-travel-stops">${travel.stopovers.map(stopover => {
@@ -115,7 +115,7 @@ function renderTopicBoardTravelEditor(input) {
         <label class="topic-board-field"><span>Rast- / Puffertage</span><input name="travelRestDays" type="number" min="0" max="3650" step="1" value="${travel.restDays || ''}" placeholder="0"></label>
       </div>
       <div class="topic-board-travel-stopovers">
-        <div class="topic-board-travel-stopovers-head"><div><strong>Zwischenstopps</strong><small>Ort, Position auf der Route und Aufenthaltsdauer</small></div><button type="button" data-topic-board-action="add-travel-stop">＋ Zwischenstopp</button></div>
+        <div class="topic-board-travel-stopovers-head"><div><strong>Zwischenstopps</strong><small>Ort, Position auf der Route und Aufenthaltsdauer</small></div><button type="button" data-topic-board-action="add-travel-stop"><span data-topic-sign="plus" aria-hidden="true"></span> Zwischenstopp</button></div>
         <div data-topic-board-travel-stops>${travel.stopovers.map(renderTopicBoardTravelStopover).join('')}</div>
       </div>
       <div class="topic-board-travel-calculation" data-topic-board-travel-summary>${renderTopicBoardTravelEditorSummary(travel)}</div>

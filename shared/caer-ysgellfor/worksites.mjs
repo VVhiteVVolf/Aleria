@@ -1,0 +1,27 @@
+// Gemeinsame Ortsangaben für Karte, Almanach und Besetzungswerkstatt.
+export const YSGELLFOR_WORKSITES = [
+  { key: 'gestuet', title: 'Gestüt der Burg', marker: '/Karten/assets/icons/hoforte/gestuet-pin-v1.png',
+    use: 'Aufzucht und Pflege der Pferde', steward: 'Janric Rhoslan', family: 'Rhoslan',
+    text: 'Direkt neben dem Hundezwinger führt Janric Rhoslan das Gestüt. Mit seiner Tochter Thalyn versorgt er die Reit- und Zugpferde der Burg und zieht die Fohlen auf. Die Familie wohnt am Stall.' },
+  { key: 'sattlerei', title: 'Sattlerei und Riemerei', marker: '/Karten/assets/icons/orte/ledererpin.png',
+    use: 'Sättel, Zaumzeug und Zuggeschirr', steward: 'Oenella Rhoslan', family: 'Rhoslan',
+    text: 'Zwischen Fuhrstelle und nordöstlichem Zollhaus lassen die Fuhrleute gerissene Zugriemen ersetzen. Oenella Rhoslan passt die Sättel an, ihr Sohn Helian näht die Zäume. Beide wohnen am Gestüt.' },
+  { key: 'baeckerei', title: 'Bäckerei', marker: '/Karten/assets/icons/orte/b-cker.png',
+    use: 'Brot für die Burg und die Reisenden', steward: 'Gwenia Nanthelyn', family: 'Nanthelyn',
+    text: 'Gwenia Nanthelyn backt am Rand der Hauptstraße die Laibe für die Burgküche. Ihr Sohn Peren bereitet haltbares Brot für Reisende zu. Das Mehl kommt von der Windmühle vor der Palisade.' },
+  { key: 'kueferei', title: 'Küferei', marker: '/Karten/assets/icons/orte/brauer.png',
+    use: 'Fässer und Bottiche', steward: 'Dyric und Avelena Porthonnen', family: 'Porthonnen',
+    text: 'An der nördlichen Palisade binden Dyric und Avelena Fässer für den Lagerhof. Vor der nächsten Fuhre tauschen sie schadhafte Dauben aus und ziehen lose Reifen nach. Ihre Tochter Gwenys wohnt mit ihnen an der Werkstatt.' },
+  { key: 'schafott', title: 'Schafott und Pranger', marker: '/Karten/assets/icons/welt/exekutionsplatz.png',
+    use: 'Hinrichtungen, Pranger und öffentliche Bekanntmachungen', steward: 'Gwaedan O’Cenyr',
+    text: 'Mitten auf der Straße steht das Schafott. Hier werden Verurteilte von Gwaedan hingerichtet oder an den Pranger gestellt. Maeron sichert den Platz, wenn Rhewella von der Plattform aus die Anordnungen der Burg verkündet. Die Aushänge findet man am Brunnen.' },
+  { key: 'lagerhaus-bau', title: 'Großes Lagerhaus im Bau', marker: '/Karten/assets/icons/orte/baumeister.png',
+    use: 'Baustelle für ein größeres, sichereres Lager', steward: 'Cyran Craigddu und Brenan Cefnlas',
+    text: 'Der Lagerhof unterhalb der Herberge reicht für die Ernte und die übrigen Lieferungen der Bauernhöfe nicht mehr aus. Hier entsteht deshalb ein großes Lagerhaus, in dem die Vorräte besser geschützt sein werden. Bis es fertig ist, bleiben die Waren im unteren Hof.' },
+  { key: 'zimmerei', title: 'Zimmerer und Baumeister', marker: '/Karten/assets/icons/orte/zimmermann.png',
+    use: 'Holzbau und Bauleitung', steward: 'Brenan Cefnlas',
+    text: 'Auf dem Werkplatz am großen hellen Gebäude richtet Brenan Cefnlas mit seinem Sohn Cyrwyn die Balken für das Lagerhaus auf der anderen Straßenseite zu. Cyran Craigddu aus Gwynthor prüft die Ausführung.' },
+  { key: 'muehle', title: 'Windmühle des Müllers', marker: '/Karten/assets/icons/hoforte/muehle-pin-v1.png',
+    use: 'Getreide zu Mehl mahlen', steward: 'Neddric Nanthelyn', family: 'Nanthelyn',
+    text: 'Westlich der Palisade mahlt Neddric das Korn der umliegenden Höfe. Sairin kennzeichnet die Säcke. Von hier bringen die Fuhrleute das Mehl durch das Südwesttor zur Bäckerei. Die ganze Familie wohnt an der Mühle.' }
+];

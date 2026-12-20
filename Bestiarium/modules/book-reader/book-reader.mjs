@@ -43,6 +43,7 @@ export function mountBookReader(root, { initialAnchor = null } = {}) {
     animation?.destroy(); animation = null;
     mount.replaceChildren();
     mount.removeAttribute('data-open');
+    mount.removeAttribute('data-turning');
     pages = []; visible = [];
     root.removeAttribute('aria-busy');
   }
@@ -109,7 +110,15 @@ export function mountBookReader(root, { initialAnchor = null } = {}) {
   }
 
   async function waitForAssets(signal) {
-    await Promise.race([document.fonts.ready, new Promise(resolve => signal.addEventListener('abort', resolve, { once: true }))]);
+    // Die ausgeblendete Quelle fordert ihre Kursivschrift erst beim Seitenumbruch an.
+    // Beide Schnitte vor der Messung laden, bei fehlender Schrift greift die Ersatzschrift.
+    const family = getComputedStyle(source).fontFamily;
+    const fonts = Promise.allSettled([
+      document.fonts.load(`1rem ${family}`),
+      document.fonts.load(`italic 1rem ${family}`),
+      document.fonts.ready
+    ]);
+    await Promise.race([fonts, new Promise(resolve => signal.addEventListener('abort', resolve, { once: true }))]);
     if (signal.aborted) return;
     await Promise.all([...source.querySelectorAll('img')].map(img => {
       if (img.complete) return Promise.resolve();
@@ -182,6 +191,8 @@ export function mountBookReader(root, { initialAnchor = null } = {}) {
     if (force !== true && Math.abs(root.clientWidth - lastWidth) < 2 && Math.abs(innerHeight - lastHeight) < 2) return;
     clearTimeout(timer);
     timer = setTimeout(() => {
+      // Keep the active page and its pointer capture until the gesture is complete.
+      if (mount.dataset.turning === 'true') { scheduleLayout(true); return; }
       // Preserve an active selection; resize after the user finishes selecting.
       const selection = getSelection();
       if (selection && !selection.isCollapsed && mount.contains(selection.anchorNode)) { scheduleLayout(true); return; }

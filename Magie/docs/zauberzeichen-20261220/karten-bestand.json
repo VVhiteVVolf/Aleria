@@ -1,0 +1,245 @@
+{
+  "version": 1,
+  "reused": [
+    {
+      "id": "one-hand",
+      "original": {
+        "file": "IconOrdner/IconsCharakterbogen/BG Icons/Einhändig.png",
+        "width": 192,
+        "height": 192,
+        "sha256": "eba9b56210758d35228f1a26ca95e4d8abf758f6625c7d5178f6d11b2d55a872"
+      },
+      "files": [
+        {
+          "id": "one-hand",
+          "file": "IconOrdner/Zauberkarten Icons/Aktionskosten/Freie Handlung.svg",
+          "sha256": "1ca254f17d0f241f5c0c60cc04b9acbca9bacc8de6e9bcff91dc3b18be32eb44"
+        }
+      ]
+    },
+    {
+      "id": "magic-action",
+      "original": {
+        "file": "AleriaAlmanach/public/assets/combat-profile-icons/magic-action.png",
+        "width": 192,
+        "height": 192,
+        "sha256": "ae37b68bc1c7f61c15f35c2b6a9066942e5061dc285b8816b59e4bd0defee034"
+      },
+      "files": [
+        {
+          "id": "magic-action",
+          "file": "IconOrdner/Zauberkarten Icons/Komponenten/Somatisch.svg",
+          "sha256": "93fee964afc98e832b4648a3925265f80ea416bc6ae32fe273d318e161fbfddd"
+        }
+      ]
+    },
+    {
+      "id": "advantage",
+      "original": {
+        "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/advantage.webp",
+        "width": 192,
+        "height": 192,
+        "sha256": "ec8589f4641b2a34846d20cca2f0b7dd07e152282a4fb7519e58ab4de29903a5"
+      },
+      "files": [
+        {
+          "id": "advantage",
+          "file": "IconOrdner/Zauberkarten Icons/Sonstiges/Buff.svg",
+          "sha256": "3320644a9c919e2e8efef95434b4496a17bf221f65a753cd35034dc970464139"
+        }
+      ]
+    },
+    {
+      "id": "disadvantage",
+      "original": {
+        "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/disadvantage.webp",
+        "width": 192,
+        "height": 192,
+        "sha256": "6f1a50082f9097fde064b7e83a045f62ee307d5b7a82cbd376ebf1f5c88c33b8"
+      },
+      "files": [
+        {
+          "id": "disadvantage",
+          "file": "IconOrdner/Zauberkarten Icons/Sonstiges/Debuff.svg",
+          "sha256": "34d24bc94b471ae0d5419cd28076ee38048207e3625fcbd24ae672617517e835"
+        }
+      ]
+    },
+    {
+      "id": "healing",
+      "original": {
+        "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/healing.webp",
+        "width": 192,
+        "height": 192,
+        "sha256": "9875a4c5040ed1f45353a2873257dc4fa4b8979382a2aa9e72851e6001753c84"
+      },
+      "files": [
+        {
+          "id": "healing",
+          "file": "IconOrdner/Zauberkarten Icons/Sonstiges/Heilung.svg",
+          "sha256": "78ca155c7437b78f75f7849f7e22af48e9fa0f3cb1773dbbc804701dbcd0b23d"
+        }
+      ]
+    },
+    {
+      "id": "critical",
+      "original": {
+        "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/critical.webp",
+        "width": 192,
+        "height": 192,
+        "sha256": "608f617a89090296c23d9594153d2c4f71abefd950165554a64f5499a22f1cdf"
+      },
+      "files": [
+        {
+          "id": "critical",
+          "file": "IconOrdner/Zauberkarten Icons/Sonstiges/Kritischer Treffer.svg",
+          "sha256": "da2d2b97da7e10277649b072958ecfeb159b8265922b50d7d7834acd2d98693c"
+        }
+      ]
+    },
+    {
+      "id": "weapon-type",
+      "original": {
+        "file": "IconOrdner/IconsCharakterbogen/BG Icons/Waffentype.png",
+        "width": 192,
+        "height": 192,
+        "sha256": "1e1c8b5e06af52903e518c95a02b47d4373de64957f2313bd337bdb5abffa2f6"
+      },
+      "files": [
+        {
+          "id": "weapon-type",
+          "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Sonstige.svg",
+          "sha256": "3e9cc24ea6b9b2f86e7d6c084c74f71105accdcd46c1527bc76e7d740d105f4e"
+        }
+      ]
+    },
+    {
+      "id": "entzauberung",
+      "original": {
+        "file": "Magie/assets/zauberzeichen/schulen/entzauberung-v1.webp",
+        "width": 320,
+        "height": 320,
+        "sha256": "6ffc3095124dc98602a595002b8af0af6f4a1ae87f20b8ade6e3664bd16e0709"
+      },
+      "files": [
+        {
+          "id": "entzauberung",
+          "file": "IconOrdner/Zauberkarten Icons/Zauberschulen/Bannmagie.svg",
+          "sha256": "302c18343636617d59aa0cf60a94cdfabf04a56303bd99092eee7050f1f3c027"
+        }
+      ]
+    },
+    {
+      "id": "beschwoerung",
+      "original": {
+        "file": "Magie/assets/zauberzeichen/schulen/beschwoerung-v1.webp",
+        "width": 320,
+        "height": 320,
+        "sha256": "ce5af12bafea5852878a229829b99d592ab017cf9e47c0d555b35cc950f68eb6"
+      },
+      "files": [
+        {
+          "id": "beschwoerung",
+          "file": "IconOrdner/Zauberkarten Icons/Zauberschulen/Beschwoerung.svg",
+          "sha256": "c60b055037768105dc11b11530a8becf22fcda51da744dc1e048efaba4dc6bcb"
+        }
+      ]
+    },
+    {
+      "id": "elemente",
+      "original": {
+        "file": "Magie/assets/zauberzeichen/schulen/elemente-v1.webp",
+        "width": 320,
+        "height": 320,
+        "sha256": "95c0817328ef10d2de648ead1f732bd18ea73a6eac8642587afd6dfe6e617be0"
+      },
+      "files": [
+        {
+          "id": "elemente",
+          "file": "IconOrdner/Zauberkarten Icons/Zauberschulen/Hervorrufung.svg",
+          "sha256": "abac5e0f460630ef4f2f89664ae980cb5e9fbeadc4ea5c17fe976e7660903667"
+        }
+      ]
+    },
+    {
+      "id": "illusion",
+      "original": {
+        "file": "Magie/assets/zauberzeichen/schulen/illusion-v1.webp",
+        "width": 320,
+        "height": 320,
+        "sha256": "b31ecb9b1aedb31f9260ff706c87faba8300c0fd2230e58e091632f594928701"
+      },
+      "files": [
+        {
+          "id": "illusion",
+          "file": "IconOrdner/Zauberkarten Icons/Zauberschulen/Illusion.svg",
+          "sha256": "87d0ce9c631d1d1c62cf817b79e22a452826347aafdf3f02e5c90d449f131817"
+        }
+      ]
+    },
+    {
+      "id": "schwarze-magie",
+      "original": {
+        "file": "Magie/assets/zauberzeichen/schulen/schwarze-magie-v1.webp",
+        "width": 320,
+        "height": 320,
+        "sha256": "7a9d046e41eb7c7cf3998c5df2915f6fe6653a9da2bf2f917e190720098be8c7"
+      },
+      "files": [
+        {
+          "id": "schwarze-magie",
+          "file": "IconOrdner/Zauberkarten Icons/Zauberschulen/Nekromantie.svg",
+          "sha256": "a450e85fd0fdc18008d06507b4b95aa9bfef07cb7835f03c0b42f17bdeb2fc49"
+        }
+      ]
+    },
+    {
+      "id": "verwandlung",
+      "original": {
+        "file": "Magie/assets/zauberzeichen/schulen/verwandlung-v1.webp",
+        "width": 320,
+        "height": 320,
+        "sha256": "a9edd0ef535e49ef21741ef8f31852d2fbbe1827c40ac4e9a658abf05c1aa6ce"
+      },
+      "files": [
+        {
+          "id": "verwandlung",
+          "file": "IconOrdner/Zauberkarten Icons/Zauberschulen/Verwandlung.svg",
+          "sha256": "4a2dab5ed1bbd239ef5fe1cb854c39fe5b59eb3b0ae55dcf3faf6b6b870c3d80"
+        }
+      ]
+    },
+    {
+      "id": "verzauberung",
+      "original": {
+        "file": "Magie/assets/zauberzeichen/schulen/verzauberung-v1.webp",
+        "width": 320,
+        "height": 320,
+        "sha256": "ac10ec492758ff4dd8291214d70741efe2bfeeae1afc24314c62da559d0c8e56"
+      },
+      "files": [
+        {
+          "id": "verzauberung",
+          "file": "IconOrdner/Zauberkarten Icons/Zauberschulen/Verzauberung.svg",
+          "sha256": "f49750c621dbbf7f89a94283c15283c647e0d5489442f7b1dd6b5a6bb408e72d"
+        }
+      ]
+    },
+    {
+      "id": "erkenntnis",
+      "original": {
+        "file": "Magie/assets/zauberzeichen/schulen/erkenntnis-v1.webp",
+        "width": 320,
+        "height": 320,
+        "sha256": "18e20fd72688ed056f139be6bd110ccff5e7c4c92d2838151582544aa90b1df5"
+      },
+      "files": [
+        {
+          "id": "erkenntnis",
+          "file": "IconOrdner/Zauberkarten Icons/Zauberschulen/Wahrsagung.svg",
+          "sha256": "765fa99881aca07223f5d743e4a355a14d82c3d880fe6763467b7aaeb6971f24"
+        }
+      ]
+    }
+  ]
+}

@@ -92,6 +92,11 @@ test('Hinweise verändern unvollständige Entwürfe nicht. Importierte Texte ble
   assert.ok(ruleIssues(r,'attack','').length >= 2);
   assert.equal(r.maximumTargets,'70');
   const html = renderRules(r,'attack','');
-  assert.ok(!html.includes('<img'));
+  const icons = html.match(/<img[^>]*>/g) || [];
+  assert.ok(icons.length);
+  for (const tag of icons) {
+    assert.match(tag, /^<img class="rule-cost-icon" src="\.\.\/Magie\/assets\/zauberzeichen\/zeichen\/[a-z-]+-v1\.webp" alt="" width="24" height="24">$/);
+  }
+  assert.ok(!html.includes('<img src=x'));
   assert.match(html,/&quot;&gt;&lt;img/);
 });

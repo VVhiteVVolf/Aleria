@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. The fifth image is the EXACT geometry of the object to REPEAT in every cell: a dodecahedron with a large central pentagon. The twin-spur copper frame, its orientation and the thick white-gold outlines of the facets stay the same as in image 5. All twelve icons repeat the exact SAME shape and pose of image 5. Change only the BLUE pigment of the die to a new shade for each cell. No numerals or marks. Hand-painted gouache. This is a color chart, the only thing to change per cell is the paint color of the gem inside. Copper rings isolated and transparent as in reference 5. Grid 4 columns by 3 rows. Keep 12% padding on ALL four sides of each emblem.\nTop row from left to right: chartreuse yellow-green, icy pale cyan, flame red-orange, deep amethyst violet.\nMiddle row from left to right: bright turquoise teal, sunlit yellow, very dark forest green, steel grey.\nBottom row from left to right: bright emerald green, pink magenta, rich golden amber, deep navy blue.\nExactly four individual complete icons in each of three rows, twelve total. Transparent canvas throughout.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/d12-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/w12-v1.png",
+    "sha256": "fd6f4a3f3834a27efdd3d72f90918fb0a1c5e419eb3c745069ed032ae3c7e610",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "d12-acid",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Acid.png",
+      "crop": [
+        58,
+        42,
+        296,
+        296
+      ],
+      "sha256": "41f933e0c477596d0db5b0f4ad5173bf539af30824f5c185a2384b379097e4ab"
+    },
+    {
+      "id": "d12-cold",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Cold.png",
+      "crop": [
+        405,
+        42,
+        294,
+        296
+      ],
+      "sha256": "a4e4c75841ecea536b5eee0e8a02d729f1774968b593357d8f2ae9f706100562"
+    },
+    {
+      "id": "d12-fire",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Fire.png",
+      "crop": [
+        752,
+        42,
+        295,
+        296
+      ],
+      "sha256": "e7a556a40401ffa3463b9bbd511bd7f009dab854e9fee719832248da17718159"
+    },
+    {
+      "id": "d12-force",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Force.png",
+      "crop": [
+        1097,
+        42,
+        296,
+        297
+      ],
+      "sha256": "a19501c07b3a76b71ed62fd6ac256c9f9849479f251abb40be2c96a87feff759"
+    },
+    {
+      "id": "d12-healing",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Healing.png",
+      "crop": [
+        59,
+        384,
+        295,
+        297
+      ],
+      "sha256": "0f84b3336202d199ce5595c502046c3085496584ccc3751216a972588653e94b"
+    },
+    {
+      "id": "d12-lightning",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Lightning.png",
+      "crop": [
+        403,
+        383,
+        297,
+        297
+      ],
+      "sha256": "6a5012b8d118c9aa79f5ee6a22c9008268be891e0986037595d544cd92073c81"
+    },
+    {
+      "id": "d12-necrotic",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Necrotic.png",
+      "crop": [
+        751,
+        383,
+        296,
+        298
+      ],
+      "sha256": "e9a992cd7524f3664415d89b8c230d2aaa198cd8fafc9cbe311a25f2682b09eb"
+    },
+    {
+      "id": "d12-physical",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Physical.png",
+      "crop": [
+        1098,
+        384,
+        297,
+        296
+      ],
+      "sha256": "8d2d09e28d05b9504f7d5e2737b8f3be37c56573c188be851063cfd936d656f5"
+    },
+    {
+      "id": "d12-poison",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Poison.png",
+      "crop": [
+        59,
+        727,
+        296,
+        296
+      ],
+      "sha256": "6d8dc396e2e5e4243fb77123ce810f8a645615321164d08463ad77a2c7767c8e"
+    },
+    {
+      "id": "d12-psychic",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Psychic.png",
+      "crop": [
+        405,
+        727,
+        296,
+        296
+      ],
+      "sha256": "10fa299fe64ba3d62be191dd85504d5a8e64be61fdae537c46ba5830892b0450"
+    },
+    {
+      "id": "d12-radiant",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Radiant.png",
+      "crop": [
+        752,
+        727,
+        296,
+        296
+      ],
+      "sha256": "c2a17c4b2eb85b3ade8986a0151ab81f74e2f4e9f69959f20c4829aad84e043c"
+    },
+    {
+      "id": "d12-thunder",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D12_Thunder.png",
+      "crop": [
+        1098,
+        728,
+        296,
+        295
+      ],
+      "sha256": "c9f89fcb265b299f45c4fca4f07c0a16c10b547b571dcd2320e97411a9f9db4b"
+    }
+  ]
+}

@@ -2,7 +2,7 @@ let _iconDirectorySearch = '';
 let _iconDirectoryFolder = 'all';
 let _iconDirectoryLoadRequest = null;
 let _iconDirectoryLoadError = false;
-const _iconDirectoryCatalogUrl = new URL('./icon-directory-data.js?v=20261104-startup-v1', document.currentScript?.src || document.baseURI).href;
+const _iconDirectoryCatalogUrl = new URL('./icon-directory-data.js?v=20261220-zeichen-v1', document.currentScript?.src || document.baseURI).href;
 
 function loadIconDirectoryCatalog() {
   if (Array.isArray(globalThis.ALERIA_ICON_DIRECTORY)) return Promise.resolve();
@@ -128,7 +128,7 @@ function ensureIconDirectoryDialog() {
           <div class="icon-directory-kicker">Icon-Verzeichnis</div>
           <h2 id="icon-directory-title">Aleria Icons</h2>
         </div>
-        <button class="icon-directory-close" type="button" data-icon-directory-action="close" aria-label="Icon-Verzeichnis schliessen">×</button>
+        <button class="icon-directory-close" type="button" data-icon-directory-action="close" aria-label="Icon-Verzeichnis schließen">×</button>
       </div>
       <div class="icon-directory-toolbar">
         <label>
@@ -173,7 +173,7 @@ function renderIconDirectoryGrid() {
     const ratioClass = normalizeIconDirectoryRatioClass(item.ratio);
     return `
       <article class="icon-directory-item" data-icon-ratio="${escapeHtml(ratioClass)}">
-        <button class="icon-directory-preview" type="button" data-icon-ratio="${escapeHtml(ratioClass)}" data-icon-directory-action="select" data-icon-src="${escapeHtml(item.path)}" title="Icon uebernehmen">
+        <button class="icon-directory-preview" type="button" data-icon-ratio="${escapeHtml(ratioClass)}" data-icon-directory-action="select" data-icon-src="${escapeHtml(item.path)}" title="Icon übernehmen">
           ${src ? `<img src="${src}" alt="${escapeHtml(item.name)}" loading="lazy" decoding="async">` : ''}
         </button>
         <div class="icon-directory-item-copy">
@@ -183,7 +183,7 @@ function renderIconDirectoryGrid() {
         </div>
         <div class="icon-directory-actions">
           <button type="button" data-icon-directory-action="copy" data-icon-src="${escapeHtml(item.path)}">Pfad kopieren</button>
-          <button type="button" data-icon-directory-action="select" data-icon-src="${escapeHtml(item.path)}">Uebernehmen</button>
+          <button type="button" data-icon-directory-action="select" data-icon-src="${escapeHtml(item.path)}">Übernehmen</button>
         </div>
       </article>`;
   }).join('') || '<div class="icon-directory-empty">Keine Icons gefunden.</div>';
@@ -244,7 +244,7 @@ function selectIconDirectoryIcon(src) {
   if (!value) return;
   document.dispatchEvent(new CustomEvent('almanach-icon-selected', { detail: { src: value } }));
   const status = document.getElementById('icon-directory-status');
-  if (status) status.textContent = 'Icon-Pfad uebernommen.';
+  if (status) status.textContent = 'Icon-Pfad übernommen.';
 }
 
 function handleIconDirectoryClick(event) {

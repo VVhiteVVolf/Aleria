@@ -1,6 +1,16 @@
 # Kampfankündigung und Abschluss
 
-Stand: 5. September 2026. Lokal implementiert und geprüft; nicht veröffentlicht.
+Die Ablaufbeschreibung stammt vom 5. September 2026. Die lokale Darstellung der Kampfberichte wurde am 20. Dezember 2026 überarbeitet.
+
+## Kampfbericht im Handbuch
+
+Die Ankündigung zeigt die Aufstellung je Partei mit den beim Eintritt erfassten TP. Die Leiste des laufenden Kampfs lässt sich über den Titel aufklappen. Verwaltung und Abschluss sind auch bei geschlossener Liste erreichbar.
+
+Im Fazit gehört jede Figur zu einer Zeile. Die Spalten Figur, Handlungen und Schaden lassen sich sortieren. Auf schmalen Bildschirmen stehen die Werte untereinander. Der Balken zeigt die verbliebenen TP relativ zum letzten bekannten Maximum. Die Differenz bezieht sich auf den Eintritt der jeweiligen Figur. Die Summe des verursachten Schadens stammt aus den erfassten Handlungen. Sie kann von den verlorenen TP abweichen. Wirkungen aus Herausforderungen werden gesondert ausgewiesen.
+
+„Bilanz je Partei“ erscheint bei Gruppen mit eindeutiger Zuordnung aller Zeilen. „Kampfstände vergleichen“ stellt die gespeicherten Werte bei Eintritt und Abschluss gegenüber. Dazu gehören auch temporäre TP, längerfristige Vorräte, Zustände, Konzentration und Kanalisierung. Bei einer Änderung des Ausgangs bleiben Sortierung und aufgeklappte Abschnitte in der Vorschau desselben Kampfes erhalten.
+
+Die Darstellung verwendet die [Kampfzeichen](../art/kampfbogen-20261220/generation-prompts.json) und die gemeinsamen Zeichen für Kampfwerte, Ressourcen und Zaubergrade. Die Anzeige liest ausschließlich die vorhandenen Kampfbelege. Der Regressionstest liegt in [combat-encounter-report.test.mjs](../../tests/combat-encounter-report.test.mjs).
 
 ## Ablauf
 
@@ -26,9 +36,9 @@ Stand: 5. September 2026. Lokal implementiert und geprüft; nicht veröffentlich
 - Neue bestätigte Szenenbeiträge machen eine offene Vorschau ungültig. Die Aktualisierung erhält Titel und Erzählertext und lädt die Kampfstände erneut. Der Server prüft die mitgesendete Revision innerhalb der Transaktion.
 - Ein bereits beendeter Kampf kann nicht erneut abgeschlossen oder mit derselben Kennung eröffnet werden. Persistente Profile dürfen nicht mehrfach unter verschiedenen Akteurkennungen teilnehmen; eigenständige Kreaturinstanzen bleiben erlaubt.
 - Der Server hängt Kampfereignisse hinter die ausgewertete Historie. Ein zurückdatierter Abschluss kann dadurch den Kampf nicht nachträglich wieder aktiv erscheinen lassen.
-- Die Kämpferliste behält im hohen Abschlussdialog ihre Höhe. Kleine Bildschirme scrollen eine breite Fazittabelle innerhalb der Tabelle.
+- Die Kämpferliste behält im hohen Abschlussdialog ihre Höhe. Das Fazit passt sich der verfügbaren Breite des Dialogs oder der Szene an.
 
-## Prüfung
+## Frühere Prüfung vom 5. September 2026
 
 - Frontend: **440/441 Tests bestanden**. Unveränderter, bereits vorher bestehender Fehler in `tests/dashboard-rendering.test.mjs:64`: Erwartung „Die Chronik von Cenyr“ passt nicht zur gerenderten Archivübersicht.
 - Backend: **84/84 Tests bestanden**.

@@ -2,9 +2,9 @@
   display: flex;
   flex-wrap: wrap;
   gap: 9px;
-  padding-top: 22px;
+  padding-top: 14px;
   color: var(--muted);
-  font-size: 10px;
+  font-size: 12px;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
@@ -23,9 +23,9 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(330px, 450px);
   align-items: center;
-  gap: clamp(42px, 6vw, 82px);
-  min-height: 650px;
-  padding: 40px 0 58px;
+  gap: var(--folio-gap);
+  min-height: 0;
+  padding: 24px 0 32px;
 }
 
 .species-hero-copy {
@@ -54,8 +54,8 @@
   margin-top: 10px;
   color: #2e261c;
   font-size: clamp(54px, 6.4vw, 92px);
-  font-weight: 400;
-  letter-spacing: -.055em;
+  font-weight: 650;
+  letter-spacing: -.015em;
   line-height: .94;
   overflow-wrap: anywhere;
   text-wrap: balance;
@@ -71,7 +71,6 @@
 }
 
 .species-lead {
-  max-width: 620px;
   margin-top: 25px;
   color: #4e4335;
   font-size: 16px;
@@ -139,7 +138,7 @@
 .species-hero-figure figcaption {
   padding: 13px 7px 4px;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: .1em;
   line-height: 1.5;
   text-align: center;
@@ -173,8 +172,8 @@
 .species-book {
   display: grid;
   grid-template-columns: 205px minmax(0, 1fr);
-  gap: 58px;
-  padding: 58px 0 86px;
+  gap: var(--folio-gap);
+  padding: 24px 0 32px;
 }
 
 .species-register > div {
@@ -206,7 +205,7 @@
 
 .species-register nav span {
   color: var(--red);
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: .08em;
 }
 
@@ -219,7 +218,7 @@
   display: inline-block;
   margin-top: 28px;
   color: var(--muted);
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.5;
   text-decoration: none;
 }
@@ -233,7 +232,7 @@
   display: grid;
   grid-template-columns: minmax(0, 1fr) 280px;
   align-items: start;
-  gap: 50px;
+  gap: var(--folio-gap);
 }
 
 .species-section {
@@ -314,7 +313,7 @@
 
 .species-facts dt {
   color: var(--red);
-  font-size: 8px;
+  font-size: 12px;
   letter-spacing: .12em;
   text-transform: uppercase;
 }
@@ -341,7 +340,6 @@
 }
 
 .species-atlas-heading {
-  max-width: 750px;
   margin-bottom: 38px;
 }
 
@@ -560,7 +558,7 @@
 @media (max-width: 1080px) {
   .species-hero {
     grid-template-columns: minmax(0, 1fr) minmax(310px, 390px);
-    gap: 40px;
+    gap: var(--folio-gap);
   }
 
   .species-book {

@@ -91,24 +91,29 @@ test("Gwynthors Infobox und erste Etablissements beruhen auf belegten Angaben", 
 });
 
 test("Großstadtseite und Vorlage laden das gekapselte Inhaltsmodul", async () => {
-  const [page, template, moduleSource, contentStyles] = await Promise.all([
+  const [page, template, moduleSource, panelStyles] = await Promise.all([
     readFile(resolve(root, "Orte/grossstadt.html"), "utf8"),
     readFile(resolve(root, "Orte/_template/GrosseStadtTemplate.html"), "utf8"),
     readFile(resolve(root, "Orte/assets/js/orte-place-content.js"), "utf8"),
-    readFile(resolve(root, "Orte/assets/css/orte-place-content.css"), "utf8")
+    readFile(resolve(root, "Orte/modules/layout/place-paired-panels.css"), "utf8")
   ]);
 
   for (const html of [page, template]) {
     assert.match(html, /orte-place-content\.js/);
-    assert.match(html, /data-orte-content="introduction"/);
-    assert.match(html, /data-orte-content="military"/);
+    assert.match(html, /place-paired-panels\.css/);
+    for (const section of ["introduction", "districts", "military", "newspaper"]) {
+      const start = html.match(new RegExp(`<div [^>]*data-orte-content="${section}"[^>]*>`))?.[0] || "";
+      assert.match(start, /orte-paired-scroll/, section);
+      assert.match(start, /tabindex="0"/, section);
+      assert.match(start, /role="region"/, section);
+      assert.match(start, /aria-label="[^"]+"/, section);
+    }
+    assert.match(html, /data-orte-feature="personalities"/);
     assert.match(html, /data-orte-personalities-content/);
   }
 
   assert.match(moduleSource, /aleria:orte:data-ready/);
   assert.match(moduleSource, /toggle-place-personalities/);
-  assert.match(contentStyles, /data-orte-content="military"/);
-  assert.match(contentStyles, /data-orte-content="newspaper"/);
-  assert.match(contentStyles, /max-height:\s*23rem/);
-  assert.match(contentStyles, /overflow-y:\s*auto/);
+  assert.match(panelStyles, /contain:\s*size/);
+  assert.match(panelStyles, /overflow:\s*auto/);
 });

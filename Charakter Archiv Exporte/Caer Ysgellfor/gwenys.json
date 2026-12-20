@@ -1,0 +1,66 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/gwenys.json",
+  "character": {
+    "id": "caer-ysgellfor-gwenys",
+    "name": "Gwenys Porthonnen",
+    "title": "Tochter von Dyric und Avelena",
+    "role": "Tochter von Dyric und Avelena",
+    "gender": "weiblich",
+    "age": 7,
+    "birth": "1733",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenys.webp",
+    "bio": "Gwenys lebt mit ihren Eltern an der Küferei. Wenn sie ihre Tante Briallen am Lagerhof besucht, zeigt ihr diese, woran man die verschiedenen Gewichte an der Waage erkennt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-gwenys"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-gwenys",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Gwenys Porthonnen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Gwenys Porthonnen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "7 Jahre"
+        },
+        {
+          "label": "Familie",
+          "value": "Tochter von Dyric und Avelena"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Küferei"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenys.webp",
+        "biographyTitle": "Tochter von Dyric und Avelena",
+        "biographyText": "<p>Gwenys lebt mit ihren Eltern an der Küferei. Wenn sie ihre Tante Briallen am Lagerhof besucht, zeigt ihr diese, woran man die verschiedenen Gewichte an der Waage erkennt.</p>",
+        "documentsTitle": "Wohnort",
+        "documents": [
+          {
+            "title": "Küferei",
+            "text": "Fässer und Bottiche",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kueferei"
+          }
+        ]
+      }
+    }
+  }
+}

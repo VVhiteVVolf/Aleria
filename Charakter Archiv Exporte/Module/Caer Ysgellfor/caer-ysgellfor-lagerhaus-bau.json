@@ -1,0 +1,220 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-lagerhaus-bau",
+      "title": "Großes Lagerhaus im Bau",
+      "subtitle": "Baustelle für ein größeres, sichereres Lager",
+      "type": "Baustelle der Burg",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/lagerhaus-bau.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/lagerhaus-bau.webp",
+      "icon": "⌂",
+      "symbol": "/Karten/assets/icons/orte/baumeister.png",
+      "stamp": "Großes Lagerhaus im Bau",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--craigddu--cyran-craigddu",
+        "person--haus-cefnlas--brenan-cefnlas",
+        "person--haus-cefnlas--cyrwyn-cefnlas",
+        "person--haus-maenglas--dyror-maenglas"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Großes Lagerhaus im Bau",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/lagerhaus-bau.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Zuständig",
+              "Cyran Craigddu und Brenan Cefnlas"
+            ],
+            [
+              "Aufgabe",
+              "Baustelle für ein größeres, sichereres Lager"
+            ],
+            [
+              "Lage",
+              "Nordwestlich des Schafotts"
+            ],
+            [
+              "Bauherr",
+              "Burg Caer Ysgellfor"
+            ],
+            [
+              "Stand",
+              "Sockel und Tragwerk im Bau"
+            ],
+            [
+              "Künftiges Lagergut",
+              "Getreide und weitere Erzeugnisse der Höfe"
+            ],
+            [
+              "Anlieferung heute",
+              "Unterer Lagerhof bei der Herberge"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Der Lagerhof unterhalb der Herberge reicht für die Ernte und die übrigen Lieferungen der Bauernhöfe nicht mehr aus. Hier entsteht deshalb ein großes Lagerhaus, in dem die Vorräte besser geschützt sein werden. Bis es fertig ist, bleiben die Waren im unteren Hof.</p><p>Über dem steinernen Sockel stehen die ersten hölzernen Rahmen. Durch die breite Einfahrt soll sich später auch ein voller Erntewagen entladen lassen. Angharad und Briallen führen Annahme und Ausgabe bis zur Fertigstellung weiter an der Waage unterhalb der Herberge.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-zimmerei\">Abbundplatz der Zimmerleute</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof\">Derzeitige Warenannahme</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-lagerhaus-bau&amp;thread=caer-ysgellfor-lagerhaus-bau%3A%3Asession%3Acaer-ysgellfor-lagerhaus-bau\">Unter dem ersten Binder</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Großes Lagerhaus im Bau",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Großes Lagerhaus im Bau",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Baustelle für ein größeres, sichereres Lager",
+            "emblem": "/Karten/assets/icons/orte/baumeister.png",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Baustelle der Burg",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/lagerhaus-bau.webp",
+            "description": "<p>Cyran nimmt die Bauabschnitte für Gwynthor ab. Unter Brenans Leitung richtet Cyrwyn die Balken auf. Dyror bearbeitet die steinernen Auflager, bis die Schwellen eben aufliegen.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Zuständig",
+                "value": "Cyran Craigddu und Brenan Cefnlas"
+              },
+              {
+                "label": "Aufgabe",
+                "value": "Baustelle für ein größeres, sichereres Lager"
+              },
+              {
+                "label": "Lage",
+                "value": "Nordwestlich des Schafotts"
+              },
+              {
+                "label": "Bauherr",
+                "value": "Burg Caer Ysgellfor"
+              },
+              {
+                "label": "Stand",
+                "value": "Sockel und Tragwerk im Bau"
+              },
+              {
+                "label": "Künftiges Lagergut",
+                "value": "Getreide und weitere Erzeugnisse der Höfe"
+              },
+              {
+                "label": "Anlieferung heute",
+                "value": "Unterer Lagerhof bei der Herberge"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "lagerhaus-bau",
+                "label": "Großes Lagerhaus im Bau",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Bauaufsicht aus Gwynthor",
+                    "nodes": [
+                      {
+                        "id": "lagerhaus-bau-cyran-craigddu",
+                        "title": "Cyran Craigddu",
+                        "subtitle": "Baubeauftragter aus Gwynthor",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-craigddu/cyran-craigddu-v1.webp",
+                        "text": "<p>Cyran Craigddu prüft den Bauplan und die Ausführung des neuen Lagerhauses. Der Baumeister kommt zur Abnahme der einzelnen Arbeiten aus Gwynthor.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--craigddu--cyran-craigddu\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=craigddu&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Leitung der Zimmerleute",
+                    "nodes": [
+                      {
+                        "id": "lagerhaus-bau-brenan-cefnlas",
+                        "title": "Brenan Cefnlas",
+                        "subtitle": "Leiter der Zimmerleute",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenan-cefnlas.webp",
+                        "text": "<p>Brenan Cefnlas leitet den Abbund auf dem Werkplatz der Burg und das Aufrichten der Balken am Lagerhaus. Sein Sohn Cyrwyn begleitet ihn auf diesem Auftrag.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-cefnlas--brenan-cefnlas\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-cefnlas&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Holz und Auflager aus Stein",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "lagerhaus-bau-cyrwyn-cefnlas",
+                        "title": "Cyrwyn Cefnlas",
+                        "subtitle": "Zimmergeselle",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwyn-cefnlas.webp",
+                        "text": "<p>Cyrwyn zeichnet die Balken an und schneidet die Zapfen zu. Gemeinsam mit seinem Vater Brenan prüft er die Verbindungen und richtet die Binder auf.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-cefnlas--cyrwyn-cefnlas\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-cefnlas&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "lagerhaus-bau-dyror-maenglas",
+                        "title": "Dyror Maenglas",
+                        "subtitle": "Steinschleifergeselle",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyror-maenglas.webp",
+                        "text": "<p>Dyror bearbeitet die Auflager am Sockel des neuen Lagerhauses. Mit den Zimmerleuten prüft er den Sitz der hölzernen Schwellen.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-maenglas--dyror-maenglas\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-maenglas&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Unter dem ersten Binder",
+          "commentThreadKey": "caer-ysgellfor-lagerhaus-bau",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/lagerhaus-bau.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--craigddu--cyran-craigddu",
+            "person--haus-cefnlas--brenan-cefnlas",
+            "person--haus-cefnlas--cyrwyn-cefnlas",
+            "person--haus-maenglas--dyror-maenglas"
+          ],
+          "sessionIntro": "<p>Die Leiter lehnt am ersten Rahmen. Dyror klopft den Steinstaub von der Schwelle, Cyrwyn legt die Messschnur an. Am Durchlass hält Brenan die nächste Fuhre auf. Cyran blickt über den Wagen. „Bauholz oder Korn? Zur Waage geht es drüben unter der Herberge.“</p><p><strong>Hier anzutreffen</strong> Cyran Craigddu, Brenan Cefnlas, Cyrwyn Cefnlas, Dyror Maenglas.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Baustelle der Burg · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

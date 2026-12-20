@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261220/aktionen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Each is a distinct individual pictogram. Large, rich color, chunky warm outlines.\nTop row left to right:\n1. a round shield split vertically into halves, one silver, one ruby red.\n2. a crossed out fireball, a large silver diagonal slash cutting out a red flame.\n3. three golden military chevrons pointing straight upward.\n4. a small golden hourglass with its sand nearly gone.\nMiddle row left to right:\n5. a leather quiver of green fletched arrows.\n6. an open ivory spellbook with a red ribbon bookmark.\n7. a silver padlock in front of a bright blue shield.\n8. a sturdy silver shield deflecting a tiny flame.\nBottom row left to right:\n9. a red shield shattered down the middle in two jagged pieces.\n10. a luminous violet crystal orb set in a golden claw holder.\n11. a medieval wooden crossbow showing the steel arc and bolt, diagonal.\n12. a Renaissance flintlock pistol with brass barrel and curved walnut grip, diagonal.\nKeep the copper rims identical across all twelve emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/zauberschutz-v1.png",
+    "sha256": "6452690d23b4bd204b63dcef3f1cfaee62633e43fd004814ed928a4dc1f76f85",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "half",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Halber Schaden Bei Erfolg.svg",
+      "crop": [
+        43,
+        28,
+        319,
+        327
+      ],
+      "sha256": "2860dd27c4a40f1aeb21988fd652548f62333a0a77aec7b47f1c0a502a494eee"
+    },
+    {
+      "id": "negated",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Kein Effekt Bei Erfolg.svg",
+      "crop": [
+        389,
+        29,
+        320,
+        328
+      ],
+      "sha256": "4b29a3263868d2006b399e975d4dbd5d57eebed3c7430e39ce3505addcc5987e"
+    },
+    {
+      "id": "level",
+      "file": "IconOrdner/Zauberkarten Icons/Sonstiges/Charakterstufe.svg",
+      "crop": [
+        736,
+        28,
+        322,
+        328
+      ],
+      "sha256": "01d6135c6c5001d85be74a56b3d8602eef3d846703813eeaad915033b5a230ea"
+    },
+    {
+      "id": "single-use",
+      "file": "IconOrdner/Zauberkarten Icons/Sonstiges/Einmaleffekt.svg",
+      "crop": [
+        1084,
+        29,
+        320,
+        327
+      ],
+      "sha256": "06dfab9e7165cdd94984b57a6433164f5affa2057974ee5fa58983cc440641a1"
+    },
+    {
+      "id": "ammo",
+      "file": "IconOrdner/Zauberkarten Icons/Sonstiges/Munition.svg",
+      "crop": [
+        44,
+        376,
+        319,
+        324
+      ],
+      "sha256": "55708bfce35c6ec4a7a8e3241586b359513149bfd74a261fb459def077ddf883"
+    },
+    {
+      "id": "prepared",
+      "file": "IconOrdner/Zauberkarten Icons/Sonstiges/Vorbereitet.svg",
+      "crop": [
+        387,
+        374,
+        323,
+        327
+      ],
+      "sha256": "f52cb7f26c80ebbad9d4357f9006b7b359da4e64f676a4d783a4f37b57b5b40d"
+    },
+    {
+      "id": "immune",
+      "file": "IconOrdner/Zauberkarten Icons/Verteidigung/Immunitaet.svg",
+      "crop": [
+        738,
+        376,
+        320,
+        325
+      ],
+      "sha256": "345409b40d0a3a9ca913b8eccfdb464d12c1b5756c67463842fee045db25f99d"
+    },
+    {
+      "id": "resist",
+      "file": "IconOrdner/Zauberkarten Icons/Verteidigung/Resistenz.svg",
+      "crop": [
+        1085,
+        375,
+        318,
+        325
+      ],
+      "sha256": "9d0d47d7ab2a677d9c398823145b53b865ebdd6eed53a9e5399f0a7d11e113fa"
+    },
+    {
+      "id": "vulnerable",
+      "file": "IconOrdner/Zauberkarten Icons/Verteidigung/Verwundbarkeit.svg",
+      "crop": [
+        45,
+        725,
+        317,
+        328
+      ],
+      "sha256": "786c3608111ccd3c3dc62fa261b9112ed47b590374490d2258da56cd19a44a5f"
+    },
+    {
+      "id": "arcane-focus",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Arkaner Fokus.svg",
+      "crop": [
+        388,
+        727,
+        322,
+        326
+      ],
+      "sha256": "c4367ecc7f7bea608f83a42946397cfe9e197cadc4105c4b628d7974d1bb579e"
+    },
+    {
+      "id": "crossbow",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Armbrust.svg",
+      "crop": [
+        733,
+        726,
+        323,
+        328
+      ],
+      "sha256": "f68f10632062cbe0d4315fb14345e1f0fdcc138c0a1a7967fb60904482acbacc"
+    },
+    {
+      "id": "firearm",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Feuerwaffe.svg",
+      "crop": [
+        1079,
+        726,
+        325,
+        327
+      ],
+      "sha256": "9440456b7a99258b1264104960d1e6d9a3beacdbd9d5456e19325016506591a3"
+    }
+  ]
+}

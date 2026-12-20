@@ -7,7 +7,7 @@
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/sioned-ehemann.json",
   "character": {
     "id": "caer-ysgellfor-sioned-ehemann",
-    "name": "Sioneds Ehemann",
+    "name": "Dyren Gwenithen",
     "title": "Hof, Lieferungen und Brennholz",
     "role": "Hof, Lieferungen und Brennholz",
     "gender": "männlich",
@@ -17,23 +17,79 @@
     "origin": "Rheunwaith · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned-ehemann.webp",
-    "bio": "Sioneds Ehemann nimmt die Lieferwagen im Hof in Empfang, bringt Säcke und Kisten in die Kammer und hält den Holzvorrat für Sioneds Herd bereit. Er spricht sich mit Ifan ab, wenn ein Lieferwagen den Weg zum Stall braucht.",
+    "bio": "Dyren nimmt die Lieferwagen im Hof in Empfang, bringt Säcke und Kisten in die Kammer und hält den Holzvorrat für Sioneds Herd bereit. Er spricht sich mit Ifan ab, wenn ein Lieferwagen den Weg zum Stall braucht. Geburtsfamilie Rhoslan.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-sioned-ehemann"
     },
     "genealogy": {
       "worldPersonId": "caer-ysgellfor-sioned-ehemann",
-      "sources": []
+      "sources": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "thalric-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-rhoslan--thalric-rhoslan",
+            "name": "Thalric Rhoslan"
+          },
+          {
+            "personId": "janna-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-rhoslan--janna-rhoslan",
+            "name": "Janna Rhoslan"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "sioned-gwenithen",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-sioned",
+            "name": "Sioned Gwenithen"
+          }
+        ],
+        "children": [
+          {
+            "personId": "elen-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-elen-gwenithen",
+            "name": "Elen Gwenithen"
+          },
+          {
+            "personId": "iwan-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-iwan-gwenithen",
+            "name": "Iwan Gwenithen"
+          },
+          {
+            "personId": "nia-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-nia-gwenithen",
+            "name": "Nia Gwenithen"
+          }
+        ]
+      }
     },
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
-      "pageTitle": "Sioneds Ehemann",
+      "pageTitle": "Dyren Gwenithen",
       "stats": [
         {
           "label": "Name",
-          "value": "Sioneds Ehemann"
+          "value": "Dyren Gwenithen"
         },
         {
           "label": "Alter 1740",
@@ -51,7 +107,7 @@
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned-ehemann.webp",
         "biographyTitle": "Hof, Lieferungen und Brennholz",
-        "biographyText": "<p>Sioneds Ehemann nimmt die Lieferwagen im Hof in Empfang, bringt Säcke und Kisten in die Kammer und hält den Holzvorrat für Sioneds Herd bereit. Er spricht sich mit Ifan ab, wenn ein Lieferwagen den Weg zum Stall braucht.</p>",
+        "biographyText": "<p>Dyren nimmt die Lieferwagen im Hof in Empfang, bringt Säcke und Kisten in die Kammer und hält den Holzvorrat für Sioneds Herd bereit. Er spricht sich mit Ifan ab, wenn ein Lieferwagen den Weg zum Stall braucht. Geburtsfamilie Rhoslan.</p>",
         "documentsTitle": "Arbeitsort",
         "documents": [
           {

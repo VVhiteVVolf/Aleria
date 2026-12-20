@@ -1,0 +1,387 @@
+/* Die beiden Bögen verwenden dieselben Kapitelzeichen und Buchbeschläge. */
+@property --folio-frame-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --folio-combat { syntax: "<url>"; inherits: true; initial-value: url(""); }
+@property --folio-biography { syntax: "<url>"; inherits: true; initial-value: url(""); }
+
+.char-profile-card,
+.creature-profile-card,
+.development-window {
+  --folio-frame-image: url("../../public/assets/archive-handbook/werkzeuge/akte-registerrahmen-v1.svg");
+  --folio-button-frame: var(--folio-frame-image) 16 / 16px / 0 stretch;
+  --folio-button-face: linear-gradient(#fff7df73, #d7a85a40), var(--hb-paper);
+  --folio-profile: url("../../public/assets/archive-handbook/werkzeuge/akte-profil-v1.svg");
+  --folio-biography: url("../../public/assets/archive-handbook/werkzeuge/akte-chronik-v1.svg");
+  --folio-images: url("../../public/assets/archive-handbook/werkzeuge/akte-masken-v1.svg");
+  --folio-inventory: url("../../public/assets/archive-handbook/werkzeuge/akte-gepaeck-v1.svg");
+  --folio-combat: url("../../public/assets/archive-handbook/werkzeuge/akte-klingen-v1.svg");
+  --folio-import: url("../../public/assets/archive-handbook/werkzeuge/akte-import-v1.svg");
+  --folio-export: url("../../public/assets/archive-handbook/werkzeuge/akte-export-v1.svg");
+  --folio-delete: url("../../public/assets/archive-handbook/werkzeuge/akte-loeschen-v1.svg");
+  --folio-tree: url("../../public/assets/archive-handbook/werkzeuge/akte-stammbaum-v1.svg");
+}
+
+#char-profile-overlay {
+  background: #170f0cbf;
+}
+
+.char-profile-card {
+  --ink: var(--handbook-ink);
+  --ink-faded: var(--handbook-muted);
+  --parchment: var(--handbook-panel);
+  --parchment-dark: var(--handbook-page);
+  --parchment-deeper: var(--handbook-page-rule);
+  --red-wax: var(--handbook-wine);
+  --folio-gutter: clamp(.85rem, 1.65vw, 2rem);
+  --folio-type: 600 1rem/1.2 var(--handbook-display);
+  border: 1px solid var(--handbook-rim);
+  border-radius: 3px;
+  box-shadow: 0 14px 60px #130a06aa;
+  font: 400 .95rem/1.45 var(--handbook-text);
+  background: var(--hb-sheet);
+  scrollbar-color: var(--handbook-rim) transparent;
+  scrollbar-width: thin;
+}
+
+/* Register auf dem Ledereinband */
+.char-profile-header {
+  align-items: center;
+  padding: .42rem .65rem;
+  gap: .45rem;
+  border-bottom: 3px double var(--handbook-brass);
+  background: var(--hb-cover);
+}
+.char-profile-tabs {
+  flex-wrap: wrap;
+  gap: .25rem;
+}
+.char-profile-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .42rem;
+  min-height: 2.75rem;
+  padding: .35rem clamp(.8rem, 1.5vw, 1.7rem);
+  color: var(--handbook-light);
+  letter-spacing: .01em;
+  text-transform: none;
+  border: 0;
+  font: 700 1.13rem/1.1 var(--handbook-display);
+}
+.char-profile-tab:hover {
+  background: #ffda8d1c;
+  color: #fff6db;
+}
+.char-profile-tab.active {
+  background: var(--folio-button-face);
+  border-image: var(--folio-button-frame);
+  color: var(--handbook-ink);
+}
+.char-profile-tab::before {
+  content: "";
+  flex: 0 0 1.8rem;
+  height: 1.8rem;
+  background: var(--tab-sign) center/contain no-repeat;
+  filter: drop-shadow(0 1px 1px #1c10094d);
+}
+.char-profile-tab[data-char-profile-tab="info"] { --tab-sign: var(--folio-profile); }
+.char-profile-tab[data-char-profile-tab="biography"] { --tab-sign: var(--folio-biography); }
+.char-profile-tab[data-char-profile-tab="bilder"] { --tab-sign: var(--folio-images); }
+.char-profile-tab[data-char-profile-tab="inventory"] { --tab-sign: var(--folio-inventory); }
+.char-profile-tab[data-char-profile-tab="combat"] { --tab-sign: var(--folio-combat); }
+.char-profile-close {
+  padding: 0;
+  min-width: 2.55rem;
+  height: 2.55rem;
+  background: var(--hb-icon-close) center/51% no-repeat, var(--hb-key-light);
+}
+.char-profile-header button:focus-visible {
+  outline-color: var(--handbook-light);
+}
+
+/* Tasten unter dem Blatt und in den Werkzeugleisten */
+.char-profile-actions {
+  flex-wrap: wrap;
+  padding: .55rem var(--folio-gutter);
+  gap: .45rem;
+  background: linear-gradient(#e9cf9524, #ba8c362b), var(--hb-paper);
+  border-top: 3px double var(--handbook-rim);
+}
+.char-profile-actions .char-status-msg {
+  color: var(--handbook-muted);
+  font-size: .85rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.char-profile-actions .char-status-msg:empty { display: none; }
+.char-profile-actions button,
+.cp-biography-actions button,
+.cp-biography-editor [data-cp-biography-action],
+.cp-images-panel .cp-portrait-upload-btn {
+  --sign: none;
+  min-height: 2.35rem;
+  padding: .36rem .85rem;
+  border: 1px solid var(--handbook-page-rule);
+  border-radius: 1px;
+  color: var(--handbook-ink);
+  background: #fff8df75;
+  box-shadow: none;
+  font: var(--folio-type);
+  text-transform: none;
+  letter-spacing: normal;
+  white-space: normal;
+}
+.char-profile-actions button::before,
+.cp-biography-actions button::before,
+.cp-biography-editor [data-cp-biography-action]::before,
+.cp-images-panel .cp-portrait-upload-btn::before {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 1.23rem;
+  height: 1.23rem;
+  margin: -.15rem .35rem 0 0;
+  background: var(--sign) center/contain no-repeat;
+}
+.char-profile-actions .char-delete-btn {
+  --sign: var(--folio-delete);
+  color: var(--handbook-wine);
+  background: transparent;
+  border-color: transparent;
+}
+.char-profile-actions [data-char-profile-action="import"],
+.cp-biography-actions [data-char-profile-action="import-biography-module"] { --sign: var(--folio-import); }
+.char-profile-actions [data-char-profile-action="export"],
+.cp-biography-actions [data-char-profile-action="export-biography-module"] { --sign: var(--folio-export); }
+.char-profile-actions [data-char-profile-action="close"] { --sign: var(--hb-icon-back); }
+.char-profile-actions .char-save-btn,
+.cp-biography-editor .char-save-btn[data-cp-biography-action],
+.cp-images-panel [data-char-profile-action="add-image-set"] {
+  --sign: var(--hb-icon-save);
+  padding-inline: 1.45rem;
+  background: var(--hb-cover);
+  border-image: var(--folio-button-frame);
+  color: #fff3d4;
+  border-color: transparent;
+  font-weight: 700;
+}
+.char-profile-actions button:hover,
+.char-profile-header .char-profile-close:hover,
+.cp-biography-actions button:hover,
+.cp-biography-editor [data-cp-biography-action]:hover,
+.cp-images-panel .cp-portrait-upload-btn:enabled:hover {
+  border-color: var(--handbook-rim);
+  filter: brightness(1.06);
+  box-shadow: 0 2px 4px #39241229;
+}
+.char-profile-actions .char-delete-btn:hover {
+  color: var(--handbook-wine);
+  border-color: currentColor;
+  background: #fff2ddab;
+}
+
+/* Nur die Eingaben der Figurenakte, ohne die eingebetteten Fachbögen. */
+:is(.cp-info-fields, .cp-images-panel) .char-field-label {
+  color: var(--handbook-muted);
+  font: 600 .86rem/1.3 var(--handbook-text);
+  letter-spacing: .01em;
+  text-transform: none;
+}
+:is(.cp-info-fields, .cp-images-panel) :is(.char-field-input, .char-field-textarea) {
+  min-width: 0;
+  padding: .44rem .62rem;
+  background: #fffaf0a6;
+  color: var(--handbook-ink);
+  font: 400 .96rem/1.45 var(--handbook-text);
+  border: 1px solid #aa8e5e;
+  border-radius: 1px;
+  box-shadow: inset 0 2px 3px #643f150b;
+}
+:is(.cp-info-fields, .cp-biography-panel) .char-field-hint {
+  font: italic .87rem/1.4 var(--handbook-text);
+}
+.cp-folio-title,
+.char-profile-card .cp-section-title,
+.cp-genealogy-head .char-field-label {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin: 0;
+  padding: 0;
+  border: none;
+  font: 700 1.55rem/1.12 var(--handbook-display);
+  color: var(--handbook-ink);
+  text-transform: none;
+  letter-spacing: normal;
+}
+.cp-folio-title::before,
+.char-profile-card .cp-section-title::before,
+.cp-genealogy-head .char-field-label::before {
+  content: "";
+  flex: 0 0 1.85rem;
+  height: 1.85rem;
+  background: var(--chapter-sign, var(--folio-profile)) center/contain no-repeat;
+}
+.cp-folio-title::after,
+.char-profile-card .cp-section-title::after,
+.cp-genealogy-head .char-field-label::after {
+  content: "";
+  flex: 1;
+  height: .75rem;
+  background: var(--hb-icon-divider) right center/auto .7rem no-repeat,
+    linear-gradient(var(--handbook-page-rule), var(--handbook-page-rule)) left center/100% 1px no-repeat;
+}
+.cp-folio-role { --chapter-sign: var(--hb-icon-compass); }
+.cp-info-portrait {
+  container-type: inline-size;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  max-width: 42%;
+  border-color: var(--handbook-rim);
+  background: var(--hb-cover);
+  padding: .72rem;
+}
+.cp-info-portrait-link {
+  position: relative;
+  width: auto;
+  aspect-ratio: 2 / 3;
+  height: min(100%, 150cqw);
+  min-height: 0;
+  outline: 1px solid var(--handbook-brass);
+  background: var(--hb-cover);
+  box-shadow: 0 0 0 .4rem #382617, 0 3px 12px #39230c55;
+}
+.cp-info-portrait img { object-position: center; }
+.cp-info-portrait-placeholder {
+  color: var(--handbook-brass);
+  font: 600 5rem/1 var(--handbook-display);
+  opacity: 1;
+}
+.cp-info-portrait-link::after {
+  position: absolute;
+  content: "";
+  inset: -.36rem;
+  border: solid transparent 1px;
+  border-image: var(--hb-frame);
+  border-image-width: clamp(24px, 3.2vw, 54px);
+  pointer-events: none;
+}
+.cp-info-fields {
+  min-width: 0;
+  padding: var(--folio-gutter);
+  gap: .9rem;
+  display: grid;
+  align-content: start;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: max-content;
+}
+.cp-info-fields > * { grid-column: 1 / -1; min-width: 0; }
+.cp-info-fields > .char-field-group:has(#cp-title, #cp-fraktion) { grid-column: auto; }
+.cp-info-fields #cp-name { font: 600 1.55rem/1.2 var(--handbook-display); }
+.cp-info-fields .char-profile-meta-grid {
+  background: none;
+  border: 0;
+  padding: 0;
+}
+.cp-info-fields .char-field-group { min-width: 0; }
+.cp-genealogy-section {
+  --chapter-sign: var(--folio-tree);
+  grid-template-columns: minmax(0,1fr);
+  border-color: var(--handbook-page-rule);
+  padding: 1rem;
+  background: #fffbef52;
+}
+.cp-genealogy-head {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem;
+}
+.cp-genealogy-head > div { flex: 1 1 22rem; }
+.cp-genealogy-head .char-field-label {
+  font: 700 1.32rem/1.25 var(--handbook-display);
+  color: var(--handbook-ink);
+  margin-bottom: .18rem;
+}
+.cp-genealogy-source-link {
+  font: var(--folio-type);
+  text-transform: none;
+  letter-spacing: normal;
+  text-underline-offset: .2em;
+}
+.cp-genealogy-source-status, .cp-genealogy-relations {
+  padding: .2rem .65rem;
+  background: none;
+  border-color: var(--handbook-page-rule);
+  overflow-wrap: anywhere;
+  font-size: .87rem;
+}
+.cp-info-fields .char-archive-check { font-size: .94rem; accent-color: var(--handbook-wine); }
+
+@media (max-width: 960px) {
+  .cp-info-portrait { background: #c9a36321; }
+  .char-profile-tab { font-size: 1rem; padding-inline: .75rem; }
+  .char-profile-actions button { padding-inline: .58rem; }
+  .char-profile-actions .char-save-btn { padding-inline: 1.15rem; }
+  .cp-info-fields > .char-field-group:has(#cp-title, #cp-fraktion) { grid-column: 1 / -1; }
+}
+@media (max-width: 800px) {
+  .char-profile-header {
+    display: grid;
+    grid-template-columns: .9fr 1fr 1.24fr;
+    gap: .16rem;
+    padding: .25rem;
+  }
+  .char-profile-tabs { display: contents; }
+  .char-profile-tab {
+    font-size: .95rem;
+    gap: .22rem;
+    min-width: 0;
+    padding: .25rem .4rem;
+    min-height: 2.45rem;
+    overflow-wrap: anywhere;
+  }
+  .char-profile-tab::before { flex-basis: 1.4rem; height: 1.4rem; }
+  .char-profile-close { justify-self: center; height: 2.3rem; min-width: 2.3rem; }
+  .char-profile-actions {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: .2rem;
+    padding: .3rem;
+  }
+  .char-profile-actions button {
+    padding: .25rem;
+    font-size: .95rem;
+    margin: 0;
+  }
+  .char-profile-actions .char-status-msg { grid-row: 3; grid-column: 1 / -1; }
+  .char-profile-actions [data-char-profile-action="import"] { grid-column: span 2; }
+  .char-profile-actions .char-save-btn { grid-column: 3; padding-inline: .65rem; }
+  .char-profile-actions [data-char-profile-action="export"] { grid-column: 1; }
+}
+@media (max-width: 640px) {
+  .cp-info-portrait { max-width: none; height: clamp(180px, 35dvh, 360px); padding: 1rem; }
+  .cp-info-fields { overflow: visible; flex: none; }
+}
+@media (max-width: 440px) {
+  .char-profile-tab.active,
+  .char-profile-actions .char-save-btn { border-image-width: 11px; }
+  .char-profile-tab { flex-direction: column; font-size: .87rem; gap: .1rem; }
+  .char-profile-tab::before { flex-basis: 1.32rem; width: 1.32rem; }
+  .char-profile-actions button::before { width: 1.05rem; height: 1.05rem; margin-right: .18rem; }
+}
+@media (max-width: 370px) {
+  .char-profile-actions button { font-size: .88rem; }
+  .char-profile-actions button::before { display: none; }
+}
+@media (min-width: 640px) and (max-width: 800px) and (max-height: 500px) {
+  .char-profile-header { grid-template-columns: repeat(5, auto) 2.45rem; }
+  .char-profile-tab { padding-inline: .25rem; font-size: .91rem; }
+  .char-profile-tab::before { flex-basis: 1.24rem; }
+  .char-profile-actions {
+    display: flex;
+    justify-content: flex-end;
+  }
+  .char-profile-actions button { flex: 0 1 auto; font-size: .88rem; }
+  .char-profile-actions .char-delete-btn { margin-inline-end: auto; }
+  .char-profile-actions .char-status-msg { order: 1; flex-basis: 100%; }
+}

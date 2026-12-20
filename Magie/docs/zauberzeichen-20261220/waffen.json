@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. This is the weapons heraldry. Bold chunky silhouettes. All weapons upright or diagonal, blades at top, handles at bottom.\nTop row from left to right:\n1. Archery: elegant bent yew wood longbow with a single horizontal arrow pointing right.\n2. One-handed: one straight, slim silver knight sword inclined to the right, with gold guard and red grip.\n3. Polearms: tall blue steel spearhead on a short wooden pole with a red pennant.\n4. Universal techniques: gold compass rose with eight sharp rays and a sapphire center.\nMiddle row from left to right:\n5. Two-handed: one huge, broad, upright steel greatsword, long dark grip, massive crossguard.\n6. Unarmed: single raised clenched fist with a leather wristband.\n7. Shield skills: one round, wooden viking shield with bronze boss and studded iron rim, front view.\n8. Magic: an open ivory tome with red cover and a glowing violet star hovering over its pages.\nBottom row from left to right:\n9. Axe: iron bearded axe on a stout wooden handle.\n10. Dagger: a short curved silver dagger with green gem in its hilt.\n11. Mace: a steel spiked ball mace on a thick gold and leather handle.\n12. Paired weapons: two curved turquoise short blades, side by side, pointing upward like fangs.\nKeep the copper rims identical across all twelve emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/waffen-v1.png",
+    "sha256": "32d5237157ec9903ae02b95ed572510bcb189e00d7d4ad16ed6b330c5852dda8",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "bow",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/bow.webp",
+      "crop": [
+        19,
+        15,
+        335,
+        330
+      ],
+      "sha256": "f022a604d73bc9f1e787007248f2f1ad8ed169f8dc9fcd6dfc1661c8438c4bb8"
+    },
+    {
+      "id": "bow",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/bow.png",
+      "crop": [
+        19,
+        15,
+        335,
+        330
+      ],
+      "sha256": "05e658d09fc891b13d2f62ff246861f11c6ab641b491d8d884eb6fa48d5a5c98"
+    },
+    {
+      "id": "bow",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Fernkampf.png",
+      "crop": [
+        19,
+        15,
+        335,
+        330
+      ],
+      "sha256": "05e658d09fc891b13d2f62ff246861f11c6ab641b491d8d884eb6fa48d5a5c98"
+    },
+    {
+      "id": "bow",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Bogen.svg",
+      "crop": [
+        19,
+        15,
+        335,
+        330
+      ],
+      "sha256": "93371a74620866591ebeaf4393bbaf622a62fccbdeda96cdad92d79b1d26df39"
+    },
+    {
+      "id": "one-handed",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/one-handed.webp",
+      "crop": [
+        380,
+        15,
+        336,
+        330
+      ],
+      "sha256": "009ba4781cbe2567f0fa1cafd77e8a376f44e5956e30da8afbb9e63998438b0f"
+    },
+    {
+      "id": "one-handed",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/one-handed.png",
+      "crop": [
+        380,
+        15,
+        336,
+        330
+      ],
+      "sha256": "a5a8515ca0793a27c076ea77e832607b19656c2036f74a2e073e6372ac22afb0"
+    },
+    {
+      "id": "one-handed",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Einhand.png",
+      "crop": [
+        380,
+        15,
+        336,
+        330
+      ],
+      "sha256": "a5a8515ca0793a27c076ea77e832607b19656c2036f74a2e073e6372ac22afb0"
+    },
+    {
+      "id": "one-handed",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Schwert.svg",
+      "crop": [
+        380,
+        15,
+        336,
+        330
+      ],
+      "sha256": "557949136450f524e306843cff77b135094cbbffd243830ebaef6330ced3ab90"
+    },
+    {
+      "id": "spear",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/spear.webp",
+      "crop": [
+        743,
+        15,
+        335,
+        330
+      ],
+      "sha256": "e90d39e20a14ec9931fcf2d8329ce74144a5b7dad63abf5e828b84449bf81ff3"
+    },
+    {
+      "id": "spear",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/spear.png",
+      "crop": [
+        743,
+        15,
+        335,
+        330
+      ],
+      "sha256": "773c4a497ede7144ea5e57f19387258858985b150deb64b1ee52531460d6c54b"
+    },
+    {
+      "id": "spear",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Speer.svg",
+      "crop": [
+        743,
+        15,
+        335,
+        330
+      ],
+      "sha256": "fb098912ccb555e0cc0d5bdedf5c5d382d73b2d885db13b8b121eec06d6e3aa1"
+    },
+    {
+      "id": "universal",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/universal.webp",
+      "crop": [
+        1105,
+        15,
+        336,
+        330
+      ],
+      "sha256": "16d489aca4afb169f89de02d3631146bb510e721e47d3d8d89213b8506cbed90"
+    },
+    {
+      "id": "universal",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/universal.png",
+      "crop": [
+        1105,
+        15,
+        336,
+        330
+      ],
+      "sha256": "9efca071e053a45179877542954498a132190130128652d7af4828bc2546db22"
+    },
+    {
+      "id": "two-handed",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/two-handed.webp",
+      "crop": [
+        18,
+        374,
+        336,
+        339
+      ],
+      "sha256": "10033c51c6758030c5d90c111ab8c69d9e713402704e98d9dfd7163b3c5f966a"
+    },
+    {
+      "id": "two-handed",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/two-handed.png",
+      "crop": [
+        18,
+        374,
+        336,
+        339
+      ],
+      "sha256": "ec6e919b3cc6f6640e97eb54f8b3982826a07997a7cbffa78a90d82cde6cb223"
+    },
+    {
+      "id": "two-handed",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Zweihänder.png",
+      "crop": [
+        18,
+        374,
+        336,
+        339
+      ],
+      "sha256": "ec6e919b3cc6f6640e97eb54f8b3982826a07997a7cbffa78a90d82cde6cb223"
+    },
+    {
+      "id": "unarmed",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/unarmed.webp",
+      "crop": [
+        380,
+        376,
+        336,
+        335
+      ],
+      "sha256": "8bc49de54f9d175ffc1ed6384984cd93d4b0edec90eea7105bfc34b412385d69"
+    },
+    {
+      "id": "unarmed",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/unarmed.png",
+      "crop": [
+        380,
+        376,
+        336,
+        335
+      ],
+      "sha256": "64e12c77f04b3264b6beaebc45623ece9e60ee9bd7c2b9c93c0e9a618c4bfeda"
+    },
+    {
+      "id": "unarmed",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Nahkampf Waffenlos.svg",
+      "crop": [
+        380,
+        376,
+        336,
+        335
+      ],
+      "sha256": "12ee4588d5ffc4ef0f5ae1e5fe6973825f68aab3de2a9db4e2e4a442310e5f55"
+    },
+    {
+      "id": "shield",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/shield.webp",
+      "crop": [
+        743,
+        376,
+        335,
+        336
+      ],
+      "sha256": "fc56366a32fe192c8e5978ebe1ea269a3f129472a02177ed8f6cb30e9e9a80a4"
+    },
+    {
+      "id": "shield",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/shield.png",
+      "crop": [
+        743,
+        376,
+        335,
+        336
+      ],
+      "sha256": "67c08feec2d519d4fbaac89f701d46f8ea45c2c791de64e11da469193d3fb919"
+    },
+    {
+      "id": "shield",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Schild.svg",
+      "crop": [
+        743,
+        376,
+        335,
+        336
+      ],
+      "sha256": "04bb53129bc31a458797c8b8fd015618e5f36a824ce8cf3e7a2b0021f78f84d6"
+    },
+    {
+      "id": "magic",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/magic.webp",
+      "crop": [
+        1104,
+        378,
+        338,
+        332
+      ],
+      "sha256": "bca50ef5878f50aab9ff0b5d66f4761d95645475133303062ce68b5b34f779d5"
+    },
+    {
+      "id": "magic",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/magic.png",
+      "crop": [
+        1104,
+        378,
+        338,
+        332
+      ],
+      "sha256": "743eb837467bf54a49a152817f155dcefcea2a54b606acbdd65419d2ea7172c8"
+    },
+    {
+      "id": "axe",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/axe.webp",
+      "crop": [
+        18,
+        740,
+        336,
+        330
+      ],
+      "sha256": "dcaa8e6e0ad31f463735a54a195fae049b6acf4bcc614a359e40b2e8c9465b08"
+    },
+    {
+      "id": "axe",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/axe.png",
+      "crop": [
+        18,
+        740,
+        336,
+        330
+      ],
+      "sha256": "92dc74c512d25dca8c7df4ba10f4493819cb5d06693cf7e88451d9ac4d137219"
+    },
+    {
+      "id": "axe",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Axt.svg",
+      "crop": [
+        18,
+        740,
+        336,
+        330
+      ],
+      "sha256": "454cdd24fb8cf53890e02e0e6bccdbde2b961f89ebfd2fd0aaac5e915ff2fa7e"
+    },
+    {
+      "id": "dagger",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/dagger.webp",
+      "crop": [
+        380,
+        739,
+        337,
+        331
+      ],
+      "sha256": "aab5c6fe22ec8a89c0912d2ae411cf47cd0d5848aaf76b89ab428fe37f88fd01"
+    },
+    {
+      "id": "dagger",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/dagger.png",
+      "crop": [
+        380,
+        739,
+        337,
+        331
+      ],
+      "sha256": "4403ee1f40b371c66afb6282d2bb4eda13e5f014373f044e521d1310d12cfa6d"
+    },
+    {
+      "id": "dagger",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Dolch.svg",
+      "crop": [
+        380,
+        739,
+        337,
+        331
+      ],
+      "sha256": "e95c15aaee3ee9a27c7a770f0a5afbd7faac14f4510c6fd31e678aa99ca10bd3"
+    },
+    {
+      "id": "mace",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/mace.webp",
+      "crop": [
+        743,
+        740,
+        334,
+        330
+      ],
+      "sha256": "c164f1c40d5aa80b89ba3821ba2c529f47daceb0f26987674b1e87d51647bf09"
+    },
+    {
+      "id": "mace",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/mace.png",
+      "crop": [
+        743,
+        740,
+        334,
+        330
+      ],
+      "sha256": "cfd014da3afda4035877b33eecc8a6024ed05a33b12569cd367640f01b75f474"
+    },
+    {
+      "id": "mace",
+      "file": "IconOrdner/Zauberkarten Icons/Waffentypen/Keule Hammer.svg",
+      "crop": [
+        743,
+        740,
+        334,
+        330
+      ],
+      "sha256": "79e9823a9031886aa784ca286c50d1442256a18f3ab14c94fc06d0fca52dbbdc"
+    },
+    {
+      "id": "paired",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/paired.webp",
+      "crop": [
+        1104,
+        740,
+        343,
+        330
+      ],
+      "sha256": "eceba1e2151b66bba092d00d5edf349328335c8ede84b288a5d2aad9a65abf74"
+    },
+    {
+      "id": "paired",
+      "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/paired.png",
+      "crop": [
+        1104,
+        740,
+        343,
+        330
+      ],
+      "sha256": "3152c32c2718fe2661db5198bbbe5a305a565c4d936eb705fad758bf8aa60496"
+    }
+  ]
+}

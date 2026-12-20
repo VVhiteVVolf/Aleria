@@ -1,0 +1,136 @@
+@import url("../../shared/handbook/handbook-ornaments.css");
+
+/* Shared screen furniture for the two clan maps. Print and map pins retain
+   their own layout and heraldic colours. */
+@media screen {
+  body:is(.proposal-workbench, .uathneach-preview) {
+    --ink: var(--handbook-ink);
+    --muted: #605039;
+    --gold: #815323;
+    --line: #bda378;
+    --green: #674122;
+    --sans: var(--handbook-text);
+    background: var(--hb-sheet);
+    background-size: auto, 100% auto;
+    background-repeat: repeat-y;
+    color: var(--ink);
+    font-family: var(--handbook-text);
+  }
+  :is(.proposal-toolbar, .toolbar) {
+    background: var(--hb-cover);
+    border-color: #b48b4e;
+    color: var(--handbook-light);
+    box-shadow: 0 2px 6px #4e33152e;
+  }
+  .toolbar-actions button,
+  :is(.map-tools, .dialog-top, .region-clans, .clan-row) button,
+  button.variant-card,
+  #variant-buttons button {
+    background: var(--hb-tab-face);
+    color: var(--ink);
+    border: 2px solid transparent;
+    border-image: var(--hb-tab-frame);
+    border-radius: 0;
+    font: 600 .95rem/1.3 var(--handbook-text);
+    min-height: 38px;
+    overflow-wrap: anywhere;
+  }
+  :is(.toolbar-actions, .map-tools, .dialog-top, .region-clans, .clan-row) button:is(:hover, [aria-pressed=true]),
+  button.variant-card:is(:hover, .is-current),
+  #variant-buttons button:is(:hover, [aria-pressed=true]) {
+    background: var(--hb-tab-selected);
+    color: #522b11;
+    box-shadow: inset 0 -3px #8c4f1d;
+  }
+  button:focus-visible, a:focus-visible { outline: 2px solid #b4772a; outline-offset: 2px; }
+  .toolbar-actions button::before, .map-tools [data-action="open-map"]::before {
+    content: "";
+    display: inline-block;
+    width: 1.18em;
+    height: 1.18em;
+    vertical-align: -.2em;
+    margin-right: .4em;
+    background: var(--hb-icon-map) center / contain no-repeat;
+  }
+  .toolbar-actions [data-action="toggle-edit"]::before { background-image: var(--hb-icon-quill); }
+  .toolbar-actions [data-action="print"]::before { background-image: var(--hb-icon-book); }
+  :is(.proposal-hero, .hero) {
+    padding-block: clamp(1.7rem, 3.5vw, 3.1rem);
+    gap: clamp(1rem, 4vw, 4rem);
+  }
+  :is(.proposal-hero, .hero) h1 {
+    color: var(--ink);
+    font: 700 clamp(3rem, 7vw, 6rem)/1.08 var(--handbook-display);
+    letter-spacing: -.025em;
+    margin: .4rem 0 1rem;
+  }
+  .eyebrow { color: #79471f; font-size: .79rem; }
+  :is(.proposal-hero, .hero) .hero-line { font: 600 clamp(1.35rem, 2.4vw, 2rem)/1.25 var(--handbook-display); }
+  :is(.hero-description, .hero .lede) { margin-top: .9rem; max-width: none; color: var(--muted); line-height: 1.45; }
+  :is(.hero-meta, .hero-stats) {
+    margin-top: 1.2rem;
+    padding: .8rem 1rem;
+    gap: .7rem 1.8rem;
+    border: 4px solid transparent;
+    border-image: var(--hb-frame);
+    background: var(--hb-sheet);
+    font-size: .92rem;
+    line-height: 1.4;
+  }
+  .hero-stats dt, .realm-emblem figcaption, .variant-card small, #variant-buttons small { font-size: .88rem; color: var(--muted); opacity: 1; }
+  .hero-meta strong, .hero-stats dd { font: 700 1.18rem/1.4 var(--handbook-display); color: #643814; }
+  :is(.hero-meta, .hero-stats) > * { flex: 1 1 auto; }
+  .draft-note { padding: .85rem 0; font: .97rem/1.55 var(--handbook-text); }
+  .variant-controls { background: var(--hb-paper); }
+  .variant-card strong { font-family: var(--handbook-display); font-weight: 700; }
+  .variant-card > span:first-child { white-space: nowrap; flex: none; }
+  .map-tools button:disabled { background: var(--hb-sheet); color: var(--muted); box-shadow: none; cursor: default; opacity: 1; }
+  #notice, .proposal-notice { background: var(--hb-cover); color: var(--handbook-light); font-size: .95rem; }
+  .variant-card.is-current, #variant-buttons button[aria-pressed=true] { border-image: var(--hb-frame); }
+}
+@media screen and (max-width: 720px) {
+  :is(.proposal-toolbar, .toolbar) { gap: .45rem; padding: 8px 10px; min-height: 60px; }
+  .toolbar-actions { gap: .25rem; }
+  .toolbar-actions button { padding: 6px .6rem; font-size: .86rem; }
+  :is(.proposal-hero, .hero) { display: grid; grid-template-columns: minmax(0, 1fr) 23%; gap: .55rem .65rem; padding: 1.4rem 0 1rem; }
+  :is(.proposal-hero, .hero) > div:first-child { display: contents; }
+  :is(.proposal-hero, .hero) h1 { margin: 0; font-size: clamp(1.95rem, 9.5vw, 3.3rem); }
+  .realm-emblem { grid-area: 1 / 2 / 3; align-self: center; padding: 0; }
+  .realm-emblem img { width: 100%; height: auto; }
+  :is(.hero-line, .hero-description, .hero .lede, .hero-meta, .hero-stats) { grid-column: 1 / -1; margin: 0; }
+  :is(.proposal-hero, .hero) .hero-line { font-size: 1.2rem; }
+  .hero-meta, .hero-stats { gap: .4rem 1rem; padding: .7rem; }
+  .hero-meta strong, .hero-stats dd { font-size: 1.03rem; }
+  .hero-stats dt { font-size: .82rem; }
+  #variant-buttons button { padding: .65rem .3rem; text-align: center; font-size: .84rem; }
+  #variant-buttons small { font-size: .8rem; }
+  .variant-controls { position: static; }
+  button.variant-card { padding: .9rem; }
+}
+@media screen and (max-width: 470px) {
+  #variant-buttons { grid-template-columns: minmax(0, 1fr); gap: .4rem; }
+  #variant-buttons button, button.variant-card {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: .5rem;
+    text-align: left;
+    align-items: center;
+    font-size: .95rem;
+    padding: .75rem .8rem;
+  }
+  #variant-buttons button > span, .variant-card > span:first-child {
+    grid-row: 1;
+    margin: 0;
+    color: #76471a;
+    font-size: 1.18rem;
+    opacity: 1;
+  }
+  #variant-buttons small { grid-column: 3; margin-top: 0; }
+  .variant-card strong { font-size: 1rem; }
+  .variant-status { font-size: .75rem; text-transform: none; letter-spacing: 0; padding: 4px 6px; }
+}
+@media screen and (max-width: 400px) {
+  .toolbar-actions button::before { display: none; }
+  .toolbar-actions button { padding-inline: .5rem; }
+  .wordmark { font-size: .92rem; letter-spacing: .08em; }
+}

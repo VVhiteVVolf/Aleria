@@ -101,6 +101,10 @@ function localGood({ id, title, category, definitionCategory, price, unit, use, 
   };
 }
 
+export function ysgellforTravelBread() {
+  return localGood(localGoods.find(good => good.id === 'hartbrot'));
+}
+
 export function buildYsgellforStoreTradePages() {
   return [{
     schemaVersion: 1,

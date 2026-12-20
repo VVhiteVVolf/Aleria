@@ -17,6 +17,14 @@ const sections = [
   {
     id: 'caer-ysgellfor-kraemerladen', key: 'kraemerladen', count: 24, newImages: 11, serviceCount: 0,
     categories: { reisebedarf: 9, flickzeug: 8, proviant: 7 }, search: 'Getrocknete Erbsen'
+  },
+  {
+    id: 'caer-ysgellfor-baeckerei', key: 'baeckerei', count: 3, newImages: 1, serviceCount: 0,
+    categories: { brot: 3 }, search: 'Roggenlaib'
+  },
+  {
+    id: 'caer-ysgellfor-sattlerei', key: 'sattlerei', count: 3, newImages: 0, serviceCount: 2,
+    categories: { sattlerei: 3 }, search: 'Sattelgurt'
   }
 ];
 const cases = [];
@@ -59,8 +67,8 @@ try {
       assert.equal(await items.count(), section.count);
       assert.equal(await items.locator('.trade-catalog-use-tags').count(), section.count);
       if (section.key === 'kraemerladen') assert.match(await modal.locator('.trade-catalog-note').innerText(), /Anwen/);
-      await preview.decodeImages('#modal-overlay .trade-catalog-item img[src*="/goods/"]');
-      assert.equal(await items.locator('.trade-catalog-image img[src*="/goods/"]').count(), section.count);
+      await preview.decodeImages('#modal-overlay .trade-catalog-image img');
+      assert.equal(await items.locator('.trade-catalog-image img').count(), section.count);
       assert.equal(await items.locator('.trade-catalog-image img[src*="/caer-ysgellfor/goods/"]:is([src$="-v1.webp"], [src$="-v3.webp"])').count(), section.newImages);
       const catalog = await capture(`${section.key}-sortiment-${width}`);
       for (const [category, count] of Object.entries(section.categories)) {
@@ -74,7 +82,7 @@ try {
       await openItem.click();
       const dialog = page.locator('dialog.trade-item-card[open]');
       await dialog.waitFor({ state: 'visible' });
-      await preview.decodeImages('dialog.trade-item-card[open] img[src*="/goods/"]');
+      await preview.decodeImages('dialog.trade-item-card[open] img');
       assert.match(await dialog.innerText(), new RegExp(section.search, 'i'));
       if (section.key === 'kraemerladen') assert.match(await dialog.innerText(), /Rhufan/);
       assert(await dialog.evaluate(node => node.getBoundingClientRect().width <= innerWidth + 1));

@@ -75,7 +75,8 @@
   font-family: "Cinzel", Georgia, serif;
   font-size: 0.85rem;
 }
-.trade-item-card-summary .trade-catalog-price { margin-top: 0.8rem; }
+.trade-item-card-summary .trade-catalog-price,
+.trade-item-card-summary .trade-catalog-gallery + .trade-catalog-unavailable-status { margin-top: 0.8rem; }
 .trade-item-card-details .trade-catalog-attributes { padding: 0; border: 0; }
 .trade-item-card-details .trade-radar-chart { width: 100%; max-width: 250px; }
 .trade-item-card-description { max-height: 12rem; overflow: auto; }
@@ -86,4 +87,6 @@
   .trade-item-card-summary { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 1rem; align-items: center; }
   .trade-item-card-summary .trade-catalog-price { margin: 0; }
   .trade-item-card-image { width: 110px; }
+  .trade-item-card-summary:has(.trade-catalog-gallery) { grid-template-columns: minmax(0, 1fr); }
+  .trade-catalog-gallery .trade-item-card-image { width: min(100%, 220px); margin-inline: auto; }
 }

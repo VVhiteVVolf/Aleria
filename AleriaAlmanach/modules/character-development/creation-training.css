@@ -1,0 +1,134 @@
+/* Freie Ausbildung im Aufbau. Auswahlfelder des Punktekaufs sind selbstständig. */
+.cp-setup-step {
+  & > .cp-level-up-fields, & > .cp-level-up-attributes, & > details .cp-level-up-resources,
+  & > [data-level-up-role="action-pools"] .cp-level-up-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: .75rem;
+    margin-block: 1rem;
+  }
+  & > .cp-level-up-attributes {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+  }
+  & > .cp-level-up-fields label, & > .cp-level-up-attributes label, & > label {
+    min-width: 0;
+    gap: .35rem;
+    align-content: end;
+  }
+  & > .cp-level-up-attributes label {
+    justify-items: center;
+    align-items: start;
+    grid-template-rows: auto 1fr auto;
+    border: var(--chapter-rule);
+    background: var(--chapter-panel);
+  }
+  & > .cp-level-up-attributes input { text-align: center; }
+  & > :is(.cp-level-up-fields, .cp-level-up-attributes, [data-level-up-role="action-pools"]) label > span, & > label > span {
+    font: 600 .9rem/1.35 var(--handbook-text);
+    color: var(--handbook-muted);
+  }
+  & > .cp-level-up-fields .cp-level-up-check {
+    grid-column: 1 / -1;
+    font-size: .94rem;
+  }
+  & > [data-level-up-role="action-pools"] { --section-sign: var(--folio-combat); }
+  & .cp-level-up-resources > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    background: var(--chapter-panel);
+    border: var(--chapter-rule);
+    padding: .8rem;
+  }
+  & .cp-level-up-resources label {
+    grid-template-columns: minmax(0, 1fr);
+    color: var(--handbook-muted);
+    font: .9rem/1.4 var(--handbook-text);
+  }
+  & .cp-level-up-resources strong {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    grid-column: 1 / -1;
+    font: 700 1.22rem/1.2 var(--handbook-display);
+  }
+  & .spell-grade-seal { flex: none; }
+  & .cp-level-up-resources .spell-grade-seal { width: 2.8rem; height: 2.8rem; font-size: 1.05rem; }
+  & .cp-level-up-resources .spell-grade-seal:is([data-digits="3"], [data-digits="4"]) { font-size: .76rem; }
+}
+
+.cp-creation-skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: .65rem;
+}
+.cp-creation-skill {
+  display: grid;
+  grid-template-columns: 2.8rem minmax(0, 1fr) 1.5rem;
+  gap: .65rem;
+  align-items: center;
+  padding: .8rem;
+  background: var(--chapter-panel);
+  border: var(--chapter-rule);
+}
+.cp-creation-skill > select { grid-column: 2 / -1; align-self: end; }
+.cp-creation-skill small, .creation-class-picker small, .creation-typical-weapons small {
+  display: block;
+  font: .85rem/1.35 var(--handbook-text);
+  color: var(--handbook-muted);
+}
+.cp-creation-skill .creation-suggestion { color: var(--handbook-wine); font-weight: 600; }
+
+.creation-main-class { display: grid; margin-block-end: 1rem; }
+.creation-class-picker, .creation-typical-weapons, .creation-save-options, .creation-proficiency-options {
+  min-width: 0;
+  margin: 1rem 0;
+  border: var(--chapter-rule);
+  padding: .85rem;
+  background: #fffcf562;
+}
+.creation-class-picker > div, .creation-typical-weapons > div, .creation-save-options, .creation-proficiency-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--choice-width, 11rem)), 1fr));
+  gap: .5rem;
+}
+.creation-class-picker > div {
+  --choice-width: 14.5rem;
+  max-height: min(25rem, 55dvh);
+  overflow: auto;
+  margin-top: .75rem;
+  scrollbar-color: var(--handbook-rim) transparent;
+}
+:is(.creation-class-picker, .creation-proficiency-options, .creation-save-options) label,
+.creation-typical-weapons article {
+  display: flex;
+  gap: .6rem;
+  align-items: center;
+  min-width: 0;
+}
+.creation-class-picker label, .creation-typical-weapons article {
+  padding: .55rem;
+  background: var(--chapter-panel);
+  border: var(--chapter-rule);
+}
+:is(.creation-class-picker, .creation-proficiency-options, .creation-save-options) label { cursor: pointer; }
+.creation-class-picker label:hover, .cp-creation-skill:focus-within { border-color: var(--handbook-rim); }
+.cp-creation-skill.is-selected, .creation-class-picker label:has(input:checked) {
+  background: var(--folio-button-face);
+  border-color: var(--handbook-rim);
+  box-shadow: inset 3px 0 var(--handbook-wine);
+}
+.creation-class-picker img, .creation-resource-icon { flex: none; object-fit: contain; }
+.creation-proficiency-grid { display: grid; grid-template-columns: 2fr 1fr; gap: .85rem; }
+.creation-proficiency-options, .creation-save-options {
+  align-content: start;
+  & legend { max-width: 100%; padding-inline: .5rem; color: var(--handbook-wine); font: 700 1.25rem/1.2 var(--handbook-display); }
+  & small { display: block; color: var(--handbook-wine); font-size: .82rem; }
+}
+.creation-save-options img { width: 2.25rem; height: 2.25rem; object-fit: contain; }
+.creation-typical-weapons > div { --choice-width: 13rem; }
+.creation-typical-weapons .cp-equipment-art { width: 4rem; height: 4rem; margin: 0; flex: none; }
+.creation-typical-weapons img { width: 100%; height: 100%; object-fit: contain; }
+@media (max-width: 760px) {
+  .creation-proficiency-grid { grid-template-columns: 1fr; gap: 0; }
+  .cp-creation-skill > select { grid-column: 1 / -1; }
+  .cp-setup-step > .cp-level-up-attributes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

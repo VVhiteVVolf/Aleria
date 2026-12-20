@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 3 columns × 3 rows = 9 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all nine new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 24 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All nine emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. All objects should fill the circle and be bold and distinct even at 24px.\nTop row from left to right:\n1. Attack roll: one deep sapphire blue icosahedral twenty-sided die, obvious triangular facets in three tones with bright ivory edges. No numbers.\n2. Damage: one diagonal crimson and scarlet sword, gold crossguard at bottom left and large flame-red blade rising up to the right.\n3. Defense: front view of one royal blue medieval pointed kite shield with a gold rim and central steel boss.\nMiddle row from left to right:\n4. Hit points: a big glossy vivid ruby red HEART with ivory glint.\n5. Saving throw: one sweeping white angel wing with upward feathers, golden underside.\n6. Spell effect: bright purple magical spiral vortex ending in a little white four-point sparkle at its center.\nBottom row from left to right:\n7. Counterattack: a thick recurved emerald green arrow that bends back to the left, its arrowhead outlined in deep sepia.\n8. Duration: upright golden hourglass with blue glass, amber sand falling inside.\n9. Battle: a pair of steel silver swords with bright brass hilts, crossed in X with both tips pointing upwards.\nKeep the copper rims identical across all nine emblems. Exact 3 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/kampf-v1.png",
+    "sha256": "f8b4cdfbdac504ee83365a8fe58dc5181461d05d0553fb3ccc5bce50c5809ffc",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 3,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "attack",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/roll-d20.png",
+      "crop": [
+        38,
+        17,
+        374,
+        385
+      ],
+      "sha256": "1a04a04b5fabae0c69636990af893e1a1ec68776247ebeef4fce47810930af08"
+    },
+    {
+      "id": "attack",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/W20.png",
+      "crop": [
+        38,
+        17,
+        374,
+        385
+      ],
+      "sha256": "1a04a04b5fabae0c69636990af893e1a1ec68776247ebeef4fce47810930af08"
+    },
+    {
+      "id": "attack",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Würfel Icons/D20.png",
+      "crop": [
+        38,
+        17,
+        374,
+        385
+      ],
+      "sha256": "1a04a04b5fabae0c69636990af893e1a1ec68776247ebeef4fce47810930af08"
+    },
+    {
+      "id": "attack",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Trefferwurf.svg",
+      "crop": [
+        38,
+        17,
+        374,
+        385
+      ],
+      "sha256": "29a4aa0e2906a2f12c7c5b892fe20ee07e307f3b9e191cc6af29dedcf9c3589a"
+    },
+    {
+      "id": "damage",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/attack-melee.png",
+      "crop": [
+        428,
+        17,
+        375,
+        385
+      ],
+      "sha256": "9a7301d3666f0e537b801e232646446b32b0fa5094e8f9c172fddfddb5b40aaf"
+    },
+    {
+      "id": "damage",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Normaler Angriff.png",
+      "crop": [
+        428,
+        17,
+        375,
+        385
+      ],
+      "sha256": "9a7301d3666f0e537b801e232646446b32b0fa5094e8f9c172fddfddb5b40aaf"
+    },
+    {
+      "id": "damage",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Angriff Nahkampf.svg",
+      "crop": [
+        428,
+        17,
+        375,
+        385
+      ],
+      "sha256": "5344f23745120d3355ddadf703601eb77cc6403ffb21122f1e75fd034c753e8b"
+    },
+    {
+      "id": "defense",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/shield.png",
+      "crop": [
+        822,
+        18,
+        373,
+        384
+      ],
+      "sha256": "5866bd0b0b7b985a7604ea912f154c4aa4bbf3f7f27e1bbc14f87bb37ea25f20"
+    },
+    {
+      "id": "defense",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Ruestungsklassenwappen.png",
+      "crop": [
+        822,
+        18,
+        373,
+        384
+      ],
+      "sha256": "5866bd0b0b7b985a7604ea912f154c4aa4bbf3f7f27e1bbc14f87bb37ea25f20"
+    },
+    {
+      "id": "defense",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Schild.png",
+      "crop": [
+        822,
+        18,
+        373,
+        384
+      ],
+      "sha256": "5866bd0b0b7b985a7604ea912f154c4aa4bbf3f7f27e1bbc14f87bb37ea25f20"
+    },
+    {
+      "id": "defense",
+      "file": "IconOrdner/Zauberkarten Icons/Verteidigung/Ruestungsklasse.svg",
+      "crop": [
+        822,
+        18,
+        373,
+        384
+      ],
+      "sha256": "3a1c0a04bec0ee2f00687770f8d9f46c84a8910b3742541e711d928c939f55d0"
+    },
+    {
+      "id": "hp",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/hit-points.png",
+      "crop": [
+        37,
+        436,
+        374,
+        384
+      ],
+      "sha256": "c06a34e878173ea625f0631f62beb275b917cf500c44d2dcbbc3d42d8434ee99"
+    },
+    {
+      "id": "hp",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Herz.png",
+      "crop": [
+        37,
+        436,
+        374,
+        384
+      ],
+      "sha256": "c06a34e878173ea625f0631f62beb275b917cf500c44d2dcbbc3d42d8434ee99"
+    },
+    {
+      "id": "hp",
+      "file": "IconOrdner/Zauberkarten Icons/Verteidigung/Trefferpunkte.svg",
+      "crop": [
+        37,
+        436,
+        374,
+        384
+      ],
+      "sha256": "d4c3ee14bec6ef008f0081b70997ab4e805c37a5e8756ec2f9f21778abfc8515"
+    },
+    {
+      "id": "save",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/saving-throw.webp",
+      "crop": [
+        430,
+        435,
+        373,
+        385
+      ],
+      "sha256": "4878e0f086e07537a402b05f81337bb715127d0a7ebd5c9e2e963f61100a72a1"
+    },
+    {
+      "id": "save",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Allgemein.svg",
+      "crop": [
+        430,
+        435,
+        373,
+        385
+      ],
+      "sha256": "384dcaf3b817e27eb3bc4ec4d7ffdff3c6137d7d520aec15e295779a0d34879e"
+    },
+    {
+      "id": "effect",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/effect.webp",
+      "crop": [
+        822,
+        436,
+        373,
+        384
+      ],
+      "sha256": "303411647588a8974cd71dd16140cc46b10eb399aac5c29a1fd02f151e4d6554"
+    },
+    {
+      "id": "counter",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/counter.webp",
+      "crop": [
+        35,
+        854,
+        377,
+        384
+      ],
+      "sha256": "9455cc3cf2db137df106119fb13deec17e822524a4dc3a9119451139575607da"
+    },
+    {
+      "id": "duration",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/duration.png",
+      "crop": [
+        429,
+        854,
+        374,
+        383
+      ],
+      "sha256": "9cfab169d4198922f3b2456786838d7aa94ae257ecb4dd61e045ceab3a4713ce"
+    },
+    {
+      "id": "duration",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Dauer.png",
+      "crop": [
+        429,
+        854,
+        374,
+        383
+      ],
+      "sha256": "9cfab169d4198922f3b2456786838d7aa94ae257ecb4dd61e045ceab3a4713ce"
+    },
+    {
+      "id": "duration",
+      "file": "IconOrdner/Zauberkarten Icons/Dauer/Minuten.svg",
+      "crop": [
+        429,
+        854,
+        374,
+        383
+      ],
+      "sha256": "e42db1d3671431c5ad3e5afb41e822e22742faea3bd00d60ed5838b945ad8929"
+    },
+    {
+      "id": "battle",
+      "file": "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/szenenkampf-v1.svg",
+      "crop": [
+        822,
+        854,
+        373,
+        384
+      ],
+      "sha256": "7cac3cfd728d217fb56243a9069671ce4d8e0f5f20d2e44c4d46504177e6dc34"
+    },
+    {
+      "id": "battle",
+      "file": "AleriaAlmanach/public/assets/combat-profile-icons/combat-action.png",
+      "crop": [
+        822,
+        854,
+        373,
+        384
+      ],
+      "sha256": "1e6b16b3c6e75acf4f6548c42779a080a4af109aafd90e525cc6feb1dc7b034d"
+    },
+    {
+      "id": "battle",
+      "file": "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/akte-klingen-v1.svg",
+      "crop": [
+        822,
+        854,
+        373,
+        384
+      ],
+      "sha256": "7cac3cfd728d217fb56243a9069671ce4d8e0f5f20d2e44c4d46504177e6dc34"
+    }
+  ]
+}

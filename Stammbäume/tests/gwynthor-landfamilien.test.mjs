@@ -119,7 +119,8 @@ test('Ysgellfor gains its draft ancestry and official roles while keeping origin
   const upgraded = resolveRegisteredFamilyUpgrade(family, old);
   for (const person of before.persons) {
     const next = named(upgraded, person.id);
-    for (const key of ['worldPersonId', 'name', 'birth', 'sex', 'familyRole']) assert.equal(next[key], person[key]);
+    for (const key of ['worldPersonId', 'birth', 'sex', 'familyRole']) assert.equal(next[key], person[key]);
+    assert.equal(next.name, person.id === 'angharad-spouse-ysgellfor' ? 'Angharad Ysgellfor' : person.name);
   }
   assert.deepEqual(upgraded.parentages.filter(link => before.parentages.some(record => record.id === link.id)), before.parentages);
   assert.equal(upgraded.extensions.sourceRevision, family.extensions.sourceRevision);
@@ -163,10 +164,14 @@ test('the Maesren shop family registers separately with three current residents 
   assert.deepEqual(auditFamilyChartLayoutPolicy(family).issues, []);
   assert.equal(FAMILY_REGISTRY.filter(entry => entry.id === family.document.id).length, 1);
   assert.ok(!families.some(household => household.document.id === family.document.id));
-  assert.deepEqual(family.persons.filter(person => person.status === 'alive'), MAESREN_LOCAL_PERSONS);
+  const living = family.persons.filter(person => person.status === 'alive');
+  const atInn = living.filter(person => person.id === 'rhunedd-ehefrau' || person.id === 'rhunedd-gwenithen');
+  assert.deepEqual(atInn.map(person => person.name).sort(), ['Maelin Gwenithen', 'Rhunedd Gwenithen']);
+  assert.deepEqual(living.filter(person => !atInn.includes(person)), MAESREN_LOCAL_PERSONS);
   assert.equal(family.timeJumps.length, 1);
   const parentsOf = id => family.parentages.find(relation => relation.childId === id).parentIds;
   assert.deepEqual(parentsOf(anwen.id), parentsOf(rhufan.id));
+  assert.deepEqual(parentsOf(anwen.id), parentsOf('rhunedd-ehefrau'));
   assert.ok(parentsOf(tegan.id).includes(anwen.id));
   assert.equal(family.partnerships.find(pair => pair.participantIds.includes(anwen.id)).status, 'widowed');
   assert.ok(!family.partnerships.some(pair => pair.participantIds.includes(rhufan.id)));

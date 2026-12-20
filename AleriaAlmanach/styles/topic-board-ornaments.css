@@ -1,0 +1,73 @@
+/* Spielplan. Die Schnitte halten Gravuren und Eckbeschläge in Originalproportionen. */
+.topic-board-dialog {
+  --board-card-frame: url("../public/assets/topic-board/spielkarte-v1.svg") 30 / 26px / 0 stretch;
+  --board-date-frame: url("../public/assets/topic-board/termin-v1.svg") 17 / 15px / 0 stretch;
+  --board-button-frame: url("../public/assets/topic-board/schalter-v1.svg") 14 / 12px / 0 stretch;
+  --board-field-frame: url("../public/assets/topic-board/schreibfeld-v1.svg") 9 / 9px / 0 stretch;
+  --board-button: linear-gradient(#fff9eb91, #dca75835), var(--hb-paper);
+  --board-selected: linear-gradient(#803c31b8, #4a211bd4), var(--hb-cover);
+  --board-input: linear-gradient(#fff9ecb8, #fff7e29c), var(--hb-paper);
+  --board-today-sign: url("../public/assets/topic-board/heute-v1.webp");
+  --board-duration-sign: url("../public/assets/topic-board/sanduhr-v1.webp");
+  --board-calendar-sign: url("../public/assets/topic-board/kalender-v1.webp");
+  --board-draft-sign: url("../public/assets/topic-board/entwurf-v1.webp");
+  --board-book-sign: url("../public/assets/topic-board/spielbuch-v1.webp");
+  --board-archive-sign: url("../public/assets/topic-board/archiv-v1.webp");
+  --board-pages-sign: url("../public/assets/topic-board/blaetter-v1.webp");
+  --board-star-sign: url("../public/assets/topic-board/stimme-v1.webp");
+  --board-quill-sign: url("../public/assets/topic-board/feder-v1.webp");
+  --board-check-sign: url("../public/assets/topic-board/gespielt-v1.webp");
+  --board-restore-sign: url("../public/assets/topic-board/zurueck-v1.webp");
+  --board-search-sign: url("../public/assets/topic-board/suche-v1.webp");
+  --board-category-sign: url("../public/assets/topic-board/masken-v1.webp");
+  --board-sort-sign: url("../public/assets/topic-board/sortieren-v1.webp");
+  --board-sync-sign: url("../public/assets/topic-board/verbindung-v1.webp");
+  --board-map-sign: url("../public/assets/topic-board/schauplatz-v1.webp");
+}
+
+:where(.topic-board-dialog) [data-topic-sign] {
+  display: inline-block;
+  flex: none;
+  width: 1.4rem;
+  height: 1.4rem;
+  vertical-align: middle;
+  background: var(--topic-sign) center / contain no-repeat;
+  pointer-events: none;
+}
+[data-topic-sign="clock"] { --topic-sign: var(--hb-icon-clock); }
+[data-topic-sign="scroll"] { --topic-sign: var(--hb-icon-scroll); }
+[data-topic-sign="plus"] { --topic-sign: var(--hb-icon-plus); }
+[data-topic-sign="close"] { --topic-sign: var(--hb-icon-close); }
+[data-topic-sign="arrow"] { --topic-sign: var(--hb-icon-arrow); }
+[data-topic-sign="people"] { --topic-sign: var(--hb-icon-people); }
+[data-topic-sign="compass"] { --topic-sign: var(--hb-icon-compass); }
+[data-topic-sign="home"] { --topic-sign: var(--hb-icon-home); }
+[data-topic-sign="gear"] { --topic-sign: var(--hb-icon-gear); }
+[data-topic-sign="sun"] { --topic-sign: var(--hb-icon-sun); }
+[data-topic-sign="filter"] { --topic-sign: var(--hb-icon-filter); }
+[data-topic-sign="lantern"] { --topic-sign: var(--hb-icon-lantern); }
+[data-topic-sign="path"] { --topic-sign: var(--hb-icon-path); }
+[data-topic-sign="today"] { --topic-sign: var(--board-today-sign); }
+[data-topic-sign="duration"] { --topic-sign: var(--board-duration-sign); }
+[data-topic-sign="calendar"] { --topic-sign: var(--board-calendar-sign); }
+[data-topic-sign="draft"] { --topic-sign: var(--board-draft-sign); }
+[data-topic-sign="book"] { --topic-sign: var(--board-book-sign); }
+[data-topic-sign="archive"] { --topic-sign: var(--board-archive-sign); }
+[data-topic-sign="pages"] { --topic-sign: var(--board-pages-sign); }
+[data-topic-sign="star"] { --topic-sign: var(--board-star-sign); }
+[data-topic-sign="quill"] { --topic-sign: var(--board-quill-sign); }
+[data-topic-sign="check"] { --topic-sign: var(--board-check-sign); }
+[data-topic-sign="restore"] { --topic-sign: var(--board-restore-sign); }
+[data-topic-sign="search"] { --topic-sign: var(--board-search-sign); }
+[data-topic-sign="category"] { --topic-sign: var(--board-category-sign); }
+[data-topic-sign="sort"] { --topic-sign: var(--board-sort-sign); }
+[data-topic-sign="sync"] { --topic-sign: var(--board-sync-sign); }
+[data-topic-sign="map"] { --topic-sign: var(--board-map-sign); }
+
+/* Fehlt ein gewähltes Bild, bleibt das Kapitelzeichen der Themenart sichtbar. */
+[data-topic-sign="theme-reise"] { --topic-sign: var(--board-map-sign); }
+[data-topic-sign="theme-hof"] { --topic-sign: var(--hb-icon-crown); }
+[data-topic-sign="theme-begegnung"] { --topic-sign: var(--hb-icon-people); }
+[data-topic-sign="theme-konflikt"] { --topic-sign: url("../public/assets/archive-handbook/werkzeuge/akte-klingen-v1.svg"); }
+[data-topic-sign="theme-alltag"] { --topic-sign: var(--board-category-sign); }
+[data-topic-sign="theme-anderes"] { --topic-sign: var(--board-draft-sign); }

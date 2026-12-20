@@ -1,3 +1,4 @@
+import { YSGELLFOR_WORK_LOCATIONS } from './ysgellfor-worksites.mjs';
 import { YSGELLFOR_MILITARY_INVESTIGATOR, YSGELLFOR_SERVICE_TREES } from './ysgellfor-assigned-services.mjs';
 import { YSGELLFOR_INN_LOCATION } from './ysgellfor-inn.mjs';
 import { YSGELLFOR_WATCH_TREES } from './ysgellfor-watch.mjs';
@@ -8,13 +9,13 @@ export const YSGELLFOR_LOCATIONS = [
     summary: 'Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung',
     history: [
       'Die Ysgellfor beaufsichtigten Zoll und Verkehr an diesem Straßenstück schon vor dem Ausbau der Befestigung. Seit dem Bau wohnen sie am Ort. Die Burg wurde nach den Beamten benannt, deren Arbeit den Durchgang und die Abgaben über Generationen geordnet hat.',
-      'Die Hauptstraße läuft gerade durch den befestigten Straßenabschnitt, mit einer Zollstation an jedem Ende. Eine unregelmäßig gezogene Holzpalisade umgibt den offenen Platz, den Vorratshof und die kleine südliche Hauptburg aus Stein. Jenseits der Palisade liegen Getreidestreifen, Brachen und Viehweiden.',
+      'Die Hauptstraße läuft gerade durch den befestigten Straßenabschnitt, mit einem blau gedeckten Zollhaus neben jedem Tor. Eine unregelmäßig gezogene Holzpalisade umgibt den offenen Platz, den Vorratshof und die kleine südliche Hauptburg aus Stein. Jenseits der Palisade liegen Getreidestreifen, Brachen und Viehweiden.',
       'Statthalter und Hauptmann Rhydric Argall hat die örtliche Obrigkeit. Er folgte 1738 auf den verstorbenen Burgherrn und lebt mit seinem Sohn und Knappen Perwyn auf der Burg. Die Ysgellfor besetzen die zivilen Ämter auch bei einem Wechsel des Hauptmanns.',
       'Wachvogt Maeron teilt die Ortswache in vier Ablösungen ein. Jede Besetzung hält beide Zollstationen, den Burghof, die Wachstube und die Straßenstreife im Blick. Die Wache prüft den Durchgang und leitet Fragen zu Abgaben an Rhiwallon weiter. Cefins Waffenknechte halten das Dienstgerät bereit und verstärken bei Bedarf eine Ablösung.',
-      'Kleine Fuhren der umliegenden Höfe und Lieferungen aus dem Nordosten, auch aus Bronhir und Bronfelen, gehen über Caer Ysgellfor nach Gwynthor. An der Annahme werden Gemüse, Fleisch, Obst, Holz, Felle, Weizen und anderes Getreide getrennt erfasst. Der Vorratshof hält die Ware bis zur Weiterfahrt bereit.',
+      'Kleine Fuhren der umliegenden Höfe und Lieferungen aus dem Nordosten, auch aus Bronhir und Bronfelen, gehen über Caer Ysgellfor nach Gwynthor. An der Annahme werden Gemüse, Fleisch, Obst, Holz, Felle, Weizen und anderes Getreide getrennt erfasst. Der Lagerhof unterhalb der Herberge hält die Ware bis zur Weiterfahrt bereit. Dort wird der Platz knapp. Gegenüber richten die Zimmerleute das Tragwerk für ein größeres, besser geschütztes Lagerhaus auf.',
       'Schreiber, Burschen und Mägde halten die Amtsarbeit und die Versorgung in Gang. Neben der Küche liegt die kleine Metzgerei, die mit Jäger Tegid zusammenarbeitet. Zur Burg gehören ein Arrest und der Zwinger für sechs Burghunde.',
       'Burgkaplan Abaelen betreut die kleine Kapelle. Er gibt die Arbeit an Kurator Neddyr und Akolyth Saithen weiter. Die beiden schweigenden Büßer pflegen das Gräberfeld am Burgrand.',
-      'An den Werkstätten und Höfen leben die Haelarn, Caeonwydd, Brynlaeth und Porthonnen. Brenor kommt vom Ackerhof zur Burgmetzgerei, Iwrwyn vom Vorratshof zur Schreibstube und Nerys vom Viehhof zum Südwesttor. Brenwyn lernt bei den Haelarn und kehrt nach Feierabend zu seiner Familie auf dem Ackerhof zurück.',
+      'Die Rhoslan wohnen am Gestüt neben dem Hundezwinger, die Nanthelyn an der Windmühle vor der Palisade. Die Porthonnen haben zwei Haushalte, einen am Lagerhof und einen an der Küferei. Brenor kommt vom Ackerhof zur Burgmetzgerei, Iwrwyn vom Vorratshof zur Schreibstube und Nerys vom Viehhof zum Südwesttor. Brenwyn lernt bei den Haelarn und kehrt nach Feierabend zu seiner Familie auf dem Ackerhof zurück.',
       `Talyfer Gwyllach ermittelt in örtlichen Fällen für Rhydric. ${YSGELLFOR_MILITARY_INVESTIGATOR.name} ist als militärischer Ermittler für Dienstvorfälle abgeordnet. Grenzgesandte Helygae Swyll hält den Schriftverkehr mit Gwynthor aufrecht und untersteht dort der Gesandtschaftsmeisterin Neala Wyrm.`
     ],
     stats: [['Lage', 'Östlicher Bannkreis Gwynthor · Hauptstraße'], ['Leitung', 'Rhydric Argall · seit 1738'],
@@ -67,6 +68,7 @@ export const YSGELLFOR_LOCATIONS = [
       'Kleine Ausbesserungen können Fuhrleute am Tor anfragen. Für längere Arbeiten vereinbaren die beiden eine Abholung. Steht ein beladener Wagen in der Remise, bespricht Celyn mit Briallen vorab, ob umgeladen und der Wagen in die Werkstatt gebracht werden muss.',
       'Mabon und Celyn sind verheiratet und wohnen neben ihren Werkstätten. Brenwyn lernt bei Mabon das Schmiedehandwerk und geht abends zurück auf den Ackerhof. Cyrwen ist bei Celyn in der Lehre und wohnt in der Werkstattunterkunft. Bei besonders schweren Aufträgen bestellen Mabon und Celyn bei Bedarf tagweise eine Hofhilfe.'
     ],
+    relatedPlaces: [['caer-ysgellfor-sattlerei', 'Sattlerei und Riemerei'], ['caer-ysgellfor-gestuet', 'Gestüt der Burg']],
     stats: [['Eisen', 'Mabon'], ['Holz und Wagen', 'Celyn'], ['Kundschaft', 'Höfe · Fuhrleute · Burg und Herberge']],
     hierarchy: [{ id: 'werkstatt', label: 'Werkstattbetrieb', levels: [
       ['Schmiede und Stellmacherei', ['mabon', 'celyn'], 2], ['Lehre an den beiden Werkplätzen', ['brenwyn', 'cyrwen'], 2],
@@ -82,8 +84,10 @@ export const YSGELLFOR_LOCATIONS = [
       'Briallen nimmt die vom Tor eingewiesenen Wagen an der Waage an und prüft Menge und Zustand der Fracht. Gwenonwy übernimmt die Angaben auf den Lieferzettel und vermerkt, ob die Ladung als Abgabe oder im Auftrag eines Lieferanten eingeht. Über strittige Mengen entscheidet Madog mit Rhiwallon.',
       'Angharad weist den Lagerplatz zu. Trockene Säcke kommen auf Unterlagen in den Kornspeicher. Obst und Gemüse stehen luftig, Fleisch kommt für die kurze Wartezeit in eine kühle Kammer. Holz und Felle bleiben in einem eigenen trockenen Abteil. Auffällige Ware bleibt bis zur Entscheidung getrennt.',
       'Lleuar hält die Gänge im Kornspeicher frei und Thalen stellt die Wagen an der Remise bereit. Iorwerth richtet die Säcke und Kisten in der Reihenfolge der nächsten Fahrt her. Bei mehreren gleichzeitigen Fuhren kann eine zusätzliche Ladehilfe dazukommen. Angharad gibt die Fuhre erst frei, wenn Gwenonwy die Ausgangsliste geprüft hat.',
+      'Bis das große Lagerhaus gegenüber fertig ist, nehmen Angharad und Briallen weiterhin alle Lieferungen hier unterhalb der Herberge an. Beschädigte Fässer bringt Lleuar zu seinem Bruder Dyric in die Küferei.',
       'Briallen wohnt mit ihrem Mann Iwrwyn und ihrem Bruder Lleuar am Vorratshof. Iwrwyn arbeitet in der Burgschreibstube. Thalen hat einen Platz in der Hofunterkunft. Nach der Arbeit trifft er sich gelegentlich mit Iorwerth und Tegan.'
     ],
+    relatedPlaces: [['caer-ysgellfor-lagerhaus-bau', 'Baustelle des Lagerhauses'], ['caer-ysgellfor-kueferei', 'Küferei der Porthonnen']],
     stats: [['Vorratswirtschaft', 'Madog und Angharad'], ['Annahme', 'Briallen · Gwenonwy'], ['Ziel', 'Gwynthor-Stadt']],
     hierarchy: [
       { id: 'annahme-lager', label: 'Annahme und Lager', levels: [
@@ -142,5 +146,6 @@ export const YSGELLFOR_LOCATIONS = [
       ['Ladenführung', ['anwen']], ['Lager, Packen und Verkauf', ['rhufan', 'tegan']]
     ] }],
     hierarchyNote: 'Anwen führt Laden und Kasse. Aus Tegans Verkaufs- und Fehlmengenliste macht sie die Bestellung. Rhufan prüft die eintreffende Ware gegen die Liste und füllt den Vorrat nach.'
-  }
+  },
+  ...YSGELLFOR_WORK_LOCATIONS
 ];

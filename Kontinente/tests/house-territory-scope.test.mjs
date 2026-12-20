@@ -90,7 +90,7 @@ test('Unterherrschaften führen alle eigenen registrierten Häuser, ohne ihre kl
 
 test('Ritterfürsten zeigen die ihrer Herrschaft zugeordneten Häuser und Familien', () => {
   for (const [key, expected] of [
-    ['gafyr', ['caws','chamois','gafyr','gofal','gostyn','mur','tlawd']],
+    ['gafyr', ['carn','caws','chamois','clogwyn','corn','craig','gafyr','gofal','gostyn','mur','tlawd']],
     ['saethwyr', ['chwedlonol','clawdd','eneiniog','hwylbren','macrell','penwaig','saethwyr']],
     ['wyrm', ['argall','blevis','brogar','cludwyr','crewe','glyn','jernigan','loer','rhyddid','talfryn','tarw','tynged','wyrm']],
   ]) {

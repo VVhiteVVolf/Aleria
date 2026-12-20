@@ -33,10 +33,6 @@ const aliases = {
   'blutstaub-intoxication': ['Blutstaub-Rausch']
 };
 const iconByName = new Map(Object.entries(aliases).flatMap(([id, variants]) => [id, ...variants].map(value => [normalize(value), id])));
-const resourceIcons = {
-  action: 'action', 'bonus-action': 'bonus-action', reaction: 'reaction', 'special-action': 'special-action',
-  'aura-focus': 'focus', focus: 'focus', inspiration: 'inspiration', 'mana-focus': 'mana', mana: 'mana'
-};
 
 function nameIcon(value) {
   const name = normalize(value);
@@ -65,7 +61,3 @@ export function getCombatConditionIconId(condition = {}) {
 export const getCombatConditionIconSource = condition => condition?.timedAction
   ? condition.icon || '../Magie/assets/zauberzeichen/zeichen/duration-v1.webp'
   : `${iconRoot}${getCombatConditionIconId(condition)}.webp`;
-export const getCombatResourceDiamond = resource => {
-  const id = resourceIcons[resource?.id] || (String(resource?.id || '').startsWith('spell-slot-') ? 'mana' : '');
-  return id ? `${iconRoot}${id}.webp` : '';
-};

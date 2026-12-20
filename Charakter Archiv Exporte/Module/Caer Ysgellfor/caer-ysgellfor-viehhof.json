@@ -1,7 +1,7 @@
 {
   "type": "aleria-module-package",
   "version": 1,
-  "exportedAt": "2026-11-29T00:00:00.000Z",
+  "exportedAt": "2026-12-20T00:00:00.000Z",
   "module": {
     "type": "aleria-module",
     "version": 1,
@@ -115,7 +115,7 @@
                     "nodes": [
                       {
                         "id": "viehhof-guto",
-                        "title": "Guto",
+                        "title": "Guto Brynlaeth",
                         "subtitle": "Viehwart",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
                         "text": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist. Er wohnt mit seiner Frau Nerys und seinem Bruder Saithwyn am Viehhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
@@ -128,17 +128,17 @@
                     "nodes": [
                       {
                         "id": "viehhof-saithwyn",
-                        "title": "Saithwyn",
+                        "title": "Saithwyn Brynlaeth",
                         "subtitle": "Stellvertretender Stallwart",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithwyn.webp",
                         "text": "<p>Saithwyn ist Gutos jüngerer Bruder. Er übernimmt die Stallrunde, wenn Guto mit einer Fuhre unterwegs ist. Im Herbst prüft er, welche Heuballen trocken genug für den Wintervorrat sind.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-saithwyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
                       },
                       {
                         "id": "viehhof-avelin",
-                        "title": "Avelin",
+                        "title": "Avelin Dolhelyg",
                         "subtitle": "Hilfe für Milchwirtschaft und Futter",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelin.webp",
-                        "text": "<p>Avelin übernimmt das Melken, spült die Gefäße und hält Futter für die nächste Runde bereit. Sie wohnt in der Hofunterkunft und ist mit Guto und Nerys befreundet.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-avelin\">Zur Figurenakte</a></p>"
+                        "text": "<p>Avelin übernimmt das Melken, spült die Gefäße und hält Futter für die nächste Runde bereit. Sie wohnt in der Hofunterkunft und ist mit Guto und Nerys befreundet.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-avelin\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-dolhelyg&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   },
@@ -159,7 +159,7 @@
                     "nodes": [
                       {
                         "id": "viehhof-mair",
-                        "title": "Mair",
+                        "title": "Mair Caeonwydd",
                         "subtitle": "Bäuerin am Ackerhof",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
                         "text": "<p>Mair bewirtschaftet die Beete und schmalen Ackerstücke am Rand des Ortes. Bei der Abgabe rechnet sie nach tatsächlichem Ertrag und hält den Hofbedarf von der lieferbaren Ernte getrennt. Sie lebt mit Brenor und ihren drei Kindern am Ackerhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-caeonwydd&amp;mode=view\">Zum Stammbaum</a></p>"
@@ -171,10 +171,10 @@
                     "nodes": [
                       {
                         "id": "viehhof-nerys",
-                        "title": "Nerys",
+                        "title": "Nerys Brynlaeth",
                         "subtitle": "Torwächterin",
                         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
-                        "text": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nerys\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
+                        "text": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof. Geburtsfamilie Ffynnonlas.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nerys\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-brynlaeth&amp;mode=view\">Zum Stammbaum</a></p>"
                       }
                     ]
                   }
@@ -203,7 +203,7 @@
             "companion-caer-ysgellfor-helyg",
             "companion-caer-ysgellfor-nedd"
           ],
-          "sessionIntro": "<p>Guto setzt am Stall einen neuen Gatterriegel ein. Saithwyn füllt die Tränke und Avelin stellt die Milcheimer zum Spülen bereit. Mair bringt Futter vom Ackerhof und Tegid hält auf dem Weg zum Vorratshof kurz am Zaun. Nerys kehrt nach ihrer Ablösung am Südwesttor auf den Hof zurück.</p><p><strong>Hier anzutreffen</strong> Guto, Tegid, Mair, Saithwyn, Avelin, Nerys.</p><p><strong>Burghunde</strong> <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-helyg\">Helyg</a>, <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-nedd\">Nedd</a>.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionIntro": "<p>Guto setzt am Stall einen neuen Gatterriegel ein. Saithwyn füllt die Tränke und Avelin stellt die Milcheimer zum Spülen bereit. Mair bringt Futter vom Ackerhof und Tegid hält auf dem Weg zum Vorratshof kurz am Zaun. Nerys kehrt nach ihrer Ablösung am Südwesttor auf den Hof zurück.</p><p><strong>Hier anzutreffen</strong> Guto Brynlaeth, Tegid Coedlas, Mair Caeonwydd, Saithwyn Brynlaeth, Avelin Dolhelyg, Nerys Brynlaeth.</p><p><strong>Burghunde</strong> <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-helyg\">Helyg</a>, <a href=\"/AleriaAlmanach/AleriaAlmanach.html?creature=companion-caer-ysgellfor-nedd\">Nedd</a>.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
           "sessionHint": "Kleiner Viehhof · Caer Ysgellfor",
           "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
           "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",

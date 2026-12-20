@@ -79,6 +79,22 @@ function relationNames(family, personId) {
   };
 }
 
+// The imported source snapshot is local to this figure. Only use its packaged
+// portrait for display, never to change the selected portrait or its URL.
+export function getImportedPortraitFallback(character) {
+  const sources = character?.genealogy?.sources;
+  for (const source of Array.isArray(sources) ? sources : []) {
+    if (!source?.fingerprint) continue;
+    try {
+      const path = resolveTreeAssetPath(JSON.parse(source.fingerprint)?.portrait);
+      if (/^\.\.\/Stammbäume\/assets\/images\/portraits\/[\w-]+\/[\w-]+\.(?:png|webp|jpe?g)$/i.test(path)) return path;
+    } catch {
+      // Older records may use a non-JSON fingerprint.
+    }
+  }
+  return '';
+}
+
 function sourceFingerprint(candidate) {
   return JSON.stringify({
     name: candidate.displayName,

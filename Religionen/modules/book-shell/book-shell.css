@@ -94,7 +94,7 @@
   .chapter-register { border-right: 0; border-bottom: 1px solid var(--faith-line); padding: 0 0 18px; margin-bottom: 30px; }
   .register-sticky { position: static; max-height: none; overflow: visible; }
   .register-heading { margin-bottom: 14px; }
-  .chapter-register nav { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; margin: 12px 0 0; }
+  .chapter-register nav { grid-template-columns: repeat(auto-fit, minmax(156px, 1fr)); gap: 4px 18px; margin: 12px 0 0; }
   .register-note, .back-to-top { display: none; }
   .codex-footer { flex-wrap: wrap; gap: 14px; margin-top: 36px; }
   .codex-footer a { margin-left: auto; }

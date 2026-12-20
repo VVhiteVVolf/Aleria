@@ -60,6 +60,7 @@
       "documentId": "caer-ysgellfor-aderys",
       "documentIds": [
         "caer-ysgellfor-aderys",
+        "caer-ysgellfor-aderys",
         "caer-ysgellfor-aderys"
       ],
       "documents": [
@@ -72,6 +73,11 @@
           "documentId": "caer-ysgellfor-aderys",
           "createdAt": "",
           "updatedAt": "2026-11-29T15:35:20.000Z"
+        },
+        {
+          "documentId": "caer-ysgellfor-aderys",
+          "createdAt": "",
+          "updatedAt": "2026-12-20T15:35:41.244Z"
         }
       ]
     },
@@ -87,13 +93,14 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/aderys.json",
-    "sourceExportedAt": "2026-11-29T15:35:20.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/aderys.json",
+    "sourceExportedAt": "2026-12-20T15:35:41.244Z",
     "sourceDocumentIds": [
+      "caer-ysgellfor-aderys",
       "caer-ysgellfor-aderys",
       "caer-ysgellfor-aderys"
     ],
-    "contentHash": "264c820de6eb42883f871e37191c510929bacea0af64d59f263cdc7ec42b4041"
+    "contentHash": "507ebe7c437aa2cee327df4417ca9aa642598ac9a9d90f1ece02745eade2b0bd"
   },
   "local": {
     "notes": "",
@@ -451,6 +458,11 @@
             "label": "Unsicher"
           }
         ]
+      },
+      {
+        "id": "caer-ysgellfor-aderys",
+        "name": "Aderys Gwenithen",
+        "updatedAt": "2026-12-20T15:35:41.244Z"
       }
     ]
   },

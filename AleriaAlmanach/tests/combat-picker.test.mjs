@@ -19,9 +19,10 @@ test('Angriffsliste zeigt vollständige kombinierte Kosten mit Mini-Icons und si
   const costs = getActionCostPresentation(actor, action);
   assert.deepEqual(costs.map(cost => [cost.resource.id, cost.amount]), [['action', 1], ['reaction', 1], ['special-action', 2]]);
   const html = renderActionPicker(actor, 'hit');
-  assert.match(html, /action\.png/);
-  assert.match(html, /reaction\.png/);
-  assert.match(html, /special-action\.png/);
+  for (const id of ['action', 'reaction', 'special-action']) {
+    assert.ok(html.includes(`/Magie/assets/zauberzeichen/zeichen/${id}-v1.webp`), id);
+  }
+  assert.doesNotMatch(html, /combat-profile-icons\//);
   assert.match(html, /&lt;Test&gt;/);
   assert.match(html, /aria-selected="true"/);
   assert.doesNotMatch(html, /onclick=/);

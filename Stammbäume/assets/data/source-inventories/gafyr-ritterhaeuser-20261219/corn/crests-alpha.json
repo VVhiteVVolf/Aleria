@@ -1,0 +1,35 @@
+{
+  "familyId": "haus-corn",
+  "source": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/corn/corn-wappen.jpg",
+  "sourceSha256": "2ca5d87662696c240d2d45185a687a833215df3699a4471618114e8cd8b14634",
+  "previous": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/corn/corn-wappen.jpg",
+  "active": "Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Corn/corn-wappen-v2.png",
+  "activeSha256": "0aceb85d6809e55963101bc2631cfba52159b4b339b8b272d2e25b41af916e89",
+  "dimensions": [
+    1258,
+    1258
+  ],
+  "sourceDimensions": [
+    1254,
+    1254
+  ],
+  "padding": [
+    2,
+    2
+  ],
+  "silhouetteBounds": [
+    8,
+    11,
+    1241,
+    1248
+  ],
+  "opaquePixels": 1183764,
+  "sourceMatte": "white",
+  "rgbUnchanged": true,
+  "alphaValues": [
+    0,
+    255
+  ],
+  "processing": "prepare-celtigerns-wacht-crests.py / prepare, normalize_emblem_alpha",
+  "whiteMatteFloor": 240
+}

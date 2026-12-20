@@ -1,0 +1,58 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/nia-gwenithen.json",
+  "character": {
+    "id": "caer-ysgellfor-nia-gwenithen",
+    "name": "Nia Gwenithen",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-nia-gwenithen",
+      "sources": [
+        {
+          "familyId": "haus-gwenithen",
+          "personId": "nia-gwenithen",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=nia-gwenithen",
+          "fingerprint": "{\"name\":\"Nia Gwenithen\",\"title\":\"Tischdecken und Brot richten\",\"birth\":\"1730\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nia-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Dyren Gwenithen\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "female",
+      "status": "alive",
+      "birth": "1730",
+      "death": "",
+      "houseId": "house-gwenithen",
+      "houseName": "Familie Gwenithen",
+      "familyRole": "core",
+      "portraitPlaceholder": "child",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "sioned-ehemann",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-sioned-ehemann",
+            "name": "Dyren Gwenithen"
+          },
+          {
+            "personId": "sioned-gwenithen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-sioned",
+            "name": "Sioned Gwenithen"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    }
+  }
+}

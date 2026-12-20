@@ -5,3 +5,21 @@
 @media print{.district-name-label,.remove-assignment,.venalys-target>header>button{display:none}.district-outlines{display:none}.society-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.government-grid{grid-template-columns:1fr}.venalys-map-label{font-size:7px;min-height:0}.assigned-houses>li{break-inside:avoid}}
 .district-name-editor{margin:20px 0}.district-name-editor .district-name-label{margin:0 0 10px}.district-name-editor>button{font-size:11px}.district-name-editor>p{margin:7px 0 0;color:var(--muted);font:10px/1.5 var(--sans)}@media print{.district-name-editor{display:none}}
 .unmapped-targets{grid-column:1/-1;margin-top:25px;padding-top:28px;border-top:1px solid var(--line)}.unmapped-targets>p{max-width:850px;color:var(--muted);font-size:15px}.unmapped-targets .seat-card{border-style:dashed}
+
+@media screen {
+  .venalys-workbench .venalys-map-label {
+    color: #392511;
+    font: 600 .79rem/1.25 var(--handbook-text);
+    width: max-content;
+    max-width: min(15rem, 80%);
+    border-color: #927047;
+    background: #fff7e6f5;
+    border-radius: 2px;
+  }
+  .venalys-workbench .district-label { color: #fff6de; background: #472b18f2; border-color: #f1d594; }
+  .venalys-workbench .venalys-map-label:is(:hover, .is-active) { color: white; background: #772f20; z-index: 1; }
+  .venalys-workbench [data-role="map-location"] { width: min(18rem, 100%); }
+  @media (max-width: 650px) {
+    .venalys-workbench [data-role="map-location"] { width: 100%; }
+  }
+}

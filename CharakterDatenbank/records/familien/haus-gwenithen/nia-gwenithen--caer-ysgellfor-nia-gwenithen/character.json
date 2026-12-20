@@ -32,7 +32,7 @@
           "Gwynthor"
         ],
         "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=nia-gwenithen",
-        "fingerprint": "{\"name\":\"Nia Gwenithen\",\"title\":\"Tischdecken und Brot richten\",\"birth\":\"1730\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nia-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Sioneds Ehemann\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Nia Gwenithen\",\"title\":\"Tischdecken und Brot richten\",\"birth\":\"1730\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nia-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Dyren Gwenithen\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}",
         "score": 1000
       }
     ],
@@ -61,6 +61,7 @@
       "documentIds": [
         "caer-ysgellfor-nia-gwenithen",
         "caer-ysgellfor-nia-gwenithen",
+        "caer-ysgellfor-nia-gwenithen",
         "caer-ysgellfor-nia-gwenithen"
       ],
       "documents": [
@@ -73,6 +74,11 @@
           "documentId": "caer-ysgellfor-nia-gwenithen",
           "createdAt": "",
           "updatedAt": "2026-11-29T15:35:20.000Z"
+        },
+        {
+          "documentId": "caer-ysgellfor-nia-gwenithen",
+          "createdAt": "",
+          "updatedAt": "2026-12-20T15:35:41.244Z"
         }
       ]
     },
@@ -88,14 +94,15 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/nia-gwenithen.json",
-    "sourceExportedAt": "2026-11-29T15:35:20.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/nia-gwenithen.json",
+    "sourceExportedAt": "2026-12-20T15:35:41.244Z",
     "sourceDocumentIds": [
+      "caer-ysgellfor-nia-gwenithen",
       "caer-ysgellfor-nia-gwenithen",
       "caer-ysgellfor-nia-gwenithen",
       "caer-ysgellfor-nia-gwenithen"
     ],
-    "contentHash": "10966ac6e3385a7f2e5811a498501b5549f001990e61456e4636c4b32286a312"
+    "contentHash": "1909a8376db37f3c7ab23e1aed7fe1f08cdc2a325dd8872c6108fd29b847872d"
   },
   "local": {
     "notes": "",
@@ -344,6 +351,57 @@
             "label": "Unsicher"
           }
         ]
+      },
+      {
+        "id": "caer-ysgellfor-nia-gwenithen",
+        "name": "Nia Gwenithen",
+        "updatedAt": "2026-12-20T15:35:41.244Z",
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-nia-gwenithen",
+          "sources": [
+            {
+              "familyId": "haus-gwenithen",
+              "personId": "nia-gwenithen",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-29T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=nia-gwenithen",
+              "fingerprint": "{\"name\":\"Nia Gwenithen\",\"title\":\"Tischdecken und Brot richten\",\"birth\":\"1730\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nia-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Dyren Gwenithen\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "sex": "female",
+          "status": "alive",
+          "birth": "1730",
+          "death": "",
+          "houseId": "house-gwenithen",
+          "houseName": "Familie Gwenithen",
+          "familyRole": "core",
+          "portraitPlaceholder": "child",
+          "tags": [],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "sioned-ehemann",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-sioned-ehemann",
+                "name": "Dyren Gwenithen"
+              },
+              {
+                "personId": "sioned-gwenithen",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-sioned",
+                "name": "Sioned Gwenithen"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        }
       }
     ]
   },
@@ -375,7 +433,7 @@
           "importedAt": "2026-11-29T00:00:00.000Z",
           "lastSyncedAt": "2026-11-29T00:00:00.000Z",
           "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=nia-gwenithen",
-          "fingerprint": "{\"name\":\"Nia Gwenithen\",\"title\":\"Tischdecken und Brot richten\",\"birth\":\"1730\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nia-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Sioneds Ehemann\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Nia Gwenithen\",\"title\":\"Tischdecken und Brot richten\",\"birth\":\"1730\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nia-gwenithen.webp\",\"portraitPlaceholder\":\"child\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Dyren Gwenithen\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}"
         }
       ],
       "sex": "female",
@@ -395,7 +453,7 @@
             "legitimacy": "legitimate",
             "certainty": "confirmed",
             "worldPersonId": "caer-ysgellfor-sioned-ehemann",
-            "name": "Sioneds Ehemann"
+            "name": "Dyren Gwenithen"
           },
           {
             "personId": "sioned-gwenithen",

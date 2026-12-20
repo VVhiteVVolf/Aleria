@@ -1,4 +1,5 @@
 import { iconGroups } from './icon-index.generated.mjs';
+import { getLegacyResourceSign } from '../../AleriaAlmanach/modules/combat/combat-resource-icons.js?v=20261218-oekonomie-v1';
 
 const preferred = { spell: 'Zauber', attack: 'Attacken', ability: 'Fähigkeiten', trait: 'Eigenschaften' };
 const tools = 'AleriaAlmanach/public/assets/archive-handbook/werkzeuge/';
@@ -12,7 +13,10 @@ const defaults = new Map([
 const titles = new Map(Object.entries({
   action: 'Aktion', 'bonus-action': 'Bonusaktion', reaction: 'Reaktion', 'special-action': 'Besondere Aktion',
   'combat-action': 'Kampfhandlung', 'magic-action': 'Zauberhandlung', 'aura-focus': 'Aurafokus',
-  duration: 'Dauer', range: 'Reichweite', 'saving-throw': 'Rettungswurf', concentration: 'Konzentration',
+  'pact-points': 'Paktpunkte', 'celestial-points': 'Celestiale Punkte', 'infernal-points': 'Infernale Punkte',
+  'spell-grade': 'Zaubergrad',
+  duration: 'Dauer', range: 'Reichweite', 'saving-throw': 'Rettungswurf', concentration: 'Konzentration', effect: 'Wirkung',
+  hit: 'Treffer', critical: 'Kritischer Treffer', miss: 'Verfehlt', failure: 'Patzer', self: 'Selbstwirkung', support: 'Unterstützung',
   'hit-points': 'Trefferpunkte', 'spell-slot-empty': 'Leerer Zauberplatz', 'spell-slot-full': 'Voller Zauberplatz',
   'sword-slash': 'Schwerthieb', parry: 'Parade', 'shield-guard': 'Schilddeckung', 'spear-thrust': 'Speerstoß',
   'bow-shot': 'Bogenschuss', 'axe-cleave': 'Axthieb', 'hammer-strike': 'Hammerschlag', 'harpoon-pull': 'Harpunenzug',
@@ -45,21 +49,29 @@ function normalize(text) {
 const byId = new Map();
 const byPath = new Map();
 const categories = new Map();
+// Alte Entwürfe behalten ihre Kennungen. Die Auswahl zeigt jedes aktuelle Ressourcenzeichen einmal.
+const legacyPaths = new Map();
 for (const [group, folder, files] of iconGroups) {
-  categories.set(group, (categories.get(group) || 0) + files.length);
   for (const [key, file, title, keywords] of files) {
     const id = 'ic-' + key;
     const source = folder + '/' + file;
+    byPath.set(source, id);
+    const replacement = getLegacyResourceSign(source)?.file;
+    if (replacement) {
+      legacyPaths.set(id, replacement.replace(/^\.\.\//, ''));
+      continue;
+    }
+    categories.set(group, (categories.get(group) || 0) + 1);
     const label = title || fileTitle(file);
     const src = '../../' + source.split('/').map(encodeURIComponent).join('/');
     const icon = Object.freeze({ id, src, label });
     byId.set(id, { icon, group, keywords, file });
-    byPath.set(source, id);
   }
 }
 
 export function iconFor(kind, iconId = '') {
-  const entry = byId.get(iconId);
+  const replacement = legacyPaths.get(iconId);
+  const entry = byId.get(replacement ? byPath.get(replacement) : iconId);
   if (entry) return entry.icon;
   const [path, name] = defaults.get(kind) || defaults.get('ability');
   return { id: '', src: '../../' + path, label: 'Platzhalter · ' + name };

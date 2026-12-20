@@ -20,6 +20,34 @@
       }),
     ]),
     data.familySection("Ritterhäuser", [
+      data.family("Carn", {
+        familyId: "haus-carn", housePage: "kleinehaeuser.html",
+        imageSrc: `${houseRoot}/Ritterliche/Carn/carn-wappen-v2.png`,
+        seat: "Gwynthor",
+        liege: "Gafyr",
+        rank: "Einfache Ritterfamilie",
+      }),
+      data.family("Clogwyn", {
+        familyId: "haus-clogwyn", housePage: "kleinehaeuser.html",
+        imageSrc: `${houseRoot}/Ritterliche/Clogwyn/clogwyn-wappen-v2.png`,
+        seat: "Morddwr",
+        liege: "Gafyr",
+        rank: "Einfache Ritterfamilie",
+      }),
+      data.family("Corn", {
+        familyId: "haus-corn", housePage: "kleinehaeuser.html",
+        imageSrc: `${houseRoot}/Ritterliche/Corn/corn-wappen-v2.png`,
+        seat: "Gwynthor und Mwyncairn",
+        liege: "Gafyr",
+        rank: "Einfache Ritterfamilie",
+      }),
+      data.family("Craig", {
+        familyId: "haus-craig", housePage: "kleinehaeuser.html",
+        imageSrc: `${houseRoot}/Ritterliche/Craig/craig-wappen-v2.png`,
+        seat: "Gwynthor und Carregfael",
+        liege: "Gafyr",
+        rank: "Einfache Ritterfamilie",
+      }),
       data.family("Tlawd", {
         familyId: "haus-tlawd", housePage: "kleinehaeuser.html",
         imageSrc: `${houseRoot}/haus-tlawd.png`,
@@ -90,7 +118,10 @@
         imageSrc: `${portraitRoot}/haus-gafyr/hywell-gafyr.jpg`,
         familyId: "haus-gafyr",
       }),
-      data.person("Schatten des Ritterfürsten", "..."),
+      data.person("Schatten des Ritterfürsten", "Deiniol Craig", {
+        familyId: "haus-craig",
+        imageSrc: `${portraitRoot}/haus-craig/template-person-1wdgm0x-g2-1-v1.jpg`,
+      }),
       data.person("Heroldin des Ritterfürsten", "Alicyn Gafyr", {
         imageSrc: `${portraitRoot}/haus-gafyr/alicyn-draig.jpg`,
         familyId: "haus-gafyr",
@@ -109,7 +140,16 @@
 
   const vassalGroups = Object.freeze([
     data.personGroup("Vasallen und Amtsträger", [
-      data.person("Vasall", "...", { seat: "Morddwr" }),
+      data.person("Kommandant der Küstenwache", "Morfan Clogwyn", {
+        seat: "Gwynthor", familyId: "haus-clogwyn",
+        imageSrc: `${portraitRoot}/haus-clogwyn/template-person-1pk087a-g2-1-v1.jpg`,
+        note: "Als Küstenkommandant der Gafyr berät er Sir Duncan in Seefragen.",
+      }),
+      data.person("Hauptmann von Morddwr", "Madryn Clogwyn", {
+        seat: "Morddwr", familyId: "haus-clogwyn",
+        imageSrc: `${portraitRoot}/haus-clogwyn/template-person-1pk087a-g3-2-v1.jpg`,
+        note: "Ältester Sohn und Erbe von Sir Morfan Clogwyn.",
+      }),
       data.person("Bürgermeister", "Goronvy Caws", {
         seat: "Gwaulwyn",
         familyId: "haus-caws",

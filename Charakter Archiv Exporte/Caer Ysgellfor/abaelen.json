@@ -7,17 +7,17 @@
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/abaelen.json",
   "character": {
     "id": "caer-ysgellfor-abaelen",
-    "name": "Abaelen",
+    "name": "Abaelen Llynor",
     "title": "Burgkaplan",
     "role": "Burgkaplan",
     "gender": "männlich",
     "age": 96,
     "birth": "1644",
     "race": "Mensch",
-    "origin": "Rheunwaith · Cenyr",
+    "origin": "Gwynthor · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelen.webp",
-    "bio": "Abaelen ist seit Langem blind und steht mit seinen sechsundneunzig Jahren noch aufrecht. Auf seinen schlichten Stab gestützt empfängt er Menschen, die in der Kapelle Ruhe oder ein Gespräch suchen. Er lehrt Neddyr und Saithen, die Aufgaben der Kapelle und das Gedenken an die Verstorbenen weiterzuführen.",
+    "bio": "Abaelen stammt aus der Buchbinder- und Schreiberfamilie Llynor in Gwynthor. Der sechsundneunzigjährige Kaplan ist seit Langem blind und steht noch aufrecht. Auf seinen schlichten Stab gestützt empfängt er Menschen, die in der Kapelle Ruhe oder ein Gespräch suchen. Er lehrt Neddyr und Saithen, die Aufgaben der Kapelle und das Gedenken an die Verstorbenen weiterzuführen. Sein Großneffe Gwaeden bindet ihm die Gebetbücher mit unterschiedlich geknoteten Lesebändern. An den Knoten ertastet der Kaplan den Beginn jedes Gebets.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-abaelen"
@@ -29,11 +29,11 @@
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
-      "pageTitle": "Abaelen",
+      "pageTitle": "Abaelen Llynor",
       "stats": [
         {
           "label": "Name",
-          "value": "Abaelen"
+          "value": "Abaelen Llynor"
         },
         {
           "label": "Alter 1740",
@@ -51,7 +51,7 @@
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelen.webp",
         "biographyTitle": "Burgkaplan",
-        "biographyText": "<p>Abaelen ist seit Langem blind und steht mit seinen sechsundneunzig Jahren noch aufrecht. Auf seinen schlichten Stab gestützt empfängt er Menschen, die in der Kapelle Ruhe oder ein Gespräch suchen. Er lehrt Neddyr und Saithen, die Aufgaben der Kapelle und das Gedenken an die Verstorbenen weiterzuführen.</p>",
+        "biographyText": "<p>Abaelen stammt aus der Buchbinder- und Schreiberfamilie Llynor in Gwynthor. Der sechsundneunzigjährige Kaplan ist seit Langem blind und steht noch aufrecht. Auf seinen schlichten Stab gestützt empfängt er Menschen, die in der Kapelle Ruhe oder ein Gespräch suchen. Er lehrt Neddyr und Saithen, die Aufgaben der Kapelle und das Gedenken an die Verstorbenen weiterzuführen. Sein Großneffe Gwaeden bindet ihm die Gebetbücher mit unterschiedlich geknoteten Lesebändern. An den Knoten ertastet der Kaplan den Beginn jedes Gebets.</p>",
         "documentsTitle": "Arbeitsort",
         "documents": [
           {

@@ -1,10 +1,12 @@
+import { observeMapLabels } from './map-label-layout.mjs';
 import {renderMapLabelReplacements} from './map-label-replacements.mjs';
 
 export function createClanMap({root,dialog,tooltip,getVariant,escape,onClan,
  assetUrl=path=>path,rankLabel=clan=>clan.rank||'Rang offen',imageSize=[4096,3365],
  hasBakedNames=variant=>Boolean(variant.bakedNames),rootClanLabel='Lehnsherr noch offen',
  caption=variant=>`Variante ${variant.number} · ${variant.file} · Wappen öffnen die Lehensdetails. Auf schmalen Bildschirmen die Karte seitlich verschieben.`}){
- const surfaces=[...root.querySelectorAll('[data-role="map-surface"]'),dialog.querySelector('[data-role="map-surface"]')];
+ const surfaces = new Set([...root.querySelectorAll('[data-role="map-surface"]'), dialog.querySelector('[data-role="map-surface"]')]);
+ const layoutNames = observeMapLabels(surfaces, '.city-name');
  let showCrests=true,showNames=true,zoom=1;
  function sizeOverview(){
   const [imageWidth,imageHeight]=getVariant().imageSize??imageSize;
@@ -12,6 +14,7 @@ export function createClanMap({root,dialog,tooltip,getVariant,escape,onClan,
   const surface=dialog.querySelector('[data-role="map-surface"]');
   surface.style.width=Math.max(240,width*zoom)+'px';
   dialog.querySelector('[data-role="zoom-label"]').textContent=zoom===1?'Ganze Karte':Math.round(zoom*100)+' %';
+  layoutNames();
  }
  function hideTooltip(){tooltip.hidden=true;}
  function surfaceMarkup(variant){

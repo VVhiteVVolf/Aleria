@@ -1,9 +1,6 @@
-import { HOUSE_AURDDEN_FAMILY } from './house-aurdden-family.js?v=20261202-aurdden-bank-portraits-v1';
-import { HOUSE_FFALS_FAMILY } from './house-ffals-family.js?v=20261109-ffals-real-v1';
-import { HOUSE_GWNIWR_FAMILY } from './house-gwniwr-family.js';
-import { HOUSE_HYFRYD_FAMILY } from './house-hyfryd-family.js';
-import { HOUSE_MELYN_FAMILY } from './house-melyn-family.js';
 import { HOUSE_DRAIG_FAMILY } from './house-draig-family.js?v=20261104-lore-fixes-v1';
+import { HOUSE_FFALS_FAMILY } from './house-ffals-family.js?v=20261109-ffals-real-v1';
+import { HOUSE_AURDDEN_FAMILY } from './house-aurdden-family.js?v=20261202-aurdden-bank-portraits-v1';
 import { HOUSE_HALENRHYD_FAMILY, HOUSE_CAEFFYN_FAMILY } from './gwynthor-horse-studs/stud-families.mjs';
 import { HOUSE_RUDDGRAEN_FAMILY } from './gwynthor-horse-resale/resale-family.mjs';
 import { HOUSE_GARRAEL_FAMILY } from './house-garrael-family.js';
@@ -19,10 +16,6 @@ import { HOUSE_ARWYDD_FAMILY } from './house-arwydd-family.js?v=hausbio-20260911
 import { HOUSE_ARD_CONBHRON_FAMILY } from './house-ard-conbhron-family.js';
 import { HOUSE_UI_TALAMH_FAMILY } from './house-ui-talamh-family.js';
 import { HOUSE_GAFYR_FAMILY } from './house-gafyr-family.js?v=hausbio-20260911c';
-import { HOUSE_CHAMOIS_FAMILY } from './house-chamois-family.js';
-import { HOUSE_BWACH_FAMILY } from './house-bwach-family.js';
-import { HOUSE_CLAWDD_FAMILY } from './house-clawdd-family.js';
-import { GWYNTHOR_NORTHERN_FARM_FAMILIES } from './gwynthor-northern-farm-families.js';
 import { HOUSE_WYRM_FAMILY } from './house-wyrm-family.js?v=gais-bio-20260912';
 import { HOUSE_SAETHWYR_FAMILY } from './house-saethwyr-family.js?v=anwyll-bio-20260912';
 import { HOUSE_DUBHAN_FAMILY } from './house-dubhan-family.js';
@@ -57,15 +50,23 @@ import { UATHNEACH_HOUSE_FAMILIES } from './uathneach-house-families.js?v=202611
 import { LOWER_KNIGHT_HOUSE_FAMILIES } from './lower-knight-house-families.js?v=armel-bio-20260912';
 import { ARTUS_STREBEN_HOUSE_FAMILIES } from './artus-streben-house-families.js';
 import { GWENDOLYNS_UFER_HOUSE_FAMILIES } from './gwendolyns-ufer-house-families.js';
-import { HOUSE_ANGOR_FAMILY } from './house-angor-family.js';
-import { HOUSE_GORWEL_FAMILY } from './house-gorwel-family.js';
-import { HOUSE_TYMESTL_FAMILY } from './house-tymestl-family.js';
 import { GWYNTHOR_COMMONER_HOUSE_FAMILIES } from './gwynthor-commoner-house-families.js?v=20261208-handwerksfamilien-v1';
 import { HOUSE_BRADRHITH_FAMILY } from './house-bradrhith-family.js';
 import { HOUSE_PERLLAN_FAMILY } from './house-perllan-family.js';
 import { HOUSE_GLYNMOR_FAMILY } from './house-glynmor-family.js';
+import { HOUSE_CHAMOIS_FAMILY } from './house-chamois-family.js';
+import { HOUSE_CARN_FAMILY } from './house-carn-family.js';
+import { HOUSE_CLOGWYN_FAMILY } from './house-clogwyn-family.js';
+import { HOUSE_CORN_FAMILY } from './house-corn-family.js';
+import { HOUSE_CRAIG_FAMILY } from './house-craig-family.js';
+import { HOUSE_CLAWDD_FAMILY } from './house-clawdd-family.js';
+import { HOUSE_BWACH_FAMILY } from './house-bwach-family.js';
+import { GWYNTHOR_NORTHERN_FARM_FAMILIES } from './gwynthor-northern-farm-families.js';
 import { HOUSE_MELOG_FAMILY } from './house-melog-family.js';
 import { HOUSE_PERT_FAMILY } from './house-pert-family.js';
+import { HOUSE_GWNIWR_FAMILY } from './house-gwniwr-family.js';
+import { HOUSE_HYFRYD_FAMILY } from './house-hyfryd-family.js';
+import { HOUSE_MELYN_FAMILY } from './house-melyn-family.js';
 import { HOUSE_VELTRANE_FAMILY } from './eleganz-family-records.js';
 import { HOUSE_FONTANI_FAMILY } from './house-fontani-family.js';
 import { HOUSE_RHWYD_FAMILY } from './house-rhwyd-family.js';
@@ -78,11 +79,14 @@ import { HOUSE_VALERUS_FAMILY } from './house-valerus-family.js';
 import { HOUSE_SELFAEN_FAMILY } from './house-selfaen-family.js';
 import { GWYNTHOR_SMALL_HOUSEHOLD_FAMILIES } from './gwynthor-small-households.js';
 import { CELTIGERNS_WACHT_SERVICE_FAMILIES } from './celtigerns-wacht-families/family-records.js';
+import { HOUSE_ANGOR_FAMILY } from './house-angor-family.js';
+import { HOUSE_GORWEL_FAMILY } from './house-gorwel-family.js';
+import { HOUSE_TYMESTL_FAMILY } from './house-tymestl-family.js';
 import { HOUSE_GWLANNOR_BRANCH_BASE, withCenyrFamilyBranches } from './cenyr-family-branches/expansion.js';
-import { withMarriageCounterpartPortraits } from './marriage-counterpart-portraits.js';
 import { GWYNTHOR_ERBSTREIT_FAMILIES } from './gwynthor-erbstreit/family-records.js';
 import { GWYNTHOR_FLEISCHSAMMLER_FAMILIES } from './gwynthor-fleischsammler/family-records.js';
 import { GWENITHEN_FAMILY } from './caer-ysgellfor/gwenithen-family.js';
+import { YSGELLFOR_KIN_FAMILIES } from './caer-ysgellfor/kin-families.js';
 import { MAESREN_FAMILY } from './caer-ysgellfor/maesren-family.js';
 import { YSGELLFOR_NEW_FAMILIES } from './caer-ysgellfor/resident-families.js';
 import { SEPT_CNEACAIL_FAMILY } from './sept-cneacail-family.js';
@@ -126,6 +130,7 @@ import { withHouseLoreCorrections } from '../modules/house-lore-corrections/hous
 import { withHouseLifeStatusCorrections } from '../modules/house-lore-corrections/house-life-status-corrections.js?v=20261104-content-lore-v1';
 
 import { withoutInheritedBiographyMaps, sourceMetadataProvenance } from './source-family-metadata-provenance.js';
+import { withMarriageCounterpartPortraits } from './marriage-counterpart-portraits.js';
 
 export { RETIRED_FAMILY_IDS } from '../modules/family-registry/family-id-aliases.js';
 const metadataProvenance = Object.create(null);
@@ -210,10 +215,10 @@ export const FAMILY_REGISTRY = Object.freeze([
   familyRecord({ id: 'haus-aurdden', title: 'Familie Aurdden', family: HOUSE_AURDDEN_FAMILY, type: 'commoner' }),
   familyRecord({ id: HOUSE_SELFAEN_FAMILY.document.id, title: HOUSE_SELFAEN_FAMILY.document.title, family: HOUSE_SELFAEN_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'haus-ffals', title: 'Familie Ffals', family: HOUSE_FFALS_FAMILY, type: 'commoner' }),
+  familyRecord({ id: 'pert', title: 'Familie Pert', family: HOUSE_PERT_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'gwniwr', title: 'Familie Gwniwr', family: HOUSE_GWNIWR_FAMILY, type: 'commoner' }),
   familyRecord({ id: HOUSE_HYFRYD_FAMILY.document.id, title: HOUSE_HYFRYD_FAMILY.document.title, family: HOUSE_HYFRYD_FAMILY, type: 'commoner' }),
   familyRecord({ id: HOUSE_MELYN_FAMILY.document.id, title: HOUSE_MELYN_FAMILY.document.title, family: HOUSE_MELYN_FAMILY, type: 'commoner' }),
-  familyRecord({ id: 'pert', title: 'Familie Pert', family: HOUSE_PERT_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'melog', title: 'Familie Melog', family: HOUSE_MELOG_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'perllan', title: 'Familie Perllan', family: HOUSE_PERLLAN_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'glynmor', title: 'Familie Glynmor', family: HOUSE_GLYNMOR_FAMILY, type: 'commoner' }),
@@ -251,8 +256,11 @@ export const FAMILY_REGISTRY = Object.freeze([
     family: HOUSE_GAFYR_FAMILY
   }),
   familyRecord({ id: 'haus-chamois', title: 'Haus Chamois', family: HOUSE_CHAMOIS_FAMILY }),
-  familyRecord({ id: 'haus-bwach', title: 'Haus Bwach', family: HOUSE_BWACH_FAMILY }),
+  ...[HOUSE_CARN_FAMILY, HOUSE_CLOGWYN_FAMILY, HOUSE_CORN_FAMILY, HOUSE_CRAIG_FAMILY].map(family => familyRecord({
+    id: family.document.id, title: family.document.title, family, type: 'lower-nobility'
+  })),
   familyRecord({ id: 'haus-clawdd', title: 'Haus Clawdd', family: HOUSE_CLAWDD_FAMILY, type: 'lower-nobility' }),
+  familyRecord({ id: 'haus-bwach', title: 'Haus Bwach', family: HOUSE_BWACH_FAMILY }),
   familyRecord({
     id: 'haus-gwefrydd',
     title: 'Haus Gwefrydd',
@@ -467,6 +475,9 @@ export const FAMILY_REGISTRY = Object.freeze([
   })),
   familyRecord({ id: MAESREN_FAMILY.document.id, title: MAESREN_FAMILY.document.title, family: MAESREN_FAMILY, type: 'commoner' }),
   familyRecord({ id: GWENITHEN_FAMILY.document.id, title: GWENITHEN_FAMILY.document.title, family: GWENITHEN_FAMILY, type: 'commoner' }),
+  ...YSGELLFOR_KIN_FAMILIES.map(family => familyRecord({
+    id: family.document.id, title: family.document.title, family, type: 'commoner'
+  })),
   ...YSGELLFOR_NEW_FAMILIES.map(({ family }) => familyRecord({
     id: family.document.id, title: family.document.title, family, type: 'commoner'
   })),

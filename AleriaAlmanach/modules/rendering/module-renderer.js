@@ -92,10 +92,15 @@ function getModulePortraitTabs(page) {
 }
 
 function buildModulePortraitTabBar(tabs, activeIndex = 0) {
+  const buttons = tabs.map((tab, index) => {
+    const active = index === activeIndex;
+    const name = tab.title ? ` aria-label="${escapeHtml(`${tab.label} ${tab.title}`)}"` : '';
+    return `<button class="module-portrait-tab${active ? ' active' : ''}" type="button" role="tab"
+      aria-selected="${active}" data-portrait-tab="${index}" title="${escapeHtml(tab.title || tab.label)}"${name}>${escapeHtml(tab.label)}</button>`;
+  });
   return `
     <div class="module-portrait-tab-bar" role="tablist">
-      ${tabs.map((tab, index) => `
-      <button class="module-portrait-tab${index === activeIndex ? ' active' : ''}" type="button" role="tab" aria-selected="${index === activeIndex}" data-portrait-tab="${index}" title="${escapeHtml(tab.label)}">${escapeHtml(tab.label)}</button>`).join('')}
+      ${buttons.join('')}
     </div>`;
 }
 

@@ -71,7 +71,6 @@
 .comment-action-choice:focus-visible { outline: 2px solid #846520; outline-offset: 2px; }
 .comment-action-choice img { object-fit: contain; }
 .skill-animal-speech-note { padding: .35rem .8rem; font-size: .72rem; color: #5b572b; background: #dfdfbf; }
-.skill-evaluation.is-challenge { max-width: 52rem; border-radius: .35rem; overflow: hidden; }
 @media (max-width: 600px) {
   .comment-entry.comment-entry-compact .comment-action-portrait { flex-basis: 2.3rem; width: 2.3rem; height: 2.3rem; }
   .comment-action-portrait > .comment-action-badge { width: 1.35rem; height: 1.35rem; right: -.35rem; }

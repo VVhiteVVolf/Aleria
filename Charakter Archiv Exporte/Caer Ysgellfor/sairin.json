@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/sairin.json",
+  "character": {
+    "id": "caer-ysgellfor-sairin",
+    "name": "Sairin Nanthelyn",
+    "title": "Müllerlehrling",
+    "role": "Müllerlehrling",
+    "gender": "weiblich",
+    "age": 17,
+    "birth": "1723",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sairin.webp",
+    "bio": "Sairin lernt bei ihrem Vater Neddric das Müllerhandwerk. Sie versieht die Säcke mit dem Zeichen des abliefernden Hofes und gleicht es bei der Abholung mit den Fuhrleuten ab.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-sairin"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-sairin",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Sairin Nanthelyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Sairin Nanthelyn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "17 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Müllerlehrling"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Windmühle des Müllers"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Windmühle des Müllers"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sairin.webp",
+        "biographyTitle": "Müllerlehrling",
+        "biographyText": "<p>Sairin lernt bei ihrem Vater Neddric das Müllerhandwerk. Sie versieht die Säcke mit dem Zeichen des abliefernden Hofes und gleicht es bei der Abholung mit den Fuhrleuten ab.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Windmühle des Müllers",
+            "text": "Getreide zu Mehl mahlen",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+          }
+        ]
+      }
+    }
+  }
+}

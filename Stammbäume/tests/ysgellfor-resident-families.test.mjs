@@ -2,22 +2,23 @@ import assert from 'node:assert/strict';
 import { access } from 'node:fs/promises';
 import test from 'node:test';
 import { auditFamilyChartLayoutPolicy } from '../assets/js/adapters/family-chart-layout-policy.js';
+import { birthHouseId } from '../assets/js/data/caer-ysgellfor/resident-names.js';
 import { YSGELLFOR_NEW_FAMILIES } from '../assets/js/data/caer-ysgellfor/resident-families.js';
 import { FAMILY_REGISTRY, getRegisteredFamily } from '../assets/js/data/families.registry.js';
 import { assertValidFamily, normalizeFamily } from '../assets/js/domain/family-schema.js';
 import { resolveRegisteredFamilyUpgrade } from '../assets/js/services/family-registry-upgrade.js';
 
 const households = [
-  { familyId: 'haus-haelarn', room: 'schmiede', couple: ['mabon', 'celyn'], start: '1729', births: [1692, 1703] },
+  { familyId: 'haus-haelarn', room: 'schmiede', relatives: 3, couple: ['mabon', 'celyn'], start: '1729', births: [1692, 1703] },
   { familyId: 'haus-caeonwydd', room: 'ackerhof', couple: ['mair', 'brenor'], start: '1721', births: [1694, 1691, 1722, 1723, 1726],
     children: ['gwenella', 'brenwyn', 'iwrban'] },
-  { familyId: 'haus-brynlaeth', room: 'viehhof', couple: ['guto', 'nerys'], start: '1735', births: [1706, 1709, 1711], brother: 'saithwyn' },
-  { familyId: 'haus-porthonnen', room: 'vorratshof', couple: ['briallen', 'iwrwyn'], start: '1728', births: [1702, 1701, 1709], brother: 'lleuar' }
+  { familyId: 'haus-brynlaeth', room: 'viehhof', relatives: 2, couple: ['guto', 'nerys'], start: '1735', births: [1706, 1709, 1711], brother: 'saithwyn' },
+  { familyId: 'haus-porthonnen', room: 'vorratshof', couple: ['briallen', 'iwrwyn'], start: '1728', births: [1702, 1701, 1709], brother: 'lleuar', relatives: 3 }
 ];
 
 test('the four small families use the existing genealogy, house biography and origin chart', () => {
   assert.deepEqual(YSGELLFOR_NEW_FAMILIES.map(({ locality }) => locality.familyId), households.map(({ familyId }) => familyId));
-  for (const { familyId, room, couple, start, births, children = [], brother } of households) {
+  for (const { familyId, room, couple, start, births, relatives = 0, children = [], brother } of households) {
     const { family, locality, roomKey, residents } = YSGELLFOR_NEW_FAMILIES.find(entry => entry.locality.familyId === familyId);
     const registered = getRegisteredFamily(familyId);
     assert.equal(roomKey, room);
@@ -26,7 +27,7 @@ test('the four small families use the existing genealogy, house biography and or
     assert.equal(family.document.houseProfile.seat, 'Caer Ysgellfor');
     assert.equal(family.document.emblem, locality.emblem);
     assert.equal(family.extensions.houseBiographyModule.house.crestImage, locality.emblem);
-    assert.equal(family.persons.length, residents.length + 4);
+    assert.equal(family.persons.length, residents.length + 4 + relatives);
     assert.deepEqual(assertValidFamily(family).diagnostics, []);
     assert.deepEqual(auditFamilyChartLayoutPolicy(family).issues, []);
 
@@ -40,7 +41,7 @@ test('the four small families use the existing genealogy, house biography and or
     const [head, spouse] = residents;
     assert.equal(head.lineageRole, 'head');
     assert.equal(spouse.familyRole, 'married');
-    assert.equal(spouse.houseId, '');
+    assert.equal(spouse.houseId, birthHouseId(spouse.key));
     const marriage = family.partnerships.find(partnership => partnership.status === 'active');
     assert.deepEqual(marriage.participantIds, [head.id, spouse.id]);
     assert.equal(marriage.start, start);
@@ -60,7 +61,8 @@ test('named current residents use one stable local world identity and never a na
   for (const { key, id, familyId, worldPersonId, name, portrait } of residents) {
     assert.equal(worldPersonId, `caer-ysgellfor-${key}`);
     const matches = FAMILY_REGISTRY.flatMap(({ family }) => family.persons.filter(person => person.worldPersonId === worldPersonId));
-    assert.deepEqual(matches.map(person => person.id), [id]);
+    const paired = ['mabon', 'celyn', 'mair', 'brenor', 'guto', 'nerys', 'briallen', 'iwrwyn'].includes(key);
+    assert.deepEqual(matches.map(person => person.id), paired ? [id, id] : [id]);
     assert.equal(matches[0].name, name);
     assert.equal(matches[0].portrait, portrait);
     assert(getRegisteredFamily(familyId).family.persons.some(person => person.id === id));
@@ -85,7 +87,7 @@ test('earlier marriages and their resident or historical spouses keep their own 
 
 test('Ysgellfor portraits complete the earlier family draft without relinking any spouse or overwriting local notes', async () => {
   const { family } = getRegisteredFamily('haus-ysgellfor');
-  assert.equal(family.extensions.sourceRevision, 3);
+  assert.equal(family.extensions.sourceRevision, 4);
   assert.deepEqual(assertValidFamily(family).diagnostics, []);
   const portrayed = family.persons.filter(person => person.portrait);
   assert.equal(portrayed.length, 11);
@@ -109,7 +111,7 @@ test('Ysgellfor portraits complete the earlier family draft without relinking an
   const upgraded = resolveRegisteredFamilyUpgrade(family, previous);
   const normalizedPrevious = normalizeFamily(previous);
   const originalPerson = id => upgraded.persons.find(person => person.id === id);
-  assert.equal(upgraded.extensions.sourceRevision, 3);
+  assert.equal(upgraded.extensions.sourceRevision, 4);
   assert.deepEqual(upgraded.partnerships, normalizedPrevious.partnerships);
   assert.deepEqual(upgraded.parentages, normalizedPrevious.parentages);
   assert.deepEqual(upgraded.persons.map(person => person.worldPersonId), previous.persons.map(person => person.worldPersonId));

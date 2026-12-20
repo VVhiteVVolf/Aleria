@@ -26,8 +26,7 @@
 .creature-dossier-vitals b { font-size: 1.25rem; color: #813537; }
 .creature-dossier-attributes, .creature-dossier-resources { display: flex; flex-wrap: wrap; gap: .5rem; margin: .7rem 0; }
 .creature-dossier-attributes span { font-size: .8rem; padding: .35rem .5rem; border-bottom: 1px solid var(--dossier-line); }
-.creature-dossier-resources span { display: inline-flex; align-items: center; gap: .35rem; padding: .45rem; border: 1px solid var(--dossier-line); font-size: .8rem; background: #fbf3df; }
-.creature-dossier-resources img { width: 18px; height: 18px; object-fit: contain; }
+.creature-dossier-resources > span { display: inline-flex; align-items: center; gap: .35rem; padding: .45rem; border: 1px solid var(--dossier-line); font-size: .8rem; background: #fbf3df; }
 .creature-dossier-source { color: var(--dossier-muted); font-size: .75rem; line-height: 1.5; }
 .creature-dossier h3 { margin: 1rem 0 .55rem; color: #80383a; font-size: 1rem; }
 .creature-dossier-attacks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .6rem; }

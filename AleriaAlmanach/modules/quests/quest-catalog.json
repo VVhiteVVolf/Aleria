@@ -210,8 +210,8 @@
       "folder": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor",
       "config": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/template.config.js",
       "images": {
-        "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp",
-        "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp"
+        "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v7.webp",
+        "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v7.webp"
       },
       "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/data.json",
       "link": "karte.html?map=caer-ysgellfor",
@@ -3378,6 +3378,38 @@
     {
       "id": "caer-ysgellfor-kraemerladen",
       "title": "Maesrens Reisebedarf"
+    },
+    {
+      "id": "caer-ysgellfor-gestuet",
+      "title": "Gestüt der Burg"
+    },
+    {
+      "id": "caer-ysgellfor-sattlerei",
+      "title": "Sattlerei und Riemerei"
+    },
+    {
+      "id": "caer-ysgellfor-baeckerei",
+      "title": "Bäckerei"
+    },
+    {
+      "id": "caer-ysgellfor-kueferei",
+      "title": "Küferei"
+    },
+    {
+      "id": "caer-ysgellfor-schafott",
+      "title": "Schafott und Pranger"
+    },
+    {
+      "id": "caer-ysgellfor-lagerhaus-bau",
+      "title": "Großes Lagerhaus im Bau"
+    },
+    {
+      "id": "caer-ysgellfor-zimmerei",
+      "title": "Zimmerer und Baumeister"
+    },
+    {
+      "id": "caer-ysgellfor-muehle",
+      "title": "Windmühle des Müllers"
     },
     {
       "id": "castell-ysgellfor",
@@ -7984,6 +8016,186 @@
       "id": "caer-ysgellfor-kraemerladen::session:caer-ysgellfor-maesren-kraemerladen",
       "title": "Maesrens Reisebedarf · Ladenstube von Maesrens Reisebedarf",
       "moduleId": "caer-ysgellfor-kraemerladen"
+    },
+    {
+      "id": "caer-ysgellfor-gestuet",
+      "title": "Gestüt der Burg",
+      "moduleId": "caer-ysgellfor-gestuet"
+    },
+    {
+      "id": "caer-ysgellfor-gestuet::page:ueberblick",
+      "title": "Gestüt der Burg · Gestüt der Burg",
+      "moduleId": "caer-ysgellfor-gestuet"
+    },
+    {
+      "id": "caer-ysgellfor-gestuet::page:hierarchie",
+      "title": "Gestüt der Burg · Hierarchie · Gestüt der Burg",
+      "moduleId": "caer-ysgellfor-gestuet"
+    },
+    {
+      "id": "caer-ysgellfor-gestuet::page:gestuet-dienste",
+      "title": "Gestüt der Burg · Stall und Aufzucht",
+      "moduleId": "caer-ysgellfor-gestuet"
+    },
+    {
+      "id": "caer-ysgellfor-gestuet::session:caer-ysgellfor-gestuet",
+      "title": "Gestüt der Burg · Am Fohlengatter",
+      "moduleId": "caer-ysgellfor-gestuet"
+    },
+    {
+      "id": "caer-ysgellfor-sattlerei",
+      "title": "Sattlerei und Riemerei",
+      "moduleId": "caer-ysgellfor-sattlerei"
+    },
+    {
+      "id": "caer-ysgellfor-sattlerei::page:ueberblick",
+      "title": "Sattlerei und Riemerei · Sattlerei und Riemerei",
+      "moduleId": "caer-ysgellfor-sattlerei"
+    },
+    {
+      "id": "caer-ysgellfor-sattlerei::page:hierarchie",
+      "title": "Sattlerei und Riemerei · Hierarchie · Sattlerei und Riemerei",
+      "moduleId": "caer-ysgellfor-sattlerei"
+    },
+    {
+      "id": "caer-ysgellfor-sattlerei::page:sattlerei-dienste",
+      "title": "Sattlerei und Riemerei · Anprobe und Riemenarbeit",
+      "moduleId": "caer-ysgellfor-sattlerei"
+    },
+    {
+      "id": "caer-ysgellfor-sattlerei::session:caer-ysgellfor-sattlerei",
+      "title": "Sattlerei und Riemerei · An der Sattlerbank",
+      "moduleId": "caer-ysgellfor-sattlerei"
+    },
+    {
+      "id": "caer-ysgellfor-baeckerei",
+      "title": "Bäckerei",
+      "moduleId": "caer-ysgellfor-baeckerei"
+    },
+    {
+      "id": "caer-ysgellfor-baeckerei::page:ueberblick",
+      "title": "Bäckerei · Bäckerei",
+      "moduleId": "caer-ysgellfor-baeckerei"
+    },
+    {
+      "id": "caer-ysgellfor-baeckerei::page:hierarchie",
+      "title": "Bäckerei · Hierarchie · Bäckerei",
+      "moduleId": "caer-ysgellfor-baeckerei"
+    },
+    {
+      "id": "caer-ysgellfor-baeckerei::session:caer-ysgellfor-baeckerei",
+      "title": "Bäckerei · Am heißen Backofen",
+      "moduleId": "caer-ysgellfor-baeckerei"
+    },
+    {
+      "id": "caer-ysgellfor-kueferei",
+      "title": "Küferei",
+      "moduleId": "caer-ysgellfor-kueferei"
+    },
+    {
+      "id": "caer-ysgellfor-kueferei::page:ueberblick",
+      "title": "Küferei · Küferei",
+      "moduleId": "caer-ysgellfor-kueferei"
+    },
+    {
+      "id": "caer-ysgellfor-kueferei::page:hierarchie",
+      "title": "Küferei · Hierarchie · Küferei",
+      "moduleId": "caer-ysgellfor-kueferei"
+    },
+    {
+      "id": "caer-ysgellfor-kueferei::page:kueferei-dienste",
+      "title": "Küferei · Fässer und Bottiche",
+      "moduleId": "caer-ysgellfor-kueferei"
+    },
+    {
+      "id": "caer-ysgellfor-kueferei::session:caer-ysgellfor-kueferei",
+      "title": "Küferei · Bei der Wasserprobe",
+      "moduleId": "caer-ysgellfor-kueferei"
+    },
+    {
+      "id": "caer-ysgellfor-schafott",
+      "title": "Schafott und Pranger",
+      "moduleId": "caer-ysgellfor-schafott"
+    },
+    {
+      "id": "caer-ysgellfor-schafott::page:ueberblick",
+      "title": "Schafott und Pranger · Schafott und Pranger",
+      "moduleId": "caer-ysgellfor-schafott"
+    },
+    {
+      "id": "caer-ysgellfor-schafott::page:hierarchie",
+      "title": "Schafott und Pranger · Hierarchie · Schafott und Pranger",
+      "moduleId": "caer-ysgellfor-schafott"
+    },
+    {
+      "id": "caer-ysgellfor-schafott::session:caer-ysgellfor-schafott",
+      "title": "Schafott und Pranger · Vor den Stufen des Schafotts",
+      "moduleId": "caer-ysgellfor-schafott"
+    },
+    {
+      "id": "caer-ysgellfor-lagerhaus-bau",
+      "title": "Großes Lagerhaus im Bau",
+      "moduleId": "caer-ysgellfor-lagerhaus-bau"
+    },
+    {
+      "id": "caer-ysgellfor-lagerhaus-bau::page:ueberblick",
+      "title": "Großes Lagerhaus im Bau · Großes Lagerhaus im Bau",
+      "moduleId": "caer-ysgellfor-lagerhaus-bau"
+    },
+    {
+      "id": "caer-ysgellfor-lagerhaus-bau::page:hierarchie",
+      "title": "Großes Lagerhaus im Bau · Hierarchie · Großes Lagerhaus im Bau",
+      "moduleId": "caer-ysgellfor-lagerhaus-bau"
+    },
+    {
+      "id": "caer-ysgellfor-lagerhaus-bau::session:caer-ysgellfor-lagerhaus-bau",
+      "title": "Großes Lagerhaus im Bau · Unter dem ersten Binder",
+      "moduleId": "caer-ysgellfor-lagerhaus-bau"
+    },
+    {
+      "id": "caer-ysgellfor-zimmerei",
+      "title": "Zimmerer und Baumeister",
+      "moduleId": "caer-ysgellfor-zimmerei"
+    },
+    {
+      "id": "caer-ysgellfor-zimmerei::page:ueberblick",
+      "title": "Zimmerer und Baumeister · Zimmerer und Baumeister",
+      "moduleId": "caer-ysgellfor-zimmerei"
+    },
+    {
+      "id": "caer-ysgellfor-zimmerei::page:hierarchie",
+      "title": "Zimmerer und Baumeister · Hierarchie · Zimmerer und Baumeister",
+      "moduleId": "caer-ysgellfor-zimmerei"
+    },
+    {
+      "id": "caer-ysgellfor-zimmerei::session:caer-ysgellfor-zimmerei",
+      "title": "Zimmerer und Baumeister · Auf dem Abbundplatz",
+      "moduleId": "caer-ysgellfor-zimmerei"
+    },
+    {
+      "id": "caer-ysgellfor-muehle",
+      "title": "Windmühle des Müllers",
+      "moduleId": "caer-ysgellfor-muehle"
+    },
+    {
+      "id": "caer-ysgellfor-muehle::page:ueberblick",
+      "title": "Windmühle des Müllers · Windmühle des Müllers",
+      "moduleId": "caer-ysgellfor-muehle"
+    },
+    {
+      "id": "caer-ysgellfor-muehle::page:hierarchie",
+      "title": "Windmühle des Müllers · Hierarchie · Windmühle des Müllers",
+      "moduleId": "caer-ysgellfor-muehle"
+    },
+    {
+      "id": "caer-ysgellfor-muehle::page:muehle-dienste",
+      "title": "Windmühle des Müllers · Korn und Mahlgang",
+      "moduleId": "caer-ysgellfor-muehle"
+    },
+    {
+      "id": "caer-ysgellfor-muehle::session:caer-ysgellfor-muehle",
+      "title": "Windmühle des Müllers · Vor der Mühlentür",
+      "moduleId": "caer-ysgellfor-muehle"
     },
     {
       "id": "castell-ysgellfor",

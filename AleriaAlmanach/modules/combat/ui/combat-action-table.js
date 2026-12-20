@@ -1,8 +1,8 @@
 import { handleCombatImageError } from './combat-presentation-icons.js?v=20261215-combat-icons-v1';
-import { getActionGroups } from './combat-action-card.js?v=20261215-combat-icons-v1';
-import { escapeActionHtml as escape } from './combat-action-choice.js?v=20261215-combat-icons-v1';
-import { arsenalFavorites, matchesArsenalChoice, getArsenalSectionCounts } from './combat-arsenal-model.js?v=20261215-combat-icons-v1';
-import { renderArsenalSections, renderArsenalNavigation, renderArsenalDetail, renderArsenalResources } from './combat-arsenal-view.js?v=20261215-combat-icons-v1';
+import { getActionGroups } from './combat-action-card.js?v=20261218-oekonomie-v1';
+import { escapeActionHtml as escape } from './combat-action-choice.js?v=20261218-oekonomie-v1';
+import { arsenalFavorites, matchesArsenalChoice, getArsenalSectionCounts } from './combat-arsenal-model.js?v=20261218-oekonomie-v1';
+import { renderArsenalSections, renderArsenalNavigation, renderArsenalDetail, renderArsenalResources } from './combat-arsenal-view.js?v=20261218-oekonomie-v1';
 
 export function renderActionTable(actor, selectedId, groups = getActionGroups(actor)) {
   const sections = [...groups.entries()].filter(([, actions]) => actions.length);

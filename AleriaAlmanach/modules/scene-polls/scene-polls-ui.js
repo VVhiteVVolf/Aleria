@@ -1,5 +1,6 @@
 function renderScenePollIcon(src = SCENE_POLL_ICON_URL) {
-  return `<img src="${sanitizeImageSrc(src || SCENE_POLL_ICON_URL)}" alt="" loading="lazy" decoding="async">`;
+  const artwork = src && src !== SCENE_POLL_ICON_URL ? src : './public/assets/archive-handbook/werkzeuge/scroll-v1.webp';
+  return `<img src="${sanitizeImageSrc(artwork)}" alt="" loading="lazy" decoding="async">`;
 }
 
 function renderScenePollVoterStack(pollInput) {
@@ -191,19 +192,19 @@ function ensureScenePollDialog() {
     <div class="scene-poll-dialog">
       <header>
         <div><small>Szenenabstimmung</small><h2 data-scene-poll-dialog-title>Abstimmung anlegen</h2></div>
-        <button type="button" data-scene-poll-action="close-dialog" aria-label="Abstimmung schliessen">x</button>
+        <button type="button" data-scene-poll-action="close-dialog" aria-label="Abstimmung schließen">x</button>
       </header>
       <div class="scene-poll-dialog-body">
         <section>
-          <label for="scene-poll-title">Ueberschrift</label>
+          <label for="scene-poll-title">Überschrift</label>
           <input id="scene-poll-title" type="text" maxlength="90" placeholder="Vorlage zur Abstimmung">
         </section>
         <section>
           <label for="scene-poll-question">Thema / Frage</label>
-          <textarea id="scene-poll-question" rows="3" placeholder="Soll das Haus Draig die Buendnisverhandlungen fortfuehren?"></textarea>
+          <textarea id="scene-poll-question" rows="3" placeholder="Soll das Haus Draig die Bündnisverhandlungen fortführen?"></textarea>
         </section>
         <section>
-          <label for="scene-poll-flavour">Flavourtext</label>
+          <label for="scene-poll-flavour">Begleittext</label>
           <textarea id="scene-poll-flavour" rows="3" placeholder="Kurzer Kontext zur Abstimmung."></textarea>
         </section>
         <section class="scene-poll-dialog-options">
@@ -214,7 +215,7 @@ function ensureScenePollDialog() {
         </section>
         <section>
           <label class="scene-poll-check"><input id="scene-poll-anonymous" type="checkbox"> Anonyme Abstimmung</label>
-          <p>Offen zeigt, welche Figur wofuer gestimmt hat. Anonym zeigt nur Summen.</p>
+          <p>Offen zeigt, welche Figur wofür gestimmt hat. Anonym zeigt nur Summen.</p>
         </section>
         <section>
           <label>Vorschau</label>

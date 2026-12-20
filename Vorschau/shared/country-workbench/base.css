@@ -1,4 +1,5 @@
 @import url('../../../shared/layout/responsive-widths.css');
+@import url('./handbook.css?v=20261220');
 
 :root{--paper:#f7f3e8;--ink:#202b35;--muted:#65717b;--line:#cec7b6;--accent:#2c4e65;--silver:#e0e4e6;--sans:Arial,Helvetica,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:85px}body{margin:0;background:#dce0df;color:var(--ink);font:17px/1.75 Georgia,serif}button,select{font:13px/1.4 var(--sans)}button{cursor:pointer;border:1px solid #b9b9ae;border-radius:3px;background:#fbf8ef;color:var(--ink);padding:10px 14px;min-height:40px}button:hover{background:#e4e8e7}button:disabled{opacity:.5;cursor:default}button.primary,button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}a{color:inherit}button:focus-visible,a:focus-visible,select:focus-visible{outline:3px solid #b2824d;outline-offset:3px}[hidden]{display:none}

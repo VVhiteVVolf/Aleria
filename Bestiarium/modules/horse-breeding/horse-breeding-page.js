@@ -10,7 +10,7 @@ import {
   localBreedingInterpretation,
   requestBreedingInterpretation
 } from './horse-breeding-ai.js';
-import { createHorseBreedingStore } from './horse-breeding-store.js';
+import { createHorseBreedingStore } from './horse-breeding-store.js?v=20261220-gestuetsbuch-v4';
 
 const root = document.querySelector('[data-horse-breeding]');
 
@@ -19,7 +19,8 @@ if (root) {
   const data = JSON.parse(dataElement?.textContent || '{"breeds":[],"crossings":[]}');
   const breedsById = new Map(data.breeds.map(breed => [breed.id, breed]));
   const knownCrossings = indexHorseCrossings(data.crossings);
-  const store = createHorseBreedingStore(window.localStorage);
+  const store = createHorseBreedingStore();
+  const storeError = root.querySelector('[data-role="store-error"]');
   const form = root.querySelector('[data-role="breeding-form"]');
   const mareSelect = form.elements.mare;
   const sireSelect = form.elements.sire;
@@ -36,11 +37,21 @@ if (root) {
     legacyCrossings = {};
   }
   const state = {
-    stored: store.mergeCustomCrossNames(normalizeLegacyHorseCrossings(legacyCrossings, data.breeds)),
+    stored: { records: [], customCrossNames: {} },
     current: null,
     interpretationRevision: 0,
     interpretationController: null
   };
+
+  try {
+    state.stored = store.read();
+    if (legacyCrossings && Object.keys(legacyCrossings).length) {
+      state.stored = store.mergeCustomCrossNames(normalizeLegacyHorseCrossings(legacyCrossings, data.breeds));
+    }
+  } catch {
+    storeError.textContent = 'Die lokalen Aufzeichnungen konnten nicht vollständig geladen werden. Der Rechner bleibt verfügbar.';
+    storeError.hidden = false;
+  }
 
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, character => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
@@ -67,11 +78,18 @@ if (root) {
 
   function updatePair() {
     const { mare, sire } = getSelectedPair();
+    if (state.current && (state.current.mare !== mare || state.current.sire !== sire)) {
+      cancelInterpretation();
+      state.current = null;
+      resultElement.hidden = true;
+      resultElement.replaceChildren();
+    }
     renderParentPreview('mare', mare);
     renderParentPreview('sire', sire);
     const pairKey = horsePairKey(mare?.id, sire?.id);
     const valid = Boolean(pairKey);
     calculateButton.disabled = !valid;
+    crossNameInput.value = valid ? getCrossName(pairKey) : '';
     if (!mare || !sire) {
       pairNote.textContent = 'Wähle zwei verschiedene Rassen.';
       return;
@@ -82,7 +100,6 @@ if (root) {
     }
     const customName = state.stored.customCrossNames[pairKey];
     const known = knownCrossings.get(pairKey);
-    crossNameInput.value = getCrossName(pairKey);
     pairNote.textContent = customName
       ? `Eigener Kreuzungsname: ${customName}${known ? ` · überliefert als ${known.name}` : ''}.`
       : known
@@ -101,16 +118,22 @@ if (root) {
     const crossingNote = result.crossing?.note || 'Eine noch offene Blutlinie, deren Eigenarten erst weitere Nachzuchten bestätigen können.';
     const established = result.crossing?.establishedBreed || 'Noch keine gefestigte Rasse';
 
-    resultElement.innerHTML = `<header class="breeding-result-header"><div><p class="eyebrow">Neu berechneter Zuchtbucheintrag</p><h3>${escapeHtml(displayName)}</h3></div><div class="breeding-result-meta"><span>${escapeHtml(mare.name)} × ${escapeHtml(sire.name)}</span><span>${crossName ? escapeHtml(crossName) : 'Kreuzung noch unbenannt'}</span></div></header><div class="breeding-result-body"><div><p class="eyebrow">Anlagen des Fohlens</p><div class="breeding-stat-list">${statRows}</div></div><aside class="breeding-result-summary"><p class="eyebrow">Züchterische Einordnung</p><div class="breeding-traits">${traits}</div><dl><div><dt>Lebensspanne</dt><dd>${escapeHtml(result.lifespan.label)}</dd></div><div><dt>Fohlenwert</dt><dd>${escapeHtml(formatHorseCurrency(result.priceRange.minCopper))} – ${escapeHtml(formatHorseCurrency(result.priceRange.maxCopper))}</dd></div><div><dt>Güte</dt><dd>${escapeHtml(result.priceRange.quality)}</dd></div><div><dt>Gefestigte Linie</dt><dd>${escapeHtml(established)}</dd></div><div><dt>Überlieferung</dt><dd>${escapeHtml(crossingNote)}</dd></div></dl></aside></div><section class="breeding-interpretation"><p class="eyebrow">Deutung durch Owain Draig · <span data-role="interpretation-source">wird angefragt</span></p><h4>Was das Blut verspricht</h4><p data-role="interpretation-text">Owain prüft den neuen Eintrag …</p></section><div class="breeding-result-actions"><button class="ink-button" type="button" data-action="save-record">Ins Zuchtbuch eintragen</button><button class="breeding-secondary-button" type="button" data-action="reroll">Dasselbe Paar neu berechnen</button></div>`;
+    resultElement.innerHTML = `<header class="breeding-result-header"><div><p class="eyebrow">Neu berechneter Zuchtbucheintrag</p><h3 data-role="foal-title">${escapeHtml(displayName)}</h3></div><div class="breeding-result-meta"><span>${escapeHtml(mare.name)} × ${escapeHtml(sire.name)}</span><span data-role="foal-cross">${crossName ? escapeHtml(crossName) : 'Kreuzung noch unbenannt'}</span></div></header><div class="breeding-result-body"><div><p class="eyebrow">Anlagen des Fohlens</p><div class="breeding-stat-list">${statRows}</div></div><aside class="breeding-result-summary"><p class="eyebrow">Züchterische Einordnung</p><div class="breeding-traits">${traits}</div><dl><div><dt>Lebensspanne</dt><dd>${escapeHtml(result.lifespan.label)}</dd></div><div><dt>Fohlenwert</dt><dd>${escapeHtml(formatHorseCurrency(result.priceRange.minCopper))} – ${escapeHtml(formatHorseCurrency(result.priceRange.maxCopper))}</dd></div><div><dt>Güte</dt><dd>${escapeHtml(result.priceRange.quality)}</dd></div><div><dt>Gefestigte Linie</dt><dd>${escapeHtml(established)}</dd></div><div><dt>Überlieferung</dt><dd>${escapeHtml(crossingNote)}</dd></div></dl></aside></div><section class="breeding-interpretation"><p class="eyebrow">Deutung durch Owain Draig · <span data-role="interpretation-source">wird angefragt</span></p><h4>Was das Blut verspricht</h4><p data-role="interpretation-text">Owain prüft den neuen Eintrag …</p></section><div class="breeding-result-actions"><p data-role="save-error" role="alert" hidden></p><button class="ink-button" type="button" data-action="save-record">Ins Zuchtbuch eintragen</button><button class="breeding-secondary-button" type="button" data-action="reroll">Dasselbe Paar neu berechnen</button></div>`;
     resultElement.hidden = false;
     resultElement.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
   }
 
-  async function interpretCurrentResult(payload) {
+  function cancelInterpretation() {
+    state.interpretationRevision++;
     state.interpretationController?.abort();
+    state.interpretationController = null;
+  }
+
+  async function interpretCurrentResult(payload) {
+    cancelInterpretation();
     const controller = new AbortController();
     state.interpretationController = controller;
-    const revision = ++state.interpretationRevision;
+    const revision = state.interpretationRevision;
     const timeoutId = window.setTimeout(() => controller.abort(), 25000);
     let interpretation;
     let source = 'KI-Deutung';
@@ -131,6 +154,33 @@ if (root) {
     if (sourceElement) sourceElement.textContent = source;
   }
 
+  function readFoalText() {
+    return {
+      foalName: form.elements.foalName.value.trim(),
+      crossName: crossNameInput.value.trim(),
+      notes: form.elements.notes.value.trim()
+    };
+  }
+
+  function syncFoalText() {
+    const payload = state.current;
+    if (!payload || resultElement.querySelector('[data-action="save-record"]').disabled) return;
+    const text = readFoalText();
+    const crossChanged = text.crossName !== payload.crossName;
+    Object.assign(payload, text);
+    resultElement.querySelector('[data-role="foal-title"]').textContent = text.foalName || text.crossName
+      || `Fohlen aus ${payload.mare.name} und ${payload.sire.name}`;
+    if (crossChanged) {
+      // The interpretation can quote the former cross name. Keep the existing roll.
+      cancelInterpretation();
+      payload.interpretation = localBreedingInterpretation(payload);
+      payload.interpretationSource = 'lokale Archivdeutung';
+      resultElement.querySelector('[data-role="foal-cross"]').textContent = text.crossName || 'Kreuzung noch unbenannt';
+      resultElement.querySelector('[data-role="interpretation-text"]').textContent = payload.interpretation;
+      resultElement.querySelector('[data-role="interpretation-source"]').textContent = payload.interpretationSource;
+    }
+  }
+
   function calculateCurrentPair() {
     const { mare, sire } = getSelectedPair();
     const pairKey = horsePairKey(mare?.id, sire?.id);
@@ -139,9 +189,7 @@ if (root) {
     const payload = {
       mare,
       sire,
-      foalName: form.elements.foalName.value.trim(),
-      crossName: crossNameInput.value.trim(),
-      notes: form.elements.notes.value.trim(),
+      ...readFoalText(),
       result: calculateFoal(mare, sire, { crossing })
     };
     state.current = payload;
@@ -163,7 +211,10 @@ if (root) {
   }
 
   function saveCurrentResult(button) {
-    if (!state.current) return;
+    if (!state.current || button.disabled) return;
+    const { mare, sire } = getSelectedPair();
+    if (mare !== state.current.mare || sire !== state.current.sire) return updatePair();
+    syncFoalText();
     const payload = state.current;
     const pairKey = payload.result.pairKey;
     const record = {
@@ -184,9 +235,16 @@ if (root) {
       interpretation: payload.interpretation || localBreedingInterpretation(payload),
       interpretationSource: payload.interpretationSource || 'lokale Archivdeutung'
     };
-    state.stored = store.addRecord(record);
     const knownName = knownCrossings.get(pairKey)?.name || '';
-    state.stored = store.setCustomCrossName(pairKey, payload.crossName === knownName ? '' : payload.crossName);
+    const error = resultElement.querySelector('[data-role="save-error"]');
+    try {
+      state.stored = store.addRecord(record, { crossNameOverride: payload.crossName === knownName ? '' : payload.crossName });
+    } catch {
+      error.textContent = 'Nicht gespeichert. Prüfe den freien Browserspeicher und die Speicherberechtigung. Der Wurf bleibt zum erneuten Speichern erhalten.';
+      error.hidden = false;
+      return;
+    }
+    error.hidden = storeError.hidden = true;
     button.disabled = true;
     button.textContent = 'Im Zuchtbuch vermerkt';
     renderRecords();
@@ -213,7 +271,7 @@ if (root) {
         if (namedOnly && !known && !customName) return '<td class="breeding-matrix-empty-cell">·</td>';
         const name = customName || known?.name || '–';
         const kind = customName ? 'custom' : known ? 'known' : 'open';
-        const label = `${mare.name} mit ${sire.name}: ${known?.name || customName || 'unbenannt'}`;
+        const label = `${mare.name} mit ${sire.name}: ${customName || known?.name || 'unbenannt'}`;
         return `<td><button class="breeding-matrix-cell breeding-matrix-cell--${kind}" type="button" data-action="select-cross" data-mare-id="${escapeHtml(mare.id)}" data-sire-id="${escapeHtml(sire.id)}" aria-label="${escapeHtml(label)}">${escapeHtml(name)}</button></td>`;
       }).join('');
       return `<tr><th scope="row">${escapeHtml(mare.name)}</th>${cells}</tr>`;
@@ -232,6 +290,7 @@ if (root) {
   });
 
   root.addEventListener('input', event => {
+    if (event.target.form === form && ['foalName', 'crossName', 'notes'].includes(event.target.name)) syncFoalText();
     if (event.target.matches('[data-role="matrix-search"]')) renderMatrix();
   });
 
@@ -241,7 +300,14 @@ if (root) {
     if (action.dataset.action === 'save-record') saveCurrentResult(action);
     if (action.dataset.action === 'reroll') form.requestSubmit();
     if (action.dataset.action === 'delete-record') {
-      state.stored = store.removeRecord(action.dataset.recordId);
+      try {
+        state.stored = store.removeRecord(action.dataset.recordId);
+        storeError.hidden = true;
+      } catch {
+        storeError.textContent = 'Löschen fehlgeschlagen. Der Eintrag bleibt erhalten.';
+        storeError.hidden = false;
+        return;
+      }
       renderRecords();
     }
     if (action.dataset.action === 'select-cross') {

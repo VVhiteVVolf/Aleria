@@ -4,7 +4,7 @@ import { sanitizeCharacterCombatProfile } from '../modules/combat/combat-profile
 import { createCharacterLevelUpPlan, previewCharacterLevelUp } from '../modules/combat/combat-level-up-model.js';
 import { getLearningChoices, filterLearningChoices } from '../modules/character-development/learning-choices.js';
 import { renderLearningRow } from '../modules/character-development/learning-markup.js';
-import { updateDevelopmentPlan } from '../modules/character-development/development-plan-input.js';
+import { isCommittedDevelopmentInput, updateDevelopmentPlan } from '../modules/character-development/development-plan-input.js';
 import { getBalanceLabel, handleDevelopmentAction, renderDevelopmentSelections } from '../modules/character-development/development-overview.js';
 import { renderDevelopmentBalance } from '../modules/character-development/development-ui.js';
 import { getDevelopmentAttackCatalog } from '../modules/character-development/development-purchases.js';
@@ -19,6 +19,18 @@ const makeProfile = () => sanitizeCharacterCombatProfile({
 });
 const choose = (plan, dataset, checked = true, value = '') =>
   assert.equal(updateDevelopmentPlan(plan, { dataset, checked, value }), true);
+
+test('Fokuswechsel erkennt bereits verarbeitete Zahlen- und Sucheingaben', () => {
+  const plan = { targetLevel: 3, development: { startingPoints: 0 }, traitSearch: 'Mana' };
+  const level = { type: 'number', dataset: { levelUpPath: 'targetLevel' }, value: '5' };
+  assert.equal(isCommittedDevelopmentInput(plan, level), false);
+  updateDevelopmentPlan(plan, level);
+  assert.equal(isCommittedDevelopmentInput(plan, level), true);
+  assert.equal(isCommittedDevelopmentInput(plan, { ...level, value: '' }), false);
+  assert.equal(isCommittedDevelopmentInput(plan, { ...level, dataset: { levelUpPath: 'development.startingPoints' }, value: '0' }), true);
+  assert.equal(isCommittedDevelopmentInput(plan, { type: 'search', dataset: { levelUpPath: 'traitSearch' }, value: 'Mana' }), true);
+  assert.equal(isCommittedDevelopmentInput(plan, { type: 'checkbox', dataset: { developmentPurchase: 'lernen' } }), false);
+});
 
 test('Balance zeigt das Vorzeichen und erlaubt alle drei Ergebnisse', () => {
   const profile = makeProfile();

@@ -50,7 +50,7 @@ function ensureTopicBoardDialog() {
   overlay.setAttribute('aria-labelledby', 'topic-board-title');
   overlay.innerHTML = globalThis.AleriaTopicBoardOverview.renderShell();
   overlay.addEventListener('error', event => {
-    if (event.target.matches?.('.topic-board-cast-member img')) event.target.hidden = true;
+    if (event.target.matches?.('.topic-board-cast-member img, .topic-board-card-icon img')) event.target.hidden = true;
   }, true);
   document.body.appendChild(overlay);
   return overlay;
@@ -95,8 +95,8 @@ function renderTopicBoardSummaryMeta(proposal) {
     proposal.timeframe ? { icon: 'clock', value: proposal.timeframe } : null,
     proposal.location ? { icon: 'map', value: proposal.location } : null,
     travel.enabled && travel.totalDays !== null
-      ? { icon: 'calendar', value: `${travel.totalDays} ${travel.totalDays === 1 ? 'Tag' : 'Tage'} Reise` }
-      : (proposal.duration ? { icon: 'calendar', value: proposal.duration } : null),
+      ? { icon: 'duration', value: `${travel.totalDays} ${travel.totalDays === 1 ? 'Tag' : 'Tage'} Reise` }
+      : (proposal.duration ? { icon: 'duration', value: proposal.duration } : null),
     proposal.vehicle ? { icon: 'path', value: proposal.vehicle } : null
   ].filter(Boolean).slice(0, 3);
   if (!items.length) return '<span class="topic-board-summary-meta-empty">Planung noch offen</span>';
@@ -106,7 +106,7 @@ function renderTopicBoardSummaryMeta(proposal) {
 function renderTopicBoardMeta(proposal) {
   const items = [
     proposal.timeframe ? { icon: 'clock', label: 'Zeit', value: proposal.timeframe } : null,
-    proposal.duration ? { icon: 'calendar', label: 'Dauer', value: proposal.duration } : null,
+    proposal.duration ? { icon: 'duration', label: 'Dauer', value: proposal.duration } : null,
     proposal.location ? { icon: 'map', label: 'Ort', value: proposal.location } : null
   ].filter(Boolean);
   if (!items.length && !proposal.vehicle) return '';
@@ -139,8 +139,8 @@ function renderTopicBoardProposalCard(input, options = {}) {
       <span>${viewerVoted ? 'Deine Stimme' : 'Würde ich gern spielen'}</span>
       <strong>${proposal.voteCount}</strong>
     </button>`}
-    <button type="button" data-topic-board-action="edit" data-topic-board-id="${topicBoardEscape(proposal.id)}">Bearbeiten</button>
-    <button type="button" data-topic-board-action="${archived ? 'restore' : 'archive'}" data-topic-board-id="${topicBoardEscape(proposal.id)}">${archived ? 'Wieder öffnen' : 'Gespielt <span data-topic-sign="check" aria-hidden="true"></span>'}</button>
+    <button type="button" data-topic-board-action="edit" data-topic-board-id="${topicBoardEscape(proposal.id)}"><span data-topic-sign="quill" aria-hidden="true"></span>Bearbeiten</button>
+    <button type="button" data-topic-board-action="${archived ? 'restore' : 'archive'}" data-topic-board-id="${topicBoardEscape(proposal.id)}"><span data-topic-sign="${archived ? 'restore' : 'check'}" aria-hidden="true"></span>${archived ? 'Wieder öffnen' : 'Gespielt'}</button>
   </div>`;
   const summaryTag = preview ? 'div' : 'button';
   const summaryAttributes = preview
@@ -149,14 +149,14 @@ function renderTopicBoardProposalCard(input, options = {}) {
   return `<article class="topic-board-card${archived ? ' is-archived' : ''}${preview ? ' is-preview' : ''}${expanded ? ' is-expanded' : ''}" data-topic-board-card="${topicBoardEscape(proposal.id)}" data-topic-board-timing="${archived ? 'archived' : getTopicBoardScheduleTimingCopy(proposal.schedule).state}">
     <${summaryTag} class="topic-board-card-summary"${summaryAttributes}>
       <span class="topic-board-card-icon">
-        ${themeIcon
-          ? `<img src="${themeIcon}" alt="" loading="lazy" decoding="async">`
-          : `<span aria-hidden="true">${topicBoardEscape(topicBoardInitial(getTopicBoardCategoryLabel(proposal.category)))}</span>`}
+        ${themeIcon ? `<img src="${themeIcon}" alt="" loading="lazy" decoding="async">` : ''}
+        <span data-topic-sign="theme-${topicBoardEscape(proposal.category)}" aria-hidden="true"></span>
       </span>
       <span class="topic-board-summary-copy">
-        <span class="topic-board-card-kicker">${topicBoardEscape(getTopicBoardCategoryLabel(proposal.category))}</span>
-        <span class="topic-board-card-title" role="heading" aria-level="3">${topicBoardEscape(proposal.title || 'Neuer Themenvorschlag')}</span>
-        ${archived ? '<span class="topic-board-archive-stamp">Gespielt & archiviert</span>' : ''}
+        <span class="topic-board-card-heading">
+          <span class="topic-board-card-kicker">${topicBoardEscape(getTopicBoardCategoryLabel(proposal.category))}</span>
+          <span class="topic-board-card-title" role="heading" aria-level="3">${topicBoardEscape(proposal.title || 'Neuer Themenvorschlag')}</span>
+        </span>
         <span class="topic-board-summary-excerpt">${excerpt}</span>
         <span class="topic-board-summary-meta">${renderTopicBoardSummaryMeta(proposal)}</span>
       </span>
@@ -215,8 +215,8 @@ function renderTopicBoardList() {
     <h3>${filtered ? 'Keine passenden Plays' : (state.view === TOPIC_BOARD_STATUS_ARCHIVED ? 'Eure Geschichten warten noch' : 'Euer nächstes Kapitel wartet')}</h3>
     <p>${filtered ? 'Passe die Filter an oder setze sie zurück.' : (state.view === TOPIC_BOARD_STATUS_ARCHIVED ? 'Gespielte Plays erscheinen später hier.' : 'Haltet eine Idee für euren nächsten gemeinsamen Play fest.')}</p>
     ${filtered
-      ? '<button type="button" data-topic-board-action="clear-list-filters">Filter zurücksetzen</button>'
-      : (state.view === TOPIC_BOARD_STATUS_OPEN ? '<button type="button" data-topic-board-action="open-editor">Ersten Play festhalten</button>' : '')}
+      ? '<button type="button" data-topic-board-action="clear-list-filters"><span data-topic-sign="restore" aria-hidden="true"></span> Filter zurücksetzen</button>'
+      : (state.view === TOPIC_BOARD_STATUS_OPEN ? '<button type="button" data-topic-board-action="open-editor"><span data-topic-sign="quill" aria-hidden="true"></span> Ersten Play festhalten</button>' : '')}
   </div>`;
 }
 
@@ -247,7 +247,7 @@ function renderTopicBoardIconField(kind, label, iconUrl) {
       ${safeIcon ? `<img src="${safeIcon}" alt="" loading="lazy" decoding="async">` : '<span data-topic-sign="star" aria-hidden="true"></span>'}
     </div>
     <div><strong>${topicBoardEscape(label)}</strong><small>${safeIcon ? 'Icon gewählt' : 'Noch kein Icon gewählt'}</small></div>
-    <button type="button" data-topic-board-action="pick-icon" data-topic-board-icon-target="${kind}">Iconverzeichnis</button>
+    <button type="button" data-topic-board-action="pick-icon" data-topic-board-icon-target="${kind}"><span data-topic-sign="category" aria-hidden="true"></span> Iconverzeichnis</button>
     ${safeIcon ? `<button class="topic-board-icon-clear" type="button" data-topic-board-action="clear-icon" data-topic-board-icon-target="${kind}" aria-label="${topicBoardEscape(label)} entfernen"><span data-topic-sign="close" aria-hidden="true"></span></button>` : ''}
   </div>`;
 }
@@ -347,12 +347,12 @@ function openTopicBoardEditor(proposalId = '') {
       <button type="button" data-topic-board-action="close-editor" aria-label="Editor schließen"><span data-topic-sign="close" aria-hidden="true"></span></button>
     </header>
       <nav class="topic-board-editor-sections" role="tablist" aria-label="Bearbeitungsbereiche">
-        <button type="button" role="tab" id="topic-tab-content" aria-controls="topic-panel-content" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="content">Inhalt</button>
-        <button type="button" role="tab" id="topic-tab-participants" aria-controls="topic-panel-participants" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="participants">Personen <span data-topic-board-selected-count>0</span></button>
-        <button type="button" role="tab" id="topic-tab-schedule" aria-controls="topic-panel-schedule" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="schedule">Termin</button>
-        <button type="button" role="tab" id="topic-tab-travel" aria-controls="topic-panel-travel" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="travel">Reise</button>
-        <button type="button" role="tab" id="topic-tab-appearance" aria-controls="topic-panel-appearance" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="appearance">Gestaltung</button>
-        <button type="button" role="tab" id="topic-tab-preview" aria-controls="topic-panel-preview" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="preview">Vorschau</button>
+        <button type="button" role="tab" id="topic-tab-content" aria-controls="topic-panel-content" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="content"><span data-topic-sign="draft" aria-hidden="true"></span><span>Inhalt</span></button>
+        <button type="button" role="tab" id="topic-tab-participants" aria-controls="topic-panel-participants" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="participants"><span data-topic-sign="people" aria-hidden="true"></span><span>Personen <span data-topic-board-selected-count>0</span></span></button>
+        <button type="button" role="tab" id="topic-tab-schedule" aria-controls="topic-panel-schedule" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="schedule"><span data-topic-sign="calendar" aria-hidden="true"></span><span>Termin</span></button>
+        <button type="button" role="tab" id="topic-tab-travel" aria-controls="topic-panel-travel" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="travel"><span data-topic-sign="map" aria-hidden="true"></span><span>Reise</span></button>
+        <button type="button" role="tab" id="topic-tab-appearance" aria-controls="topic-panel-appearance" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="appearance"><span data-topic-sign="category" aria-hidden="true"></span><span>Gestaltung</span></button>
+        <button type="button" role="tab" id="topic-tab-preview" aria-controls="topic-panel-preview" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="preview"><span data-topic-sign="book" aria-hidden="true"></span><span>Vorschau</span></button>
       </nav>
     <div class="topic-board-form-scroll">
       <div class="topic-board-planning-slot topic-board-field-wide" data-topic-board-planning-slot="schedule" data-topic-board-editor-section="schedule"></div>
@@ -364,7 +364,7 @@ function openTopicBoardEditor(proposalId = '') {
       <label class="topic-board-field"><span>Dauer (Freitext)</span><input name="duration" type="text" maxlength="${TOPIC_BOARD_LIMITS.meta}" value="${topicBoardEscape(proposal?.duration || '')}" placeholder="2–3 Tage Fahrt"></label>
       <label class="topic-board-field"><span>Ort / Ziel</span><input name="location" type="text" maxlength="${TOPIC_BOARD_LIMITS.meta}" value="${topicBoardEscape(proposal?.location || '')}" placeholder="Abergwint"></label>
       <label class="topic-board-field topic-board-field-wide"><span>Worum geht es?</span><textarea name="description" rows="4" maxlength="${TOPIC_BOARD_LIMITS.description}" placeholder="Beschreibe den Aufhänger, offene Fragen und mögliche Beteiligte …">${topicBoardEscape(proposal?.description || '')}</textarea></label>
-      <button class="topic-board-continue topic-board-field-wide" type="button" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="participants">Weiter zur Besetzung →</button>
+      <button class="topic-board-continue topic-board-field-wide" type="button" data-topic-board-action="scroll-editor-section" data-topic-board-editor-section-target="participants"><span data-topic-sign="people" aria-hidden="true"></span> Weiter zur Besetzung <span data-topic-sign="arrow" aria-hidden="true"></span></button>
       </section>
       <section class="topic-board-form-section topic-board-field-wide" data-topic-board-editor-section="appearance">
         <div class="topic-board-section-intro"><span>Gestaltung</span><h4>Gib dem Faden ein Gesicht.</h4><p>Wähle ein passendes Symbol und bei Bedarf ein Reisegefährt.</p></div>
@@ -388,7 +388,7 @@ function openTopicBoardEditor(proposalId = '') {
     <footer>
       <div class="topic-board-form-status" data-topic-board-form-status role="status"></div>
       <div class="topic-board-form-actions">
-        <button type="button" data-topic-board-action="close-editor">Abbrechen</button>
+        <button type="button" data-topic-board-action="close-editor"><span data-topic-sign="restore" aria-hidden="true"></span> Abbrechen</button>
         <button class="topic-board-save-button" type="submit" data-topic-board-action="submit">${proposal ? 'Speichern' : 'Eintragen'}</button>
       </div>
     </footer>
@@ -482,7 +482,7 @@ function setTopicBoardFormStatus(message = '', type = 'info') {
 async function mountTopicBoardParticipants(editor, proposal) {
   const host = editor.querySelector('[data-people-picker]');
   try {
-    const { mountParticipantPicker } = await import('./topic-board-participants.mjs?v=20260911');
+    const { mountParticipantPicker } = await import('./topic-board-participants.mjs?v=20261220-spielplan-v1');
     if (!host.isConnected) return;
     _topicBoardParticipantPicker = mountParticipantPicker(host, {
       characters: getTopicBoardCharacters().map(character => ({ ...character, portrait: getTopicBoardCharacterPortrait(character) })),
@@ -501,7 +501,7 @@ async function mountTopicBoardParticipants(editor, proposal) {
   } catch (error) {
     if (!host.isConnected) return;
     host.setAttribute('aria-busy', 'false');
-    host.innerHTML = '<p>Die Personenauswahl konnte nicht geladen werden.</p><button type="button" data-topic-board-action="retry-participants">Erneut versuchen</button>';
+    host.innerHTML = '<p>Die Personenauswahl konnte nicht geladen werden.</p><button type="button" data-topic-board-action="retry-participants"><span data-topic-sign="restore" aria-hidden="true"></span> Erneut versuchen</button>';
     console.error('Personenauswahl der Themenwand:', error);
   }
 }

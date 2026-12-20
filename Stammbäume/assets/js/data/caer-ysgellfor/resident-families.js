@@ -1,3 +1,7 @@
+import { FAMILY_STORIES, householdHistory } from './family-stories.js';
+import { birthHouses, nameInTree } from './resident-names.js';
+import { addBirthBranch, relativesAtCooperage, relativesAtForge } from './family-links.js';
+import { PENLLAN } from './penllan.js';
 import { createFamilyPerson, createMarriage, createParentages } from '../family-record-builders.js';
 import { createGwynthorRuralFamily } from '../gwynthor-fleischsammler/family-foundation.js';
 
@@ -17,11 +21,11 @@ function createResidentHousehold({ slug, surname, roomKey, description, arms, fo
   const personId = key => `${key}-${slug}`;
   const people = members.map(({ key, workplace, origin, ...person }) => ({
     key, workplace, origin,
-    person: createFamilyPerson({ ...person, id: personId(key), worldPersonId: `caer-ysgellfor-${key}`,
+    person: nameInTree(createFamilyPerson({ ...person, id: personId(key), worldPersonId: `caer-ysgellfor-${key}`,
       houseId: key === marriedIn ? '' : houseId,
       familyRole: key === marriedIn ? 'married' : 'core',
       lineageRole: key === focus ? 'head' : 'branch',
-      portrait: `${art}/portraits/${key}.webp`, extensions: draft })
+      portrait: `${art}/portraits/${key}.webp`, extensions: draft }), key, 3)
   }));
   const focusPersonId = personId(focus);
   const marriage = createMarriage(`marriage-${slug}-${focus}-${marriedIn}`, focusPersonId, personId(marriedIn), {
@@ -38,7 +42,8 @@ function createResidentHousehold({ slug, surname, roomKey, description, arms, fo
     extensions: siblings.length ? parentLayout : { ...draft, chartAlignParentPairOverChildPersonId: focusPersonId }
   });
 
-  const family = createGwynthorRuralFamily({ locality, description, focusPersonId,
+  let family = createGwynthorRuralFamily({
+    extraHouses: birthHouses(people.map(row => row.person)), locality, description, focusPersonId,
     householdMarriageId: children.length ? marriage.id : undefined,
     people: people.map(({ person }) => person), partnerships: [marriage],
     parentages: createParentages(children.map(personId), marriage.participantIds, marriage.id, { extensions: draft }),
@@ -47,7 +52,11 @@ function createResidentHousehold({ slug, surname, roomKey, description, arms, fo
       parentages: createParentages([focusPersonId, ...siblings.map(personId)], parents.participantIds, parents.id, { certainty: 'unknown', extensions: draft }),
       lineageChildIds: [father.id], sourceNote
     },
-    biographyText: `<p>${description}</p><p>${arms}</p>`, historyText: `<p>${history}</p>`, works });
+    biographyText: `<p>${description}</p><p>${arms}</p>`, historyText: householdHistory(surname, `<p>${history}</p>`), works });
+  if (slug === 'haelarn') family = relativesAtForge(family);
+  if (slug === 'porthonnen') family = relativesAtCooperage(family, parents);
+  if (slug === 'brynlaeth') family = addBirthBranch(family, parents.id, PENLLAN, 'marriage-ifan-penllan');
+  family = Object.freeze({ ...family, extensions: { ...family.extensions, sourceRevision: slug === 'porthonnen' ? 4 : 3, registryManagedEntitySourceRevision: 2 } });
   const residents = people.map(({ key, workplace, origin, person }) => ({ ...person, key, familyId, workplace, origin }));
   return Object.freeze({ family, locality, roomKey, residents: Object.freeze(residents) });
 }
@@ -57,7 +66,7 @@ export const YSGELLFOR_NEW_FAMILIES = Object.freeze([
     slug: 'haelarn', surname: 'Haelarn', roomKey: 'schmiede', focus: 'mabon', marriedIn: 'celyn', wedding: '1729',
     description: 'Mabon und Celyn aus der Familie Haelarn führen die Schmiede und Stellmacherei an der Hauptstraße von Caer Ysgellfor.',
     arms: 'Das bürgerliche Familienzeichen zeigt auf kohlegrauem Grund einen kupferfarbenen Schmiedehammer, gekreuzt mit einer hellen Radspeiche aus Eiche. Ein bronzefarbener Rand fasst das Zeichen ein.',
-    history: 'Mabon arbeitet am Schmiedefeuer, Celyn am Werkplatz für Wagenholz. Ihre Werkstätten liegen am selben Hof. Ein Wagenrad geht erst zu Celyn und dann für den Eisenreifen zu Mabon.',
+    history: 'Mabon arbeitet am Schmiedefeuer, Celyn am Werkplatz für Wagenholz. Ihre Werkstätten liegen am selben Hof. Ein Wagenrad geht erst zu Celyn und dann für den Eisenreifen zu Mabon. Mabons jüngerer Bruder Cefin ist Waffenmeister. Dessen Tochter Cyrwen wohnt bei ihrem Onkel und lernt bei Celyn das Wagenhandwerk.',
     works: ['Beschläge, Hufeisen und Werkzeug ausbessern.', 'Speichen, Naben und anderes Wagenholz fertigen und einpassen.'],
     parentYears: { fatherBirth: '1662', fatherDeath: '1732', motherBirth: '1665', motherDeath: '1737', wedding: '1691' },
     members: [
@@ -92,7 +101,7 @@ export const YSGELLFOR_NEW_FAMILIES = Object.freeze([
     slug: 'brynlaeth', surname: 'Brynlaeth', roomKey: 'viehhof', focus: 'guto', marriedIn: 'nerys', wedding: '1735',
     description: 'Guto und sein jüngerer Bruder Saithwyn versorgen den Viehhof. Gutos Frau Nerys hält Wache an der Südweststation.',
     arms: 'Das bürgerliche Familienzeichen zeigt auf dunklem Schieferblau einen hellen hölzernen Melkeimer über einer flachen cremefarbenen Hügelrundung. Der Rand ist zinnfarben.',
-    history: 'Guto plant die Weidewechsel und die Lieferungen. Saithwyn vertritt ihn bei Futter und Tränke, wenn Guto eine Fuhre begleitet. Nerys lebt am Viehhof und geht von dort zum Wachdienst.',
+    history: 'Guto plant die Weidewechsel und die Lieferungen. Saithwyn vertritt ihn bei Futter und Tränke, wenn Guto eine Fuhre begleitet. Nerys lebt am Viehhof und geht von dort zum Wachdienst. Gutos und Saithwyns jüngere Schwester Llinos ist mit Ifan Penllan verheiratet.',
     works: ['Tiere tränken und füttern.', 'Koppel, Einstreu und Winterheu in Ordnung halten.'],
     siblings: ['saithwyn'],
     parentYears: { fatherBirth: '1674', fatherDeath: '1738', motherBirth: '1677', motherDeath: '1733', wedding: '1705' },
@@ -107,10 +116,10 @@ export const YSGELLFOR_NEW_FAMILIES = Object.freeze([
   }),
   createResidentHousehold({
     slug: 'porthonnen', surname: 'Porthonnen', roomKey: 'vorratshof', focus: 'briallen', marriedIn: 'iwrwyn', wedding: '1728',
-    description: 'Briallen und ihr Bruder Lleuar arbeiten am Vorratshof. Briallens Mann Iwrwyn führt die Register der Burg.',
+    description: FAMILY_STORIES.Porthonnen.description,
     arms: 'Das bürgerliche Familienzeichen zeigt auf gedecktem Dunkelrot eine messingfarbene Waage mit zwei Schalen vor der hellen Kontur eines gewölbten Speichertors. Der Rand ist bronzefarben.',
     history: 'Briallen prüft eingehende Fracht an der Waage. Lleuar hält die Lagerplätze für die nächste Fuhre frei. Iwrwyn arbeitet in der Burgschreibstube und kehrt vom Dienst zum Haushalt am Vorratshof zurück.',
-    works: ['Lieferungen an der Waage prüfen.', 'Ladewege, Lagerplätze und amtliche Register in Ordnung halten.'],
+    works: ['Fässer binden und Bottiche anfertigen.', 'Lieferungen an der Waage prüfen.', 'Ladewege, Lagerplätze und amtliche Register in Ordnung halten.'],
     siblings: ['lleuar'],
     parentYears: { fatherBirth: '1669', fatherDeath: '1729', motherBirth: '1675', motherDeath: '1736', wedding: '1701' },
     members: [

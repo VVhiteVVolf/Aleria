@@ -89,7 +89,7 @@
       view.root.remove();
       const target = previousFocus && view.content.contains(previousFocus)
         ? previousFocus : view.content.querySelector('#archive-search-input, .gallery-tabs button, h1');
-      if (target) {
+      if (!window.restoreTopDialogFocus?.() && target) {
         if (!target.matches('button, input, a, [tabindex]')) target.tabIndex = -1;
         target.focus({ preventScroll: true });
       }

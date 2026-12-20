@@ -1,0 +1,229 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-gwaedan-o-cenyr",
+  "slug": "gwaedan-o-cenyr",
+  "identity": {
+    "name": "Gwaedan O'Cenyr",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-gwaedan-o-cenyr"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-gwaedan-o-cenyr",
+      "documentIds": [
+        "caer-ysgellfor-gwaedan-o-cenyr"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-gwaedan-o-cenyr",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/gwaedan-o-cenyr.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-gwaedan-o-cenyr"
+    ],
+    "contentHash": "8db9de622141ac87080b997cf7db8a606376a1e0d6f2e4b8e6ee171a63224a5f"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-gwaedan-o-cenyr",
+        "name": "Gwaedan O'Cenyr",
+        "title": "Henker von Caer Ysgellfor",
+        "role": "Henker von Caer Ysgellfor",
+        "gender": "männlich",
+        "age": 39,
+        "birth": "1701",
+        "race": "Mensch",
+        "origin": "Asketenkloster der Stillen Einkehr · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwaedan-o-cenyr.webp",
+        "bio": "Als Waise kam Gwaedan in die Stille Einkehr nördlich von Caer Ysgellfor. Wie die anderen Kinder der Waisenstube trug er von da an den Namen O'Cenyr. Als junger Mann verließ er das Kloster und verdiente sein Brot als Totengräber auf dem Burgfriedhof. Erst Jahre später übernahm er das Amt des Henkers. Auf Geheiß der Burg vollstreckt er die Urteile am Schafott und legt den Verurteilten das Prangerholz an. In der Schankstube bleibt der Platz neben ihm meist leer. Wenn er abends zu seiner Hütte am Bach zurückkehrt, nimmt er oft den Umweg über den Friedhof. Dort schnitzt er noch immer die Grabzeichen für die Toten, die keine Angehörigen haben.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-gwaedan-o-cenyr"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-gwaedan-o-cenyr",
+          "sources": [],
+          "birth": "1701",
+          "sex": "male",
+          "status": "alive"
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Gwaedan O'Cenyr",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Gwaedan O'Cenyr"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "39 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Henker von Caer Ysgellfor"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Schafott und Pranger"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Gwaedans Holzhütte am Bach"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwaedan-o-cenyr.webp",
+            "biographyTitle": "Henker von Caer Ysgellfor",
+            "biographyText": "<p>Als Waise kam Gwaedan in die Stille Einkehr nördlich von Caer Ysgellfor. Wie die anderen Kinder der Waisenstube trug er von da an den Namen O'Cenyr. Als junger Mann verließ er das Kloster und verdiente sein Brot als Totengräber auf dem Burgfriedhof. Erst Jahre später übernahm er das Amt des Henkers. Auf Geheiß der Burg vollstreckt er die Urteile am Schafott und legt den Verurteilten das Prangerholz an. In der Schankstube bleibt der Platz neben ihm meist leer. Wenn er abends zu seiner Hütte am Bach zurückkehrt, nimmt er oft den Umweg über den Friedhof. Dort schnitzt er noch immer die Grabzeichen für die Toten, die keine Angehörigen haben.</p>",
+            "documentsTitle": "Arbeitsort und Wohnort",
+            "documents": [
+              {
+                "title": "Schafott und Pranger",
+                "text": "Hinrichtungen, Pranger und öffentliche Bekanntmachungen",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schafott"
+              },
+              {
+                "title": "Gwaedans Holzhütte am Bach",
+                "text": "Jenseits der Ostpalisade steht Gwaedans Hütte zwischen dem Bachweg und der Feldhecke.",
+                "link": "/Karten/karte.html?map=caer-ysgellfor"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-gwaedan-o-cenyr",
+    "name": "Gwaedan O'Cenyr",
+    "title": "Henker von Caer Ysgellfor",
+    "role": "Henker von Caer Ysgellfor",
+    "gender": "männlich",
+    "age": 39,
+    "birth": "1701",
+    "race": "Mensch",
+    "origin": "Asketenkloster der Stillen Einkehr · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwaedan-o-cenyr.webp",
+    "bio": "Als Waise kam Gwaedan in die Stille Einkehr nördlich von Caer Ysgellfor. Wie die anderen Kinder der Waisenstube trug er von da an den Namen O'Cenyr. Als junger Mann verließ er das Kloster und verdiente sein Brot als Totengräber auf dem Burgfriedhof. Erst Jahre später übernahm er das Amt des Henkers. Auf Geheiß der Burg vollstreckt er die Urteile am Schafott und legt den Verurteilten das Prangerholz an. In der Schankstube bleibt der Platz neben ihm meist leer. Wenn er abends zu seiner Hütte am Bach zurückkehrt, nimmt er oft den Umweg über den Friedhof. Dort schnitzt er noch immer die Grabzeichen für die Toten, die keine Angehörigen haben.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-gwaedan-o-cenyr"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-gwaedan-o-cenyr",
+      "sources": [],
+      "birth": "1701",
+      "sex": "male",
+      "status": "alive",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Gwaedan O'Cenyr",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Gwaedan O'Cenyr"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "39 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Henker von Caer Ysgellfor"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Schafott und Pranger"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Gwaedans Holzhütte am Bach"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwaedan-o-cenyr.webp",
+        "biographyTitle": "Henker von Caer Ysgellfor",
+        "biographyText": "<p>Als Waise kam Gwaedan in die Stille Einkehr nördlich von Caer Ysgellfor. Wie die anderen Kinder der Waisenstube trug er von da an den Namen O'Cenyr. Als junger Mann verließ er das Kloster und verdiente sein Brot als Totengräber auf dem Burgfriedhof. Erst Jahre später übernahm er das Amt des Henkers. Auf Geheiß der Burg vollstreckt er die Urteile am Schafott und legt den Verurteilten das Prangerholz an. In der Schankstube bleibt der Platz neben ihm meist leer. Wenn er abends zu seiner Hütte am Bach zurückkehrt, nimmt er oft den Umweg über den Friedhof. Dort schnitzt er noch immer die Grabzeichen für die Toten, die keine Angehörigen haben.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Schafott und Pranger",
+            "text": "Hinrichtungen, Pranger und öffentliche Bekanntmachungen",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schafott"
+          },
+          {
+            "title": "Gwaedans Holzhütte am Bach",
+            "text": "Jenseits der Ostpalisade steht Gwaedans Hütte zwischen dem Bachweg und der Feldhecke.",
+            "link": "/Karten/karte.html?map=caer-ysgellfor"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

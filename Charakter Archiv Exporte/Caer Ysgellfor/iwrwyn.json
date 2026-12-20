@@ -7,7 +7,7 @@
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/iwrwyn.json",
   "character": {
     "id": "caer-ysgellfor-iwrwyn",
-    "name": "Iwrwyn",
+    "name": "Iwrwyn Porthonnen",
     "title": "Burgschreiber",
     "role": "Burgschreiber",
     "gender": "männlich",
@@ -17,23 +17,54 @@
     "origin": "Rheunwaith · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp",
-    "bio": "Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft offene Eingaben und legt erledigte Schriftstücke ab. Er lebt mit seiner Frau Briallen am Vorratshof.",
+    "bio": "Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft offene Eingaben und legt erledigte Schriftstücke ab. Er lebt mit seiner Frau Briallen am Vorratshof. Geburtsfamilie Llechwen.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-iwrwyn"
     },
     "genealogy": {
       "worldPersonId": "caer-ysgellfor-iwrwyn",
-      "sources": []
+      "sources": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "oenric-llechwen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llechwen--oenric-llechwen",
+            "name": "Oenric Llechwen"
+          },
+          {
+            "personId": "thalwen-llechwen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-llechwen--thalwen-llechwen",
+            "name": "Thalwen Llechwen"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "briallen-porthonnen",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-briallen",
+            "name": "Briallen Porthonnen"
+          }
+        ],
+        "children": []
+      }
     },
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
-      "pageTitle": "Iwrwyn",
+      "pageTitle": "Iwrwyn Porthonnen",
       "stats": [
         {
           "label": "Name",
-          "value": "Iwrwyn"
+          "value": "Iwrwyn Porthonnen"
         },
         {
           "label": "Alter 1740",
@@ -55,7 +86,7 @@
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp",
         "biographyTitle": "Burgschreiber",
-        "biographyText": "<p>Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft offene Eingaben und legt erledigte Schriftstücke ab. Er lebt mit seiner Frau Briallen am Vorratshof.</p>",
+        "biographyText": "<p>Iwrwyn führt unter Madog die amtlichen Register der Burg. Er prüft offene Eingaben und legt erledigte Schriftstücke ab. Er lebt mit seiner Frau Briallen am Vorratshof. Geburtsfamilie Llechwen.</p>",
         "documentsTitle": "Arbeitsort und Wohnort",
         "documents": [
           {

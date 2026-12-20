@@ -28,6 +28,10 @@ export const REVISED_FAMILY_TRIVIA = [
 ];
 
 export const NEW_FAMILY_TRIVIA = [
+  { id: 'haus-clogwyn-chronik-01', houseId: 'haus-clogwyn', text: 'Warum lachen die Ziegen im Wappen der Clogwyn? Ein Fischer aus Morddwr entdeckte eine blinde Passagierin in seinem Boot. Als er die Ziege zu ihrer Gefährtin auf der Klippe zurückbrachte, freuten sich beide so sehr, dass er die Geschichte noch Jahre später erzählte.' },
+  { id: 'haus-carn-chronik-01', houseId: 'haus-carn', text: 'Sämtliche Reitpferde der Ritterfürstenfamilie Gafyr und ihrer berittenen Truppen gehen durch die Hände der Carn. Auf Wunsch bilden die Carn das Pferd für seinen künftigen Reiter aus.' },
+  { id: 'haus-corn-chronik-01', houseId: 'haus-corn', text: 'Die Beschläge des Alten Horns wurden über die Jahrhunderte immer wieder erneuert. Der Hornkörper, in den heute nur Sir Cadfan Corn blasen darf, stammt noch aus der Gründungszeit.' },
+  { id: 'haus-craig-chronik-01', houseId: 'haus-craig', text: 'Wer in den Bergen eine Zugbrücke der Gafyr passiert, begegnet oft der Arbeit der Craig. Ihre Werkstätten liefern neben dem Mauerwerk auch die Hebevorrichtungen und Schlösser.' },
   { id: 'haus-branwydd-chronik-01', houseId: 'haus-branwydd', text: 'Der Barbier Artemir Korugan, Gründer des Hauses Brânwydd, wurde 123 Jahre alt. Als er längst blind war und am Stock ging, erkannte er seinen alten Reisegefährten Myrddin Draig noch am Schritt.' },
   { id: 'angor-chronik-01', houseId: 'angor', text: 'Huw Saethwyr ernannte Kynwrig Angor zunächst zum Hauptmann von Caer Gwaunhir. Später übertrug er ihm dort das Amt des Lehenswarts auf Lebenszeit.' },
   { id: 'gorwel-1-chronik-01', houseId: 'gorwel-1', text: 'Die Gorwel betreiben in Morfaen eine Seefahrtschule. Dort lernen auch junge Angehörige der Saethwyr, auf See zu navigieren.' },

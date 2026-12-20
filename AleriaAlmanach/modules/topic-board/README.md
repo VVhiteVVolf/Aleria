@@ -1,7 +1,7 @@
 # Themenwand
 
-Die Themenwand ist der gemeinsame Spielplan für kommende Plays. Die rot-goldene
-Übersicht trennt offene Plays und das Archiv. Offene Plays starten nach
+Die Themenwand ist der gemeinsame Spielplan für kommende Plays. Die Übersicht
+trennt offene Plays und das Archiv. Offene Plays starten nach
 Spielwelttermin geordnet: „Jetzt relevant“ umfasst heutige, laufende und noch
 offene frühere Termine; danach folgen zukünftige Plays und Ideen ohne Termin.
 Die Fokusauswahl, Suche nach Play/Ort/Figur, Themenart und alternative Sortierungen
@@ -16,6 +16,23 @@ Während der Bearbeitung ist die Übersicht inert; Escape schließt zuerst den
 Editor. Abbrechen kehrt zur bearbeiteten Karte beziehungsweise zum Neuanlagebutton
 zurück. Porträts zeigen bei fehlenden oder nicht ladbaren Bildern eine Initiale;
 aufgeklappte Plays nennen die gesamte Besetzung.
+
+## Rahmen und Zeichen im Spielplan
+
+Die [Rahmen und Bildzeichen](../../public/assets/topic-board/) werden in
+[`topic-board-ornaments.css`](../../styles/topic-board-ornaments.css) zugeordnet.
+Bei Spielkarten, Terminen, Schaltern und Schreibfeldern hält `border-image` die
+Eckverzierungen auf fester Größe. Der Kartenrahmen umschließt auch die Details
+und Aktionen. Beim Überfahren ändert sich nur die Tönung der Zusammenfassung.
+
+Eigene Themenbilder haben Vorrang. Fehlt ein Bild oder kann es nicht geladen
+werden, zeigt das Medaillon das Zeichen der Themenart. Die Zuordnung läuft über
+`data-topic-sign`. Der [Bildbeleg](../../docs/art/themenwand-20261220/generation-prompts.json)
+dokumentiert die neuen Motive und ihre Vorlagen.
+
+Das Kalenderblatt zeigt den Tag, daneben stehen Monatsname und Jahr. Für
+Vorlesesoftware bleibt das vollständige Datum zusammenhängend erhalten.
+Offene Ideen und bereits gespielte Plays tragen eigene Zeichen.
 
 ## Ideen ohne Termin
 

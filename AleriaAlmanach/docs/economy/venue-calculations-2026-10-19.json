@@ -761,6 +761,118 @@
       "reason": "Begehbarer Verkaufsort mit Güterangebot."
     },
     {
+      "id": "caer-ysgellfor-gestuet",
+      "title": "Gestüt der Burg",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-sattlerei",
+      "title": "Sattlerei und Riemerei",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "caer-ysgellfor-baeckerei",
+      "title": "Bäckerei",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": true,
+      "reason": "Begehbarer Verkaufsort mit Güterangebot."
+    },
+    {
+      "id": "caer-ysgellfor-kueferei",
+      "title": "Küferei",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-schafott",
+      "title": "Schafott und Pranger",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-lagerhaus-bau",
+      "title": "Großes Lagerhaus im Bau",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-zimmerei",
+      "title": "Zimmerer und Baumeister",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
+      "id": "caer-ysgellfor-muehle",
+      "title": "Windmühle des Müllers",
+      "tab": "Völker & Kulturen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "eligible": false,
+      "reason": "Kein konkret erwerbbares Güter- oder Badeangebot."
+    },
+    {
       "id": "castell-ysgellfor",
       "title": "Innenhof von Caer Ysgellfor",
       "tab": "Völker & Kulturen",
@@ -173293,11 +173405,11 @@
             "salesChannelIds": []
           },
           {
-            "id": "person-sioneds-ehemann",
+            "id": "person-dyren-gwenithen",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-            "name": "Sioneds Ehemann",
+            "name": "Dyren Gwenithen",
             "role": "Hof, Lieferungen und Brennholz",
             "areas": [
               "Wirtsfamilie Gwenithen"
@@ -173385,11 +173497,11 @@
             "salesChannelIds": []
           },
           {
-            "id": "person-rhunedds-ehefrau",
+            "id": "person-maelin-gwenithen",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-            "name": "Rhunedds Ehefrau",
+            "name": "Maelin Gwenithen",
             "role": "Zimmer und Abrechnung",
             "areas": [
               "Wirtsfamilie Gwenithen"
@@ -173454,11 +173566,11 @@
             "salesChannelIds": []
           },
           {
-            "id": "person-ifan",
+            "id": "person-ifan-penllan",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-            "name": "Ifan",
+            "name": "Ifan Penllan",
             "role": "Angestellter Stallwart",
             "areas": [
               "Angestellte"
@@ -173477,11 +173589,11 @@
             "salesChannelIds": []
           },
           {
-            "id": "person-llinos",
+            "id": "person-llinos-penllan",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-            "name": "Llinos",
+            "name": "Llinos Penllan",
             "role": "Angestellte Schank- und Kammermagd",
             "areas": [
               "Angestellte"
@@ -174251,11 +174363,11 @@
             "imputed": 0
           },
           {
-            "id": "person-sioneds-ehemann",
+            "id": "person-dyren-gwenithen",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-            "name": "Sioneds Ehemann",
+            "name": "Dyren Gwenithen",
             "role": "Hof, Lieferungen und Brennholz",
             "areas": [
               "Wirtsfamilie Gwenithen"
@@ -174371,11 +174483,11 @@
             "imputed": 0
           },
           {
-            "id": "person-rhunedds-ehefrau",
+            "id": "person-maelin-gwenithen",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-            "name": "Rhunedds Ehefrau",
+            "name": "Maelin Gwenithen",
             "role": "Zimmer und Abrechnung",
             "areas": [
               "Wirtsfamilie Gwenithen"
@@ -174461,11 +174573,11 @@
             "imputed": 0
           },
           {
-            "id": "person-ifan",
+            "id": "person-ifan-penllan",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-            "name": "Ifan",
+            "name": "Ifan Penllan",
             "role": "Angestellter Stallwart",
             "areas": [
               "Angestellte"
@@ -174491,11 +174603,11 @@
             "imputed": 0
           },
           {
-            "id": "person-llinos",
+            "id": "person-llinos-penllan",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-            "name": "Llinos",
+            "name": "Llinos Penllan",
             "role": "Angestellte Schank- und Kammermagd",
             "areas": [
               "Angestellte"
@@ -175000,11 +175112,11 @@
               "imputed": 0
             },
             {
-              "id": "person-sioneds-ehemann",
+              "id": "person-dyren-gwenithen",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-              "name": "Sioneds Ehemann",
+              "name": "Dyren Gwenithen",
               "role": "Hof, Lieferungen und Brennholz",
               "areas": [
                 "Wirtsfamilie Gwenithen"
@@ -175120,11 +175232,11 @@
               "imputed": 0
             },
             {
-              "id": "person-rhunedds-ehefrau",
+              "id": "person-maelin-gwenithen",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-              "name": "Rhunedds Ehefrau",
+              "name": "Maelin Gwenithen",
               "role": "Zimmer und Abrechnung",
               "areas": [
                 "Wirtsfamilie Gwenithen"
@@ -175210,11 +175322,11 @@
               "imputed": 0
             },
             {
-              "id": "person-ifan",
+              "id": "person-ifan-penllan",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-              "name": "Ifan",
+              "name": "Ifan Penllan",
               "role": "Angestellter Stallwart",
               "areas": [
                 "Angestellte"
@@ -175240,11 +175352,11 @@
               "imputed": 0
             },
             {
-              "id": "person-llinos",
+              "id": "person-llinos-penllan",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-              "name": "Llinos",
+              "name": "Llinos Penllan",
               "role": "Angestellte Schank- und Kammermagd",
               "areas": [
                 "Angestellte"
@@ -175748,11 +175860,11 @@
               "imputed": 0
             },
             {
-              "id": "person-sioneds-ehemann",
+              "id": "person-dyren-gwenithen",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-              "name": "Sioneds Ehemann",
+              "name": "Dyren Gwenithen",
               "role": "Hof, Lieferungen und Brennholz",
               "areas": [
                 "Wirtsfamilie Gwenithen"
@@ -175868,11 +175980,11 @@
               "imputed": 0
             },
             {
-              "id": "person-rhunedds-ehefrau",
+              "id": "person-maelin-gwenithen",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-              "name": "Rhunedds Ehefrau",
+              "name": "Maelin Gwenithen",
               "role": "Zimmer und Abrechnung",
               "areas": [
                 "Wirtsfamilie Gwenithen"
@@ -175958,11 +176070,11 @@
               "imputed": 0
             },
             {
-              "id": "person-ifan",
+              "id": "person-ifan-penllan",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-              "name": "Ifan",
+              "name": "Ifan Penllan",
               "role": "Angestellter Stallwart",
               "areas": [
                 "Angestellte"
@@ -175988,11 +176100,11 @@
               "imputed": 0
             },
             {
-              "id": "person-llinos",
+              "id": "person-llinos-penllan",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-              "name": "Llinos",
+              "name": "Llinos Penllan",
               "role": "Angestellte Schank- und Kammermagd",
               "areas": [
                 "Angestellte"
@@ -176496,11 +176608,11 @@
               "imputed": 0
             },
             {
-              "id": "person-sioneds-ehemann",
+              "id": "person-dyren-gwenithen",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-              "name": "Sioneds Ehemann",
+              "name": "Dyren Gwenithen",
               "role": "Hof, Lieferungen und Brennholz",
               "areas": [
                 "Wirtsfamilie Gwenithen"
@@ -176616,11 +176728,11 @@
               "imputed": 0
             },
             {
-              "id": "person-rhunedds-ehefrau",
+              "id": "person-maelin-gwenithen",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Wirtsfamilie Gwenithen",
-              "name": "Rhunedds Ehefrau",
+              "name": "Maelin Gwenithen",
               "role": "Zimmer und Abrechnung",
               "areas": [
                 "Wirtsfamilie Gwenithen"
@@ -176706,11 +176818,11 @@
               "imputed": 0
             },
             {
-              "id": "person-ifan",
+              "id": "person-ifan-penllan",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-              "name": "Ifan",
+              "name": "Ifan Penllan",
               "role": "Angestellter Stallwart",
               "areas": [
                 "Angestellte"
@@ -176736,11 +176848,11 @@
               "imputed": 0
             },
             {
-              "id": "person-llinos",
+              "id": "person-llinos-penllan",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Zur Ährengarbe · Angestellte",
-              "name": "Llinos",
+              "name": "Llinos Penllan",
               "role": "Angestellte Schank- und Kammermagd",
               "areas": [
                 "Angestellte"
@@ -176966,8 +177078,8 @@
             "dutyAboveReference": false
           },
           {
-            "id": "person-sioneds-ehemann",
-            "name": "Sioneds Ehemann",
+            "id": "person-dyren-gwenithen",
+            "name": "Dyren Gwenithen",
             "role": "Hof, Lieferungen und Brennholz",
             "count": 1,
             "days": 6,
@@ -177010,8 +177122,8 @@
             "dutyAboveReference": false
           },
           {
-            "id": "person-rhunedds-ehefrau",
-            "name": "Rhunedds Ehefrau",
+            "id": "person-maelin-gwenithen",
+            "name": "Maelin Gwenithen",
             "role": "Zimmer und Abrechnung",
             "count": 1,
             "days": 6,
@@ -177043,8 +177155,8 @@
             "dutyAboveReference": false
           },
           {
-            "id": "person-ifan",
-            "name": "Ifan",
+            "id": "person-ifan-penllan",
+            "name": "Ifan Penllan",
             "role": "Angestellter Stallwart",
             "count": 1,
             "days": 6,
@@ -177054,8 +177166,8 @@
             "dutyAboveReference": false
           },
           {
-            "id": "person-llinos",
-            "name": "Llinos",
+            "id": "person-llinos-penllan",
+            "name": "Llinos Penllan",
             "role": "Angestellte Schank- und Kammermagd",
             "count": 1,
             "days": 6,
@@ -177153,11 +177265,11 @@
         "openDays": 9,
         "workers": [
           {
-            "id": "person-mabon",
+            "id": "person-mabon-haelarn",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-            "name": "Mabon",
+            "name": "Mabon Haelarn",
             "role": "Schmiedemeister",
             "areas": [
               "Werkstattbetrieb"
@@ -177176,11 +177288,11 @@
             "salesChannelIds": []
           },
           {
-            "id": "person-celyn",
+            "id": "person-celyn-haelarn",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-            "name": "Celyn",
+            "name": "Celyn Haelarn",
             "role": "Stellmachermeisterin",
             "areas": [
               "Werkstattbetrieb"
@@ -177199,11 +177311,11 @@
             "salesChannelIds": []
           },
           {
-            "id": "person-brenwyn",
+            "id": "person-brenwyn-caeonwydd",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-            "name": "Brenwyn",
+            "name": "Brenwyn Caeonwydd",
             "role": "Schmiedelehrling",
             "areas": [
               "Werkstattbetrieb"
@@ -177222,11 +177334,11 @@
             "salesChannelIds": []
           },
           {
-            "id": "person-cyrwen",
+            "id": "person-cyrwen-haelarn",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-            "name": "Cyrwen",
+            "name": "Cyrwen Haelarn",
             "role": "Stellmacherlehrling",
             "areas": [
               "Werkstattbetrieb"
@@ -177589,11 +177701,11 @@
         ],
         "workers": [
           {
-            "id": "person-mabon",
+            "id": "person-mabon-haelarn",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-            "name": "Mabon",
+            "name": "Mabon Haelarn",
             "role": "Schmiedemeister",
             "areas": [
               "Werkstattbetrieb"
@@ -177619,11 +177731,11 @@
             "imputed": 0
           },
           {
-            "id": "person-celyn",
+            "id": "person-celyn-haelarn",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-            "name": "Celyn",
+            "name": "Celyn Haelarn",
             "role": "Stellmachermeisterin",
             "areas": [
               "Werkstattbetrieb"
@@ -177649,11 +177761,11 @@
             "imputed": 0
           },
           {
-            "id": "person-brenwyn",
+            "id": "person-brenwyn-caeonwydd",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-            "name": "Brenwyn",
+            "name": "Brenwyn Caeonwydd",
             "role": "Schmiedelehrling",
             "areas": [
               "Werkstattbetrieb"
@@ -177679,11 +177791,11 @@
             "imputed": 0
           },
           {
-            "id": "person-cyrwen",
+            "id": "person-cyrwen-haelarn",
             "label": "",
             "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
             "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-            "name": "Cyrwen",
+            "name": "Cyrwen Haelarn",
             "role": "Stellmacherlehrling",
             "areas": [
               "Werkstattbetrieb"
@@ -177948,11 +178060,11 @@
           ],
           "workers": [
             {
-              "id": "person-mabon",
+              "id": "person-mabon-haelarn",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Mabon",
+              "name": "Mabon Haelarn",
               "role": "Schmiedemeister",
               "areas": [
                 "Werkstattbetrieb"
@@ -177978,11 +178090,11 @@
               "imputed": 0
             },
             {
-              "id": "person-celyn",
+              "id": "person-celyn-haelarn",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Celyn",
+              "name": "Celyn Haelarn",
               "role": "Stellmachermeisterin",
               "areas": [
                 "Werkstattbetrieb"
@@ -178008,11 +178120,11 @@
               "imputed": 0
             },
             {
-              "id": "person-brenwyn",
+              "id": "person-brenwyn-caeonwydd",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Brenwyn",
+              "name": "Brenwyn Caeonwydd",
               "role": "Schmiedelehrling",
               "areas": [
                 "Werkstattbetrieb"
@@ -178038,11 +178150,11 @@
               "imputed": 0
             },
             {
-              "id": "person-cyrwen",
+              "id": "person-cyrwen-haelarn",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Cyrwen",
+              "name": "Cyrwen Haelarn",
               "role": "Stellmacherlehrling",
               "areas": [
                 "Werkstattbetrieb"
@@ -178306,11 +178418,11 @@
           ],
           "workers": [
             {
-              "id": "person-mabon",
+              "id": "person-mabon-haelarn",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Mabon",
+              "name": "Mabon Haelarn",
               "role": "Schmiedemeister",
               "areas": [
                 "Werkstattbetrieb"
@@ -178336,11 +178448,11 @@
               "imputed": 0
             },
             {
-              "id": "person-celyn",
+              "id": "person-celyn-haelarn",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Celyn",
+              "name": "Celyn Haelarn",
               "role": "Stellmachermeisterin",
               "areas": [
                 "Werkstattbetrieb"
@@ -178366,11 +178478,11 @@
               "imputed": 0
             },
             {
-              "id": "person-brenwyn",
+              "id": "person-brenwyn-caeonwydd",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Brenwyn",
+              "name": "Brenwyn Caeonwydd",
               "role": "Schmiedelehrling",
               "areas": [
                 "Werkstattbetrieb"
@@ -178396,11 +178508,11 @@
               "imputed": 0
             },
             {
-              "id": "person-cyrwen",
+              "id": "person-cyrwen-haelarn",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Cyrwen",
+              "name": "Cyrwen Haelarn",
               "role": "Stellmacherlehrling",
               "areas": [
                 "Werkstattbetrieb"
@@ -178664,11 +178776,11 @@
           ],
           "workers": [
             {
-              "id": "person-mabon",
+              "id": "person-mabon-haelarn",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Mabon",
+              "name": "Mabon Haelarn",
               "role": "Schmiedemeister",
               "areas": [
                 "Werkstattbetrieb"
@@ -178694,11 +178806,11 @@
               "imputed": 0
             },
             {
-              "id": "person-celyn",
+              "id": "person-celyn-haelarn",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Celyn",
+              "name": "Celyn Haelarn",
               "role": "Stellmachermeisterin",
               "areas": [
                 "Werkstattbetrieb"
@@ -178724,11 +178836,11 @@
               "imputed": 0
             },
             {
-              "id": "person-brenwyn",
+              "id": "person-brenwyn-caeonwydd",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Brenwyn",
+              "name": "Brenwyn Caeonwydd",
               "role": "Schmiedelehrling",
               "areas": [
                 "Werkstattbetrieb"
@@ -178754,11 +178866,11 @@
               "imputed": 0
             },
             {
-              "id": "person-cyrwen",
+              "id": "person-cyrwen-haelarn",
               "label": "",
               "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
               "source": "Aktuelle Hierarchie · Schmiede & Stellmacherei · Werkstattbetrieb",
-              "name": "Cyrwen",
+              "name": "Cyrwen Haelarn",
               "role": "Stellmacherlehrling",
               "areas": [
                 "Werkstattbetrieb"
@@ -178981,8 +179093,8 @@
         "savingWeeksPerVisit": 0.2833333333333333,
         "workers": [
           {
-            "id": "person-mabon",
-            "name": "Mabon",
+            "id": "person-mabon-haelarn",
+            "name": "Mabon Haelarn",
             "role": "Schmiedemeister",
             "count": 1,
             "days": 6,
@@ -178992,8 +179104,8 @@
             "dutyAboveReference": false
           },
           {
-            "id": "person-celyn",
-            "name": "Celyn",
+            "id": "person-celyn-haelarn",
+            "name": "Celyn Haelarn",
             "role": "Stellmachermeisterin",
             "count": 1,
             "days": 6,
@@ -179003,8 +179115,8 @@
             "dutyAboveReference": false
           },
           {
-            "id": "person-brenwyn",
-            "name": "Brenwyn",
+            "id": "person-brenwyn-caeonwydd",
+            "name": "Brenwyn Caeonwydd",
             "role": "Schmiedelehrling",
             "count": 1,
             "days": 4,
@@ -179014,8 +179126,8 @@
             "dutyAboveReference": false
           },
           {
-            "id": "person-cyrwen",
-            "name": "Cyrwen",
+            "id": "person-cyrwen-haelarn",
+            "name": "Cyrwen Haelarn",
             "role": "Stellmacherlehrling",
             "count": 1,
             "days": 4,
@@ -182159,6 +182271,2136 @@
           "freeCash": -479076,
           "imputed": 0,
           "economicProfit": -479076
+        },
+        "debtEnd": 0,
+        "stockEnd": {},
+        "note": "Gleichmäßige Nachfrage; endliche Altbestände werden verbraucht, Restschuld und Zinsen sinken mit der Tilgung. Keine automatische Saison- oder Preisänderung."
+      }
+    },
+    {
+      "scenario": {
+        "id": "caer-ysgellfor-sattlerei",
+        "title": "Sattlerei und Riemerei",
+        "tier": "Örtlicher Verkaufsbetrieb · erste Annahmen",
+        "contextId": "",
+        "introduction": "Betriebskalkulation für Sattlerei und Riemerei. Angebot und Rollen stammen aus diesem Modul; Absatz, Lohnverträge und Kosten sind einzeln ausgewiesene Modellannahmen. Neuer Verkaufsort: Absatz, Personalverträge und Kosten müssen an diesen Betrieb angepasst werden.",
+        "assumptions": [
+          "Testmodell, keine bereits festgelegte Steuer- oder Lohnordnung. Die örtliche Rechts-, Besitz- und Pachtordnung muss aus dem jeweiligen Weltkontext stammen.",
+          "Kartenpreise stammen aus dem jeweiligen Modul und sind selbst vorläufig. Absatz, Einkaufskostensätze, Löhne, Pacht, Besitzwerte und Kreditbedingungen sind veränderbare Annahmen.",
+          "Eine Woche umfasst neun Tage, ein Monat vier Wochen und ein Jahr 52 Wochen. Gesellschaftliche Orientierung: drei Tage Arbeit, ein Tag frei, drei Tage Arbeit, zwei Tage frei. Reguläre Modellstellen rechnen mit sechs Diensttagen; Teilzeit und Ausbildung gesondert. Verträge und Ablösungen sind Modellannahmen.",
+          "Kopfzahlen sind keine Vollzeitstellen: Ältere Angehörige, Kinder und Lehrlinge haben eigene Diensttage. Die Rechnung ersetzt keinen überschneidungsfreien Dienstplan; Familie und Ablösungen müssen tatsächliche Ruhezeiten ermöglichen.",
+          "Geldlohn wird zusätzlich zu ausgewiesener Kost und einfachem Schlafplatz gezahlt. Kostansätze sind Einkaufskosten, keine verkauften Restaurantmahlzeiten.",
+          "Der Einkaufsanteil enthält Anlieferung und vorgelagerte Einfuhrkosten. Verderb, Fassreste und Bruch erhöhen den Einkauf; örtliche Botengänge stehen gesondert unter Sachkosten.",
+          "2 % auf Einnahmen und 10 % optionaler Kirchenbeitrag sind reine Testansätze, keine festgelegte Steuerordnung. Pacht und persönliche Abgaben werden getrennt geprüft; eine Weiterverpflichtung des Empfängers belastet den ursprünglichen Zahler nicht automatisch erneut.",
+          "Zinsen sind Aufwand, Tilgung vermindert Schulden. Die Erneuerungsrücklage wird im Gewinn als Wertverzehr und in der Kasse einmal als gebundenes Geld gezeigt.",
+          "Trinkgeld ist mangels belegter Hausregel nicht eingeplant. Familienentnahmen sind private Verwendung des Überschusses, keine zweite Lohnzahlung.",
+          "Schwache und gute Wochen ändern die Nachfrage auf 70 % bzw. 125 %. Das sind Szenarien, keine statistischen Vertrauensintervalle; Kalenderhochrechnungen sind Jahresdurchschnitte.",
+          "Dieses Szenario wird aus der aktuellen Güterliste und Hierarchie dieses Orts aufgebaut. Freie Posten kosten keinen Lohn, unbenannte tatsächliche Rollen hingegen schon. Mehrfach genannte Personen werden einmal vergütet.",
+          "Gelernte Rollen erhalten höhere Modelllöhne. Sie sind keine bestätigten Verträge. Sechs Diensttage und die betriebliche Öffnung werden getrennt gerechnet; Kost und Logis versorgen jeweils die einzelne Person.",
+          "Preisspannen verwenden als offenen Ansatz die geometrische Mitte, niemals automatisch den Höchstpreis. Stückzahlen sind Absatzannahmen und keine behaupteten Verkäufe.",
+          "Die Sachkosten, Pacht, Gebühren und Erneuerung sind offene Wochenansätze. Eine feste Kreditaufnahme oder ein Immobilienvermögen wird ohne belegte Beträge nicht erfunden.",
+          "Neuer Verkaufsort: Absatz, Personalverträge und Kosten müssen an diesen Betrieb angepasst werden."
+        ],
+        "seats": 30,
+        "turns": 1,
+        "occupancy": 0.7,
+        "openDays": 9,
+        "workers": [
+          {
+            "id": "person-oenella-rhoslan",
+            "label": "",
+            "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+            "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+            "name": "Oenella Rhoslan",
+            "role": "Sattlermeisterin und Riemerin",
+            "areas": [
+              "Sattlerei und Riemerei"
+            ],
+            "kind": "employee",
+            "count": 1,
+            "days": 6,
+            "dailyCash": 9,
+            "boardDays": 9,
+            "boardDaily": 0.5,
+            "lodgingWeekly": 1,
+            "fairDaily": 9,
+            "ownerShare": 0,
+            "anonymous": false,
+            "salesShare": 0,
+            "salesChannelIds": []
+          },
+          {
+            "id": "person-helian-rhoslan",
+            "label": "",
+            "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+            "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+            "name": "Helian Rhoslan",
+            "role": "Riemergeselle",
+            "areas": [
+              "Sattlerei und Riemerei"
+            ],
+            "kind": "employee",
+            "count": 1,
+            "days": 6,
+            "dailyCash": 7,
+            "boardDays": 9,
+            "boardDaily": 0.5,
+            "lodgingWeekly": 1,
+            "fairDaily": 7,
+            "ownerShare": 0,
+            "anonymous": false,
+            "salesShare": 0,
+            "salesChannelIds": []
+          }
+        ],
+        "channels": [
+          {
+            "id": "goods-2-0",
+            "label": "Reitsattel",
+            "note": "",
+            "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-reitsattel",
+            "basis": "visits",
+            "quantity": 0.16666666666666666,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 480,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "1 Sattel"
+          },
+          {
+            "id": "goods-2-1",
+            "label": "Zaumzeug mit Zügeln",
+            "note": "",
+            "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-zaumzeug",
+            "basis": "visits",
+            "quantity": 0.16666666666666666,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 145,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "1 Satz"
+          },
+          {
+            "id": "goods-2-2",
+            "label": "Sattelgurt",
+            "note": "",
+            "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-sattelgurt",
+            "basis": "visits",
+            "quantity": 0.16666666666666666,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 55,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "1 Stück"
+          }
+        ],
+        "overheads": [
+          {
+            "id": "operations",
+            "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+            "note": "",
+            "source": "",
+            "weeklyCopper": 15
+          }
+        ],
+        "rentWeekly": 10,
+        "levyRate": 0.02,
+        "guildWeekly": 0,
+        "badDebtRate": 0,
+        "churchEnabled": false,
+        "churchRate": 0.1,
+        "churchBasis": "surplus",
+        "debt": 0,
+        "annualInterestRate": 0.08,
+        "principalWeekly": 0,
+        "replacementWeekly": 5,
+        "householdWeekly": 0,
+        "assetValuesKnown": false,
+        "assets": {
+          "cash": 0,
+          "receivables": 0,
+          "building": 0,
+          "equipment": 0,
+          "inventory": 0
+        },
+        "coverage": []
+      },
+      "ordinary": {
+        "factors": {
+          "daysPerWeek": 9,
+          "daysPerMonth": 36,
+          "daysPerYear": 468,
+          "monthsPerYear": 13,
+          "weeksPerMonth": 4,
+          "weeksPerYear": 52
+        },
+        "visits": 189,
+        "occupancy": 0.7,
+        "openDays": 9,
+        "channels": [
+          {
+            "id": "goods-2-0",
+            "label": "Reitsattel",
+            "note": "",
+            "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-reitsattel",
+            "basis": "visits",
+            "quantity": 31.5,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 480,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "1 Sattel",
+            "sales": 1512000,
+            "materials": 967680
+          },
+          {
+            "id": "goods-2-1",
+            "label": "Zaumzeug mit Zügeln",
+            "note": "",
+            "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-zaumzeug",
+            "basis": "visits",
+            "quantity": 31.5,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 145,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "1 Satz",
+            "sales": 456750,
+            "materials": 292320
+          },
+          {
+            "id": "goods-2-2",
+            "label": "Sattelgurt",
+            "note": "",
+            "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-sattelgurt",
+            "basis": "visits",
+            "quantity": 31.5,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 55,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "1 Stück",
+            "sales": 173250,
+            "materials": 110880
+          }
+        ],
+        "workers": [
+          {
+            "id": "person-oenella-rhoslan",
+            "label": "",
+            "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+            "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+            "name": "Oenella Rhoslan",
+            "role": "Sattlermeisterin und Riemerin",
+            "areas": [
+              "Sattlerei und Riemerei"
+            ],
+            "kind": "employee",
+            "count": 1,
+            "days": 6,
+            "dailyCash": 9,
+            "boardDays": 9,
+            "boardDaily": 0.5,
+            "lodgingWeekly": 1,
+            "fairDaily": 9,
+            "ownerShare": 0,
+            "anonymous": false,
+            "salesShare": 0,
+            "salesChannelIds": [],
+            "cash": 5400,
+            "perHeadCash": 5400,
+            "perHeadBaseCash": 5400,
+            "commissionPerHead": 0,
+            "board": 550,
+            "boardPerHead": 550,
+            "imputed": 0
+          },
+          {
+            "id": "person-helian-rhoslan",
+            "label": "",
+            "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+            "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+            "name": "Helian Rhoslan",
+            "role": "Riemergeselle",
+            "areas": [
+              "Sattlerei und Riemerei"
+            ],
+            "kind": "employee",
+            "count": 1,
+            "days": 6,
+            "dailyCash": 7,
+            "boardDays": 9,
+            "boardDaily": 0.5,
+            "lodgingWeekly": 1,
+            "fairDaily": 7,
+            "ownerShare": 0,
+            "anonymous": false,
+            "salesShare": 0,
+            "salesChannelIds": [],
+            "cash": 4200,
+            "perHeadCash": 4200,
+            "perHeadBaseCash": 4200,
+            "commissionPerHead": 0,
+            "board": 550,
+            "boardPerHead": 550,
+            "imputed": 0
+          }
+        ],
+        "overheads": [
+          {
+            "id": "operations",
+            "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+            "note": "",
+            "source": "",
+            "weeklyCopper": 15,
+            "amount": 1500
+          }
+        ],
+        "totals": {
+          "gross": 2142000,
+          "badDebt": 0,
+          "receipts": 2142000,
+          "materials": 1370880,
+          "payroll": 9600,
+          "board": 1100,
+          "rent": 1000,
+          "guild": 0,
+          "levy": 42840,
+          "interest": 0,
+          "expenses": 1426920,
+          "operatingCash": 715080,
+          "church": 0,
+          "replacement": 500,
+          "profit": 714580,
+          "principal": 0,
+          "household": 0,
+          "freeCash": 714580,
+          "imputed": 0,
+          "economicProfit": 714580,
+          "assets": 0,
+          "netWorth": 0
+        },
+        "owners": [],
+        "scenarioId": "caer-ysgellfor-sattlerei",
+        "activeCount": 2,
+        "vacancyCount": 0,
+        "warnings": [
+          "Besitzwerte, Anfangskasse und bestehende Schulden sind noch nicht erhoben. Das ausgewiesene Betriebsszenario ist keine Vermögensfeststellung."
+        ],
+        "demandBreakEven": 0.018811177258612588,
+        "cashRunwayMonths": null
+      },
+      "demandCases": [
+        {
+          "label": "Schwache Woche",
+          "demand": 0.7,
+          "factors": {
+            "daysPerWeek": 9,
+            "daysPerMonth": 36,
+            "daysPerYear": 468,
+            "monthsPerYear": 13,
+            "weeksPerMonth": 4,
+            "weeksPerYear": 52
+          },
+          "visits": 132.29999999999998,
+          "occupancy": 0.48999999999999994,
+          "openDays": 9,
+          "channels": [
+            {
+              "id": "goods-2-0",
+              "label": "Reitsattel",
+              "note": "",
+              "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-reitsattel",
+              "basis": "visits",
+              "quantity": 22.049999999999997,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 480,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "1 Sattel",
+              "sales": 1058400,
+              "materials": 677376
+            },
+            {
+              "id": "goods-2-1",
+              "label": "Zaumzeug mit Zügeln",
+              "note": "",
+              "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-zaumzeug",
+              "basis": "visits",
+              "quantity": 22.049999999999997,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 145,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "1 Satz",
+              "sales": 319725,
+              "materials": 204624
+            },
+            {
+              "id": "goods-2-2",
+              "label": "Sattelgurt",
+              "note": "",
+              "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-sattelgurt",
+              "basis": "visits",
+              "quantity": 22.049999999999997,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 55,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "1 Stück",
+              "sales": 121275,
+              "materials": 77616
+            }
+          ],
+          "workers": [
+            {
+              "id": "person-oenella-rhoslan",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+              "name": "Oenella Rhoslan",
+              "role": "Sattlermeisterin und Riemerin",
+              "areas": [
+                "Sattlerei und Riemerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 9,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 9,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 5400,
+              "perHeadCash": 5400,
+              "perHeadBaseCash": 5400,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            },
+            {
+              "id": "person-helian-rhoslan",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+              "name": "Helian Rhoslan",
+              "role": "Riemergeselle",
+              "areas": [
+                "Sattlerei und Riemerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 7,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 7,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 4200,
+              "perHeadCash": 4200,
+              "perHeadBaseCash": 4200,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            }
+          ],
+          "overheads": [
+            {
+              "id": "operations",
+              "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+              "note": "",
+              "source": "",
+              "weeklyCopper": 15,
+              "amount": 1500
+            }
+          ],
+          "totals": {
+            "gross": 1499400,
+            "badDebt": 0,
+            "receipts": 1499400,
+            "materials": 959616,
+            "payroll": 9600,
+            "board": 1100,
+            "rent": 1000,
+            "guild": 0,
+            "levy": 29988,
+            "interest": 0,
+            "expenses": 1002804,
+            "operatingCash": 496596,
+            "church": 0,
+            "replacement": 500,
+            "profit": 496096,
+            "principal": 0,
+            "household": 0,
+            "freeCash": 496096,
+            "imputed": 0,
+            "economicProfit": 496096,
+            "assets": 0,
+            "netWorth": 0
+          },
+          "owners": [],
+          "scenarioId": "caer-ysgellfor-sattlerei",
+          "activeCount": 2,
+          "vacancyCount": 0,
+          "warnings": [
+            "Besitzwerte, Anfangskasse und bestehende Schulden sind noch nicht erhoben. Das ausgewiesene Betriebsszenario ist keine Vermögensfeststellung."
+          ],
+          "demandBreakEven": null,
+          "cashRunwayMonths": null
+        },
+        {
+          "label": "Gewöhnliche Woche",
+          "demand": 1,
+          "factors": {
+            "daysPerWeek": 9,
+            "daysPerMonth": 36,
+            "daysPerYear": 468,
+            "monthsPerYear": 13,
+            "weeksPerMonth": 4,
+            "weeksPerYear": 52
+          },
+          "visits": 189,
+          "occupancy": 0.7,
+          "openDays": 9,
+          "channels": [
+            {
+              "id": "goods-2-0",
+              "label": "Reitsattel",
+              "note": "",
+              "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-reitsattel",
+              "basis": "visits",
+              "quantity": 31.5,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 480,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "1 Sattel",
+              "sales": 1512000,
+              "materials": 967680
+            },
+            {
+              "id": "goods-2-1",
+              "label": "Zaumzeug mit Zügeln",
+              "note": "",
+              "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-zaumzeug",
+              "basis": "visits",
+              "quantity": 31.5,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 145,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "1 Satz",
+              "sales": 456750,
+              "materials": 292320
+            },
+            {
+              "id": "goods-2-2",
+              "label": "Sattelgurt",
+              "note": "",
+              "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-sattelgurt",
+              "basis": "visits",
+              "quantity": 31.5,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 55,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "1 Stück",
+              "sales": 173250,
+              "materials": 110880
+            }
+          ],
+          "workers": [
+            {
+              "id": "person-oenella-rhoslan",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+              "name": "Oenella Rhoslan",
+              "role": "Sattlermeisterin und Riemerin",
+              "areas": [
+                "Sattlerei und Riemerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 9,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 9,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 5400,
+              "perHeadCash": 5400,
+              "perHeadBaseCash": 5400,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            },
+            {
+              "id": "person-helian-rhoslan",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+              "name": "Helian Rhoslan",
+              "role": "Riemergeselle",
+              "areas": [
+                "Sattlerei und Riemerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 7,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 7,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 4200,
+              "perHeadCash": 4200,
+              "perHeadBaseCash": 4200,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            }
+          ],
+          "overheads": [
+            {
+              "id": "operations",
+              "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+              "note": "",
+              "source": "",
+              "weeklyCopper": 15,
+              "amount": 1500
+            }
+          ],
+          "totals": {
+            "gross": 2142000,
+            "badDebt": 0,
+            "receipts": 2142000,
+            "materials": 1370880,
+            "payroll": 9600,
+            "board": 1100,
+            "rent": 1000,
+            "guild": 0,
+            "levy": 42840,
+            "interest": 0,
+            "expenses": 1426920,
+            "operatingCash": 715080,
+            "church": 0,
+            "replacement": 500,
+            "profit": 714580,
+            "principal": 0,
+            "household": 0,
+            "freeCash": 714580,
+            "imputed": 0,
+            "economicProfit": 714580,
+            "assets": 0,
+            "netWorth": 0
+          },
+          "owners": [],
+          "scenarioId": "caer-ysgellfor-sattlerei",
+          "activeCount": 2,
+          "vacancyCount": 0,
+          "warnings": [
+            "Besitzwerte, Anfangskasse und bestehende Schulden sind noch nicht erhoben. Das ausgewiesene Betriebsszenario ist keine Vermögensfeststellung."
+          ],
+          "demandBreakEven": null,
+          "cashRunwayMonths": null
+        },
+        {
+          "label": "Gute Woche",
+          "demand": 1.25,
+          "factors": {
+            "daysPerWeek": 9,
+            "daysPerMonth": 36,
+            "daysPerYear": 468,
+            "monthsPerYear": 13,
+            "weeksPerMonth": 4,
+            "weeksPerYear": 52
+          },
+          "visits": 236.25,
+          "occupancy": 0.875,
+          "openDays": 9,
+          "channels": [
+            {
+              "id": "goods-2-0",
+              "label": "Reitsattel",
+              "note": "",
+              "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-reitsattel",
+              "basis": "visits",
+              "quantity": 39.375,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 480,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "1 Sattel",
+              "sales": 1890000,
+              "materials": 1209600
+            },
+            {
+              "id": "goods-2-1",
+              "label": "Zaumzeug mit Zügeln",
+              "note": "",
+              "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-zaumzeug",
+              "basis": "visits",
+              "quantity": 39.375,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 145,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "1 Satz",
+              "sales": 570938,
+              "materials": 365400
+            },
+            {
+              "id": "goods-2-2",
+              "label": "Sattelgurt",
+              "note": "",
+              "source": "Sattlerei und Riemerei · Güterregister · ysgellfor-zubehoer-sattelgurt",
+              "basis": "visits",
+              "quantity": 39.375,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 55,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "1 Stück",
+              "sales": 216563,
+              "materials": 138600
+            }
+          ],
+          "workers": [
+            {
+              "id": "person-oenella-rhoslan",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+              "name": "Oenella Rhoslan",
+              "role": "Sattlermeisterin und Riemerin",
+              "areas": [
+                "Sattlerei und Riemerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 9,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 9,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 5400,
+              "perHeadCash": 5400,
+              "perHeadBaseCash": 5400,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            },
+            {
+              "id": "person-helian-rhoslan",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Sattlerei und Riemerei · Sattlerei und Riemerei",
+              "name": "Helian Rhoslan",
+              "role": "Riemergeselle",
+              "areas": [
+                "Sattlerei und Riemerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 7,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 7,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 4200,
+              "perHeadCash": 4200,
+              "perHeadBaseCash": 4200,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            }
+          ],
+          "overheads": [
+            {
+              "id": "operations",
+              "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+              "note": "",
+              "source": "",
+              "weeklyCopper": 15,
+              "amount": 1500
+            }
+          ],
+          "totals": {
+            "gross": 2677501,
+            "badDebt": 0,
+            "receipts": 2677501,
+            "materials": 1713600,
+            "payroll": 9600,
+            "board": 1100,
+            "rent": 1000,
+            "guild": 0,
+            "levy": 53550,
+            "interest": 0,
+            "expenses": 1780350,
+            "operatingCash": 897151,
+            "church": 0,
+            "replacement": 500,
+            "profit": 896651,
+            "principal": 0,
+            "household": 0,
+            "freeCash": 896651,
+            "imputed": 0,
+            "economicProfit": 896651,
+            "assets": 0,
+            "netWorth": 0
+          },
+          "owners": [],
+          "scenarioId": "caer-ysgellfor-sattlerei",
+          "activeCount": 2,
+          "vacancyCount": 0,
+          "warnings": [
+            "Besitzwerte, Anfangskasse und bestehende Schulden sind noch nicht erhoben. Das ausgewiesene Betriebsszenario ist keine Vermögensfeststellung."
+          ],
+          "demandBreakEven": null,
+          "cashRunwayMonths": null
+        }
+      ],
+      "purchasingPower": {
+        "reference": {
+          "version": 1,
+          "status": "unconfirmed-scale",
+          "household": "Zwei Erwachsene und zwei Kinder · sparsame Versorgung zu Hause",
+          "costs": [
+            {
+              "id": "staples",
+              "label": "Getreide, Brot, Hülsenfrüchte und Gemüse",
+              "weeklyCopper": 7.2
+            },
+            {
+              "id": "fish",
+              "label": "Örtlicher Fisch, Milchprodukte und Eier",
+              "weeklyCopper": 4.5
+            },
+            {
+              "id": "meat",
+              "label": "Gelegentliche Fleischportionen",
+              "weeklyCopper": 0.9
+            },
+            {
+              "id": "housing",
+              "label": "Anteilige Wohnpacht",
+              "weeklyCopper": 5.4
+            },
+            {
+              "id": "fuel",
+              "label": "Brennstoff und Wasser",
+              "weeklyCopper": 1.8
+            },
+            {
+              "id": "clothing",
+              "label": "Kleidung, Schuhe und Ausbesserung",
+              "weeklyCopper": 1.8
+            },
+            {
+              "id": "household",
+              "label": "Seife und einfache Haushaltsmittel",
+              "weeklyCopper": 0.9
+            },
+            {
+              "id": "dues",
+              "label": "Kleine persönliche Geldabgabe · Platzhalter",
+              "weeklyCopper": 0.3
+            },
+            {
+              "id": "replacement",
+              "label": "Vorsorge für Krankheit und Ersatzanschaffungen",
+              "weeklyCopper": 1.2
+            }
+          ],
+          "leisureWeekly": 3
+        },
+        "costs": [
+          {
+            "id": "staples",
+            "label": "Getreide, Brot, Hülsenfrüchte und Gemüse",
+            "weeklyCopper": 7.2,
+            "amount": 720
+          },
+          {
+            "id": "fish",
+            "label": "Örtlicher Fisch, Milchprodukte und Eier",
+            "weeklyCopper": 4.5,
+            "amount": 450
+          },
+          {
+            "id": "meat",
+            "label": "Gelegentliche Fleischportionen",
+            "weeklyCopper": 0.9,
+            "amount": 90
+          },
+          {
+            "id": "housing",
+            "label": "Anteilige Wohnpacht",
+            "weeklyCopper": 5.4,
+            "amount": 540
+          },
+          {
+            "id": "fuel",
+            "label": "Brennstoff und Wasser",
+            "weeklyCopper": 1.8,
+            "amount": 180
+          },
+          {
+            "id": "clothing",
+            "label": "Kleidung, Schuhe und Ausbesserung",
+            "weeklyCopper": 1.8,
+            "amount": 180
+          },
+          {
+            "id": "household",
+            "label": "Seife und einfache Haushaltsmittel",
+            "weeklyCopper": 0.9,
+            "amount": 90
+          },
+          {
+            "id": "dues",
+            "label": "Kleine persönliche Geldabgabe · Platzhalter",
+            "weeklyCopper": 0.3,
+            "amount": 30
+          },
+          {
+            "id": "replacement",
+            "label": "Vorsorge für Krankheit und Ersatzanschaffungen",
+            "weeklyCopper": 1.2,
+            "amount": 120
+          }
+        ],
+        "householdWeekly": 2400,
+        "leisureWeekly": 300,
+        "wageWeekly": 2700,
+        "dutyDays": 6,
+        "dailyWage": 450,
+        "meanBill": 11333,
+        "wageWeeksPerVisit": 4.1974074074074075,
+        "savingWeeksPerVisit": 37.776666666666664,
+        "workers": [
+          {
+            "id": "person-oenella-rhoslan",
+            "name": "Oenella Rhoslan",
+            "role": "Sattlermeisterin und Riemerin",
+            "count": 1,
+            "days": 6,
+            "cash": 5400,
+            "boardAtCost": 550,
+            "wageRatio": 2,
+            "dutyAboveReference": false
+          },
+          {
+            "id": "person-helian-rhoslan",
+            "name": "Helian Rhoslan",
+            "role": "Riemergeselle",
+            "count": 1,
+            "days": 6,
+            "cash": 4200,
+            "boardAtCost": 550,
+            "wageRatio": 1.5555555555555556,
+            "dutyAboveReference": false
+          }
+        ]
+      },
+      "month": {
+        "weeks": 4,
+        "totals": {
+          "gross": 8568000,
+          "badDebt": 0,
+          "receipts": 8568000,
+          "materials": 5483520,
+          "payroll": 38400,
+          "board": 4400,
+          "rent": 4000,
+          "guild": 0,
+          "levy": 171360,
+          "interest": 0,
+          "expenses": 5707680,
+          "operatingCash": 2860320,
+          "church": 0,
+          "replacement": 2000,
+          "profit": 2858320,
+          "principal": 0,
+          "household": 0,
+          "freeCash": 2858320,
+          "imputed": 0,
+          "economicProfit": 2858320
+        },
+        "debtEnd": 0,
+        "stockEnd": {},
+        "note": "Gleichmäßige Nachfrage; endliche Altbestände werden verbraucht, Restschuld und Zinsen sinken mit der Tilgung. Keine automatische Saison- oder Preisänderung."
+      },
+      "year": {
+        "weeks": 52,
+        "totals": {
+          "gross": 111384000,
+          "badDebt": 0,
+          "receipts": 111384000,
+          "materials": 71285760,
+          "payroll": 499200,
+          "board": 57200,
+          "rent": 52000,
+          "guild": 0,
+          "levy": 2227680,
+          "interest": 0,
+          "expenses": 74199840,
+          "operatingCash": 37184160,
+          "church": 0,
+          "replacement": 26000,
+          "profit": 37158160,
+          "principal": 0,
+          "household": 0,
+          "freeCash": 37158160,
+          "imputed": 0,
+          "economicProfit": 37158160
+        },
+        "debtEnd": 0,
+        "stockEnd": {},
+        "note": "Gleichmäßige Nachfrage; endliche Altbestände werden verbraucht, Restschuld und Zinsen sinken mit der Tilgung. Keine automatische Saison- oder Preisänderung."
+      }
+    },
+    {
+      "scenario": {
+        "id": "caer-ysgellfor-baeckerei",
+        "title": "Bäckerei",
+        "tier": "Örtlicher Verkaufsbetrieb · erste Annahmen",
+        "contextId": "",
+        "introduction": "Betriebskalkulation für Bäckerei. Angebot und Rollen stammen aus diesem Modul; Absatz, Lohnverträge und Kosten sind einzeln ausgewiesene Modellannahmen. Neuer Verkaufsort: Absatz, Personalverträge und Kosten müssen an diesen Betrieb angepasst werden.",
+        "assumptions": [
+          "Testmodell, keine bereits festgelegte Steuer- oder Lohnordnung. Die örtliche Rechts-, Besitz- und Pachtordnung muss aus dem jeweiligen Weltkontext stammen.",
+          "Kartenpreise stammen aus dem jeweiligen Modul und sind selbst vorläufig. Absatz, Einkaufskostensätze, Löhne, Pacht, Besitzwerte und Kreditbedingungen sind veränderbare Annahmen.",
+          "Eine Woche umfasst neun Tage, ein Monat vier Wochen und ein Jahr 52 Wochen. Gesellschaftliche Orientierung: drei Tage Arbeit, ein Tag frei, drei Tage Arbeit, zwei Tage frei. Reguläre Modellstellen rechnen mit sechs Diensttagen; Teilzeit und Ausbildung gesondert. Verträge und Ablösungen sind Modellannahmen.",
+          "Kopfzahlen sind keine Vollzeitstellen: Ältere Angehörige, Kinder und Lehrlinge haben eigene Diensttage. Die Rechnung ersetzt keinen überschneidungsfreien Dienstplan; Familie und Ablösungen müssen tatsächliche Ruhezeiten ermöglichen.",
+          "Geldlohn wird zusätzlich zu ausgewiesener Kost und einfachem Schlafplatz gezahlt. Kostansätze sind Einkaufskosten, keine verkauften Restaurantmahlzeiten.",
+          "Der Einkaufsanteil enthält Anlieferung und vorgelagerte Einfuhrkosten. Verderb, Fassreste und Bruch erhöhen den Einkauf; örtliche Botengänge stehen gesondert unter Sachkosten.",
+          "2 % auf Einnahmen und 10 % optionaler Kirchenbeitrag sind reine Testansätze, keine festgelegte Steuerordnung. Pacht und persönliche Abgaben werden getrennt geprüft; eine Weiterverpflichtung des Empfängers belastet den ursprünglichen Zahler nicht automatisch erneut.",
+          "Zinsen sind Aufwand, Tilgung vermindert Schulden. Die Erneuerungsrücklage wird im Gewinn als Wertverzehr und in der Kasse einmal als gebundenes Geld gezeigt.",
+          "Trinkgeld ist mangels belegter Hausregel nicht eingeplant. Familienentnahmen sind private Verwendung des Überschusses, keine zweite Lohnzahlung.",
+          "Schwache und gute Wochen ändern die Nachfrage auf 70 % bzw. 125 %. Das sind Szenarien, keine statistischen Vertrauensintervalle; Kalenderhochrechnungen sind Jahresdurchschnitte.",
+          "Dieses Szenario wird aus der aktuellen Güterliste und Hierarchie dieses Orts aufgebaut. Freie Posten kosten keinen Lohn, unbenannte tatsächliche Rollen hingegen schon. Mehrfach genannte Personen werden einmal vergütet.",
+          "Gelernte Rollen erhalten höhere Modelllöhne. Sie sind keine bestätigten Verträge. Sechs Diensttage und die betriebliche Öffnung werden getrennt gerechnet; Kost und Logis versorgen jeweils die einzelne Person.",
+          "Preisspannen verwenden als offenen Ansatz die geometrische Mitte, niemals automatisch den Höchstpreis. Stückzahlen sind Absatzannahmen und keine behaupteten Verkäufe.",
+          "Die Sachkosten, Pacht, Gebühren und Erneuerung sind offene Wochenansätze. Eine feste Kreditaufnahme oder ein Immobilienvermögen wird ohne belegte Beträge nicht erfunden.",
+          "Neuer Verkaufsort: Absatz, Personalverträge und Kosten müssen an diesen Betrieb angepasst werden."
+        ],
+        "seats": 30,
+        "turns": 1,
+        "occupancy": 0.7,
+        "openDays": 9,
+        "workers": [
+          {
+            "id": "person-gwenia-nanthelyn",
+            "label": "",
+            "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+            "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+            "name": "Gwenia Nanthelyn",
+            "role": "Bäckermeisterin und Inhaberin der Backstube",
+            "areas": [
+              "Bäckerei"
+            ],
+            "kind": "employee",
+            "count": 1,
+            "days": 6,
+            "dailyCash": 9,
+            "boardDays": 9,
+            "boardDaily": 0.5,
+            "lodgingWeekly": 1,
+            "fairDaily": 9,
+            "ownerShare": 0,
+            "anonymous": false,
+            "salesShare": 0,
+            "salesChannelIds": []
+          },
+          {
+            "id": "person-peren-nanthelyn",
+            "label": "",
+            "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+            "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+            "name": "Peren Nanthelyn",
+            "role": "Bäckergeselle",
+            "areas": [
+              "Bäckerei"
+            ],
+            "kind": "employee",
+            "count": 1,
+            "days": 6,
+            "dailyCash": 7,
+            "boardDays": 9,
+            "boardDaily": 0.5,
+            "lodgingWeekly": 1,
+            "fairDaily": 7,
+            "ownerShare": 0,
+            "anonymous": false,
+            "salesShare": 0,
+            "salesChannelIds": []
+          }
+        ],
+        "channels": [
+          {
+            "id": "goods-2-0",
+            "label": "Gwynthorer Landbrot",
+            "note": "",
+            "source": "Bäckerei · Güterregister · nanthelyn-landbrot",
+            "basis": "visits",
+            "quantity": 0.16666666666666666,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 2,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "Ein Laib · etwa 700 g"
+          },
+          {
+            "id": "goods-2-1",
+            "label": "Dunkler Roggenlaib",
+            "note": "",
+            "source": "Bäckerei · Güterregister · nanthelyn-roggenlaib",
+            "basis": "visits",
+            "quantity": 0.16666666666666666,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 2,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "Ein Laib · etwa 800 g"
+          },
+          {
+            "id": "goods-2-2",
+            "label": "Hartbrot für den Weg",
+            "note": "",
+            "source": "Bäckerei · Güterregister · nanthelyn-hartbrot",
+            "basis": "visits",
+            "quantity": 0.16666666666666666,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 0.35,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "Vier kleine Stücke im Leinenstreifen"
+          }
+        ],
+        "overheads": [
+          {
+            "id": "operations",
+            "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+            "note": "",
+            "source": "",
+            "weeklyCopper": 15
+          }
+        ],
+        "rentWeekly": 10,
+        "levyRate": 0.02,
+        "guildWeekly": 0,
+        "badDebtRate": 0,
+        "churchEnabled": false,
+        "churchRate": 0.1,
+        "churchBasis": "surplus",
+        "debt": 0,
+        "annualInterestRate": 0.08,
+        "principalWeekly": 0,
+        "replacementWeekly": 5,
+        "householdWeekly": 0,
+        "assetValuesKnown": false,
+        "assets": {
+          "cash": 0,
+          "receivables": 0,
+          "building": 0,
+          "equipment": 0,
+          "inventory": 0
+        },
+        "coverage": []
+      },
+      "ordinary": {
+        "factors": {
+          "daysPerWeek": 9,
+          "daysPerMonth": 36,
+          "daysPerYear": 468,
+          "monthsPerYear": 13,
+          "weeksPerMonth": 4,
+          "weeksPerYear": 52
+        },
+        "visits": 189,
+        "occupancy": 0.7,
+        "openDays": 9,
+        "channels": [
+          {
+            "id": "goods-2-0",
+            "label": "Gwynthorer Landbrot",
+            "note": "",
+            "source": "Bäckerei · Güterregister · nanthelyn-landbrot",
+            "basis": "visits",
+            "quantity": 31.5,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 2,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "Ein Laib · etwa 700 g",
+            "sales": 6300,
+            "materials": 4032
+          },
+          {
+            "id": "goods-2-1",
+            "label": "Dunkler Roggenlaib",
+            "note": "",
+            "source": "Bäckerei · Güterregister · nanthelyn-roggenlaib",
+            "basis": "visits",
+            "quantity": 31.5,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 2,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "Ein Laib · etwa 800 g",
+            "sales": 6300,
+            "materials": 4032
+          },
+          {
+            "id": "goods-2-2",
+            "label": "Hartbrot für den Weg",
+            "note": "",
+            "source": "Bäckerei · Güterregister · nanthelyn-hartbrot",
+            "basis": "visits",
+            "quantity": 31.5,
+            "occupancy": 1,
+            "days": 9,
+            "unitCopper": 0.35,
+            "materialRatio": 0.64,
+            "lossRate": 0,
+            "maxWeekly": null,
+            "stockUnits": null,
+            "unit": "Vier kleine Stücke im Leinenstreifen",
+            "sales": 1102,
+            "materials": 706
+          }
+        ],
+        "workers": [
+          {
+            "id": "person-gwenia-nanthelyn",
+            "label": "",
+            "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+            "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+            "name": "Gwenia Nanthelyn",
+            "role": "Bäckermeisterin und Inhaberin der Backstube",
+            "areas": [
+              "Bäckerei"
+            ],
+            "kind": "employee",
+            "count": 1,
+            "days": 6,
+            "dailyCash": 9,
+            "boardDays": 9,
+            "boardDaily": 0.5,
+            "lodgingWeekly": 1,
+            "fairDaily": 9,
+            "ownerShare": 0,
+            "anonymous": false,
+            "salesShare": 0,
+            "salesChannelIds": [],
+            "cash": 5400,
+            "perHeadCash": 5400,
+            "perHeadBaseCash": 5400,
+            "commissionPerHead": 0,
+            "board": 550,
+            "boardPerHead": 550,
+            "imputed": 0
+          },
+          {
+            "id": "person-peren-nanthelyn",
+            "label": "",
+            "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+            "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+            "name": "Peren Nanthelyn",
+            "role": "Bäckergeselle",
+            "areas": [
+              "Bäckerei"
+            ],
+            "kind": "employee",
+            "count": 1,
+            "days": 6,
+            "dailyCash": 7,
+            "boardDays": 9,
+            "boardDaily": 0.5,
+            "lodgingWeekly": 1,
+            "fairDaily": 7,
+            "ownerShare": 0,
+            "anonymous": false,
+            "salesShare": 0,
+            "salesChannelIds": [],
+            "cash": 4200,
+            "perHeadCash": 4200,
+            "perHeadBaseCash": 4200,
+            "commissionPerHead": 0,
+            "board": 550,
+            "boardPerHead": 550,
+            "imputed": 0
+          }
+        ],
+        "overheads": [
+          {
+            "id": "operations",
+            "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+            "note": "",
+            "source": "",
+            "weeklyCopper": 15,
+            "amount": 1500
+          }
+        ],
+        "totals": {
+          "gross": 13702,
+          "badDebt": 0,
+          "receipts": 13702,
+          "materials": 8770,
+          "payroll": 9600,
+          "board": 1100,
+          "rent": 1000,
+          "guild": 0,
+          "levy": 274,
+          "interest": 0,
+          "expenses": 22244,
+          "operatingCash": -8542,
+          "church": 0,
+          "replacement": 500,
+          "profit": -9042,
+          "principal": 0,
+          "household": 0,
+          "freeCash": -9042,
+          "imputed": 0,
+          "economicProfit": -9042,
+          "assets": 0,
+          "netWorth": 0
+        },
+        "owners": [],
+        "scenarioId": "caer-ysgellfor-baeckerei",
+        "activeCount": 2,
+        "vacancyCount": 0,
+        "warnings": [
+          "Nach Tilgung, Rücklage und Familienunterhalt fehlt Geld. Die Anfangskasse ist keine zusätzliche Einnahme.",
+          "Die Rechnung trägt keine vollständige marktübliche Vergütung der Familien- und Inhaberarbeit.",
+          "Besitzwerte, Anfangskasse und bestehende Schulden sind noch nicht erhoben. Das ausgewiesene Betriebsszenario ist keine Vermögensfeststellung."
+        ],
+        "demandBreakEven": null,
+        "cashRunwayMonths": null
+      },
+      "demandCases": [
+        {
+          "label": "Schwache Woche",
+          "demand": 0.7,
+          "factors": {
+            "daysPerWeek": 9,
+            "daysPerMonth": 36,
+            "daysPerYear": 468,
+            "monthsPerYear": 13,
+            "weeksPerMonth": 4,
+            "weeksPerYear": 52
+          },
+          "visits": 132.29999999999998,
+          "occupancy": 0.48999999999999994,
+          "openDays": 9,
+          "channels": [
+            {
+              "id": "goods-2-0",
+              "label": "Gwynthorer Landbrot",
+              "note": "",
+              "source": "Bäckerei · Güterregister · nanthelyn-landbrot",
+              "basis": "visits",
+              "quantity": 22.049999999999997,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 2,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "Ein Laib · etwa 700 g",
+              "sales": 4410,
+              "materials": 2822
+            },
+            {
+              "id": "goods-2-1",
+              "label": "Dunkler Roggenlaib",
+              "note": "",
+              "source": "Bäckerei · Güterregister · nanthelyn-roggenlaib",
+              "basis": "visits",
+              "quantity": 22.049999999999997,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 2,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "Ein Laib · etwa 800 g",
+              "sales": 4410,
+              "materials": 2822
+            },
+            {
+              "id": "goods-2-2",
+              "label": "Hartbrot für den Weg",
+              "note": "",
+              "source": "Bäckerei · Güterregister · nanthelyn-hartbrot",
+              "basis": "visits",
+              "quantity": 22.049999999999997,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 0.35,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "Vier kleine Stücke im Leinenstreifen",
+              "sales": 772,
+              "materials": 494
+            }
+          ],
+          "workers": [
+            {
+              "id": "person-gwenia-nanthelyn",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+              "name": "Gwenia Nanthelyn",
+              "role": "Bäckermeisterin und Inhaberin der Backstube",
+              "areas": [
+                "Bäckerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 9,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 9,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 5400,
+              "perHeadCash": 5400,
+              "perHeadBaseCash": 5400,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            },
+            {
+              "id": "person-peren-nanthelyn",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+              "name": "Peren Nanthelyn",
+              "role": "Bäckergeselle",
+              "areas": [
+                "Bäckerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 7,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 7,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 4200,
+              "perHeadCash": 4200,
+              "perHeadBaseCash": 4200,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            }
+          ],
+          "overheads": [
+            {
+              "id": "operations",
+              "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+              "note": "",
+              "source": "",
+              "weeklyCopper": 15,
+              "amount": 1500
+            }
+          ],
+          "totals": {
+            "gross": 9592,
+            "badDebt": 0,
+            "receipts": 9592,
+            "materials": 6138,
+            "payroll": 9600,
+            "board": 1100,
+            "rent": 1000,
+            "guild": 0,
+            "levy": 192,
+            "interest": 0,
+            "expenses": 19530,
+            "operatingCash": -9938,
+            "church": 0,
+            "replacement": 500,
+            "profit": -10438,
+            "principal": 0,
+            "household": 0,
+            "freeCash": -10438,
+            "imputed": 0,
+            "economicProfit": -10438,
+            "assets": 0,
+            "netWorth": 0
+          },
+          "owners": [],
+          "scenarioId": "caer-ysgellfor-baeckerei",
+          "activeCount": 2,
+          "vacancyCount": 0,
+          "warnings": [
+            "Nach Tilgung, Rücklage und Familienunterhalt fehlt Geld. Die Anfangskasse ist keine zusätzliche Einnahme.",
+            "Die Rechnung trägt keine vollständige marktübliche Vergütung der Familien- und Inhaberarbeit.",
+            "Besitzwerte, Anfangskasse und bestehende Schulden sind noch nicht erhoben. Das ausgewiesene Betriebsszenario ist keine Vermögensfeststellung."
+          ],
+          "demandBreakEven": null,
+          "cashRunwayMonths": null
+        },
+        {
+          "label": "Gewöhnliche Woche",
+          "demand": 1,
+          "factors": {
+            "daysPerWeek": 9,
+            "daysPerMonth": 36,
+            "daysPerYear": 468,
+            "monthsPerYear": 13,
+            "weeksPerMonth": 4,
+            "weeksPerYear": 52
+          },
+          "visits": 189,
+          "occupancy": 0.7,
+          "openDays": 9,
+          "channels": [
+            {
+              "id": "goods-2-0",
+              "label": "Gwynthorer Landbrot",
+              "note": "",
+              "source": "Bäckerei · Güterregister · nanthelyn-landbrot",
+              "basis": "visits",
+              "quantity": 31.5,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 2,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "Ein Laib · etwa 700 g",
+              "sales": 6300,
+              "materials": 4032
+            },
+            {
+              "id": "goods-2-1",
+              "label": "Dunkler Roggenlaib",
+              "note": "",
+              "source": "Bäckerei · Güterregister · nanthelyn-roggenlaib",
+              "basis": "visits",
+              "quantity": 31.5,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 2,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "Ein Laib · etwa 800 g",
+              "sales": 6300,
+              "materials": 4032
+            },
+            {
+              "id": "goods-2-2",
+              "label": "Hartbrot für den Weg",
+              "note": "",
+              "source": "Bäckerei · Güterregister · nanthelyn-hartbrot",
+              "basis": "visits",
+              "quantity": 31.5,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 0.35,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "Vier kleine Stücke im Leinenstreifen",
+              "sales": 1102,
+              "materials": 706
+            }
+          ],
+          "workers": [
+            {
+              "id": "person-gwenia-nanthelyn",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+              "name": "Gwenia Nanthelyn",
+              "role": "Bäckermeisterin und Inhaberin der Backstube",
+              "areas": [
+                "Bäckerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 9,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 9,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 5400,
+              "perHeadCash": 5400,
+              "perHeadBaseCash": 5400,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            },
+            {
+              "id": "person-peren-nanthelyn",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+              "name": "Peren Nanthelyn",
+              "role": "Bäckergeselle",
+              "areas": [
+                "Bäckerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 7,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 7,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 4200,
+              "perHeadCash": 4200,
+              "perHeadBaseCash": 4200,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            }
+          ],
+          "overheads": [
+            {
+              "id": "operations",
+              "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+              "note": "",
+              "source": "",
+              "weeklyCopper": 15,
+              "amount": 1500
+            }
+          ],
+          "totals": {
+            "gross": 13702,
+            "badDebt": 0,
+            "receipts": 13702,
+            "materials": 8770,
+            "payroll": 9600,
+            "board": 1100,
+            "rent": 1000,
+            "guild": 0,
+            "levy": 274,
+            "interest": 0,
+            "expenses": 22244,
+            "operatingCash": -8542,
+            "church": 0,
+            "replacement": 500,
+            "profit": -9042,
+            "principal": 0,
+            "household": 0,
+            "freeCash": -9042,
+            "imputed": 0,
+            "economicProfit": -9042,
+            "assets": 0,
+            "netWorth": 0
+          },
+          "owners": [],
+          "scenarioId": "caer-ysgellfor-baeckerei",
+          "activeCount": 2,
+          "vacancyCount": 0,
+          "warnings": [
+            "Nach Tilgung, Rücklage und Familienunterhalt fehlt Geld. Die Anfangskasse ist keine zusätzliche Einnahme.",
+            "Die Rechnung trägt keine vollständige marktübliche Vergütung der Familien- und Inhaberarbeit.",
+            "Besitzwerte, Anfangskasse und bestehende Schulden sind noch nicht erhoben. Das ausgewiesene Betriebsszenario ist keine Vermögensfeststellung."
+          ],
+          "demandBreakEven": null,
+          "cashRunwayMonths": null
+        },
+        {
+          "label": "Gute Woche",
+          "demand": 1.25,
+          "factors": {
+            "daysPerWeek": 9,
+            "daysPerMonth": 36,
+            "daysPerYear": 468,
+            "monthsPerYear": 13,
+            "weeksPerMonth": 4,
+            "weeksPerYear": 52
+          },
+          "visits": 236.25,
+          "occupancy": 0.875,
+          "openDays": 9,
+          "channels": [
+            {
+              "id": "goods-2-0",
+              "label": "Gwynthorer Landbrot",
+              "note": "",
+              "source": "Bäckerei · Güterregister · nanthelyn-landbrot",
+              "basis": "visits",
+              "quantity": 39.375,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 2,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "Ein Laib · etwa 700 g",
+              "sales": 7875,
+              "materials": 5040
+            },
+            {
+              "id": "goods-2-1",
+              "label": "Dunkler Roggenlaib",
+              "note": "",
+              "source": "Bäckerei · Güterregister · nanthelyn-roggenlaib",
+              "basis": "visits",
+              "quantity": 39.375,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 2,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "Ein Laib · etwa 800 g",
+              "sales": 7875,
+              "materials": 5040
+            },
+            {
+              "id": "goods-2-2",
+              "label": "Hartbrot für den Weg",
+              "note": "",
+              "source": "Bäckerei · Güterregister · nanthelyn-hartbrot",
+              "basis": "visits",
+              "quantity": 39.375,
+              "occupancy": 1,
+              "days": 9,
+              "unitCopper": 0.35,
+              "materialRatio": 0.64,
+              "lossRate": 0,
+              "maxWeekly": null,
+              "stockUnits": null,
+              "unit": "Vier kleine Stücke im Leinenstreifen",
+              "sales": 1378,
+              "materials": 882
+            }
+          ],
+          "workers": [
+            {
+              "id": "person-gwenia-nanthelyn",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+              "name": "Gwenia Nanthelyn",
+              "role": "Bäckermeisterin und Inhaberin der Backstube",
+              "areas": [
+                "Bäckerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 9,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 9,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 5400,
+              "perHeadCash": 5400,
+              "perHeadBaseCash": 5400,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            },
+            {
+              "id": "person-peren-nanthelyn",
+              "label": "",
+              "note": "Lohnansatz für diese Rolle; Kost und einfacher Schlafplatz nur für die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.",
+              "source": "Aktuelle Hierarchie · Bäckerei · Bäckerei",
+              "name": "Peren Nanthelyn",
+              "role": "Bäckergeselle",
+              "areas": [
+                "Bäckerei"
+              ],
+              "kind": "employee",
+              "count": 1,
+              "days": 6,
+              "dailyCash": 7,
+              "boardDays": 9,
+              "boardDaily": 0.5,
+              "lodgingWeekly": 1,
+              "fairDaily": 7,
+              "ownerShare": 0,
+              "anonymous": false,
+              "salesShare": 0,
+              "salesChannelIds": [],
+              "cash": 4200,
+              "perHeadCash": 4200,
+              "perHeadBaseCash": 4200,
+              "commissionPerHead": 0,
+              "board": 550,
+              "boardPerHead": 550,
+              "imputed": 0
+            }
+          ],
+          "overheads": [
+            {
+              "id": "operations",
+              "label": "Brennstoff, Wasser, Reinigung, Kontor und laufende Reparaturen",
+              "note": "",
+              "source": "",
+              "weeklyCopper": 15,
+              "amount": 1500
+            }
+          ],
+          "totals": {
+            "gross": 17128,
+            "badDebt": 0,
+            "receipts": 17128,
+            "materials": 10962,
+            "payroll": 9600,
+            "board": 1100,
+            "rent": 1000,
+            "guild": 0,
+            "levy": 343,
+            "interest": 0,
+            "expenses": 24505,
+            "operatingCash": -7377,
+            "church": 0,
+            "replacement": 500,
+            "profit": -7877,
+            "principal": 0,
+            "household": 0,
+            "freeCash": -7877,
+            "imputed": 0,
+            "economicProfit": -7877,
+            "assets": 0,
+            "netWorth": 0
+          },
+          "owners": [],
+          "scenarioId": "caer-ysgellfor-baeckerei",
+          "activeCount": 2,
+          "vacancyCount": 0,
+          "warnings": [
+            "Nach Tilgung, Rücklage und Familienunterhalt fehlt Geld. Die Anfangskasse ist keine zusätzliche Einnahme.",
+            "Die Rechnung trägt keine vollständige marktübliche Vergütung der Familien- und Inhaberarbeit.",
+            "Besitzwerte, Anfangskasse und bestehende Schulden sind noch nicht erhoben. Das ausgewiesene Betriebsszenario ist keine Vermögensfeststellung."
+          ],
+          "demandBreakEven": null,
+          "cashRunwayMonths": null
+        }
+      ],
+      "purchasingPower": {
+        "reference": {
+          "version": 1,
+          "status": "unconfirmed-scale",
+          "household": "Zwei Erwachsene und zwei Kinder · sparsame Versorgung zu Hause",
+          "costs": [
+            {
+              "id": "staples",
+              "label": "Getreide, Brot, Hülsenfrüchte und Gemüse",
+              "weeklyCopper": 7.2
+            },
+            {
+              "id": "fish",
+              "label": "Örtlicher Fisch, Milchprodukte und Eier",
+              "weeklyCopper": 4.5
+            },
+            {
+              "id": "meat",
+              "label": "Gelegentliche Fleischportionen",
+              "weeklyCopper": 0.9
+            },
+            {
+              "id": "housing",
+              "label": "Anteilige Wohnpacht",
+              "weeklyCopper": 5.4
+            },
+            {
+              "id": "fuel",
+              "label": "Brennstoff und Wasser",
+              "weeklyCopper": 1.8
+            },
+            {
+              "id": "clothing",
+              "label": "Kleidung, Schuhe und Ausbesserung",
+              "weeklyCopper": 1.8
+            },
+            {
+              "id": "household",
+              "label": "Seife und einfache Haushaltsmittel",
+              "weeklyCopper": 0.9
+            },
+            {
+              "id": "dues",
+              "label": "Kleine persönliche Geldabgabe · Platzhalter",
+              "weeklyCopper": 0.3
+            },
+            {
+              "id": "replacement",
+              "label": "Vorsorge für Krankheit und Ersatzanschaffungen",
+              "weeklyCopper": 1.2
+            }
+          ],
+          "leisureWeekly": 3
+        },
+        "costs": [
+          {
+            "id": "staples",
+            "label": "Getreide, Brot, Hülsenfrüchte und Gemüse",
+            "weeklyCopper": 7.2,
+            "amount": 720
+          },
+          {
+            "id": "fish",
+            "label": "Örtlicher Fisch, Milchprodukte und Eier",
+            "weeklyCopper": 4.5,
+            "amount": 450
+          },
+          {
+            "id": "meat",
+            "label": "Gelegentliche Fleischportionen",
+            "weeklyCopper": 0.9,
+            "amount": 90
+          },
+          {
+            "id": "housing",
+            "label": "Anteilige Wohnpacht",
+            "weeklyCopper": 5.4,
+            "amount": 540
+          },
+          {
+            "id": "fuel",
+            "label": "Brennstoff und Wasser",
+            "weeklyCopper": 1.8,
+            "amount": 180
+          },
+          {
+            "id": "clothing",
+            "label": "Kleidung, Schuhe und Ausbesserung",
+            "weeklyCopper": 1.8,
+            "amount": 180
+          },
+          {
+            "id": "household",
+            "label": "Seife und einfache Haushaltsmittel",
+            "weeklyCopper": 0.9,
+            "amount": 90
+          },
+          {
+            "id": "dues",
+            "label": "Kleine persönliche Geldabgabe · Platzhalter",
+            "weeklyCopper": 0.3,
+            "amount": 30
+          },
+          {
+            "id": "replacement",
+            "label": "Vorsorge für Krankheit und Ersatzanschaffungen",
+            "weeklyCopper": 1.2,
+            "amount": 120
+          }
+        ],
+        "householdWeekly": 2400,
+        "leisureWeekly": 300,
+        "wageWeekly": 2700,
+        "dutyDays": 6,
+        "dailyWage": 450,
+        "meanBill": 72,
+        "wageWeeksPerVisit": 0.02666666666666667,
+        "savingWeeksPerVisit": 0.24,
+        "workers": [
+          {
+            "id": "person-gwenia-nanthelyn",
+            "name": "Gwenia Nanthelyn",
+            "role": "Bäckermeisterin und Inhaberin der Backstube",
+            "count": 1,
+            "days": 6,
+            "cash": 5400,
+            "boardAtCost": 550,
+            "wageRatio": 2,
+            "dutyAboveReference": false
+          },
+          {
+            "id": "person-peren-nanthelyn",
+            "name": "Peren Nanthelyn",
+            "role": "Bäckergeselle",
+            "count": 1,
+            "days": 6,
+            "cash": 4200,
+            "boardAtCost": 550,
+            "wageRatio": 1.5555555555555556,
+            "dutyAboveReference": false
+          }
+        ]
+      },
+      "month": {
+        "weeks": 4,
+        "totals": {
+          "gross": 54808,
+          "badDebt": 0,
+          "receipts": 54808,
+          "materials": 35080,
+          "payroll": 38400,
+          "board": 4400,
+          "rent": 4000,
+          "guild": 0,
+          "levy": 1096,
+          "interest": 0,
+          "expenses": 88976,
+          "operatingCash": -34168,
+          "church": 0,
+          "replacement": 2000,
+          "profit": -36168,
+          "principal": 0,
+          "household": 0,
+          "freeCash": -36168,
+          "imputed": 0,
+          "economicProfit": -36168
+        },
+        "debtEnd": 0,
+        "stockEnd": {},
+        "note": "Gleichmäßige Nachfrage; endliche Altbestände werden verbraucht, Restschuld und Zinsen sinken mit der Tilgung. Keine automatische Saison- oder Preisänderung."
+      },
+      "year": {
+        "weeks": 52,
+        "totals": {
+          "gross": 712504,
+          "badDebt": 0,
+          "receipts": 712504,
+          "materials": 456040,
+          "payroll": 499200,
+          "board": 57200,
+          "rent": 52000,
+          "guild": 0,
+          "levy": 14248,
+          "interest": 0,
+          "expenses": 1156688,
+          "operatingCash": -444184,
+          "church": 0,
+          "replacement": 26000,
+          "profit": -470184,
+          "principal": 0,
+          "household": 0,
+          "freeCash": -470184,
+          "imputed": 0,
+          "economicProfit": -470184
         },
         "debtEnd": 0,
         "stockEnd": {},

@@ -113,7 +113,7 @@
   .class-mobile-nav { display: block; padding: 12px 16px; margin-bottom: 26px; border: 1px solid var(--border); font-size: 14px; }
   .class-mobile-nav > summary { color: var(--class-accent); }
   .class-mobile-nav nav { margin-top: 20px; }
-  .class-mobile-nav .class-volume-nav ul { columns: 2; }
+  .class-mobile-nav .class-volume-nav ul { columns: 8rem 2; }
 }
 @media (max-width: 620px) {
   .class-almanach-link { display: none; }
@@ -132,7 +132,7 @@
   .class-chapters, .class-reference { width: 100%; }
   .class-prose { font-size: 15px; line-height: 1.8; }
   .class-prose blockquote { padding: 18px 16px 8px; font-size: 14px; }
-  .class-chapter-heading h2 { font-size: 25px; }
+  .class-chapter-heading h2 { font-size: 25px; overflow-wrap: anywhere; hyphens: auto; }
   .class-illustration { max-width: 360px; margin-inline: auto; }
   .class-next-pages strong { font-size: 20px; }
   .class-book-page .catalog-footer { flex-wrap: wrap; }

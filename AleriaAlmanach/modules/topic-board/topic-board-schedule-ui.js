@@ -48,18 +48,21 @@ function renderTopicBoardScheduleBadge(input = {}, options = {}) {
   const schedule = globalThis.AleriaTopicBoardSchedule.normalize(input);
   const timing = getTopicBoardScheduleTimingCopy(input);
   const date = formatTopicBoardScheduleDate(schedule.startDate, { withWeekday: false });
-  if (options.archived) {
-    return `<span class="topic-board-schedule-badge is-archived" data-topic-board-schedule-state="archived"><span><strong>Gespielt</strong><small>${topicBoardScheduleEscape(date || 'Ohne festen Termin')}</small></span></span>`;
-  }
-  if (!date) {
-    return `<span class="topic-board-schedule-badge is-unscheduled" data-topic-board-schedule-state="unscheduled">
-      <span class="topic-board-schedule-calendar" aria-hidden="true"><small>Termin</small><strong>?</strong></span>
-      <span><strong>Termin offen</strong><small>Kalenderdatum festlegen</small></span>
-    </span>`;
-  }
-  return `<span class="topic-board-schedule-badge is-${timing.state}" data-topic-board-schedule-state="${timing.state}">
-    <span class="topic-board-schedule-calendar" aria-hidden="true"><small>M${schedule.startDate.month}</small><strong>${schedule.startDate.day}</strong><em>${schedule.startDate.year}</em></span>
-    <span><strong>${topicBoardScheduleEscape(timing.label)}</strong><small>${topicBoardScheduleEscape(date)}</small></span>
+  const state = options.archived ? 'archived' : (date ? timing.state : 'unscheduled');
+  const label = options.archived ? 'Gespielt' : (date ? timing.label : 'Termin offen');
+  const showDay = date && !options.archived && typeof getAleriaMonthLabel === 'function';
+  const sign = options.archived ? 'check' : (date ? 'calendar' : 'draft');
+  const caption = showDay
+    ? `${getAleriaMonthLabel(schedule.startDate.month)} ${schedule.startDate.year}`
+    : date || (options.archived ? 'Ohne festen Termin' : '');
+  return `<span class="topic-board-schedule-badge is-${state}" data-topic-board-schedule-state="${state}">
+    ${showDay
+      ? `<span class="topic-board-schedule-calendar" aria-hidden="true">${topicBoardScheduleEscape(schedule.startDate.day)}</span>`
+      : `<span data-topic-sign="${sign}" aria-hidden="true"></span>`}
+    <span><strong>${topicBoardScheduleEscape(label)}</strong>
+      ${showDay ? `<span class="topic-board-visually-hidden">${topicBoardScheduleEscape(date)}</span>` : ''}
+      ${caption ? `<small${showDay ? ' aria-hidden="true"' : ''}>${topicBoardScheduleEscape(caption)}</small>` : ''}
+    </span>
   </span>`;
 }
 
@@ -68,7 +71,7 @@ function renderTopicBoardScheduleCard(input = {}, options = {}) {
   const start = formatTopicBoardScheduleDate(schedule.startDate);
   if (!start) {
     return `<section class="topic-board-schedule-card is-unscheduled">
-      <div data-topic-sign="calendar" aria-hidden="true"></div><div><small>Kalendereintrag</small><strong>Termin noch nicht festgelegt</strong><span>Beim Bearbeiten kann ein fester Aleria-Tag gesetzt werden.</span></div>
+      <div data-topic-sign="draft" aria-hidden="true"></div><div><small>Kalendereintrag</small><strong>Termin noch nicht festgelegt</strong><span>Beim Bearbeiten kann ein fester Aleria-Tag gesetzt werden.</span></div>
     </section>`;
   }
   const timing = options.archived ? { state: 'archived', label: 'Gespeicherter Spielwelttermin' } : getTopicBoardScheduleTimingCopy(input);
@@ -112,7 +115,7 @@ function renderTopicBoardScheduleEditor(input = {}, travel = {}) {
     <header>
       <span class="topic-board-schedule-editor-icon" data-topic-sign="calendar" aria-hidden="true"></span>
       <div><small>Euer Kalendereintrag</small><strong>Wann beginnt oder wird das Thema relevant?</strong></div>
-      <span class="topic-board-schedule-current" data-topic-board-schedule-current>Seitendatum: ${topicBoardScheduleEscape(currentLabel)}</span>
+      <span class="topic-board-schedule-current" data-topic-board-schedule-current>Heute in Aleria · ${topicBoardScheduleEscape(currentLabel)}</span>
     </header>
     <label class="topic-board-schedule-unscheduled"><input name="scheduleUnscheduled" type="checkbox" data-topic-board-schedule-unscheduled${unscheduled ? ' checked' : ''}><span>Termin später festlegen<small>Die Idee bleibt unter „Ohne Termin“ im Blick.</small></span></label>
     <div class="topic-board-schedule-fields">
@@ -125,7 +128,7 @@ function renderTopicBoardScheduleEditor(input = {}, travel = {}) {
       <label class="topic-board-field topic-board-schedule-duration"><span>Dauer in Tagen</span><input name="scheduleDurationDays" type="number" min="1" max="${globalThis.AleriaTopicBoardSchedule.maxDays}" step="1" value="${schedule.durationDays ?? ''}" placeholder="optional"><small>Bei Reisen wird automatisch die berechnete Gesamtreisezeit verwendet.</small></label>
     </div>
     <div class="topic-board-schedule-quick" aria-label="Termin relativ zum Seitendatum setzen">
-      <span>Schnell setzen:</span>
+      <span><i data-topic-sign="today" aria-hidden="true"></i> Schnellwahl</span>
       ${[
         { days: 0, label: 'Heute' },
         { days: 1, label: 'Morgen' },
@@ -164,7 +167,7 @@ function refreshTopicBoardScheduleEditor(form, travel = {}) {
   const current = form?.querySelector?.('[data-topic-board-schedule-current]');
   if (current) {
     const currentLabel = formatTopicBoardScheduleDate(getCurrentTopicBoardWorldDate()) || 'Seitendatum nicht gesetzt';
-    current.textContent = `Seitendatum: ${currentLabel}`;
+    current.textContent = `Heute in Aleria · ${currentLabel}`;
   }
   const summary = form?.querySelector?.('[data-topic-board-schedule-summary]');
   if (!summary) return;

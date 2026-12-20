@@ -283,7 +283,7 @@ export const OFFICE_CAST = {
         },
         "spionage": {
           "title": "Schatten des Ritterfürsten",
-          "holder": null
+          "holder": "person--craig--template-person-1wdgm0x-g2-1"
         },
         "diplomatie": {
           "title": "Heroldin des Ritterfürsten",
@@ -362,10 +362,16 @@ export const OFFICE_CAST = {
       ],
       "contacts": [
         {
-          "id": null,
-          "title": "Vasall",
+          "id": "person--clogwyn--template-person-1pk087a-g2-1",
+          "title": "Kommandant der Küstenwache",
+          "seat": "Gwynthor",
+          "note": "Als Küstenkommandant der Gafyr berät er Sir Duncan in Seefragen."
+        },
+        {
+          "id": "person--clogwyn--template-person-1pk087a-g3-2",
+          "title": "Hauptmann von Morddwr",
           "seat": "Morddwr",
-          "note": ""
+          "note": "Ältester Sohn und Erbe von Sir Morfan Clogwyn."
         },
         {
           "id": "person--haus-caws--goronvy-caws",
@@ -1577,6 +1583,22 @@ export const OFFICE_CAST = {
           "type": "Großstadt"
         },
         {
+          "name": "Nyth-Conraich",
+          "type": "Stadtruine"
+        },
+        {
+          "name": "Lycath",
+          "type": "Festungsruine"
+        },
+        {
+          "name": "Conbryn",
+          "type": "Turmruine"
+        },
+        {
+          "name": "Brawneth",
+          "type": "Siedlungsruine"
+        },
+        {
           "name": "Tan Maelfa",
           "type": "Abendschilde"
         },
@@ -1618,7 +1640,7 @@ export const OFFICE_CAST = {
         },
         {
           "name": "Tŵr Traethlan",
-          "type": "Turm"
+          "type": "Turmsitz"
         }
       ],
       "removedPosts": [
@@ -2458,6 +2480,24 @@ export const OFFICE_CAST = {
       "name": "Gwenydd Anghof",
       "portrait": "/Kontinente/modules/administration/assets/portraits/gwenydd-anghof.png",
       "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--celtigerns-wacht--gwenydd-anghof"
+    },
+    {
+      "id": "person--clogwyn--template-person-1pk087a-g2-1",
+      "name": "Morfan Clogwyn",
+      "portrait": "/Stammbäume/assets/images/portraits/haus-clogwyn/template-person-1pk087a-g2-1-v1.jpg",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-clogwyn&mode=view&person=template-person-1pk087a-g2-1"
+    },
+    {
+      "id": "person--clogwyn--template-person-1pk087a-g3-2",
+      "name": "Madryn Clogwyn",
+      "portrait": "/Stammbäume/assets/images/portraits/haus-clogwyn/template-person-1pk087a-g3-2-v1.jpg",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-clogwyn&mode=view&person=template-person-1pk087a-g3-2"
+    },
+    {
+      "id": "person--craig--template-person-1wdgm0x-g2-1",
+      "name": "Deiniol Craig",
+      "portrait": "/Stammbäume/assets/images/portraits/haus-craig/template-person-1wdgm0x-g2-1-v1.jpg",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-craig&mode=view&person=template-person-1wdgm0x-g2-1"
     },
     {
       "id": "person--craigddu--person-28b0e0a3",

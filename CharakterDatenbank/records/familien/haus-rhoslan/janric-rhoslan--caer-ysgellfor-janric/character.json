@@ -1,0 +1,297 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-janric",
+  "slug": "janric-rhoslan",
+  "identity": {
+    "name": "Janric Rhoslan",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-janric"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-rhoslan",
+      "label": "Familie Rhoslan"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-rhoslan",
+        "familyTitle": "Familie Rhoslan",
+        "personId": "janric-rhoslan",
+        "worldPersonId": "caer-ysgellfor-janric",
+        "houseId": "house-rhoslan",
+        "houseName": "Familie Rhoslan",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=janric-rhoslan",
+        "fingerprint": "{\"name\":\"Janric Rhoslan\",\"title\":\"Gestütsmeister der Burg\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-rhoslan\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/janric.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"thalric-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-rhoslan--thalric-rhoslan\",\"name\":\"Thalric Rhoslan\"},{\"personId\":\"janna-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-rhoslan--janna-rhoslan\",\"name\":\"Janna Rhoslan\"}],\"partners\":[{\"personId\":\"oenella-rhoslan\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-oenella\",\"name\":\"Oenella Rhoslan\"}],\"children\":[{\"personId\":\"helian-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-helian\",\"name\":\"Helian Rhoslan\"},{\"personId\":\"thalyn-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-thalyn\",\"name\":\"Thalyn Rhoslan\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-janric",
+      "documentIds": [
+        "caer-ysgellfor-janric"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-janric",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-rhoslan",
+        "personId": "janric-rhoslan",
+        "worldPersonId": "caer-ysgellfor-janric",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=janric-rhoslan"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/janric.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-janric"
+    ],
+    "contentHash": "f6325b6f607493b8f71bb930b5e5132f46f91d704bef618081148f34dfba259f"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-janric",
+        "name": "Janric Rhoslan",
+        "title": "Gestütsmeister der Burg",
+        "role": "Gestütsmeister der Burg",
+        "gender": "männlich",
+        "age": 46,
+        "birth": "1694",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/janric.webp",
+        "bio": "Bei den Fuhrleuten seiner Familie lernte Janric, welche Pferde vor einem schweren Wagen ruhig bleiben. Er betreut die Reit- und Zugpferde der Burg und wohnt mit seiner Familie in der Stube am Stall.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-janric"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-janric",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Janric Rhoslan",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Janric Rhoslan"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "46 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Gestütsmeister der Burg"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Gestüt der Burg"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Gestüt der Burg"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/janric.webp",
+            "biographyTitle": "Gestütsmeister der Burg",
+            "biographyText": "<p>Bei den Fuhrleuten seiner Familie lernte Janric, welche Pferde vor einem schweren Wagen ruhig bleiben. Er betreut die Reit- und Zugpferde der Burg und wohnt mit seiner Familie in der Stube am Stall.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Gestüt der Burg",
+                "text": "Aufzucht und Pflege der Pferde",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-janric",
+    "name": "Janric Rhoslan",
+    "title": "Gestütsmeister der Burg",
+    "role": "Gestütsmeister der Burg",
+    "gender": "männlich",
+    "age": 46,
+    "birth": "1694",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/janric.webp",
+    "bio": "Bei den Fuhrleuten seiner Familie lernte Janric, welche Pferde vor einem schweren Wagen ruhig bleiben. Er betreut die Reit- und Zugpferde der Burg und wohnt mit seiner Familie in der Stube am Stall.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-janric"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-janric",
+      "sources": [
+        {
+          "familyId": "haus-rhoslan",
+          "personId": "janric-rhoslan",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=janric-rhoslan",
+          "fingerprint": "{\"name\":\"Janric Rhoslan\",\"title\":\"Gestütsmeister der Burg\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-rhoslan\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/janric.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"thalric-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-rhoslan--thalric-rhoslan\",\"name\":\"Thalric Rhoslan\"},{\"personId\":\"janna-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-rhoslan--janna-rhoslan\",\"name\":\"Janna Rhoslan\"}],\"partners\":[{\"personId\":\"oenella-rhoslan\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-oenella\",\"name\":\"Oenella Rhoslan\"}],\"children\":[{\"personId\":\"helian-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-helian\",\"name\":\"Helian Rhoslan\"},{\"personId\":\"thalyn-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-thalyn\",\"name\":\"Thalyn Rhoslan\"}]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1694",
+      "death": "",
+      "houseId": "house-rhoslan",
+      "houseName": "Familie Rhoslan",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "thalric-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-rhoslan--thalric-rhoslan",
+            "name": "Thalric Rhoslan"
+          },
+          {
+            "personId": "janna-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-rhoslan--janna-rhoslan",
+            "name": "Janna Rhoslan"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "oenella-rhoslan",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-oenella",
+            "name": "Oenella Rhoslan"
+          }
+        ],
+        "children": [
+          {
+            "personId": "helian-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-helian",
+            "name": "Helian Rhoslan"
+          },
+          {
+            "personId": "thalyn-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-thalyn",
+            "name": "Thalyn Rhoslan"
+          }
+        ]
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Janric Rhoslan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Janric Rhoslan"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "46 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Gestütsmeister der Burg"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt der Burg"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Gestüt der Burg"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/janric.webp",
+        "biographyTitle": "Gestütsmeister der Burg",
+        "biographyText": "<p>Bei den Fuhrleuten seiner Familie lernte Janric, welche Pferde vor einem schweren Wagen ruhig bleiben. Er betreut die Reit- und Zugpferde der Burg und wohnt mit seiner Familie in der Stube am Stall.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Gestüt der Burg",
+            "text": "Aufzucht und Pflege der Pferde",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

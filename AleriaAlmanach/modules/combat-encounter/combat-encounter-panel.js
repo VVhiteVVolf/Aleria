@@ -1,9 +1,16 @@
 import { getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
 import { ENCOUNTER_STATUS_LABELS } from '../combat/combat-encounter-outcome.js';
-import { escapeEncounterMarkup as escape } from './combat-encounter-summary-ui.js';
+import { escapeCombatHtml as escape } from '../combat/ui/combat-presentation-markup.js';
+import { encounterIcon } from './combat-encounter-roster.js';
 
 export function renderEncounterActions(encounter, threadId) {
-  return `<div class="combat-encounter-actions"><button type="button" data-combat-encounter-action="open" data-operation="add" data-thread-id="${escape(threadId)}" data-encounter-id="${escape(encounter.encounterId)}">Beteiligte verwalten</button><button type="button" data-combat-encounter-action="open" data-operation="end" data-thread-id="${escape(threadId)}" data-encounter-id="${escape(encounter.encounterId)}">Kampf abschließen</button></div>`;
+  const trigger = (operation, motif, label) => `<button type="button" data-combat-encounter-action="open"
+    data-operation="${operation}" data-thread-id="${escape(threadId)}" data-encounter-id="${escape(encounter.encounterId)}"
+    title="${label}" aria-label="${label}">${encounterIcon(motif)}<span>${label}</span></button>`;
+  return `<div class="combat-encounter-actions">
+    ${trigger('add', 'partei', 'Beteiligte verwalten')}
+    ${trigger('end', 'abschluss', 'Kampf abschließen')}
+  </div>`;
 }
 
 // Owns only its adjacent panel. The comments renderer supplies the current host
@@ -21,5 +28,11 @@ export function renderActiveEncounterPanel(scroll, threadId, comments) {
     scroll.before(panel);
   }
   const roster = [...encounter.participants.values()].map(participant => `${participant.name}: ${ENCOUNTER_STATUS_LABELS[participant.status] || participant.status}`).join(' · ');
-  panel.innerHTML = `<div><small>Laufender Kampf</small><strong>${escape(encounter.title)}</strong><p>${escape(roster)}</p></div>${renderEncounterActions(encounter, threadId)}`;
+  const expanded = panel.dataset.encounterId === encounter.encounterId && panel.querySelector('details')?.open;
+  panel.dataset.encounterId = encounter.encounterId;
+  panel.innerHTML = `<details${expanded ? ' open' : ''}>
+    <summary>${encounterIcon('auftakt')}<span><small>Laufender Kampf · ${encounter.participants.size}</small>
+      <strong>${escape(encounter.title)}</strong></span></summary>
+    <p>${escape(roster)}</p>
+  </details>${renderEncounterActions(encounter, threadId)}`;
 }

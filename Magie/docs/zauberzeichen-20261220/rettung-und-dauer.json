@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Each is a distinct individual pictogram. Large, rich color, chunky warm outlines.\nTop row left to right:\n1. a flexed muscular arm with a golden armband.\n2. a supple forest green archer boot bounding over a short arrow.\n3. a bright red anatomical heart on a steel breastplate.\n4. an open ivory book under a lit yellow candle.\nMiddle row left to right:\n5. a round tawny owl head with golden eyes facing the viewer.\n6. a beautiful golden theatrical mask in side profile, a red feather over the forehead.\n7. a brilliant sharp ivory starburst erupting with orange and red rays.\n8. a single circular green arrow around a small golden hourglass.\nBottom row left to right:\n9. a warm bronze clock with two dark hands and an ivory face, no numbers.\n10. a small sun rising over a blue mountain ridge.\n11. an ornate golden infinity knot, symmetrical, two loops.\n12. one folded pair of white dove wings, symmetrical, feathers pointing down.\nKeep the copper rims identical across all emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/rettung-und-dauer-v1.png",
+    "sha256": "9b499fe1f835df8a421a3aee85a3b9b84245bbfe81b4aee748c11bdf7e0aa7c9",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "save-str",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Staerke.svg",
+      "crop": [
+        24,
+        17,
+        322,
+        327
+      ],
+      "sha256": "4866e9b4be97f16b6b4812b4509eb69c4188a9cf1d774bb13df5463ec57b48b5"
+    },
+    {
+      "id": "save-dex",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Geschicklichkeit.svg",
+      "crop": [
+        388,
+        17,
+        320,
+        327
+      ],
+      "sha256": "ec87ce2a1bbc5af244e7a558c5842032a35631749ff0be3d015ae472513278a5"
+    },
+    {
+      "id": "save-con",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Konstitution.svg",
+      "crop": [
+        748,
+        17,
+        322,
+        327
+      ],
+      "sha256": "4bdfa389e3da2e228b4cddec87e5c672cab7411ed712cbd523ffd7d1f5b5cf84"
+    },
+    {
+      "id": "save-int",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Intelligenz.svg",
+      "crop": [
+        1111,
+        17,
+        322,
+        327
+      ],
+      "sha256": "c8326b9f3b9264c2c6c67175fd05f2c72675e5cf40994f62226e1e5c88e78a8f"
+    },
+    {
+      "id": "save-wis",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Weisheit.svg",
+      "crop": [
+        25,
+        376,
+        321,
+        331
+      ],
+      "sha256": "580e78ac1947a79a0bde7044d2a445f5d83428929639f8b850f5aac207d15d09"
+    },
+    {
+      "id": "save-cha",
+      "file": "IconOrdner/Zauberkarten Icons/Rettungswurf und Angriff/Rettungswurf Charisma.svg",
+      "crop": [
+        387,
+        376,
+        322,
+        331
+      ],
+      "sha256": "e25f271b05fa1ef688b1a6c4bd11c27559535f5ad872dbaba304aad1d64a2a53"
+    },
+    {
+      "id": "instant",
+      "file": "IconOrdner/Zauberkarten Icons/Dauer/Sofort.svg",
+      "crop": [
+        750,
+        376,
+        320,
+        333
+      ],
+      "sha256": "1e13d3e8e754830141edd3a4d413a6a87e3be42b37ec196c1b1935812022eb46"
+    },
+    {
+      "id": "rounds",
+      "file": "IconOrdner/Zauberkarten Icons/Aktionskosten/Ganze Runde.svg",
+      "crop": [
+        1111,
+        377,
+        322,
+        330
+      ],
+      "sha256": "c440d2ee7efb6466494f9ca5dd0a73062a1bc60690c62cee980cd8491cb3bf89"
+    },
+    {
+      "id": "rounds",
+      "file": "IconOrdner/Zauberkarten Icons/Dauer/Runden.svg",
+      "crop": [
+        1111,
+        377,
+        322,
+        330
+      ],
+      "sha256": "c440d2ee7efb6466494f9ca5dd0a73062a1bc60690c62cee980cd8491cb3bf89"
+    },
+    {
+      "id": "hours",
+      "file": "IconOrdner/Zauberkarten Icons/Dauer/Stunden.svg",
+      "crop": [
+        22,
+        741,
+        324,
+        327
+      ],
+      "sha256": "15f1fca359a2903a4f66570509f6575d382c4b67a416fb9a8b094b822ce68587"
+    },
+    {
+      "id": "days",
+      "file": "IconOrdner/Zauberkarten Icons/Dauer/Tage.svg",
+      "crop": [
+        387,
+        741,
+        321,
+        328
+      ],
+      "sha256": "0d4ca935affe2102853a02db0bada69d101dbf7851e903990722cdab1c0b027f"
+    },
+    {
+      "id": "permanent",
+      "file": "IconOrdner/Zauberkarten Icons/Dauer/Dauerhaft.svg",
+      "crop": [
+        749,
+        741,
+        322,
+        328
+      ],
+      "sha256": "16c0a90b29b9280a18dcc86c7ff707fcb12e407ad9b70b5a6f1fb43f1b1b4a81"
+    },
+    {
+      "id": "permanent",
+      "file": "IconOrdner/Zauberkarten Icons/Ressourcen/Zaubertrick.svg",
+      "crop": [
+        749,
+        741,
+        322,
+        328
+      ],
+      "sha256": "16c0a90b29b9280a18dcc86c7ff707fcb12e407ad9b70b5a6f1fb43f1b1b4a81"
+    },
+    {
+      "id": "passive",
+      "file": "IconOrdner/Zauberkarten Icons/Aktionskosten/Passiv.svg",
+      "crop": [
+        1112,
+        741,
+        320,
+        328
+      ],
+      "sha256": "ca3345a5b3c85cb8fa5ecbbcbcd15d4adf9305c10e68ab690874f31dc23aeacf"
+    }
+  ]
+}

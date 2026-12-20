@@ -1,0 +1,35 @@
+{
+  "familyId": "haus-craig",
+  "source": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/craig/craig-wappen.jpg",
+  "sourceSha256": "2de58a74a5509a1a88ac6814d69c3a9f233de9122a7531838e2a2abb2e70a16e",
+  "previous": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/craig/craig-wappen.jpg",
+  "active": "Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Craig/craig-wappen-v2.png",
+  "activeSha256": "0c4438c826f6c84583d121d78cae379ca81fa5e8836dbed62c05a095f48e73cb",
+  "dimensions": [
+    1258,
+    1258
+  ],
+  "sourceDimensions": [
+    1254,
+    1254
+  ],
+  "padding": [
+    2,
+    2
+  ],
+  "silhouetteBounds": [
+    41,
+    33,
+    1205,
+    1222
+  ],
+  "opaquePixels": 1067926,
+  "sourceMatte": "white",
+  "rgbUnchanged": true,
+  "alphaValues": [
+    0,
+    255
+  ],
+  "processing": "prepare-celtigerns-wacht-crests.py / prepare, normalize_emblem_alpha",
+  "whiteMatteFloor": 240
+}

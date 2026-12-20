@@ -1,39 +1,78 @@
-/* A paired row takes its height from the map/fact sheet. Long prose scrolls inside it.
-   Size containment avoids measuring images in JS and responds to their loading/resizing. */
-.world-codex .grossstadt-template-frame .orte-paired-copy {
-  contain: size;
-  align-self: stretch;
-  min-height: 300px;
+/* Use the same gap after prose and illustrations. Chapter headings already
+   provide the space above them, including when a chapter has no image. */
+.world-codex .grossstadt-template-frame td:has(> [data-orte-content]:last-child),
+.world-codex .grossstadt-template-frame .orte-paired-row > td {
+  margin-bottom: .5rem;
 }
-.world-codex .grossstadt-template .orte-paired-panel {
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  height: 100%;
+.world-codex .grossstadt-template-frame .orte-paired-heading > td {
+  margin-bottom: 0;
+  overflow: visible;
+}
+.world-codex .orte-paired-row > td > :is(p, .orte-press-switcher, .pt-s-0024) {
+  margin-block: 0;
+}
+.world-codex .orte-paired-copy .orte-paired-panel {
   min-height: 0;
-  max-height: 100%;
-  overflow: hidden;
+  height: auto;
+  max-height: none;
   padding: 0;
+  overflow: visible;
 }
-.world-codex .orte-paired-panel > h2 { flex: none; }
-.world-codex .orte-paired-panel > .orte-paired-scroll {
-  flex: 1;
-  min-height: 0;
-  overflow: auto;
-  padding: 0 12px 8px 0;
-  scrollbar-gutter: stable;
-  scrollbar-color: #80654c #dfd3b9;
+.world-codex .orte-paired-scroll > :first-child,
+.world-codex .orte-paired-scroll > [data-orte-content]:first-child > :first-child {
+  margin-top: 0;
 }
-.orte-paired-scroll:focus-visible { outline: 2px solid #74502c; outline-offset: -2px; }
+.world-codex .orte-paired-scroll > :last-child,
+.world-codex .grossstadt-template-frame [data-orte-content]:last-child > :last-child {
+  margin-bottom: 0;
+}
+.world-codex .orte-paired-scroll:focus-visible {
+  outline-offset: -2px;
+}
 
-@media (max-width: 800px) {
-  .world-codex .grossstadt-template-frame .orte-paired-copy { contain: none; min-height: 0; }
-  .world-codex .grossstadt-template .orte-paired-panel { height: auto; max-height: none; }
-  .world-codex .orte-paired-panel > .orte-paired-scroll { flex: none; max-height: 65svh; }
+/* Without a companion, keep the full width and any standalone link. */
+.world-codex .orte-paired-row > td {
+  grid-column: 1 / -1;
+}
+.world-codex .orte-paired-row > td + td:not(:has([data-orte-military-link]:not([hidden]))) {
+  display: none;
+}
+
+/* Size containment lets the actual image, fact sheet or edition determine
+   both edges, including when a picture loads late or an edition changes. */
+.world-codex .orte-paired-row:has(> td + td:not([hidden]) :is(
+  .pt-s-0024, .has-image, [data-orte-press-switcher]
+):not([hidden])) {
+  & > td + td {
+    display: block;
+  }
+  @media screen and (width > 800px) {
+    & > td {
+      grid-column: auto;
+    }
+    & > .orte-paired-copy {
+      align-self: stretch;
+      contain: size;
+    }
+    & .orte-paired-panel,
+    & .orte-paired-scroll {
+      height: 100%;
+    }
+    & .orte-paired-scroll {
+      box-sizing: border-box;
+      overflow: auto;
+      padding-inline-end: .6rem;
+      scrollbar-width: thin;
+    }
+  }
 }
 
 @media print {
-  .world-codex .grossstadt-template-frame .orte-paired-copy { contain: none; }
-  .world-codex .grossstadt-template .orte-paired-panel,
-  .world-codex .orte-paired-panel > .orte-paired-scroll { height: auto; max-height: none; overflow: visible; }
+  .world-codex .grossstadt-template-frame .orte-paired-row {
+    display: block;
+  }
+  .world-codex .orte-paired-row > td {
+    display: block;
+    overflow: visible;
+  }
 }

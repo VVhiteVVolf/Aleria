@@ -1,6 +1,6 @@
 import { escapeCombatHtml as escape, combatTooltipAttributes } from './combat-presentation-markup.js';
 import { renderCombatStatIcon } from './combat-presentation-icons.js?v=20261015-scenarios-v2';
-import { getCombatResourceIconPresentation } from '../combat-resource-icons.js';
+import { renderCombatCostSign } from './combat-resource-sign.js';
 import { getEvaluationScenario } from './combat-evaluation-model.js';
 import { renderEvaluationAttackRows, renderEvaluationDamageInstances } from './combat-evaluation-rolls.js';
 import { describeRecordedDamageRoll } from './combat-damage-presentation.js';
@@ -44,7 +44,7 @@ function renderEvaluationResources(resolution) {
   const changes = resolution.actorResourceSnapshot?.changes || [];
   if (!changes.length) return '';
   return `<div class="combat-evaluation-resources" aria-label="Ressourcen nach der Handlung">${changes.map(change => {
-    const icon = getCombatResourceIconPresentation({ id: change.resourceId || change.id, name: change.name });
-    return `<span ${combatTooltipAttributes(`${change.name || 'Ressource'}: ${change.before} vor der Handlung, ${change.after} danach.`, { focusable: true })}>${icon.source ? `<img src="${escape(icon.source)}" alt="" width="18" height="18" loading="lazy">` : `<i aria-hidden="true">${escape(icon.fallback)}</i>`}<span>${escape(change.name || 'Ressource')}</span><b>${escape(change.before)} → ${escape(change.after)}</b></span>`;
+    const sign = renderCombatCostSign(change);
+    return `<span ${combatTooltipAttributes(`${change.name || 'Ressource'}: ${change.before} vor der Handlung, ${change.after} danach.`, { focusable: true })}>${sign}<span>${escape(change.name || 'Ressource')}</span><b>${escape(change.before)} → ${escape(change.after)}</b></span>`;
   }).join('')}</div>`;
 }

@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/thalyn.json",
+  "character": {
+    "id": "caer-ysgellfor-thalyn",
+    "name": "Thalyn Rhoslan",
+    "title": "Stallhilfe",
+    "role": "Stallhilfe",
+    "gender": "weiblich",
+    "age": 16,
+    "birth": "1724",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalyn.webp",
+    "bio": "Thalyn hilft ihrem Vater beim Füttern, Tränken und Striegeln. Am liebsten begleitet sie ihn zu den Fohlen, deren Pflege sie gerade lernt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-thalyn"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-thalyn",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Thalyn Rhoslan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Thalyn Rhoslan"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "16 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Stallhilfe"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Gestüt der Burg"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Gestüt der Burg"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalyn.webp",
+        "biographyTitle": "Stallhilfe",
+        "biographyText": "<p>Thalyn hilft ihrem Vater beim Füttern, Tränken und Striegeln. Am liebsten begleitet sie ihn zu den Fohlen, deren Pflege sie gerade lernt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Gestüt der Burg",
+            "text": "Aufzucht und Pflege der Pferde",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+          }
+        ]
+      }
+    }
+  }
+}

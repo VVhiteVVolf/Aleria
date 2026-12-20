@@ -1,7 +1,7 @@
 import { escapeHtml } from '../book-shell/book-template-utils.mjs';
 import { horseCrossingAnchor } from './horse-breeding-model.mjs';
 
-const VERSION = '20261102-farnschritt-v3';
+const VERSION = '20261220-gestuetsbuch-v4';
 
 const safeJson = value => JSON.stringify(value).replace(/</g, '\\u003c').replace(/-->/g, '--\\u003e');
 
@@ -81,6 +81,7 @@ export function renderHorseBreedingPage(data) {
 
       <section class="breeding-section" id="aufzeichnungen" aria-labelledby="records-title">
         <header class="breeding-section-heading"><span aria-hidden="true">II</span><div><p class="eyebrow">Lokales Gestütsbuch</p><h2 id="records-title">Eigene Aufzeichnungen</h2><p>Gespeicherte Fohlen und eigene Kreuzungsnamen bleiben in diesem Browser erhalten.</p></div></header>
+        <p data-role="store-error" role="alert" hidden></p>
         <div class="breeding-records" data-role="breeding-records"><p class="breeding-empty">Noch wurde kein Fohlen eingetragen.</p></div>
       </section>
 

@@ -7,7 +7,7 @@ import { WEAPON_STANDARD_DISPLAY_AXES, WEAPON_STANDARD_DISPLAY_IDS,
   getWeaponStandardDisplayProfile } from '../modules/weapon-standards/weapon-standard-presentation.js';
 
 const marketScript = await readFile(new URL('../../Markt/WaffenRüstungen/data/shop-data.js', import.meta.url), 'utf8');
-const shopScript = await readFile(new URL('../../Markt/WaffenRüstungen/scripts/shop.js', import.meta.url), 'utf8');
+const shopScript = await readFile(new URL('../../Markt/Legacy/WaffenRüstungen/scripts/shop.js', import.meta.url), 'utf8');
 
 test('all 35 authored standards publish complete individual qualitative profiles in the generated market', () => {
   assert.deepEqual(new Set(WEAPON_STANDARD_DISPLAY_IDS), new Set(WEAPON_STANDARD_CATALOG.map(row => row.id)));

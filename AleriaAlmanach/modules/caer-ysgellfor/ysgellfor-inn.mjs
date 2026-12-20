@@ -1,3 +1,5 @@
+import { householdId, residentName } from '../../../Stammbäume/assets/js/data/caer-ysgellfor/resident-names.js';
+import { YSGELLFOR_INN_EMPLOYEES } from '../../../Stammbäume/assets/js/data/caer-ysgellfor/town-residents.js';
 import { resolvePortraitSource } from '../../../Stammbäume/assets/js/config/portrait-placeholders.js';
 import { GWENITHEN_LOCALITY, GWENITHEN_LOCAL_PERSONS } from '../../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
 
@@ -6,18 +8,7 @@ const personIdPrefix = 'caer-ysgellfor-';
 const localOrigin = 'Rheunwaith · Cenyr';
 const portrait = person => person.portrait || `/Stammbäume/${resolvePortraitSource(person)}`;
 
-const employees = [
-  {
-    key: 'ifan', name: 'Ifan', title: 'Angestellter Stallwart', age: 30, sex: 'male',
-    portrait: '/AleriaAlmanach/assets/caer-ysgellfor/portraits/ifan.webp',
-    notes: 'Als angestellter Stallwart nimmt Ifan die Gastpferde an, tränkt und füttert sie und bereitet die Gespanne vor dem Aufbruch vor. Er teilt die wenigen Wagenplätze im Hof ein. An seinem freien Tag übernimmt Rhunedd die Fütterung.'
-  },
-  {
-    key: 'llinos', name: 'Llinos', title: 'Angestellte Schank- und Kammermagd', age: 28, sex: 'female',
-    portrait: '/AleriaAlmanach/assets/caer-ysgellfor/portraits/llinos.webp',
-    notes: 'Llinos richtet das Waschwasser und die Gästebetten. Vor dem Abendessen legt sie Aderys die benutzte Wäsche zur Seite und wechselt dann in die Schankstube. Dort trägt sie auf und hält den Tresen frei, während Rhunedd die Ankünfte ins Hausbuch schreibt.'
-  }
-];
+const employees = YSGELLFOR_INN_EMPLOYEES.map(p => ({ ...p, name: residentName(p.key, p.name), familyId: householdId(p.key) }));
 
 function innPerson(person) {
   return {
@@ -32,7 +23,7 @@ function innPerson(person) {
 
 export const YSGELLFOR_INN_STAFF = [
   ...GWENITHEN_LOCAL_PERSONS.map(person => ({ ...innPerson(person), familyId: GWENITHEN_LOCALITY.familyId })),
-  ...employees.map(innPerson)
+  ...employees.map(person => ({ ...innPerson(person), familyId: person.familyId }))
 ];
 
 export const YSGELLFOR_INN_LOCATION = {
@@ -40,7 +31,7 @@ export const YSGELLFOR_INN_LOCATION = {
   summary: 'Die Straßenherberge der Gwenithen mit Schankstube, Gästekammer und kleinem Stallhof',
   history: [
     'Sioned und ihr jüngerer Bruder Rhunedd führen die Ährengarbe. Hinter der Schankstube wohnen ihre beiden Familien zusammen mit ihrer verwitweten Mutter Aderys. Ifan arbeitet im Stall und Llinos betreut die Gästekammer und hilft beim Auftragen.',
-    'Sioned leitet die Küche. Ihr Mann nimmt Lieferungen im Hof an und kümmert sich um das Brennholz. Elen hilft ihrer Mutter bei der kalten Küche, Iwan bringt Wasser und Holz zum Herd und Nia richtet Brot und Tischdecken. Rhunedd führt den Ausschank und das Gästebuch. Seine Frau betreut die Zimmer und rechnet die Übernachtungen mit ihm ab. Bedwyr sortiert Becher und Löffel, Iestyn faltet neben den Erwachsenen die Servietten. Aderys behält Vorräte und Wäsche im Blick.',
+    'Sioned leitet die Küche. Ihr Mann Dyren nimmt Lieferungen im Hof an und kümmert sich um das Brennholz. Elen hilft ihrer Mutter bei der kalten Küche, Iwan bringt Wasser und Holz zum Herd und Nia richtet Brot und Tischdecken. Rhunedd führt den Ausschank und das Gästebuch. Seine Frau Maelin betreut die Zimmer und rechnet die Übernachtungen mit ihm ab. Bedwyr sortiert Becher und Löffel, Iestyn faltet neben den Erwachsenen die Servietten. Aderys behält Vorräte und Wäsche im Blick.',
     'Vor dem Aufbruch kann man bei Sioned Wegzehrung abholen. Ifan füttert und tränkt die Pferde im kleinen Gästehof. Sind die wenigen Plätze belegt, geht eine größere Fuhre zum Vorratshof weiter. Essen, Nachtlager und Pferdeversorgung werden einzeln abgerechnet. Wer sich nach Pferdezucht erkundigen will, kann sich an das Marchwern-Gestüt im Bannkreis wenden.'
   ],
   stats: [

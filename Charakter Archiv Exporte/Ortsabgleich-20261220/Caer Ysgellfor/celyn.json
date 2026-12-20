@@ -1,0 +1,108 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/celyn.json",
+  "character": {
+    "id": "caer-ysgellfor-celyn",
+    "name": "Celyn Haelarn",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "bio": "Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit ihrem Mann Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades. Geburtsfamilie Coedlas.",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-celyn",
+      "sources": [
+        {
+          "familyId": "haus-haelarn",
+          "personId": "celyn-haelarn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-haelarn&mode=view&person=celyn-haelarn",
+          "fingerprint": "{\"name\":\"Celyn Haelarn\",\"title\":\"Stellmachermeisterin\",\"birth\":\"1703\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-coedlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"mabon-haelarn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-mabon\",\"name\":\"Mabon Haelarn\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "cyran-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--cyran-coedlas",
+            "name": "Cyran Coedlas"
+          },
+          {
+            "personId": "neria-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--neria-coedlas",
+            "name": "Neria Coedlas"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "mabon-haelarn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-mabon",
+            "name": "Mabon Haelarn"
+          }
+        ],
+        "children": []
+      },
+      "sex": "female",
+      "status": "alive",
+      "birth": "1703",
+      "death": "",
+      "houseId": "house-coedlas",
+      "houseName": "Familie Coedlas",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Celyn Haelarn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Celyn Haelarn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "37 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Stellmachermeisterin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Schmiede & Stellmacherei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Schmiede & Stellmacherei"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp",
+        "biographyTitle": "Stellmachermeisterin",
+        "biographyText": "<p>Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit ihrem Mann Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades. Geburtsfamilie Coedlas.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Schmiede & Stellmacherei",
+            "text": "Eisenwaren, Wagenholz und Reparaturen für den täglichen Bedarf",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede"
+          }
+        ]
+      }
+    }
+  }
+}

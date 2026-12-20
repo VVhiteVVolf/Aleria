@@ -1,0 +1,402 @@
+[
+  {
+    "receipt": "kampf",
+    "category": "Kampf",
+    "names": {
+      "attack": "Trefferwurf · W20",
+      "damage": "Schaden · Schwert",
+      "defense": "Verteidigung · Rüstungsklasse",
+      "hp": "Trefferpunkte · Herz",
+      "save": "Rettungswurf",
+      "effect": "Wirkung",
+      "counter": "Konter",
+      "duration": "Dauer · Minuten",
+      "battle": "Kampfhandlung"
+    }
+  },
+  {
+    "receipt": "waffen",
+    "category": "Waffen",
+    "names": {
+      "bow": "Bogen · Fernkampf",
+      "one-handed": "Einhandwaffe · Schwert",
+      "spear": "Speer",
+      "universal": "Waffenübergreifend",
+      "two-handed": "Zweihandwaffe",
+      "unarmed": "Waffenlos",
+      "shield": "Rundschild",
+      "magic": "Zauberbuch",
+      "axe": "Axt",
+      "dagger": "Dolch",
+      "mace": "Streitkolben",
+      "paired": "Zwei Klingen"
+    }
+  },
+  {
+    "receipt": "ausruestung",
+    "category": "Ausrüstung",
+    "names": {
+      "amulet": "Amulett",
+      "gloves": "Handschuhe",
+      "helmet": "Helm",
+      "instrument": "Instrument",
+      "clothing": "Kleidung",
+      "ring": "Ring",
+      "armor": "Rüstung",
+      "cape": "Umhang",
+      "weight": "Gewicht",
+      "gold": "Gold",
+      "silver": "Silber",
+      "copper": "Kupfer"
+    }
+  },
+  {
+    "receipt": "manoever",
+    "category": "Manöver",
+    "names": {
+      "movement": "Bewegungsreichweite",
+      "haste": "Hast",
+      "initiative": "Initiative",
+      "withdraw": "Rückzug",
+      "shove": "Schubsen",
+      "jump": "Springen",
+      "dash": "Spurten",
+      "hide": "Verstecken",
+      "throw": "Werfen",
+      "opportunity": "Gelegenheitsangriff",
+      "improvise": "Improvisieren",
+      "help": "Helfen"
+    }
+  },
+  {
+    "receipt": "zeichen",
+    "category": "Merkmale",
+    "names": {
+      "warning": "Achtung",
+      "unknown": "Unbekannt",
+      "lightning": "Blitz",
+      "bleed": "Blutend",
+      "oath": "Eid",
+      "dip": "Eintauchen",
+      "fire": "Feuer",
+      "finesse": "Finesse",
+      "proficiency": "Geübt · Kompetenz",
+      "healing": "Heilung",
+      "radius": "Radius",
+      "vigor": "Tatendrang"
+    }
+  },
+  {
+    "receipt": "aktionen",
+    "category": "Aktionen",
+    "names": {
+      "slot-empty": "Zauberplatz leer",
+      "slot-full": "Zauberplatz voll",
+      "advantage": "Vorteil",
+      "disadvantage": "Nachteil",
+      "performance": "Auftreten",
+      "magic-action": "Magische Handlung",
+      "ranged-attack": "Fernangriff",
+      "one-hand": "Einhändig",
+      "speed": "Schnelligkeit",
+      "roll": "Wurf",
+      "weapon-type": "Waffentyp",
+      "enchantment": "Verzauberung"
+    }
+  },
+  {
+    "receipt": "zustaende-i",
+    "category": "Zustände",
+    "names": {
+      "bane": "Verflucht",
+      "berserk": "Berserkergang",
+      "blessed": "Gesegnet",
+      "blinded": "Blind",
+      "blutstaub-intoxication": "Blutstaub-Rausch",
+      "burned": "Verbrannt",
+      "burning": "Brennend",
+      "channeling": "Kanalisierung",
+      "charmed": "Bezaubert",
+      "chilled": "Unterkühlt",
+      "condition": "Zustand",
+      "dazed": "Benommen"
+    }
+  },
+  {
+    "receipt": "zustaende-ii",
+    "category": "Zustände",
+    "names": {
+      "dead": "Tot",
+      "deafened": "Taub",
+      "disarmed": "Entwaffnet",
+      "drunk": "Betrunken",
+      "entangled": "Verstrickt",
+      "exhausted": "Erschöpft",
+      "fear": "Verängstigt",
+      "frostburn": "Frostbrand",
+      "frozen": "Eingefroren",
+      "hangover": "Verkatert",
+      "held": "Festgehalten",
+      "invisible": "Unsichtbar"
+    }
+  },
+  {
+    "receipt": "zustaende-iii",
+    "category": "Zustände",
+    "names": {
+      "kriss-intoxication": "Kriss-Rausch",
+      "marked": "Markiert",
+      "paralyzed": "Gelähmt",
+      "petrified": "Versteinert",
+      "poisoned": "Vergiftet",
+      "prone": "Liegend",
+      "protected": "Geschützt",
+      "restrained": "Gefesselt",
+      "silenced": "Verstummt",
+      "sleeping": "Schlafend",
+      "slowed": "Verlangsamt",
+      "smaragdflux-intoxication": "Smaragdflux-Rausch"
+    }
+  },
+  {
+    "receipt": "zustaende-iv",
+    "category": "Zustände",
+    "names": {
+      "stunned": "Betäubt",
+      "surprised": "Überrascht",
+      "tenebrium": "Tenebrium",
+      "unconscious": "Bewusstlos",
+      "weakened": "Geschwächt",
+      "wet": "Nass"
+    }
+  },
+  {
+    "receipt": "schadensarten",
+    "category": "Schadensarten",
+    "names": {
+      "acid": "Säure",
+      "bludgeoning": "Wucht",
+      "cold": "Kälte",
+      "fire-damage": "Feuerschaden",
+      "force": "Energie",
+      "necrotic": "Nekrotisch",
+      "piercing": "Stich",
+      "poison-damage": "Gift",
+      "psychic": "Psychisch",
+      "radiant": "Strahlend",
+      "slashing": "Hieb",
+      "thunder": "Donner"
+    }
+  },
+  {
+    "receipt": "rettung-und-dauer",
+    "category": "Rettung und Dauer",
+    "names": {
+      "save-str": "Rettungswurf Kraft",
+      "save-dex": "Rettungswurf Geschicklichkeit",
+      "save-con": "Rettungswurf Konstitution",
+      "save-int": "Rettungswurf Intelligenz",
+      "save-wis": "Rettungswurf Weisheit",
+      "save-cha": "Rettungswurf Charisma",
+      "instant": "Sofort",
+      "rounds": "Runden",
+      "hours": "Stunden",
+      "days": "Tage",
+      "permanent": "Dauerhaft",
+      "passive": "Passiv"
+    }
+  },
+  {
+    "receipt": "w4",
+    "category": "Würfel",
+    "names": {
+      "d4-acid": "W4 · Säure",
+      "d4-cold": "W4 · Kälte",
+      "d4-fire": "W4 · Feuer",
+      "d4-force": "W4 · Energie",
+      "d4-healing": "W4 · Heilung",
+      "d4-lightning": "W4 · Blitz",
+      "d4-necrotic": "W4 · Nekrotisch",
+      "d4-physical": "W4 · Physisch",
+      "d4-poison": "W4 · Gift",
+      "d4-psychic": "W4 · Psychisch",
+      "d4-radiant": "W4 · Strahlend",
+      "d4-thunder": "W4 · Donner"
+    }
+  },
+  {
+    "receipt": "w6",
+    "category": "Würfel",
+    "names": {
+      "d6-acid": "W6 · Säure",
+      "d6-cold": "W6 · Kälte",
+      "d6-fire": "W6 · Feuer",
+      "d6-force": "W6 · Energie",
+      "d6-healing": "W6 · Heilung",
+      "d6-lightning": "W6 · Blitz",
+      "d6-necrotic": "W6 · Nekrotisch",
+      "d6-physical": "W6 · Physisch",
+      "d6-poison": "W6 · Gift",
+      "d6-psychic": "W6 · Psychisch",
+      "d6-radiant": "W6 · Strahlend",
+      "d6-thunder": "W6 · Donner"
+    }
+  },
+  {
+    "receipt": "w8",
+    "category": "Würfel",
+    "names": {
+      "d8-acid": "W8 · Säure",
+      "d8-cold": "W8 · Kälte",
+      "d8-fire": "W8 · Feuer",
+      "d8-force": "W8 · Energie",
+      "d8-healing": "W8 · Heilung",
+      "d8-lightning": "W8 · Blitz",
+      "d8-necrotic": "W8 · Nekrotisch",
+      "d8-physical": "W8 · Physisch",
+      "d8-poison": "W8 · Gift",
+      "d8-psychic": "W8 · Psychisch",
+      "d8-radiant": "W8 · Strahlend",
+      "d8-thunder": "W8 · Donner"
+    }
+  },
+  {
+    "receipt": "w10",
+    "category": "Würfel",
+    "names": {
+      "d10-acid": "W10 · Säure",
+      "d10-cold": "W10 · Kälte",
+      "d10-fire": "W10 · Feuer",
+      "d10-force": "W10 · Energie",
+      "d10-healing": "W10 · Heilung",
+      "d10-lightning": "W10 · Blitz",
+      "d10-necrotic": "W10 · Nekrotisch",
+      "d10-physical": "W10 · Physisch",
+      "d10-poison": "W10 · Gift",
+      "d10-psychic": "W10 · Psychisch",
+      "d10-radiant": "W10 · Strahlend",
+      "d10-thunder": "W10 · Donner"
+    }
+  },
+  {
+    "receipt": "w12",
+    "category": "Würfel",
+    "names": {
+      "d12-acid": "W12 · Säure",
+      "d12-cold": "W12 · Kälte",
+      "d12-fire": "W12 · Feuer",
+      "d12-force": "W12 · Energie",
+      "d12-healing": "W12 · Heilung",
+      "d12-lightning": "W12 · Blitz",
+      "d12-necrotic": "W12 · Nekrotisch",
+      "d12-physical": "W12 · Physisch",
+      "d12-poison": "W12 · Gift",
+      "d12-psychic": "W12 · Psychisch",
+      "d12-radiant": "W12 · Strahlend",
+      "d12-thunder": "W12 · Donner"
+    }
+  },
+  {
+    "receipt": "ergebnisse",
+    "category": "Kampfergebnisse",
+    "names": {
+      "critical": "Kritischer Treffer",
+      "miss": "Verfehlt",
+      "failure": "Patzer",
+      "self": "Selbstwirkung",
+      "support": "Unterstützung",
+      "hit": "Treffer"
+    }
+  },
+  {
+    "receipt": "bestandszeichen",
+    "category": "Magie und Ressourcen",
+    "names": {
+      "d4": "W4 · Magie",
+      "d6": "W6 · Magie",
+      "d8": "W8 · Magie",
+      "d10": "W10 · Magie",
+      "d12": "W12 · Magie",
+      "mana": "Mana",
+      "range": "Reichweite",
+      "concentration": "Konzentration",
+      "action": "Aktion",
+      "aura-focus": "Aura-Fokus",
+      "bonus-action": "Bonusaktion",
+      "reaction": "Reaktion",
+      "special-action": "Besondere Aktion",
+      "focus": "Fokus",
+      "inspiration": "Inspiration",
+      "ritual": "Ritual",
+      "celestial-points": "Celestiale Punkte",
+      "infernal-points": "Infernale Punkte",
+      "pact-points": "Paktpunkte"
+    }
+  },
+  {
+    "receipt": "zauberbedarf",
+    "category": "Komponenten und Ziele",
+    "names": {
+      "flight": "Fliegen",
+      "teleport": "Teleportation",
+      "consumed": "Materialverbrauch",
+      "material": "Material",
+      "voice": "Verbale Komponente",
+      "touch": "Berührung",
+      "creature": "Kreatur",
+      "multiple": "Mehrere Ziele",
+      "object": "Gegenstand",
+      "charges": "Aufladungen",
+      "class-resource": "Klassenressource",
+      "ward": "Schutzladungen"
+    }
+  },
+  {
+    "receipt": "zauberschutz",
+    "category": "Schutz und Ausstattung",
+    "names": {
+      "half": "Halber Schaden bei Erfolg",
+      "negated": "Kein Effekt bei Erfolg",
+      "level": "Charakterstufe",
+      "single-use": "Einmaleffekt",
+      "ammo": "Munition",
+      "prepared": "Vorbereitet",
+      "immune": "Immunität",
+      "resist": "Resistenz",
+      "vulnerable": "Verwundbarkeit",
+      "arcane-focus": "Arkaner Fokus",
+      "crossbow": "Armbrust",
+      "firearm": "Feuerwaffe"
+    }
+  },
+  {
+    "receipt": "zauberformen",
+    "category": "Formen und Waffen",
+    "names": {
+      "cone": "Kegel",
+      "disc": "Kreis",
+      "sphere": "Kugel",
+      "line": "Linie",
+      "cube": "Würfel",
+      "cylinder": "Zylinder",
+      "martial-rare": "Besondere Waffen",
+      "martial": "Kriegerische Waffen",
+      "simple": "Schlichte Waffen",
+      "natural": "Natürlicher Angriff",
+      "staff": "Stab",
+      "polearm": "Stangenwaffe"
+    }
+  },
+  {
+    "receipt": "probenzeichen",
+    "category": "Fertigkeitsproben",
+    "names": {
+      "perception": "Passive Wahrnehmung",
+      "sight": "Sichtweite",
+      "check-pass": "Erfolg",
+      "check-critical": "Kritischer Erfolg",
+      "check-fail": "Fehlschlag",
+      "check-fumble": "Kritischer Fehlschlag"
+    }
+  }
+]

@@ -22,14 +22,7 @@ export function createPlaceRosterLayer(map, runtime, presentation) {
   const rendered = new Map();
   const fingerprint = group => JSON.stringify([group.pin.title, group.members.map(member => [member.id, member.name, member.role, member.crest || member.portrait, member.href]), group.region]);
 
-  function usableViewport() {
-    const viewport = runtime.mapViewportSize();
-    const bounds = map.getBoundingClientRect();
-    const categories = map.ownerDocument.getElementById('cat-bar-wrap')?.getBoundingClientRect();
-    const bottom = categories?.height && categories.top > bounds.top && categories.top < bounds.bottom
-      ? categories.top - bounds.top : viewport.height;
-    return { width: viewport.width, height: Math.max(0, Math.min(viewport.height, bottom)) };
-  }
+  const usableViewport = () => runtime.mapViewportSize({ aboveCategoryBar: true });
 
   function restoreFocus() {
     restoringFocus = true; lastTrigger?.focus(); restoringFocus = false;
@@ -61,9 +54,13 @@ export function createPlaceRosterLayer(map, runtime, presentation) {
     header.append(title, dismiss);
     const count = element('p', classes('count'), presentation.countLabel(group.members.length));
     const list = presentation.renderList(group.members);
-    const place = element('button', classes('open-place'), 'Ort ansehen');
-    place.type = 'button'; place.dataset.rosterAction = 'place'; place.dataset[`${presentation.namespace}Action`] = 'place';
-    popup.append(header, count, list, place); popup.hidden = false;
+    popup.append(header, count, list);
+    if (group.canOpenPlace !== false) {
+      const place = element('button', classes('open-place'), 'Ort ansehen');
+      place.type = 'button'; place.dataset.rosterAction = 'place'; place.dataset[`${presentation.namespace}Action`] = 'place';
+      popup.append(place);
+    }
+    popup.hidden = false;
     window.dispatchEvent(new CustomEvent('aleria:karto:popover-visibility', { detail: { id: popup.id, open: true } }));
     const extra = presentation.renderExtra?.(group);
     if (extra) popup.append(extra);

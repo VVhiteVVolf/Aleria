@@ -8,12 +8,16 @@ const PERSPECTIVES={
   'phalantian-external-view':'Phalantische Fremdsicht'
 };
 const FAITH_ROOT='Religionen/religionen/';
+const XANATHOS_ROOT='Bestiarium/tiere/pferde/xanathos/';
+const XANATHOS_MARKET_SOURCES=new Map([
+  ['Markt/Legacy/Rossmarkt/Rossmarkt.html','Rossmarktarchiv'],
+  ['Markt/Rossmarkt/kontext_pferde.md','Pferdekunde']
+]);
 export function sourceLink(source){
   const path=source.path??'';
   if(path.startsWith('Vorschau/Klythesia/sources/lore-amendment'))return '#geschichte';
   if(path.startsWith(FAITH_ROOT))return '../../'+path.slice(0,path.lastIndexOf('/')+1);
-  if(path.startsWith('Bestiarium/tiere/pferde/xanathos/'))return '../../Bestiarium/tiere/pferde/xanathos/';
-  if(path.startsWith('Markt/Rossmarkt/'))return '../../Markt/Rossmarkt/Rossmarkt.html';
+  if(path.startsWith(XANATHOS_ROOT)||XANATHOS_MARKET_SOURCES.has(path))return '../../'+XANATHOS_ROOT;
   if(path.startsWith('AleriaAlmanach/modules/language/')||path.startsWith('Fonts/Stoicheia')||path.includes('name-list'))return '../../AleriaAlmanach/AleriaAlmanach.html';
   return null;
 }
@@ -21,7 +25,7 @@ const sourceTitle=source=>source.path?.startsWith(FAITH_ROOT+'zirkel')?'Zirkel d
   source.path?.startsWith('Vorschau/Klythesia/sources/lore-amendment')?'Neue Landesfestlegung':
   source.path?.startsWith(FAITH_ROOT+'phalantischer')?'Phalantischer Bund':
   source.path?.startsWith('Bestiarium/')?'Xanathos im Bestiarium':
-  source.path?.startsWith('Markt/')?'Rossmarkt':'Stoicheia-Spracharchiv';
+  XANATHOS_MARKET_SOURCES.has(source.path)?`${XANATHOS_MARKET_SOURCES.get(source.path)} · Xanathos im Bestiarium`:'Stoicheia-Spracharchiv';
 export function renderSource(source){
   if(!source)return '';
   const href=sourceLink(source);

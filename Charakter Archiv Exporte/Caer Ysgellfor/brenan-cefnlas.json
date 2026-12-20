@@ -1,0 +1,121 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/brenan-cefnlas.json",
+  "character": {
+    "name": "Brenan Cefnlas",
+    "title": "Zimmermann",
+    "fraktion": "Familie Cefnlas",
+    "role": "Leiter der Zimmerleute",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr",
+    "currentLocation": "Caer Ysgellfor · Bauauftrag am Lagerhaus",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Brenan Cefnlas leitet den Abbund auf dem Werkplatz der Burg und das Aufrichten der Balken am Lagerhaus. Sein Sohn Cyrwyn begleitet ihn auf diesem Auftrag.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenan-cefnlas.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-cefnlas--brenan-cefnlas"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-cefnlas--brenan-cefnlas",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1678",
+      "death": "",
+      "houseId": "house-cefnlas",
+      "houseName": "Familie Cefnlas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-cefnlas",
+          "personId": "brenan-cefnlas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-cefnlas&mode=view&person=brenan-cefnlas",
+          "fingerprint": "{\"name\":\"Brenan Cefnlas\",\"title\":\"Zimmermann\",\"birth\":\"1678\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-cefnlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenan-cefnlas.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brenwyn-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--brenwyn-cefnlas\",\"name\":\"Brenwyn Cefnlas\"},{\"personId\":\"partner-brenwyn-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--partner-brenwyn-cefnlas\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"elleth-cefnlas\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--elleth-cefnlas\",\"name\":\"Elleth Cefnlas\"}],\"children\":[{\"personId\":\"maelric-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--maelric-cefnlas\",\"name\":\"Maelric Cefnlas\"},{\"personId\":\"cyrwyn-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--cyrwyn-cefnlas\",\"name\":\"Cyrwyn Cefnlas\"},{\"personId\":\"rhunon-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-rhunon\",\"name\":\"Rhunon Cefnlas\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "brenwyn-cefnlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cefnlas--brenwyn-cefnlas",
+            "name": "Brenwyn Cefnlas"
+          },
+          {
+            "personId": "partner-brenwyn-cefnlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cefnlas--partner-brenwyn-cefnlas",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "elleth-cefnlas",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cefnlas--elleth-cefnlas",
+            "name": "Elleth Cefnlas"
+          }
+        ],
+        "children": [
+          {
+            "personId": "maelric-cefnlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cefnlas--maelric-cefnlas",
+            "name": "Maelric Cefnlas"
+          },
+          {
+            "personId": "cyrwyn-cefnlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cefnlas--cyrwyn-cefnlas",
+            "name": "Cyrwyn Cefnlas"
+          },
+          {
+            "personId": "rhunon-cefnlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-rhunon",
+            "name": "Rhunon Cefnlas"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-cefnlas--brenan-cefnlas",
+    "race": "Mensch",
+    "age": 62
+  }
+}

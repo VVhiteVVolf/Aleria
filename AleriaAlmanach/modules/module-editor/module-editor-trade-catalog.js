@@ -44,6 +44,50 @@ function buildTradeCatalogTextarea(label, field, value, index, mode) {
     </label>`;
 }
 
+function buildTradeCatalogImageTabRow(tab, mode) {
+  const field = mode === 'inline' ? 'data-inline-action="update-trade-image-tabs"' : '';
+  const remove = mode === 'inline' ? 'data-inline-action="remove-trade-list-row"' : 'data-module-editor-action="remove-trade-row"';
+  return `
+    <div class="trade-editor-row feature trade-image-tab-row">
+      <input class="inline-edit-input trade-image-tab-label" type="text" aria-label="Bildname" placeholder="z. B. Stiefel" value="${escapeHtml(tab.label || '')}" ${field}>
+      <input class="inline-edit-input trade-image-tab-image" type="text" aria-label="Bildpfad oder Bild-URL" placeholder="Bildpfad oder Bild-URL" value="${escapeHtml(tab.image || '')}" ${field}>
+      <button class="module-editor-mini-btn module-editor-danger" type="button" ${remove} data-trade-list="imageTabs">Löschen</button>
+    </div>`;
+}
+
+function buildTradeCatalogImageTabsEditor(item, index, mode) {
+  const add = mode === 'inline' ? 'data-inline-action="add-trade-list-row"' : 'data-module-editor-action="add-trade-row"';
+  return `
+    <details class="wide trade-editor-image-tabs" data-trade-index="${index}">
+      <summary>Weitere Bilder</summary>
+      <div class="trade-editor-feature-panel">
+        ${buildTradeCatalogInput('Name des Hauptbilds', 'imageTabLabel', item.imageTabLabel, index, mode)}
+        <div class="trade-editor-item-head compact">
+          <small>Das Hauptbild steht an erster Stelle. Alle Bilder gehören zum selben Angebot.</small>
+          <button type="button" class="module-editor-mini-btn" ${add} data-trade-list="imageTabs">+ Bild</button>
+        </div>
+        <div class="trade-editor-list trade-image-tab-list">
+          ${(item.imageTabs || []).map(tab => buildTradeCatalogImageTabRow(tab, mode)).join('')}
+        </div>
+      </div>
+    </details>`;
+}
+
+function appendTradeCatalogImageTab(button, mode) {
+  const list = button.closest('.trade-editor-image-tabs')?.querySelector('.trade-image-tab-list');
+  if (!list) return;
+  list.querySelector('.inline-placeholder-note')?.remove();
+  list.insertAdjacentHTML('beforeend', buildTradeCatalogImageTabRow({}, mode));
+  list.lastElementChild.querySelector('.trade-image-tab-label').focus();
+}
+
+function collectTradeCatalogImageTabs(panel) {
+  return Array.from(panel.querySelectorAll('.trade-image-tab-row'), row => ({
+    label: getTrimmedFormValue(row, '.trade-image-tab-label'),
+    image: getTrimmedFormValue(row, '.trade-image-tab-image')
+  }));
+}
+
 function buildTradeCatalogFeatureRows(features = [], itemIndex = 0, mode = 'module') {
   return (Array.isArray(features) ? features : []).map((feature, featureIndex) => `
     <div class="trade-editor-row feature ${mode === 'module' ? 'module-trade-feature-row' : 'inline-trade-feature-row'}">
@@ -176,6 +220,7 @@ function buildTradeCatalogItemRows(items = [], mode = 'module') {
         ${buildTradeCatalogInput('Bildhoehe px', 'imageHeight', item.imageHeight, index, mode, 'number')}
         ${buildTradeCatalogInput('Band / Empfehlung', 'badge', item.badge, index, mode)}
         ${buildTradeCatalogInput('Tags, Komma-getrennt', 'tags', item.tags.join(', '), index, mode)}
+        ${buildTradeCatalogImageTabsEditor(item, index, mode)}
         ${buildTradeCatalogTextarea('Beschreibung', 'description', item.description, index, mode)}
         ${buildTradeCatalogFeatureEditor(item, index, mode)}
         ${buildTradeCatalogAttributeEditor(item, index, mode)}
@@ -261,6 +306,8 @@ function createTradeCatalogItemFromItemDbItem(item = {}, categories = []) {
     subtitle: item.type || item.categoryLabel || '',
     category: getTradeImportCategory(item, categories),
     image: item.image || '',
+    imageTabLabel: item.imageTabLabel,
+    imageTabs: item.imageTabs,
     imageFormat: 'landscape',
     imageFit: item.image ? 'cover' : 'contain',
     imagePosition: 'center',
@@ -282,6 +329,7 @@ function createTradeCatalogItemFromItemDbItem(item = {}, categories = []) {
 }
 
 function addModuleTradeCatalogRow(button, listName) {
+  if (listName === 'imageTabs') return appendTradeCatalogImageTab(button, 'module');
   const card = button.closest('.module-page-card');
   if (listName === 'features' || listName === 'attributes') {
     const item = button.closest('.module-trade-item-row');
@@ -415,6 +463,8 @@ function collectTradeCatalogItems(block) {
     status: getTrimmedFormValue(row, '.me-trade-item-status'),
     unavailableLabel: getTrimmedFormValue(row, '.me-trade-item-unavailableLabel'),
     image: getTrimmedFormValue(row, '.me-trade-item-image'),
+    imageTabLabel: getTrimmedFormValue(row, '.me-trade-item-imageTabLabel'),
+    imageTabs: collectTradeCatalogImageTabs(row),
     imageFormat: getTrimmedFormValue(row, '.me-trade-item-imageFormat'),
     imageFit: getTrimmedFormValue(row, '.me-trade-item-imageFit'),
     imagePosition: getTrimmedFormValue(row, '.me-trade-item-imagePosition'),

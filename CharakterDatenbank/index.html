@@ -3,19 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CharakterDatenbank - Aleria</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/charakter-datenbank.css">
+  <title>Charakterdatenbank - Aleria</title>
+  <link rel="stylesheet" href="../shared/handbook/handbook-ornaments.css?v=20261219-handbuch-v1">
+  <link rel="stylesheet" href="assets/css/charakter-datenbank.css?v=20261219-handbuch-v1">
   <script type="module" src="assets/js/charakter-datenbank-firebase.js"></script>
   <script src="assets/js/charakter-datenbank-app.js" defer></script>
 </head>
 <body>
   <header class="topbar">
     <div>
-      <h1>CharakterDatenbank</h1>
-      <p>Aleria - Suche nach Personen, Haeusern, Clans, Orten und Organisationen</p>
+      <h1>Charakterdatenbank</h1>
+      <p>Aleria · Personen, Häuser, Clans, Orte und Organisationen</p>
     </div>
     <div class="sync" title="Firebase Status">
       <span id="syncDot"></span>
@@ -62,14 +60,14 @@
         <div class="field age-row">
           <label>Alter</label>
           <div>
-            <input id="ageMin" type="number" min="0" placeholder="von">
-            <input id="ageMax" type="number" min="0" placeholder="bis">
+            <input id="ageMin" aria-label="Mindestalter" type="number" min="0" placeholder="von">
+            <input id="ageMax" aria-label="Höchstalter" type="number" min="0" placeholder="bis">
           </div>
         </div>
       </div>
 
       <div class="actions">
-        <button id="resetBtn" type="button">Filter loeschen</button>
+        <button id="resetBtn" type="button">Filter löschen</button>
         <button id="reloadDataBtn" type="button">Daten neu laden</button>
       </div>
     </aside>
@@ -80,7 +78,7 @@
           <strong id="resultCount">0</strong>
           <span>Treffer</span>
         </div>
-        <select id="sortSelect" title="Sortierung">
+        <select id="sortSelect" aria-label="Sortierung" title="Sortierung">
           <option value="name">Name</option>
           <option value="land">Land</option>
           <option value="age">Alter</option>

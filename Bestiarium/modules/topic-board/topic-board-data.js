@@ -16,7 +16,7 @@ export const BESTIARY_TOPIC_GROUPS = [
   {
     id: 'feldnotizen', title: 'Sonstige Themen', number: '02', kind: 'Forschungsnotiz',
     description: 'Beobachtungen, Querverweise und praktische Tierkunde.',
-    entries: [topic('pferdekreuzungsmatrix', 'Pferdekreuzungsmatrix', 'Hier entsteht eine Übersicht zur Kreuzung der Pferdelinien Alerias.', 'Zucht & Abstammung')]
+    entries: [topic('pferdekreuzungsmatrix', 'Pferdekreuzungsmatrix', 'Vergleiche die Pferdelinien im Zuchtbuch und wähle eine Paarung aus.', 'Zucht & Abstammung', './tiere/pferde/zuchtbuch/index.html#kreuzungsmatrix')]
   },
   {
     id: 'literatur', title: 'Literatur & Quellen', number: '03', kind: 'Literaturverweis',

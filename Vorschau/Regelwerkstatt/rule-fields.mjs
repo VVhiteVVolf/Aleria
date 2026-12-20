@@ -30,7 +30,7 @@ function costFields(kind) {
       kind === 'spell' ? 'grade' : 'none', null, true),
     number('manaCost', 'Manakosten', 0, 9999, r => r.manaMode === 'manual'),
     select('manaResourceId', 'Zahlung aus', { 'mana-focus': 'Mana', 'pact-points': 'Paktpunkten' },
-      'mana-focus', r => r.manaMode !== 'none'),
+      'mana-focus', r => r.manaMode !== 'none', true),
     text('trigger', 'Auslöser oder Bedingung', 'Wenn sich ein Verbündeter nähert …')
   ];
 }

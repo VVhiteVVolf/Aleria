@@ -1,6 +1,6 @@
-import { escapeActionHtml as escape } from './combat-action-choice.js?v=20261015-scenarios-v2';
+import { escapeActionHtml as escape } from './combat-action-choice.js?v=20261218-oekonomie-v1';
 import { describeStanceConsequences } from '../combat-stance-presentation.js';
-import { renderEvaluationStats } from './combat-evaluation-stats.js?v=20261015-scenarios-v2';
+import { renderEvaluationStats } from './combat-evaluation-stats.js?v=20261218-oekonomie-v1';
 import { renderEvaluationEffectCards } from './combat-evaluation-effects.js';
 import { renderEvaluationLedger } from './combat-evaluation-ledger.js';
 

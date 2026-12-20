@@ -1,4 +1,4 @@
-import { renderCombatEvaluation } from '../combat/ui/combat-ui.js';
+import { renderCombatEvaluation } from '../combat/ui/combat-ui.js?v=20261218-oekonomie-v1';
 import { renderEvaluationSaveRecords } from '../combat/ui/combat-evaluation-rolls.js';
 import { renderCombatStatIcon } from '../combat/ui/combat-presentation-icons.js';
 import { escapeCombatHtml as escape } from '../combat/ui/combat-presentation-markup.js';

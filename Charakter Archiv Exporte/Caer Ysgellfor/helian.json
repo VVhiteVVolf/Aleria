@@ -1,0 +1,75 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/helian.json",
+  "character": {
+    "id": "caer-ysgellfor-helian",
+    "name": "Helian Rhoslan",
+    "title": "Riemergeselle",
+    "role": "Riemergeselle",
+    "gender": "männlich",
+    "age": 19,
+    "birth": "1721",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helian.webp",
+    "bio": "Bei seiner Mutter Oenella näht Helian Zäume und setzt gerissene Zugriemen für die Fuhrstelle instand. Nach Feierabend gehen beide zur Stube am Gestüt zurück.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-helian"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-helian",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Helian Rhoslan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Helian Rhoslan"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "19 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Riemergeselle"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Sattlerei und Riemerei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Gestüt der Burg"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helian.webp",
+        "biographyTitle": "Riemergeselle",
+        "biographyText": "<p>Bei seiner Mutter Oenella näht Helian Zäume und setzt gerissene Zugriemen für die Fuhrstelle instand. Nach Feierabend gehen beide zur Stube am Gestüt zurück.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Sattlerei und Riemerei",
+            "text": "Sättel, Zaumzeug und Zuggeschirr",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-sattlerei"
+          },
+          {
+            "title": "Gestüt der Burg",
+            "text": "Aufzucht und Pflege der Pferde",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+          }
+        ]
+      }
+    }
+  }
+}

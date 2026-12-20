@@ -13,32 +13,28 @@ function normalizeState(value) {
   return { records, customCrossNames };
 }
 
+function updateName(state, pairKey, name) {
+  const cleaned = cleanText(name);
+  if (cleaned) state.customCrossNames[pairKey] = cleaned;
+  else delete state.customCrossNames[pairKey];
+}
+
 export function createHorseBreedingStore(storage) {
-  let memoryState = emptyState();
+  // Access to localStorage itself can be denied. Read fresh for each transaction.
+  const target = () => storage ?? window.localStorage;
   const read = () => {
-    try {
-      const persisted = storage.getItem(STORAGE_KEY);
-      if (persisted == null) return memoryState;
-      memoryState = normalizeState(JSON.parse(persisted));
-      return memoryState;
-    } catch {
-      return memoryState;
-    }
+    const persisted = target().getItem(STORAGE_KEY);
+    return persisted == null ? emptyState() : normalizeState(JSON.parse(persisted));
   };
   const write = state => {
     const normalized = normalizeState(state);
-    memoryState = normalized;
-    try {
-      storage.setItem(STORAGE_KEY, JSON.stringify(normalized));
-    } catch {
-      // A private or full browser storage must not make the calculator unusable.
-    }
+    target().setItem(STORAGE_KEY, JSON.stringify(normalized));
     return normalized;
   };
 
   return {
     read,
-    addRecord(record) {
+    addRecord(record, { crossNameOverride } = {}) {
       const state = read();
       const saved = {
         ...record,
@@ -48,6 +44,7 @@ export function createHorseBreedingStore(storage) {
         notes: cleanText(record.notes, 500)
       };
       state.records = [saved, ...state.records.filter(entry => entry.id !== saved.id)].slice(0, MAX_RECORDS);
+      if (saved.pairKey && crossNameOverride !== undefined) updateName(state, saved.pairKey, crossNameOverride);
       return write(state);
     },
     removeRecord(recordId) {
@@ -57,18 +54,20 @@ export function createHorseBreedingStore(storage) {
     },
     setCustomCrossName(pairKey, name) {
       const state = read();
-      const cleaned = cleanText(name);
-      if (cleaned) state.customCrossNames[pairKey] = cleaned;
-      else delete state.customCrossNames[pairKey];
+      updateName(state, pairKey, name);
       return write(state);
     },
     mergeCustomCrossNames(crossNames) {
       const state = read();
+      let changed = false;
       for (const [pairKey, name] of Object.entries(crossNames || {})) {
         const cleaned = cleanText(name);
-        if (pairKey && cleaned && !state.customCrossNames[pairKey]) state.customCrossNames[pairKey] = cleaned;
+        if (pairKey && cleaned && !state.customCrossNames[pairKey]) {
+          state.customCrossNames[pairKey] = cleaned;
+          changed = true;
+        }
       }
-      return write(state);
+      return changed ? write(state) : state;
     }
   };
 }

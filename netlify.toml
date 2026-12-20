@@ -12,6 +12,77 @@
   # Safelist only the public Firebase browser identifier; all other smart detection remains active.
   SECRETS_SCAN_SMART_DETECTION_OMIT_VALUES = "AIzaSyCgSej0WkSlkfAlySKZAdCyu4JjTNZEnYg"
 
+# Retired standalone views. The small profile bridge also resolves stored long IDs.
+[[redirects]]
+  from = "/Taverne"
+  to = "/AleriaAlmanach/AleriaAlmanach.html#markt"
+  status = 301
+
+[[redirects]]
+  from = "/Taverne.html"
+  to = "/AleriaAlmanach/AleriaAlmanach.html#markt"
+  status = 301
+
+[[redirects]]
+  from = "/Gilden/Abenteurer Gilden/Drachenritter/TestSeite"
+  to = "/AleriaAlmanach/AleriaAlmanach.html"
+  status = 301
+
+[[redirects]]
+  from = "/Gilden/Abenteurer Gilden/Drachenritter/TestSeite.html"
+  to = "/AleriaAlmanach/AleriaAlmanach.html"
+  status = 301
+
+[[redirects]]
+  from = "/Steckbriefe/Land/Cenyr/CeltigernsWacht/Adelshäuser/HausDraig/GawainDraig/GawainDraigSteckbrief.html"
+  to = "/Steckbriefe/steckbrief.html?id=gawain-draig"
+  status = 301
+
+[[redirects]]
+  from = "/Steckbriefe/Land/Cenyr/CeltigernsWacht/Adelshäuser/HausDraig/GawainDraig/GawainDraigSteckbrief"
+  to = "/Steckbriefe/steckbrief.html?id=gawain-draig"
+  status = 301
+
+[[redirects]]
+  from = "/Steckbriefe/Land/Cenyr/Silberinsel/Adelshäuser/HausNeidr/GuinevereNeidr/GuinevereNeidrSteckbrief.html"
+  to = "/Steckbriefe/steckbrief.html?id=guinevere-neidr"
+  status = 301
+
+[[redirects]]
+  from = "/Steckbriefe/Land/Cenyr/Silberinsel/Adelshäuser/HausNeidr/GuinevereNeidr/GuinevereNeidrSteckbrief"
+  to = "/Steckbriefe/steckbrief.html?id=guinevere-neidr"
+  status = 301
+
+[[redirects]]
+  from = "/Steckbriefe/Land/Aldrimar/Roriksheim/Klangheim/Clans/Skald/FreyaSkald/FreyaSkaldSteckbrief.html"
+  to = "/Steckbriefe/steckbrief.html?id=freya-skald"
+  status = 301
+
+[[redirects]]
+  from = "/Steckbriefe/Land/Aldrimar/Roriksheim/Klangheim/Clans/Skald/FreyaSkald/FreyaSkaldSteckbrief"
+  to = "/Steckbriefe/steckbrief.html?id=freya-skald"
+  status = 301
+
+[[redirects]]
+  from = "/Steckbriefe/Land/Aldrimar/Roriksheim/Clans/VarulvClan/Fenrir/fenrirVarulvSteckbrief.html"
+  to = "/Steckbriefe/steckbrief.html?id=fenrir-varulv"
+  status = 301
+
+[[redirects]]
+  from = "/Steckbriefe/Land/Aldrimar/Roriksheim/Clans/VarulvClan/Fenrir/fenrirVarulvSteckbrief"
+  to = "/Steckbriefe/steckbrief.html?id=fenrir-varulv"
+  status = 301
+
+[[redirects]]
+  from = "/Steckbriefe/SteckbriefVorlage*"
+  to = "/AleriaAlmanach/AleriaAlmanach.html"
+  status = 301
+
+[[redirects]]
+  from = "/Steckbriefe/_template/*"
+  to = "/AleriaAlmanach/AleriaAlmanach.html"
+  status = 301
+
 [[redirects]]
   from = "/Karten/Cenyr/celtigerns-wacht/CeltigernsWachtKarte.html"
   to = "/Karten/karte.html?map=cenyr-celtigerns-wacht"

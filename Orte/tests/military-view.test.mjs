@@ -19,7 +19,7 @@ test("Ortsseite und Vorlage binden den optionalen Militärzugang ein", async () 
   ]);
 
   for (const html of [page, template]) {
-    assert.match(html, /military-entry\.css\?v=20260913a/);
+    assert.match(html, /military-entry\.css\?v=[^"\s]+/);
     assert.match(html, /military-entry\.mjs\?v=20260904a/);
     assert.match(html, /data-orte-military-entry/);
     assert.match(html, /data-orte-military-link/);

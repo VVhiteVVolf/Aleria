@@ -1,178 +1,115 @@
 {
-  "tool": "image_gen.imagegen",
-  "createdAt": "2026-10-15",
-  "style": "Baldur’s Gate · combat weapon crests",
+  "tool": "Built-in image_gen",
+  "createdAt": "2026-12-20",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "generationReceipt": "Magie/docs/zauberzeichen-20261220/waffen.json",
   "assets": [
     {
       "id": "bow",
-      "subject": "a single unmistakable longbow with taut bowstring and one diagonal arrow, ranged archery emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: a single unmistakable longbow with taut bowstring and one diagonal arrow, ranged archery emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/BG Icons/Einhand.png",
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/BG Icons/Fernkampf.png"
-        ]
-      },
+      "subject": "Bogen · Fernkampf",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/bow.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/bow.webp",
+      "sha256": "05e658d09fc891b13d2f62ff246861f11c6ab641b491d8d884eb6fa48d5a5c98",
+      "runtimeSha256": "f022a604d73bc9f1e787007248f2f1ad8ed169f8dc9fcd6dfc1661c8438c4bb8",
       "alphaVerified": true
     },
     {
       "id": "one-handed",
-      "subject": "a single short one-handed sword with compact crossguard, one-hand weapon emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: a single short one-handed sword with compact crossguard, one-hand weapon emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/BG Icons/Einhand.png",
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/BG Icons/Fernkampf.png"
-        ]
-      },
+      "subject": "Einhandwaffe · Schwert",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/one-handed.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/one-handed.webp",
+      "sha256": "a5a8515ca0793a27c076ea77e832607b19656c2036f74a2e073e6372ac22afb0",
+      "runtimeSha256": "009ba4781cbe2567f0fa1cafd77e8a376f44e5956e30da8afbb9e63998438b0f",
       "alphaVerified": true
     },
     {
       "id": "spear",
-      "subject": "a single long spear with a clear leaf-shaped steel spearhead and straight wooden shaft, spear and lance emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: a single long spear with a clear leaf-shaped steel spearhead and straight wooden shaft, spear and lance emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/BG Icons/Einhand.png",
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/BG Icons/Fernkampf.png"
-        ]
-      },
+      "subject": "Speer",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/spear.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/spear.webp",
+      "sha256": "773c4a497ede7144ea5e57f19387258858985b150deb64b1ee52531460d6c54b",
+      "runtimeSha256": "e90d39e20a14ec9931fcf2d8329ce74144a5b7dad63abf5e828b84449bf81ff3",
       "alphaVerified": true
     },
     {
       "id": "universal",
-      "subject": "three different weapons arranged as a compact fan: sword, axe and spear; no one weapon dominates, universal martial technique emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: three different weapons arranged as a compact fan: sword, axe and spear; no one weapon dominates, universal martial technique emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/BG Icons/Einhand.png",
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/BG Icons/Fernkampf.png"
-        ]
-      },
+      "subject": "Waffenübergreifend",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/universal.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/universal.webp",
+      "sha256": "9efca071e053a45179877542954498a132190130128652d7af4828bc2546db22",
+      "runtimeSha256": "16d489aca4afb169f89de02d3631146bb510e721e47d3d8d89213b8506cbed90",
       "alphaVerified": true
     },
     {
       "id": "two-handed",
-      "subject": "a broad long two-handed greatsword, oversized long grip and plain crossguard, two-hand weapon emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: a broad long two-handed greatsword, oversized long grip and plain crossguard, two-hand weapon emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "C:/Users/fhg_r/.codex/generated_images/01a13204-781f-7f10-b5ac-914de6412b67/exec-fd907fcc-c808-4f2b-895f-0da58dd5197d.png"
-        ]
-      },
+      "subject": "Zweihandwaffe",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/two-handed.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/two-handed.webp",
+      "sha256": "ec6e919b3cc6f6640e97eb54f8b3982826a07997a7cbffa78a90d82cde6cb223",
+      "runtimeSha256": "10033c51c6758030c5d90c111ab8c69d9e713402704e98d9dfd7163b3c5f966a",
       "alphaVerified": true
     },
     {
       "id": "unarmed",
-      "subject": "a clearly readable clenched bare fist in a leather wrist wrap, unarmed and natural combat emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: a clearly readable clenched bare fist in a leather wrist wrap, unarmed and natural combat emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "C:/Users/fhg_r/.codex/generated_images/01a13204-781f-7f10-b5ac-914de6412b67/exec-fd907fcc-c808-4f2b-895f-0da58dd5197d.png"
-        ]
-      },
+      "subject": "Waffenlos",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/unarmed.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/unarmed.webp",
+      "sha256": "64e12c77f04b3264b6beaebc45623ece9e60ee9bd7c2b9c93c0e9a618c4bfeda",
+      "runtimeSha256": "8bc49de54f9d175ffc1ed6384984cd93d4b0edec90eea7105bfc34b412385d69",
       "alphaVerified": true
     },
     {
       "id": "shield",
-      "subject": "a small silver buckler with a sword tucked behind it, weapon-and-shield combat emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: a small silver buckler with a sword tucked behind it, weapon-and-shield combat emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "C:/Users/fhg_r/.codex/generated_images/01a13204-781f-7f10-b5ac-914de6412b67/exec-fd907fcc-c808-4f2b-895f-0da58dd5197d.png"
-        ]
-      },
+      "subject": "Rundschild",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/shield.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/shield.webp",
+      "sha256": "67c08feec2d519d4fbaac89f701d46f8ea45c2c791de64e11da469193d3fb919",
+      "runtimeSha256": "fc56366a32fe192c8e5978ebe1ea269a3f129472a02177ed8f6cb30e9e9a80a4",
       "alphaVerified": true
     },
     {
       "id": "magic",
-      "subject": "one simple upright staff with a small violet crystal and two restrained arcane sparks, spells and magical abilities emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: one simple upright staff with a small violet crystal and two restrained arcane sparks, spells and magical abilities emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "C:/Users/fhg_r/.codex/generated_images/01a13204-781f-7f10-b5ac-914de6412b67/exec-fd907fcc-c808-4f2b-895f-0da58dd5197d.png"
-        ]
-      },
+      "subject": "Zauberbuch",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/magic.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/magic.webp",
+      "sha256": "743eb837467bf54a49a152817f155dcefcea2a54b606acbdd65419d2ea7172c8",
+      "runtimeSha256": "bca50ef5878f50aab9ff0b5d66f4761d95645475133303062ce68b5b34f779d5",
       "alphaVerified": true
     },
     {
       "id": "axe",
-      "subject": "a single clearly readable compact one-handed battleaxe with one steel blade and a short wooden handle, axe weapon emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: a single clearly readable compact one-handed battleaxe with one steel blade and a short wooden handle, axe weapon emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/Arsenal-Wappen/spear.png"
-        ]
-      },
+      "subject": "Axt",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/axe.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/axe.webp",
+      "sha256": "92dc74c512d25dca8c7df4ba10f4493819cb5d06693cf7e88451d9ac4d137219",
+      "runtimeSha256": "dcaa8e6e0ad31f463735a54a195fae049b6acf4bcc614a359e40b2e8c9465b08",
       "alphaVerified": true
     },
     {
       "id": "dagger",
-      "subject": "a single clearly readable short Sax dagger with one straight single-edged blade and a short dark handle, dagger and Sax weapon emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: a single clearly readable short Sax dagger with one straight single-edged blade and a short dark handle, dagger and Sax weapon emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/Arsenal-Wappen/spear.png"
-        ]
-      },
+      "subject": "Dolch",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/dagger.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/dagger.webp",
+      "sha256": "4403ee1f40b371c66afb6282d2bb4eda13e5f014373f044e521d1310d12cfa6d",
+      "runtimeSha256": "aab5c6fe22ec8a89c0912d2ae411cf47cd0d5848aaf76b89ab428fe37f88fd01",
       "alphaVerified": true
     },
     {
       "id": "mace",
-      "subject": "a single clearly readable short one-handed steel flanged mace with a compact head, mace weapon emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: a single clearly readable short one-handed steel flanged mace with a compact head, mace weapon emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/Arsenal-Wappen/spear.png"
-        ]
-      },
+      "subject": "Streitkolben",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/mace.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/mace.webp",
+      "sha256": "cfd014da3afda4035877b33eecc8a6024ed05a33b12569cd367640f01b75f474",
+      "runtimeSha256": "c164f1c40d5aa80b89ba3821ba2c529f47daceb0f26987674b1e87d51647bf09",
       "alphaVerified": true
     },
     {
       "id": "paired",
-      "subject": "two compact handaxes crossed diagonally, two distinct short handles and steel blades, paired weapons emblem",
-      "args": {
-        "prompt": "Create ONE polished game UI weapon-family crest icon for the Aleria character combat arsenal, in the hand-painted Baldur’s Gate 3 inventory/ability icon style. Square 1:1 transparent PNG, actual alpha outside the icon. Reference images show our existing tiny silver BG icons; use them only as a rendering and legibility reference. A compact antique bronze shield-shaped rim, dark muted teal opaque shield interior, a large readable ivory/silver weapon silhouette with restrained warm gold highlights, slight painted depth, clean dark outlines. The symbol fills the crest and reads instantly at 32–48 pixels. Front-facing centered, entire closed crest visible, generous 8% clear margins, no ornaments or detail noise, no lettering, no numbers, no labels, no scene, no external shadow, no halo, no background or checkerboard. Keep all visible weapon elements inside the crest. The shield is only a UI badge, not a family coat of arms. Subject: two compact handaxes crossed diagonally, two distinct short handles and steel blades, paired weapons emblem",
-        "transparent_background": true,
-        "referenced_image_paths": [
-          "E:/Aleria/IconOrdner/IconsCharakterbogen/Arsenal-Wappen/spear.png"
-        ]
-      },
+      "subject": "Zwei Klingen",
       "file": "IconOrdner/IconsCharakterbogen/Arsenal-Wappen/paired.png",
       "runtimeFile": "AleriaAlmanach/public/assets/combat-arsenal-icons/paired.webp",
+      "sha256": "3152c32c2718fe2661db5198bbbe5a305a565c4d936eb705fad758bf8aa60496",
+      "runtimeSha256": "eceba1e2151b66bba092d00d5edf349328335c8ede84b288a5d2aad9a65abf74",
       "alphaVerified": true
     }
   ]

@@ -7,7 +7,7 @@
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/celyn.json",
   "character": {
     "id": "caer-ysgellfor-celyn",
-    "name": "Celyn",
+    "name": "Celyn Haelarn",
     "title": "Stellmachermeisterin",
     "role": "Stellmachermeisterin",
     "gender": "weiblich",
@@ -17,23 +17,54 @@
     "origin": "Rheunwaith · Cenyr",
     "currentLocation": "Caer Ysgellfor",
     "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp",
-    "bio": "Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit ihrem Mann Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.",
+    "bio": "Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit ihrem Mann Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades. Geburtsfamilie Coedlas.",
     "archived": false,
     "identity": {
       "worldPersonId": "caer-ysgellfor-celyn"
     },
     "genealogy": {
       "worldPersonId": "caer-ysgellfor-celyn",
-      "sources": []
+      "sources": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "cyran-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--cyran-coedlas",
+            "name": "Cyran Coedlas"
+          },
+          {
+            "personId": "neria-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--neria-coedlas",
+            "name": "Neria Coedlas"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "mabon-haelarn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-mabon",
+            "name": "Mabon Haelarn"
+          }
+        ],
+        "children": []
+      }
     },
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
-      "pageTitle": "Celyn",
+      "pageTitle": "Celyn Haelarn",
       "stats": [
         {
           "label": "Name",
-          "value": "Celyn"
+          "value": "Celyn Haelarn"
         },
         {
           "label": "Alter 1740",
@@ -55,7 +86,7 @@
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp",
         "biographyTitle": "Stellmachermeisterin",
-        "biographyText": "<p>Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit ihrem Mann Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades.</p>",
+        "biographyText": "<p>Celyn fertigt Holzteile für Hofgerät und Wagen und passt sie vor Ort ein. Für Beschläge arbeitet sie mit ihrem Mann Mabon zusammen. In der Remise kennt sie die Spuren fast jeden Rades. Geburtsfamilie Coedlas.</p>",
         "documentsTitle": "Arbeitsort",
         "documents": [
           {

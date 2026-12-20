@@ -494,18 +494,17 @@
     font-style: italic;
   }
   .module-editor-footer {
-    position: sticky;
-    bottom: 0;
     display: flex;
+    flex: none;
+    flex-wrap: wrap;
+    max-height: 32dvh;
+    overflow-y: auto;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-end;
     gap: 0.8rem;
-    margin-top: 1rem;
-    padding: 0.9rem 0 0.1rem;
-    border-top: 1px solid rgba(139,105,20,0.16);
-    background: linear-gradient(180deg, rgba(230,212,168,0.88), rgba(230,212,168,0.98));
-    z-index: 4;
   }
+  .module-editor-body:not(.visible) + .module-editor-footer { display: none; }
+  .module-editor-footer .module-editor-status { margin-right: auto; }
   .module-editor-footer-actions {
     display: flex;
     align-items: center;

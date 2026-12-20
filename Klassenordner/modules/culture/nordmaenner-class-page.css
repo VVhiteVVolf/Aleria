@@ -44,6 +44,7 @@
   color: #ffe7ad;
 }
 
+[data-culture="nordmaenner"] .class-book-mark { font-size: 17px; gap: 8px; }
 [data-culture="nordmaenner"] .class-book-mark,
 [data-culture="nordmaenner"] .class-volume-nav a[aria-current="page"] {
   border-color: #61777a;

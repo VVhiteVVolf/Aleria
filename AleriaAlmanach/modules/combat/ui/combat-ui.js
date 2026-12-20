@@ -1,29 +1,30 @@
 import { getSpellLevelLabel, getSpellSlotLevel } from '../combat-spell-slots.js?v=20260803-character-creation-v1';
 import { getSpellCatalogEntry } from '../../spell-catalog/spell-catalog.js';
+import { renderCombatCostSign } from './combat-resource-sign.js';
 import {
   aggregateCosts, buildPaymentResourceCards, classifyPaymentResourceCards,
   isMagicSegmentKind, isSpellSlotResource, renderPaymentPanel
-} from './combat-payment-ui.js?v=20261215-combat-icons-v1';
+} from './combat-payment-ui.js?v=20261218-oekonomie-v1';
 import {
   activationLabel, getCombatDisplayStats, getMagicDisplayStats, renderWeaponLoadout, bindWeaponImageFallback,
   getActionGroups, renderActionOptions, renderActionMetadata, renderActionDetails, renderCombatValueStrip, renderMagicValueStrip
-} from './combat-action-card.js?v=20261215-combat-icons-v1';
+} from './combat-action-card.js?v=20261218-oekonomie-v1';
 import { combatHandbookIcon } from './combat-presentation-icons.js?v=20261215-combat-icons-v1';
-import { captureComposerViewState, restoreComposerViewState } from './combat-composer-view-state.js?v=20261215-combat-icons-v1';
+import { captureComposerViewState, restoreComposerViewState } from './combat-composer-view-state.js?v=20261218-oekonomie-v1';
 import { getActiveRollModes } from '../combat-profile-model.js?v=20260928-equipment-art-v4';
 import { renderAutomaticRollMode } from './combat-roll-mode-view.js?v=20260906-effect-rolls-v1';
-import { bindActionPicker, renderActionPicker } from './combat-action-picker.js?v=20261215-combat-icons-v1';
+import { bindActionPicker, renderActionPicker } from './combat-action-picker.js?v=20261218-oekonomie-v1';
 import { bindTargetPortraitFallback, optionLabel, renderSelectedTargetPortraits, renderTargetOptions } from './combat-target-picker.js?v=20261215-handbuch-v2';
 import { renderCombatWeaponGrip } from './combat-weapon-grip-view.js';
 import { isSelfTargetAction } from '../combat-action-targeting.js';
-import { renderCounterConsequences } from './combat-counter-view.js?v=20261015-scenarios-v2';
+import { renderCounterConsequences } from './combat-counter-view.js?v=20261218-oekonomie-v1';
 import { getStoredCriticalConsequences, getAttackSequenceOutcome } from '../combat-resolution-tree.js';
 import { summarizeRuleEffects } from './combat-rule-presentation.js';
-import { renderEvaluationStats } from './combat-evaluation-stats.js?v=20261015-scenarios-v2';
+import { renderEvaluationStats } from './combat-evaluation-stats.js?v=20261218-oekonomie-v1';
 import { getEvaluationScenario, getEvaluationSelfLabel, getEvaluationFactSummary } from './combat-evaluation-model.js';
 import { getCombatActionAvailability } from './combat-action-availability.js';
 import { renderEvaluationEffectCards } from './combat-evaluation-effects.js';
-import { renderEvaluationLedger } from './combat-evaluation-ledger.js?v=20261015-ledger-layout-v3';
+import { renderEvaluationLedger } from './combat-evaluation-ledger.js?v=20261218-oekonomie-v1';
 function escapeHtml(value) {
   return String(value ?? '')
     .replace(/&/g, '&amp;')
@@ -37,7 +38,7 @@ function renderRuleOption(option, segmentId) {
   const selected = option.selected === true;
   const checkboxId = 'combat-rule-' + encodeURIComponent(JSON.stringify([segmentId, option.sourceActorId, option.ruleId]));
   const costs = (Array.isArray(option.costs) ? option.costs : [])
-    .map(cost => `${escapeHtml(cost.name || cost.resourceId)} −${escapeHtml(cost.amount || 0)}`)
+    .map(cost => `${renderCombatCostSign(cost)}${escapeHtml(cost.name || cost.resourceId)} −${escapeHtml(cost.amount || 0)}`)
     .join(' \u00b7 ');
   return `<div class="combat-rule-option${selected ? ' selected' : ''}">
     <input type="checkbox" id="${checkboxId}" data-combat-rule-toggle data-source-actor-id="${escapeHtml(option.sourceActorId)}" data-rule-id="${escapeHtml(option.ruleId)}" data-persistence-kind="${escapeHtml(option.persistence?.kind)}" data-record-id="${escapeHtml(option.persistence?.recordId)}" data-source-creature-id="${escapeHtml(option.persistence?.sourceCreatureId)}"${selected ? ' checked' : ''}>
@@ -336,7 +337,7 @@ export function renderCombatEvaluation(source = {}, { open = false } = {}) {
         <span class="combat-evaluation-toggle-icon" aria-hidden="true"></span>
       </summary>
       <div class="combat-evaluation-body">
-        <div class="combat-evaluation-heading"><span>Kanalisierung</span><strong>${escapeHtml(progress.progress || 0)} / ${escapeHtml(progress.requiredComments || 0)}</strong></div>
+        <div class="combat-evaluation-heading"><span>Kampfauswertung</span></div>
         <p>${escapeHtml(narration)}</p>
         <div class="combat-evaluation-mechanics"><span><b>Noch keine Kosten und kein Wirkungswurf.</b></span><span>Die Wirkung wird erst beim vollständigen Abschluss ausgelöst.</span></div>
         <div class="combat-evaluation-source" data-source="${narrationSource.key}" title="${escapeHtml(narrationSource.title)}">${escapeHtml(narrationSource.label)}</div>
@@ -364,7 +365,6 @@ export function renderCombatEvaluation(source = {}, { open = false } = {}) {
       <div class="combat-evaluation-body">
         <div class="combat-evaluation-heading">
           <span>Kampfauswertung${escapeHtml(areaLabel)}</span>
-          <strong>${escapeHtml(getEvaluationLabel(resolution))}</strong>
         </div>
         ${narration ? `<p>${escapeHtml(narration)}</p>` : ''}
         ${actionName ? `<div class="combat-evaluation-action-name">${escapeHtml(actionName)}</div>` : ''}

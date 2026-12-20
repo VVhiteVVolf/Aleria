@@ -711,7 +711,7 @@ function buildCharacterInventoryModuleEditorFields(page) {
           <div class="module-editor-grid">
             <div class="module-editor-field wide">
               <div class="module-editor-kicker">Charakter-Inventar</div>
-              <div class="module-editor-help">Bearbeite Charakterdaten, Inventar, Detailprofile und Gefährten. Rechts siehst du eine Live-Vorschau.</div>
+              <div class="module-editor-help">Bearbeite Charakterdaten, Inventar, Detailprofile und Gefährten. Die Vorschau zeigt deine Änderungen sofort.</div>
             </div>
           </div>
           <div class="ci-editor-quick-actions">

@@ -1,26 +1,55 @@
-import { resolveCombatImageSource } from './combat-image-sources.js';
+import { resolveCombatImageSource } from './combat-image-sources.js?v=20261218-zauberzeichen-v1';
+import { getSpellSlotLevel } from './combat-spell-slots.js?v=20261218-siegel-v1';
+
+// Dieselben Originale wie auf den Zauberkarten. Gespeicherte Bögen behalten ihre Bildpfade.
+function spellSign(key, fallback) {
+  return { file: `../Magie/assets/zauberzeichen/zeichen/${key}-v1.webp`, fallback };
+}
 
 export const COMBAT_RESOURCE_ICON_PRESENTATION = Object.freeze({
-  action: { file: 'action.png', fallback: '●' },
-  'bonus-action': { file: 'bonus-action.png', fallback: '▲' },
-  reaction: { file: 'reaction.png', fallback: '◆' },
-  'special-action': { file: 'special-action.png', fallback: '★' },
-  'aura-focus': { file: 'aura-focus.png', fallback: '◎' },
-  'mana-focus': { file: 'mana.png', fallback: '✦' },
-  'celestial-points': { file: '', fallback: '☼' },
-  'infernal-points': { file: '', fallback: '♨' }
+  action: spellSign('action', '●'),
+  'bonus-action': spellSign('bonus-action', '▲'),
+  reaction: spellSign('reaction', '◆'),
+  'special-action': spellSign('special-action', '★'),
+  'aura-focus': spellSign('aura-focus', '◎'),
+  inspiration: spellSign('inspiration', '✦'),
+  'mana-focus': spellSign('mana', '✦'),
+  focus: spellSign('focus', '◇'),
+  'celestial-points': spellSign('celestial-points', '☼'),
+  'infernal-points': spellSign('infernal-points', '♨'),
+  'pact-points': spellSign('pact-points', '✧')
 });
 
+const aliases = new Map([
+  ['mana', 'mana-focus'], ['aura', 'aura-focus'], ['bonusaction', 'bonus-action'],
+  ['specialaction', 'special-action'], ['aurafocus', 'aura-focus']
+]);
+
+// Die Regelwerkstatt und importierte Figuren können noch auf die früheren PNGs und Rauten verweisen.
+export function getLegacyResourceSign(path) {
+  const legacy = String(path || '').match(/(?:^|\/)(?:combat-profile-icons|combat-status\/diamonds-v2)\/([a-z-]+)\.(?:png|webp)(?:[?#].*)?$/i);
+  if (!legacy) return;
+  const id = legacy[1].toLowerCase();
+  const key = aliases.get(id) || id;
+  if (Object.hasOwn(COMBAT_RESOURCE_ICON_PRESENTATION, key)) return COMBAT_RESOURCE_ICON_PRESENTATION[key];
+}
+
+function resourcePresentation(resource) {
+  const id = String(resource.id || '').trim().toLowerCase();
+  const key = aliases.get(id) || id;
+  if (Object.hasOwn(COMBAT_RESOURCE_ICON_PRESENTATION, key)) return COMBAT_RESOURCE_ICON_PRESENTATION[key];
+  const text = `${key} ${resource.name || ''}`.toLocaleLowerCase('de');
+  if (resource.category === 'spell-slot' || /zauber.?platz|spell.?slot/.test(text)) {
+    return { ...spellSign('spell-grade', '◆'), spellLevel: getSpellSlotLevel(resource) };
+  }
+  if (resource.icon) return getLegacyResourceSign(resource.icon) || { file: resource.icon };
+  if (text.includes('mana')) return COMBAT_RESOURCE_ICON_PRESENTATION['mana-focus'];
+  if (/fokus|focus/.test(text)) return COMBAT_RESOURCE_ICON_PRESENTATION.focus;
+}
+
 export function getCombatResourceIconPresentation(resource = {}, baseUrl = globalThis.document?.baseURI || '') {
-  const resourceText = `${resource.id || ''} ${resource.name || ''}`.toLocaleLowerCase('de');
-  const definition = COMBAT_RESOURCE_ICON_PRESENTATION[String(resource.id || '')]
-    || (/zauber.?platz|spell.?slot/.test(resourceText)
-      ? { file: Number(resource.current) > 0 ? 'spell-slot-full.png' : 'spell-slot-empty.png', fallback: '◆' }
-      : (/mana|fokus/.test(resourceText) ? { file: 'mana.png', fallback: '✦' } : null));
-  const configuredSource = definition
-    ? (definition.file ? `./public/assets/combat-profile-icons/${definition.file}` : '')
-    : resource.icon;
-  let source = resolveCombatImageSource(configuredSource);
+  const definition = resourcePresentation(resource);
+  let source = resolveCombatImageSource(definition?.file);
   if (source && baseUrl) {
     try {
       source = new URL(source, baseUrl).href;
@@ -30,6 +59,7 @@ export function getCombatResourceIconPresentation(resource = {}, baseUrl = globa
   }
   return {
     source,
+    ...(definition && 'spellLevel' in definition ? { spellLevel: definition.spellLevel } : {}),
     fallback: definition?.fallback || '✦',
     kind: String(resource.id || 'custom')
   };

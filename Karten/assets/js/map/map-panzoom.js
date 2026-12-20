@@ -5,7 +5,7 @@
   function fitView(){
     const image = runtime.mapImageSize();
     if(!image.width) return;
-    const viewport = runtime.mapViewportSize();
+    const viewport = runtime.mapViewportSize({ aboveCategoryBar: runtime.config().fitAboveCategoryBar === true });
     const scale = Math.min(viewport.width / image.width, viewport.height / image.height) * .97;
     runtime.setMapTransform(
       (viewport.width - image.width * scale) / 2,

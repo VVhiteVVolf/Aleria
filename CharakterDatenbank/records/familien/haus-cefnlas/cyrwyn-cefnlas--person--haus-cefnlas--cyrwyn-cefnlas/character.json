@@ -1,0 +1,260 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-cefnlas--cyrwyn-cefnlas",
+  "slug": "cyrwyn-cefnlas",
+  "identity": {
+    "name": "Cyrwyn Cefnlas",
+    "aliases": [],
+    "worldPersonId": "person--haus-cefnlas--cyrwyn-cefnlas"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-cefnlas",
+      "label": "Familie Cefnlas"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-cefnlas",
+        "familyTitle": "Familie Cefnlas",
+        "personId": "cyrwyn-cefnlas",
+        "worldPersonId": "person--haus-cefnlas--cyrwyn-cefnlas",
+        "houseId": "house-cefnlas",
+        "houseName": "Familie Cefnlas",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-cefnlas&mode=view&person=cyrwyn-cefnlas",
+        "fingerprint": "{\"name\":\"Cyrwyn Cefnlas\",\"title\":\"Zimmergeselle\",\"birth\":\"1715\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-cefnlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwyn-cefnlas.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brenan-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--brenan-cefnlas\",\"name\":\"Brenan Cefnlas\"},{\"personId\":\"elleth-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--elleth-cefnlas\",\"name\":\"Elleth Cefnlas\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-cefnlas--cyrwyn-cefnlas",
+      "documentIds": [
+        "person--haus-cefnlas--cyrwyn-cefnlas"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-cefnlas--cyrwyn-cefnlas",
+          "createdAt": "2026-11-28T00:00:00.000Z",
+          "updatedAt": "2026-11-28T00:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-cefnlas",
+        "personId": "cyrwyn-cefnlas",
+        "worldPersonId": "person--haus-cefnlas--cyrwyn-cefnlas",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-cefnlas&mode=view&person=cyrwyn-cefnlas"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/cyrwyn-cefnlas.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "2026-11-28T00:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-cefnlas--cyrwyn-cefnlas"
+    ],
+    "contentHash": "f300b77f3edd05b25a59f2a7dec36f10db5d66861c1f385da0569b99170d020d"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Cyrwyn Cefnlas",
+        "title": "Zimmergeselle",
+        "fraktion": "Familie Cefnlas",
+        "role": "Zimmergeselle",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr",
+        "currentLocation": "Caer Ysgellfor · Bauauftrag am Lagerhaus",
+        "origin": "Rheunwaith · Cenyr",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Cyrwyn zeichnet die Balken an und schneidet die Zapfen zu. Gemeinsam mit seinem Vater Brenan prüft er die Verbindungen und richtet die Binder auf.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T00:00:00.000Z",
+        "updatedAt": "2026-11-28T00:00:00.000Z",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwyn-cefnlas.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-cefnlas--cyrwyn-cefnlas"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-cefnlas--cyrwyn-cefnlas",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1715",
+          "death": "",
+          "houseId": "house-cefnlas",
+          "houseName": "Familie Cefnlas",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-cefnlas",
+              "personId": "cyrwyn-cefnlas",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-cefnlas&mode=view&person=cyrwyn-cefnlas",
+              "fingerprint": "{\"name\":\"Cyrwyn Cefnlas\",\"title\":\"Zimmergeselle\",\"birth\":\"1715\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-cefnlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwyn-cefnlas.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brenan-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--brenan-cefnlas\",\"name\":\"Brenan Cefnlas\"},{\"personId\":\"elleth-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--elleth-cefnlas\",\"name\":\"Elleth Cefnlas\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "brenan-cefnlas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-cefnlas--brenan-cefnlas",
+                "name": "Brenan Cefnlas"
+              },
+              {
+                "personId": "elleth-cefnlas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-cefnlas--elleth-cefnlas",
+                "name": "Elleth Cefnlas"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-cefnlas--cyrwyn-cefnlas",
+        "race": "Mensch",
+        "age": 25
+      }
+    ]
+  },
+  "character": {
+    "name": "Cyrwyn Cefnlas",
+    "title": "Zimmergeselle",
+    "fraktion": "Familie Cefnlas",
+    "role": "Zimmergeselle",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr",
+    "currentLocation": "Caer Ysgellfor · Bauauftrag am Lagerhaus",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Cyrwyn zeichnet die Balken an und schneidet die Zapfen zu. Gemeinsam mit seinem Vater Brenan prüft er die Verbindungen und richtet die Binder auf.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwyn-cefnlas.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-cefnlas--cyrwyn-cefnlas"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-cefnlas--cyrwyn-cefnlas",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1715",
+      "death": "",
+      "houseId": "house-cefnlas",
+      "houseName": "Familie Cefnlas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-cefnlas",
+          "personId": "cyrwyn-cefnlas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-cefnlas&mode=view&person=cyrwyn-cefnlas",
+          "fingerprint": "{\"name\":\"Cyrwyn Cefnlas\",\"title\":\"Zimmergeselle\",\"birth\":\"1715\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-cefnlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwyn-cefnlas.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brenan-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--brenan-cefnlas\",\"name\":\"Brenan Cefnlas\"},{\"personId\":\"elleth-cefnlas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-cefnlas--elleth-cefnlas\",\"name\":\"Elleth Cefnlas\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "brenan-cefnlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cefnlas--brenan-cefnlas",
+            "name": "Brenan Cefnlas"
+          },
+          {
+            "personId": "elleth-cefnlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cefnlas--elleth-cefnlas",
+            "name": "Elleth Cefnlas"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-cefnlas--cyrwyn-cefnlas",
+    "race": "Mensch",
+    "age": 25
+  }
+}

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { access, readFile } from 'node:fs/promises';
-import { extractRossmarktBreedingCrossings } from '../../AleriaAlmanach/scripts/source-pages/rossmarkt-source.mjs';
+import { extractRossmarktBreedingCrossings, readRossmarktSource } from '../../AleriaAlmanach/scripts/source-pages/rossmarkt-source.mjs';
 import { localBreedingInterpretation, createBreedingPrompt } from '../modules/horse-breeding/horse-breeding-ai.js';
 import { loadHorseBreedingData } from '../modules/horse-breeding/horse-breeding-data.mjs';
 import {
@@ -32,7 +32,7 @@ test('breeding data joins all 27 Rossmarkt breeds with local horse dossiers', as
 });
 
 test('the five Rossmarkt names and seven registered lore crossings are complete and symmetric', async () => {
-  const source = await readFile(new URL('../../Markt/Rossmarkt/Rossmarkt.html', import.meta.url), 'utf8');
+  const source = await readRossmarktSource();
   assert.deepEqual(extractRossmarktBreedingCrossings(source).map(entry => entry.name), [
     'Hochblut', 'Kronforst', 'Kronhest', 'Roh-Rhyfel', 'Edelsale'
   ]);
@@ -112,6 +112,29 @@ test('AI prompt and local interpretation use both bloodlines without exposing st
   assert(prompt.includes('Cyning') && prompt.includes('Drake') && prompt.includes('Brycing'));
   assert(fallback.includes('Cyning') && fallback.includes('Drake') && fallback.includes('Brycing'));
   assert(!/\b\d+\/10\b/.test(fallback));
+});
+
+test('record and crossing name are committed together, including after a failed write', () => {
+  let value = null;
+  let full = false;
+  const store = createHorseBreedingStore({
+    getItem: () => value,
+    setItem(key, next) {
+      if (full) throw new Error('Speicher voll');
+      value = next;
+    }
+  });
+  store.addRecord({ id: 'existing', foalName: 'Morgentau' });
+  const before = value;
+  const save = () => store.addRecord({ id: 'new', pairKey: 'a+b', foalName: 'Abendrot' },
+    { crossNameOverride: 'Sommerwind' });
+  full = true;
+  assert.throws(save, /Speicher voll/);
+  assert.equal(value, before);
+  full = false;
+  save();
+  assert.deepEqual(store.read().records.map(r => r.foalName), ['Abendrot', 'Morgentau']);
+  assert.equal(store.read().customCrossNames['a+b'], 'Sommerwind');
 });
 
 test('local breeding store keeps records and user-authored crossing names isolated', () => {

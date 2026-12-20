@@ -18,14 +18,14 @@ function countChoices(plan = {}) {
 
 export function renderDevelopmentOverview(preview) {
   const stats = [
-    ['Gesamtstufe', preview.after.level],
-    ['Max. TP', preview.after.maximumHitPoints],
-    ['Kompetenz', `+${preview.after.proficiencyBonus}`],
-    ['Auswahl', countChoices(preview.plan)],
-    ['Aktive Merkmale', preview.profile.quirks.filter(trait => trait.active !== false).length],
-    [getBalanceLabel(preview.balance), `${preview.balance.remaining} P`]
+    ['level', 'Gesamtstufe', preview.after.level],
+    ['health', 'Max. TP', preview.after.maximumHitPoints],
+    ['proficiency', 'Kompetenz', `+${preview.after.proficiencyBonus}`],
+    ['choices', 'Auswahl', countChoices(preview.plan)],
+    ['traits', 'Aktive Merkmale', preview.profile.quirks.filter(trait => trait.active !== false).length],
+    ['balance', getBalanceLabel(preview.balance), `${preview.balance.remaining} P`]
   ];
-  return `<div class="development-overview" data-development-role="overview" aria-label="Vorschau der Entwicklung">${stats.map(([name,value]) => `<div><small>${name}</small><strong>${escape(value)}</strong></div>`).join('')}</div>`;
+  return `<div class="development-overview" data-development-role="overview" aria-label="Vorschau der Entwicklung">${stats.map(([key,name,value]) => `<div data-stat="${key}"><small>${name}</small><strong>${escape(value)}</strong></div>`).join('')}</div>`;
 }
 
 export function renderDevelopmentSelections(plan, profile = {}) {

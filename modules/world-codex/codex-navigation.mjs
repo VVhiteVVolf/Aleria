@@ -68,7 +68,7 @@ export function mountCodexNavigation(page) {
     }
   });
   function dismissOutside(event) {
-    if (!chapters.contains(event.target)) chapters.open = false;
+    if (chapters.open && !chapters.contains(event.target)) chapters.open = false;
   }
   function dismissWithEscape(event) {
     if (event.key === 'Escape' && !event.defaultPrevented && chapters.open) {
@@ -76,20 +76,16 @@ export function mountCodexNavigation(page) {
       summary.focus();
     }
   }
-  let dismissal;
-  chapters.addEventListener('toggle', () => {
-    dismissal?.abort();
-    if (!chapters.open || !chapters.isConnected) return;
-    dismissal = new AbortController();
-    document.addEventListener('click', dismissOutside, { signal: dismissal.signal });
-    document.addEventListener('keydown', dismissWithEscape, { signal: dismissal.signal });
-  });
+  // The native toggle event can arrive after the next key or click.
+  const dismissal = new AbortController();
+  document.addEventListener('click', dismissOutside, { signal: dismissal.signal });
+  document.addEventListener('keydown', dismissWithEscape, { signal: dismissal.signal });
   const observer = new MutationObserver(scheduleRefresh);
   observer.observe(page, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['id', 'hidden'] });
   refresh();
   return () => {
     unmountReadingPanels();
-    dismissal?.abort();
+    dismissal.abort();
     observer.disconnect();
     cancelAnimationFrame(frame);
     header.remove();

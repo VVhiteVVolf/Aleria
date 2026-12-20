@@ -1,0 +1,133 @@
+/* Bildsammlung des Charakterbogens */
+.cp-images-panel {
+  --chapter-sign: var(--folio-images);
+  min-width: 0;
+  padding: var(--folio-gutter);
+}
+.cp-image-set-manager,
+.cp-media-card {
+  background: var(--hb-sheet);
+  border: 1px solid var(--handbook-page-rule);
+  border-radius: 0;
+  box-shadow: inset 0 0 0 3px #fff8e59c, 0 2px 6px #57340910;
+}
+.cp-images-panel .cp-media-hint {
+  font: 400 .9rem/1.45 var(--handbook-text);
+  color: var(--handbook-muted);
+}
+.cp-image-set-heading-row .cp-section-title { margin-bottom: .35rem; }
+.cp-images-panel .cp-portrait-upload-btn { --sign: var(--folio-import); }
+.cp-images-panel [data-char-profile-action="add-image-set"] { --sign: var(--hb-icon-plus); }
+.cp-image-set-tab {
+  background: #fffaf066;
+  font: var(--folio-type);
+  border-radius: 1px;
+}
+.cp-image-set-tab small { font: 500 .82rem/1.2 var(--handbook-text); }
+.cp-image-set-tab.active {
+  padding-inline: 1.25rem;
+  background: var(--folio-button-face);
+  border-image: var(--folio-button-frame);
+  border-color: transparent;
+  color: var(--handbook-ink);
+  box-shadow: none;
+}
+.cp-image-set-tab.active small { background: #fff9e671; }
+.cp-image-set-tab.is-drop-before { box-shadow: -4px 0 var(--handbook-wine); }
+.cp-image-set-tab.is-drop-after { box-shadow: 4px 0 var(--handbook-wine); }
+.cp-image-set-move {
+  --direction: var(--hb-icon-back);
+  background: var(--direction) center/50% no-repeat, var(--hb-key-light);
+  border: none;
+  border-radius: 0;
+}
+.cp-image-set-move[data-direction="1"] { --direction: var(--hb-icon-arrow); }
+.cp-image-set-move:enabled:hover {
+  background: var(--direction) center/50% no-repeat, var(--hb-key-gold);
+}
+.cp-image-set-active-tools button {
+  flex: none;
+  background: #fff9e675;
+  padding: .5rem .85rem;
+  border: 1px solid var(--handbook-page-rule);
+  font: var(--folio-type);
+  text-transform: none;
+  letter-spacing: normal;
+  color: var(--handbook-wine);
+}
+.cp-image-set-active-tools button::before,
+.cp-avatar-import-tools summary::before {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 1.35rem;
+  height: 1.35rem;
+  margin: -.1rem .35rem 0 0;
+  background: var(--folio-delete) center/contain no-repeat;
+}
+.cp-image-set-active-tools button:enabled:hover { background: var(--hb-paper); }
+.cp-image-set-active-tools button:disabled { opacity: .7; }
+.cp-media-portrait { --chapter-sign: var(--folio-profile); }
+.cp-media-portrait .cp-section-title { font-size: 1.3rem; }
+.cp-media-portrait .cp-portrait-thumb {
+  border-radius: 0;
+  border: solid transparent 1px;
+  border-image: var(--hb-frame);
+  border-image-width: .95rem;
+  padding: .32rem;
+  background: var(--hb-cover);
+}
+.cp-portrait-thumb-placeholder { color: var(--handbook-brass); }
+.cp-media-avatars .cp-section-title {
+  --chapter-sign: var(--hb-icon-people);
+  flex-wrap: wrap;
+  column-gap: .35rem;
+}
+.cp-media-avatars .cp-section-meta {
+  opacity: 1;
+  color: var(--handbook-muted);
+  font: 500 .89rem/1.4 var(--handbook-text);
+}
+.cp-avatar-import { background: #fff8e34d; border-radius: 0; }
+.cp-avatar-import-tools summary {
+  font: 700 1.12rem/1.3 var(--handbook-display);
+  background: #c8983d18;
+}
+.cp-avatar-import-tools summary::before { background-image: var(--folio-import); }
+.cp-avatar-import-tools summary span { font: 400 .85rem/1.4 var(--handbook-text); }
+.cp-avatar-import-body { padding-top: .75rem; grid-template-columns: minmax(0, 1fr); }
+#cp-emote-grid .emote-slot-placeholder {
+  font: 400 .86rem/1.2 var(--handbook-text);
+  padding: .55rem;
+  background: #fffaf075;
+  border: 1px dashed var(--handbook-rim);
+  border-radius: 0;
+}
+#cp-emote-grid .emote-slot-placeholder:hover { background: var(--hb-paper); }
+#cp-emote-grid .emote-slot-placeholder span {
+  width: 2rem;
+  height: 2rem;
+  background: var(--hb-icon-plus) center/contain no-repeat;
+  font-size: 0;
+}
+#cp-emote-grid .emote-slot img,
+#cp-emote-grid .emote-label-input {
+  border: 1px solid var(--handbook-page-rule);
+  border-radius: 0;
+}
+#cp-emote-grid .emote-remove-btn {
+  font-size: 0;
+  border: none;
+  background: var(--hb-icon-close) center/55% no-repeat, var(--hb-key-light);
+}
+@media (max-width: 900px) {
+  .cp-media-workspace { grid-template-columns: minmax(0,1fr); }
+  .cp-portrait-upload-area { flex-direction: row; align-items: center; }
+  .cp-media-portrait .cp-portrait-thumb { width: clamp(5rem, 26vw, 8rem); }
+}
+@media (max-width: 540px) {
+  .cp-image-set-create { flex-wrap: wrap; }
+  .cp-image-set-create .char-field-input,
+  .cp-image-set-create button { flex-basis: 100%; }
+  .cp-images-panel .cp-portrait-upload-btn { padding-inline: .5rem; }
+}

@@ -1,0 +1,355 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-oenella",
+  "slug": "oenella-rhoslan",
+  "identity": {
+    "name": "Oenella Rhoslan",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-oenella"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-rhoslan",
+      "label": "Familie Rhoslan"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-rhoslan",
+        "familyTitle": "Familie Rhoslan",
+        "personId": "oenella-rhoslan",
+        "worldPersonId": "caer-ysgellfor-oenella",
+        "houseId": "house-cwmderi",
+        "houseName": "Familie Cwmderi",
+        "familyRole": "married",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=oenella-rhoslan",
+        "fingerprint": "{\"name\":\"Oenella Rhoslan\",\"title\":\"Sattlermeisterin und Riemerin\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-cwmderi\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/oenella.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"janric-rhoslan\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-janric\",\"name\":\"Janric Rhoslan\"}],\"children\":[{\"personId\":\"helian-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-helian\",\"name\":\"Helian Rhoslan\"},{\"personId\":\"thalyn-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-thalyn\",\"name\":\"Thalyn Rhoslan\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-oenella",
+      "documentIds": [
+        "caer-ysgellfor-oenella"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-oenella",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-rhoslan",
+        "personId": "oenella-rhoslan",
+        "worldPersonId": "caer-ysgellfor-oenella",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=oenella-rhoslan"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/oenella.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-oenella"
+    ],
+    "contentHash": "16548072831669239a56a2a0d5939f310891994ffd36fa83d3968a8ee8155929"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-oenella",
+        "name": "Oenella Rhoslan",
+        "title": "Sattlermeisterin und Riemerin",
+        "role": "Sattlermeisterin und Riemerin",
+        "gender": "weiblich",
+        "age": 47,
+        "birth": "1693",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oenella.webp",
+        "bio": "Oenella passt die Reitsättel für die Pferde ihres Mannes Janric an. Mit Celyn prüft sie am Wagen, wie die Zuggeschirre sitzen. Ihr jüngerer Bruder Abaelor führt den Hundezwinger neben dem Gestüt. Geburtsfamilie Cwmderi.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-oenella"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-oenella",
+          "sources": [],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "brenric-cwmderi",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-cwmderi--brenric-cwmderi",
+                "name": "Brenric Cwmderi"
+              },
+              {
+                "personId": "oena-cwmderi",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-cwmderi--oena-cwmderi",
+                "name": "Oena Cwmderi"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "janric-rhoslan",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-janric",
+                "name": "Janric Rhoslan"
+              }
+            ],
+            "children": [
+              {
+                "personId": "helian-rhoslan",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-helian",
+                "name": "Helian Rhoslan"
+              },
+              {
+                "personId": "thalyn-rhoslan",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-thalyn",
+                "name": "Thalyn Rhoslan"
+              }
+            ]
+          }
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Oenella Rhoslan",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Oenella Rhoslan"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "47 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Sattlermeisterin und Riemerin"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Sattlerei und Riemerei"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Gestüt der Burg"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oenella.webp",
+            "biographyTitle": "Sattlermeisterin und Riemerin",
+            "biographyText": "<p>Oenella passt die Reitsättel für die Pferde ihres Mannes Janric an. Mit Celyn prüft sie am Wagen, wie die Zuggeschirre sitzen. Ihr jüngerer Bruder Abaelor führt den Hundezwinger neben dem Gestüt. Geburtsfamilie Cwmderi.</p>",
+            "documentsTitle": "Arbeitsort und Wohnort",
+            "documents": [
+              {
+                "title": "Sattlerei und Riemerei",
+                "text": "Sättel, Zaumzeug und Zuggeschirr",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-sattlerei"
+              },
+              {
+                "title": "Gestüt der Burg",
+                "text": "Aufzucht und Pflege der Pferde",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-oenella",
+    "name": "Oenella Rhoslan",
+    "title": "Sattlermeisterin und Riemerin",
+    "role": "Sattlermeisterin und Riemerin",
+    "gender": "weiblich",
+    "age": 47,
+    "birth": "1693",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oenella.webp",
+    "bio": "Oenella passt die Reitsättel für die Pferde ihres Mannes Janric an. Mit Celyn prüft sie am Wagen, wie die Zuggeschirre sitzen. Ihr jüngerer Bruder Abaelor führt den Hundezwinger neben dem Gestüt. Geburtsfamilie Cwmderi.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-oenella"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-oenella",
+      "sources": [
+        {
+          "familyId": "haus-rhoslan",
+          "personId": "oenella-rhoslan",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view&person=oenella-rhoslan",
+          "fingerprint": "{\"name\":\"Oenella Rhoslan\",\"title\":\"Sattlermeisterin und Riemerin\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-cwmderi\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/oenella.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"janric-rhoslan\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-janric\",\"name\":\"Janric Rhoslan\"}],\"children\":[{\"personId\":\"helian-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-helian\",\"name\":\"Helian Rhoslan\"},{\"personId\":\"thalyn-rhoslan\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-thalyn\",\"name\":\"Thalyn Rhoslan\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "brenric-cwmderi",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cwmderi--brenric-cwmderi",
+            "name": "Brenric Cwmderi"
+          },
+          {
+            "personId": "oena-cwmderi",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-cwmderi--oena-cwmderi",
+            "name": "Oena Cwmderi"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "janric-rhoslan",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-janric",
+            "name": "Janric Rhoslan"
+          }
+        ],
+        "children": [
+          {
+            "personId": "helian-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-helian",
+            "name": "Helian Rhoslan"
+          },
+          {
+            "personId": "thalyn-rhoslan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-thalyn",
+            "name": "Thalyn Rhoslan"
+          }
+        ]
+      },
+      "sex": "female",
+      "status": "alive",
+      "birth": "1693",
+      "death": "",
+      "houseId": "house-cwmderi",
+      "houseName": "Familie Cwmderi",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Oenella Rhoslan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Oenella Rhoslan"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "47 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Sattlermeisterin und Riemerin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Sattlerei und Riemerei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Gestüt der Burg"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oenella.webp",
+        "biographyTitle": "Sattlermeisterin und Riemerin",
+        "biographyText": "<p>Oenella passt die Reitsättel für die Pferde ihres Mannes Janric an. Mit Celyn prüft sie am Wagen, wie die Zuggeschirre sitzen. Ihr jüngerer Bruder Abaelor führt den Hundezwinger neben dem Gestüt. Geburtsfamilie Cwmderi.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Sattlerei und Riemerei",
+            "text": "Sättel, Zaumzeug und Zuggeschirr",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-sattlerei"
+          },
+          {
+            "title": "Gestüt der Burg",
+            "text": "Aufzucht und Pflege der Pferde",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/guto.json",
+  "character": {
+    "id": "caer-ysgellfor-guto",
+    "name": "Guto Brynlaeth",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-guto",
+      "sources": [
+        {
+          "familyId": "haus-brynlaeth",
+          "personId": "guto-brynlaeth",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynlaeth&mode=view&person=guto-brynlaeth",
+          "fingerprint": "{\"name\":\"Guto Brynlaeth\",\"title\":\"Viehwart\",\"birth\":\"1706\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynlaeth\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"vater-brynlaeth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynlaeth--vater-brynlaeth\",\"name\":\"Unbekannter Vater\"},{\"personId\":\"mutter-brynlaeth\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--mutter-brynlaeth\",\"name\":\"Unbekannte Mutter\"}],\"partners\":[{\"personId\":\"nerys-brynlaeth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-nerys\",\"name\":\"Nerys Brynlaeth\"}],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1706",
+      "death": "",
+      "houseId": "house-brynlaeth",
+      "houseName": "Familie Brynlaeth",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "vater-brynlaeth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-brynlaeth--vater-brynlaeth",
+            "name": "Unbekannter Vater"
+          },
+          {
+            "personId": "mutter-brynlaeth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--mutter-brynlaeth",
+            "name": "Unbekannte Mutter"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "nerys-brynlaeth",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-nerys",
+            "name": "Nerys Brynlaeth"
+          }
+        ],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Guto Brynlaeth",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Guto Brynlaeth"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "34 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Viehwart"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Viehhof und Koppel"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Viehhof und Koppel"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
+        "biographyTitle": "Viehwart",
+        "biographyText": "<p>Guto kümmert sich um Stall und Koppel. Er kennt den Bedarf seiner Tiere und bespricht mit dem Vorratshof, wann eine Fuhre möglich ist. Er wohnt mit seiner Frau Nerys und seinem Bruder Saithwyn am Viehhof.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Viehhof und Koppel",
+            "text": "Stallarbeit und Viehversorgung am Ortsrand",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
-import { escapeActionHtml as escape, renderActionCosts } from './combat-action-choice.js?v=20261215-combat-icons-v1';
-import { renderActionDetails, renderCombatValueStrip } from './combat-action-card.js?v=20261215-combat-icons-v1';
-import { actionDescription } from './combat-arsenal-model.js?v=20261215-combat-icons-v1';
-import { getCombatResourceIconPresentation } from '../combat-resource-icons.js?v=20261215-combat-icons-v1';
+import { escapeActionHtml as escape, renderActionCosts } from './combat-action-choice.js?v=20261218-oekonomie-v1';
+import { renderActionDetails, renderCombatValueStrip } from './combat-action-card.js?v=20261218-oekonomie-v1';
+import { actionDescription } from './combat-arsenal-model.js?v=20261218-oekonomie-v1';
+import { renderCombatResourceSign } from './combat-resource-sign.js';
 import { renderCombatChoiceIcon, renderWeaponCrest } from './combat-presentation-icons.js?v=20261215-combat-icons-v1';
 import { getActionWeaponSections } from './combat-action-taxonomy.js?v=20261015-scenarios-v2';
 
@@ -50,8 +50,11 @@ export function renderArsenalDetail(actor, choice) {
 }
 
 export function renderArsenalResources(actor) {
-  return (actor.resources || []).filter(resource => ['action', 'bonus-action', 'reaction', 'special-action'].includes(resource.id)).map(resource => {
-    const icon = getCombatResourceIconPresentation(resource);
-    return `<span title="${escape(resource.name)}" aria-label="${escape(resource.name)}: ${Number(resource.current) || 0} von ${Number(resource.maximum) || 0}"><span class="combat-mini-cost-icon" aria-hidden="true"><b>${escape(icon.fallback)}</b>${icon.source ? `<img src="${escape(icon.source)}" alt="" data-combat-picker-image>` : ''}</span> ${Number(resource.current) || 0}<small> / ${Number(resource.maximum) || 0}</small></span>`;
+  return (actor.resources || []).filter(resource =>
+    ['action', 'bonus-action', 'reaction', 'special-action'].includes(resource.id)
+    || (resource.id === 'aura-focus' && resource.maximum > 0)
+  ).map(resource => {
+    const sign = renderCombatResourceSign(resource, 'combat-mini-cost-icon');
+    return `<span title="${escape(resource.name)}" aria-label="${escape(resource.name)}: ${Number(resource.current) || 0} von ${Number(resource.maximum) || 0}">${sign} ${Number(resource.current) || 0}<small> / ${Number(resource.maximum) || 0}</small></span>`;
   }).join('');
 }

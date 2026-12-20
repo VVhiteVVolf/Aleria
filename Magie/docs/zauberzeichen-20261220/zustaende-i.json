@@ -1,0 +1,244 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Each is a distinct individual pictogram. Large, rich color, chunky warm outlines.\nPictograms indicating fantasy status conditions for the same Aleria set. Bold shapes, graphic silhouettes and legible at 24px. No letters, no blood or gore.\nTop row left to right:\n1. inky violet many-pointed thorny curse star with a red center.\n2. snarling angry red bull head with white horns.\n3. golden sun with long rays shining from above a white cloud.\n4. closed eye under an ivory cloth blindfold.\nMiddle row left to right:\n5. mound of sparkling crimson dust with three red specks floating above.\n6. two crossed linen bandages over a charred ember, non graphic.\n7. tall bright orange flames with one yellow spark.\n8. palm-up open hand supporting a hovering violet arc of magic.\nBottom row left to right:\n9. bright pink heart with a small gold arrow through it.\n10. icy blue thermometer with tiny blue snowflake.\n11. a golden dot inside a small eight-spoked golden wheel with short rays.\n12. a simple thick golden spiral, ends in three small flying stars.\nKeep the copper rims identical across all emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/zustaende-i-v1.png",
+    "sha256": "6a361ae72abf43fe2ca51bf6374d899ea01a05109c84a688fcc27a9340c23602",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "bane",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/bane.webp",
+      "crop": [
+        37,
+        19,
+        314,
+        319
+      ],
+      "sha256": "1763677240ef78f9c4b8665c897ff3a2072af976f4601091926671d6c7932bc8"
+    },
+    {
+      "id": "bane",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Bane_Condition_Icon.webp",
+      "crop": [
+        37,
+        19,
+        314,
+        319
+      ],
+      "sha256": "1763677240ef78f9c4b8665c897ff3a2072af976f4601091926671d6c7932bc8"
+    },
+    {
+      "id": "berserk",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/berserk.webp",
+      "crop": [
+        388,
+        20,
+        315,
+        319
+      ],
+      "sha256": "6d2e127836ef876b1687a27978efe0e271e5d8e01514eeff0d0874ec650645ce"
+    },
+    {
+      "id": "blessed",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/blessed.webp",
+      "crop": [
+        739,
+        20,
+        316,
+        319
+      ],
+      "sha256": "0a30b5ec1b43cb6f9f03a2d93e488a98f279269ce99d238513bca1192d4c9198"
+    },
+    {
+      "id": "blessed",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Bless_Condition_Icon.webp",
+      "crop": [
+        739,
+        20,
+        316,
+        319
+      ],
+      "sha256": "0a30b5ec1b43cb6f9f03a2d93e488a98f279269ce99d238513bca1192d4c9198"
+    },
+    {
+      "id": "blinded",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/blinded.webp",
+      "crop": [
+        1092,
+        20,
+        316,
+        320
+      ],
+      "sha256": "fa645c74e6d54c5396387b75b1e540ac8ca8017f23aa97d4e918ceee50241ea2"
+    },
+    {
+      "id": "blinded",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Blinded_Condition_Icon.webp",
+      "crop": [
+        1092,
+        20,
+        316,
+        320
+      ],
+      "sha256": "fa645c74e6d54c5396387b75b1e540ac8ca8017f23aa97d4e918ceee50241ea2"
+    },
+    {
+      "id": "blutstaub-intoxication",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/blutstaub-intoxication.webp",
+      "crop": [
+        36,
+        379,
+        315,
+        318
+      ],
+      "sha256": "e816bc375537d59a1879d9757394eab6911ad84f89a5bae64e7c8656c8b01a92"
+    },
+    {
+      "id": "burned",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/burned.webp",
+      "crop": [
+        389,
+        378,
+        315,
+        319
+      ],
+      "sha256": "42559dc198b89db49cbeedfbd06c33c0a887c2268c1010a318347fb444e522bd"
+    },
+    {
+      "id": "burning",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/burning.webp",
+      "crop": [
+        740,
+        378,
+        316,
+        319
+      ],
+      "sha256": "732b2cc3070d4bd5e7f0ff488d66a08e403734f4e3d4ad00e2ba2041ed72b937"
+    },
+    {
+      "id": "burning",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Burning_Condition_Icon.webp",
+      "crop": [
+        740,
+        378,
+        316,
+        319
+      ],
+      "sha256": "732b2cc3070d4bd5e7f0ff488d66a08e403734f4e3d4ad00e2ba2041ed72b937"
+    },
+    {
+      "id": "channeling",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/channeling.webp",
+      "crop": [
+        1092,
+        378,
+        316,
+        319
+      ],
+      "sha256": "b6cb64efc95fdf2ef8c62a6386009ccff87312e47187494a628dbd8262f8e23d"
+    },
+    {
+      "id": "channeling",
+      "file": "IconOrdner/Zauberkarten Icons/Aktionskosten/Kanalisieren.svg",
+      "crop": [
+        1092,
+        378,
+        316,
+        319
+      ],
+      "sha256": "badabab65193ae9ba61cc6619bab1abd4295f74fd114d209ab3b825d8f7a9010"
+    },
+    {
+      "id": "charmed",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/charmed.webp",
+      "crop": [
+        36,
+        739,
+        315,
+        318
+      ],
+      "sha256": "22ad31e83254adf486a1897600dc23192e6787a09251301ba6b9537eeb415f5c"
+    },
+    {
+      "id": "charmed",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Charmed_Condition_Icon.webp",
+      "crop": [
+        36,
+        739,
+        315,
+        318
+      ],
+      "sha256": "22ad31e83254adf486a1897600dc23192e6787a09251301ba6b9537eeb415f5c"
+    },
+    {
+      "id": "chilled",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/chilled.webp",
+      "crop": [
+        388,
+        737,
+        316,
+        320
+      ],
+      "sha256": "77efde3a321cb9916c48b9e0d0e1bda7b1fa2a6eea30befc1f3447e9923b5377"
+    },
+    {
+      "id": "chilled",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Chilled_Condition_Icon.webp",
+      "crop": [
+        388,
+        737,
+        316,
+        320
+      ],
+      "sha256": "77efde3a321cb9916c48b9e0d0e1bda7b1fa2a6eea30befc1f3447e9923b5377"
+    },
+    {
+      "id": "condition",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/condition.webp",
+      "crop": [
+        741,
+        738,
+        316,
+        319
+      ],
+      "sha256": "78f4791dbb697a64d7cb9531804c63fd3890cfeae56eabce528162f22db54f58"
+    },
+    {
+      "id": "dazed",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/dazed.webp",
+      "crop": [
+        1094,
+        739,
+        315,
+        318
+      ],
+      "sha256": "b5e60a75279324d09d73d6f3dc434deab81f15645d02b80382268eca2f5291e6"
+    },
+    {
+      "id": "dazed",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Dazed_Condition_Icon.webp",
+      "crop": [
+        1094,
+        739,
+        315,
+        318
+      ],
+      "sha256": "b5e60a75279324d09d73d6f3dc434deab81f15645d02b80382268eca2f5291e6"
+    }
+  ]
+}

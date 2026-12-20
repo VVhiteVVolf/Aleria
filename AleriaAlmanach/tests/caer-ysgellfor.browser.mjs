@@ -155,7 +155,13 @@ async function checkFamilyOverview(model) {
   if (!structureOnly) await preview.decodeImages('#modal-overlay .family-directory-page img');
 }
 
+async function showSessionPanel(id) {
+  const button = overlay.locator(`[data-action="toggle-session-panel"][aria-controls="${id}"]`);
+  if (await button.isVisible() && await button.getAttribute('aria-expanded') === 'false') await button.click();
+}
+
 async function checkScene(entry, model) {
+  await showSessionPanel('session-stage');
   const thread = `${entry.id}::session:${model.commentThreadKey}`;
   assert.equal(await page.evaluate(() => getCurrentCommentThreadId()), thread);
   assert.deepEqual(await page.evaluate(() => getCurrentCommentCastIds()), model.sessionCast);
@@ -173,6 +179,7 @@ async function checkScene(entry, model) {
 }
 
 async function checkSceneActors(cast, thread, layout) {
+  await showSessionPanel('session-tools');
   await overlay.locator('[data-action="open-comment-form"]').first().click();
   await page.waitForFunction(() => isCommentFormActorsReady() && document.querySelector('#cf-char-picker .cf-char-option'));
   await page.locator('#cf-mode-char').click();
@@ -265,6 +272,7 @@ try {
         }
         if (model === firstScene || focusedCastleScenes.has(model.commentThreadKey) || innOnly && model.sessionPage) {
           await checkSceneActors(model.sessionCast, thread, layout);
+          await showSessionPanel('session-stage');
         }
         assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2), `${layout}: ${model.pageTitle}`);
         if (!model.sessionPage || layout === 'desktop' || model === firstScene || focusedCastleScenes.has(model.commentThreadKey) || innOnly) {

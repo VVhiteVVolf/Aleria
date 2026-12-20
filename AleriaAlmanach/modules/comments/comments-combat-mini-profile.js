@@ -1,4 +1,4 @@
-﻿import { renderMiniCombatProfile, escapeCombatMarkup as e, safeCombatImage } from './comments-combat-mini-profile-view.js';
+﻿import { renderMiniCombatProfile, escapeCombatMarkup as e, safeCombatImage } from './comments-combat-mini-profile-view.js?v=20261218-oekonomie-v1';
 import { refreshCommentStatusStrips, renderCommentStatusStrip } from './comments-combat-status-strip.js';
 import { openCombatStatusDialog } from '../combat-status/combat-status-controller.js?v=20260928-equipment-art-v4';
 import { getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';

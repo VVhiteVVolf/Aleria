@@ -1,0 +1,355 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-gwenia",
+  "slug": "gwenia-nanthelyn",
+  "identity": {
+    "name": "Gwenia Nanthelyn",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-gwenia"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-nanthelyn",
+      "label": "Familie Nanthelyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-nanthelyn",
+        "familyTitle": "Familie Nanthelyn",
+        "personId": "gwenia-nanthelyn",
+        "worldPersonId": "caer-ysgellfor-gwenia",
+        "houseId": "house-talwrn",
+        "houseName": "Familie Talwrn",
+        "familyRole": "married",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=gwenia-nanthelyn",
+        "fingerprint": "{\"name\":\"Gwenia Nanthelyn\",\"title\":\"Bäckermeisterin und Inhaberin der Backstube\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-talwrn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenia.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"neddric-nanthelyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-neddric\",\"name\":\"Neddric Nanthelyn\"}],\"children\":[{\"personId\":\"peren-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-peren\",\"name\":\"Peren Nanthelyn\"},{\"personId\":\"sairin-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sairin\",\"name\":\"Sairin Nanthelyn\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-gwenia",
+      "documentIds": [
+        "caer-ysgellfor-gwenia"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-gwenia",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-nanthelyn",
+        "personId": "gwenia-nanthelyn",
+        "worldPersonId": "caer-ysgellfor-gwenia",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=gwenia-nanthelyn"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/gwenia.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-gwenia"
+    ],
+    "contentHash": "4b7eb6fc4fc0c5627c71b0e8ba359d30c90172631c42a64beca8b05f276cf2a0"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-gwenia",
+        "name": "Gwenia Nanthelyn",
+        "title": "Bäckermeisterin und Inhaberin der Backstube",
+        "role": "Bäckermeisterin und Inhaberin der Backstube",
+        "gender": "weiblich",
+        "age": 47,
+        "birth": "1693",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenia.webp",
+        "bio": "Auf dem Hof ihrer Eltern lernte Gwenia, aus derselben Ernte kräftiges Alltagsbrot und haltbares Reisebrot zu backen. Früh geht sie von der Mühle durch das Südwesttor zur Backstube. Den Bedarf der Burgküche bespricht sie mit ihrer Schwägerin Eluned. Geburtsfamilie Talwrn.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-gwenia"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-gwenia",
+          "sources": [],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "saithor-talwrn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-talwrn--saithor-talwrn",
+                "name": "Saithor Talwrn"
+              },
+              {
+                "personId": "gweneth-talwrn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-talwrn--gweneth-talwrn",
+                "name": "Gweneth Talwrn"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "neddric-nanthelyn",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-neddric",
+                "name": "Neddric Nanthelyn"
+              }
+            ],
+            "children": [
+              {
+                "personId": "peren-nanthelyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-peren",
+                "name": "Peren Nanthelyn"
+              },
+              {
+                "personId": "sairin-nanthelyn",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-sairin",
+                "name": "Sairin Nanthelyn"
+              }
+            ]
+          }
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Gwenia Nanthelyn",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Gwenia Nanthelyn"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "47 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Bäckermeisterin und Inhaberin der Backstube"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Bäckerei"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Windmühle des Müllers"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenia.webp",
+            "biographyTitle": "Bäckermeisterin und Inhaberin der Backstube",
+            "biographyText": "<p>Auf dem Hof ihrer Eltern lernte Gwenia, aus derselben Ernte kräftiges Alltagsbrot und haltbares Reisebrot zu backen. Früh geht sie von der Mühle durch das Südwesttor zur Backstube. Den Bedarf der Burgküche bespricht sie mit ihrer Schwägerin Eluned. Geburtsfamilie Talwrn.</p>",
+            "documentsTitle": "Arbeitsort und Wohnort",
+            "documents": [
+              {
+                "title": "Bäckerei",
+                "text": "Brot für die Burg und die Reisenden",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-baeckerei"
+              },
+              {
+                "title": "Windmühle des Müllers",
+                "text": "Getreide zu Mehl mahlen",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-gwenia",
+    "name": "Gwenia Nanthelyn",
+    "title": "Bäckermeisterin und Inhaberin der Backstube",
+    "role": "Bäckermeisterin und Inhaberin der Backstube",
+    "gender": "weiblich",
+    "age": 47,
+    "birth": "1693",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenia.webp",
+    "bio": "Auf dem Hof ihrer Eltern lernte Gwenia, aus derselben Ernte kräftiges Alltagsbrot und haltbares Reisebrot zu backen. Früh geht sie von der Mühle durch das Südwesttor zur Backstube. Den Bedarf der Burgküche bespricht sie mit ihrer Schwägerin Eluned. Geburtsfamilie Talwrn.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-gwenia"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-gwenia",
+      "sources": [
+        {
+          "familyId": "haus-nanthelyn",
+          "personId": "gwenia-nanthelyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=gwenia-nanthelyn",
+          "fingerprint": "{\"name\":\"Gwenia Nanthelyn\",\"title\":\"Bäckermeisterin und Inhaberin der Backstube\",\"birth\":\"1693\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-talwrn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenia.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"neddric-nanthelyn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-neddric\",\"name\":\"Neddric Nanthelyn\"}],\"children\":[{\"personId\":\"peren-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-peren\",\"name\":\"Peren Nanthelyn\"},{\"personId\":\"sairin-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sairin\",\"name\":\"Sairin Nanthelyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "saithor-talwrn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-talwrn--saithor-talwrn",
+            "name": "Saithor Talwrn"
+          },
+          {
+            "personId": "gweneth-talwrn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-talwrn--gweneth-talwrn",
+            "name": "Gweneth Talwrn"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "neddric-nanthelyn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-neddric",
+            "name": "Neddric Nanthelyn"
+          }
+        ],
+        "children": [
+          {
+            "personId": "peren-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-peren",
+            "name": "Peren Nanthelyn"
+          },
+          {
+            "personId": "sairin-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-sairin",
+            "name": "Sairin Nanthelyn"
+          }
+        ]
+      },
+      "sex": "female",
+      "status": "alive",
+      "birth": "1693",
+      "death": "",
+      "houseId": "house-talwrn",
+      "houseName": "Familie Talwrn",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Gwenia Nanthelyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Gwenia Nanthelyn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "47 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Bäckermeisterin und Inhaberin der Backstube"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Bäckerei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Windmühle des Müllers"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenia.webp",
+        "biographyTitle": "Bäckermeisterin und Inhaberin der Backstube",
+        "biographyText": "<p>Auf dem Hof ihrer Eltern lernte Gwenia, aus derselben Ernte kräftiges Alltagsbrot und haltbares Reisebrot zu backen. Früh geht sie von der Mühle durch das Südwesttor zur Backstube. Den Bedarf der Burgküche bespricht sie mit ihrer Schwägerin Eluned. Geburtsfamilie Talwrn.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Bäckerei",
+            "text": "Brot für die Burg und die Reisenden",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-baeckerei"
+          },
+          {
+            "title": "Windmühle des Müllers",
+            "text": "Getreide zu Mehl mahlen",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

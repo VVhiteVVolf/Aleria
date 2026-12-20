@@ -1,13 +1,13 @@
 {
   "type": "aleria-character",
   "version": 1,
-  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "exportedAt": "2026-12-20T00:00:00.000Z",
   "assignedTab": "Gwynthor",
   "mergeStrategy": "replace-exported-fields",
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/kyror.json",
   "character": {
     "id": "caer-ysgellfor-kyror",
-    "name": "Kyror",
+    "name": "Kyror Llechwen",
     "title": "Büßer und Totengräber",
     "role": "Büßer und Totengräber",
     "gender": "männlich",
@@ -29,11 +29,11 @@
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
-      "pageTitle": "Kyror",
+      "pageTitle": "Kyror Llechwen",
       "stats": [
         {
           "label": "Name",
-          "value": "Kyror"
+          "value": "Kyror Llechwen"
         },
         {
           "label": "Alter 1740",
@@ -46,18 +46,27 @@
         {
           "label": "Arbeitsort",
           "value": "Caer Ysgellfor"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Kyrors Holzhütte hinter dem Friedhof"
         }
       ],
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/kyror.webp",
         "biographyTitle": "Büßer und Totengräber",
         "biographyText": "<p>Kyror arbeitet schweigend am Gräberfeld und hält die Wege zwischen den Gräbern frei. Mit unverdecktem Gesicht und der hellen Büßermaske in der Hand hört er zu, wenn Neddyr die anstehenden Arbeiten bespricht.</p>",
-        "documentsTitle": "Arbeitsort",
+        "documentsTitle": "Arbeitsort und Wohnort",
         "documents": [
           {
             "title": "Caer Ysgellfor",
             "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
             "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          },
+          {
+            "title": "Kyrors Holzhütte hinter dem Friedhof",
+            "text": "Kyror wohnt allein in der ersten Hütte am Waldweg südöstlich des Gräberfelds.",
+            "link": "/Karten/karte.html?map=caer-ysgellfor"
           }
         ]
       }

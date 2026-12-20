@@ -1,0 +1,125 @@
+@import url('../../../shared/handbook/handbook-ornaments.css?v=20261219-handbuch-v1');
+
+/* Only the editorial workbenches. Map shapes, coat colours and printed sheets belong to each country. */
+@media screen {
+  body.country-workbench {
+    --ink: var(--handbook-ink);
+    --muted: var(--handbook-muted);
+    --line: var(--handbook-page-rule);
+    --paper: #fff5df;
+    --silver: #efdfbb;
+    --accent: var(--handbook-wine);
+    --sans: var(--handbook-text);
+    font: 1.05rem/1.65 var(--handbook-text);
+    background: var(--hb-cover);
+    overflow-wrap: anywhere;
+  }
+  .country-workbench main { background: var(--hb-sheet); }
+  body.country-workbench .toolbar {
+    color: #ffedc8;
+    background: var(--hb-cover);
+    border-bottom: 3px double #cda059;
+    padding-block: .8rem;
+    flex-wrap: wrap;
+    font-size: .92rem;
+    gap: .6rem 1.3rem;
+  }
+  .country-workbench .toolbar .wordmark {
+    padding-left: 3rem;
+    background: var(--hb-icon-map) left center / 2.45rem auto no-repeat;
+    font: 700 1.55rem/1.5 var(--handbook-display);
+    letter-spacing: .075em;
+  }
+  .country-workbench .toolbar .draft-label { color: #f0d7ab; }
+  body.country-workbench .toolbar nav {
+    flex-wrap: wrap;
+    font-size: .94rem;
+    gap: .4rem 1rem;
+  }
+  .country-workbench .toolbar nav a:hover { color: white; text-decoration: underline; text-underline-offset: .3em; }
+  body.country-workbench .hero {
+    background: linear-gradient(115deg, #fff8e535 45%, #c1944325);
+    padding-block: clamp(1.7rem, 4vw, 4.5rem);
+    border-bottom: 1px solid var(--line);
+  }
+  .country-workbench :is(h1, h2, h3, .hero-line, .shield-link) {
+    font-family: var(--handbook-display);
+    font-weight: 700;
+    letter-spacing: normal;
+    text-wrap: balance;
+  }
+  .country-workbench h1 { font-size: clamp(2.25rem, 5vw, 4.75rem); margin-bottom: .3em; }
+  .country-workbench .hero-line { font-size: clamp(1.4rem, 2.6vw, 2rem); line-height: 1.13; }
+  .country-workbench :is(.lead, .history-grid p, .section-intro) { color: var(--ink); }
+  .country-workbench :is(.eyebrow, .hero-stats dt) { color: #724517; font: 600 .8rem/1.45 var(--sans); }
+  .country-workbench :is(figcaption, .map-tools a, .map-caption, .draft-note, .placement-toolbar label, .district-name-label) {
+    font-size: .91rem;
+    line-height: 1.45;
+  }
+  .country-workbench .section { padding-block: clamp(1.8rem, 4vw, 3.8rem); }
+  .country-workbench :is(.seat-card, .house-card, .map-shell, .placement-toolbar, .proposal-dialog) {
+    border: 3px solid transparent;
+    border-image: var(--hb-frame);
+    border-radius: 0;
+    background: var(--hb-sheet);
+  }
+  .country-workbench .unassigned { background: #d3a35516; border: 1px dashed #977246; }
+  .country-workbench .map-shell { padding: .8rem; }
+  .country-workbench .placement-toolbar label { min-width: min(100%, 12rem); grid-template-columns: minmax(0, 1fr); }
+  .country-workbench :is(select, .district-name-label input) {
+    min-width: 0;
+    max-width: 100%;
+    border: 1px solid #a87c45;
+    background: #fffbf1;
+    color: var(--ink);
+    font: 1rem/1.4 var(--sans);
+    padding: .45rem;
+  }
+  .country-workbench :is(.map-tools, .map-zoom, .draft-tools, .placement-toolbar, .dialog-top, .section-heading, .district-name-editor) button,
+  .country-workbench button:is(.primary, .details-link, .seat-target, .remove-assignment) {
+    background: var(--hb-tab-face);
+    border: 1px solid transparent;
+    border-image: var(--hb-tab-frame);
+    border-radius: 0;
+    color: var(--ink);
+    font: 600 .93rem/1.25 var(--sans);
+    padding: .55rem .95rem;
+    max-width: 100%;
+  }
+  body.country-workbench button:is(.primary, [aria-pressed=true]):not(.clan-pin, .house-choice) {
+    background: var(--hb-tab-dark);
+    color: #fff6de;
+  }
+  .country-workbench :is(.map-tools, .map-zoom, .placement-toolbar, .dialog-top, .draft-tools) button:hover {
+    box-shadow: inset 0 0 0 2px #a67028;
+  }
+  .country-workbench :is(.dialog-top, .map-zoom) {
+    color: var(--ink);
+    background: var(--hb-tab-face);
+    border-bottom: 1px solid var(--line);
+  }
+  .country-workbench .dialog-top > span { font: 700 1.25rem/1.15 var(--handbook-display); }
+  .country-workbench .notice { background: var(--hb-cover); color: #fff2d6; border-color: #b38642; }
+  .country-workbench #map-dialog[open] {
+    display: flex;
+    flex-direction: column;
+    width: min(96vw, 100rem);
+    max-height: 96dvh;
+  }
+  .country-workbench #map-dialog :is(.map-zoom, .dialog-top) { flex-shrink: 0; flex-wrap: wrap; }
+  .country-workbench #map-dialog .map-viewport { min-height: 0; max-height: none; overflow: auto; background: #dfcdaa; }
+  .country-workbench .city-name {
+    font: 600 .79rem/1.3 var(--sans);
+    background: #372410ed;
+    max-width: none;
+    color: #fff8e6;
+  }
+  @media (max-width: 900px) {
+    body.country-workbench .toolbar { position: static; padding: .8rem 1rem; }
+    body.country-workbench .toolbar nav { margin-left: 0; justify-content: flex-start; }
+    .country-workbench .hero > *, .country-workbench .section-heading > * { min-width: 0; }
+    .country-workbench .hero-stats { gap: .9rem 1.2rem; }
+    .country-workbench .placement-toolbar label { flex-basis: 100%; }
+    .country-workbench .map-tools { gap: .65rem; }
+  }
+}

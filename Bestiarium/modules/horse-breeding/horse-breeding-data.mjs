@@ -3,7 +3,8 @@ import { readFile } from 'node:fs/promises';
 import { parsePrice } from '../../../AleriaAlmanach/modules/item-register/item-register-money.js';
 import {
   extractRossmarktBreedingCrossings,
-  extractRossmarktEntries
+  extractRossmarktEntries,
+  readRossmarktSource
 } from '../../../AleriaAlmanach/scripts/source-pages/rossmarkt-source.mjs';
 import { horsePairKey } from './horse-breeding-model.mjs';
 import {
@@ -40,7 +41,7 @@ function createCrossing(entry, enrichment = {}) {
 }
 
 export async function loadHorseBreedingData() {
-  const rossmarktHtml = await readFile(new URL('../../../Markt/Rossmarkt/Rossmarkt.html', import.meta.url), 'utf8');
+  const rossmarktHtml = await readRossmarktSource();
   const marketEntries = extractRossmarktEntries(rossmarktHtml)
     .filter(entry => entry.section === 'roesser' || entry.section === 'ponys');
   const marketById = new Map(marketEntries.map(entry => [entry.id, entry]));
@@ -96,6 +97,7 @@ export async function loadHorseBreedingData() {
   assert.equal(new Set(crossings.map(entry => horsePairKey(entry.mareId, entry.sireId))).size, crossings.length, 'Doppelte benannte Kreuzung');
 
   return {
+    // Keep the historical source identifier in the published breeding book.
     generatedFrom: ['Markt/Rossmarkt/Rossmarkt.html', 'Bestiarium/tiere/pferde/*/profil.json'],
     breeds,
     crossings

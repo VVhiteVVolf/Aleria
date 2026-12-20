@@ -14,7 +14,7 @@ const outputs = new Map([[new URL('../modules/caer-ysgellfor/ysgellfor-data.js',
   renderArchiveSectionRegistration('registerCaerYsgellfor', registrations, sourceName)]]);
 
 for (const { path, tab, description: desc, icon: iconUrl, entry } of registrations) {
-  const packageData = { type: 'aleria-module-package', version: 1, exportedAt: '2026-11-29T00:00:00.000Z',
+  const packageData = { type: 'aleria-module-package', version: 1, exportedAt: '2026-12-20T00:00:00.000Z',
     module: { type: 'aleria-module', version: 1, section: { key: path.at(-1), path, tab, desc, iconUrl }, entry } };
   outputs.set(new URL(`../../Charakter Archiv Exporte/Module/Caer Ysgellfor/${entry.id}.json`, import.meta.url), JSON.stringify(packageData, null, 2) + '\n');
 }

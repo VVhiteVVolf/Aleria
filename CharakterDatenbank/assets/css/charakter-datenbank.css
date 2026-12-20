@@ -1,16 +1,9 @@
 @import url('../../../shared/layout/responsive-widths.css');
 
 :root {
-  --paper: #f3e7c8;
-  --paper-2: #e6d2a5;
-  --ink: #211406;
-  --muted: #6f5630;
-  --line: rgba(96, 63, 20, .28);
-  --gold: #9b741d;
-  --red: #7d2020;
-  --green: #244b33;
-  --panel: rgba(255, 248, 226, .78);
-  --shadow: 0 12px 34px rgba(23, 10, 0, .24);
+  --ink: var(--handbook-ink);
+  --muted: var(--handbook-muted);
+  --line: var(--handbook-page-rule);
 }
 
 * { box-sizing: border-box; }
@@ -19,45 +12,38 @@ body {
   margin: 0;
   min-height: 100vh;
   color: var(--ink);
-  font-family: "EB Garamond", Georgia, serif;
-  background:
-    linear-gradient(rgba(20, 11, 3, .22), rgba(20, 11, 3, .22)),
-    radial-gradient(circle at top left, rgba(155, 116, 29, .28), transparent 36rem),
-    var(--paper-2);
+  font: 1rem/1.45 var(--handbook-text);
+  background: var(--hb-paper);
 }
 
 .topbar {
-  min-height: 72px;
-  padding: 14px 22px;
+  padding: 1rem clamp(.8rem, 3vw, 3rem);
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
-  background: linear-gradient(180deg, #fff1c9, #dcc28a);
-  border-bottom: 2px solid rgba(75, 45, 12, .55);
-  box-shadow: 0 4px 18px rgba(0, 0, 0, .18);
+  gap: .5rem;
+  background: var(--hb-cover);
+  color: #ffefce;
+  border-bottom: 3px double #cda55b;
+}
+
+.topbar > div:first-child {
+  padding-left: 4.5rem;
+  background: var(--hb-icon-people) left center / 3.75rem auto no-repeat;
 }
 
 h1 {
   margin: 0;
-  font-family: "Cinzel", serif;
-  font-size: 1.35rem;
-  letter-spacing: .04em;
+  font: 700 clamp(1.45rem, 3vw, 2.45rem)/1.1 var(--handbook-display);
 }
 
-.topbar p {
-  margin: 2px 0 0;
-  color: var(--muted);
-  font-size: .95rem;
-}
-
+.topbar p { margin: .25rem 0 0; font-size: .95rem; }
 .sync {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-family: "Cinzel", serif;
-  font-size: .78rem;
-  color: var(--muted);
+  font-size: .9rem;
 }
 
 #syncDot {
@@ -81,9 +67,10 @@ h1 {
 
 .filters,
 .results {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  box-shadow: var(--shadow);
+  background: var(--hb-sheet);
+  border: 3px solid transparent;
+  border-image: var(--hb-frame);
+  box-shadow: 0 4px 14px #4826071c;
 }
 
 @media screen and (min-width: 100rem) {
@@ -100,6 +87,8 @@ h1 {
   align-self: start;
   position: sticky;
   top: 18px;
+  max-height: calc(100dvh - 36px);
+  overflow: auto;
 }
 
 .grid {
@@ -107,14 +96,23 @@ h1 {
   gap: 12px;
 }
 
+.wide { margin-bottom: .85rem; }
+#searchInput {
+  background: var(--hb-icon-search) .45rem center / 1.4rem auto no-repeat #fffaf0;
+  padding-left: 2.15rem;
+}
 .field {
+  min-width: 0;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: end;
   gap: 5px;
 }
 
 .field label {
-  font-family: "Cinzel", serif;
-  font-size: .72rem;
+  font-family: var(--handbook-text);
+  font-weight: 600;
+  font-size: .78rem;
   letter-spacing: .05em;
   color: var(--muted);
   text-transform: uppercase;
@@ -128,6 +126,7 @@ button {
 
 input,
 select {
+  min-width: 0;
   width: 100%;
   min-height: 36px;
   border: 1px solid var(--line);
@@ -138,7 +137,7 @@ select {
 
 .age-row > div {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 8px;
 }
 
@@ -150,19 +149,20 @@ select {
 }
 
 button {
-  border: 1px solid rgba(89, 55, 10, .45);
-  background: #ead29a;
+  flex: auto;
+  border: 1px solid transparent;
+  border-image: var(--hb-tab-frame);
+  background: var(--hb-tab-face);
+  padding: .5rem .85rem;
+  font: 600 .92rem var(--handbook-text);
   color: var(--ink);
-  padding: 7px 12px;
   cursor: pointer;
-  font-family: "Cinzel", serif;
-  font-size: .78rem;
 }
 
-button:hover {
-  background: #f3dfaa;
-}
-
+button:hover { background: var(--hb-tab-selected); }
+:focus-visible { outline: 2px solid var(--handbook-wine); outline-offset: 2px; }
+#sortSelect { width: auto; max-width: 55%; }
+#resultCount { font: 700 1.6rem var(--handbook-display); }
 .results {
   min-height: calc(100vh - 108px);
 }
@@ -174,7 +174,7 @@ button:hover {
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid var(--line);
-  font-family: "Cinzel", serif;
+  font-family: var(--handbook-text);
 }
 
 .result-list {
@@ -185,9 +185,12 @@ button:hover {
 }
 
 .character-card {
-  background: rgba(255, 250, 235, .86);
-  border: 1px solid var(--line);
-  padding: 13px;
+  background: #fffaf1a8;
+  border: 2px solid transparent;
+  border-image: var(--hb-frame);
+  border-image-width: 15px;
+  overflow-wrap: anywhere;
+  padding: 16px;
   min-height: 180px;
 }
 
@@ -203,16 +206,17 @@ button:hover {
   display: grid;
   place-items: center;
   border-radius: 50%;
-  background: var(--green);
+  background: var(--hb-cover);
+  border: 3px double #c79343;
   color: #f8e7bb;
-  font-family: "Cinzel", serif;
+  font-family: var(--handbook-text);
   font-weight: 700;
 }
 
 .character-card h2 {
   margin: 0;
-  font-family: "Cinzel", serif;
-  font-size: 1rem;
+  font: 700 1.4rem/1.1 var(--handbook-display);
+  color: var(--handbook-wine);
 }
 
 .meta,
@@ -223,7 +227,9 @@ button:hover {
 
 .facts {
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: minmax(0, max-content) minmax(0, 1fr);
+  padding-top: .65rem;
+  border-top: 1px solid var(--line);
   gap: 3px 10px;
   margin: 12px 0 0;
   font-size: .93rem;
@@ -231,8 +237,8 @@ button:hover {
 
 .facts dt {
   color: var(--muted);
-  font-family: "Cinzel", serif;
-  font-size: .72rem;
+  font-family: var(--handbook-text);
+  font-size: .85rem;
 }
 
 .facts dd {
@@ -258,7 +264,7 @@ button:hover {
   padding: 40px;
   text-align: center;
   color: var(--muted);
-  font-family: "Cinzel", serif;
+  font-family: var(--handbook-text);
 }
 
 .empty.show { display: block; }
@@ -266,9 +272,25 @@ button:hover {
 @media (max-width: 820px) {
   .layout {
     grid-template-columns: minmax(0, 1fr);
+    gap: .75rem;
+    padding: .6rem;
   }
 
   .filters {
     position: static;
+    max-height: none;
+    overflow: visible;
   }
+}
+
+@media (min-width: 360px) and (max-width: 820px) {
+  .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; }
+  .field label { letter-spacing: normal; font-size: .74rem; }
+}
+@media (max-width: 540px) {
+  .topbar > div:first-child { padding-left: 2.75rem; background-size: 2.4rem; }
+  .topbar p { font-size: .85rem; }
+  .sync { margin-left: 2.75rem; }
+  .filters, .result-list { padding: .75rem; }
+  input, select { padding-inline: .35rem; }
 }

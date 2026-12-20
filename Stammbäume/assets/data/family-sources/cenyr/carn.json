@@ -1,0 +1,921 @@
+{
+  "schema": "aleria.family-tree",
+  "schemaVersion": 1,
+  "document": {
+    "id": "carn",
+    "title": "Carn",
+    "motto": "",
+    "description": "In der Aleria-Stammbaum-Werkstatt angelegte Familienakte.",
+    "emblem": "https://i.imgur.com/fkXdODs.jpeg",
+    "houseProfile": {
+      "rankId": "unknown",
+      "seat": "",
+      "barony": "",
+      "county": "",
+      "kingdom": "",
+      "secondarySeats": [],
+      "liegeHouseId": "",
+      "liegeHouseName": "",
+      "regionEmblems": {
+        "seat": "",
+        "barony": "",
+        "county": "",
+        "kingdom": ""
+      }
+    }
+  },
+  "persons": [
+    {
+      "id": "carn-gruender",
+      "worldPersonId": "person--carn--carn-gruender",
+      "name": "Unbekannter Gründer",
+      "title": "Gründer des Hauses",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [
+        "Gründerfamilie"
+      ],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "carn-gruenderin",
+      "worldPersonId": "person--carn--carn-gruenderin",
+      "name": "Unbekannte Gründerin Familie March",
+      "title": "Gründerin des Hauses",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [
+        "Gründerfamilie"
+      ],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-7t0d5b-g2-1",
+      "worldPersonId": "person--carn--template-person-7t0d5b-g2-1",
+      "name": "Gwrgan",
+      "title": "Oberhaupt",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1664",
+      "death": "",
+      "portrait": "https://i.imgur.com/76ktf2L.jpeg",
+      "portraitPlaceholder": "male",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-24310772",
+      "worldPersonId": "person--carn--person-24310772",
+      "name": "Eurgwen March",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1667",
+      "death": "",
+      "portrait": "https://i.imgur.com/KIXCUxf.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-c189147d",
+      "worldPersonId": "person--carn--person-c189147d",
+      "name": "Rhydwallon",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1688",
+      "death": "",
+      "portrait": "https://i.imgur.com/pINsSwC.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-b5b8ec93",
+      "worldPersonId": "person--carn--person-b5b8ec93",
+      "name": "Meirchion",
+      "title": "Pferdezüchter/Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1693",
+      "death": "",
+      "portrait": "https://i.imgur.com/vnjfe2p.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-5bc32c10",
+      "worldPersonId": "person--carn--person-5bc32c10",
+      "name": "Sir Brochfael",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1695",
+      "death": "",
+      "portrait": "https://i.imgur.com/HDb6bZU.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-a6266070",
+      "worldPersonId": "person--carn--person-a6266070",
+      "name": "Eliffer",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1701",
+      "death": "",
+      "portrait": "https://i.imgur.com/KMIWoVj.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-832909f6",
+      "worldPersonId": "person--carn--person-832909f6",
+      "name": "Unbekannte Ehefrau",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-7c537967",
+      "worldPersonId": "person--carn--person-7c537967",
+      "name": "Unbekannte Ehefrau2",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-38f827db",
+      "worldPersonId": "person--carn--person-38f827db",
+      "name": "Unbekannte ehefrau 3",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-1f806675",
+      "worldPersonId": "person--carn--person-1f806675",
+      "name": "Unbekannte Ehefrau 4",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-7380fe61",
+      "worldPersonId": "person--carn--person-7380fe61",
+      "name": "Gwenabwy",
+      "title": "Ritter",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1697",
+      "death": "",
+      "portrait": "https://i.imgur.com/j8qMXIF.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-a45e3b2b",
+      "worldPersonId": "person--carn--person-a45e3b2b",
+      "name": "Unbekannter Ehemann",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-e1a63ccb",
+      "worldPersonId": "person--carn--person-e1a63ccb",
+      "name": "Gwrhyr",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1714",
+      "death": "",
+      "portrait": "https://i.imgur.com/ZMHrHgp.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-b4ada6dd",
+      "worldPersonId": "person--carn--person-b4ada6dd",
+      "name": "Gwenddydd",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1718",
+      "death": "",
+      "portrait": "https://i.imgur.com/hAhStRs.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-d38cc02d",
+      "worldPersonId": "person--carn--person-d38cc02d",
+      "name": "Marchudd",
+      "title": "Ritter/Züchter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1726",
+      "death": "",
+      "portrait": "https://i.imgur.com/PPw2aTB.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-eafb3fa4",
+      "worldPersonId": "person--carn--person-eafb3fa4",
+      "name": "Clydno",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1718",
+      "death": "",
+      "portrait": "https://i.imgur.com/SYVq1H0.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-3c6acb83",
+      "worldPersonId": "person--carn--person-3c6acb83",
+      "name": "Cwriad",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1721",
+      "death": "",
+      "portrait": "https://i.imgur.com/hnusQKr.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-546b6c54",
+      "worldPersonId": "person--carn--person-546b6c54",
+      "name": "Gwennant",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1718",
+      "death": "",
+      "portrait": "https://i.imgur.com/C6hcET7.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-3b2942df",
+      "worldPersonId": "person--carn--person-3b2942df",
+      "name": "Rhael",
+      "title": "Knappe",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1724",
+      "death": "",
+      "portrait": "https://i.imgur.com/NC0wmNo.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-b0d7cabe",
+      "worldPersonId": "person--carn--person-b0d7cabe",
+      "name": "Anhun",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1725",
+      "death": "",
+      "portrait": "https://i.imgur.com/qTZzfzW.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-6602570f",
+      "worldPersonId": "person--carn--person-6602570f",
+      "name": "Tudwal",
+      "title": "Pferdezüchter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1721",
+      "death": "",
+      "portrait": "https://i.imgur.com/Gclm91N.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-64885cb1",
+      "worldPersonId": "person--carn--person-64885cb1",
+      "name": "Eirianell",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1733",
+      "death": "",
+      "portrait": "https://i.imgur.com/yyPnHtV.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-carn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "partnerships": [
+    {
+      "id": "marriage-carn-founders",
+      "participantIds": [
+        "carn-gruender",
+        "carn-gruenderin"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "Gründerehe des Hauses.",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-a5e83529",
+      "participantIds": [
+        "template-person-7t0d5b-g2-1",
+        "person-24310772"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-3fbdb07e",
+      "participantIds": [
+        "person-c189147d",
+        "person-832909f6"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-a269795e",
+      "participantIds": [
+        "person-b5b8ec93",
+        "person-7c537967"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-e8232d4e",
+      "participantIds": [
+        "person-5bc32c10",
+        "person-38f827db"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-19f3d8b5",
+      "participantIds": [
+        "person-a6266070",
+        "person-1f806675"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-a60f1e68",
+      "participantIds": [
+        "person-7380fe61",
+        "person-a45e3b2b"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "parentages": [
+    {
+      "id": "parentage-template-person-7t0d5b-g2-1",
+      "childId": "template-person-7t0d5b-g2-1",
+      "parentIds": [
+        "carn-gruender",
+        "carn-gruenderin"
+      ],
+      "partnershipId": "marriage-carn-founders",
+      "type": "claimed",
+      "legitimacy": "unknown",
+      "certainty": "probable",
+      "visibility": "public",
+      "notes": "Nach dem Zeitsprung wieder belegte Linie.",
+      "extensions": {
+        "timeJumpId": "template-time-jump-7t0d5b-g1-1"
+      }
+    },
+    {
+      "id": "parentage-84131ae0",
+      "childId": "person-c189147d",
+      "parentIds": [
+        "template-person-7t0d5b-g2-1",
+        "person-24310772"
+      ],
+      "partnershipId": "partnership-a5e83529",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-ceda8ce0",
+      "childId": "person-b5b8ec93",
+      "parentIds": [
+        "template-person-7t0d5b-g2-1",
+        "person-24310772"
+      ],
+      "partnershipId": "partnership-a5e83529",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-f148e46c",
+      "childId": "person-5bc32c10",
+      "parentIds": [
+        "template-person-7t0d5b-g2-1",
+        "person-24310772"
+      ],
+      "partnershipId": "partnership-a5e83529",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-8a62493f",
+      "childId": "person-a6266070",
+      "parentIds": [
+        "template-person-7t0d5b-g2-1",
+        "person-24310772"
+      ],
+      "partnershipId": "partnership-a5e83529",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-be899b11",
+      "childId": "person-7380fe61",
+      "parentIds": [
+        "template-person-7t0d5b-g2-1",
+        "person-24310772"
+      ],
+      "partnershipId": "partnership-a5e83529",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-508dfcb8",
+      "childId": "person-e1a63ccb",
+      "parentIds": [
+        "person-c189147d",
+        "person-832909f6"
+      ],
+      "partnershipId": "partnership-3fbdb07e",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-de686388",
+      "childId": "person-b4ada6dd",
+      "parentIds": [
+        "person-c189147d",
+        "person-832909f6"
+      ],
+      "partnershipId": "partnership-3fbdb07e",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-8072d967",
+      "childId": "person-d38cc02d",
+      "parentIds": [
+        "person-b5b8ec93",
+        "person-7c537967"
+      ],
+      "partnershipId": "partnership-a269795e",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-bc0086c0",
+      "childId": "person-eafb3fa4",
+      "parentIds": [
+        "person-5bc32c10",
+        "person-38f827db"
+      ],
+      "partnershipId": "partnership-e8232d4e",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-8d39231e",
+      "childId": "person-3c6acb83",
+      "parentIds": [
+        "person-a6266070",
+        "person-1f806675"
+      ],
+      "partnershipId": "partnership-19f3d8b5",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-934392ac",
+      "childId": "person-546b6c54",
+      "parentIds": [
+        "person-b5b8ec93",
+        "person-7c537967"
+      ],
+      "partnershipId": "partnership-a269795e",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-59743340",
+      "childId": "person-3b2942df",
+      "parentIds": [
+        "person-5bc32c10",
+        "person-38f827db"
+      ],
+      "partnershipId": "partnership-e8232d4e",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-cc5acac4",
+      "childId": "person-b0d7cabe",
+      "parentIds": [
+        "person-a6266070",
+        "person-1f806675"
+      ],
+      "partnershipId": "partnership-19f3d8b5",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-71b73e53",
+      "childId": "person-6602570f",
+      "parentIds": [
+        "person-c189147d",
+        "person-832909f6"
+      ],
+      "partnershipId": "partnership-3fbdb07e",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-d32cb6c1",
+      "childId": "person-64885cb1",
+      "parentIds": [
+        "person-b5b8ec93",
+        "person-7c537967"
+      ],
+      "partnershipId": "partnership-a269795e",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "houses": [
+    {
+      "id": "house-carn",
+      "name": "Carn",
+      "motto": "",
+      "emblem": "https://i.imgur.com/fkXdODs.jpeg",
+      "status": "active"
+    }
+  ],
+  "cadetBranches": [],
+  "timeJumps": [
+    {
+      "id": "template-time-jump-7t0d5b-g1-1",
+      "parentPartnershipId": "marriage-carn-founders",
+      "sharedParentPartnershipIds": [],
+      "parentPersonId": "",
+      "childIds": [
+        "template-person-7t0d5b-g2-1"
+      ],
+      "years": 0,
+      "fromYear": "????",
+      "toYear": "????",
+      "label": "Nicht einzeln überlieferte Generationen",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "lineage": {
+    "founderPartnershipId": "marriage-carn-founders",
+    "houseId": "house-carn",
+    "crestSubtitle": "",
+    "crestEmblemScale": 0.86,
+    "crestFrame": "gold",
+    "crestFrameScale": 1,
+    "timeGap": {
+      "enabled": false,
+      "years": 0,
+      "fromYear": "",
+      "toYear": "",
+      "label": ""
+    },
+    "originHouse": {
+      "enabled": false,
+      "id": "lineage-origin-house",
+      "houseId": "",
+      "name": "Ursprungshaus",
+      "subtitle": "",
+      "emblem": "",
+      "emblemScale": 0.86,
+      "crestFrame": "gold",
+      "frameScale": 1,
+      "childIds": [],
+      "targetFamilyId": "",
+      "notes": "",
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      }
+    }
+  },
+  "presentation": {
+    "relationshipColors": {
+      "marriage": "#326c4a",
+      "engagement": "#b88b37",
+      "union": "#8e2724",
+      "affair": "#704485",
+      "concubinage": "#704485",
+      "political": "#9d7d48",
+      "forced": "#c7a974",
+      "biological": "#8e2724",
+      "adoptive": "#2f75a8",
+      "foster": "#2f75a8",
+      "step": "#7eb4d7",
+      "magical": "#704485",
+      "claimed": "#62615e"
+    }
+  },
+  "view": {
+    "focusPersonId": "carn-gruender",
+    "orientation": "vertical",
+    "ancestorDepth": 8,
+    "descendantDepth": 8,
+    "limitGenerations": false,
+    "showSiblings": true
+  },
+  "extensions": {
+    "generatorTemplate": {
+      "version": 2,
+      "templateId": "structure",
+      "generationCount": 2,
+      "seed": "carn-struktur-0",
+      "currentYear": 1740
+    },
+    "registryTombstones": {
+      "persons": [
+        "template-person-7t0d5b-g2-2"
+      ],
+      "parentages": [
+        "parentage-template-person-7t0d5b-g2-2"
+      ]
+    }
+  }
+}

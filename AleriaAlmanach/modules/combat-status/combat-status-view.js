@@ -28,6 +28,8 @@ export function renderCombatStatusChips(conditions = [], label = 'Aktive Zustän
 
 export function renderCombatCondition(condition, { removable = false, temporary = false, controls = '', diamond = temporary } = {}) {
   condition = withCombatConditionRules(condition, { scene: temporary });
+  const usePreset = diamond || !condition.icon || Boolean(getStatusIcon(condition));
+  const icon = usePreset ? getCombatConditionIconSource(condition) : condition.icon;
   const periodic = getPeriodicConditionDamage(condition);
   const rules = (condition.triggerRules || []).filter(rule => rule.enabled !== false)
     .map(describeCombatTriggerRule);
@@ -51,7 +53,7 @@ export function renderCombatCondition(condition, { removable = false, temporary 
   const duration = (temporary ? formatStatusDuration(condition) : condition.duration || 'Aus dem Charakterbogen')
     + (condition.concentrationOwnerId && condition.durationModel?.kind !== 'concentration' ? ' · Konzentration' : '');
   return `<li class="comment-combat-condition" data-condition-id="${e(condition.id)}" data-status-kind="${e(condition.statusKind || 'condition')}">
-    <span class="comment-combat-condition-icon">${diamond ? renderCombatIcon(getCombatConditionIconSource(condition), '◆') : renderCombatIcon(getStatusIcon(condition) || condition.icon)}</span>
+    <span class="comment-combat-condition-icon">${renderCombatIcon(icon, diamond ? '◆' : '✦')}</span>
     <div><strong>${e(condition.name)}</strong><small>${e(duration)}${condition.ward?.enabled ? ` · ${e(condition.ward.charges)} Abwehrladungen` : ''}</small>
       ${modifiers ? `<small class="comment-combat-condition-modifiers">${e(modifiers)}</small>` : ''}
       ${conditional ? `<small class="comment-combat-condition-modifiers">Nur beim passenden Auslöser: ${e(conditional)}</small>` : ''}

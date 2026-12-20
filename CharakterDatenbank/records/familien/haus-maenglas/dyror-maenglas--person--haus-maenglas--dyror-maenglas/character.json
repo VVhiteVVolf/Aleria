@@ -1,0 +1,260 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-maenglas--dyror-maenglas",
+  "slug": "dyror-maenglas",
+  "identity": {
+    "name": "Dyror Maenglas",
+    "aliases": [],
+    "worldPersonId": "person--haus-maenglas--dyror-maenglas"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-maenglas",
+      "label": "Familie Maenglas"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-maenglas",
+        "familyTitle": "Familie Maenglas",
+        "personId": "dyror-maenglas",
+        "worldPersonId": "person--haus-maenglas--dyror-maenglas",
+        "houseId": "house-maenglas",
+        "houseName": "Familie Maenglas",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-maenglas&mode=view&person=dyror-maenglas",
+        "fingerprint": "{\"name\":\"Dyror Maenglas\",\"title\":\"Steinschleifergeselle\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-maenglas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyror-maenglas.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"firric-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-firric\",\"name\":\"Firic Maenglas\"},{\"personId\":\"partner-firric-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--partner-firric-maenglas\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-maenglas--dyror-maenglas",
+      "documentIds": [
+        "person--haus-maenglas--dyror-maenglas"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-maenglas--dyror-maenglas",
+          "createdAt": "2026-11-28T00:00:00.000Z",
+          "updatedAt": "2026-11-28T00:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-maenglas",
+        "personId": "dyror-maenglas",
+        "worldPersonId": "person--haus-maenglas--dyror-maenglas",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-maenglas&mode=view&person=dyror-maenglas"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/dyror-maenglas.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "2026-11-28T00:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-maenglas--dyror-maenglas"
+    ],
+    "contentHash": "330d87eb640fa14ca5d89f38bf6a2f9ca8213bff6ece4ffe4f2363b0c38d66c0"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Dyror Maenglas",
+        "title": "Steinschleifergeselle",
+        "fraktion": "Familie Maenglas",
+        "role": "Steinschleifergeselle",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr",
+        "currentLocation": "Caer Ysgellfor · Bauauftrag am Lagerhaus",
+        "origin": "Rheunwaith · Cenyr",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Dyror bearbeitet die Auflager am Sockel des neuen Lagerhauses. Mit den Zimmerleuten prüft er den Sitz der hölzernen Schwellen.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-11-28T00:00:00.000Z",
+        "updatedAt": "2026-11-28T00:00:00.000Z",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyror-maenglas.webp",
+        "emotes": [],
+        "emotesOverride": false,
+        "imageSetSchemaVersion": 0,
+        "imageSets": [],
+        "activeImageSetId": "",
+        "imageSetsOverride": false,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--haus-maenglas--dyror-maenglas"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-maenglas--dyror-maenglas",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1719",
+          "death": "",
+          "houseId": "house-maenglas",
+          "houseName": "Familie Maenglas",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-maenglas",
+              "personId": "dyror-maenglas",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-maenglas&mode=view&person=dyror-maenglas",
+              "fingerprint": "{\"name\":\"Dyror Maenglas\",\"title\":\"Steinschleifergeselle\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-maenglas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyror-maenglas.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"firric-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-firric\",\"name\":\"Firic Maenglas\"},{\"personId\":\"partner-firric-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--partner-firric-maenglas\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "firric-maenglas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-firric",
+                "name": "Firic Maenglas"
+              },
+              {
+                "personId": "partner-firric-maenglas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-maenglas--partner-firric-maenglas",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-maenglas--dyror-maenglas",
+        "race": "Mensch",
+        "age": 21
+      }
+    ]
+  },
+  "character": {
+    "name": "Dyror Maenglas",
+    "title": "Steinschleifergeselle",
+    "fraktion": "Familie Maenglas",
+    "role": "Steinschleifergeselle",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr",
+    "currentLocation": "Caer Ysgellfor · Bauauftrag am Lagerhaus",
+    "origin": "Rheunwaith · Cenyr",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Dyror bearbeitet die Auflager am Sockel des neuen Lagerhauses. Mit den Zimmerleuten prüft er den Sitz der hölzernen Schwellen.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-11-28T00:00:00.000Z",
+    "updatedAt": "2026-11-28T00:00:00.000Z",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyror-maenglas.webp",
+    "emotes": [],
+    "emotesOverride": false,
+    "imageSetSchemaVersion": 0,
+    "imageSets": [],
+    "activeImageSetId": "",
+    "imageSetsOverride": false,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--haus-maenglas--dyror-maenglas"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-maenglas--dyror-maenglas",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1719",
+      "death": "",
+      "houseId": "house-maenglas",
+      "houseName": "Familie Maenglas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-maenglas",
+          "personId": "dyror-maenglas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-maenglas&mode=view&person=dyror-maenglas",
+          "fingerprint": "{\"name\":\"Dyror Maenglas\",\"title\":\"Steinschleifergeselle\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-maenglas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyror-maenglas.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"firric-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-firric\",\"name\":\"Firic Maenglas\"},{\"personId\":\"partner-firric-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--partner-firric-maenglas\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "firric-maenglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-firric",
+            "name": "Firic Maenglas"
+          },
+          {
+            "personId": "partner-firric-maenglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-maenglas--partner-firric-maenglas",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-maenglas--dyror-maenglas",
+    "race": "Mensch",
+    "age": 21
+  }
+}

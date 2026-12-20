@@ -1,0 +1,70 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/neddric.json",
+  "character": {
+    "id": "caer-ysgellfor-neddric",
+    "name": "Neddric Nanthelyn",
+    "title": "Müller und Pächter der Windmühle",
+    "role": "Müller und Pächter der Windmühle",
+    "gender": "männlich",
+    "age": 54,
+    "birth": "1686",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddric.webp",
+    "bio": "Als Junge begleitete Neddric seinen Vater Maelor zur Windmühle. Heute pachtet er sie von der Burg. Er kennt das Korn der umliegenden Höfe und lässt seine Tochter Sairin jede Fuhre kennzeichnen. Mit Gwenia und beiden Kindern wohnt er an der Mühle.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-neddric"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-neddric",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Neddric Nanthelyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Neddric Nanthelyn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "54 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Müller und Pächter der Windmühle"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Windmühle des Müllers"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Windmühle des Müllers"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddric.webp",
+        "biographyTitle": "Müller und Pächter der Windmühle",
+        "biographyText": "<p>Als Junge begleitete Neddric seinen Vater Maelor zur Windmühle. Heute pachtet er sie von der Burg. Er kennt das Korn der umliegenden Höfe und lässt seine Tochter Sairin jede Fuhre kennzeichnen. Mit Gwenia und beiden Kindern wohnt er an der Mühle.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Windmühle des Müllers",
+            "text": "Getreide zu Mehl mahlen",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+          }
+        ]
+      }
+    }
+  }
+}

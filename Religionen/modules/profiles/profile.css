@@ -26,7 +26,7 @@
 .profile-facts { align-self: start; border-block: 3px double var(--faith-line); padding: 22px 18px; background: var(--hb-sheet); border: 5px solid transparent; border-image: var(--hb-frame); border-image-width: 15px; }
 .profile-facts dl { margin: 22px 0; }
 .profile-facts dt { text-transform: uppercase; letter-spacing: .1em; color: var(--faith-muted); font-size: 9px; margin-top: 20px; }
-.profile-facts dd { margin: 5px 0 0; font-size: 13px; }
+.profile-facts dd { margin: 5px 0 0; font-size: 13px; overflow-wrap: anywhere; hyphens: auto; }
 .profile-facts > span { font-size: 27px; color: var(--faith-gold); }
 .profile-facts > p:last-child { color: var(--faith-muted); font-style: italic; font-size: 12px; line-height: 1.8; margin-top: 10px; }
 .connection-list, .related-reading { display: grid; gap: 12px; }
@@ -81,6 +81,10 @@
   .pending-lore { padding: 20px 15px; gap: 13px; }
   .profile-pagination { gap: 20px; }
   .profile-pagination a { font-size: 13px; }
+}
+@media (max-width: 370px) {
+  .profile-facts dl { grid-template-columns: minmax(0, 1fr); gap: 5px; }
+  .profile-facts dt:not(:first-child) { margin-top: 9px; }
 }
 @media print {
   .profile-cover.has-portrait { grid-template-columns: minmax(0, 1fr) 190px; }

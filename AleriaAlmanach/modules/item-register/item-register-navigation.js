@@ -1,13 +1,17 @@
-// Owns the shareable register entry URL; the register keeps ownership of its UI.
-const REGIONAL_HASH = '#laender-ruestungen-waffen';
-export const isItemRegisterRoute = hash => hash === REGIONAL_HASH;
+// Owns the shareable register entry URLs; the register keeps ownership of its UI.
+const sectionsByHash = new Map([
+  ['#markt', 'standard'],
+  ['#laender-ruestungen-waffen', 'regional'],
+]);
+export const isItemRegisterRoute = hash => sectionsByHash.has(hash);
 
 export function mountRegisterNavigation({ openSection, close }, host = window) {
   let openedFromRoute = false;
   function navigate() {
-    if (isItemRegisterRoute(host.location.hash)) {
+    const section = sectionsByHash.get(host.location.hash);
+    if (section) {
       openedFromRoute = true;
-      openSection('regional');
+      openSection(section);
     } else if (openedFromRoute) {
       openedFromRoute = false;
       close();
@@ -18,7 +22,7 @@ export function mountRegisterNavigation({ openSection, close }, host = window) {
   return {
     closed() {
       openedFromRoute = false;
-      if (host.location.hash !== REGIONAL_HASH) return;
+      if (!isItemRegisterRoute(host.location.hash)) return;
       const url = new URL(host.location.href);
       url.hash = '';
       host.history.replaceState(host.history.state, '', url.href);

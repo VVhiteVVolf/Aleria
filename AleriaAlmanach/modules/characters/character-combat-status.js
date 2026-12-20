@@ -1,4 +1,4 @@
-import { renderMiniCombatProfile } from '../combat-status/combat-profile-summary-view.js?v=20260906-effect-rolls-v1';
+import { renderMiniCombatProfile } from '../combat-status/combat-profile-summary-view.js?v=20261218-oekonomie-v1';
 import { openCombatStatusDialog } from '../combat-status/combat-status-controller.js?v=20260928-equipment-art-v4';
 import { resolveCombatProfile } from '../combat/combat-profile-resolver.js?v=20260928-equipment-art-v4';
 import { getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';

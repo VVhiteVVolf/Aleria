@@ -1,0 +1,842 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-nerys",
+  "slug": "nerys-brynlaeth",
+  "identity": {
+    "name": "Nerys Brynlaeth",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-nerys"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-brynlaeth",
+      "label": "Familie Brynlaeth"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-brynlaeth",
+        "familyTitle": "Familie Brynlaeth",
+        "personId": "nerys-brynlaeth",
+        "worldPersonId": "caer-ysgellfor-nerys",
+        "houseId": "house-ffynnonlas",
+        "houseName": "Familie Ffynnonlas",
+        "familyRole": "married",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-brynlaeth&mode=view&person=nerys-brynlaeth",
+        "fingerprint": "{\"name\":\"Nerys Brynlaeth\",\"title\":\"Torwächterin\",\"birth\":\"1709\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-ffynnonlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"guto-brynlaeth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-guto\",\"name\":\"Guto Brynlaeth\"}],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-nerys",
+      "documentIds": [
+        "caer-ysgellfor-nerys",
+        "caer-ysgellfor-nerys",
+        "caer-ysgellfor-nerys"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-nerys",
+          "createdAt": "",
+          "updatedAt": ""
+        },
+        {
+          "documentId": "caer-ysgellfor-nerys",
+          "createdAt": "",
+          "updatedAt": "2026-11-29T15:35:20.000Z"
+        },
+        {
+          "documentId": "caer-ysgellfor-nerys",
+          "createdAt": "",
+          "updatedAt": "2026-12-20T15:35:41.244Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-brynlaeth",
+        "personId": "nerys-brynlaeth",
+        "worldPersonId": "caer-ysgellfor-nerys",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-brynlaeth&mode=view&person=nerys-brynlaeth"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/nerys.json",
+    "sourceExportedAt": "2026-12-20T15:35:41.244Z",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-nerys",
+      "caer-ysgellfor-nerys",
+      "caer-ysgellfor-nerys"
+    ],
+    "contentHash": "c7eb7ed55a0f7c74759b3d5baa2cd5ae8b886e85df4934f0d18daaa285605a5c"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-nerys",
+        "name": "Nerys",
+        "title": "Torwächterin",
+        "role": "Torwächterin",
+        "gender": "weiblich",
+        "age": 31,
+        "birth": "1709",
+        "race": "Mensch",
+        "origin": "Östlicher Bannkreis Gwynthor · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+        "bio": "Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, hört genau zu und schickt Frachtfragen zu Rhiwallon. Fremden erklärt sie den Weg zum Brunnen oder zur Herberge.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-nerys"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-nerys",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Nerys",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Nerys"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "31 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Torwächterin"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Caer Ysgellfor"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+            "biographyTitle": "Torwächterin",
+            "biographyText": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, hört genau zu und schickt Frachtfragen zu Rhiwallon. Fremden erklärt sie den Weg zum Brunnen oder zur Herberge.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Caer Ysgellfor",
+                "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "caer-ysgellfor-nerys",
+        "name": "Nerys",
+        "updatedAt": "2026-11-29T15:35:20.000Z",
+        "bio": "Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Nerys",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Nerys"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "31 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Torwächterin"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Caer Ysgellfor"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Viehhof und Koppel"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+            "biographyTitle": "Torwächterin",
+            "biographyText": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof.</p>",
+            "documentsTitle": "Arbeitsort und Wohnort",
+            "documents": [
+              {
+                "title": "Caer Ysgellfor",
+                "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+              },
+              {
+                "title": "Viehhof und Koppel",
+                "text": "Stallarbeit und Viehversorgung am Ortsrand",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof"
+              }
+            ]
+          }
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-nerys",
+          "sources": [
+            {
+              "familyId": "haus-brynlaeth",
+              "personId": "nerys-brynlaeth",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-29T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynlaeth&mode=view&person=nerys-brynlaeth",
+              "fingerprint": "{\"name\":\"Nerys\",\"title\":\"Torwächterin\",\"birth\":\"1709\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"guto-brynlaeth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-guto\",\"name\":\"Guto Familie Brynlaeth\"}],\"children\":[]}}"
+            }
+          ],
+          "sex": "female",
+          "status": "alive",
+          "birth": "1709",
+          "death": "",
+          "houseId": "",
+          "houseName": "",
+          "familyRole": "married",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "relationships": {
+            "parents": [],
+            "partners": [
+              {
+                "personId": "guto-brynlaeth",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-guto",
+                "name": "Guto Familie Brynlaeth"
+              }
+            ],
+            "children": []
+          }
+        },
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-02",
+            "name": "Set 02 · Gespräch und Kommunikation",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-01.webp",
+                "label": "Redend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-02.webp",
+                "label": "Gedanke"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-03.webp",
+                "label": "Zuflüsternd"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-04.webp",
+                "label": "Schelmisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-05.webp",
+                "label": "Rufen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-06.webp",
+                "label": "Verkünden"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-07.webp",
+                "label": "Schreiend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-08.webp",
+                "label": "Flirtend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-09.webp",
+                "label": "Zeigend"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-03",
+            "name": "Set 03 · Zusätzliche Emotionen",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-01.webp",
+                "label": "Verlegen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-02.webp",
+                "label": "Überheblich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-03.webp",
+                "label": "Fassungslos"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-04.webp",
+                "label": "Verschmitzt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-05.webp",
+                "label": "Triumphierend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-06.webp",
+                "label": "Traurig"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-07.webp",
+                "label": "Angewidert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-08.webp",
+                "label": "Bittend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-09.webp",
+                "label": "Schadenfroh"
+              }
+            ],
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ]
+      },
+      {
+        "id": "caer-ysgellfor-nerys",
+        "name": "Nerys Brynlaeth",
+        "updatedAt": "2026-12-20T15:35:41.244Z",
+        "bio": "Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof. Geburtsfamilie Ffynnonlas.",
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-nerys",
+          "sources": [
+            {
+              "familyId": "haus-brynlaeth",
+              "personId": "nerys-brynlaeth",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-29T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynlaeth&mode=view&person=nerys-brynlaeth",
+              "fingerprint": "{\"name\":\"Nerys Brynlaeth\",\"title\":\"Torwächterin\",\"birth\":\"1709\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-ffynnonlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"guto-brynlaeth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-guto\",\"name\":\"Guto Brynlaeth\"}],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "janor-ffynnonlas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-ffynnonlas--janor-ffynnonlas",
+                "name": "Janor Ffynnonlas"
+              },
+              {
+                "personId": "cyra-ffynnonlas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-ffynnonlas--cyra-ffynnonlas",
+                "name": "Cyra Ffynnonlas"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "guto-brynlaeth",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-guto",
+                "name": "Guto Brynlaeth"
+              }
+            ],
+            "children": []
+          },
+          "sex": "female",
+          "status": "alive",
+          "birth": "1709",
+          "death": "",
+          "houseId": "house-ffynnonlas",
+          "houseName": "Familie Ffynnonlas",
+          "familyRole": "married",
+          "portraitPlaceholder": "auto",
+          "tags": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Nerys Brynlaeth",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Nerys Brynlaeth"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "31 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Torwächterin"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Caer Ysgellfor"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Viehhof und Koppel"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+            "biographyTitle": "Torwächterin",
+            "biographyText": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof. Geburtsfamilie Ffynnonlas.</p>",
+            "documentsTitle": "Arbeitsort und Wohnort",
+            "documents": [
+              {
+                "title": "Caer Ysgellfor",
+                "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+              },
+              {
+                "title": "Viehhof und Koppel",
+                "text": "Stallarbeit und Viehversorgung am Ortsrand",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-nerys",
+    "name": "Nerys Brynlaeth",
+    "title": "Torwächterin",
+    "role": "Torwächterin",
+    "gender": "weiblich",
+    "age": 31,
+    "birth": "1709",
+    "race": "Mensch",
+    "origin": "Östlicher Bannkreis Gwynthor · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+    "bio": "Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof. Geburtsfamilie Ffynnonlas.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-nerys"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-nerys",
+      "sources": [
+        {
+          "familyId": "haus-brynlaeth",
+          "personId": "nerys-brynlaeth",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynlaeth&mode=view&person=nerys-brynlaeth",
+          "fingerprint": "{\"name\":\"Nerys Brynlaeth\",\"title\":\"Torwächterin\",\"birth\":\"1709\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-ffynnonlas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"guto-brynlaeth\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-guto\",\"name\":\"Guto Brynlaeth\"}],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "janor-ffynnonlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ffynnonlas--janor-ffynnonlas",
+            "name": "Janor Ffynnonlas"
+          },
+          {
+            "personId": "cyra-ffynnonlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-ffynnonlas--cyra-ffynnonlas",
+            "name": "Cyra Ffynnonlas"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "guto-brynlaeth",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-guto",
+            "name": "Guto Brynlaeth"
+          }
+        ],
+        "children": []
+      },
+      "sex": "female",
+      "status": "alive",
+      "birth": "1709",
+      "death": "",
+      "houseId": "house-ffynnonlas",
+      "houseName": "Familie Ffynnonlas",
+      "familyRole": "married",
+      "portraitPlaceholder": "auto",
+      "tags": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Nerys Brynlaeth",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Nerys Brynlaeth"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "31 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Torwächterin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Viehhof und Koppel"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+        "biographyTitle": "Torwächterin",
+        "biographyText": "<p>Nerys stammt aus dem östlichen Bannkreis. Sie empfängt Reisende an der südwestlichen Station, schickt Frachtfragen zu Rhiwallon und erklärt Fremden den Weg zum Brunnen oder zur Herberge. Sie wohnt mit ihrem Mann Guto am Viehhof. Geburtsfamilie Ffynnonlas.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          },
+          {
+            "title": "Viehhof und Koppel",
+            "text": "Stallarbeit und Viehversorgung am Ortsrand",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-viehhof"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "imageSetSchemaVersion": 1,
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-02",
+        "name": "Set 02 · Gespräch und Kommunikation",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-01.webp",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-02.webp",
+            "label": "Gedanke"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-03.webp",
+            "label": "Zuflüsternd"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-04.webp",
+            "label": "Schelmisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-05.webp",
+            "label": "Rufen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-06.webp",
+            "label": "Verkünden"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-07.webp",
+            "label": "Schreiend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-08.webp",
+            "label": "Flirtend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-02-v1-09.webp",
+            "label": "Zeigend"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-03",
+        "name": "Set 03 · Zusätzliche Emotionen",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-01.webp",
+            "label": "Verlegen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-02.webp",
+            "label": "Überheblich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-03.webp",
+            "label": "Fassungslos"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-04.webp",
+            "label": "Verschmitzt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-05.webp",
+            "label": "Triumphierend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-06.webp",
+            "label": "Traurig"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-07.webp",
+            "label": "Angewidert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-08.webp",
+            "label": "Bittend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/nerys/set-03-v1-09.webp",
+            "label": "Schadenfroh"
+          }
+        ],
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      }
+    ]
+  }
+}

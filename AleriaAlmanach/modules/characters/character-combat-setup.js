@@ -1,11 +1,11 @@
 import { refreshLearningBrowser } from '../character-development/learning-browser.js';
-import { renderDevelopmentOverview, handleDevelopmentAction } from '../character-development/development-overview.js';
+import { renderDevelopmentOverview, handleDevelopmentAction } from '../character-development/development-overview.js?v=20261218-ausbildung-v1';
 import { getDevelopmentAttributePreview } from '../character-development/development-attribute-preview.js';
-import { isCommittedDevelopmentSearch, updateDevelopmentPlan } from '../character-development/development-plan-input.js';
-import { renderCreationSkillsStep, renderCreationClassStep, renderCreationClassOptions, getCreationProficiencyLabel } from '../character-development/creation-training-ui.js';
+import { isCommittedDevelopmentInput, updateDevelopmentPlan } from '../character-development/development-plan-input.js?v=20261218-ausbildung-v1';
+import { renderCreationSkillsStep, renderCreationClassStep, renderCreationClassOptions, getCreationProficiencyLabel } from '../character-development/creation-training-ui.js?v=20261218-ausbildung-v1';
 import { updateCreationTrainingChoice, acceptCreationSkillSuggestions, acceptCreationClassSuggestions, getSelectedCreationClasses, createCreationTrainingChoices } from '../character-development/creation-training-model.js';
 import { renderCreationDevelopmentStep, renderCreationResourcesStep, renderCreationDevelopmentReview,
-  refreshCreationDevelopment } from '../character-development/creation-development-ui.js';
+  refreshCreationDevelopment } from '../character-development/creation-development-ui.js?v=20261218-ausbildung-v1';
 import {
   CHARACTER_CREATION_METHODS,
   CHARACTER_CREATION_STEPS,
@@ -26,6 +26,7 @@ import {
   getCharacterCreationTemplate
 } from '../combat/character-creation-templates.js?v=20260909-dragon-parent-v2';
 import { COMBAT_ATTRIBUTE_DEFINITIONS } from '../combat/combat-profile-model.js?v=20260928-equipment-art-v4';
+import { renderAttributeIcon } from '../skill-checks/attribute-icon-registry.js';
 
 let activeSetup = null;
 
@@ -58,8 +59,8 @@ function templatePreview(title, template, emptyText) {
   const skills = template.skillProficiencies || [];
   const proficiencies = template.proficiencies || {};
   return `<article class="cp-setup-template-preview">
-    <span>${escapeHtml(title)}</span>
     ${template.icon ? `<img src="${escapeHtml(template.icon)}" alt="" width="40" height="40" loading="lazy">` : ''}
+    <span>${escapeHtml(title)}</span>
     <h4>${escapeHtml(template.label)}${template.subtitle ? ` · ${escapeHtml(template.subtitle)}` : ''}</h4>
     <p>${escapeHtml(template.description)}</p>
     ${template.attributeBonuses ? `<strong>${escapeHtml(attributeBonusText(template))}</strong>` : ''}
@@ -93,9 +94,10 @@ function renderTemplateStep(draft) {
 
 function renderAttributeScore(attribute, base, final, bonus, controls) {
   return `<article class="cp-setup-attribute">
+    ${renderAttributeIcon(attribute.key, { className: 'cp-setup-attribute-icon' })}
     <span>${escapeHtml(attribute.label)}</span>
     ${controls}
-    <div><small>Basis</small><strong>${base}</strong><i>${bonus ? `+${bonus}` : '+0'}</i><b>${final}</b><small>Endwert</small></div>
+    <div class="cp-setup-score"><span><small>Basis</small><strong>${base}</strong></span><i>${bonus >= 0 ? '+' : ''}${bonus}</i><span><small>Endwert</small><b>${final}</b></span></div>
   </article>`;
 }
 
@@ -109,9 +111,9 @@ function standardAttributeControls(attribute, draft) {
 function pointBuyControls(attribute, draft) {
   const value = Number(draft.baseAttributes[attribute.key]) || 8;
   return `<div class="cp-setup-stepper">
-    <button type="button" data-creation-action="point-buy" data-attribute="${attribute.key}" data-delta="-1"${value <= 8 ? ' disabled' : ''}>−</button>
+    <button type="button" data-creation-action="point-buy" data-attribute="${attribute.key}" data-delta="-1" aria-label="${escapeHtml(attribute.label)} senken"${value <= 8 ? ' disabled' : ''}>−</button>
     <strong>${value}</strong>
-    <button type="button" data-creation-action="point-buy" data-attribute="${attribute.key}" data-delta="1"${value >= 15 ? ' disabled' : ''}>+</button>
+    <button type="button" data-creation-action="point-buy" data-attribute="${attribute.key}" data-delta="1" aria-label="${escapeHtml(attribute.label)} erhöhen"${value >= 15 ? ' disabled' : ''}>+</button>
   </div><small>Kosten ${POINT_BUY_COSTS[value] ?? '—'}</small>`;
 }
 
@@ -134,9 +136,9 @@ function renderAttributeStep(draft) {
   const pointRemaining = getPointBuyRemaining(base);
   return `<section class="cp-setup-step">
     <header><span>Schritt 2</span><h3>Attribute verteilen</h3><p>Die gewählte Methode bestimmt die Basiswerte. Volksboni werden erst danach addiert.</p></header>
-    <div class="cp-setup-methods">${CHARACTER_CREATION_METHODS.map(method => `<button type="button" data-creation-action="method" data-method="${method.id}" class="${draft.attributeMethod === method.id ? 'is-active' : ''}"><strong>${escapeHtml(method.label)}</strong><small>${escapeHtml(method.description)}</small></button>`).join('')}</div>
+    <div class="cp-setup-methods">${CHARACTER_CREATION_METHODS.map(method => `<button type="button" data-creation-action="method" data-method="${method.id}" aria-pressed="${draft.attributeMethod === method.id}" class="${draft.attributeMethod === method.id ? 'is-active' : ''}"><strong>${escapeHtml(method.label)}</strong><small>${escapeHtml(method.description)}</small></button>`).join('')}</div>
     ${draft.attributeMethod === 'point-buy' ? `<div class="cp-setup-budget ${pointRemaining < 0 ? 'is-invalid' : ''}"><span>Verbleibende Punkte</span><strong>${pointRemaining} / 27</strong><small>Werte 14 und 15 kosten zusätzliche Punkte.</small></div>` : ''}
-    ${draft.attributeMethod === 'rolled' ? `<div class="cp-setup-rolls"><button type="button" data-creation-action="roll-attributes">⚄ Neu 4W6 würfeln</button>${draft.rolledPools.map((pool, index) => `<span><b>${pool.total}</b><small>Wurf ${index + 1}: ${pool.dice.map((die, dieIndex) => dieIndex === pool.droppedIndex ? `<s>${die}</s>` : die).join(' + ')}</small></span>`).join('')}</div>` : ''}
+    ${draft.attributeMethod === 'rolled' ? `<div class="cp-setup-rolls"><button type="button" data-creation-action="roll-attributes">Neu 4W6 würfeln</button>${draft.rolledPools.map((pool, index) => `<span><b>${pool.total}</b><small>Wurf ${index + 1}: ${pool.dice.map((die, dieIndex) => dieIndex === pool.droppedIndex ? `<s>${die}</s>` : die).join(' + ')}</small></span>`).join('')}</div>` : ''}
     <div class="cp-setup-attribute-grid">${COMBAT_ATTRIBUTE_DEFINITIONS.map(attribute => {
       const controls = draft.attributeMethod === 'point-buy'
         ? pointBuyControls(attribute, draft)
@@ -180,6 +182,20 @@ function renderStepBody(setup, preview) {
   return renderReviewStep(setup.draft, preview);
 }
 
+function renderSetupProgress(draft) {
+  const steps = CHARACTER_CREATION_STEPS.map((entry, index) => {
+    const active = index === draft.stepIndex;
+    const skipped = draft.skippedSteps?.includes(entry.id);
+    const label = escapeHtml(entry.label);
+    return `<button type="button" data-creation-action="go-step" data-step="${index}"
+      aria-label="Schritt ${index + 1} · ${label}"${active ? ' aria-current="step"' : ''}
+      class="${active ? 'is-active' : ''} ${skipped ? 'is-skipped' : ''}">
+      <b>${index + 1}</b><span>${label}</span>
+    </button>`;
+  });
+  return `<nav class="cp-setup-progress" aria-label="Fortschritt">${steps.join('')}</nav>`;
+}
+
 function renderSetup({preservePosition=false}={}) {
   if (!activeSetup?.root||activeSetup.rendering) return;
   const setup=activeSetup;
@@ -196,13 +212,13 @@ function renderSetup({preservePosition=false}={}) {
   activeSetup.root.innerHTML = `<section class="cp-setup-dialog development-window" role="dialog" aria-modal="true" aria-labelledby="cp-setup-title">
     <header class="cp-setup-head"><div><span>Die Chronik deines Weges · Starthilfe</span><h2 id="cp-setup-title">${escapeHtml(draft.characterName || 'Neue Figur')} · Aufbau &amp; Ausbildung</h2></div><button type="button" data-creation-action="close" aria-label="Starthilfe schließen">×</button></header>
     ${renderDevelopmentOverview(preview)}
-    <nav class="cp-setup-progress" aria-label="Fortschritt">${CHARACTER_CREATION_STEPS.map((entry, index) => `<button type="button" data-creation-action="go-step" data-step="${index}" class="${index === draft.stepIndex ? 'is-active' : ''} ${(draft.skippedSteps || []).includes(entry.id) ? 'is-skipped' : ''}"><b>${index + 1}</b><span>${escapeHtml(entry.label)}</span></button>`).join('')}</nav>
-    <div class="cp-setup-body">${renderStepBody(activeSetup, preview)}<div class="cp-setup-errors" data-creation-development-role="errors" role="status">${preview.errors.map(error => `<p>${escapeHtml(error)}</p>`).join('')}</div></div>
+    ${renderSetupProgress(draft)}
+    <div class="cp-setup-body" data-setup-step="${CHARACTER_CREATION_STEPS[draft.stepIndex].id}">${renderStepBody(activeSetup, preview)}<div class="cp-setup-errors" data-creation-development-role="errors" role="status">${preview.errors.map(error => `<p>${escapeHtml(error)}</p>`).join('')}</div></div>
     <footer class="cp-setup-footer">
-      <button type="button" data-creation-action="previous"${isFirst ? ' disabled' : ''}>← Zurück</button>
+      <button type="button" data-creation-action="previous"${isFirst ? ' disabled' : ''}>Zurück</button>
       <span>${activeSetup.notice ? escapeHtml(activeSetup.notice) : `Schritt ${draft.stepIndex + 1} von ${CHARACTER_CREATION_STEPS.length}`}</span>
       <div>
-        ${!isLast ? `<button type="button" data-creation-action="skip">Diesen Schritt überspringen</button><button type="button" data-creation-action="next">Weiter →</button>` : `<button type="button" data-creation-action="apply" class="is-primary"${preview.ready ? '' : ' disabled'}>In den Entwurf übernehmen</button>`}
+        ${!isLast ? `<button type="button" data-creation-action="skip">Diesen Schritt überspringen</button><button type="button" data-creation-action="next">Weiter</button>` : `<button type="button" data-creation-action="apply" class="is-primary"${preview.ready ? '' : ' disabled'}>In den Entwurf übernehmen</button>`}
       </div>
     </footer>
   </section>`;
@@ -238,7 +254,7 @@ function markCurrentStepIncluded() {
 function handleChange(event) {
   if (!activeSetup || activeSetup.rendering || !activeSetup.root.contains(event.target)) return;
   const target = event.target;
-  if (event.type === 'change' && isCommittedDevelopmentSearch(activeSetup.draft.developmentPlan, target)) return;
+  if (event.type === 'change' && isCommittedDevelopmentInput(activeSetup.draft.developmentPlan, target)) return;
   if (updateDevelopmentPlan(activeSetup.draft.developmentPlan, target)) {
     const stepId = CHARACTER_CREATION_STEPS[activeSetup.draft.stepIndex].id;
     if (stepId !== 'review') markCurrentStepIncluded();

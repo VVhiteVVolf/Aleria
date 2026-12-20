@@ -1,0 +1,161 @@
+/* Shared book binding. Hosts own their grids, scrolling and selection states. */
+:is(.module-editor-card, .scene-time-event-card, .scene-inventory-card, .scene-trade-card,
+    .scene-poll-dialog, .scene-transition-dialog, .character-archive-editor, .character-archive-page,
+    .icon-directory-card, .ir-shell, .ir-form) {
+  --ink: var(--handbook-ink);
+  --ink-faded: var(--handbook-muted);
+  --gold-dark: #654119;
+  --gold: #70491e;
+  --parchment: #f9f0da;
+  --parchment-dark: var(--handbook-panel);
+  --font-display: var(--handbook-display);
+  --font-body: var(--handbook-text);
+  background: var(--hb-sheet);
+  color: var(--handbook-ink);
+  color-scheme: light;
+  font: .96rem/1.45 var(--handbook-text);
+  border-radius: 0;
+  border-color: var(--handbook-rim);
+  scrollbar-color: var(--handbook-rim) #b3945826;
+  accent-color: var(--handbook-wine);
+  overflow-wrap: anywhere;
+  & :is(button, input, select, textarea, a, summary):focus-visible {
+    outline: 2px solid #79451f;
+    outline-offset: 2px;
+  }
+}
+
+/* Limit form typography to editing surfaces. The module preview keeps its own fonts. */
+:is(.module-editor-main, .module-editor-gate-card, .scene-time-event-card, .scene-inventory-card,
+    .scene-trade-card, .scene-poll-dialog, .scene-transition-dialog, .character-archive-editor,
+    .character-archive-toolbar, .icon-directory-toolbar, .ir-toolbar, .ir-form) {
+  & :is(input, select, textarea):not([type=checkbox],[type=radio],[type=range],[type=color],[type=file],[hidden]) {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    padding: .5rem .65rem;
+    color: var(--handbook-ink);
+    background-color: #fffcf4;
+    border: 1px solid var(--handbook-page-rule);
+    border-radius: 0;
+    box-shadow: inset 0 1px 3px #55320e13;
+    font: 400 .96rem/1.38 var(--handbook-text);
+    letter-spacing: normal;
+    text-transform: none;
+    text-shadow: none;
+    @media (max-width: 640px) { font-size: 1rem; }
+  }
+  & input::placeholder, & textarea::placeholder { opacity: 1; color: #705b44; }
+  & :is(input, select, textarea):focus-visible { outline: 2px solid var(--handbook-wine); outline-offset: 1px; }
+}
+
+:is(.module-editor-head, .scene-time-event-card-head, .scene-trade-header,
+    .scene-poll-dialog > header, .scene-transition-dialog > header, .scene-inventory-card > header,
+    .character-archive-head, .character-archive-editor > header, .icon-directory-head, .ir-header) {
+  color: #fff1d2;
+  background: var(--hb-cover);
+  border-bottom: 2px solid var(--handbook-brass);
+  gap: clamp(.55rem, 1.4vw, 1.1rem);
+  align-items: center;
+  & > div:first-child { margin-right: auto; min-width: 0; }
+  & :is(h1, h2, .module-editor-title) {
+    margin: 0;
+    color: #fff1d2;
+    font: 700 clamp(1.42rem, 2.3vw, 2.1rem)/1.12 var(--handbook-display);
+    text-transform: none;
+    letter-spacing: .01em;
+  }
+  & :is(small, .scene-time-event-dialog-kicker, .scene-trade-kicker, .character-archive-eyebrow,
+        .icon-directory-kicker, .ir-kicker), & > div:first-child > span:not(.scene-rest-heading-icon) {
+    font: 600 .76rem/1.45 var(--handbook-text);
+    color: #e7c889;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+  }
+  & p { color: #f2e4c6; }
+  & button:focus-visible { outline-color: #ffe8ac; }
+}
+
+:is(.module-editor-title, .scene-time-event-card-head > div:not(.scene-rest-heading), .scene-trade-header > div:first-child,
+    .scene-poll-dialog > header > div, .scene-transition-dialog > header > div,
+    .scene-inventory-card > header > div, .character-archive-heading, .character-archive-editor > header > div,
+    .icon-directory-head > div) {
+  --sign-size: clamp(2rem, 3.5vw, 3.3rem);
+  padding-inline-start: calc(var(--sign-size) + .75rem);
+  background: var(--dialog-sign) left center / var(--sign-size) auto no-repeat;
+  min-height: var(--sign-size);
+  align-content: center;
+}
+
+:is(.module-editor-footer, .scene-time-event-card-foot, .scene-trade-footer,
+    .scene-transition-dialog > footer, .scene-poll-dialog > footer, .scene-inventory-card > footer,
+    .character-archive-editor > footer, .ir-form > footer) {
+  background: var(--hb-paper);
+  border-top: 1px solid var(--handbook-page-rule);
+  color: var(--handbook-ink);
+  gap: .55rem;
+  padding: .65rem 1rem;
+  & > div:empty { display: none; }
+  & > div:last-child { margin-left: auto; }
+}
+
+:is(.module-editor-footer-actions, .module-editor-gate-card, .scene-time-event-card-foot,
+    .scene-trade-footer, .scene-trade-tabs, .scene-trade-mobile-nav, .scene-transition-dialog > footer,
+    .scene-poll-dialog > footer, .scene-poll-vote-tabs, .scene-inventory-card > footer,
+    .character-archive-head-actions, .character-archive-editor > footer, .icon-directory-actions,
+    .ir-header-actions, .ir-form > footer) button,
+.module-editor-card .module-editor-mini-btn {
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 2.35rem;
+  max-width: 100%;
+  padding: .48rem .93rem;
+  cursor: pointer;
+  font: 600 .9rem/1.3 var(--handbook-text);
+  text-align: center;
+  text-shadow: none;
+  text-transform: none;
+  letter-spacing: normal;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  background: var(--hb-tab-face);
+  border: 1px solid transparent;
+  border-image: var(--hb-tab-frame);
+  border-radius: 0;
+  color: var(--handbook-ink);
+  box-shadow: none;
+  &:is(.primary, .char-save-btn, .delete-btn-confirm, .character-archive-primary, .scene-trade-primary, .ir-primary) {
+    color: #fff1d2;
+    background: var(--hb-tab-dark);
+  }
+  &:is(:hover, [aria-selected=true], [aria-pressed=true], .active):not(:disabled) {
+    color: #412714;
+    background: var(--hb-tab-selected);
+    box-shadow: inset 0 -3px #966331;
+  }
+  &:disabled { opacity: 1; color: #6a5944; background: #e9dfc9; border-image: none; border-color: #c9b797; cursor: default; }
+}
+
+:is(.module-editor-head, .scene-time-event-card-head, .scene-trade-header-actions,
+    .scene-poll-dialog > header, .scene-transition-dialog > header, .scene-inventory-card > header,
+    .character-archive-head-actions, .character-archive-editor > header, .icon-directory-head, .ir-header-actions)
+  > button:is([aria-label*="schließ" i], [aria-label*="schliess" i], .scene-time-event-close, .module-editor-close) {
+  display: grid;
+  place-items: center;
+  flex: 0 0 2.4rem;
+  width: 2.4rem;
+  height: 2.4rem;
+  min-width: 2.4rem;
+  padding: 0;
+  border: none;
+  background: var(--hb-icon-close) center / 1rem no-repeat, var(--hb-key-light);
+  font-size: 0;
+  cursor: pointer;
+  &:hover { filter: brightness(1.08); }
+}
+@media (max-width: 640px) {
+  :is(.scene-time-event-card-head, .scene-trade-header, .scene-poll-dialog > header, .scene-transition-dialog > header,
+      .scene-inventory-card > header, .icon-directory-head, .character-archive-editor > header) {
+    padding: .65rem .75rem;
+  }
+}

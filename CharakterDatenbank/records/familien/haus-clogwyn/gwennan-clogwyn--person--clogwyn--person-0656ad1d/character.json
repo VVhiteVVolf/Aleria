@@ -1,0 +1,273 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--clogwyn--person-0656ad1d",
+  "slug": "gwennan-clogwyn",
+  "identity": {
+    "name": "Gwennan Clogwyn",
+    "aliases": [],
+    "worldPersonId": "person--clogwyn--person-0656ad1d"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-clogwyn",
+      "label": "Haus Clogwyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-clogwyn",
+        "familyTitle": "Haus Clogwyn",
+        "personId": "person-0656ad1d",
+        "worldPersonId": "person--clogwyn--person-0656ad1d",
+        "houseId": "house-clogwyn",
+        "houseName": "Haus Clogwyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Morddwr"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-clogwyn&mode=view&person=person-0656ad1d",
+        "fingerprint": "{\"name\":\"Gwennan Clogwyn\",\"title\":\"\",\"birth\":\"1721\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clogwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clogwyn/person-0656ad1d-v1.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-ba34bb5b\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-ba34bb5b\",\"name\":\"Bleddyn Clogwyn\"},{\"personId\":\"person-06215afe\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-06215afe\",\"name\":\"Bronwen\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [],
+    "legacy": {
+      "tabs": [],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--clogwyn--person-0656ad1d",
+      "documentIds": [
+        "person--clogwyn--person-0656ad1d"
+      ],
+      "documents": [
+        {
+          "documentId": "person--clogwyn--person-0656ad1d",
+          "createdAt": "2026-12-20T15:06:55.299Z",
+          "updatedAt": "2026-12-20T15:06:55.299Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-clogwyn",
+        "personId": "person-0656ad1d",
+        "worldPersonId": "person--clogwyn--person-0656ad1d",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-clogwyn&mode=view&person=person-0656ad1d"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Clogwyn-20261220/haus-clogwyn/person-0656ad1d.json",
+    "sourceExportedAt": "2026-12-20T15:06:55.299Z",
+    "sourceUpdatedAt": "2026-12-20T15:06:55.299Z",
+    "sourceDocumentIds": [
+      "person--clogwyn--person-0656ad1d"
+    ],
+    "contentHash": "6fc264167e6400893cf017b3796b4f764271e774f9f732768603cf6b19219f23"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "clogwyn-almanach-20261220"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Gwennan Clogwyn",
+        "title": "",
+        "fraktion": "Haus Clogwyn",
+        "role": "",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Morddwr",
+        "currentLocation": "Morddwr",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-20T15:06:55.299Z",
+        "updatedAt": "2026-12-20T15:06:55.299Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clogwyn/person-0656ad1d-v1.jpg",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-clogwyn/person-0656ad1d-v1.jpg",
+            "emotes": [],
+            "createdAt": "2026-12-20T15:06:55.299Z",
+            "updatedAt": "2026-12-20T15:06:55.299Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": null,
+        "identity": {
+          "worldPersonId": "person--clogwyn--person-0656ad1d"
+        },
+        "genealogy": {
+          "worldPersonId": "person--clogwyn--person-0656ad1d",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1721",
+          "death": "",
+          "houseId": "house-clogwyn",
+          "houseName": "Haus Clogwyn",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-clogwyn",
+              "personId": "person-0656ad1d",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-20T15:06:55.299Z",
+              "lastSyncedAt": "2026-12-20T15:06:55.299Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-clogwyn&mode=view&person=person-0656ad1d",
+              "fingerprint": "{\"name\":\"Gwennan Clogwyn\",\"title\":\"\",\"birth\":\"1721\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clogwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clogwyn/person-0656ad1d-v1.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-ba34bb5b\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-ba34bb5b\",\"name\":\"Bleddyn Clogwyn\"},{\"personId\":\"person-06215afe\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-06215afe\",\"name\":\"Bronwen\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "person-ba34bb5b",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--clogwyn--person-ba34bb5b",
+                "name": "Bleddyn Clogwyn"
+              },
+              {
+                "personId": "person-06215afe",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--clogwyn--person-06215afe",
+                "name": "Bronwen"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--clogwyn--person-0656ad1d",
+        "gender": "female",
+        "age": 19
+      }
+    ]
+  },
+  "character": {
+    "name": "Gwennan Clogwyn",
+    "title": "",
+    "fraktion": "Haus Clogwyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Morddwr",
+    "currentLocation": "Morddwr",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-20T15:06:55.299Z",
+    "updatedAt": "2026-12-20T15:06:55.299Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clogwyn/person-0656ad1d-v1.jpg",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clogwyn/person-0656ad1d-v1.jpg",
+        "emotes": [],
+        "createdAt": "2026-12-20T15:06:55.299Z",
+        "updatedAt": "2026-12-20T15:06:55.299Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--clogwyn--person-0656ad1d"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clogwyn--person-0656ad1d",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1721",
+      "death": "",
+      "houseId": "house-clogwyn",
+      "houseName": "Haus Clogwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-clogwyn",
+          "personId": "person-0656ad1d",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T15:06:55.299Z",
+          "lastSyncedAt": "2026-12-20T15:06:55.299Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-clogwyn&mode=view&person=person-0656ad1d",
+          "fingerprint": "{\"name\":\"Gwennan Clogwyn\",\"title\":\"\",\"birth\":\"1721\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-clogwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clogwyn/person-0656ad1d-v1.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-ba34bb5b\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-ba34bb5b\",\"name\":\"Bleddyn Clogwyn\"},{\"personId\":\"person-06215afe\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-06215afe\",\"name\":\"Bronwen\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "person-ba34bb5b",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clogwyn--person-ba34bb5b",
+            "name": "Bleddyn Clogwyn"
+          },
+          {
+            "personId": "person-06215afe",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clogwyn--person-06215afe",
+            "name": "Bronwen"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--clogwyn--person-0656ad1d",
+    "gender": "female",
+    "age": 19
+  }
+}

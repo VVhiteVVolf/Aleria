@@ -131,7 +131,11 @@ function buildSessionPage(page, entry, pageIndex, total) {
       </div>
       <div class="modal-resizer" id="modal-resizer"></div>
       <div class="session-content">
-        <div class="session-stage-bar">
+        <div class="session-panel-switches" role="group" aria-label="Szenenleisten">
+          <button type="button" data-action="toggle-session-panel" aria-expanded="false" aria-controls="session-stage">Szene &amp; Zeit</button>
+          <button type="button" data-action="toggle-session-panel" aria-expanded="false" aria-controls="session-tools">Beiträge &amp; Werkzeuge</button>
+        </div>
+        <div class="session-stage-bar" id="session-stage">
           <div class="session-stage-head">
             <div class="session-stage-heading">
               <div class="session-stage-kicker">Interaktive Szene</div>
@@ -165,7 +169,7 @@ function buildSessionPage(page, entry, pageIndex, total) {
           data-empty-text="${escapeHtml(page.sessionEmptyText || 'Noch ist kein Beitrag eingetragen.')}">
           <div class="comment-empty" id="comments-loading">Lade Sitzung…</div>
         </div>
-        <div class="session-footer" role="region" aria-label="Szenenwerkzeuge" tabindex="0">
+        <div class="session-footer" id="session-tools" role="region" aria-label="Szenenwerkzeuge" tabindex="0">
           ${buildCommentQuickTools(threadId)}
           ${buildCommentTurnBar(threadId)}
           ${buildCommentActionBar(page.sessionHint || 'Lass die Anhörung als Szene weiterlaufen.', { allowSceneTime: true })}

@@ -1,12 +1,13 @@
 @import url('../../shared/handbook/handbook-ornaments.css');
 
 @import url('./herausforderung-check-policy.css?v=20261016-check-policy-v1');
-@import url('./scene-elements.css?v=20261122-phase-counter-v1');
+@import url('./scene-elements.css?v=20261220-szenen-v2');
 
 @import url("./herausforderung-outcomes.css?v=20261015-check-options-v1");
 @import url('./item-register-template-picker.css');
 @import url('./skill-icons.css?v=20261015-skill-challenges-v2');
 @import url('./herausforderung-scene-image.css?v=20261015-challenge-scene-image-v1');
+@import url('./herausforderung-event.css');
 /* Challenge editor and published cards share the handbook binding. */
 .herausforderung-overlay { padding: 20px; backdrop-filter: blur(5px); }
 .herausforderung-card {
@@ -29,7 +30,11 @@
 .herausforderung-head p { margin: 0; font-size: 13px; color: #d2bfa5; }
 .herausforderung-close { width: 40px; height: 40px; border: 1px solid transparent; background: var(--hb-icon-close) center / 20px 20px no-repeat, var(--hb-key); border-radius: 0; color: var(--handbook-light);  cursor: pointer; font-size: 0; width: 36px; height: 36px; flex: none; }
 .herausforderung-exchange { display: flex; flex-wrap: wrap; gap: 8px; padding: 10px 28px; border-bottom: 1px solid #b49b7377; background: var(--hb-sheet); }
-.herausforderung-exchange button { border: 1px solid transparent; border-radius: 0; background: var(--hb-button); color: var(--handbook-ink); padding: 8px 10px; font: 12px var(--handbook-text); cursor: pointer; }
+.herausforderung-exchange button {
+  border: 2px solid transparent; border-image: var(--hb-tab-frame);
+  background: var(--hb-tab-face); color: var(--handbook-ink); padding: 6px 15px;
+  font: 13px var(--handbook-text); cursor: pointer;
+}
 .herausforderung-exchange button:hover { background: var(--hb-sheet); }
 .herausforderung-body { min-height: 0; overflow: auto; display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 26px; padding: 24px 28px; scrollbar-color: #a27c42 #eadbc0; }
 .herausforderung-editor, .herausforderung-sidebar { min-width: 0; }
@@ -84,15 +89,14 @@
 .herausforderung-summary-text small { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 10px; }
 .herausforderung-fields .herausforderung-skill-check > span { display: inline-flex; align-items: center; gap: 7px; min-height: 48px; padding: 5px 9px 5px 5px; }
 .herausforderung-skill-check > input { padding: 0; border: 0; }
-.herausforderung-path-skills { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin-top: 5px; }
 .herausforderung-insight > span { color: #586047; }
 .herausforderung-consequences { border-top: 1px solid #b49b7359; padding-top: 12px; }
 .herausforderung-consequences > summary { cursor: pointer; color: #75634e; font-size: 13px; }
 .herausforderung-consequences small { margin-left: 8px; font-size: 11px; color: #927c60; }
 .herausforderung-consequences > div { display: grid; gap: 12px; padding-top: 14px; }
-.herausforderung-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 8px 14px; border: 1px solid transparent; border-radius: 0; background: var(--hb-button); color: var(--handbook-ink); font: 13px var(--handbook-display); cursor: pointer; }
+.herausforderung-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 8px 14px; border: 1px solid transparent; border-radius: 0; background: var(--hb-tab-face); border-image: var(--hb-tab-frame); color: var(--handbook-ink); font: 700 14px var(--handbook-display); cursor: pointer; }
 .herausforderung-add-approach { justify-self: start; background: var(--hb-button); border-style: dashed; }
-.herausforderung-button.primary { background: var(--hb-button-dark); color: var(--handbook-light); border-color: transparent; box-shadow: inset 0 0 0 2px #d7ad5a1a; }
+.herausforderung-button.primary { background: var(--hb-tab-dark); color: var(--handbook-light); border-color: transparent; box-shadow: inset 0 0 0 2px #d7ad5a1a; }
 .herausforderung-button:hover, .herausforderung-close:hover, .herausforderung-remove-approach:hover { filter: brightness(1.12); }
 .herausforderung-card button:disabled { cursor: default; opacity: .45; filter: none; }
 .herausforderung-card :focus-visible, .herausforderung-event :focus-visible { outline: 2px solid #ad8750; outline-offset: 3px; }
@@ -110,31 +114,6 @@
 .herausforderung-footer > div { display: flex; gap: 8px; flex: 0 0 auto; }
 .herausforderung-status { margin: 0; font: 12px/1.5 var(--handbook-text); color: #75634e; }
 .herausforderung-status[data-status="error"] { color: #942d27; }
-.herausforderung-event { width: min(840px, 94%); margin: 18px auto; padding: 20px; border: 1px solid #a5804a; border-radius: 0; background: var(--hb-cover); color: var(--handbook-light); box-shadow: 0 8px 24px #25130926; font: 14px/1.6 var(--handbook-text); }
-.herausforderung-event header { display: flex; gap: 12px; align-items: center; padding-bottom: 14px; border-bottom: 1px solid #c6a05b40; }
-.herausforderung-event header > .herausforderung-icon { width: 42px; height: 42px; }
-.herausforderung-event header > div { flex: 1; min-width: 0; }
-.herausforderung-event header small { display: block; color: #c6a05b; font: 10px var(--handbook-display); text-transform: uppercase; letter-spacing: .16em; }
-.herausforderung-event header strong { display: block; color: #f4e4c1; font: 18px/1.4 var(--handbook-display); overflow-wrap: anywhere; }
-.herausforderung-event-progress { color: #c7b696; font-size: 11px; white-space: nowrap; }
-.herausforderung-description { white-space: pre-wrap; overflow-wrap: anywhere; margin: 16px 0; }
-.herausforderung-approach-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
-.herausforderung-approach-list > li { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px; border: 1px solid #c6a05b30; border-radius: 0; background: #ffffff04; }
-.herausforderung-path { display: flex; align-items: center; gap: 12px; min-width: 0; flex: 1; }
-.herausforderung-path-number { color: #c6a05b; font: 17px var(--handbook-display); }
-.herausforderung-path strong { display: block; font-size: 14px; overflow-wrap: anywhere; }
-.herausforderung-path small { display: block; color: #beaa8f; font-size: 11px; }
-.herausforderung-attempt-btn { color: var(--handbook-ink); border-color: transparent; background: var(--hb-button); font-size: 12px; }
-.herausforderung-solved { display: flex; align-items: center; gap: 6px; color: #c9d7ac; font-size: 12px; }
-.herausforderung-approach-list .is-solved { border-color: #87966a77; background: #76835912; }
-.herausforderung-result { flex: 0 0 100%; padding: 10px 12px; border-left: 2px solid #839162; background: #0000001a; }
-.herausforderung-result[data-tier="deutlich"] { border-left-color: #b36551; }
-.herausforderung-result[data-tier="knapp"] { border-left-color: #c6a05b; }
-.herausforderung-result small { color: #c7b696; font-size: 11px; }
-.herausforderung-result p { white-space: pre-wrap; overflow-wrap: anywhere; margin: 5px 0; }
-.herausforderung-result-mechanics { margin-top: 0.6rem; border-top: 1px solid #c7b69644; }
-.herausforderung-result-mechanics > summary { padding-block: 0.45rem; cursor: pointer; color: #c7b696; font-size: 0.8rem; }
-
 .herausforderung-maneuver-receipt { display: grid; gap: 0.4rem; padding: 0.25rem 0.85rem 0.85rem; }
 .herausforderung-maneuver-step { min-width: 0; border: 1px solid #94743940; border-radius: 0; background: #fffaf344; }
 .herausforderung-maneuver-step > summary {
@@ -164,11 +143,6 @@
   .herausforderung-maneuver-step > summary { gap: 0.4rem; padding: 0.6rem 0.45rem; }
   .herausforderung-maneuver-outcome { max-width: 6.5rem; overflow-wrap: anywhere; }
 }
-.herausforderung-preview .herausforderung-event { width: 100%; padding: 14px; margin: 12px 0 0; box-shadow: none; }
-.herausforderung-preview .herausforderung-event header { flex-wrap: wrap; gap: 8px; }
-.herausforderung-preview .herausforderung-event header strong { font-size: 15px; }
-.herausforderung-preview .herausforderung-event-progress { flex-basis: 100%; }
-.herausforderung-preview-badge { font-size: 10px; color: #c7b696; }
 .herausforderung-benefits { border-top: 1px solid #b49b7359; padding-top: 14px; }
 .herausforderung-benefits > summary { cursor: pointer; font-size: 13px; color: #594531; }
 .herausforderung-benefits > summary small { display: block; margin: 5px 0 0 16px; font-size: 11px; color: #897257; }
@@ -191,7 +165,6 @@
 .herausforderung-effect-values summary { cursor: pointer; font-size: 12px; color: #75634e; }
 .herausforderung-reward-modifiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding-top: 10px; }
 .herausforderung-reward-error { margin: 0; font-size: 12px; color: #942d27; }
-.herausforderung-reward-teaser { flex: 0 0 100%; color: #d9c48d; font-size: 12px; border-top: 1px solid #c6a05b26; padding-top: 8px; }
 .herausforderung-reward-receipt { color: #d5daad; font-size: 12px; }
 @media (max-width: 960px) {
   .herausforderung-body { grid-template-columns: minmax(0, 1fr); }
@@ -213,11 +186,6 @@
   .herausforderung-approach-content { padding: 12px; }
   .herausforderung-footer { align-items: stretch; flex-direction: column; gap: 8px; padding: 12px 16px; }
   .herausforderung-footer > div { justify-content: flex-end; }
-  .herausforderung-event { padding: 14px; }
-  .herausforderung-event header { flex-wrap: wrap; }
-  .herausforderung-event-progress { flex-basis: 100%; }
-  .herausforderung-path { flex-basis: 100%; }
-  .herausforderung-attempt-btn { margin-left: auto; }
   .herausforderung-reward-grid, .herausforderung-reward-modifiers { grid-template-columns: 1fr 1fr; }
 }
 
@@ -227,8 +195,6 @@
 .herausforderung-audience-people input, .herausforderung-fields .herausforderung-combat-checkbox input { width:16px; height:16px; flex:0 0 16px; padding:0; accent-color:#756947; }
 .herausforderung-combat-effects { display:grid; gap:10px; border-top:1px solid #b49b7366; padding-top:12px; }
 .herausforderung-combat-effects h4 { margin:0; font:13px var(--handbook-display); }
-.herausforderung-scope { font-size:11px; color:#c7b696; }
 
-.herausforderung-head h2, .herausforderung-event h3 { font-family: var(--handbook-display); font-weight: 700; color: var(--handbook-light); }
+.herausforderung-head h2 { font-family: var(--handbook-display); font-weight: 700; color: var(--handbook-light); }
 .herausforderung-card button:enabled:hover, .herausforderung-event button:enabled:hover { filter: brightness(1.09); }
-.herausforderung-event { border: 5px solid transparent; border-image: var(--hb-frame); box-sizing: border-box; }

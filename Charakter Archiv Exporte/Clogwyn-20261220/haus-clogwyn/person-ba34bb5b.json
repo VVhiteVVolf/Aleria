@@ -1,0 +1,129 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:06:55.299Z",
+  "sourcePath": "Charakter Archiv Exporte/Clogwyn-20261220/haus-clogwyn/person-ba34bb5b.json",
+  "character": {
+    "name": "Bleddyn Clogwyn",
+    "title": "Ritter und Fischereimeister",
+    "fraktion": "Haus Clogwyn",
+    "role": "",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Morddwr",
+    "currentLocation": "Morddwr",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-20T15:06:55.299Z",
+    "updatedAt": "2026-12-20T15:06:55.299Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-clogwyn/person-ba34bb5b-v1.jpg",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-clogwyn/person-ba34bb5b-v1.jpg",
+        "emotes": [],
+        "createdAt": "2026-12-20T15:06:55.299Z",
+        "updatedAt": "2026-12-20T15:06:55.299Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": null,
+    "identity": {
+      "worldPersonId": "person--clogwyn--person-ba34bb5b"
+    },
+    "genealogy": {
+      "worldPersonId": "person--clogwyn--person-ba34bb5b",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1694",
+      "death": "",
+      "houseId": "house-clogwyn",
+      "houseName": "Haus Clogwyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-clogwyn",
+          "personId": "person-ba34bb5b",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T15:06:55.299Z",
+          "lastSyncedAt": "2026-12-20T15:06:55.299Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-clogwyn&mode=view&person=person-ba34bb5b",
+          "fingerprint": "{\"name\":\"Bleddyn Clogwyn\",\"title\":\"Ritter und Fischereimeister\",\"birth\":\"1694\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-clogwyn\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-clogwyn/person-ba34bb5b-v1.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"template-person-1pk087a-g2-1\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--template-person-1pk087a-g2-1\",\"name\":\"Morfan Clogwyn\"},{\"personId\":\"template-person-1pk087a-g2-3\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--template-person-1pk087a-g2-3\",\"name\":\"Eirlys\"}],\"partners\":[{\"personId\":\"person-06215afe\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-06215afe\",\"name\":\"Bronwen\"}],\"children\":[{\"personId\":\"person-a721addb\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-a721addb\",\"name\":\"Aled Clogwyn\"},{\"personId\":\"person-0656ad1d\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-0656ad1d\",\"name\":\"Gwennan Clogwyn\"},{\"personId\":\"person-a0b010c7\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--clogwyn--person-a0b010c7\",\"name\":\"Anwen Clogwyn\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "template-person-1pk087a-g2-1",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clogwyn--template-person-1pk087a-g2-1",
+            "name": "Morfan Clogwyn"
+          },
+          {
+            "personId": "template-person-1pk087a-g2-3",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clogwyn--template-person-1pk087a-g2-3",
+            "name": "Eirlys"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "person-06215afe",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clogwyn--person-06215afe",
+            "name": "Bronwen"
+          }
+        ],
+        "children": [
+          {
+            "personId": "person-a721addb",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clogwyn--person-a721addb",
+            "name": "Aled Clogwyn"
+          },
+          {
+            "personId": "person-0656ad1d",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clogwyn--person-0656ad1d",
+            "name": "Gwennan Clogwyn"
+          },
+          {
+            "personId": "person-a0b010c7",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--clogwyn--person-a0b010c7",
+            "name": "Anwen Clogwyn"
+          }
+        ]
+      }
+    },
+    "id": "person--clogwyn--person-ba34bb5b",
+    "gender": "male",
+    "age": 46
+  }
+}

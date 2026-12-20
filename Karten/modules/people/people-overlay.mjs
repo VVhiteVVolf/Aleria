@@ -1,6 +1,6 @@
-import { createPlaceRosterLayer } from '../place-roster/place-roster-layer.mjs?v=20261129-narrow-portraits';
+import { createPlaceRosterLayer } from '../place-roster/place-roster-layer.mjs?v=20261220-wohnorte';
 import { createRosterPortrait, createRosterList } from '../place-roster/place-roster-members.mjs';
-import { peopleGroups } from './people-model.mjs';
+import { peopleGroups } from './people-model.mjs?v=20261220-wohnorte';
 
 export function mountPeopleOverlay(runtime, config, root = document) {
   const { groups, scope, label, narrowPortraits } = config?.peopleLayer || {};
@@ -17,6 +17,7 @@ export function mountPeopleOverlay(runtime, config, root = document) {
   toggle.type = 'button'; toggle.id = 'lb-people'; toggle.className = 'tbtn people-toggle place-roster-toggle';
   toggle.textContent = label || 'Personen'; toggle.setAttribute('aria-pressed', 'false');
   toggle.title = places ? 'Personen an den ihnen zugeordneten Orten ein- oder ausblenden' : 'Bewohner an ihren Wohnhäusern ein- oder ausblenden';
+  if (scope === 'residences') toggle.title = 'Bewohner an ihren Wohnhäusern und Abgeordnete an ihrer Station anzeigen';
   controls.append(toggle);
   const preferenceKey = `aleria.karto.people.${config.mapId}`;
   let enabled = false, frame;

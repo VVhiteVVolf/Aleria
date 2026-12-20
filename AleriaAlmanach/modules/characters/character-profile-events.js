@@ -217,10 +217,27 @@ document.addEventListener('drop', event => {
   void importCharacterAvatarLinks(rawValue);
 });
 
+async function showLinkedCharacterPortrait(image) {
+  const id = _editingChar;
+  const src = image.getAttribute('src');
+  if (!id || image.srcset || !/^https?:\/\//i.test(src)) return;
+  const character = getCharacterById(id);
+  if (!character?.genealogy?.sources?.length) return;
+  if (image.id && character.portrait !== src) return;
+  const { getImportedPortraitFallback } = await import('../character-genealogy/genealogy-mapping.js?v=20261220-portrait-v1');
+  if (!image.isConnected || id !== _editingChar || image.getAttribute('src') !== src) return;
+  const path = getImportedPortraitFallback(character);
+  if (path) image.srcset = path;
+}
+
 // Image load/error events do not bubble. Capture them in one delegated listener
 // so previews report failures without delaying storage or adding inline handlers.
 document.addEventListener('error', event => {
   const preview = event.target;
+  if (preview.matches?.('#cp-portrait-img, #cp-portrait-thumb-img, .cp-biography-view .biography-portrait:is(:not([data-portrait-pane]), [data-portrait-pane="0"])')) {
+    void showLinkedCharacterPortrait(preview).catch(error => console.warn('Stammbaumporträt nicht verfügbar.', error));
+    return;
+  }
   if (!preview.matches?.('#cp-emote-grid .emote-slot > img')) return;
   preview.closest('.emote-slot').classList.add('is-image-error');
 }, true);

@@ -1,11 +1,14 @@
 import { escapeHtml as e } from '../shared/country-workbench/render.mjs';
-import { targetName } from './assignment-view.mjs';
+import { renderTargetOptions, targetName } from './assignment-view.mjs';
+import { observeMapLabels } from '../shared/map-label-layout.mjs';
 
 export function createVenalysMap({ root, targets, districts, houses, geometry, getDraft, onTarget }) {
   const mappedTargets = targets.filter(target => Array.isArray(target.point));
   const dialog = root.querySelector('#map-dialog');
   const surfaces = [...root.querySelectorAll('[data-role="map-surface"]')];
   const districtIds = new Set(districts.map(d => d.id));
+  const location = dialog.querySelector('[data-role="map-location"]');
+  const layoutNames = observeMapLabels(surfaces, '.venalys-map-label');
   let mode = 'districts', showNames = true, showCrests = true, zoom = 1, activeTarget = null, trigger;
   const width = geometry.width, height = geometry.height;
 
@@ -20,13 +23,18 @@ export function createVenalysMap({ root, targets, districts, houses, geometry, g
   }
 
   function sizeDialog() {
-    const available = Math.min(window.innerWidth * .92, (window.innerHeight * .92 - 120) * width / height);
+    const tools = dialog.querySelector('.map-zoom').offsetHeight + dialog.querySelector('.dialog-top').offsetHeight;
+    const available = Math.min(window.innerWidth * .92, (window.innerHeight * .92 - tools) * width / height);
     dialog.querySelector('[data-role="map-surface"]').style.width = Math.max(240, available * zoom) + 'px';
     dialog.querySelector('[data-role="zoom-label"]').textContent = zoom === 1 ? 'Ganze Karte' : `${Math.round(zoom * 100)} %`;
+    layoutNames();
   }
 
   function render() {
     const draft = getDraft();
+    const sorted = [...mappedTargets].sort((a, b) => targetName(a, draft).localeCompare(targetName(b, draft), 'de'));
+    location.innerHTML = renderTargetOptions(sorted, draft);
+    location.value = activeTarget || '';
     for (const surface of surfaces) surface.innerHTML = surfaceMarkup(draft, { fullsize: Boolean(surface.closest('dialog')) });
     root.querySelector('[data-role="map-caption"]').textContent = `${districts.length} Stadtbezirke · ${mappedTargets.length - districts.length} Außenorte · Ein Haus kann an mehreren Stellen stehen.`;
     sizeDialog();
@@ -47,6 +55,16 @@ export function createVenalysMap({ root, targets, districts, houses, geometry, g
     surface.addEventListener('click', chooseTarget);
     surface.addEventListener('keydown', chooseTarget);
   }
+  location.addEventListener('change', () => {
+    activeTarget = location.value || null;
+    if (activeTarget) {
+      zoom = Math.max(zoom, 2);
+      showNames = true;
+      root.querySelector('[data-action="toggle-names"]').setAttribute('aria-pressed', 'true');
+    }
+    onTarget(activeTarget);
+    dialog.querySelector('.venalys-map-label.is-active')?.scrollIntoView({ block: 'center', inline: 'center' });
+  });
   dialog.addEventListener('close', () => trigger?.isConnected && trigger.focus({ preventScroll: true }));
   window.addEventListener('resize', sizeDialog);
   return {

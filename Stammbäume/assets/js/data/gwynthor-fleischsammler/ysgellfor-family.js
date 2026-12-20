@@ -1,3 +1,5 @@
+import { householdHistory } from '../caer-ysgellfor/family-stories.js';
+import { birthHouses, nameInTree } from '../caer-ysgellfor/resident-names.js';
 import { createFamilyPerson, createMarriage, createParentages, createMarriedAwayBranch } from '../family-record-builders.js';
 import { createGwynthorRuralFamily } from './family-foundation.js';
 
@@ -32,9 +34,9 @@ function draftRelative(person) {
 const madog = resident({ id: 'madog-ysgellfor', name: 'Madog Ysgellfor', sex: 'male', birth: '1693', houseId,
   lineageRole: 'head', title: 'Burgvogt und Leiter der Vorratsannahme', previousTitle: 'Leiter der Vorratsannahme von Caer Ysgellfor',
   notes: '47 Jahre. Führt die zivile Verwaltung und Vorratsannahme für Gwynthor. Als Burgvogt organisiert er die Annahme und die Weiterfahrt. Der Wachdienst untersteht Hauptmann Rhydric Argall.' });
-const angharad = resident({ id: 'angharad-spouse-ysgellfor', name: 'Angharad', sex: 'female', birth: '1696', houseId: '', familyRole: 'married',
+const angharad = nameInTree(resident({ id: 'angharad-spouse-ysgellfor', name: 'Angharad', sex: 'female', birth: '1696', houseId: '', familyRole: 'married',
   title: 'Hofmeierin für Lager und Ausgabe', previousTitle: 'Verantwortliche für Vorräte und Ausgabe',
-  notes: '44 Jahre. Madogs Ehefrau. Führt die Bestandslisten, organisiert die Einlagerung und bestätigt die Ausgabe. Ihre Herkunftsfamilie ist nicht überliefert.' });
+  notes: '44 Jahre. Madogs Ehefrau. Führt die Bestandslisten, organisiert die Einlagerung und bestätigt die Ausgabe. Ihre Herkunftsfamilie ist nicht überliefert.' }), 'angharad', 4);
 const gwenonwy = resident({ id: 'gwenonwy-ysgellfor', name: 'Gwenonwy Ysgellfor', sex: 'female', birth: '1721', houseId,
   title: 'Schreiberin bei der Vorratsannahme', notes: '19 Jahre. Erfasst Lieferungen und gleicht die Fuhren für Gwynthor mit den Begleitzetteln ab.' });
 const iorwerth = resident({ id: 'iorwerth-ysgellfor', name: 'Iorwerth Ysgellfor', sex: 'male', birth: '1725', houseId,
@@ -63,6 +65,7 @@ const elunedMarriage = createMarriage('marriage-eluned-ysgellfor', eluned.id, el
   { start: '1728', certainty: 'unknown', extensions: draftSource });
 
 const family = createGwynthorRuralFamily({
+  extraHouses: birthHouses([angharad]),
   slug: 'ysgellfor', householdMarriageId: marriage.id, focusPersonId: madog.id,
   description: 'Bürgerliche Rheunwaith-Familie an der kleinen Straßenfestung Caer Ysgellfor. Sie stellt die zivilen Amtsleute für Zoll, Verkehr und die Vorräte auf dem Weg nach Gwynthor.',
   people: [madog, angharad, gwenonwy, iorwerth],
@@ -83,7 +86,7 @@ const family = createGwynthorRuralFamily({
     parentPartnershipId: elunedMarriage.id, targetFamilyId: 'haus-unbekannt', crestFrame: 'iron',
     extensions: { ...draftSource, chartAlignBelowPartnership: true }, notes: 'Entwurf. Eluneds Linie endet in dieser Akte.' })],
   biographyText: '<p>Die Ysgellfor regelten bereits an der alten Zollstelle die Abgaben und den Verkehr. Seit dem Bau bewohnt die bürgerliche Amtsfamilie die Festung, die zu ihren Ehren Caer Ysgellfor heißt. Bei einem Wechsel der Obrigkeit führt sie die zivilen Amtsgeschäfte fort.</p><p>Die Festung nimmt Gemüse, Fleisch, Obst, Holz, Felle, Weizen und weiteres Getreide aus dem Umland und von den Lieferwegen aus Bronhir und Bronfelen an. Von hier gehen die gebündelten Transporte nach Gwynthor.</p>',
-  historyText: '<p>Madog Ysgellfor führt als Burgvogt die Vorratsannahme. Angharad hält als Hofmeierin Lagerung und Ausgabe zusammen. Rhiwallon verwaltet Zoll und Abgaben. Gwenonwy führt die Lieferlisten, Iorwerth lernt die Arbeit im Lager.</p><p>Seit 1738 obliegt die Burg dem Statthalter und Hauptmann Rhydric Argall. Er übernahm das Amt nach dem Tod des früheren Burgherrn. Der zivile Dienst der Familie blieb bestehen.</p>',
+  historyText: householdHistory('Ysgellfor', '<p>Madog Ysgellfor führt als Burgvogt die Vorratsannahme. Angharad hält als Hofmeierin Lagerung und Ausgabe zusammen. Rhiwallon verwaltet Zoll und Abgaben. Gwenonwy führt die Lieferlisten, Iorwerth lernt die Arbeit im Lager.</p><p>Seit 1738 obliegt die Burg dem Statthalter und Hauptmann Rhydric Argall. Er übernahm das Amt nach dem Tod des früheren Burgherrn. Der zivile Dienst der Familie blieb bestehen.</p>'),
   works: ['Zoll, Abgaben und Ladungslisten an der Hauptstraße.', 'Zwischenlagerung und Ausgabe der gemeldeten Vorräte.',
     'Zusammenstellen der Fuhren nach Gwynthor und Abstimmung mit dem Hauptmann.'],
   documents: [{ title: 'Rhydric Argall · Stammbaum', text: 'Statthalter und Hauptmann von Caer Ysgellfor.',
@@ -94,8 +97,8 @@ export const YSGELLFOR_FAMILY = Object.freeze({
   ...family,
   extensions: {
     ...family.extensions,
-    sourceRevision: 3,
-    sourceNote: `${family.extensions.sourceNote} Ortsausarbeitung vom 29. November 2026. Eigene Entwurfsporträts für Idwal, Tewdwr und Eluned sowie für die drei bisher unbebilderten Ehepartner. Namen und Herkunftsfamilien der drei Ehepartner bleiben offen.`
+    sourceRevision: 4, registryManagedEntitySourceRevision: 3,
+    sourceNote: `${family.extensions.sourceNote} Ortsausarbeitung vom 29. November 2026. Eigene Entwurfsporträts für Idwal, Tewdwr und Eluned sowie für die drei bisher unbebilderten Ehepartner. Ergänzung vom 20. Dezember 2026. Angharad stammt aus der Familie Glanfaen.`
   }
 });
 

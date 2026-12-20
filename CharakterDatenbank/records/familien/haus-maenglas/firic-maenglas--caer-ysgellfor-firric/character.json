@@ -1,0 +1,754 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-firric",
+  "slug": "firic-maenglas",
+  "identity": {
+    "name": "Firic Maenglas",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-firric"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-maenglas",
+      "label": "Familie Maenglas"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-maenglas",
+        "familyTitle": "Familie Maenglas",
+        "personId": "firric-maenglas",
+        "worldPersonId": "caer-ysgellfor-firric",
+        "houseId": "house-maenglas",
+        "houseName": "Familie Maenglas",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-maenglas&mode=view&person=firric-maenglas",
+        "fingerprint": "{\"name\":\"Firic Maenglas\",\"title\":\"Kerkermeister\",\"birth\":\"1688\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-maenglas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"lleuric-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--lleuric-maenglas\",\"name\":\"Lleuric Maenglas\"},{\"personId\":\"ellys-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--ellys-maenglas\",\"name\":\"Ellys Maenglas\"}],\"partners\":[{\"personId\":\"partner-firric-maenglas\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--partner-firric-maenglas\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"dyror-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--dyror-maenglas\",\"name\":\"Dyror Maenglas\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-firric",
+      "documentIds": [
+        "caer-ysgellfor-firric",
+        "caer-ysgellfor-firric",
+        "caer-ysgellfor-firric"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-firric",
+          "createdAt": "",
+          "updatedAt": ""
+        },
+        {
+          "documentId": "caer-ysgellfor-firric",
+          "createdAt": "",
+          "updatedAt": "2026-11-28T21:30:00.000Z"
+        },
+        {
+          "documentId": "caer-ysgellfor-firric",
+          "createdAt": "",
+          "updatedAt": "2026-12-20T15:35:41.244Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-maenglas",
+        "personId": "firric-maenglas",
+        "worldPersonId": "caer-ysgellfor-firric",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-maenglas&mode=view&person=firric-maenglas"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/firric.json",
+    "sourceExportedAt": "2026-12-20T15:35:41.244Z",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-firric",
+      "caer-ysgellfor-firric",
+      "caer-ysgellfor-firric"
+    ],
+    "contentHash": "344dd4d26dbac9a4c06c755555f2b2aa717301317aae5a610c22c161e6578ef8"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-firric",
+        "name": "Firic",
+        "title": "Kerkermeister",
+        "role": "Kerkermeister",
+        "gender": "männlich",
+        "age": 52,
+        "birth": "1688",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+        "bio": "Firic führt den kleinen Arrest und nimmt Übergaben auf Anordnung der zuständigen Obrigkeit entgegen. Er hält die Aufenthalte schriftlich fest, achtet auf Wasser und Verpflegung und meldet sich beim Wachvogt.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-firric"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-firric",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Firic",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Firic"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "52 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Kerkermeister"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Caer Ysgellfor"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+            "biographyTitle": "Kerkermeister",
+            "biographyText": "<p>Firic führt den kleinen Arrest und nimmt Übergaben auf Anordnung der zuständigen Obrigkeit entgegen. Er hält die Aufenthalte schriftlich fest, achtet auf Wasser und Verpflegung und meldet sich beim Wachvogt.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Caer Ysgellfor",
+                "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "id": "caer-ysgellfor-firric",
+        "name": "Firic",
+        "updatedAt": "2026-11-28T21:30:00.000Z",
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-02",
+            "name": "Set 02 · Gespräch und Kommunikation",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-01.webp",
+                "label": "Redend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-02.webp",
+                "label": "Gedanke"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-03.webp",
+                "label": "Zuflüsternd"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-04.webp",
+                "label": "Schelmisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-05.webp",
+                "label": "Rufen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-06.webp",
+                "label": "Verkünden"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-07.webp",
+                "label": "Schreiend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-08.webp",
+                "label": "Flirtend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-09.webp",
+                "label": "Zeigend"
+              }
+            ],
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          },
+          {
+            "id": "avatar-caer-ysgellfor-set-03",
+            "name": "Set 03 · Zusätzliche Emotionen",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-01.webp",
+                "label": "Verlegen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-02.webp",
+                "label": "Überheblich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-03.webp",
+                "label": "Fassungslos"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-04.webp",
+                "label": "Verschmitzt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-05.webp",
+                "label": "Triumphierend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-06.webp",
+                "label": "Traurig"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-07.webp",
+                "label": "Angewidert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-08.webp",
+                "label": "Bittend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-09.webp",
+                "label": "Schadenfroh"
+              }
+            ],
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+            "createdAt": "2026-11-28T21:30:00.000Z",
+            "updatedAt": "2026-11-28T21:30:00.000Z"
+          }
+        ],
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "imageSetSchemaVersion": 1,
+        "activeImageSetId": "standard"
+      },
+      {
+        "id": "caer-ysgellfor-firric",
+        "name": "Firic Maenglas",
+        "updatedAt": "2026-12-20T15:35:41.244Z",
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-firric",
+          "sources": [
+            {
+              "familyId": "haus-maenglas",
+              "personId": "firric-maenglas",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-28T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-maenglas&mode=view&person=firric-maenglas",
+              "fingerprint": "{\"name\":\"Firic Maenglas\",\"title\":\"Kerkermeister\",\"birth\":\"1688\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-maenglas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"lleuric-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--lleuric-maenglas\",\"name\":\"Lleuric Maenglas\"},{\"personId\":\"ellys-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--ellys-maenglas\",\"name\":\"Ellys Maenglas\"}],\"partners\":[{\"personId\":\"partner-firric-maenglas\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--partner-firric-maenglas\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"dyror-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--dyror-maenglas\",\"name\":\"Dyror Maenglas\"}]}}"
+            }
+          ],
+          "sex": "male",
+          "status": "alive",
+          "birth": "1688",
+          "death": "",
+          "houseId": "house-maenglas",
+          "houseName": "Familie Maenglas",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "lleuric-maenglas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-maenglas--lleuric-maenglas",
+                "name": "Lleuric Maenglas"
+              },
+              {
+                "personId": "ellys-maenglas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-maenglas--ellys-maenglas",
+                "name": "Ellys Maenglas"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "partner-firric-maenglas",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-maenglas--partner-firric-maenglas",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "children": [
+              {
+                "personId": "dyror-maenglas",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-maenglas--dyror-maenglas",
+                "name": "Dyror Maenglas"
+              }
+            ]
+          }
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Firic Maenglas",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Firic Maenglas"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "52 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Kerkermeister"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Caer Ysgellfor"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+            "biographyTitle": "Kerkermeister",
+            "biographyText": "<p>Firic führt den kleinen Arrest und nimmt Übergaben auf Anordnung der zuständigen Obrigkeit entgegen. Er hält die Aufenthalte schriftlich fest, achtet auf Wasser und Verpflegung und meldet sich beim Wachvogt.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Caer Ysgellfor",
+                "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+              }
+            ]
+          }
+        },
+        "taxonomyPath": "Cenyr"
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-firric",
+    "name": "Firic Maenglas",
+    "title": "Kerkermeister",
+    "role": "Kerkermeister",
+    "gender": "männlich",
+    "age": 52,
+    "birth": "1688",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+    "bio": "Firic führt den kleinen Arrest und nimmt Übergaben auf Anordnung der zuständigen Obrigkeit entgegen. Er hält die Aufenthalte schriftlich fest, achtet auf Wasser und Verpflegung und meldet sich beim Wachvogt.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-firric"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-firric",
+      "sources": [
+        {
+          "familyId": "haus-maenglas",
+          "personId": "firric-maenglas",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-maenglas&mode=view&person=firric-maenglas",
+          "fingerprint": "{\"name\":\"Firic Maenglas\",\"title\":\"Kerkermeister\",\"birth\":\"1688\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-maenglas\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"lleuric-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--lleuric-maenglas\",\"name\":\"Lleuric Maenglas\"},{\"personId\":\"ellys-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--ellys-maenglas\",\"name\":\"Ellys Maenglas\"}],\"partners\":[{\"personId\":\"partner-firric-maenglas\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--partner-firric-maenglas\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"dyror-maenglas\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-maenglas--dyror-maenglas\",\"name\":\"Dyror Maenglas\"}]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1688",
+      "death": "",
+      "houseId": "house-maenglas",
+      "houseName": "Familie Maenglas",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "lleuric-maenglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-maenglas--lleuric-maenglas",
+            "name": "Lleuric Maenglas"
+          },
+          {
+            "personId": "ellys-maenglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-maenglas--ellys-maenglas",
+            "name": "Ellys Maenglas"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-firric-maenglas",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-maenglas--partner-firric-maenglas",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": [
+          {
+            "personId": "dyror-maenglas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-maenglas--dyror-maenglas",
+            "name": "Dyror Maenglas"
+          }
+        ]
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Firic Maenglas",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Firic Maenglas"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "52 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Kerkermeister"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+        "biographyTitle": "Kerkermeister",
+        "biographyText": "<p>Firic führt den kleinen Arrest und nimmt Übergaben auf Anordnung der zuständigen Obrigkeit entgegen. Er hält die Aufenthalte schriftlich fest, achtet auf Wasser und Verpflegung und meldet sich beim Wachvogt.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-02",
+        "name": "Set 02 · Gespräch und Kommunikation",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-01.webp",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-02.webp",
+            "label": "Gedanke"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-03.webp",
+            "label": "Zuflüsternd"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-04.webp",
+            "label": "Schelmisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-05.webp",
+            "label": "Rufen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-06.webp",
+            "label": "Verkünden"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-07.webp",
+            "label": "Schreiend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-08.webp",
+            "label": "Flirtend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-02-v1-09.webp",
+            "label": "Zeigend"
+          }
+        ],
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      },
+      {
+        "id": "avatar-caer-ysgellfor-set-03",
+        "name": "Set 03 · Zusätzliche Emotionen",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-01.webp",
+            "label": "Verlegen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-02.webp",
+            "label": "Überheblich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-03.webp",
+            "label": "Fassungslos"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-04.webp",
+            "label": "Verschmitzt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-05.webp",
+            "label": "Triumphierend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-06.webp",
+            "label": "Traurig"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-07.webp",
+            "label": "Angewidert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-08.webp",
+            "label": "Bittend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-03-v1-09.webp",
+            "label": "Schadenfroh"
+          }
+        ],
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+        "createdAt": "2026-11-28T21:30:00.000Z",
+        "updatedAt": "2026-11-28T21:30:00.000Z"
+      }
+    ],
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/caer-ysgellfor/avatars/firric/set-01-v1-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "imageSetSchemaVersion": 1,
+    "activeImageSetId": "standard",
+    "taxonomyPath": "Cenyr"
+  }
+}

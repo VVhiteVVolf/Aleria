@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/data.json",
-  "revision": 36,
-  "updatedAt": "2026-12-08T06:16:04.990Z",
+  "revision": 45,
+  "updatedAt": "2026-12-20T15:03:45.221Z",
   "state": {
     "pins": [
       {
@@ -188,7 +188,7 @@
           },
           {
             "k": "Bewohner / Gefolge",
-            "v": "Haus Gafyr, seine Ritter, Waffenknechte und Hofbediensteten"
+            "v": "Haus Gafyr, seine Ritter, Waffenknechte und Hofbediensteten sowie der Küstenkommandant Sir Morfan Clogwyn"
           },
           {
             "k": "Aufgaben",
@@ -219,11 +219,15 @@
             "v": "Garyms Hornhelm ist das bedeutende Erbstück der Hausgeschichte"
           }
         ],
-        "text": "**Castell Gafyr** ist der Familiensitz des Ritterfürstenhauses Gafyr unter Duncan Gafyr. Das Heim der Familie steht für den treuen Dienst an den Draigs und ein bodenständiges Verständnis ritterlicher Verantwortung. Von hier aus werden die Angelegenheiten des Hauses und seiner Vasallen betreut. Die Erinnerung an Garym den Gehörnten und seinen überlieferten Hornhelm verbindet die heutige Hofhaltung mit dem Ursprung der Familie.",
+        "text": "**Castell Gafyr** ist der Familiensitz des Ritterfürstenhauses Gafyr unter Duncan Gafyr. Das Heim der Familie steht für den treuen Dienst an den Draigs und ein bodenständiges Verständnis ritterlicher Verantwortung. Von hier aus werden die Angelegenheiten des Hauses und seiner Vasallen betreut. Die Erinnerung an Garym den Gehörnten und seinen überlieferten Hornhelm verbindet die heutige Hofhaltung mit dem Ursprung der Familie.\n\nEin Wohnflügel steht den Clogwyn aus Morddwr zur Verfügung. Sir Morfan Clogwyn lebt als Küstenkommandant der Gafyr überwiegend hier. Seine Angehörigen wohnen bei Besuchen in Gwynthor im selben Flügel.",
         "secret": false,
         "templateId": "militaer",
         "kind": "place",
-        "dominionId": "msa3c53vomlanj"
+        "dominionId": "msa3c53vomlanj",
+        "residentFamilyIds": [
+          "haus-gafyr",
+          "haus-clogwyn"
+        ]
       },
       {
         "id": "muosfghvgpqg",
@@ -6847,7 +6851,7 @@
         "title": "Caer Ysgellfor",
         "cat": "location-festung",
         "kind": "place",
-        "img": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp",
+        "img": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v7.webp",
         "imgLink": "/Karten/karte.html?map=caer-ysgellfor",
         "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-ysgellfor.png",
         "crestLink": "/Stammbäume/Stammbaum.html?family=haus-ysgellfor&mode=view",
@@ -6887,7 +6891,7 @@
           },
           {
             "k": "Befestigung",
-            "v": "Unregelmäßig gezogene Holzpalisade um Durchfahrt und Arbeitsplätze. Steinerne Hauptburg südlich der Straße."
+            "v": "Runde Holzpalisade um Durchfahrt und Arbeitsplätze. Steinerne Hauptburg südlich der Straße."
           },
           {
             "k": "Zustand",
@@ -11680,6 +11684,140 @@
         "text": "",
         "secret": false,
         "templateId": "ruine"
+      },
+      {
+        "id": "gwynthor-anwesen-craig",
+        "x": 0.4503,
+        "y": 0.495,
+        "title": "Anwesen der Craig",
+        "cat": "muosqfkvnxxj",
+        "kind": "place",
+        "img": "",
+        "imgLink": "",
+        "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Craig/craig-wappen-v2.png",
+        "crestLink": "/Familien Häuser und Clans/kleinehaeuser.html?haus=haus-craig",
+        "banner": "/Stammbäume/assets/images/regions/llamreis-ankunft.png",
+        "bannerLink": "",
+        "region": "Bannkreis Gwynthor · Llamreis Ankunft · Celtigerns Wacht",
+        "house": "Haus Craig",
+        "faction": "",
+        "residentFamilyIds": [
+          "haus-craig"
+        ],
+        "table": [
+          {
+            "k": "Name",
+            "v": "Anwesen der Craig"
+          },
+          {
+            "k": "Typ",
+            "v": "Stadtanwesen und Hauptwohnsitz"
+          },
+          {
+            "k": "Untertan",
+            "v": "Haus Gafyr im Ritterdienst"
+          },
+          {
+            "k": "Besitzer",
+            "v": "Haus Craig"
+          },
+          {
+            "k": "Nutzung",
+            "v": "Wohnsitz der Familie und Beispiel ihrer Baukunst"
+          },
+          {
+            "k": "Gebäude / Räume",
+            "v": "Steinerne Wohnflügel mit Treppen, Säulengängen, Innenhöfen und Gärten"
+          },
+          {
+            "k": "Bewohner",
+            "v": "Haus Craig"
+          },
+          {
+            "k": "Oberhaupt",
+            "v": "Sir Deiniol Craig"
+          },
+          {
+            "k": "Lehnsherr der Familie",
+            "v": "Haus Gafyr"
+          },
+          {
+            "k": "Lage",
+            "v": "Gwynthor, nahe Castell Gafyr"
+          },
+          {
+            "k": "Weiterer Sitz",
+            "v": "Carregfael"
+          }
+        ],
+        "text": "**Anwesen der Craig**\n\nDas sorgfältig gefügte Mauerwerk, die kunstvollen Treppen und die Säulengänge zeigen, was die Werkstätten der Craig leisten. Zwischen den Wohnflügeln liegen weite Innenhöfe und gepflegte Gärten. Ihr altes steinernes Herrenhaus in Carregfael hat die Familie behalten.\n\n[URL=/Familien Häuser und Clans/kleinehaeuser.html?haus=haus-craig]Hausseite[/URL] · [URL=/Stammbäume/Stammbaum.html?family=haus-craig&mode=view]Stammbaum[/URL]",
+        "secret": false,
+        "templateId": "gebaeude"
+      },
+      {
+        "id": "gwynthor-anwesen-corn",
+        "x": 0.471,
+        "y": 0.4605,
+        "title": "Anwesen der Corn",
+        "cat": "muosqfkvnxxj",
+        "kind": "place",
+        "img": "",
+        "imgLink": "",
+        "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Corn/corn-wappen-v2.png",
+        "crestLink": "/Familien Häuser und Clans/kleinehaeuser.html?haus=haus-corn",
+        "banner": "/Stammbäume/assets/images/regions/llamreis-ankunft.png",
+        "bannerLink": "",
+        "region": "Bannkreis Gwynthor · Llamreis Ankunft · Celtigerns Wacht",
+        "house": "Haus Corn",
+        "faction": "",
+        "residentFamilyIds": [
+          "haus-corn"
+        ],
+        "table": [
+          {
+            "k": "Name",
+            "v": "Anwesen der Corn"
+          },
+          {
+            "k": "Typ",
+            "v": "Stadtanwesen und Hauptwohnsitz"
+          },
+          {
+            "k": "Untertan",
+            "v": "Haus Gafyr im Ritterdienst"
+          },
+          {
+            "k": "Besitzer",
+            "v": "Haus Corn"
+          },
+          {
+            "k": "Nutzung",
+            "v": "Wohnsitz der Familie in der Nähe ihrer Lehnsherren"
+          },
+          {
+            "k": "Bewohner",
+            "v": "Haus Corn"
+          },
+          {
+            "k": "Oberhaupt",
+            "v": "Sir Cadfan Corn"
+          },
+          {
+            "k": "Lehnsherr der Familie",
+            "v": "Haus Gafyr"
+          },
+          {
+            "k": "Lage",
+            "v": "Gwynthor, nahe Castell Gafyr"
+          },
+          {
+            "k": "Weiterer Sitz",
+            "v": "Mwyncairn"
+          }
+        ],
+        "text": "**Anwesen der Corn**\n\nDie Corn leben heute nahe der Burg ihrer Lehnsherren. Bei den Festen und Turnieren der Gafyr geben ihre Hörner den Ton an. Das Alte Horn darf nur Sir Cadfan Corn als Oberhaupt blasen. Der Stammsitz in Mwyncairn gehört der Familie bis heute.\n\n[URL=/Familien Häuser und Clans/kleinehaeuser.html?haus=haus-corn]Hausseite[/URL] · [URL=/Stammbäume/Stammbaum.html?family=haus-corn&mode=view]Stammbaum[/URL]",
+        "secret": false,
+        "templateId": "gebaeude"
       }
     ],
     "cats": [

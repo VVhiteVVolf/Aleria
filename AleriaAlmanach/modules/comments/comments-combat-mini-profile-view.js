@@ -1,8 +1,8 @@
-import { getCombatProfileSummary, renderCombatProfileResource } from '../combat-status/combat-profile-summary-view.js';
-import { renderCombatArsenalSummary } from '../combat-status/combat-profile-actions-view.js';
+import { getCombatProfileSummary, renderCombatProfileResource } from '../combat-status/combat-profile-summary-view.js?v=20261218-oekonomie-v1';
+import { renderCombatArsenalSummary } from '../combat-status/combat-profile-actions-view.js?v=20261218-oekonomie-v1';
 import { renderCombatProfileAttributes, renderCombatProfileTraits } from '../combat-status/combat-profile-details-view.js';
 import { escapeCombatMarkup as e, formatCombatModifier as signed, renderCombatCondition, renderCombatIcon, safeCombatImage } from '../combat-status/combat-status-view.js';
-import { getCombatConditionIconSource, getCombatResourceDiamond } from '../combat-status/combat-condition-icons.js';
+import { getCombatConditionIconSource } from '../combat-status/combat-condition-icons.js?v=20261218-oekonomie-v1';
 import { getVoluntaryCombatActionBlock } from '../combat/combat-action-permission.js';
 import { summarizeRuleEffects } from '../combat/ui/combat-rule-presentation.js';
 
@@ -46,7 +46,7 @@ function renderResources(profile, { mainResources, otherResources, spellSlots, a
   const actionsBlocked = getVoluntaryCombatActionBlock({ ...profile, conditions, profileActionKind: '' });
   const blocked = new Set(conditions.filter(condition => condition.active !== false).map(condition => condition.blockedResource));
   const pools = (items, extraClass = '') => items.length ? `<ul class="comment-combat-profile-resources ${extraClass}">${items.map(resource =>
-    renderCombatProfileResource(resource, { diamond: getCombatResourceDiamond(resource), blocked: blocked.has(resource.id)
+    renderCombatProfileResource(resource, { blocked: blocked.has(resource.id)
       || Boolean(actionsBlocked && voluntaryIds.has(resource.id)) })).join('')}</ul>` : '';
   const regular = mainResources.filter(resource => regularIds.has(resource.id));
   const rest = mainResources.filter(resource => !regularIds.has(resource.id));

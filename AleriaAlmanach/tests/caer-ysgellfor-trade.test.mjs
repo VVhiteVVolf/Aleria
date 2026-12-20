@@ -16,17 +16,19 @@ const venues = [
   { id: 'caer-ysgellfor-herberge', itemPrices: [85, 65, 120, 40, 35, 15, 25, 110, 85, 20, 120, 85, 50, 60, 25], servicePrices: [90, 230, 100] },
   { id: 'caer-ysgellfor-schmiede', itemPrices: [40, 140, 95, 120, 450], servicePrices: [200, 250, 80] },
   { id: 'caer-ysgellfor-kraemerladen', itemPrices: [600, 60, 100, 200, 25, 150, 30, 20, 200, 50, 100, 50, 100,
-    250, 35, 55, 150, 45, 40, 80, 140, 50, 35, 75], servicePrices: [] }
+    250, 35, 55, 150, 45, 40, 80, 140, 50, 35, 75], servicePrices: [] },
+  { id: 'caer-ysgellfor-sattlerei', itemPrices: [48000, 14500, 5500], servicePrices: [] },
+  { id: 'caer-ysgellfor-baeckerei', itemPrices: [200, 200, 35], servicePrices: [] }
 ];
 const offers = buildModuleOffers(entries, STANDARD_ITEMS);
 
-test('all three private shops project distinct offers at their intended prices', () => {
+test('all five private shops project distinct offers at their intended prices', () => {
   assert.deepEqual(new Set(offers.map(offer => offer.moduleId)), new Set(venues.map(venue => venue.id)));
-  assert.equal(new Set(offers.map(offer => offer.id)).size, 44);
-  assert.equal(new Set(offers.map(offer => offer.image)).size, 44);
+  assert.equal(new Set(offers.map(offer => offer.id)).size, 50);
+  assert.equal(new Set(offers.map(offer => offer.image)).size, 49);
   const localIcons = offers.filter(offer => offer.image.includes('/caer-ysgellfor/goods/'));
-  assert.equal(localIcons.length, 31);
-  assert.equal(localIcons.filter(offer => offer.image.endsWith('-v3.webp')).length, 10);
+  assert.equal(localIcons.length, 32);
+  assert.equal(localIcons.filter(offer => offer.image.endsWith('-v3.webp')).length, 11);
   assert.equal(localIcons.filter(offer => offer.image.endsWith('-v2.webp')).length, 5);
   assert.equal(localIcons.filter(offer => offer.image.endsWith('-v1.webp')).length, 16);
   for (const venue of venues) {
@@ -62,9 +64,9 @@ test('Maesren reuses thirteen standard artworks and definitions beside eleven lo
   assert(local.every(offer => offer.image.includes('/goods/kraemerladen-')));
 });
 
-test('service terms and their six local icons remain separate from inventory goods', async () => {
+test('service terms and their dedicated icons remain separate from inventory goods', async () => {
   const icons = new Set();
-  for (const venue of venues) {
+  for (const venue of [...venues, ...['gestuet','muehle','kueferei'].map(key => ({id:'caer-ysgellfor-'+key,servicePrices:[]}))]) {
     const entry = entries.find(candidate => candidate.id === venue.id);
     assert.deepEqual(readVenueServices(entry).map(service => toMinor(service.unitCopper)), venue.servicePrices);
     const services = entry.pages.find(page => page.guildServicesPage)?.guildServices.services || [];
@@ -74,7 +76,7 @@ test('service terms and their six local icons remain separate from inventory goo
       await access(new URL(`../${service.icon}`, import.meta.url));
     }
   }
-  assert.equal(icons.size, 6);
+  assert.equal(icons.size, 14);
   for (const offer of offers) {
     const path = offer.image.startsWith('/') ? `../..${offer.image}` : `../${offer.image}`;
     await access(new URL(path, import.meta.url));

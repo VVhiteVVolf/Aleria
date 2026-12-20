@@ -112,7 +112,12 @@ function skillSummary(approach) {
 
 function preferredSkillHints(approach) {
   const skills = (approach.preferredSkills || []).map(id => CHECK_DEFINITIONS.find(skill => skill.id === id)).filter(Boolean);
-  return skills.length ? `<span class="skill-icon-list" aria-label="Passende Proben">${skills.map(skill => renderSkillHint(skill, `${describeSkillChoice(skill, { preferred: true })}`)).join('')}</span>` : '<small>Proben wählen</small>';
+  if (!skills.length) return '<small>Proben wählen</small>';
+  const hints = skills.map(skill => {
+    const hint = renderSkillHint(skill, describeSkillChoice(skill, { preferred: true }));
+    return `<span class="herausforderung-skill">${hint}${escapeMarkup(skill.label || skill.name)}</span>`;
+  });
+  return `<span class="skill-icon-list" aria-label="Passende Proben">${hints.join('')}</span>`;
 }
 
 export function updateHerausforderungDraft(event, { actors = [] } = {}) {
@@ -181,6 +186,14 @@ export function setHerausforderungSubmitting(submitting) {
   root.querySelector('[data-herausforderung-submit-label]').textContent = submitting ? 'Wird gespeichert …' : root.dataset.editing === 'true' ? 'Änderungen speichern' : 'Veröffentlichen';
 }
 
+function renderApproachAction({ preview, closed, state, unavailable, comment, approach }) {
+  if (preview) return '<span class="herausforderung-preview-badge">Offen</span>';
+  if (state.solved) return `<span class="herausforderung-solved">${icon('insight')}Aufgedeckt</span>`;
+  if (closed) return '<span class="herausforderung-solved">Versuch abgeschlossen</span>';
+  if (unavailable) return `<span class="herausforderung-solved">${escapeMarkup(unavailable)}</span>`;
+  return `<button type="button" class="herausforderung-button herausforderung-attempt-btn" data-herausforderung-action="attempt" data-comment-id="${escapeMarkup(comment.id || '')}" data-approach-id="${escapeMarkup(approach.approachId)}" aria-label="${escapeMarkup(approach.label)} versuchen">${icon('attempt')}<span>Versuchen</span></button>`;
+}
+
 export function renderHerausforderungComment(comment = {}, index = 0, { preview = false, progress = new Map(), encounter = null, actors = [] } = {}) {
   const event = normalizeHerausforderungEvent(comment.herausforderung || comment);
   const elementType = getSceneElementType(event.elementType);
@@ -193,10 +206,43 @@ export function renderHerausforderungComment(comment = {}, index = 0, { preview 
     const state = getApproachProgress(progress, comment.id, approach.approachId);
     const closed = completion.closed || (approach.attemptLimit && state.attempts >= approach.attemptLimit);
     if (state.solved) solvedCount++;
-    return `<li class="${state.solved ? 'is-solved' : ''}"><div class="herausforderung-path"><span class="herausforderung-path-number">${approachIndex + 1}</span><div><strong>${escapeMarkup(approach.label)}</strong><div class="herausforderung-path-skills">${preferredSkillHints(approach)}${state.attempts ? `<small>${state.attempts} ${state.attempts === 1 ? 'Versuch' : 'Versuche'}</small>` : ''}</div></div></div>${preview ? '<span class="herausforderung-preview-badge">Offen</span>' : closed && !state.solved ? '<span class="herausforderung-solved">Versuch abgeschlossen</span>' : state.solved ? `<span class="herausforderung-solved">${icon('insight')}Aufgedeckt</span>` : unavailable ? `<span class="herausforderung-solved">${escapeMarkup(unavailable)}</span>` : `<button type="button" class="herausforderung-button herausforderung-attempt-btn" data-herausforderung-action="attempt" data-comment-id="${escapeMarkup(comment.id || '')}" data-approach-id="${escapeMarkup(approach.approachId)}" aria-label="${escapeMarkup(approach.label)} versuchen">${icon('attempt')}<span>Versuchen</span></button>`}${rewardSummary(approach.rewards) ? `<div class="herausforderung-reward-teaser">Belohnung: ${escapeMarkup(rewardSummary(approach.rewards))}</div>` : ''}${!preview ? renderChallengeProgressResult(state, { closed }) : ''}</li>`;
+    const reward = rewardSummary(approach.rewards);
+    const action = renderApproachAction({ preview, closed, state, unavailable, comment, approach });
+    return `<li class="${state.solved ? 'is-solved' : ''}">
+      <div class="herausforderung-path">
+        <span class="herausforderung-path-number">${approachIndex + 1}</span>
+        <div><strong>${escapeMarkup(approach.label)}</strong>
+          <div class="herausforderung-path-skills">${preferredSkillHints(approach)}${state.attempts ? `<small>${state.attempts} ${state.attempts === 1 ? 'Versuch' : 'Versuche'}</small>` : ''}</div>
+        </div>
+      </div>
+      ${action}
+      ${reward ? `<div class="herausforderung-reward-teaser">Belohnung: ${escapeMarkup(reward)}</div>` : ''}
+      ${!preview ? renderChallengeProgressResult(state, { closed }) : ''}
+    </li>`;
   }).join('');
   const narrative = event.elementType === 'narration';
-  return `${divider}<section class="herausforderung-event" data-scene-element-type="${event.elementType}"><header>${renderSceneElementIcon(event.elementType)}<div><small>${elementType.label}</small><strong>${escapeMarkup(event.title)}</strong></div>${narrative ? '<span class="herausforderung-event-progress">Zum Betrachten</span>' : `<span class="herausforderung-event-progress">${completion.closed ? completion.solved ? 'Abgeschlossen' : 'Reaktion abgeschlossen' : `${solvedCount}/${event.approaches.length} aufgedeckt`}</span>`}${!preview && comment.id ? `<button type="button" class="herausforderung-button herausforderung-edit-btn" data-herausforderung-action="edit" data-comment-id="${escapeMarkup(comment.id)}" aria-label="${elementType.label} bearbeiten">Bearbeiten</button>` : ''}</header>${narrative ? '' : `<p class="herausforderung-scope">${escapeMarkup(audienceLabel)}${event.combatBound ? " · An diesen Kampf gebunden" : ""}</p>`}${renderChallengeSceneImage(event.sceneImage, event.title)}${event.publicDescription ? `<p class="herausforderung-description">${escapeMarkup(event.publicDescription)}</p>` : ''}${renderSceneElementReaction(event.reaction)}${narrative ? '<p class="scene-element-narrative-note">Ein Moment der Geschichte. Keine Reaktion erforderlich.</p>' : ''}${event.approaches.some(approach => approach.outcomeTable?.length) ? '<p class="herausforderung-outcome-note">Eine Probe, eine Ergebnisstufe. Wähle eine der angebotenen Proben.</p>' : ''}${approaches ? `<ul class="herausforderung-approach-list">${approaches}</ul>` : ''}${event.elementType === 'item' && !preview && !completion.closed ? `<button type="button" class="herausforderung-button scene-element-touch" data-scene-element-action="open" data-scene-element-id="${escapeMarkup(comment.id)}">Mit dem Gegenstand interagieren</button>` : ''}</section>`;
+  const progressLabel = narrative ? 'Zum Betrachten' : completion.closed
+    ? (completion.solved ? 'Abgeschlossen' : 'Reaktion abgeschlossen')
+    : `${solvedCount}/${event.approaches.length} aufgedeckt`;
+  const showProgress = !narrative && !completion.closed && event.approaches.length > 0;
+  return `${divider}<section class="herausforderung-event" data-scene-element-type="${event.elementType}">
+    <header>
+      ${renderSceneElementIcon(event.elementType)}
+      <div><small>${elementType.label}</small><strong>${escapeMarkup(event.title)}</strong></div>
+      <span class="herausforderung-event-progress">${progressLabel}
+        ${showProgress ? `<progress value="${solvedCount}" max="${event.approaches.length}" aria-label="Aufgedeckte Lösungswege"></progress>` : ''}
+      </span>
+      ${!preview && comment.id ? `<button type="button" class="herausforderung-button herausforderung-edit-btn" data-herausforderung-action="edit" data-comment-id="${escapeMarkup(comment.id)}" aria-label="${elementType.label} bearbeiten">Bearbeiten</button>` : ''}
+    </header>
+    ${narrative ? '' : `<p class="herausforderung-scope">${escapeMarkup(audienceLabel)}${event.combatBound ? " · An diesen Kampf gebunden" : ""}</p>`}
+    ${renderChallengeSceneImage(event.sceneImage, event.title)}
+    ${event.publicDescription ? `<p class="herausforderung-description">${escapeMarkup(event.publicDescription)}</p>` : ''}
+    ${renderSceneElementReaction(event.reaction)}
+    ${narrative ? '<p class="scene-element-narrative-note">Ein Moment der Geschichte. Keine Reaktion erforderlich.</p>' : ''}
+    ${event.approaches.some(approach => approach.outcomeTable?.length) ? '<p class="herausforderung-outcome-note">Eine Probe, eine Ergebnisstufe. Wähle eine der angebotenen Proben.</p>' : ''}
+    ${approaches ? `<ul class="herausforderung-approach-list">${approaches}</ul>` : ''}
+    ${event.elementType === 'item' && !preview && !completion.closed ? `<button type="button" class="herausforderung-button scene-element-touch" data-scene-element-action="open" data-scene-element-id="${escapeMarkup(comment.id)}">Mit dem Gegenstand interagieren</button>` : ''}
+  </section>`;
 }
 
 export const herausforderungUiInternals = Object.freeze({ escapeMarkup });

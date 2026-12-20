@@ -1,0 +1,202 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-zimmerei",
+      "title": "Zimmerer und Baumeister",
+      "subtitle": "Holzbau und Bauleitung",
+      "type": "Werkplatz der Burg",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zimmerei.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zimmerei.webp",
+      "icon": "⌂",
+      "symbol": "/Karten/assets/icons/orte/zimmermann.png",
+      "stamp": "Zimmerer und Baumeister",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--craigddu--cyran-craigddu",
+        "person--haus-cefnlas--brenan-cefnlas",
+        "person--haus-cefnlas--cyrwyn-cefnlas"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Zimmerer und Baumeister",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zimmerei.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Zuständig",
+              "Brenan Cefnlas"
+            ],
+            [
+              "Aufgabe",
+              "Holzbau und Bauleitung"
+            ],
+            [
+              "Bauaufsicht",
+              "Cyran Craigddu aus Gwynthor"
+            ],
+            [
+              "Werkplatz",
+              "Helles Gebäude südöstlich der Hauptstraße"
+            ],
+            [
+              "Auftrag",
+              "Tragwerk und Dach des großen Lagerhauses"
+            ],
+            [
+              "Bauherr",
+              "Burg Caer Ysgellfor"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Auf dem Werkplatz am großen hellen Gebäude richtet Brenan Cefnlas mit seinem Sohn Cyrwyn die Balken für das Lagerhaus auf der anderen Straßenseite zu. Cyran Craigddu aus Gwynthor prüft die Ausführung.</p><p>Auf dem Abbundplatz passen Vater und Sohn die Verbindungen am Boden ein. Zu jedem Balken gehört ein Gegenstück auf der Baustelle. Erst wenn die Kerben zusammenpassen, geht das Holz auf die andere Straßenseite. Die Bauleute reisen für diesen Auftrag an.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-lagerhaus-bau\">Baustelle des Lagerhauses</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-zimmerei&amp;thread=caer-ysgellfor-zimmerei%3A%3Asession%3Acaer-ysgellfor-zimmerei\">Auf dem Abbundplatz</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Zimmerer und Baumeister",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Zimmerer und Baumeister",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Holzbau und Bauleitung",
+            "emblem": "/Karten/assets/icons/orte/zimmermann.png",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Werkplatz der Burg",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zimmerei.webp",
+            "description": "<p>Cyran gibt die Maße frei. Brenan teilt die Arbeit am Holz ein und prüft zusammen mit seinem Sohn Cyrwyn die Verbindungen vor dem Aufrichten.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Zuständig",
+                "value": "Brenan Cefnlas"
+              },
+              {
+                "label": "Aufgabe",
+                "value": "Holzbau und Bauleitung"
+              },
+              {
+                "label": "Bauaufsicht",
+                "value": "Cyran Craigddu aus Gwynthor"
+              },
+              {
+                "label": "Werkplatz",
+                "value": "Helles Gebäude südöstlich der Hauptstraße"
+              },
+              {
+                "label": "Auftrag",
+                "value": "Tragwerk und Dach des großen Lagerhauses"
+              },
+              {
+                "label": "Bauherr",
+                "value": "Burg Caer Ysgellfor"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "zimmerei",
+                "label": "Zimmerer und Baumeister",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Bauaufsicht aus Gwynthor",
+                    "nodes": [
+                      {
+                        "id": "zimmerei-cyran-craigddu",
+                        "title": "Cyran Craigddu",
+                        "subtitle": "Baubeauftragter aus Gwynthor",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-craigddu/cyran-craigddu-v1.webp",
+                        "text": "<p>Cyran Craigddu prüft den Bauplan und die Ausführung des neuen Lagerhauses. Der Baumeister kommt zur Abnahme der einzelnen Arbeiten aus Gwynthor.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--craigddu--cyran-craigddu\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=craigddu&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Leitung der Zimmerleute",
+                    "nodes": [
+                      {
+                        "id": "zimmerei-brenan-cefnlas",
+                        "title": "Brenan Cefnlas",
+                        "subtitle": "Leiter der Zimmerleute",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenan-cefnlas.webp",
+                        "text": "<p>Brenan Cefnlas leitet den Abbund auf dem Werkplatz der Burg und das Aufrichten der Balken am Lagerhaus. Sein Sohn Cyrwyn begleitet ihn auf diesem Auftrag.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-cefnlas--brenan-cefnlas\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-cefnlas&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Abbund und Holzverbindungen",
+                    "nodes": [
+                      {
+                        "id": "zimmerei-cyrwyn-cefnlas",
+                        "title": "Cyrwyn Cefnlas",
+                        "subtitle": "Zimmergeselle",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwyn-cefnlas.webp",
+                        "text": "<p>Cyrwyn zeichnet die Balken an und schneidet die Zapfen zu. Gemeinsam mit seinem Vater Brenan prüft er die Verbindungen und richtet die Binder auf.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-cefnlas--cyrwyn-cefnlas\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-cefnlas&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Auf dem Abbundplatz",
+          "commentThreadKey": "caer-ysgellfor-zimmerei",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zimmerei.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "person--craigddu--cyran-craigddu",
+            "person--haus-cefnlas--brenan-cefnlas",
+            "person--haus-cefnlas--cyrwyn-cefnlas"
+          ],
+          "sessionIntro": "<p>Cyrwyn legt den Winkel ein zweites Mal an. Der Zapfen stimmt, doch das Zeichen auf dem Holz gehört zum nächsten Binder. Brenan hält den Wagen an. Cyran breitet seinen Riss auf der Werkbank aus und bittet euch, die Kerbe am anderen Balkenende zu beschreiben.</p><p><strong>Hier anzutreffen</strong> Cyran Craigddu, Brenan Cefnlas, Cyrwyn Cefnlas.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Werkplatz der Burg · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

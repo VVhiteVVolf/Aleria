@@ -1,0 +1,75 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/peren.json",
+  "character": {
+    "id": "caer-ysgellfor-peren",
+    "name": "Peren Nanthelyn",
+    "title": "Bäckergeselle",
+    "role": "Bäckergeselle",
+    "gender": "männlich",
+    "age": 20,
+    "birth": "1720",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/peren.webp",
+    "bio": "Peren heizt den Ofen für seine Mutter Gwenia. Das Reisebrot vertraut sie ihm ganz an. Er hofft, eines Tages die Backstube zu übernehmen.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-peren"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-peren",
+      "sources": []
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Peren Nanthelyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Peren Nanthelyn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "20 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Bäckergeselle"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Bäckerei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Windmühle des Müllers"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/peren.webp",
+        "biographyTitle": "Bäckergeselle",
+        "biographyText": "<p>Peren heizt den Ofen für seine Mutter Gwenia. Das Reisebrot vertraut sie ihm ganz an. Er hofft, eines Tages die Backstube zu übernehmen.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Bäckerei",
+            "text": "Brot für die Burg und die Reisenden",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-baeckerei"
+          },
+          {
+            "title": "Windmühle des Müllers",
+            "text": "Getreide zu Mehl mahlen",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+          }
+        ]
+      }
+    }
+  }
+}

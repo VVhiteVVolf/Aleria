@@ -1,0 +1,212 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-kueferei",
+      "title": "Küferei",
+      "subtitle": "Fässer und Bottiche",
+      "type": "Küferei und Fassbinderei",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/kueferei.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/kueferei.webp",
+      "icon": "⌂",
+      "symbol": "/Karten/assets/icons/orte/brauer.png",
+      "stamp": "Küferei",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "caer-ysgellfor-dyric",
+        "caer-ysgellfor-avelena"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Küferei",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/kueferei.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Zuständig",
+              "Dyric und Avelena Porthonnen"
+            ],
+            [
+              "Aufgabe",
+              "Fässer und Bottiche"
+            ],
+            [
+              "Lage",
+              "An der nördlichen Palisade"
+            ],
+            [
+              "Material",
+              "Dauben, Fassböden und Reifen"
+            ],
+            [
+              "Abnahme",
+              "Briallen Porthonnen am Lagerhof"
+            ],
+            [
+              "Haushalt",
+              "Dyric, Avelena und Tochter Gwenys"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>An der nördlichen Palisade binden Dyric und Avelena Fässer für den Lagerhof. Vor der nächsten Fuhre tauschen sie schadhafte Dauben aus und ziehen lose Reifen nach. Ihre Tochter Gwenys wohnt mit ihnen an der Werkstatt.</p><p>Dyric lernte am Hafen von Gwynthor, wie man ein Fass auch nach einer langen Fahrt dicht hält. Hier kommen die schadhaften Gebinde vom unteren Lagerhof zurück. Lleuar zeigt seinem Bruder die undichten Stellen. Erst nach der Wasserprobe nimmt Briallen ein repariertes Fass wieder an.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-porthonnen&amp;mode=view\">Zum Stammbaum der Porthonnen</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-vorratshof\">Lagerhof und Warenannahme</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-lagerhaus-bau\">Das neue Lagerhaus</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kueferei&amp;thread=caer-ysgellfor-kueferei%3A%3Asession%3Acaer-ysgellfor-kueferei\">Bei der Wasserprobe</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Küferei",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Küferei",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Fässer und Bottiche",
+            "emblem": "/Karten/assets/icons/orte/brauer.png",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Küferei und Fassbinderei",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/kueferei.webp",
+            "description": "<p>Dyric und Avelena führen die Küferei gemeinsam. Er bindet die großen Transportfässer und erneuert Böden und Reifen. Sie wählt die Dauben aus und fertigt die kleineren Bottiche.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Zuständig",
+                "value": "Dyric und Avelena Porthonnen"
+              },
+              {
+                "label": "Aufgabe",
+                "value": "Fässer und Bottiche"
+              },
+              {
+                "label": "Lage",
+                "value": "An der nördlichen Palisade"
+              },
+              {
+                "label": "Material",
+                "value": "Dauben, Fassböden und Reifen"
+              },
+              {
+                "label": "Abnahme",
+                "value": "Briallen Porthonnen am Lagerhof"
+              },
+              {
+                "label": "Haushalt",
+                "value": "Dyric, Avelena und Tochter Gwenys"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "kueferei",
+                "label": "Küferei",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Gemeinsame Werkstattleitung",
+                    "columns": 2,
+                    "nodes": [
+                      {
+                        "id": "kueferei-dyric",
+                        "title": "Dyric Porthonnen",
+                        "subtitle": "Küfermeister und Werkstattinhaber",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyric.webp",
+                        "text": "<p>Dyric lernte das Fassbinden am Hafen von Gwynthor. Auch an einem dichten Fass tauscht er einen angefaulten Boden aus. Seine ältere Schwester Briallen nimmt die Fässer am Lagerhof ab.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-dyric\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-porthonnen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      },
+                      {
+                        "id": "kueferei-avelena",
+                        "title": "Avelena Porthonnen",
+                        "subtitle": "Küferin und Werkstattinhaberin",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelena.webp",
+                        "text": "<p>Die jüngste Tochter von Cyran und Neria Coedlas kennt sich mit Holz aus. Sie sucht die Dauben für die Fässer aus und setzt kleinere Bottiche selbst zusammen. Die Küferei gehört ihr und ihrem Mann Dyric. Geburtsfamilie Coedlas.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-avelena\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-porthonnen&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "kueferei-dienste",
+          "pageTitle": "Fässer und Bottiche",
+          "guildServicesPage": true,
+          "guildServices": {
+            "title": "Fässer und Bottiche",
+            "introduction": "<p>Dyric und Avelena fertigen Gebinde für Vorräte und Warenfahrten.</p>",
+            "services": [
+              {
+                "title": "Ein neues Gebinde binden",
+                "description": "<p>Avelena wählt die Dauben und fertigt die kleinen Bottiche. Dyric passt den Fassboden ein und treibt die Reifen auf.</p>",
+                "icon": "./assets/caer-ysgellfor/services/fassbindung-v1.webp",
+                "scope": "Fass oder Bottich nach Maß",
+                "terms": "Preis und Abholung nach Größe und Holzbedarf"
+              },
+              {
+                "title": "Undichte Fässer ausbessern",
+                "description": "<p>Dyric prüft Boden und Dauben, ersetzt schadhaftes Holz und zieht die Reifen nach. Vor der Rückgabe folgt die Wasserprobe.</p>",
+                "icon": "./assets/caer-ysgellfor/services/fassreparatur-v1.webp",
+                "scope": "Ein leeres Gebinde",
+                "terms": "Nach Prüfung der schadhaften Stellen"
+              }
+            ],
+            "process": "<p>Bringt ein Muster oder die Maße des vorhandenen Fasses mit. Für eine Reparatur zeigt der Fuhrmann, wo das Holz Feuchtigkeit durchlässt.</p>",
+            "conditions": "<p>Gebinde für den unteren Lagerhof gehen nach der Probe zurück an Briallen.</p>"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Bei der Wasserprobe",
+          "commentThreadKey": "caer-ysgellfor-kueferei",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/kueferei.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-dyric",
+            "caer-ysgellfor-avelena"
+          ],
+          "sessionIntro": "<p>Am unteren Reifen des frisch gefüllten Fasses sammelt sich ein Tropfen. Avelena fährt mit dem Finger eine Fuge entlang. Dyric legt den Schlegel ab und sieht zur Tür. „Wann fährt der Wagen? Wenn ihr den Bottich dort mitnehmt, bekomme ich den Boden bis zur Rückfahrt wieder dicht.“</p><p><strong>Hier anzutreffen</strong> Dyric Porthonnen, Avelena Porthonnen.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Küferei und Fassbinderei · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

@@ -42,7 +42,7 @@ export function iconCategory(source, defaultCategory) {
   const [, folder, set, sub] = source.split('/');
   if (folder === 'Zauber Icons') {
     if (set === 'Oblivion Style') return 'Magie · Oblivion';
-    return ({ 'Spell Icons': 'Magie · Baldur’s Gate', 'Condition Icons': 'Zustände',
+    return ({ 'Spell Icons': 'Magie · Baldur’s Gate', 'Condition Icons': 'Zustände', Ressourcen: 'Ressourcen · Baldur’s Gate',
       'Würfel Icons': 'Würfel', 'Waffentypen': 'Ausrüstung', 'Schadensarten': 'Schadensarten'
     })[sub] || 'Aktionen & Ressourcen';
   }

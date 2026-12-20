@@ -1,3 +1,5 @@
+import { householdHistory } from './family-stories.js';
+import { birthHouses, nameInTree } from './resident-names.js';
 import { createFamilyPerson, createMarriage, createParentages } from '../family-record-builders.js';
 import { createGwynthorRuralFamily } from '../gwynthor-fleischsammler/family-foundation.js';
 import { replaceSourceManagedFieldValues } from '../source-family-field-upgrade.js';
@@ -104,10 +106,12 @@ export const GWENITHEN_LOCAL_PERSONS = Object.freeze([
   sioned,
   ...[rhunedd, aderys, sionedSpouse, ...sionedChildren, rhuneddSpouse, ...rhuneddChildren].map(person => {
     const key = person.worldPersonId.slice(worldPersonPrefix.length);
-    return replaceSourceManagedFieldValues(person, { portrait: `${art}/portraits/${key}.webp` }, portraitRevision);
+    const illustrated = replaceSourceManagedFieldValues(person, { portrait: `${art}/portraits/${key}.webp` }, portraitRevision);
+    return person.familyRole === 'married' ? nameInTree(illustrated, key, 5) : illustrated;
   })
 ]);
 const family = createGwynthorRuralFamily({
+  extraHouses: birthHouses(GWENITHEN_LOCAL_PERSONS),
   locality: GWENITHEN_LOCALITY,
   description: 'Bürgerliche Wirtsfamilie in der Ährengarbe an der Durchgangsstraße von Caer Ysgellfor.',
   focusPersonId: sioned.id,
@@ -121,14 +125,14 @@ const family = createGwynthorRuralFamily({
     people: [father], partnerships: [parents],
     parentages: createParentages([sioned.id, rhunedd.id], parents.participantIds, parents.id),
     lineageChildIds: [aderys.id],
-    sourceNote: 'Ortsausbau und Folgeauftrag vom 29. November 2026. Sioned und Rhunedd haben je eine Ehe und Kinder, die in der Ährengarbe mithelfen. Die Namen und Geburtsjahre der Kinder, die Geburtsjahre der Ehepartner, die Heiratsjahre und die Aufgabenverteilung sind Entwurf. Name und Herkunft der Ehepartner sowie die frühen Generationen sind offen. Geburtsjahr des verstorbenen Vaters und sein Heiratsjahr bleiben Entwurf.'
+    sourceNote: 'Ortsausbau und Folgeauftrag vom 29. November 2026. Sioned und Rhunedd haben je eine Ehe und Kinder, die in der Ährengarbe mithelfen. Die Namen und Geburtsjahre der Kinder, die Geburtsjahre der Ehepartner, die Heiratsjahre und die Aufgabenverteilung sind Entwurf. Ergänzung vom 20. Dezember 2026. Dyren stammt aus der Familie Rhoslan, Maelin aus der Familie Maesren. Geburtsjahr des verstorbenen Vaters und sein Heiratsjahr bleiben Entwurf.'
   },
   biographyText: '<p>Die Gwenithen wohnen in der Herberge Zur Ährengarbe am südwestlichen Zugang nach Caer Ysgellfor. Die Geschwister Sioned und Rhunedd betreiben das Haus mit ihren Ehepartnern und Kindern. Ihre Mutter Aderys führt Vorräte und Wäsche.</p>',
-  historyText: '<p>Sioned leitet die Küche, ihr Mann kümmert sich um Lieferungen, Holz und Hof. Elen hilft in der Küche, Iwan holt Wasser und Holz, und Nia deckt die Tische und richtet das Brot.</p><p>Rhunedd führt den Ausschank und empfängt die Gäste. Seine Frau prüft die Kammer und macht mit ihm die Abrechnung. Bedwyr sortiert Becher und Löffel, Iestyn faltet mit Aderys die Servietten. Die Angestellten Ifan und Llinos kümmern sich um Gastpferde sowie um Schank- und Zimmerdienst.</p>',
+  historyText: householdHistory('Gwenithen', '<p>Sioned leitet die Küche, ihr Mann Dyren kümmert sich um Lieferungen, Holz und Hof. Elen hilft in der Küche, Iwan holt Wasser und Holz, und Nia deckt die Tische und richtet das Brot.</p><p>Rhunedd führt den Ausschank und empfängt die Gäste. Seine Frau Maelin prüft die Kammer und macht mit ihm die Abrechnung. Bedwyr sortiert Becher und Löffel, Iestyn faltet mit Aderys die Servietten. Die Angestellten Ifan und Llinos kümmern sich um Gastpferde sowie um Schank- und Zimmerdienst.</p>'),
   works: ['Bewirtung für Reisende und Fuhrleute.', 'Schlafplätze und saubere Wäsche bereithalten.', 'Gastpferde versorgen und den Hof für ankommende Wagen freihalten.']
 });
 
 export const GWENITHEN_FAMILY = Object.freeze({
   ...family,
-  extensions: { ...family.extensions, sourceRevision: portraitRevision, registryManagedEntitySourceRevision: 2 }
+  extensions: { ...family.extensions, sourceRevision: 5, registryManagedEntitySourceRevision: 2 }
 });

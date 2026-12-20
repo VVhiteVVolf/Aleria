@@ -1,0 +1,107 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/mabon.json",
+  "character": {
+    "id": "caer-ysgellfor-mabon",
+    "name": "Mabon Haelarn",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-mabon",
+      "sources": [
+        {
+          "familyId": "haus-haelarn",
+          "personId": "mabon-haelarn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-haelarn&mode=view&person=mabon-haelarn",
+          "fingerprint": "{\"name\":\"Mabon Haelarn\",\"title\":\"Schmiedemeister\",\"birth\":\"1692\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-haelarn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/mabon.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"vater-haelarn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-haelarn--vater-haelarn\",\"name\":\"Unbekannter Vater\"},{\"personId\":\"mutter-haelarn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--family-tree--mutter-haelarn\",\"name\":\"Unbekannte Mutter\"}],\"partners\":[{\"personId\":\"celyn-haelarn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-celyn\",\"name\":\"Celyn Haelarn\"}],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1692",
+      "death": "",
+      "houseId": "house-haelarn",
+      "houseName": "Familie Haelarn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "vater-haelarn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-haelarn--vater-haelarn",
+            "name": "Unbekannter Vater"
+          },
+          {
+            "personId": "mutter-haelarn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--mutter-haelarn",
+            "name": "Unbekannte Mutter"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "celyn-haelarn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-celyn",
+            "name": "Celyn Haelarn"
+          }
+        ],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Mabon Haelarn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Mabon Haelarn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "48 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Schmiedemeister"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Schmiede & Stellmacherei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Schmiede & Stellmacherei"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mabon.webp",
+        "biographyTitle": "Schmiedemeister",
+        "biographyText": "<p>Mabon fertigt Beschläge und einfache Eisenwaren und richtet verschlissenes Gerät. Ob ein Stück ausgebessert werden kann, entscheidet er nach einem Blick am Werkstatttor. Er ist mit Celyn verheiratet.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Schmiede & Stellmacherei",
+            "text": "Eisenwaren, Wagenholz und Reparaturen für den täglichen Bedarf",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede"
+          }
+        ]
+      }
+    }
+  }
+}

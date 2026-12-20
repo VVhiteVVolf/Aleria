@@ -1,0 +1,363 @@
+{
+  "familyId": "craig",
+  "author": "Patrick",
+  "archive": {
+    "path": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/craig/craig.zip",
+    "sha256": "cf6c11ccc146e508b0a29d36ea55556951046aa0501856b8a7fc2b316892956c",
+    "bytes": 4962144
+  },
+  "family": {
+    "path": "Stammbäume/assets/data/family-sources/cenyr/craig.json",
+    "sha256": "7259f66cc30e0014ee22f8de792ffc644373a0b61958cb9ce9d5497f882e029f",
+    "bytes": 36025
+  },
+  "manifest": {
+    "path": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/craig/manifest.json",
+    "sha256": "b79d84888ac1dc458aacacce189657dbe70d05e49ec515ed6ca13cc705a1910e",
+    "bytes": 5222
+  },
+  "html": {
+    "path": "Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Craig/animexx-original.html",
+    "sha256": "a959fc1a82bf24351f2285a23db6d1f2ddbcfd288b4c5c469d8d8220f43f2807",
+    "bytes": 26379
+  },
+  "counts": {
+    "persons": 35,
+    "partnerships": 12,
+    "parentages": 22,
+    "houses": 4,
+    "cadetBranches": 1,
+    "timeJumps": 1
+  },
+  "images": [
+    {
+      "kind": "document.emblem",
+      "ownerId": "craig",
+      "source": "https://i.imgur.com/hOvBaWk.jpeg",
+      "zipPath": "images/document-emblem.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2de58a74a5509a1a88ac6814d69c3a9f233de9122a7531838e2a2abb2e70a16e",
+      "dimensions": [
+        1254,
+        1254
+      ],
+      "original": "Stammbäume/assets/data/source-inventories/gafyr-ritterhaeuser-20261219/craig/craig-wappen.jpg"
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1wdgm0x-g2-1",
+      "source": "https://i.imgur.com/8XCYihg.jpeg",
+      "zipPath": "images/person-template-person-1wdgm0x-g2-1.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "17a82278f69748f5812b58996143e5b929811e1b8fe16c1c77c563c2e57d786d",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Deiniol",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1wdgm0x-g2-2",
+      "source": "https://i.imgur.com/yiEh7Wh.jpeg",
+      "zipPath": "images/person-template-person-1wdgm0x-g2-2.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "7dd0d90e0318d4adc3fdc6289167de4ce590b3bcaf80a8dfc029902f951f5c0d",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Llewelyn",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1wdgm0x-g2-3",
+      "source": "https://i.imgur.com/0VIzYod.jpeg",
+      "zipPath": "images/person-template-person-1wdgm0x-g2-3.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "dc56a242f23d125647f5030021ff0ea3aacbd8773fab59cc7aa413a9c91cd381",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Morys",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1wdgm0x-g3-1",
+      "source": "https://i.imgur.com/VzJ6Irv.jpeg",
+      "zipPath": "images/person-template-person-1wdgm0x-g3-1.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "70465c52bba116eb3f0668218e79791e64b4733171ced9336b4866755b2f91c7",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Collen",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1wdgm0x-g3-2",
+      "source": "https://i.imgur.com/1aDF1Jh.jpeg",
+      "zipPath": "images/person-template-person-1wdgm0x-g3-2.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "e76296613d2cb12003dde23473ca5e08125e0d07a099f62add7dd4eda2bcfd47",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Nia",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1wdgm0x-g3-5",
+      "source": "https://i.imgur.com/qX0s9x6.jpeg",
+      "zipPath": "images/person-template-person-1wdgm0x-g3-5.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "9f4952402565c6327fc653e952e36417ad95cba77e5de4d830b00bdd49b17b09",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Iudith",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1wdgm0x-g3-6",
+      "source": "https://i.imgur.com/J4UcEtu.jpeg",
+      "zipPath": "images/person-template-person-1wdgm0x-g3-6.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "dea58c19a02e834a8f55ed1b46b45bc538038577457094361f0c9d525e70eac3",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Merlyn",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "template-person-1wdgm0x-g3-7",
+      "source": "https://i.imgur.com/tCKEu6d.jpeg",
+      "zipPath": "images/person-template-person-1wdgm0x-g3-7.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "3d3e8b9158f5e882ef2c0764f8a08b8b7396601449d0c1e4bfa546243c4ab2cd",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Benwyn",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-c7fe6335",
+      "source": "https://i.imgur.com/X6Ub2AM.jpeg",
+      "zipPath": "images/person-person-c7fe6335.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "5cbe451c0219c0500e564817a1ff8ccc75463544b8c19adbd3c10e39a68c022e",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Dalwyn Craig",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-15bdeef7",
+      "source": "https://i.imgur.com/i1LURUe.jpeg",
+      "zipPath": "images/person-person-15bdeef7.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "6907f6c316c32fba58a40eab1ded35fc7fe101d794860d8c6c755fe9fdd3a685",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Sion",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-cc944bc0",
+      "source": "https://i.imgur.com/YvrYYjj.jpeg",
+      "zipPath": "images/person-person-cc944bc0.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "3368e632e1bfe76abf2839ef7b1d68f8a0110d0b67e6acf9d1c7c5523a2cbc9e",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Bryce",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-73a71244",
+      "source": "https://i.imgur.com/2mWwctI.jpeg",
+      "zipPath": "images/person-person-73a71244.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "9fe8ab26f5ef52b45fb77f1b1ce13fb4f41d41e375f03fc9576116f84a6d66b0",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Siorwyn",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-9c4bb5b0",
+      "source": "https://i.imgur.com/7BO0IOT.jpeg",
+      "zipPath": "images/person-person-9c4bb5b0.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "b43ad889e6c4c015802b18d3485a6e4a55f5a7b764bf2cbe6dc976bcc423c99c",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Efa",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-92902938",
+      "source": "https://i.imgur.com/4MjsQCz.jpeg",
+      "zipPath": "images/person-person-92902938.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "067d692195d2f5182e5f355accc79eb395dfec2af94a4e89500752e508fadfae",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Aaon",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-9310a81e",
+      "source": "https://i.imgur.com/5KUkTij.jpeg",
+      "zipPath": "images/person-person-9310a81e.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "a3a78f03af7694abefe670a41e725bc340774e42eab8d88b318003e838122aad",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Taron",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-0c43bca7",
+      "source": "https://i.imgur.com/fCHvVKF.jpeg",
+      "zipPath": "images/person-person-0c43bca7.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "6b114148ca570953695f477eb25ba8ee2bbacb076471606bd9186020ebb7b883",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Rhoswyn",
+      "corrected": false
+    },
+    {
+      "kind": "person.portrait",
+      "ownerId": "person-21509c43",
+      "source": "https://i.imgur.com/sN8eKI1.jpeg",
+      "zipPath": "images/person-person-21509c43.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "f6541a600185cdd13975f967655dd4e32f6edb92242bdcea600835d47d440aa4",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "name": "Lia",
+      "corrected": false
+    },
+    {
+      "kind": "house.emblem",
+      "ownerId": "house-craig",
+      "source": "https://i.imgur.com/hOvBaWk.jpeg",
+      "zipPath": "images/document-emblem.jpg",
+      "contentType": "image/jpeg",
+      "sha256": "2de58a74a5509a1a88ac6814d69c3a9f233de9122a7531838e2a2abb2e70a16e",
+      "dimensions": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "kind": "house.emblem",
+      "ownerId": "template-unknown-house-1wdgm0x-g2-1",
+      "source": "assets/images/placeholders/neutral-crest.png",
+      "zipPath": "images/house-template-unknown-house-1wdgm0x-g2-1.png",
+      "contentType": "image/png",
+      "sha256": "364f2028ac04af9d4ba4fab934218b74558f3871cf3e7b68ea4c482a6a60cf0e",
+      "dimensions": [
+        500,
+        500
+      ]
+    },
+    {
+      "kind": "house.emblem",
+      "ownerId": "template-unknown-house-1wdgm0x-g3-1",
+      "source": "assets/images/placeholders/neutral-crest.png",
+      "zipPath": "images/house-template-unknown-house-1wdgm0x-g2-1.png",
+      "contentType": "image/png",
+      "sha256": "364f2028ac04af9d4ba4fab934218b74558f3871cf3e7b68ea4c482a6a60cf0e",
+      "dimensions": [
+        500,
+        500
+      ]
+    },
+    {
+      "kind": "house.emblem",
+      "ownerId": "template-unknown-house-1wdgm0x-g3-2",
+      "source": "assets/images/placeholders/neutral-crest.png",
+      "zipPath": "images/house-template-unknown-house-1wdgm0x-g2-1.png",
+      "contentType": "image/png",
+      "sha256": "364f2028ac04af9d4ba4fab934218b74558f3871cf3e7b68ea4c482a6a60cf0e",
+      "dimensions": [
+        500,
+        500
+      ]
+    }
+  ],
+  "correctedPortrait": null,
+  "unnamed": [
+    "craig-gruender",
+    "craig-gruenderin"
+  ],
+  "unknownHouses": [
+    "template-unknown-house-1wdgm0x-g2-1",
+    "template-unknown-house-1wdgm0x-g3-1",
+    "template-unknown-house-1wdgm0x-g3-2"
+  ],
+  "withoutPortrait": [
+    "craig-gruender",
+    "craig-gruenderin",
+    "template-person-1wdgm0x-g2-5",
+    "template-person-1wdgm0x-g2-6",
+    "template-person-1wdgm0x-g2-7",
+    "template-person-1wdgm0x-g3-10",
+    "template-person-1wdgm0x-g3-12",
+    "template-person-1wdgm0x-g3-13",
+    "template-person-1wdgm0x-g3-14",
+    "person-36b87a9f",
+    "person-e6bd8a5b",
+    "person-8c7202ae",
+    "person-32648d23",
+    "person-1181e2c1",
+    "person-d5d7ade1",
+    "person-b04a2496",
+    "person-e7aa7bd0",
+    "person-f075c54a"
+  ]
+}

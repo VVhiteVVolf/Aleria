@@ -7,9 +7,9 @@ export function resolveCombatImageSource(value) {
   if (!source || /[<>"\\\u0000-\u001f]/.test(source) || source.startsWith('//')) return '';
   if (/^(?:https?:\/\/|data:image\/)/i.test(source)) return source;
   if (/^[a-z][a-z\d+.-]*:/i.test(source)) return '';
-  const path = source.replace(/^(?:\/|\.\.\/)?(?=AleriaAlmanach\/|IconOrdner\/)/, '')
+  const path = source.replace(/^(?:\/|\.\.\/)?(?=AleriaAlmanach\/|IconOrdner\/|Magie\/)/, '')
     .replace(/^(?:\.\/)?public\/assets\//, 'AleriaAlmanach/public/assets/');
-  if (/^(?:AleriaAlmanach|IconOrdner)\//.test(path)) {
+  if (/^(?:AleriaAlmanach|IconOrdner|Magie)\//.test(path)) {
     // Node's static renderers must never persist the workstation's file URL.
     if (project.protocol !== 'file:' || globalThis.location?.protocol === 'file:') {
       return new URL(path, project).href;

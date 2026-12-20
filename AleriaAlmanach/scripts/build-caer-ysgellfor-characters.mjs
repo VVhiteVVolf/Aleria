@@ -2,9 +2,14 @@ import assert from 'node:assert/strict';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { buildAuthoredCharacterImport } from '../../CharakterDatenbank/lib/authored-character-import.mjs';
 import { importAuthoredCharacters } from '../../CharakterDatenbank/scripts/import-authored-characters.mjs';
-import { GWENITHEN_FAMILY, GWENITHEN_LOCAL_PERSONS } from '../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
+import { YSGELLFOR_LOCAL_FIGURES } from '../modules/caer-ysgellfor/ysgellfor-people.mjs';
+import { YSGELLFOR_BUILDING_CREW } from '../modules/caer-ysgellfor/ysgellfor-building-crew.mjs';
+import { YSGELLFOR_KIN_FAMILIES } from '../../Stammbäume/assets/js/data/caer-ysgellfor/kin-families.js';
+import { YSGELLFOR_FAMILY } from '../../Stammbäume/assets/js/data/gwynthor-fleischsammler/ysgellfor-family.js';
+import { MAESREN_FAMILY } from '../../Stammbäume/assets/js/data/caer-ysgellfor/maesren-family.js';
+import { GWENITHEN_FAMILY } from '../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
 import { YSGELLFOR_NEW_FAMILIES } from '../../Stammbäume/assets/js/data/caer-ysgellfor/resident-families.js';
-import { buildResidentCharacterCandidates, buildYsgellforFamilyCharacterCandidates, buildYsgellforFamilyCharacterExports } from '../modules/caer-ysgellfor/family-character-content.mjs';
+import { buildResidentCharacterCandidates, buildResidentCharacterExports, buildYsgellforFamilyCharacterCandidates, buildYsgellforFamilyCharacterExports, withBirthParents } from '../modules/caer-ysgellfor/family-character-content.mjs';
 import { buildYsgellforLocalCharacterExports } from '../modules/caer-ysgellfor/ysgellfor-characters.mjs';
 
 const args = process.argv.slice(2);
@@ -22,10 +27,25 @@ const [registry, snapshot, report] = await Promise.all([
 const feature = 'caer-ysgellfor';
 const foundingFamilyCandidates = buildYsgellforFamilyCharacterCandidates();
 const familyExports = buildYsgellforFamilyCharacterExports(foundingFamilyCandidates);
-const familyCandidates = [...foundingFamilyCandidates, ...buildResidentCharacterCandidates(GWENITHEN_FAMILY, GWENITHEN_LOCAL_PERSONS),
-  ...YSGELLFOR_NEW_FAMILIES.flatMap(({ family, residents }) => buildResidentCharacterCandidates(family, residents))];
+// Eine Person kann auch im Geburtsbaum stehen. Der Ortsdatensatz bestimmt den Hauptbaum.
+const householdByPerson = new Map(YSGELLFOR_LOCAL_FIGURES
+  .filter(person => !person.monasticSurname)
+  .map(person => [person.worldPersonId, person.familyId]));
+const localFamilies = [GWENITHEN_FAMILY, ...YSGELLFOR_NEW_FAMILIES.map(row => row.family), ...YSGELLFOR_KIN_FAMILIES];
+const localCandidates = localFamilies.flatMap(family => buildResidentCharacterCandidates(family,
+  family.persons.filter(person => householdByPerson.get(person.worldPersonId) === family.document.id)));
+assert.deepEqual(localCandidates.map(candidate => candidate.worldPersonId).sort(), [...householdByPerson.keys()].sort());
+// Cyran Craigddu hat bereits eine eigenständige Akte in Gwynthor.
+const craftsmen = YSGELLFOR_BUILDING_CREW.filter(person => person.familyId !== 'craigddu');
+const crewCandidates = localFamilies.flatMap(family => buildResidentCharacterCandidates(family,
+  craftsmen.filter(person => person.familyId === family.document.id)));
+const crewExports = buildResidentCharacterExports(craftsmen.map(person => ({
+  ...person, currentLocation: 'Caer Ysgellfor · Bauauftrag am Lagerhaus', exportedAt: '2026-12-20T00:00:00.000Z'
+})), crewCandidates);
+const familyCandidates = [...foundingFamilyCandidates, ...localCandidates, ...crewCandidates];
 const localExports = buildYsgellforLocalCharacterExports();
-const exports = [...familyExports, ...localExports];
+const exports = withBirthParents([...familyExports, ...localExports, ...crewExports], familyCandidates,
+  [YSGELLFOR_FAMILY, MAESREN_FAMILY, ...localFamilies]);
 const ids = new Set(exports.map(({ character }) => character.id));
 const existingRecords = await Promise.all(registry.records.filter(row => ids.has(row.firestoreDocumentId))
   .map(row => readJson(`CharakterDatenbank/${row.path}`)));
@@ -48,4 +68,4 @@ if (mode !== '--plan') {
 }
 
 console.log(JSON.stringify({ mode, familyFigures: familyExports.length, localFigures: localExports.length,
-  unrelatedCharactersPreserved: preserved.length, firestoreWrites: false }));
+  visitingCraftsmen: crewExports.length, unrelatedCharactersPreserved: preserved.length, firestoreWrites: false }));

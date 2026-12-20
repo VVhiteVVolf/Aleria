@@ -141,8 +141,8 @@ export default [
       },
       "spionage": {
         "title": "Schatten des Ritterfürsten",
-        "name": "",
-        "portrait": ""
+        "name": "Deiniol Craig",
+        "portrait": "/Stammbäume/assets/images/portraits/haus-craig/template-person-1wdgm0x-g2-1-v1.jpg"
       },
       "diplomatie": {
         "title": "Heroldin des Ritterfürsten",

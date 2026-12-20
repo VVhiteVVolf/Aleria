@@ -1,0 +1,452 @@
+/* Bestiarium – Einband und Register. Inventar und Kampfdialoge gestalten sich selbst. */
+#creature-profile-overlay {
+  --creature-ink: var(--handbook-ink);
+  --creature-muted: var(--handbook-muted);
+  --creature-accent: var(--handbook-wine);
+  --creature-mark: url("../../public/assets/archive-handbook/werkzeuge/kreatur-v1.svg");
+  --creature-magic: url("../../../Magie/assets/zauberzeichen/schulen/magie-v1.webp");
+  --creature-line: 1px solid var(--handbook-page-rule);
+  --creature-wash: #fffaf080;
+  background: #160e0ac9;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.creature-profile-card {
+  grid-template-columns: minmax(0, 1fr);
+  width: min(1520px, 100%);
+  border: 1px solid var(--handbook-rim);
+  background: var(--hb-cover);
+  box-shadow: 0 16px 70px #100907ad, 0 0 0 4px var(--handbook-cover);
+  color: var(--creature-ink);
+  font: 400 1rem/1.45 var(--handbook-text);
+  accent-color: var(--creature-accent);
+}
+
+.creature-profile-card .creature-profile-head {
+  padding: .8rem clamp(.8rem, 2vw, 1.5rem);
+  background: transparent;
+  border-bottom: 1px solid #d8b9784a;
+}
+.creature-profile-head > div { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.creature-profile-head::before {
+  content: "";
+  flex: 0 0 2.85rem;
+  height: 2.85rem;
+  background: var(--creature-mark) center / 80% no-repeat, var(--hb-key-light);
+}
+.creature-profile-card .creature-profile-kicker {
+  color: var(--handbook-brass);
+  font: 600 .72rem/1.4 var(--handbook-text);
+}
+.creature-profile-card .creature-profile-head h2 {
+  color: var(--handbook-light);
+  font: 700 clamp(1.45rem, 2.2vw, 2rem)/1.08 var(--handbook-display);
+  text-transform: none;
+  letter-spacing: .01em;
+}
+.creature-profile-card .creature-profile-close {
+  width: 2.3rem;
+  height: 2.3rem;
+  font-size: 0;
+  background: var(--hb-icon-close) center / 58% no-repeat, var(--hb-key-light);
+}
+.creature-profile-card .creature-profile-close:hover { filter: brightness(1.1); }
+.creature-profile-card .creature-page-tabs {
+  background: transparent;
+  border-color: var(--handbook-brass);
+  padding: .5rem .85rem 0;
+  scrollbar-color: var(--handbook-rim) var(--handbook-cover);
+}
+.creature-profile-card .creature-page-tabs button {
+  gap: .45rem;
+  padding: .55rem clamp(.6rem, 1vw, 1rem);
+  color: var(--handbook-light);
+  font: 600 .95rem/1.35 var(--handbook-text);
+  border-width: 1px 1px 0;
+}
+.creature-page-tabs small { display: none; }
+.creature-resource-icon-frame:not(.is-missing):has(img) b { visibility: hidden; }
+[data-creature-page="overview"] { --chapter-icon: var(--hb-icon-book); }
+[data-creature-page="profile"], #creature-page-profile { --chapter-icon: var(--folio-profile, var(--hb-icon-people)); }
+[data-creature-page="biography"] { --chapter-icon: var(--folio-biography, var(--hb-icon-quill)); }
+[data-creature-page="combat"], #creature-page-combat { --chapter-icon: var(--hb-icon-dice); }
+[data-creature-page="abilities"], #creature-page-abilities { --chapter-icon: var(--folio-combat, var(--hb-icon-dice)); }
+[data-creature-page="magic"], #creature-page-magic { --chapter-icon: var(--creature-magic); }
+[data-creature-page="loot"], #creature-page-loot { --chapter-icon: var(--hb-icon-coin); }
+[data-creature-page="inventory"], #creature-page-inventory { --chapter-icon: var(--folio-inventory, var(--hb-icon-bag)); }
+[data-creature-page="images"], #creature-page-images { --chapter-icon: var(--folio-images, var(--hb-icon-scroll)); }
+.creature-page-tabs button::before,
+.creature-profile-actions button::before {
+  content: "";
+  flex: 0 0 1.38rem;
+  height: 1.38rem;
+  background: var(--chapter-icon) center / contain no-repeat;
+}
+.creature-profile-card .creature-page-tabs button[aria-selected="false"]:hover {
+  color: #fff6db;
+  background: #d8b97822;
+  border-color: #d8b97866;
+}
+.creature-profile-card .creature-page-tabs button[aria-selected="true"] {
+  color: var(--creature-ink);
+  border-color: var(--handbook-brass);
+  background: var(--hb-sheet);
+  box-shadow: inset 0 3px var(--handbook-brass);
+}
+.creature-profile-card .creature-sheet-root {
+  background: var(--hb-sheet);
+  scrollbar-color: var(--handbook-rim) transparent;
+  scrollbar-width: thin;
+  color: var(--creature-ink);
+}
+.creature-profile-card .creature-page-heading {
+  position: relative;
+  padding: 0 1.4rem .5rem 0;
+  gap: .15rem 1rem;
+  margin-bottom: 1rem;
+  border-bottom: var(--creature-line);
+}
+.creature-page-heading::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -.66rem;
+  width: 1.35rem;
+  height: 1.35rem;
+  background: var(--hb-icon-divider) center / contain no-repeat;
+}
+.creature-profile-card .creature-page-heading h3,
+.creature-profile-card .creature-biography-copy h3 {
+  color: var(--creature-ink);
+  font: 700 1.75rem/1.2 var(--handbook-display);
+}
+.creature-profile-card .creature-page-heading p {
+  color: var(--creature-muted);
+  font: italic .95rem/1.45 var(--handbook-text);
+}
+
+/* Akte und Porträt */
+.creature-profile-card .creature-dossier {
+  --dossier-line: var(--handbook-page-rule);
+  --dossier-muted: var(--creature-muted);
+  --dossier-ink: var(--creature-ink);
+  font-family: var(--handbook-text);
+}
+.creature-profile-card :is(.creature-sheet-section, .creature-dossier, .creature-biography-dossier) {
+  border: var(--creature-line);
+  border-radius: 0;
+  background: var(--creature-wash);
+  box-shadow: inset 0 0 0 3px #8f66380d, 0 3px 9px #5443200b;
+  color: var(--creature-ink);
+}
+.creature-profile-card :is(.creature-sheet-section, .creature-dossier) {
+  border-image: var(--hb-frame);
+  border-image-width: 15px;
+  padding: clamp(.85rem, 1.45vw, 1.35rem);
+}
+.creature-profile-card .creature-dossier-heading {
+  padding: 0 0 .7rem;
+  background: none;
+  border-bottom: var(--creature-line);
+  color: var(--creature-ink);
+  overflow-wrap: anywhere;
+}
+.creature-profile-card .creature-dossier-heading h2 {
+  margin: .15rem 0;
+  font: 700 clamp(1.6rem, 2.3vw, 2.2rem)/1.1 var(--handbook-display);
+}
+.creature-profile-card .creature-dossier-heading small { font-size: .75rem; color: var(--creature-accent); }
+.creature-profile-card .creature-dossier-heading > strong {
+  border: 0;
+  background: var(--folio-button-face);
+  border-image: var(--folio-button-frame);
+  padding: .7rem 1.2rem;
+  color: var(--creature-ink);
+}
+.creature-profile-card .creature-bestiary-reference { padding: 0; color: var(--creature-muted); }
+.creature-profile-card .creature-bestiary-reference a { color: var(--creature-accent); }
+.creature-profile-card .creature-dossier-body { padding: .3rem 0 0; gap: clamp(.85rem, 1.65vw, 1.6rem); }
+.creature-profile-card .creature-dossier-body figure img { aspect-ratio: auto; }
+.creature-profile-card .creature-image-portrait .creature-portrait-frame:has(img) { aspect-ratio: auto; }
+.creature-profile-card .creature-image-portrait img { height: auto; max-height: 390px; }
+.creature-profile-card :is(.creature-dossier-body figure img, .creature-biography-portrait, .creature-portrait-frame) {
+  box-sizing: border-box;
+  background: var(--hb-paper);
+  padding: .32rem;
+  border: 1px solid var(--handbook-rim);
+  border-image: var(--hb-frame);
+  border-radius: 0;
+}
+.creature-profile-card .creature-dossier-body figcaption {
+  font: italic .9rem/1.5 var(--handbook-text);
+  text-align: center;
+}
+.creature-profile-card .creature-dossier-vitals > span {
+  position: relative;
+  gap: .1rem;
+  padding: .55rem .65rem;
+  background: #b387410c;
+  border: 0;
+  border-block: var(--creature-line);
+}
+.creature-profile-card .creature-dossier-vitals > span:nth-child(1) { --vital-icon: var(--hb-icon-heart); }
+.creature-profile-card .creature-dossier-vitals > span:nth-child(2) { --vital-icon: var(--hb-icon-clock); }
+.creature-profile-card .creature-dossier-vitals > span:nth-child(3) { --vital-icon: var(--hb-icon-dice); }
+.creature-profile-card .creature-dossier-vitals > span:nth-child(4) { --vital-icon: var(--hb-icon-path); }
+.creature-profile-card .creature-dossier-vitals small { font-size: .8rem; }
+.creature-profile-card .creature-dossier-vitals b {
+  display: flex;
+  gap: .4rem;
+  align-items: center;
+  font: 700 1.35rem/1.25 var(--handbook-display);
+  color: var(--creature-accent);
+}
+.creature-profile-card .creature-dossier-vitals b::before {
+  content: "";
+  width: 1.4rem;
+  height: 1.4rem;
+  background: var(--vital-icon) center / contain no-repeat;
+}
+.creature-profile-card :is(.creature-dossier-resources, .creature-dossier-attributes) > span {
+  font-size: .9rem;
+  padding: .3rem .55rem;
+  background: transparent;
+}
+.creature-profile-card .creature-dossier-resources > span { border-color: #b9a17a96; }
+.creature-profile-card .creature-dossier-source { font-size: .85rem; }
+.creature-profile-card .creature-dossier h3,
+.creature-profile-card .creature-images-library h4,
+.creature-profile-card .creature-biography h4 {
+  font: 700 1.35rem/1.25 var(--handbook-display);
+  color: var(--creature-ink);
+}
+.creature-profile-card :is(.creature-dossier-action, .creature-dossier-trait, .creature-dossier-notes) {
+  background: var(--creature-wash);
+  border: var(--creature-line);
+  padding: 0;
+  overflow-wrap: anywhere;
+}
+.creature-profile-card :is(.creature-dossier-trait, .creature-dossier-notes) { margin-top: .65rem; }
+.creature-profile-card .creature-dossier summary {
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .6rem .8rem;
+  margin: 0;
+  color: var(--creature-ink);
+  background: transparent;
+  cursor: pointer;
+}
+.creature-profile-card .creature-dossier summary::before {
+  content: "";
+  flex: 0 0 1rem;
+  height: 1rem;
+  background: var(--hb-icon-arrow) center / contain no-repeat;
+}
+.creature-profile-card .creature-dossier details[open] > summary::before { transform: rotate(90deg); }
+.creature-profile-card .creature-dossier summary b { margin-left: auto; color: var(--creature-accent); }
+.creature-profile-card :is(.creature-dossier-trait, .creature-dossier-notes) > p { padding: 0 .8rem; }
+.creature-profile-card .creature-dossier :is(summary:hover, details[open] > summary) { background: #bd914521; }
+
+/* Bearbeitungsseiten */
+.creature-profile-card .creature-section-title {
+  margin-bottom: .45rem;
+  color: var(--creature-ink);
+  border-bottom: var(--creature-line);
+  background: none;
+  font: 700 1.35rem/1.25 var(--handbook-display);
+  text-transform: none;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+.creature-section-head .creature-section-title { flex: 1 1 12rem; }
+.creature-section-head > div:has(.creature-active-toggle) { display: flex; flex-wrap: wrap; gap: .75rem; }
+.creature-profile-card .creature-section-head { flex-wrap: wrap; }
+.creature-profile-card .creature-section-head .creature-section-title { margin-bottom: 0; }
+.creature-identity-section + .creature-sheet-section { --chapter-icon: var(--hb-icon-quill); }
+.creature-sheet-section:has(.creature-attribute-grid) { --chapter-icon: var(--hb-icon-compass); }
+.creature-sheet-section:has(.creature-resource-grid) { --chapter-icon: var(--hb-icon-heart); }
+.creature-sheet-section:has(.creature-save-grid) { --chapter-icon: var(--hb-icon-check); }
+.creature-sheet-section:has(.creature-condition-row), .creature-cheat-section { --chapter-icon: var(--hb-icon-gear); }
+.creature-aura-section { --chapter-icon: var(--hb-icon-sun); }
+.creature-profile-card .creature-section-title > span {
+  border: 0;
+  vertical-align: middle;
+  font-size: 0;
+  background: var(--chapter-icon, var(--hb-icon-book)) center / contain no-repeat;
+}
+.creature-profile-card .creature-identity-grid { grid-template-columns: repeat(auto-fit, minmax(min(13rem, 100%), 1fr)); }
+.creature-profile-card .creature-level-guideline { color: var(--creature-muted); font-size: .85rem; }
+.creature-profile-card .creature-derived-grid b { overflow-wrap: anywhere; font: 700 1rem/1.35 var(--handbook-text); }
+.creature-profile-card .creature-table-head { font: 600 .82rem/1.4 var(--handbook-text); letter-spacing: 0; text-transform: none; }
+.creature-profile-card :is(.creature-active-toggle, .creature-aura-mechanics label) { font-size: .83rem; }
+.creature-profile-card .creature-spell-slot-grid {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+@media (max-width: 760px) {
+  .creature-profile-card .creature-spell-slot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.creature-profile-card :is(.creature-spell-slot-grid, .creature-spell-slot-grid > label, .creature-aura-components details, .creature-aura-mechanics fieldset) {
+  border: var(--creature-line);
+  background: var(--creature-wash);
+  padding: .6rem;
+}
+.creature-profile-card :is(.creature-spell-slot-grid > label, .creature-aura-components summary, .creature-aura-mechanics legend) {
+  font: 600 .95rem/1.4 var(--handbook-text);
+}
+.creature-profile-card :is(.creature-spell-list, .creature-loot-list, .creature-skill-list) > .creature-table-empty { display: block; }
+.creature-profile-card :is(.creature-field, .creature-derived-grid label, .creature-attribute-grid label, .creature-loot-list label) > span {
+  font: 600 .85rem/1.35 var(--handbook-text);
+  letter-spacing: normal;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+.creature-profile-card .creature-sheet-root :is(input, textarea, select):not(:where(.character-inventory-page *, [type="checkbox"])) {
+  font: 400 .95rem/1.45 var(--handbook-text);
+  color: var(--creature-ink);
+  border: var(--creature-line);
+  background: #fffdf6de;
+  box-shadow: inset 0 1px 4px #57370f12;
+}
+.creature-profile-card .creature-sheet-root :is(.creature-derived-grid label, .creature-attribute-grid label,
+  .creature-resource-grid label, .creature-detail-card, .creature-avatar-card, .creature-image-import,
+  .creature-biography-card-editor, .creature-biography-edit-section) {
+  background: var(--creature-wash);
+  color: var(--creature-ink);
+  border-color: var(--handbook-page-rule);
+  border-radius: 0;
+}
+.creature-profile-card .creature-detail-card :is(strong, p, span),
+.creature-profile-card .creature-resource-grid :is(span, small),
+.creature-profile-card .creature-image-import p,
+.creature-profile-card .creature-biography :is(dd, p) {
+  font-family: var(--handbook-text);
+  color: var(--creature-ink);
+}
+.creature-profile-card .creature-detail-card strong { font-size: 1rem; }
+.creature-profile-card .creature-detail-card p { font-size: .9rem; }
+.creature-profile-card .creature-resource-grid small { font-size: .78rem; }
+.creature-profile-card .creature-biography { --ink: var(--creature-ink); --ink-faded: var(--creature-muted); --ink-soft: var(--creature-muted); }
+.creature-profile-card .creature-biography :is(dt, .creature-biography-toolbar span) { color: var(--creature-muted); }
+
+/* Gemeinsame Bedienelemente des Bogens */
+.creature-profile-card .creature-profile-actions {
+  gap: .5rem;
+  background: var(--hb-sheet);
+  border-top: 1px solid var(--handbook-rim);
+  padding: .7rem 1rem;
+}
+.creature-profile-card .creature-save-status {
+  min-width: 0;
+  color: var(--creature-muted);
+  font: .85rem/1.4 var(--handbook-text);
+}
+.creature-profile-actions [data-creature-action="import-current"] { --chapter-icon: var(--folio-import, var(--hb-icon-arrow)); }
+.creature-profile-actions [data-creature-action="export-current"] { --chapter-icon: var(--folio-export, var(--hb-icon-scroll)); }
+.creature-profile-actions [data-creature-action="close"] { --chapter-icon: var(--hb-icon-back); }
+.creature-profile-actions [data-creature-action="delete"] { --chapter-icon: var(--folio-delete, var(--hb-icon-close)); }
+.creature-profile-actions [data-creature-action="save"] { --chapter-icon: var(--hb-icon-save); }
+.creature-profile-actions button:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .3rem;
+  padding: .5rem .9rem;
+}
+.creature-profile-card :is(.creature-profile-actions, .creature-sheet-root) button:not(:where(.character-inventory-page *)) {
+  font: 600 .9rem/1.35 var(--handbook-text);
+  color: var(--creature-ink);
+  border: var(--creature-line);
+  background: #fff9e8a3;
+  box-shadow: none;
+  border-radius: 1px;
+  text-transform: none;
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+.creature-profile-card .creature-profile-actions .creature-primary-button,
+.creature-profile-card .creature-image-set-tabs button[aria-pressed="true"] {
+  background: var(--folio-button-face);
+  border-image: var(--folio-button-frame);
+  color: var(--creature-ink);
+  padding-inline: 1.3rem;
+  border-color: transparent;
+}
+.creature-profile-card .creature-profile-actions .creature-danger-button { color: var(--creature-accent); }
+.creature-profile-card .creature-sheet-root button[data-creature-action="edit-detail"] { padding: .35rem .5rem; }
+.creature-profile-card .creature-sheet-root button[data-creature-action="grant-inventory-item"] {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  margin: .65rem 0 1rem;
+  padding: .55rem .8rem;
+}
+.creature-profile-card :is([data-creature-action="grant-inventory-item"], [data-creature-biography-action="edit"])::before {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  flex: 0 0 1.4rem;
+  height: 1.4rem;
+  background: var(--hb-icon-plus) center / contain no-repeat;
+}
+.creature-profile-card [data-creature-biography-action="edit"]::before {
+  width: 1.4rem;
+  margin-right: .4rem;
+  background-image: var(--hb-icon-quill);
+}
+.creature-profile-card :is(.creature-profile-actions, .creature-sheet-root) button:enabled:hover:not(:where(.character-inventory-page *)) {
+  border-color: var(--handbook-rim);
+  box-shadow: inset 0 0 0 1px #8d632f55;
+  filter: brightness(1.03);
+}
+.creature-profile-card :focus-visible:not(:where(.character-inventory-page *)) {
+  outline: 2px solid var(--creature-accent);
+  outline-offset: 1px;
+}
+.creature-profile-card :is(.creature-page-tabs, .creature-profile-head) button:focus-visible {
+  outline: 2px solid var(--handbook-brass);
+  outline-offset: -3px;
+}
+
+@media (min-width: 640px) {
+  .creature-identity-grid .creature-field:has([data-creature-field="habitat"]) { grid-column: span 2; }
+}
+@media (min-width: 981px) {
+  .creature-profile-card :is(.creature-table-head, .creature-table-row) {
+    grid-template-columns: 1.05fr .82fr .82fr 1.1fr 1.7fr 7rem;
+  }
+}
+@media (max-width: 1200px) {
+  .creature-profile-card .creature-attributes-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 1000px) {
+  .creature-profile-card .creature-profile-actions {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .creature-profile-actions .creature-save-status { grid-column: 1 / -1; order: -10; }
+  .creature-profile-actions .creature-danger-button:not([hidden]) { grid-column: 1 / -1; }
+  .creature-profile-card .creature-profile-actions button { padding: .38rem .4rem; }
+}
+
+@media (max-width: 660px) {
+  #creature-profile-overlay { padding: 0; }
+  .creature-profile-card { height: 100dvh; max-height: 100dvh; }
+  .creature-profile-card .creature-profile-head { padding: .5rem .65rem; }
+  .creature-profile-head::before { flex-basis: 2.2rem; height: 2.2rem; }
+  .creature-profile-card .creature-page-tabs { padding: .3rem .35rem 0; }
+  .creature-profile-card .creature-page-tabs button { padding: .45rem .6rem; }
+  .creature-profile-card .creature-dossier-heading { flex-wrap: wrap; gap: .4rem; }
+  .creature-profile-card .creature-dossier-heading > strong { padding: .4rem .95rem; font-size: 1rem; }
+  .creature-profile-card .creature-dossier-vitals > span { padding: .35rem; }
+  .creature-profile-card .creature-dossier-vitals b { font-size: 1.15rem; }
+  .creature-profile-card :is(.creature-derived-grid, .creature-save-grid, .creature-attribute-grid) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .creature-profile-card .creature-derived-grid label:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .creature-profile-card .creature-attribute-grid label { grid-template-columns: 1fr 2rem; }
+  .creature-profile-card .creature-loot-meta { grid-template-columns: 1fr; }
+  .creature-profile-card .creature-table-row > .creature-stacked-inputs { grid-template-columns: minmax(0, 1fr); }
+  .creature-profile-card .creature-profile-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .35rem; padding: .5rem; }
+  .creature-profile-card .creature-profile-actions .creature-primary-button { grid-column: auto; padding: .45rem .3rem; }
+  .creature-profile-actions button::before { flex-basis: 1.15rem; height: 1.15rem; }
+  .creature-profile-card .creature-save-status { font-size: .8rem; line-height: 1.3; }
+}

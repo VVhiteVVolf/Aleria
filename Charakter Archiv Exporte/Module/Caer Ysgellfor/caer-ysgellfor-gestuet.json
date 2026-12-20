@@ -1,0 +1,216 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-gestuet",
+      "title": "Gestüt der Burg",
+      "subtitle": "Aufzucht und Pflege der Pferde",
+      "type": "Burgstall und Gestüt",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/gestuet.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/gestuet.webp",
+      "icon": "⌂",
+      "symbol": "/Karten/assets/icons/hoforte/gestuet-pin-v1.png",
+      "stamp": "Gestüt der Burg",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "caer-ysgellfor-janric",
+        "caer-ysgellfor-thalyn"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Gestüt der Burg",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/gestuet.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Zuständig",
+              "Janric Rhoslan"
+            ],
+            [
+              "Aufgabe",
+              "Aufzucht und Pflege der Pferde"
+            ],
+            [
+              "Eigentümer",
+              "Burg Caer Ysgellfor"
+            ],
+            [
+              "Lage",
+              "Neben dem Hundezwinger"
+            ],
+            [
+              "Bestand",
+              "Reitpferde, Zugpferde und Fohlen"
+            ],
+            [
+              "Unterkunft",
+              "Stube der Rhoslan am Stall"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Direkt neben dem Hundezwinger führt Janric Rhoslan das Gestüt. Mit seiner Tochter Thalyn versorgt er die Reit- und Zugpferde der Burg und zieht die Fohlen auf. Die Familie wohnt am Stall.</p><p>Am Gatter lassen sich die Pferde für eine Fuhre in Ruhe zusammenstellen. Janric geht den Weg bis zur Remise mit, wenn zwei Tiere zum ersten Mal nebeneinander ziehen. Drückt das Geschirr, kommt Oenella aus der Sattlerei dazu. Die Gastpferde der Ährengarbe bleiben bei Ifan Penllan.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-rhoslan&amp;mode=view\">Zum Stammbaum der Rhoslan</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-sattlerei\">Sattlerei der Rhoslan</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-herberge\">Gaststall der Ährengarbe</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-gestuet&amp;thread=caer-ysgellfor-gestuet%3A%3Asession%3Acaer-ysgellfor-gestuet\">Am Fohlengatter</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Gestüt der Burg",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Gestüt der Burg",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Aufzucht und Pflege der Pferde",
+            "emblem": "/Karten/assets/icons/hoforte/gestuet-pin-v1.png",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Burgstall und Gestüt",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/gestuet.webp",
+            "description": "<p>Janric teilt die Gespanne ein und weist Thalyn in die Pflege der Jungtiere ein. Bei der Fütterung arbeiten Vater und Tochter zusammen.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Zuständig",
+                "value": "Janric Rhoslan"
+              },
+              {
+                "label": "Aufgabe",
+                "value": "Aufzucht und Pflege der Pferde"
+              },
+              {
+                "label": "Eigentümer",
+                "value": "Burg Caer Ysgellfor"
+              },
+              {
+                "label": "Lage",
+                "value": "Neben dem Hundezwinger"
+              },
+              {
+                "label": "Bestand",
+                "value": "Reitpferde, Zugpferde und Fohlen"
+              },
+              {
+                "label": "Unterkunft",
+                "value": "Stube der Rhoslan am Stall"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "gestuet",
+                "label": "Gestüt der Burg",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Gestütsleitung",
+                    "nodes": [
+                      {
+                        "id": "gestuet-janric",
+                        "title": "Janric Rhoslan",
+                        "subtitle": "Gestütsmeister der Burg",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/janric.webp",
+                        "text": "<p>Bei den Fuhrleuten seiner Familie lernte Janric, welche Pferde vor einem schweren Wagen ruhig bleiben. Er betreut die Reit- und Zugpferde der Burg und wohnt mit seiner Familie in der Stube am Stall.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-janric\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-rhoslan&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Stall und Fohlenpflege",
+                    "nodes": [
+                      {
+                        "id": "gestuet-thalyn",
+                        "title": "Thalyn Rhoslan",
+                        "subtitle": "Stallhilfe",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalyn.webp",
+                        "text": "<p>Thalyn hilft ihrem Vater beim Füttern, Tränken und Striegeln. Am liebsten begleitet sie ihn zu den Fohlen, deren Pflege sie gerade lernt.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-thalyn\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-rhoslan&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "gestuet-dienste",
+          "pageTitle": "Stall und Aufzucht",
+          "guildServicesPage": true,
+          "guildServices": {
+            "title": "Stall und Aufzucht",
+            "introduction": "<p>Janric und Thalyn betreuen den Pferdebestand der Burg.</p>",
+            "services": [
+              {
+                "title": "Versorgung der Burgpferde",
+                "description": "<p>Thalyn bringt Heu und Wasser, striegelt die Tiere und prüft nach einer Fahrt mit Janric die Stellen unter dem Geschirr.</p>",
+                "icon": "./assets/gestuet-caerthwyn/services/pflege-v1.png",
+                "scope": "Reit- und Zugpferde der Burg",
+                "terms": "Im Burgdienst · Einteilung durch Janric"
+              },
+              {
+                "title": "Fohlenpflege",
+                "description": "<p>Janric führt Stute und Fohlen gemeinsam auf die Koppel. Thalyn gewöhnt das Jungtier an Stimme und Berührung.</p>",
+                "icon": "./assets/caer-ysgellfor/services/fohlenpflege-v1.webp",
+                "scope": "Jungtiere bei ihren Mutterstuten",
+                "terms": "Aufzucht im eigenen Bestand"
+              }
+            ],
+            "process": "<p>Janric stimmt die Auswahl der Zugtiere mit der Fuhrstelle ab. Oenella prüft bei Bedarf das Geschirr.</p>",
+            "conditions": "<p>Die Burg behält ihre Pferde. Für einen Standplatz über Nacht wenden sich Reisende an Ifan in der Ährengarbe.</p>"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Am Fohlengatter",
+          "commentThreadKey": "caer-ysgellfor-gestuet",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/gestuet.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-janric",
+            "caer-ysgellfor-thalyn"
+          ],
+          "sessionIntro": "<p>Thalyn hält das Gatter halb offen. Die Stute ist schon am Trog, ihr Fohlen bleibt vor dem Schatten des Querbalkens stehen. Draußen rasselt eine leere Karre heran. Janric hebt die Hand und bittet euch, den Fuhrmann kurz aufzuhalten.</p><p><strong>Hier anzutreffen</strong> Janric Rhoslan, Thalyn Rhoslan.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Burgstall und Gestüt · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

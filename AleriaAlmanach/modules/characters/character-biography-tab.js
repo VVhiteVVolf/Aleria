@@ -92,7 +92,7 @@ function renderCharacterBiographyEmptyState(target) {
   const name = document.getElementById('cp-name')?.value.trim() || 'diesen Charakter';
   target.innerHTML = `
     <div class="cp-biography-empty">
-      <span class="cp-biography-empty-icon" aria-hidden="true">&#10022;</span>
+      <span class="cp-biography-empty-icon" aria-hidden="true"></span>
       <h3>Noch keine Biographie angelegt</h3>
       <p>Für ${escapeHtml(name)} wurde bislang keine Biographie erstellt.</p>
       <div class="cp-biography-empty-actions">
@@ -108,7 +108,7 @@ function renderCharacterBiographyReadOnlyState(target, draft) {
   target.innerHTML = `
     <div class="cp-biography-view">
       <div class="cp-biography-view-toolbar">
-        <button class="char-save-btn" type="button" data-cp-biography-action="edit">&#9998; Bearbeiten</button>
+        <button class="char-save-btn" type="button" data-cp-biography-action="edit">Bearbeiten</button>
       </div>
       <div class="cp-biography-view-render">
         ${buildCharacterBiographyReadView(pseudoPage, entry)}
@@ -123,8 +123,8 @@ function renderCharacterBiographyEditorView(target, draft) {
     <div class="cp-biography-edit">
       <div class="cp-biography-edit-toolbar">
         <button class="comment-btn-cancel cp-biography-mobile-preview-toggle" type="button" data-cp-biography-action="toggle-preview" aria-expanded="false">Vorschau anzeigen</button>
-        <button class="comment-btn-cancel" type="button" data-cp-biography-action="toggle-maximize">${_characterBiographyMaximized ? '⤡ Verkleinern' : '⤢ Vergrößern'}</button>
-        <button class="char-save-btn" type="button" data-cp-biography-action="finish">✓ Fertig</button>
+        <button class="comment-btn-cancel" type="button" data-cp-biography-action="toggle-maximize">${_characterBiographyMaximized ? 'Verkleinern' : 'Vergrößern'}</button>
+        <button class="char-save-btn" type="button" data-cp-biography-action="finish">Fertig</button>
       </div>
       <div class="cp-biography-edit-body">
         <div class="cp-biography-edit-preview" id="cp-biography-preview">

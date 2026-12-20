@@ -10,6 +10,38 @@ const root = fileURLToPath(new URL('../../', import.meta.url));
 const output = resolve(root, `.tmp/trade-item-card/browser-${Date.now()}`);
 await mkdir(output, { recursive: true });
 const entry = buildPendrwnStore(), server = await startChartQualityServer(root);
+
+async function checkGallery(page) {
+  const sample = structuredClone(entry);
+  const [first, second, third, fourth] = sample.pages[3].tradeCatalog.items;
+  first.imageTabLabel = first.title;
+  first.imageTabs = [second, third, fourth].map(item => ({ label: item.title, image: item.image }));
+  second.imageTabs = [{ label: first.title, image: first.image }];
+  await page.evaluate(entry => { closeModal(); openModal(entry, { pageIndex: 3 }); }, sample);
+  const items = page.locator('#modal-overlay .trade-catalog-item');
+  const item = items.first();
+  const tabs = item.getByRole('tab');
+  assert.equal(await tabs.count(), 4);
+  assert.equal(await items.nth(2).getByRole('tab').count(), 0);
+  const offer = () => item.evaluate(el => [el.dataset.catalogItemId, el.dataset.catalogItemIndex,
+    el.querySelector('.trade-catalog-description').textContent, el.querySelector('.trade-catalog-meta').innerHTML]);
+  const before = await offer();
+  await tabs.nth(1).click();
+  assert.equal(await item.locator('[data-portrait-pane].active').getAttribute('src'), second.image);
+  assert.equal(await items.nth(1).locator('[aria-selected="true"]').textContent(), '[1]');
+  assert.equal(await page.locator('dialog.trade-item-card').count(), 0);
+  await tabs.nth(1).press('End');
+  assert.equal(await item.locator('.trade-gallery-caption .active').textContent(), fourth.title);
+  await item.locator('[data-action="open-trade-item-card"]').click();
+  const dialog = page.locator('dialog.trade-item-card[open]');
+  assert.equal(await dialog.locator('[data-portrait-pane].active').getAttribute('src'), fourth.image);
+  await dialog.getByRole('tab').first().click();
+  assert.equal(await dialog.locator('[data-portrait-pane].active').getAttribute('src'), first.image);
+  await page.keyboard.press('Escape');
+  await dialog.waitFor({ state: 'detached' });
+  assert.deepEqual(await offer(), before);
+}
+
 let browser;
 try {
   browser = await chromium.launch({ headless: true, executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe' });
@@ -57,6 +89,7 @@ try {
     await card.locator('[data-action="close-trade-item-card"]').click();
     await card.waitFor({ state: 'detached' });
     await page.screenshot({ path: resolve(output, `${label}-liste.png`) });
+    await checkGallery(page);
   }
   await page.setViewportSize({ width: 1440, height: 1000 });
   await page.evaluate(entry => { closeModal(); openModal(entry, { pageIndex: 4 }); }, entry);
@@ -71,7 +104,7 @@ try {
   assert.ok(await page.locator('#modal-overlay').isVisible());
   assert.deepEqual(errors, []);
   await writeFile(resolve(output, 'report.json'), JSON.stringify({ passed: true, viewports: 3, listCharts: 0,
-    imageOpensCard: true, valuesPreserved: true, keyboardFocus: true, escapeKeepsModuleOpen: true,
+    imageOpensCard: true, galleryKeepsOffer: true, valuesPreserved: true, keyboardFocus: true, escapeKeepsModuleOpen: true,
     noAttributeFallback: true, backdropClose: true, externalWrites: 0 }, null, 2));
   console.log(`PASS: ${output}`);
 } finally { await browser?.close(); await server.close(); }

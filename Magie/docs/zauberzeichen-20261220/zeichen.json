@@ -1,0 +1,233 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Each is a distinct individual pictogram. Large, rich color, chunky warm outlines. EXCEPTION: allow the exclamation mark and question mark in the first two cells as the specified symbols, still absolutely no written text.\nTop row left to right:\n1. a bold golden exclamation mark with one dark ruby inset as dot.\n2. a single large deep blue curved question mark with a sapphire dot.\n3. one thick zigzag electric blue lightning bolt with ivory center.\n4. three crimson falling drops of blood.\nMiddle row left to right:\n5. upright silver sword piercing a white parchment scroll bound by a red ribbon.\n6. a small dagger being dipped point-down into a narrow bowl of luminous green liquid.\n7. single red-orange flame edged bright yellow.\n8. slender silver rapier with an elegant golden swept hilt and a white glint.\nBottom row left to right:\n9. golden medallion with raised checkmark and two crimson ribbons below.\n10. bold emerald green equal-armed healing cross with a glint of light.\n11. target seen at an angle with two concentric blue rings and a single gold arrow from center to edge.\n12. a glowing red heart with small golden rays exploding from its edges.\nKeep the copper rims identical across all twelve emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/zeichen-v1.png",
+    "sha256": "d0673919cb04c829c2a2576a4570f9e4635d60d7a7dab8bdb8c189a1725ba590",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "warning",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Achtung.png",
+      "crop": [
+        31,
+        5,
+        327,
+        335
+      ],
+      "sha256": "d2745a3dd8e763081736d7ec2d2b5adddf7c85af6bacdc930d2c39277de60221"
+    },
+    {
+      "id": "warning",
+      "file": "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/gefahr-v1.svg",
+      "crop": [
+        31,
+        5,
+        327,
+        335
+      ],
+      "sha256": "8dd28860d3c0c9029612f11c241f954d226cda482b0f85a3b884ea134a0491db"
+    },
+    {
+      "id": "unknown",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Fragezeichen.png",
+      "crop": [
+        387,
+        0,
+        327,
+        341
+      ],
+      "sha256": "622af37a06eeff95930254c4df7591e7debf3dbbb78e831844ef901ab2b26103"
+    },
+    {
+      "id": "lightning",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Blitz.png",
+      "crop": [
+        743,
+        0,
+        329,
+        340
+      ],
+      "sha256": "6dfd55e588e710553f90b2fc7a20c34bb961f27db565cf85338e1e3ee9c6d0c2"
+    },
+    {
+      "id": "lightning",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Lightning_Damage_Icon.png",
+      "crop": [
+        743,
+        0,
+        329,
+        340
+      ],
+      "sha256": "6dfd55e588e710553f90b2fc7a20c34bb961f27db565cf85338e1e3ee9c6d0c2"
+    },
+    {
+      "id": "bleed",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Blutend.png",
+      "crop": [
+        1099,
+        0,
+        329,
+        339
+      ],
+      "sha256": "ebf2027ce7073bc5e96d4f5ceb78ece0ee8758aaa95146e7bcf042896c76e0de"
+    },
+    {
+      "id": "bleed",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/bleeding.webp",
+      "crop": [
+        1099,
+        0,
+        329,
+        339
+      ],
+      "sha256": "6e536d2485be074962586a857ce88a599902fbedc010e43501e824641a8b62c8"
+    },
+    {
+      "id": "bleed",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Bleeding_Condition_Icon.webp",
+      "crop": [
+        1099,
+        0,
+        329,
+        339
+      ],
+      "sha256": "6e536d2485be074962586a857ce88a599902fbedc010e43501e824641a8b62c8"
+    },
+    {
+      "id": "oath",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Eid.png",
+      "crop": [
+        31,
+        364,
+        327,
+        335
+      ],
+      "sha256": "294e51d16bb9b3e6750587cc92bb02385614f5050d99752294f8a063c96f582b"
+    },
+    {
+      "id": "dip",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Eintauchen.png",
+      "crop": [
+        386,
+        365,
+        328,
+        333
+      ],
+      "sha256": "7d9f2271cf5c3abbb3fbc804e6575eee7d47580d5fe0a90f7fc6b2e8f6458b29"
+    },
+    {
+      "id": "fire",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Feuer.png",
+      "crop": [
+        743,
+        364,
+        328,
+        334
+      ],
+      "sha256": "4771d34c959c5c30f473d2bfd233b77673f291d5c79998025146b642f47ef7f6"
+    },
+    {
+      "id": "finesse",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Finesse.png",
+      "crop": [
+        1097,
+        363,
+        331,
+        335
+      ],
+      "sha256": "a60f61b4858dfc59ed1e57c33065e4eb47f378c9d81f536148af17e5b75c20ea"
+    },
+    {
+      "id": "proficiency",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Geübt.png",
+      "crop": [
+        31,
+        726,
+        326,
+        334
+      ],
+      "sha256": "941e6ebb3dcf146a3d06a9caf6de67c10a15cc12a5dfd353466e0d72ebe2e87c"
+    },
+    {
+      "id": "proficiency",
+      "file": "IconOrdner/Zauberkarten Icons/Verteidigung/Kompetenzbonus.svg",
+      "crop": [
+        31,
+        726,
+        326,
+        334
+      ],
+      "sha256": "db781909c66a18302a76e2cdb608fbf6f8a191ffd83d2cef8e68b137b0a759bc"
+    },
+    {
+      "id": "healing",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Heilung.png",
+      "crop": [
+        387,
+        726,
+        326,
+        333
+      ],
+      "sha256": "8117c09674948953f91744b379313e8bd638c38595a133519b9fba8c86e59465"
+    },
+    {
+      "id": "healing",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/healing.webp",
+      "crop": [
+        387,
+        726,
+        326,
+        333
+      ],
+      "sha256": "9875a4c5040ed1f45353a2873257dc4fa4b8979382a2aa9e72851e6001753c84"
+    },
+    {
+      "id": "radius",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Radius.png",
+      "crop": [
+        743,
+        726,
+        327,
+        333
+      ],
+      "sha256": "546407ace520684fa85e7fdd06521bd9a4c9f9a51b38bae2f29e193c19f883ec"
+    },
+    {
+      "id": "radius",
+      "file": "IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Ziel Flaeche.svg",
+      "crop": [
+        743,
+        726,
+        327,
+        333
+      ],
+      "sha256": "78f8b563a9e996f0e8b5da346c4dc24bd3df82650445e4733a4bf1ab957f0ffa"
+    },
+    {
+      "id": "vigor",
+      "file": "IconOrdner/IconsCharakterbogen/BG Icons/Tatendrang.png",
+      "crop": [
+        1095,
+        726,
+        333,
+        334
+      ],
+      "sha256": "5ba944a70873aa6551d91b5b622274a4054074765fd0a0d2d647712a069001b8"
+    }
+  ]
+}

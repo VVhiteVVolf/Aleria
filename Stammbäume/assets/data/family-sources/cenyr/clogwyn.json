@@ -1,0 +1,873 @@
+{
+  "schema": "aleria.family-tree",
+  "schemaVersion": 1,
+  "document": {
+    "id": "clogwyn",
+    "title": "Clogwyn",
+    "motto": "",
+    "description": "In der Aleria-Stammbaum-Werkstatt angelegte Familienakte.",
+    "emblem": "https://i.imgur.com/R4UYnTf.jpeg",
+    "houseProfile": {
+      "rankId": "unknown",
+      "seat": "",
+      "barony": "",
+      "county": "",
+      "kingdom": "",
+      "secondarySeats": [],
+      "liegeHouseId": "",
+      "liegeHouseName": "",
+      "regionEmblems": {
+        "seat": "",
+        "barony": "",
+        "county": "",
+        "kingdom": ""
+      }
+    }
+  },
+  "persons": [
+    {
+      "id": "clogwyn-gruender",
+      "worldPersonId": "person--clogwyn--clogwyn-gruender",
+      "name": "Unbekannt",
+      "title": "Gründer des Hauses",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [
+        "Gründerfamilie"
+      ],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "clogwyn-gruenderin",
+      "worldPersonId": "person--clogwyn--clogwyn-gruenderin",
+      "name": "Unbekannter Partner",
+      "title": "Gründerin des Hauses",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [
+        "Gründerfamilie"
+      ],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1pk087a-g2-1",
+      "worldPersonId": "person--clogwyn--template-person-1pk087a-g2-1",
+      "name": "Morfan",
+      "title": "Ritterherr / Küstenkommandant der Gafyr",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1665",
+      "death": "",
+      "portrait": "https://i.imgur.com/H77O9lu.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1pk087a-g3-2",
+      "worldPersonId": "person--clogwyn--template-person-1pk087a-g3-2",
+      "name": "Madryn",
+      "title": "Hauptmann Morddwr",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1688",
+      "death": "",
+      "portrait": "https://i.imgur.com/J4Iihdc.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-1pk087a-g2-3",
+      "worldPersonId": "person--clogwyn--template-person-1pk087a-g2-3",
+      "name": "Eirlys",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1668",
+      "death": "",
+      "portrait": "https://i.imgur.com/sXqXNJd.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-4b237742",
+      "worldPersonId": "person--clogwyn--person-4b237742",
+      "name": "Ceredwyn",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1692",
+      "death": "",
+      "portrait": "https://i.imgur.com/t7u7XHM.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-bf7ed945",
+      "worldPersonId": "person--clogwyn--person-bf7ed945",
+      "name": "Meleri",
+      "title": "Ritter",
+      "sex": "unknown",
+      "status": "alive",
+      "birth": "1695",
+      "death": "",
+      "portrait": "https://i.imgur.com/hxmwRrC.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-ba34bb5b",
+      "worldPersonId": "person--clogwyn--person-ba34bb5b",
+      "name": "Bleddyn",
+      "title": "Ritter/Fischereimeister",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1697",
+      "death": "",
+      "portrait": "https://i.imgur.com/GDEQZEq.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-20977d08",
+      "worldPersonId": "person--clogwyn--person-20977d08",
+      "name": "Gwerfina",
+      "title": "Ritterin",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1700",
+      "death": "",
+      "portrait": "https://i.imgur.com/plfyIzB.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-2c8402d6",
+      "worldPersonId": "person--clogwyn--person-2c8402d6",
+      "name": "Angharad",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-58c81339",
+      "worldPersonId": "person--clogwyn--person-58c81339",
+      "name": "Ffion",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-a2de0707",
+      "worldPersonId": "person--clogwyn--person-a2de0707",
+      "name": "Griffin",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-06215afe",
+      "worldPersonId": "person--clogwyn--person-06215afe",
+      "name": "Bronwen",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-3af40f1c",
+      "worldPersonId": "person--clogwyn--person-3af40f1c",
+      "name": "Owen",
+      "title": "",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-69acd3a1",
+      "worldPersonId": "person--clogwyn--person-69acd3a1",
+      "name": "Gwern",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1714",
+      "death": "",
+      "portrait": "https://i.imgur.com/H85XESd.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-5ada744e",
+      "worldPersonId": "person--clogwyn--person-5ada744e",
+      "name": "Heledd",
+      "title": "Ritter",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1718",
+      "death": "",
+      "portrait": "https://i.imgur.com/BqYgRBF.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-93aaf989",
+      "worldPersonId": "person--clogwyn--person-93aaf989",
+      "name": "Gwyddyl",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1717",
+      "death": "",
+      "portrait": "https://i.imgur.com/hZiXlxb.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-b1a0b866",
+      "worldPersonId": "person--clogwyn--person-b1a0b866",
+      "name": "Eirian",
+      "title": "Ritter",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "portrait": "https://i.imgur.com/6f9svhk.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-a721addb",
+      "worldPersonId": "person--clogwyn--person-a721addb",
+      "name": "Aled",
+      "title": "Barde",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "portrait": "https://i.imgur.com/wpXgaHf.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-0656ad1d",
+      "worldPersonId": "person--clogwyn--person-0656ad1d",
+      "name": "Gwennan",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1721",
+      "death": "",
+      "portrait": "https://i.imgur.com/M00XQUa.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-49465f6a",
+      "worldPersonId": "person--clogwyn--person-49465f6a",
+      "name": "Rhunedd",
+      "title": "Knappe",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1724",
+      "death": "",
+      "portrait": "https://i.imgur.com/t6NRWoY.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-a0b010c7",
+      "worldPersonId": "person--clogwyn--person-a0b010c7",
+      "name": "Anwen",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1731",
+      "death": "",
+      "portrait": "https://i.imgur.com/hlAacsN.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-clogwyn",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "partnerships": [
+    {
+      "id": "marriage-clogwyn-founders",
+      "participantIds": [
+        "clogwyn-gruender",
+        "clogwyn-gruenderin"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "Gründerehe des Hauses.",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-1pk087a-g2-1",
+      "participantIds": [
+        "template-person-1pk087a-g2-1",
+        "template-person-1pk087a-g2-3"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1629",
+      "end": "1658",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-139a9ccb",
+      "participantIds": [
+        "template-person-1pk087a-g3-2",
+        "person-2c8402d6"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-ce0d5316",
+      "participantIds": [
+        "person-4b237742",
+        "person-58c81339"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-50ff6261",
+      "participantIds": [
+        "person-bf7ed945",
+        "person-a2de0707"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-3a3fb20c",
+      "participantIds": [
+        "person-ba34bb5b",
+        "person-06215afe"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "partnership-5b30e451",
+      "participantIds": [
+        "person-20977d08",
+        "person-3af40f1c"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "parentages": [
+    {
+      "id": "parentage-template-person-1pk087a-g2-1",
+      "childId": "template-person-1pk087a-g2-1",
+      "parentIds": [
+        "clogwyn-gruender",
+        "clogwyn-gruenderin"
+      ],
+      "partnershipId": "marriage-clogwyn-founders",
+      "type": "claimed",
+      "legitimacy": "unknown",
+      "certainty": "probable",
+      "visibility": "public",
+      "notes": "Nach dem Zeitsprung wieder belegte Linie.",
+      "extensions": {
+        "timeJumpId": "template-time-jump-1pk087a-g1-1"
+      }
+    },
+    {
+      "id": "parentage-template-person-1pk087a-g3-2",
+      "childId": "template-person-1pk087a-g3-2",
+      "parentIds": [
+        "template-person-1pk087a-g2-1",
+        "template-person-1pk087a-g2-3"
+      ],
+      "partnershipId": "template-partnership-1pk087a-g2-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-1b24e06f",
+      "childId": "person-4b237742",
+      "parentIds": [
+        "template-person-1pk087a-g2-1",
+        "template-person-1pk087a-g2-3"
+      ],
+      "partnershipId": "template-partnership-1pk087a-g2-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-31bcfb32",
+      "childId": "person-bf7ed945",
+      "parentIds": [
+        "template-person-1pk087a-g2-1",
+        "template-person-1pk087a-g2-3"
+      ],
+      "partnershipId": "template-partnership-1pk087a-g2-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-905c2fae",
+      "childId": "person-ba34bb5b",
+      "parentIds": [
+        "template-person-1pk087a-g2-1",
+        "template-person-1pk087a-g2-3"
+      ],
+      "partnershipId": "template-partnership-1pk087a-g2-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-c3097f13",
+      "childId": "person-20977d08",
+      "parentIds": [
+        "template-person-1pk087a-g2-1",
+        "template-person-1pk087a-g2-3"
+      ],
+      "partnershipId": "template-partnership-1pk087a-g2-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-53930f26",
+      "childId": "person-69acd3a1",
+      "parentIds": [
+        "template-person-1pk087a-g3-2",
+        "person-2c8402d6"
+      ],
+      "partnershipId": "partnership-139a9ccb",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-cebb9098",
+      "childId": "person-5ada744e",
+      "parentIds": [
+        "template-person-1pk087a-g3-2",
+        "person-2c8402d6"
+      ],
+      "partnershipId": "partnership-139a9ccb",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-58a2f28d",
+      "childId": "person-93aaf989",
+      "parentIds": [
+        "person-4b237742",
+        "person-58c81339"
+      ],
+      "partnershipId": "partnership-ce0d5316",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-dc2cfaa5",
+      "childId": "person-b1a0b866",
+      "parentIds": [
+        "person-4b237742",
+        "person-58c81339"
+      ],
+      "partnershipId": "partnership-ce0d5316",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-f0616c77",
+      "childId": "person-a721addb",
+      "parentIds": [
+        "person-ba34bb5b",
+        "person-06215afe"
+      ],
+      "partnershipId": "partnership-3a3fb20c",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-eff74ba6",
+      "childId": "person-0656ad1d",
+      "parentIds": [
+        "person-ba34bb5b",
+        "person-06215afe"
+      ],
+      "partnershipId": "partnership-3a3fb20c",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-caa1e42e",
+      "childId": "person-49465f6a",
+      "parentIds": [
+        "template-person-1pk087a-g3-2",
+        "person-2c8402d6"
+      ],
+      "partnershipId": "partnership-139a9ccb",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-51644c8e",
+      "childId": "person-a0b010c7",
+      "parentIds": [
+        "person-ba34bb5b",
+        "person-06215afe"
+      ],
+      "partnershipId": "partnership-3a3fb20c",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "houses": [
+    {
+      "id": "house-clogwyn",
+      "name": "Clogwyn",
+      "motto": "",
+      "emblem": "https://i.imgur.com/R4UYnTf.jpeg",
+      "status": "active"
+    },
+    {
+      "id": "template-unknown-house-1pk087a-g2-1",
+      "name": "Unbekanntes Haus",
+      "motto": "",
+      "emblem": "assets/images/placeholders/neutral-crest.png",
+      "status": "unknown"
+    }
+  ],
+  "cadetBranches": [],
+  "timeJumps": [
+    {
+      "id": "template-time-jump-1pk087a-g1-1",
+      "parentPartnershipId": "marriage-clogwyn-founders",
+      "sharedParentPartnershipIds": [],
+      "parentPersonId": "",
+      "childIds": [
+        "template-person-1pk087a-g2-1"
+      ],
+      "years": 0,
+      "fromYear": "????",
+      "toYear": "????",
+      "label": "Nicht einzeln überlieferte Generationen",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "lineage": {
+    "founderPartnershipId": "marriage-clogwyn-founders",
+    "houseId": "house-clogwyn",
+    "crestSubtitle": "",
+    "crestEmblemScale": 0.86,
+    "crestFrame": "gold",
+    "crestFrameScale": 1,
+    "timeGap": {
+      "enabled": false,
+      "years": 0,
+      "fromYear": "",
+      "toYear": "",
+      "label": ""
+    },
+    "originHouse": {
+      "enabled": false,
+      "id": "lineage-origin-house",
+      "houseId": "",
+      "name": "Ursprungshaus",
+      "subtitle": "",
+      "emblem": "",
+      "emblemScale": 0.86,
+      "crestFrame": "gold",
+      "frameScale": 1,
+      "childIds": [],
+      "targetFamilyId": "",
+      "notes": "",
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      }
+    }
+  },
+  "presentation": {
+    "relationshipColors": {
+      "marriage": "#326c4a",
+      "engagement": "#b88b37",
+      "union": "#8e2724",
+      "affair": "#704485",
+      "concubinage": "#704485",
+      "political": "#9d7d48",
+      "forced": "#c7a974",
+      "biological": "#8e2724",
+      "adoptive": "#2f75a8",
+      "foster": "#2f75a8",
+      "step": "#7eb4d7",
+      "magical": "#704485",
+      "claimed": "#62615e"
+    }
+  },
+  "view": {
+    "focusPersonId": "clogwyn-gruender",
+    "orientation": "vertical",
+    "ancestorDepth": 8,
+    "descendantDepth": 8,
+    "limitGenerations": false,
+    "showSiblings": true
+  },
+  "extensions": {
+    "generatorTemplate": {
+      "version": 2,
+      "templateId": "structure",
+      "generationCount": 3,
+      "seed": "clogwyn-struktur-0",
+      "currentYear": 1740
+    },
+    "registryTombstones": {
+      "partnerships": [
+        "template-partnership-1pk087a-g2-2"
+      ],
+      "cadetBranches": [
+        "template-married-away-1pk087a-g2-1"
+      ],
+      "persons": [
+        "template-person-1pk087a-g2-4",
+        "template-person-1pk087a-g2-2",
+        "template-person-1pk087a-g3-1",
+        "person-9d530a00"
+      ],
+      "parentages": [
+        "parentage-template-person-1pk087a-g2-2",
+        "parentage-template-person-1pk087a-g3-1",
+        "parentage-f9ba74b1"
+      ]
+    }
+  }
+}

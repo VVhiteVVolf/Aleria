@@ -4,9 +4,21 @@ import test from 'node:test';
 
 import {
   buildImportedCharacter,
-  createFamilyCandidates
+  createFamilyCandidates,
+  getImportedPortraitFallback
 } from '../modules/character-genealogy/genealogy-mapping.js';
 import { loadPublishedGenealogyFamily } from '../modules/character-genealogy/genealogy-source-repository.js';
+
+test('the offline portrait is limited to the packaged family portrait and leaves the character intact', () => {
+  const source = portrait => ({ fingerprint: JSON.stringify({ portrait }) });
+  const sources = [{ fingerprint: 'old' }, source('https://example.test/portrait.jpg'), source('../other/secret.png')];
+  const character = { portrait: 'https://example.test/current.png', genealogy: { sources } };
+  assert.equal(getImportedPortraitFallback(character), '');
+  const local = '../Stammbäume/assets/images/portraits/haus-swyll/meredith-swyll.png';
+  sources.push(source(local));
+  assert.equal(getImportedPortraitFallback(character), local);
+  assert.equal(character.portrait, 'https://example.test/current.png');
+});
 
 const swyllUrl = new URL('../../Stammb%C3%A4ume/assets/data/published-families/haus-swyll.json', import.meta.url);
 

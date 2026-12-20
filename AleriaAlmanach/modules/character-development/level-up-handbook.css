@@ -1,0 +1,208 @@
+/* Stufenaufstieg im Charakterbogen. Die Erstellung verwendet dieselben
+   Feldklassen, aber eigene Abschnitte und eine eigene Seitenfolge. */
+.cp-level-up-dialog .cp-level-up-body {
+  --level-rule: #b393607a;
+  --level-paper: #fffcf3aa;
+
+  .cp-level-up-progress { --section-sign: var(--hb-icon-heart); }
+  .cp-level-up-gains { --section-sign: var(--hb-icon-star); }
+  [data-level-up-role="action-pools"] { --section-sign: var(--folio-combat); }
+  .cp-level-up-supplies { --section-sign: var(--hb-icon-bottle); }
+  .cp-level-up-manual { --section-sign: var(--hb-icon-quill); }
+  .cp-level-up-preview { --section-sign: var(--hb-icon-list); }
+
+  /* Aktuelle und geplante Stufe bleiben auch mobil nebeneinander. */
+  .cp-level-up-intro {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) minmax(0, 2.45fr);
+    gap: .75rem;
+    align-items: center;
+  }
+
+  .cp-level-up-intro > div, .cp-level-up-preview-stats > span,
+  .cp-level-up-attributes label, .cp-level-up-resources > div, .cp-level-up-unlocks details {
+    min-width: 0;
+    border: 1px solid var(--level-rule);
+    border-radius: 0;
+    background: var(--level-paper);
+    box-shadow: none;
+  }
+
+  .cp-level-up-intro > div, .cp-level-up-preview-stats > span {
+    display: grid;
+    align-self: stretch;
+    align-content: center;
+    border-top: 2px solid var(--handbook-rim);
+    padding: .6rem;
+  }
+
+  .cp-level-up-intro > div:last-of-type {
+    background: var(--folio-button-face);
+    border-image: var(--folio-button-frame);
+  }
+
+  .cp-level-up-intro > span {
+    width: 1.65rem;
+    height: 1.65rem;
+    font-size: 0;
+    transform: none;
+    background: var(--hb-icon-arrow) center / contain no-repeat;
+  }
+
+  :is(.cp-level-up-intro, .cp-level-up-preview-stats) small {
+    color: var(--handbook-muted);
+    font: 600 .84rem/1.3 var(--handbook-text);
+    letter-spacing: normal;
+    text-transform: none;
+  }
+
+  :is(.cp-level-up-intro, .cp-level-up-preview-stats) strong {
+    color: var(--handbook-wine);
+    font: 700 1.45rem/1.1 var(--handbook-display);
+    overflow-wrap: anywhere;
+  }
+
+  .cp-level-up-intro p, [data-development-role="attributes"],
+  [data-level-up-role="action-pools"] > p {
+    color: var(--handbook-muted);
+    font: .94rem/1.45 var(--handbook-text);
+    margin: 0;
+  }
+
+  [data-development-role="attributes"] { margin-bottom: .65rem; }
+  [data-learning-jump] { display: flex; width: fit-content; }
+
+  /* Der längste Feldtitel bestimmt die Zeilenhöhe seiner Gruppe. */
+  :is(.cp-level-up-progress, [data-level-up-role="action-pools"]) .cp-level-up-fields {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .3rem 1rem;
+  }
+
+  .cp-level-up-progress .cp-level-up-fields > label {
+    min-width: 0;
+    grid-row: span 3;
+    grid-template-rows: subgrid;
+    margin-block: .25rem;
+  }
+
+  .cp-level-up-progress label > span { align-self: end; }
+  .cp-level-up-progress .cp-level-up-check {
+    grid-column: auto;
+    font: .91rem/1.4 var(--handbook-text);
+    color: var(--handbook-ink);
+  }
+
+  :is(.cp-level-up-progress, .cp-level-up-manual, [data-level-up-role="action-pools"]) label > span,
+  .cp-level-up-attributes label > span, .cp-level-up-resources label {
+    font: 600 .9rem/1.32 var(--handbook-text);
+    color: var(--handbook-ink);
+  }
+
+  .cp-level-up-progress label > small, .cp-level-up-attributes label > small {
+    font: .82rem/1.4 var(--handbook-text);
+    color: var(--handbook-muted);
+  }
+
+  /* Echte Attributmedaillons und die Zeichen der jeweiligen Ressource. */
+  .cp-level-up-attributes { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .cp-level-up-attributes label {
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    gap: .25rem;
+    border-top: 2px solid var(--handbook-rim);
+  }
+  .cp-level-up-attributes label span b {
+    color: var(--handbook-wine);
+    font: 700 1.45rem/1.1 var(--handbook-display);
+  }
+  .cp-level-up-attributes input { max-width: 7rem; text-align: center; }
+  .cp-level-up-medallion { width: 2.5rem; height: 2.5rem; object-fit: contain; }
+
+  .cp-level-up-resources > div {
+    grid-template-columns: minmax(0, 1.25fr) minmax(4.5rem, .5fr) repeat(2, minmax(0, 1fr));
+    padding: .5rem .75rem;
+  }
+  .cp-level-up-resources > div > strong {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: .65rem;
+    font: 600 1rem/1.2 var(--handbook-text);
+    color: var(--handbook-ink);
+    overflow-wrap: anywhere;
+  }
+  .cp-level-up-resources > div > small {
+    color: var(--handbook-wine);
+    font: 600 1rem/1.3 var(--handbook-text);
+    font-variant-numeric: tabular-nums;
+  }
+  .cp-level-up-resources label { grid-template-columns: auto minmax(0, 1fr); min-width: 0; }
+  .cp-level-up-resources .cp-sheet-resource-icon { filter: none; }
+  .cp-level-up-resources .cp-sheet-resource-icon-frame:not(.is-missing):has(img) .cp-sheet-resource-icon-fallback {
+    display: none;
+  }
+
+  /* Manuelle Einträge und Kontrolle vor dem Anwenden */
+  .cp-level-up-unlocks summary {
+    color: var(--handbook-ink);
+    font: 700 1.2rem/1.25 var(--handbook-display);
+    letter-spacing: normal;
+    text-transform: none;
+  }
+  .cp-level-up-unlocks summary::marker { color: var(--handbook-wine); font-size: .85rem; }
+  .cp-level-up-unlocks summary:hover, .cp-level-up-unlocks details[open] > summary {
+    background: #e7ce954d;
+  }
+  .cp-level-up-unlocks details > .cp-level-up-fields {
+    padding-top: .65rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  }
+  .cp-level-up-unlocks label { min-width: 0; }
+
+  .cp-level-up-preview-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .cp-level-up-preview ul { gap: 0 1.4rem; }
+  .cp-level-up-preview li {
+    align-items: baseline;
+    padding: .45rem .15rem;
+    border-bottom-color: var(--level-rule);
+    color: var(--handbook-muted);
+    font: .92rem/1.35 var(--handbook-text);
+    overflow-wrap: anywhere;
+  }
+  .cp-level-up-preview li strong { color: var(--handbook-ink); font-weight: 600; }
+  .cp-level-up-error {
+    color: var(--handbook-wine);
+    background: #ffefe0c2;
+    border-color: var(--handbook-wine);
+  }
+
+  @media (max-width: 940px) {
+    .cp-level-up-intro { grid-template-columns: 1fr auto 1fr; }
+    .cp-level-up-intro p { grid-column: 1 / -1; }
+    .cp-level-up-attributes { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .cp-level-up-resources label { grid-template-columns: minmax(0, 1fr); }
+    :is(.cp-level-up-progress, [data-level-up-role="action-pools"]) .cp-level-up-fields {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 640px) {
+    .cp-level-up-intro { gap: .45rem; }
+    .cp-level-up-intro > span { width: 1.2rem; }
+    .cp-level-up-intro > div { padding: .5rem .3rem; }
+    .cp-level-up-intro strong { font-size: 1.23rem; }
+    :is(.cp-level-up-progress, [data-level-up-role="action-pools"]) .cp-level-up-fields,
+    .cp-level-up-preview ul, .cp-level-up-preview-stats { grid-template-columns: minmax(0, 1fr); }
+    .cp-level-up-attributes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; }
+    .cp-level-up-resources > div { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .4rem; }
+    .cp-level-up-resources > div > strong { grid-column: span 3; }
+    .cp-level-up-resources > div > small { text-align: right; overflow-wrap: anywhere; }
+    .cp-level-up-resources label { grid-column: span 2; }
+    .cp-level-up-preview-stats > span {
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      text-align: left;
+      padding: .42rem .65rem;
+    }
+    .cp-level-up-preview-stats strong { margin: 0; font-size: 1.26rem; }
+  }
+}

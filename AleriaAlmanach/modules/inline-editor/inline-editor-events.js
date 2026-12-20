@@ -388,6 +388,10 @@ function handleInlineEditorActionClick(event) {
     );
     return;
   }
+  if ((action === 'add-trade-list-row' || action === 'remove-trade-list-row') && trigger.dataset.tradeList === 'imageTabs') {
+    editInlineTradeCatalogImageTabs(trigger);
+    return;
+  }
   if (action === 'add-trade-list-row') {
     addInlineTradeCatalogRow(trigger.dataset.tradeList || '', Number(trigger.dataset.tradeIndex) || 0);
     return;
@@ -855,6 +859,10 @@ function handleInlineEditorFieldChange(event) {
   }
   if (action === 'update-trade-field') {
     updateInlineTradeCatalogField(field);
+    return;
+  }
+  if (action === 'update-trade-image-tabs') {
+    editInlineTradeCatalogImageTabs(field);
     return;
   }
   if (action === 'update-trade-list-field') {

@@ -201,13 +201,13 @@ const AleriaCharacterDirectory = (() => {
     if (status?.textContent === profileLoadingMessage) window.dismissAppStatus?.();
   }
 
-  function openProfile(id) {
+  function openProfile(id, initialTab = 'info') {
     const token = ++openToken, source = document.getElementById('char-grid'), tab = _activeTab;
     showAppStatus(profileLoadingMessage, 'info');
     void ensureRecord(id).then(record => {
       if (token !== openToken) return;
       clearProfileLoadingMessage();
-      if (tab === _activeTab && (!source || source.isConnected)) openCharProfile(record.id);
+      if (tab === _activeTab && (!source || source.isConnected)) openCharProfile(record.id, initialTab);
     }).catch(failure => { if (token === openToken) showAppStatus(failure.message, 'error'); });
   }
 

@@ -1,0 +1,271 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--caer-ysgellfor-sairin",
+  "slug": "sairin-nanthelyn",
+  "identity": {
+    "name": "Sairin Nanthelyn",
+    "aliases": [],
+    "worldPersonId": "caer-ysgellfor-sairin"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-nanthelyn",
+      "label": "Familie Nanthelyn"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-nanthelyn",
+        "familyTitle": "Familie Nanthelyn",
+        "personId": "sairin-nanthelyn",
+        "worldPersonId": "caer-ysgellfor-sairin",
+        "houseId": "house-nanthelyn",
+        "houseName": "Familie Nanthelyn",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=sairin-nanthelyn",
+        "fingerprint": "{\"name\":\"Sairin Nanthelyn\",\"title\":\"Müllerlehrling\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-nanthelyn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/sairin.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"neddric-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-neddric\",\"name\":\"Neddric Nanthelyn\"},{\"personId\":\"gwenia-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenia\",\"name\":\"Gwenia Nanthelyn\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "caer-ysgellfor-sairin",
+      "documentIds": [
+        "caer-ysgellfor-sairin"
+      ],
+      "documents": [
+        {
+          "documentId": "caer-ysgellfor-sairin",
+          "createdAt": "",
+          "updatedAt": ""
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-nanthelyn",
+        "personId": "sairin-nanthelyn",
+        "worldPersonId": "caer-ysgellfor-sairin",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=sairin-nanthelyn"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Caer Ysgellfor/sairin.json",
+    "sourceExportedAt": "2026-12-20T00:00:00.000Z",
+    "sourceUpdatedAt": "",
+    "sourceDocumentIds": [
+      "caer-ysgellfor-sairin"
+    ],
+    "contentHash": "8bbd9f15f7ded5db290681123fc5a187defb84a8c6b40aae106b5f1452f286c1"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "caer-ysgellfor"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "caer-ysgellfor-sairin",
+        "name": "Sairin Nanthelyn",
+        "title": "Müllerlehrling",
+        "role": "Müllerlehrling",
+        "gender": "weiblich",
+        "age": 17,
+        "birth": "1723",
+        "race": "Mensch",
+        "origin": "Rheunwaith · Cenyr",
+        "currentLocation": "Caer Ysgellfor",
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sairin.webp",
+        "bio": "Sairin lernt bei ihrem Vater Neddric das Müllerhandwerk. Sie versieht die Säcke mit dem Zeichen des abliefernden Hofes und gleicht es bei der Abholung mit den Fuhrleuten ab.",
+        "archived": false,
+        "identity": {
+          "worldPersonId": "caer-ysgellfor-sairin"
+        },
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-sairin",
+          "sources": []
+        },
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Sairin Nanthelyn",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Sairin Nanthelyn"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "17 Jahre"
+            },
+            {
+              "label": "Tätigkeit",
+              "value": "Müllerlehrling"
+            },
+            {
+              "label": "Arbeitsort",
+              "value": "Windmühle des Müllers"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Windmühle des Müllers"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sairin.webp",
+            "biographyTitle": "Müllerlehrling",
+            "biographyText": "<p>Sairin lernt bei ihrem Vater Neddric das Müllerhandwerk. Sie versieht die Säcke mit dem Zeichen des abliefernden Hofes und gleicht es bei der Abholung mit den Fuhrleuten ab.</p>",
+            "documentsTitle": "Arbeitsort",
+            "documents": [
+              {
+                "title": "Windmühle des Müllers",
+                "text": "Getreide zu Mehl mahlen",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "caer-ysgellfor-sairin",
+    "name": "Sairin Nanthelyn",
+    "title": "Müllerlehrling",
+    "role": "Müllerlehrling",
+    "gender": "weiblich",
+    "age": 17,
+    "birth": "1723",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sairin.webp",
+    "bio": "Sairin lernt bei ihrem Vater Neddric das Müllerhandwerk. Sie versieht die Säcke mit dem Zeichen des abliefernden Hofes und gleicht es bei der Abholung mit den Fuhrleuten ab.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-sairin"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-sairin",
+      "sources": [
+        {
+          "familyId": "haus-nanthelyn",
+          "personId": "sairin-nanthelyn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-20T00:00:00.000Z",
+          "lastSyncedAt": "2026-12-20T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view&person=sairin-nanthelyn",
+          "fingerprint": "{\"name\":\"Sairin Nanthelyn\",\"title\":\"Müllerlehrling\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-nanthelyn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/sairin.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"neddric-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-neddric\",\"name\":\"Neddric Nanthelyn\"},{\"personId\":\"gwenia-nanthelyn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-gwenia\",\"name\":\"Gwenia Nanthelyn\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "female",
+      "status": "alive",
+      "birth": "1723",
+      "death": "",
+      "houseId": "house-nanthelyn",
+      "houseName": "Familie Nanthelyn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "neddric-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-neddric",
+            "name": "Neddric Nanthelyn"
+          },
+          {
+            "personId": "gwenia-nanthelyn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-gwenia",
+            "name": "Gwenia Nanthelyn"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Sairin Nanthelyn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Sairin Nanthelyn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "17 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Müllerlehrling"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Windmühle des Müllers"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Windmühle des Müllers"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sairin.webp",
+        "biographyTitle": "Müllerlehrling",
+        "biographyText": "<p>Sairin lernt bei ihrem Vater Neddric das Müllerhandwerk. Sie versieht die Säcke mit dem Zeichen des abliefernden Hofes und gleicht es bei der Abholung mit den Fuhrleuten ab.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Windmühle des Müllers",
+            "text": "Getreide zu Mehl mahlen",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-muehle"
+          }
+        ]
+      }
+    },
+    "aliases": [],
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

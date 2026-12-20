@@ -133,6 +133,6 @@ test('the scene arsenal distinguishes source collections and shows exhausted abi
       { id: 'weapon:same', sourceId: 'same', kind: 'weapon', name: 'Testwaffe', costs: [] }
     ] };
   const html = renderCombatArsenalSummary(profile);
-  assert.match(html, /Testfähigkeit<\/strong><small>Aktion · Keine Nutzung von Testfähigkeit mehr übrig\. · Nutzungen 0\/1<\/small><small>Fähigkeitsquelle/);
-  assert.match(html, /Testwaffe<\/strong><small>Aktion · Verfügbar<\/small><small>Waffenquelle/);
+  assert.match(html, /Testfähigkeit<\/strong><small>.*?data-combat-resource-sign="action".*? Aktion · Keine Nutzung von Testfähigkeit mehr übrig\. · Nutzungen 0\/1<\/small><small>Fähigkeitsquelle/);
+  assert.match(html, /Testwaffe<\/strong><small>.*?data-combat-resource-sign="action".*? Aktion · Verfügbar<\/small><small>Waffenquelle/);
 });

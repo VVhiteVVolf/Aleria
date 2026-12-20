@@ -1,0 +1,104 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/kyrban.json",
+  "character": {
+    "id": "caer-ysgellfor-kyrban",
+    "name": "Kyrban Rhosgarn",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-kyrban",
+      "sources": [
+        {
+          "familyId": "haus-rhosgarn",
+          "personId": "kyrban-rhosgarn",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-28T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-28T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-rhosgarn&mode=view&person=kyrban-rhosgarn",
+          "fingerprint": "{\"name\":\"Kyrban Rhosgarn\",\"title\":\"Metzgergeselle\",\"birth\":\"1713\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-rhosgarn\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/kyrban.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"lleuan-rhosgarn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-rhosgarn--lleuan-rhosgarn\",\"name\":\"Lleuan Rhosgarn\"},{\"personId\":\"dyna-rhosgarn\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-rhosgarn--dyna-rhosgarn\",\"name\":\"Dyna Rhosgarn\"}],\"partners\":[{\"personId\":\"partner-kyrban-rhosgarn\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-rhosgarn--partner-kyrban-rhosgarn\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1713",
+      "death": "",
+      "houseId": "house-rhosgarn",
+      "houseName": "Familie Rhosgarn",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "lleuan-rhosgarn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-rhosgarn--lleuan-rhosgarn",
+            "name": "Lleuan Rhosgarn"
+          },
+          {
+            "personId": "dyna-rhosgarn",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-rhosgarn--dyna-rhosgarn",
+            "name": "Dyna Rhosgarn"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "partner-kyrban-rhosgarn",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-rhosgarn--partner-kyrban-rhosgarn",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Kyrban Rhosgarn",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Kyrban Rhosgarn"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "27 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Metzgergeselle"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Caer Ysgellfor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/kyrban.webp",
+        "biographyTitle": "Metzgergeselle",
+        "biographyText": "<p>Kyrban prüft die Lieferliste unter Brenors Aufsicht. Er hält den Arbeitsplatz ordentlich und bringt die für das Essen vorgesehenen Mengen zu Eluned in die Küche.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Caer Ysgellfor",
+            "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          }
+        ]
+      }
+    },
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor"
+  }
+}

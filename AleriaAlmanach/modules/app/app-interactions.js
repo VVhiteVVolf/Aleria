@@ -24,9 +24,6 @@
 })();
 
 document.addEventListener('input', event => {
-  if (event.target.closest('#module-editor-overlay') && event.target.id !== 'me-json') {
-    syncModuleJsonPreview();
-  }
   if (event.target.id === 'cf-editor') {
     handleRichEditorChange('cf-text');
     return;
@@ -53,12 +50,6 @@ document.addEventListener('input', event => {
   }
 });
 
-document.addEventListener('change', event => {
-  if (event.target.closest('#module-editor-overlay') && event.target.id !== 'me-json') {
-    syncModuleJsonPreview();
-  }
-});
-
 document.addEventListener('keydown', event => {
   const commentOpen = isCommentFormOpen();
   const attachmentOpen = document.getElementById('attachment-form-overlay')?.classList.contains('active');
@@ -75,6 +66,14 @@ document.addEventListener('keydown', event => {
   }
 
   if (event.key === 'Escape') {
+    if (event.defaultPrevented || event.isComposing || event.repeat) return;
+    const topDialog = getTopActiveDialog();
+    if (topDialog?.id === 'char-profile-overlay') {
+      if (event.target?.closest?.('dialog, [role="dialog"], [role="alertdialog"]') !== topDialog) return;
+      event.preventDefault();
+      closeCharProfile();
+      return;
+    }
     if (moduleEditorOpen) { event.preventDefault(); closeModuleEditor(); return; }
     if (deleteOpen) { event.preventDefault(); closeDeleteConfirm(); return; }
     if (editOpen) { event.preventDefault(); closeEditComment(); return; }

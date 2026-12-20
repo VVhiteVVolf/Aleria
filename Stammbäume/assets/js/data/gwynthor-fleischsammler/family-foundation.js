@@ -5,14 +5,13 @@ import { FLEISCHSAMMLER_MAP_ID, fleischsammlerFamilyLocality } from './localitie
 
 // Original households keep their identities. An explicit continuation adds
 // anonymous historical founders and a serial gap without inventing generations.
-export function createGwynthorRuralFamily({ slug, locality = fleischsammlerFamilyLocality(slug), description, people, partnerships, parentages,
+export function createGwynthorRuralFamily({ slug, locality = fleischsammlerFamilyLocality(slug), houseProfile, description, people, partnerships, parentages,
   householdMarriageId, focusPersonId, biographyText, historyText, works, connections = [], documents = [],
   extraHouses = [], cadetBranches = [], sourceNote = '', continuation = null }) {
   const title = `Familie ${locality.surname}`;
   const displayedEmblem = locality.emblem.startsWith('/') ? locality.emblem : `../Stammbäume/${locality.emblem}`;
-  const onlyLineageChildId = continuation?.alignLineageOrigin && continuation.lineageChildIds.length === 1
-    ? continuation.lineageChildIds[0] : '';
-  const profile = normalizeHouseProfile({ rankId: 'commoner', kingdom: 'Cenyr', county: 'Celtigerns Wacht',
+  const onlyLineageChildId = continuation?.alignLineageOrigin && continuation.lineageChildIds.length === 1 ? continuation.lineageChildIds[0] : '';
+  const profile = normalizeHouseProfile(houseProfile || { rankId: 'commoner', kingdom: 'Cenyr', county: 'Celtigerns Wacht',
     barony: 'Llamreis Ankunft', seat: locality.placeName,
     folderPath: ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor'] });
   const base = (continuation ? createFounderTimeJumpPlaceholderHouseFamily : createFounderPlaceholderHouseFamily)({ id: locality.familyId, title,
@@ -22,8 +21,8 @@ export function createGwynthorRuralFamily({ slug, locality = fleischsammlerFamil
   const biography = Object.freeze({
     schema: 'aleria.house-module', schemaVersion: 1, housePage: true, pageTitle: title, description,
     quote: '', quoteBy: '', image: displayedEmblem,
-    stats: [['Familie', locality.surname], ['Stand', 'Bürgerliche Rheunwaith-Familie'],
-      ['Stammsitz', `${locality.placeName} · Gwynthor`]],
+    stats: [['Familie', locality.surname], ['Stand', profile.kingdom === 'Aldrimar' ? 'Bürgerliche Familie aus Aldrimar' : 'Bürgerliche Rheunwaith-Familie'],
+      ['Stammsitz', houseProfile ? locality.placeName : `${locality.placeName} · Gwynthor`]],
     house: {
       crestImage: displayedEmblem, sideWidth: 100,
       biographyTitle: locality.placeName, biographyText,

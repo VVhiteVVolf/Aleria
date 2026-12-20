@@ -1,0 +1,103 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T15:35:41.244Z",
+  "mergeStrategy": "replace-reviewed-metadata-fields",
+  "sourcePath": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/brenwyn.json",
+  "character": {
+    "id": "caer-ysgellfor-brenwyn",
+    "name": "Brenwyn Caeonwydd",
+    "updatedAt": "2026-12-20T15:35:41.244Z",
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-brenwyn",
+      "sources": [
+        {
+          "familyId": "haus-caeonwydd",
+          "personId": "brenwyn-caeonwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-11-29T00:00:00.000Z",
+          "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-caeonwydd&mode=view&person=brenwyn-caeonwydd",
+          "fingerprint": "{\"name\":\"Brenwyn Caeonwydd\",\"title\":\"Schmiedelehrling\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-caeonwydd\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenwyn.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"mair-caeonwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-mair\",\"name\":\"Mair Caeonwydd\"},{\"personId\":\"brenor-caeonwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-brenor\",\"name\":\"Brenor Caeonwydd\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "sex": "male",
+      "status": "alive",
+      "birth": "1723",
+      "death": "",
+      "houseId": "house-caeonwydd",
+      "houseName": "Familie Caeonwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "mair-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-mair",
+            "name": "Mair Caeonwydd"
+          },
+          {
+            "personId": "brenor-caeonwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-brenor",
+            "name": "Brenor Caeonwydd"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Brenwyn Caeonwydd",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Brenwyn Caeonwydd"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "17 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Schmiedelehrling"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Schmiede & Stellmacherei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Ackerhof bei den Feldern"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenwyn.webp",
+        "biographyTitle": "Schmiedelehrling",
+        "biographyText": "<p>Brenwyn ist der ältere Sohn von Mair und Brenor. Er wohnt auf dem Ackerhof und geht zur Lehre bei Mabon in die Schmiede. Dort lernt er, Nägel, Haken und einfache Beschläge zu fertigen.</p>",
+        "documentsTitle": "Arbeitsort und Wohnort",
+        "documents": [
+          {
+            "title": "Schmiede & Stellmacherei",
+            "text": "Eisenwaren, Wagenholz und Reparaturen für den täglichen Bedarf",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schmiede"
+          },
+          {
+            "title": "Ackerhof bei den Feldern",
+            "text": "Getreidestreifen, Gemüsebeete und Obst am Rand des Ortes",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-ackerhof"
+          }
+        ]
+      }
+    }
+  }
+}

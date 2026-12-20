@@ -37,11 +37,18 @@ function updateLearningChoice(plan, { dataset, checked, value }) {
 const valueOf = target => target.type === 'checkbox' ? target.checked
   : target.type === 'number' && target.value !== '' ? Number(target.value) : target.value;
 
-// Live searches already updated the plan on input. Rebuilding the list again
-// on blur removes the pressed result between pointerdown and click.
-export function isCommittedDevelopmentSearch(plan, target) {
-  const key = target.dataset.levelUpPath;
-  return ['traitSearch', 'purchaseSearch'].includes(key) && plan?.[key] === target.value;
+// Live fields have already refreshed the list on input. Refreshing it on
+// blur as well removes the next row between pointerdown and click.
+export function isCommittedDevelopmentInput(plan, target) {
+  if (!plan) return false;
+  const { levelUpPath: path, levelUpAttribute: attribute, levelUpResource: resource,
+    levelUpResourceProperty: property } = target.dataset;
+  if (path === 'traitSearch' || path === 'purchaseSearch') return plan[path] === target.value;
+  if (target.type !== 'number' || target.value === '') return false;
+  const value = Number(target.value);
+  if (attribute) return plan.attributeIncreases?.[attribute] === value;
+  if (resource) return plan.resourceIncreases?.[resource]?.[property] === value;
+  return Boolean(path) && path.split('.').reduce((entry, key) => entry?.[key], plan) === value;
 }
 
 // Shared delegated input boundary for creation and later level changes.

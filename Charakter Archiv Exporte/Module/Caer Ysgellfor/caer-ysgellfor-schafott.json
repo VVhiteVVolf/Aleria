@@ -1,0 +1,206 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Caer Ysgellfor",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Llamreis Ankunft",
+        "Bannkreis Gwynthor",
+        "Caer Ysgellfor"
+      ],
+      "tab": "Völker & Kulturen",
+      "desc": "Die Straßenburg, ihre Amtsfamilie und die Arbeitshöfe von Caer Ysgellfor.",
+      "iconUrl": "/AleriaAlmanach/assets/caer-ysgellfor/icons/burg.webp"
+    },
+    "entry": {
+      "id": "caer-ysgellfor-schafott",
+      "title": "Schafott und Pranger",
+      "subtitle": "Hinrichtungen, Pranger und öffentliche Bekanntmachungen",
+      "type": "Richtstätte und Ausrufplatz",
+      "category": "Caer Ysgellfor · Bannkreis Gwynthor",
+      "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schafott.webp",
+      "previewImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schafott.webp",
+      "icon": "⌂",
+      "symbol": "/Karten/assets/icons/welt/exekutionsplatz.png",
+      "stamp": "Schafott und Pranger",
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "caer-ysgellfor-maeron",
+        "caer-ysgellfor-rhewella",
+        "caer-ysgellfor-gwaedan-o-cenyr"
+      ],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Schafott und Pranger",
+          "commentThreadKey": "ueberblick",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schafott.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Zuständig",
+              "Gwaedan O’Cenyr"
+            ],
+            [
+              "Aufgabe",
+              "Hinrichtungen, Pranger und öffentliche Bekanntmachungen"
+            ],
+            [
+              "Lage",
+              "Mitten auf der Hauptstraße"
+            ],
+            [
+              "Aufsicht",
+              "Wachvogt Maeron Penhydd"
+            ],
+            [
+              "Verkündungen",
+              "Burgschreiberin Rhewella Penrhos"
+            ],
+            [
+              "Aushänge",
+              "Anzeigetafel am Brunnen im Innenhof"
+            ],
+            [
+              "Ort",
+              "Caer Ysgellfor · Bannkreis Gwynthor"
+            ]
+          ],
+          "description": "<p>Mitten auf der Straße steht das Schafott. Hier werden Verurteilte von Gwaedan hingerichtet oder an den Pranger gestellt. Maeron sichert den Platz, wenn Rhewella von der Plattform aus die Anordnungen der Burg verkündet. Die Aushänge findet man am Brunnen.</p><p>Wer die Hauptstraße entlangkommt, kann den Platz kaum umgehen. An Tagen der Verkündung drängen sich die Leute vor der Treppe, um jedes Wort zu hören. Ist eine Strafe angeordnet, hält die Wache den Zugang frei. Nach dem Dienst zieht sich Gwaedan in seine Holzhütte am Bach außerhalb der Palisade zurück.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur interaktiven Ortskarte</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Zur Burg und Ortsübersicht</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor\">Burg und Wache</a> · <a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=castell-ysgellfor\">Anzeigetafel am Brunnen</a></p><h3>Szenen</h3><ul><li><a href=\"/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-schafott&amp;thread=caer-ysgellfor-schafott%3A%3Asession%3Acaer-ysgellfor-schafott\">Vor den Stufen des Schafotts</a></li></ul>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Hierarchie · Schafott und Pranger",
+          "commentThreadKey": "hierarchie",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Hierarchie · Schafott und Pranger",
+            "eyebrow": "Caer Ysgellfor",
+            "subtitle": "Hinrichtungen, Pranger und öffentliche Bekanntmachungen",
+            "emblem": "/Karten/assets/icons/welt/exekutionsplatz.png",
+            "centerLabel": "Bannkreis Gwynthor",
+            "motto": "Richtstätte und Ausrufplatz",
+            "sideImage": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schafott.webp",
+            "description": "<p>Die Aufgaben sind getrennt. Maeron sichert mit der Wache die Straße. Rhewella verliest die Anordnung der Burg. Ausschließlich Gwaedan ist mit Pranger und Vollstreckung betraut.</p>",
+            "detailsTitle": "Ort und Aufgaben",
+            "details": [
+              {
+                "label": "Zuständig",
+                "value": "Gwaedan O’Cenyr"
+              },
+              {
+                "label": "Aufgabe",
+                "value": "Hinrichtungen, Pranger und öffentliche Bekanntmachungen"
+              },
+              {
+                "label": "Lage",
+                "value": "Mitten auf der Hauptstraße"
+              },
+              {
+                "label": "Aufsicht",
+                "value": "Wachvogt Maeron Penhydd"
+              },
+              {
+                "label": "Verkündungen",
+                "value": "Burgschreiberin Rhewella Penrhos"
+              },
+              {
+                "label": "Aushänge",
+                "value": "Anzeigetafel am Brunnen im Innenhof"
+              }
+            ],
+            "chartTitle": "Zuständigkeiten",
+            "treeDisplayMode": "tabs",
+            "levels": [],
+            "trees": [
+              {
+                "id": "schafott",
+                "label": "Schafott und Pranger",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Aufsicht über den Platz",
+                    "nodes": [
+                      {
+                        "id": "schafott-maeron",
+                        "title": "Maeron Penhydd",
+                        "subtitle": "Wachvogt",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/maeron.webp",
+                        "text": "<p>Maeron führt die zwanzig Ortswachen und hält ihre Meldungen zusammen. Er kennt die meisten Fuhrleute an Stimme oder Gespann. Beunruhigte Reisende führt er zuerst zur Bank in der Wachstube.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-maeron\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-penhydd&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Verkündungen",
+                    "columns": 1,
+                    "startsGroup": true,
+                    "nodes": [
+                      {
+                        "id": "schafott-rhewella",
+                        "title": "Rhewella Penrhos",
+                        "subtitle": "Schreiberin der Burg",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhewella.webp",
+                        "text": "<p>Rhewella nimmt Eingaben entgegen, fertigt Abschriften an und prüft Namen auf den Quittungen. Für Zoll- und Frachtfragen stimmt sie sich mit Gwenonwy ab. Reisenden erklärt sie, wer über ihr Anliegen entscheidet.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhewella\">Zur Figurenakte</a> · <a href=\"../Stammb%C3%A4ume/Stammbaum.html?family=haus-penrhos&amp;mode=view\">Zum Stammbaum</a></p>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Vollzug",
+                    "columns": 1,
+                    "startsGroup": true,
+                    "nodes": [
+                      {
+                        "id": "schafott-gwaedan-o-cenyr",
+                        "title": "Gwaedan O'Cenyr",
+                        "subtitle": "Henker von Caer Ysgellfor",
+                        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwaedan-o-cenyr.webp",
+                        "text": "<p>Als Waise kam Gwaedan in die Stille Einkehr nördlich von Caer Ysgellfor. Wie die anderen Kinder der Waisenstube trug er von da an den Namen O&#39;Cenyr. Als junger Mann verließ er das Kloster und verdiente sein Brot als Totengräber auf dem Burgfriedhof. Erst Jahre später übernahm er das Amt des Henkers. Auf Geheiß der Burg vollstreckt er die Urteile am Schafott und legt den Verurteilten das Prangerholz an. In der Schankstube bleibt der Platz neben ihm meist leer. Wenn er abends zu seiner Hütte am Bach zurückkehrt, nimmt er oft den Umweg über den Friedhof. Dort schnitzt er noch immer die Grabzeichen für die Toten, die keine Angehörigen haben.</p><p><a href=\"/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-gwaedan-o-cenyr\">Zur Figurenakte</a></p>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Vor den Stufen des Schafotts",
+          "commentThreadKey": "caer-ysgellfor-schafott",
+          "image": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schafott.webp",
+          "imageWidth": 34,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "sessionPage": true,
+          "sessionCast": [
+            "caer-ysgellfor-maeron",
+            "caer-ysgellfor-rhewella",
+            "caer-ysgellfor-gwaedan-o-cenyr"
+          ],
+          "sessionIntro": "<p>Maeron lässt in der Menge einen Weg für die Karren frei. Das Prangerholz steht offen. Gwaedan tritt von der Treppe zurück, als Rhewella das Pergament entrollt. Der Wind verschluckt die ersten Worte. Neben euch fragt eine Frau leise, ob es um die morgige Fuhre ging.</p><p><strong>Hier anzutreffen</strong> Maeron Penhydd, Rhewella Penrhos, Gwaedan O&#39;Cenyr.</p><p><a href=\"/Karten/karte.html?map=caer-ysgellfor\">Zur Ortskarte</a></p>",
+          "sessionHint": "Richtstätte und Ausrufplatz · Caer Ysgellfor",
+          "sessionEmptyTitle": "Hier kann eine Begegnung beginnen",
+          "sessionEmptyText": "Eine Ankunft, ein Gespräch oder eine gewöhnliche Arbeit am Ort.",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          }
+        }
+      ]
+    }
+  }
+}

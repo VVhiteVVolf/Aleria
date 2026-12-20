@@ -1,6 +1,6 @@
 import { registerStore } from './item-register-store.js?v=20261020-arkaneum-v1';
 import { REGISTER_SECTIONS, queryRegister, normalizeOffer, toLegacyItem } from './item-register-model.js?v=20261006-regional-equipment-v2';
-import { mountRegisterNavigation } from './item-register-navigation.js?v=20261104-startup-v1';
+import { mountRegisterNavigation } from './item-register-navigation.js?v=20261218-markt-v1';
 import { shell, navigation, overview, results, detail, escape, safeImage } from './item-register-view.js?v=20261014-aldrimar-brewers-v1';
 import { createForm, collectOperation, quote } from './item-register-forms.js?v=20261014-aldrimar-brewers-v1';
 import { moneyState, moneyTotal, parsePrice, formatPrice } from './item-register-money.js?v=20260919-shop-v1';

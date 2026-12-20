@@ -32,7 +32,7 @@
           "Gwynthor"
         ],
         "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=iwan-gwenithen",
-        "fingerprint": "{\"name\":\"Iwan Gwenithen\",\"title\":\"Wasser und Holz für die Küche\",\"birth\":\"1727\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwan-gwenithen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Sioneds Ehemann\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}",
+        "fingerprint": "{\"name\":\"Iwan Gwenithen\",\"title\":\"Wasser und Holz für die Küche\",\"birth\":\"1727\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwan-gwenithen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Dyren Gwenithen\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}",
         "score": 1000
       }
     ],
@@ -61,6 +61,7 @@
       "documentIds": [
         "caer-ysgellfor-iwan-gwenithen",
         "caer-ysgellfor-iwan-gwenithen",
+        "caer-ysgellfor-iwan-gwenithen",
         "caer-ysgellfor-iwan-gwenithen"
       ],
       "documents": [
@@ -73,6 +74,11 @@
           "documentId": "caer-ysgellfor-iwan-gwenithen",
           "createdAt": "",
           "updatedAt": "2026-11-29T15:35:20.000Z"
+        },
+        {
+          "documentId": "caer-ysgellfor-iwan-gwenithen",
+          "createdAt": "",
+          "updatedAt": "2026-12-20T15:35:41.244Z"
         }
       ]
     },
@@ -88,14 +94,15 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Avatarsets-20261129/caer-ysgellfor/iwan-gwenithen.json",
-    "sourceExportedAt": "2026-11-29T15:35:20.000Z",
+    "sourceArchive": "Charakter Archiv Exporte/Ortsabgleich-20261220/Caer Ysgellfor/iwan-gwenithen.json",
+    "sourceExportedAt": "2026-12-20T15:35:41.244Z",
     "sourceDocumentIds": [
+      "caer-ysgellfor-iwan-gwenithen",
       "caer-ysgellfor-iwan-gwenithen",
       "caer-ysgellfor-iwan-gwenithen",
       "caer-ysgellfor-iwan-gwenithen"
     ],
-    "contentHash": "66d98587ff6377a1ea941668b8d0ec569cfb0cdc0dd814e6065cba0c5c4d3ab7"
+    "contentHash": "3a835e1ab64df111ff247750f55ee98b6e12d534ea2d980cc2aea7f958548d79"
   },
   "local": {
     "notes": "",
@@ -344,6 +351,57 @@
             "label": "Unsicher"
           }
         ]
+      },
+      {
+        "id": "caer-ysgellfor-iwan-gwenithen",
+        "name": "Iwan Gwenithen",
+        "updatedAt": "2026-12-20T15:35:41.244Z",
+        "genealogy": {
+          "worldPersonId": "caer-ysgellfor-iwan-gwenithen",
+          "sources": [
+            {
+              "familyId": "haus-gwenithen",
+              "personId": "iwan-gwenithen",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-11-29T00:00:00.000Z",
+              "lastSyncedAt": "2026-11-29T00:00:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=iwan-gwenithen",
+              "fingerprint": "{\"name\":\"Iwan Gwenithen\",\"title\":\"Wasser und Holz für die Küche\",\"birth\":\"1727\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwan-gwenithen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Dyren Gwenithen\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "sex": "male",
+          "status": "alive",
+          "birth": "1727",
+          "death": "",
+          "houseId": "house-gwenithen",
+          "houseName": "Familie Gwenithen",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "sioned-ehemann",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-sioned-ehemann",
+                "name": "Dyren Gwenithen"
+              },
+              {
+                "personId": "sioned-gwenithen",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "caer-ysgellfor-sioned",
+                "name": "Sioned Gwenithen"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        }
       }
     ]
   },
@@ -375,7 +433,7 @@
           "importedAt": "2026-11-29T00:00:00.000Z",
           "lastSyncedAt": "2026-11-29T00:00:00.000Z",
           "url": "../Stammbäume/Stammbaum.html?family=haus-gwenithen&mode=view&person=iwan-gwenithen",
-          "fingerprint": "{\"name\":\"Iwan Gwenithen\",\"title\":\"Wasser und Holz für die Küche\",\"birth\":\"1727\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwan-gwenithen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Sioneds Ehemann\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}"
+          "fingerprint": "{\"name\":\"Iwan Gwenithen\",\"title\":\"Wasser und Holz für die Küche\",\"birth\":\"1727\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gwenithen\",\"portrait\":\"/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwan-gwenithen.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"sioned-ehemann\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned-ehemann\",\"name\":\"Dyren Gwenithen\"},{\"personId\":\"sioned-gwenithen\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"caer-ysgellfor-sioned\",\"name\":\"Sioned Gwenithen\"}],\"partners\":[],\"children\":[]}}"
         }
       ],
       "sex": "male",
@@ -395,7 +453,7 @@
             "legitimacy": "legitimate",
             "certainty": "confirmed",
             "worldPersonId": "caer-ysgellfor-sioned-ehemann",
-            "name": "Sioneds Ehemann"
+            "name": "Dyren Gwenithen"
           },
           {
             "personId": "sioned-gwenithen",

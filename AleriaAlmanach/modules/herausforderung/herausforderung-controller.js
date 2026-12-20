@@ -21,7 +21,7 @@ import {
   setHerausforderungSubmitting,
   updateHerausforderungDraft,
   showHerausforderungValidation
-} from './herausforderung-ui.js?v=20261113-scene-elements-v1';
+} from './herausforderung-ui.js?v=20261220-szenen-v2';
 import { bindSkillIconTooltips } from '../skill-checks/skill-icon-view.js?v=20261016-check-policy-v1';
 import { mountHerausforderungRewardEditor, refreshHerausforderungRewardTemplates } from './herausforderung-rewards-ui.js?v=20261104-startup-v1';
 import { requestItemRegister } from '../item-register/item-register-demand.js?v=20261104-startup-v1';

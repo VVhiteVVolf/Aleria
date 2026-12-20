@@ -14,6 +14,7 @@ import { resolveCanonicalFamilyId } from '../../Stammbäume/assets/js/modules/fa
 import { createFamilyStore } from '../../Stammbäume/assets/js/state/family-store.js';
 import { createRuralFamilyCoverageProfile } from '../modules/house-coverage/rural-family-profile.mjs';
 import { GWENITHEN_LOCALITY } from '../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
+import { YSGELLFOR_KIN_FAMILIES } from '../../Stammbäume/assets/js/data/caer-ysgellfor/kin-families.js';
 import { YSGELLFOR_NEW_FAMILIES } from '../../Stammbäume/assets/js/data/caer-ysgellfor/resident-families.js';
 import { FLEISCHSAMMLER_FAMILIES_INDEX } from '../../Stammbäume/assets/js/data/gwynthor-fleischsammler/localities.mjs';
 import { renderHouseBiographyHeader } from '../../Stammbäume/assets/js/modules/house-biography/house-biography-renderer.js';
@@ -122,7 +123,11 @@ test('source-owned rural profiles and expanded houses retain their biographies a
   const newLocalities = YSGELLFOR_NEW_FAMILIES.map(({ locality }) => locality);
   assert.deepEqual(newLocalities.map(row => row.familyId).sort(), ['haus-brynlaeth', 'haus-caeonwydd', 'haus-haelarn', 'haus-porthonnen']);
   assert.equal(ruralLocalities.length, 6);
-  ruralLocalities.push(...newLocalities);
+  const kinLocalities = YSGELLFOR_KIN_FAMILIES
+    .filter(({ document }) => input.projectById.get(document.id)?.folderPath[0] === 'Cenyr')
+    .map(({ document }) => ({ familyId: document.id, emblem: document.emblem }));
+  assert.equal(kinLocalities.length, 19);
+  ruralLocalities.push(...newLocalities, ...kinLocalities);
   const profiles = report.records.filter(record => record.existingPage.kind === 'family-record');
   assert.deepEqual(profiles.map(record => record.stableId).sort(), ruralLocalities.map(row => row.familyId).sort());
   assert.equal(report.summary.familyProfiles, ruralLocalities.length);

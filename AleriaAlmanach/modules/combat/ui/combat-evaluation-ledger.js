@@ -1,4 +1,5 @@
 import { escapeCombatHtml as escape } from './combat-presentation-markup.js';
+import { renderCombatCostSign } from './combat-resource-sign.js';
 import { renderEvaluationAttackRows, renderEvaluationDamageInstances, renderEvaluationSaveRecords } from './combat-evaluation-rolls.js';
 import { getRecordedConditionChanges, getEvaluationScenario } from './combat-evaluation-model.js';
 
@@ -12,7 +13,10 @@ function renderResourceRecords(resolution) {
     ...(resolution.ruleResourceSnapshots || []).flatMap(snapshot => (snapshot.changes || []).map(change => ({ change, owner: snapshot.sourceActorName || 'Regelquelle' })))
   ];
   const ammunition = resolution.actorInventorySnapshot?.ammunitionUse;
-  return records([...entries.map(({change,owner})=>`<b>${escape(owner || 'Figur')} · ${escape(change.name || change.resourceId || 'Ressource')}</b><span>${escape(change.before)} → ${escape(change.after)}</span>`), ...(ammunition ? [`<b>Munition · ${escape(ammunition.name)}</b><span>${escape(ammunition.before)} → ${escape(ammunition.after)}</span>`] : [])], 'combat-evaluation-record-list--resources');
+  const rows = entries.map(({ change, owner }) =>
+    `<b>${renderCombatCostSign(change)} ${escape(owner || 'Figur')} · ${escape(change.name || change.resourceId || 'Ressource')}</b><span>${escape(change.before)} → ${escape(change.after)}</span>`);
+  if (ammunition) rows.push(`<b>Munition · ${escape(ammunition.name)}</b><span>${escape(ammunition.before)} → ${escape(ammunition.after)}</span>`);
+  return records(rows, 'combat-evaluation-record-list--resources');
 }
 
 function renderStateRecords(resolution) {

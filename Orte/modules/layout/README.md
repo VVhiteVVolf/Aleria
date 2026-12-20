@@ -1,11 +1,11 @@
 # Text und Begleitbild auf Ortsseiten
 
-`place-paired-panels.css` ergänzt das Weltatlas-Raster auf `grossstadt.html` und seiner Vorlage. Einleitung, Hintergrund/Lage/Verwaltung und Bezirke verwenden dieselbe Struktur:
+`place-paired-panels.css` ergänzt das Weltatlas-Raster auf `grossstadt.html` und seiner Vorlage. Einleitung, Hintergrund mit Lage und Verwaltung, Zeitungsblatt, Bezirke und Militär verwenden dieselbe Struktur.
 
-- Die linke Tabellenzelle trägt `orte-paired-copy` und erhält ihre Höhe von der rechten Karte bzw. Infobox (mindestens 300 px).
-- `orte-paired-panel` enthält die feste Überschrift und die tastaturbedienbare `orte-paired-scroll`-Region.
-- CSS-Größencontainment verhindert, dass langer Text die ganze Zeile ausdehnt. Es sind keine Bildmessungen oder zusätzlichen Layout-Listener nötig.
-- Unter 800 px stehen die Spalten untereinander; die Textfläche ist auf 65 % der Bildschirmhöhe begrenzt. Im Druck wird sie vollständig geöffnet.
+- Die Überschrift in `orte-paired-heading` überspannt die ganze Seite. Die nächste Zeile `orte-paired-row` enthält links die Textzelle `orte-paired-copy` und rechts das Begleitbild, die Infobox oder die aktive Zeitungsausgabe.
+- Oberhalb von 800 px bestimmt die rechte Spalte die Höhe. CSS-Größencontainment begrenzt den Text auf dieselbe Höhe. Nur bei Überlauf scrollt die per Tastatur erreichbare Region `orte-paired-scroll`.
+- Fehlt ein Bild, nutzt der Text die ganze Breite. Ein eigenständiger Link zur Militäransicht bleibt unter dem Text erreichbar. Bis einschließlich 800 px und im Druck folgen Text und Bild untereinander im freien Textfluss.
+- Auch auf breiten Bildschirmen füllen Absätze und Listen die verfügbare Breite ihrer Spalte aus. Die allgemeine Zeilenbegrenzung des Weltatlas gilt weiterhin für Herrschaften und Länder.
 
 Ausgeblendete Features behalten ihr natives `hidden`-Verhalten im gemeinsamen `codex-documents.css`. Die vorhandenen Ortsdaten entscheiden über Bezirke: Kleine Siedlungen haben keine; die größeren Städte führen ihre Bezirke weiter.
 
@@ -15,8 +15,8 @@ Ausgeblendete Features behalten ihr natives `hidden`-Verhalten im gemeinsamen `c
 
 `../merchants/merchant-ratings.mjs` erkennt die bestehende Fünferskala und zeigt Münzen (Wohlstand), Siegel (Ruf), Banner (Einfluss). Andere Bewertungen bleiben im Wortlaut erhalten. Ein eigener Tabellen-Scrollbereich schützt Symbol- und Textbreiten auch auf Mobilgeräten.
 
-Die Persönlichkeiten behalten ihre bestehenden Beschreibungs-Scrollflächen, Portraits und Zeilenstruktur. `../personalities/place-personalities.css` verantwortet Kontrast, Rubriken und drei wechselnde Farben je Person.
+Bei Ortstypen mit der Endung „stadt“ blendet `orte-grossstadt.js` die Zeilengruppe `data-orte-feature="personalities"` einschließlich der Verweise in beiden Inhaltsverzeichnissen aus. Das ist unabhängig von der Bezirksanzeige. Bei kleineren Orten ohne Einträge erscheint ein kurzer Hinweis. Vorhandene Persönlichkeiten behalten ihre Beschreibungen, Porträts und Zeilenstruktur. `../personalities/place-personalities.css` verantwortet Kontrast, Rubriken und drei wechselnde Farben je Person.
 
 ## Prüfung
 
-`node --test Orte/tests/*.test.mjs` prüft Daten und Inhaltslogik. `node Orte/tests/place-layout.browser.mjs` prüft sechs bestehende Orts-/Stadtseiten bei 1440, 1024, 768 und 390 px, vollständige Texte, Bezirke, Bewertungen und das Öffnen/Scrollen einer Flavorszene. Es benötigt einen lokalen Server auf Port 5500 (oder `ORTE_TEST_ORIGIN`) und Playwright (`PLAYWRIGHT_MODULE`, optional `PLAYWRIGHT_EXECUTABLE`). Mit `PREVIEW_OUTPUT` werden zusätzlich Screenshots gespeichert.
+`node --test Orte/tests/*.test.mjs` prüft Daten und Inhaltslogik. `node Orte/tests/place-layout.browser.mjs` prüft neun Orte bei 1920, 1440, 1024, 801, 800, 768 und 390 px. Der Test vergleicht Textbreiten und die Kanten der Begleitelemente, prüft beide Inhaltsverzeichnisse, Bezirke und Bewertungen und kontrolliert Tastaturbedienung, Flavorszenen und Druckansicht. Er benötigt einen lokalen Server auf Port 5500 (oder `ORTE_TEST_ORIGIN`) und Playwright (`PLAYWRIGHT_MODULE`, optional `PLAYWRIGHT_EXECUTABLE`). Mit `PREVIEW_OUTPUT` werden zusätzlich Screenshots gespeichert.

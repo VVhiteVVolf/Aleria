@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56" height="60" viewBox="0 0 56 60">
+  <defs>
+    <linearGradient id="leder" x2=".2" y2="1"><stop stop-color="#a44f35"/><stop offset=".6" stop-color="#813823"/><stop offset="1" stop-color="#58261b"/></linearGradient>
+    <linearGradient id="blatt" x2=".4" y2="1"><stop stop-color="#f8e4b7"/><stop offset=".4" stop-color="#fff8e4"/><stop offset="1" stop-color="#eed4a2"/></linearGradient>
+    <linearGradient id="ring"><stop stop-color="#905729"/><stop offset=".4" stop-color="#fff1ad"/><stop offset="1" stop-color="#ba813a"/></linearGradient>
+    <g id="klammer" stroke="#502f17">
+      <circle cx="0" cy="11.5" r="3.3" fill="#e3b872"/><rect x="-2.2" y="1" width="4.4" height="11" rx="2" fill="url(#ring)"/>
+    </g>
+  </defs>
+  <g stroke="#68421e" stroke-linejoin="round">
+    <path d="M4 10H52V56L50 58H6L4 56Z" fill="#bc8a45"/>
+    <path d="M4 12H52V54L50 56H6L4 54Z" fill="#ffefc7"/>
+    <path d="M3 10H53V44L44 54H4Z" fill="url(#blatt)" stroke-width="1.6"/>
+    <path d="M53 44L43 54Q46 51 44 45Q48 46 53 44Z" fill="#e3b670"/>
+    <path d="M5 6H51L54 9V19H2V9Z" fill="url(#leder)" stroke-width="1.5"/>
+    <path d="M4 16.3H52" stroke="#f4ce81" stroke-dasharray="2 2"/>
+    <path d="M21 11H25L28 8L31 11H35L31 12L28 14L25 12Z" stroke="none" fill="#f3cb7e"/>
+  </g>
+  <use href="#klammer" x="13"/><use href="#klammer" x="43"/>
+</svg>

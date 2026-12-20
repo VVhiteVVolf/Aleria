@@ -1,0 +1,110 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-20T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/avelena.json",
+  "character": {
+    "id": "caer-ysgellfor-avelena",
+    "name": "Avelena Porthonnen",
+    "title": "Küferin und Werkstattinhaberin",
+    "role": "Küferin und Werkstattinhaberin",
+    "gender": "weiblich",
+    "age": 35,
+    "birth": "1705",
+    "race": "Mensch",
+    "origin": "Rheunwaith · Cenyr",
+    "currentLocation": "Caer Ysgellfor",
+    "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelena.webp",
+    "bio": "Die jüngste Tochter von Cyran und Neria Coedlas kennt sich mit Holz aus. Sie sucht die Dauben für die Fässer aus und setzt kleinere Bottiche selbst zusammen. Die Küferei gehört ihr und ihrem Mann Dyric. Geburtsfamilie Coedlas.",
+    "archived": false,
+    "identity": {
+      "worldPersonId": "caer-ysgellfor-avelena"
+    },
+    "genealogy": {
+      "worldPersonId": "caer-ysgellfor-avelena",
+      "sources": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "cyran-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--cyran-coedlas",
+            "name": "Cyran Coedlas"
+          },
+          {
+            "personId": "neria-coedlas",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-coedlas--neria-coedlas",
+            "name": "Neria Coedlas"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "dyric-porthonnen",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-dyric",
+            "name": "Dyric Porthonnen"
+          }
+        ],
+        "children": [
+          {
+            "personId": "gwenys-porthonnen",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-gwenys",
+            "name": "Gwenys Porthonnen"
+          }
+        ]
+      }
+    },
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Avelena Porthonnen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Avelena Porthonnen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "35 Jahre"
+        },
+        {
+          "label": "Tätigkeit",
+          "value": "Küferin und Werkstattinhaberin"
+        },
+        {
+          "label": "Arbeitsort",
+          "value": "Küferei"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Küferei"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelena.webp",
+        "biographyTitle": "Küferin und Werkstattinhaberin",
+        "biographyText": "<p>Die jüngste Tochter von Cyran und Neria Coedlas kennt sich mit Holz aus. Sie sucht die Dauben für die Fässer aus und setzt kleinere Bottiche selbst zusammen. Die Küferei gehört ihr und ihrem Mann Dyric. Geburtsfamilie Coedlas.</p>",
+        "documentsTitle": "Arbeitsort",
+        "documents": [
+          {
+            "title": "Küferei",
+            "text": "Fässer und Bottiche",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor-kueferei"
+          }
+        ]
+      }
+    }
+  }
+}

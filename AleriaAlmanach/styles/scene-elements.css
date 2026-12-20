@@ -1,7 +1,11 @@
 /* Scene-element authoring and runtime controls belong to this feature. */
 .scene-element-types { flex: 0 0 auto; padding: 16px 28px; background: var(--hb-sheet); border-bottom: 1px solid #b49b7377; }
-.scene-element-type-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; color: #624d38; font: 12px var(--handbook-text); }
-.scene-element-type-heading button { border: 1px solid transparent; background: var(--hb-button); color: var(--handbook-ink); text-decoration: none; padding: 8px 14px; text-underline-offset: 3px; cursor: pointer; font: inherit; padding: 5px; }
+.scene-element-type-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; color: #624d38; font: 12px var(--handbook-text); }
+.scene-element-type-heading button {
+  border: 2px solid transparent; border-image: var(--hb-tab-frame);
+  background: var(--hb-tab-face); color: var(--handbook-ink); padding: 6px 15px;
+  font: inherit; cursor: pointer;
+}
 .scene-element-type-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
 .scene-element-type-grid label { position: relative; min-width: 0; cursor: pointer; }
 .scene-element-type-grid input { position: absolute; width: 1px; height: 1px; opacity: 0; }
@@ -119,10 +123,15 @@
 @media (max-width: 650px) {
   .scene-element-types { padding: 10px 12px; }
   .scene-element-type-heading { font-size: 11px; margin-bottom: 8px; }
-  .scene-element-type-grid { gap: 5px; }
-  .scene-element-type-grid label > span { display: flex; flex-direction: column; gap: 4px; min-height: 66px; padding: 6px 3px; }
-  .scene-element-type-grid strong { font: 10px/1.25 var(--handbook-text); text-align: center; }
-  .scene-element-type-grid .scene-element-type-icon { width: 28px; height: 28px; }
+  .scene-element-type-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px; }
+  .scene-element-type-grid label { grid-column: span 2; }
+  .scene-element-type-grid label:nth-last-child(-n+2) { grid-column: span 3; }
+  .scene-element-type-grid label > span {
+    display: flex; flex-direction: row; justify-content: center; gap: 5px;
+    min-height: 46px; height: 100%; padding: 5px; border-width: 2px; border-image: var(--hb-tab-frame);
+  }
+  .scene-element-type-grid strong { font: 600 12px/1.2 var(--handbook-text); }
+  .scene-element-type-grid .scene-element-type-icon { width: 24px; height: 24px; }
   .scene-element-type-help { font-size: 11px; margin-top: 8px; }
   .scene-element-activation { padding: 12px; }
   .scene-element-condition { grid-template-columns: 18px minmax(0, 1fr) 28px; padding: 9px; gap: 8px; }
@@ -150,10 +159,13 @@
   .scene-elements-host.has-scene-elements > .comments-scroll { padding-right: 62px; }
   .scene-elements-host.has-scene-elements[data-scene-elements-expanded="false"] > .comments-scroll { padding-right: 56px; }
 }
+@media (max-width: 490px) {
+  .scene-element-type-grid label:nth-child(-n+3) > span { flex-direction: column; gap: 2px; }
+  .scene-element-type-grid strong { font-size: 11.5px; }
+}
 @media (max-width: 360px) {
-  .scene-element-type-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .scene-element-type-grid label > span { min-height: 54px; padding: 4px; gap: 3px; }
-  .scene-element-type-grid .scene-element-type-icon { width: 24px; height: 24px; }
+  .scene-element-type-grid label > span { padding-inline: 1px; }
+  .scene-element-type-grid strong { font-size: 11px; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .scene-element-rail-button:not(.is-complete) { animation: scene-element-glow 3s ease-in-out infinite; }

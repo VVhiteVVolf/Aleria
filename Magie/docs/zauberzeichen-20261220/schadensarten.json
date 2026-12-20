@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 3 rows = 12 emblems. Canvas aspect ratio 4:3. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all twelve new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 32 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All twelve emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Each is a distinct individual pictogram. Large, rich color, chunky warm outlines.\nTop row left to right:\n1. tilted glass vial pouring bright yellow-green acid which sizzles on a piece of dark iron.\n2. heavy iron war hammer striking a stone with a bright yellow spark.\n3. bold bright blue six pointed snowflake with ivory edges.\n4. a bright yellow and orange fireball with a trail of red flames diagonally up to the right.\nMiddle row left to right:\n5. a sparkling violet orb of pure energy with white crackling arcs around it.\n6. an ivory skull wreathed in ghostly dark green flame.\n7. an arrow piercing through a small round fragment of bronze armour.\n8. a dripping venom green fang and a bright green drop of venom.\nBottom row left to right:\n9. silhouette of an indigo human head in profile with a glowing magenta spiral on the temple.\n10. brilliant golden rays streaming down from one radiant white four-pointed star.\n11. three diagonal curved crimson slashes from top right to lower left.\n12. a bronze curved war horn radiating three blue sound waves.\nKeep the copper rims identical across all emblems. Exact 4 columns in EACH of the 3 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/schadensarten-v1.png",
+    "sha256": "6fe8b5a00ed66d1e4ad0582044d90965090357de4b49ab2ae720653b6658e9f6",
+    "width": 1448,
+    "height": 1086
+  },
+  "cols": 4,
+  "rows": 3,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "acid",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Acid_Damage_Icon.png",
+      "crop": [
+        25,
+        13,
+        323,
+        329
+      ],
+      "sha256": "871c6d479c9aa016ed9655d94ba27d078e596d03fb68e858c88e7c5c626fb0f4"
+    },
+    {
+      "id": "bludgeoning",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Bludgeoning_Damage_Icon.png",
+      "crop": [
+        387,
+        13,
+        322,
+        329
+      ],
+      "sha256": "0e9cb94a69be1e4aa6c11ac4ccb987cef3a325e82441907fcb38d7e1cc3e3a94"
+    },
+    {
+      "id": "cold",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Cold_Damage_Icon.png",
+      "crop": [
+        750,
+        13,
+        322,
+        329
+      ],
+      "sha256": "c1a76a2fdabd950c8b8e1677c5cb1c6aa6d737ce0495f8b3310732e0dfb19af0"
+    },
+    {
+      "id": "fire-damage",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Fire_Damage_Icon.png",
+      "crop": [
+        1112,
+        13,
+        322,
+        329
+      ],
+      "sha256": "eadb8303b43d84a93cd5c8007f1ecff244a7123b2adbee06160ee592a91dac4a"
+    },
+    {
+      "id": "force",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Force_Damage_Icon.png",
+      "crop": [
+        25,
+        376,
+        323,
+        329
+      ],
+      "sha256": "49eaf7f2faa99cc001cad9bcad1686af9f7365883344ca917d45140ba92ceedb"
+    },
+    {
+      "id": "necrotic",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Necrotic_Damage_Icon.png",
+      "crop": [
+        387,
+        375,
+        323,
+        334
+      ],
+      "sha256": "2f7d1564a897809681b1b612c4b473dae1bd9a9907b4c6487736574c407c9f12"
+    },
+    {
+      "id": "piercing",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Piercing_Damage_Icon.png",
+      "crop": [
+        750,
+        375,
+        322,
+        328
+      ],
+      "sha256": "f2584e3dca458d7f4f8f005b020b8879b4586d6bbba27cca3390bff7c2c2e770"
+    },
+    {
+      "id": "poison-damage",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Poison_Damage_Icon.png",
+      "crop": [
+        1112,
+        375,
+        322,
+        330
+      ],
+      "sha256": "90c1fb5bdb4f3bd6233d2eef29a4581a50b9b0dd5b936cd29e1bfd73a51d5b79"
+    },
+    {
+      "id": "psychic",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Psychic_Damage_Icon.png",
+      "crop": [
+        25,
+        737,
+        323,
+        333
+      ],
+      "sha256": "b481a81c98c7326a41dc5e0454f1b3e31f0138a685286e240f1f60333ab5bdc3"
+    },
+    {
+      "id": "radiant",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Radiant_Damage_Icon.png",
+      "crop": [
+        387,
+        737,
+        323,
+        331
+      ],
+      "sha256": "4f1ab087713137d990baffe216ea12a970b8d58d8c86b0092a9c5a9551c7a757"
+    },
+    {
+      "id": "slashing",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Slashing_Damage_Icon.png",
+      "crop": [
+        750,
+        737,
+        322,
+        331
+      ],
+      "sha256": "f85a9ba02998ff2c179848f81d30b06cd5b5f854bdd781488724f0b813a98c3a"
+    },
+    {
+      "id": "thunder",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Schadensarten/Thunder_Damage_Icon.png",
+      "crop": [
+        1112,
+        734,
+        322,
+        334
+      ],
+      "sha256": "efb3cccc02489b8bf447fb13efa4caaf50e8a8a28ff1ce8ae4551a2e093515b9"
+    }
+  ]
+}

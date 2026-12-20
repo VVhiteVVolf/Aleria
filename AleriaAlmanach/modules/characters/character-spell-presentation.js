@@ -1,6 +1,6 @@
 import { affinityManaCost, spellManaDiscount } from '../character-development/spell-affinities.js';
 import { getCombatDamagePreview } from '../combat/combat-action-estimates.js?v=20260928-equipment-art-v4';
-import { getUniversalDamageBonus } from '../combat/combat-profile-model.js?v=20260928-equipment-art-v4';
+import { COMBAT_ATTRIBUTE_DEFINITIONS, getUniversalDamageBonus } from '../combat/combat-profile-model.js?v=20260928-equipment-art-v4';
 import { getDefaultActivationCosts, normalizeCombatResourceCosts } from '../combat/combat-action-economy.js';
 import { createCatalogSpell, getSpellCatalogEntry, getSpellCatalogPageHref } from '../spell-catalog/spell-catalog.js';
 import { getHealingSpellPresentation } from '../spell-catalog/spell-catalog-presentation.js?v=20260928-equipment-art-v4';
@@ -28,6 +28,15 @@ function damagePresentation(spell, profile, entry) {
   return { label: 'Kein direkter Schaden', formula: '', damageType: '' };
 }
 
+function getResolutionLabel(spell) {
+  if (spell.resolutionType === 'saving-throw') {
+    const attribute = COMBAT_ATTRIBUTE_DEFINITIONS.find(entry => entry.key === spell.saveAttribute)?.label || 'Attribut';
+    return `${attribute}-Rettungswurf${spell.halfDamageOnSave ? ' · halber Schaden bei Erfolg' : ''}`;
+  }
+  if (spell.resolutionType === 'automatic') return 'Automatische Wirkung';
+  return 'Zauberangriff';
+}
+
 export function getCharacterSpellPresentation(spell, profile = {}, manaName = 'Mana') {
   const discount = spellManaDiscount(profile)(spell);
   const price = base => `${affinityManaCost(base, discount)} ${manaName}${discount ? ' (Affinität)' : ''}`;
@@ -37,6 +46,7 @@ export function getCharacterSpellPresentation(spell, profile = {}, manaName = 'M
   return {
     costs: `${actionLabel(spell, manaResourceId)} · ${price(spell.manaCost)}`,
     damage: damagePresentation(spell, profile, entry),
+    resolution: getResolutionLabel(spell),
     catalogHref: getSpellCatalogPageHref(reference),
     higherForms: entry ? entry.forms.map(form => {
       const higher = createCatalogSpell(entry.id, { revision: entry.revision, level: form.level, manaResourceId });

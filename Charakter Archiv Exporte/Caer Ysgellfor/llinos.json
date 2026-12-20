@@ -7,7 +7,7 @@
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/llinos.json",
   "character": {
     "id": "caer-ysgellfor-llinos",
-    "name": "Llinos",
+    "name": "Llinos Penllan",
     "title": "Angestellte Schank- und Kammermagd",
     "role": "Angestellte Schank- und Kammermagd",
     "gender": "weiblich",
@@ -24,16 +24,56 @@
     },
     "genealogy": {
       "worldPersonId": "caer-ysgellfor-llinos",
-      "sources": []
+      "sources": [],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "vater-brynlaeth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-brynlaeth--vater-brynlaeth",
+            "name": "Unbekannter Vater"
+          },
+          {
+            "personId": "mutter-brynlaeth",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "unknown",
+            "worldPersonId": "person--family-tree--mutter-brynlaeth",
+            "name": "Unbekannte Mutter"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "ifan-penllan",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "caer-ysgellfor-ifan",
+            "name": "Ifan Penllan"
+          }
+        ],
+        "children": [
+          {
+            "personId": "ellyn-penllan",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-penllan--ellyn-penllan",
+            "name": "Ellyn Penllan"
+          }
+        ]
+      }
     },
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
-      "pageTitle": "Llinos",
+      "pageTitle": "Llinos Penllan",
       "stats": [
         {
           "label": "Name",
-          "value": "Llinos"
+          "value": "Llinos Penllan"
         },
         {
           "label": "Alter 1740",

@@ -1,0 +1,80 @@
+/* The same receipt is embedded in narrow comments and full-width challenge replies. */
+.skill-evaluation {
+  container: skill-result / inline-size;
+  box-sizing: border-box;
+  width: min(42rem, 96%);
+  margin: .8rem auto;
+  padding: clamp(.85rem, 1.4vw, 1.15rem);
+  border: 4px solid transparent;
+  border-image: var(--hb-frame);
+  background: var(--hb-sheet);
+  color: var(--handbook-ink);
+  box-shadow: 0 3px 10px #5635161c;
+  font: .95rem/1.5 var(--handbook-text);
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.skill-evaluation.is-challenge { width: min(55rem, 96%); }
+.skill-evaluation-heading {
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto 1fr minmax(0, auto);
+  gap: .75rem;
+  padding-bottom: .6rem;
+  border-bottom: 1px solid #ae824878;
+}
+.skill-evaluation-heading span, .skill-evaluation-values dt {
+  display: block;
+  color: #704315;
+  font: 700 .77rem/1.35 var(--handbook-display);
+  letter-spacing: .07em;
+  text-transform: uppercase;
+}
+.skill-evaluation-heading strong { display: block; font: 700 1.4rem/1.15 var(--handbook-display); }
+.skill-evaluation-heading b { max-width: 20rem; text-align: right; }
+.skill-evaluation > p { margin: .7rem 0 0; font-style: italic; white-space: pre-wrap; }
+.skill-evaluation-details { margin-top: .75rem; }
+.skill-evaluation-details > summary {
+  width: fit-content;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: .36rem 1.1rem;
+  border: 2px solid transparent;
+  border-image: var(--hb-tab-frame);
+  background: var(--hb-tab-face);
+  color: var(--handbook-ink);
+  cursor: pointer;
+  font: 700 .91rem/1.4 var(--handbook-display);
+}
+.skill-evaluation-details > summary:hover { background: var(--hb-tab-selected); }
+.skill-evaluation-values {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 8.25rem), 1fr));
+  margin: .85rem 0 0;
+  gap: .5rem;
+}
+.skill-evaluation-values > div {
+  padding: .55rem;
+  background: #fffcf390;
+  border-block: 1px solid #ba965855;
+}
+.skill-evaluation-values dd { margin: .2rem 0 0; font-weight: 600; }
+.skill-evaluation-values > div:nth-last-child(-n+2) dd { font: 700 1.32rem/1.12 var(--handbook-display); }
+.skill-evaluation-values > div:first-child:has(.skill-recorded-roll) dt::before {
+  content: ""; display: inline-block; vertical-align: middle; margin-right: .25rem;
+  width: 1.2rem; height: 1.2rem; background: var(--hb-icon-dice) center / contain no-repeat;
+}
+.skill-evaluation-mechanics { display: flex; flex-wrap: wrap; gap: .45rem .9rem; margin-top: .65rem; font-size: .88rem; }
+.skill-rule-ledger { display: flex; align-items: baseline; flex-wrap: wrap; gap: .2rem .7rem; }
+.skill-rule-ledger small { font-size: .86rem; color: var(--handbook-muted); }
+.skill-evaluation-source { text-align: center; margin-top: .65rem; color: var(--handbook-muted); font-size: .76rem; }
+@container skill-result (max-width: 35rem) {
+  .skill-evaluation-values { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .skill-evaluation-values > div:only-child, .skill-evaluation-values > div:first-child:nth-last-child(3) { grid-column: 1 / -1; }
+  .skill-evaluation-heading { grid-template-columns: auto minmax(0, 1fr); gap: .3rem .6rem; }
+  .skill-evaluation-heading img { grid-row: span 2; }
+  .skill-evaluation-heading b { text-align: left; font-size: .88rem; }
+}
+@container skill-result (max-width: 16rem) {
+  .skill-evaluation-values { grid-template-columns: minmax(0, 1fr); }
+}

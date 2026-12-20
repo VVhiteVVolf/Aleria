@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261218/ressourcen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 3 columns × 2 rows = 6 emblems. Canvas aspect ratio 3:2. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all six new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 40 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All six emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit the references as a single new atlas. Replace every center symbol. Pictograms indicating fantasy status conditions for the same Aleria set. Bold shapes, graphic silhouettes and legible at 24px. No letters, no blood or gore.\nTop row left to right:\n1. head silhouette with three yellow stars circling the brow.\n2. a surprised ivory theater mask, wide round eyes and an O shaped mouth.\n3. dark purple irregular shard of obsidian with two violet veins.\nBottom row left to right:\n4. profile of a pale head tilted back, eyes closed, silver hair.\n5. one broken iron chain link in two pieces.\n6. three sapphire blue droplets of water.\nKeep the copper rims identical across all emblems. Exact 3 columns in EACH of the 2 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/zustaende-iv-v1.png",
+    "sha256": "4bab2d152ad1035a288681ffbdf1fbec447eb3627f71a0f88722fe360878a7ce",
+    "width": 1536,
+    "height": 1024
+  },
+  "cols": 3,
+  "rows": 2,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "stunned",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/stunned.webp",
+      "crop": [
+        58,
+        23,
+        440,
+        457
+      ],
+      "sha256": "bbe28f1554a5bda577efd905234b7c3763ae3736feec136702fd5cedc9cb95e1"
+    },
+    {
+      "id": "stunned",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Stunned_Condition_Icon.webp",
+      "crop": [
+        58,
+        23,
+        440,
+        457
+      ],
+      "sha256": "bbe28f1554a5bda577efd905234b7c3763ae3736feec136702fd5cedc9cb95e1"
+    },
+    {
+      "id": "surprised",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/surprised.webp",
+      "crop": [
+        537,
+        22,
+        439,
+        457
+      ],
+      "sha256": "02331af7c81274eca9baa101ed97425fb60da418727d753799998625bb4076fa"
+    },
+    {
+      "id": "surprised",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Surprised_Condition_Icon.webp",
+      "crop": [
+        537,
+        22,
+        439,
+        457
+      ],
+      "sha256": "02331af7c81274eca9baa101ed97425fb60da418727d753799998625bb4076fa"
+    },
+    {
+      "id": "tenebrium",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/tenebrium.webp",
+      "crop": [
+        1018,
+        22,
+        440,
+        458
+      ],
+      "sha256": "7307ed1194b445a9a5d1adb9aab7e9dcf131fb777cb06d4a0ba58de6fb626911"
+    },
+    {
+      "id": "unconscious",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/unconscious.webp",
+      "crop": [
+        58,
+        536,
+        440,
+        456
+      ],
+      "sha256": "3e49db32ab1086131c64daf86894b577ab6e3b337faeff864e707e7db4a126a1"
+    },
+    {
+      "id": "unconscious",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Unconscious_Condition_Icon.webp",
+      "crop": [
+        58,
+        536,
+        440,
+        456
+      ],
+      "sha256": "3e49db32ab1086131c64daf86894b577ab6e3b337faeff864e707e7db4a126a1"
+    },
+    {
+      "id": "weakened",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/weakened.webp",
+      "crop": [
+        537,
+        536,
+        440,
+        456
+      ],
+      "sha256": "90e9b173e347670d94092e114d7d9353533cd17e73f454ae59a4e61f933f587b"
+    },
+    {
+      "id": "wet",
+      "file": "AleriaAlmanach/public/assets/combat-status/diamonds-v2/wet.webp",
+      "crop": [
+        1018,
+        536,
+        441,
+        456
+      ],
+      "sha256": "2769eab9febf76d9807ad21660dcce9e6f87f1b5779e9f94f32728b79ec8fa12"
+    },
+    {
+      "id": "wet",
+      "file": "IconOrdner/Zauber Icons/Baldurs Gate/Condition Icons/Wet_Condition_Icon.webp",
+      "crop": [
+        1018,
+        536,
+        441,
+        456
+      ],
+      "sha256": "2769eab9febf76d9807ad21660dcce9e6f87f1b5779e9f94f32728b79ec8fa12"
+    }
+  ]
+}

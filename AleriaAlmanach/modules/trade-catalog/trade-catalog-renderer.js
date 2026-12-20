@@ -1,5 +1,5 @@
 import { renderTradeMoney } from './trade-catalog-money.js?v=20261007-coin-prices-v1';
-import { installTradeItemCards } from './trade-item-card.js?v=20261017-item-card-v1';
+import { installTradeItemCards } from './trade-item-card.js?v=20261217-gallery-v1';
 
 function buildTradeCatalogImage(src, className, fallback = '') {
   const image = sanitizeImageSrc(src || '');
@@ -182,13 +182,41 @@ function buildTradePrice(item) {
     </section>`;
 }
 
+function buildTradeImageTrigger(item, content) {
+  return `<button type="button" class="trade-catalog-image-wrap trade-item-card-trigger ${escapeHtml(getTradeCatalogImageClasses(item))}" data-action="open-trade-item-card" aria-haspopup="dialog" aria-label="${escapeHtml(`Itemkarte öffnen: ${item.title}`)}" title="Itemkarte öffnen">
+    ${item.sealImage ? `<img class="trade-catalog-seal" src="${sanitizeImageSrc(item.sealImage)}" alt="" aria-hidden="true" loading="lazy" decoding="async">` : ''}
+    ${content}
+  </button>`;
+}
+
+// Each tab is a view of one offer. The purchase source stays on the enclosing article.
+function buildTradeCatalogVisual(item, tabs) {
+  if (!tabs.length) return buildTradeImageTrigger(item, buildTradeCatalogImage(item.image, 'trade-catalog-image', getInitialChar(item.title)));
+  const images = tabs.map(({ image, label }, index) =>
+    `<img class="module-portrait-pane${index === 0 ? ' active' : ''}" data-portrait-pane="${index}" src="${image}" alt="${escapeHtml(label)}" loading="lazy" decoding="async">`).join('');
+  const trigger = buildTradeImageTrigger(item, `<span class="trade-catalog-image">${images}</span>`);
+  if (tabs.length === 1) return trigger;
+  const buttons = tabs.map(({ label }, index) => ({ label: `[${index + 1}]`, title: label }));
+  return `<div class="trade-catalog-gallery module-portrait-tabs" data-portrait-tabs>
+    ${trigger}
+    <div class="trade-gallery-controls">
+      ${buildModulePortraitTabBar(buttons)}
+      <div class="trade-gallery-caption" aria-live="polite" aria-atomic="true">
+        ${tabs.map(({ label }, index) => `<span class="${index === 0 ? 'active' : ''}" data-portrait-caption="${index}">${escapeHtml(label)}</span>`).join('')}
+      </div>
+    </div>
+  </div>`;
+}
+
 function buildTradeCatalogItem(item, activeCategory = 'all', itemIndex = 0, sourceItemId = '') {
+  const tabs = item.imageTabs?.length ? getModulePortraitTabs(item) : [];
   const searchText = [
     item.title,
     item.subtitle,
     item.category,
     item.description,
     item.origin,
+    ...tabs.map(tab => tab.label),
     ...(item.tags || []),
     ...(item.usageTags || [])
   ].join(' ').toLowerCase();
@@ -206,10 +234,7 @@ function buildTradeCatalogItem(item, activeCategory = 'all', itemIndex = 0, sour
     <article class="trade-catalog-item${unavailableClass}" style="${escapeHtml(getTradeCatalogImageStyle(item))}" data-trade-category="${escapeHtml(item.category)}" data-trade-search="${escapeHtml(searchText)}" data-catalog-source-kind="trade-catalog" data-catalog-item-id="${escapeHtml(sourceItemId)}" data-catalog-item-index="${itemIndex}"${hiddenAttr}>
       <aside class="trade-catalog-visual">
         ${item.badge ? `<div class="trade-catalog-badge">${escapeHtml(item.badge)}</div>` : ''}
-        <button type="button" class="trade-catalog-image-wrap trade-item-card-trigger ${escapeHtml(getTradeCatalogImageClasses(item))}" data-action="open-trade-item-card" aria-haspopup="dialog" aria-label="${escapeHtml(`Itemkarte öffnen: ${item.title}`)}" title="Itemkarte öffnen">
-          ${item.sealImage ? `<img class="trade-catalog-seal" src="${sanitizeImageSrc(item.sealImage)}" alt="" aria-hidden="true" loading="lazy" decoding="async">` : ''}
-          ${buildTradeCatalogImage(item.image, 'trade-catalog-image', getInitialChar(item.title))}
-        </button>
+        ${buildTradeCatalogVisual(item, tabs)}
         <h3>${escapeHtml(item.title)}</h3>
         ${item.subtitle ? `<p>${escapeHtml(item.subtitle)}</p>` : ''}
         ${buildTradeTagList(item.tags)}
@@ -239,11 +264,11 @@ function buildTradeCatalogItem(item, activeCategory = 'all', itemIndex = 0, sour
           <p>${sanitizeContentHtml(item.conditions)}</p>
         </section>` : ''}
       </aside>
-      ${buildTradeItemCardTemplate(item)}
+      ${buildTradeItemCardTemplate(item, tabs)}
     </article>`;
 }
 
-function buildTradeItemCardTemplate(item) {
+function buildTradeItemCardTemplate(item, tabs) {
   const chart = buildTradeAttributeChart(item);
   return `<template data-role="trade-item-card">
     <header class="trade-item-card-header">
@@ -252,7 +277,7 @@ function buildTradeItemCardTemplate(item) {
     </header>
     <div class="trade-item-card-body">
       <div class="trade-item-card-summary">
-        ${buildTradeCatalogImage(item.image, 'trade-item-card-image', getInitialChar(item.title))}
+        ${tabs.length ? '<div data-role="trade-item-gallery"></div>' : buildTradeCatalogImage(item.image, 'trade-item-card-image', getInitialChar(item.title))}
         ${buildTradePrice(item)}
       </div>
       <div class="trade-item-card-details">${chart || `<div class="trade-item-card-description">${sanitizeContentHtml(item.description || '')}</div>${buildTradeFeatureList(item)}`}</div>

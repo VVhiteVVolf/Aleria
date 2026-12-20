@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { text, attr } from './source-pages/source-page-text.mjs';
-import { extractRossmarktEntries } from './source-pages/rossmarkt-source.mjs';
+import { extractRossmarktEntries, readRossmarktSource } from './source-pages/rossmarkt-source.mjs';
 
 // These two local pages own the lore. The archive consumes a reproducible snapshot,
 // without fetching entire HTML pages or interpreting market prose in the browser.
@@ -10,7 +10,7 @@ const target = new URL('../modules/character-archive/character-archive-page-data
 const slug = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const [classHtml, horseHtml] = await Promise.all([
   readFile(new URL('Klassenordner/Klassenseite.html', root), 'utf8'),
-  readFile(new URL('Markt/Rossmarkt/Rossmarkt.html', root), 'utf8')
+  readRossmarktSource()
 ]);
 
 const classes = new Map();

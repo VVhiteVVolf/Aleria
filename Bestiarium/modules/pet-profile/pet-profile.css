@@ -1,6 +1,6 @@
 .pet-profile .livestock-hero {
   grid-template-columns: minmax(0, .94fr) minmax(390px, .96fr);
-  min-height: 690px;
+  min-height: 0;
 }
 
 .pet-profile .livestock-icon,
@@ -15,27 +15,27 @@
 
 .pet-profile .livestock-hero-figure {
   width: min(100%, 570px);
-  min-height: 570px;
+  min-height: 0;
 }
 
 .pet-profile .livestock-hero-image {
   width: auto;
   height: auto;
   max-width: 100%;
-  max-height: 620px;
+  max-height: var(--plate-height);
 }
 
 .pet-profile-quote cite { display: block; margin-top: 8px; color: var(--muted); font-size: 10px; font-style: normal; letter-spacing: .09em; text-transform: uppercase; }
 .pet-profile .livestock-book { grid-template-columns: 225px minmax(0, 1fr); }
 .pet-profile-register nav a { padding-block: 9px; }
 .pet-profile-register nav a:first-child { margin-bottom: 9px; border-bottom: 2px solid #9c8664; }
-.pet-profile-metrics { margin-bottom: 76px; border: 1px solid #b6a27d; background: #f8f1e1a6; scroll-margin-top: 28px; }
+.pet-profile-metrics { margin-bottom: 34px; border: 1px solid #b6a27d; background: #f8f1e1a6; scroll-margin-top: 28px; }
 .pet-profile-feature-heading { display: flex; align-items: center; gap: 16px; padding: 20px 23px; border-bottom: 3px double var(--line); }
 .pet-profile-feature-heading > span { display: grid; place-items: center; width: 33px; height: 39px; border: 1px solid #9d8561; color: var(--red); font-size: 10px; }
 .pet-profile-feature-heading h2 { margin-top: 2px; font-size: 27px; font-weight: 400; }
-.pet-profile-metrics-intro { max-width: 760px; padding: 20px 23px 0; color: #5a4e3e; font-size: 12px; line-height: 1.65; }
+.pet-profile-metrics-intro { padding: 20px 23px 0; color: #5a4e3e; font-size: 12px; line-height: 1.65; }
 .pet-profile-metrics-source { padding: 0 23px 22px; color: var(--muted); font-size: 9px; letter-spacing: .08em; text-transform: uppercase; }
-.pet-profile-reading { display: grid; grid-template-columns: minmax(0, 1fr) 255px; align-items: start; gap: 54px; min-width: 0; }
+.pet-profile-reading { display: grid; grid-template-columns: minmax(0, 1fr) 255px; align-items: start; gap: var(--folio-gap); min-width: 0; }
 .pet-profile-narrative,
 .pet-profile-facts { min-width: 0; }
 .pet-profile-facts { position: sticky; top: 28px; box-sizing: border-box; width: 100%; max-width: 100%; }
@@ -57,7 +57,7 @@
 .pet-profile-section:last-child { padding: 28px; border: 1px solid #aa956f; background: #e8dcc38f; }
 .pet-profile-section:last-child > header { margin-bottom: 18px; }
 
-.pet-profile-navigation { display: grid; grid-template-columns: 1fr auto 1fr; margin-top: 76px; border-top: 3px double var(--line); border-bottom: 1px solid var(--line); }
+.pet-profile-navigation { display: grid; grid-template-columns: 1fr auto 1fr; margin-top: 34px; border-top: 3px double var(--line); border-bottom: 1px solid var(--line); }
 .pet-profile-navigation > a { min-width: 0; padding: 18px; color: #4b3d2f; text-decoration: none; }
 .pet-profile-navigation > a:hover { background: #eadfc782; color: var(--red); }
 .pet-profile-sibling { display: grid; gap: 5px; }
@@ -67,14 +67,14 @@
 .pet-profile-all { display: grid; place-items: center; border-right: 1px solid var(--line); border-left: 1px solid var(--line); font-size: 10px; letter-spacing: .08em; text-align: center; text-transform: uppercase; }
 
 @media (max-width: 1050px) {
-  .pet-profile .livestock-hero { grid-template-columns: minmax(0, 1fr) 390px; min-height: 610px; }
+  .pet-profile .livestock-hero { grid-template-columns: minmax(0, 1fr) 390px; min-height: 0; }
   .pet-profile .livestock-book { grid-template-columns: 190px minmax(0, 1fr); }
   .pet-profile-reading { gap: 35px; }
 }
 
 @media (max-width: 820px) {
   .pet-profile .livestock-hero { grid-template-columns: 1fr; }
-  .pet-profile .livestock-hero-figure { min-height: 420px; }
+  .pet-profile .livestock-hero-figure { min-height: 0; }
   .pet-profile .livestock-book { grid-template-columns: 1fr; }
 }
 

@@ -1,0 +1,35 @@
+/* Aktionszeichen in Auswahl, Arsenal, Zahlung und Auswertung. */
+[data-combat-resource-sign] {
+  --sign-size: 1.55rem;
+  display: inline-grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  width: var(--sign-size);
+  height: var(--sign-size);
+  flex: none;
+  vertical-align: middle;
+  line-height: 1;
+}
+[data-combat-resource-sign] > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+[data-combat-resource-sign] > b:has(+ img) { display: none; }
+[data-combat-resource-sign]:has(.spell-grade-seal) { --sign-size: 2rem; }
+[data-combat-resource-sign] > .spell-grade-seal {
+  width: 100%;
+  height: 100%;
+  padding: .08rem .04rem 0 0;
+  white-space: nowrap;
+  font-size: .84rem;
+}
+[data-combat-resource-sign] > .spell-grade-seal:is([data-digits="3"],[data-digits="4"]) { font-size: .66rem; }
+.combat-payment-icon, .combat-arsenal-resources [data-combat-resource-sign] { --sign-size: 1.8rem; }
+.combat-action-meta [data-combat-resource-sign],
+.combat-rule-option [data-combat-resource-sign] { margin-inline-end: .25rem; }
+.combat-evaluation [data-combat-resource-sign]:has(.spell-grade-seal) {
+  background-color: var(--handbook-panel, #f3e7cd);
+  border-radius: 50%;
+}

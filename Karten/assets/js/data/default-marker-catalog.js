@@ -2025,6 +2025,12 @@ window.KARTO_DEFAULT_MARKER_CATALOG = [
     "name": "zephyr",
     "group": "Gottheiten"
   },
+  {
+    "id": "icon-hoforte-hundezwinger",
+    "url": "assets/icons/hoforte/hundezwinger-pin-v1.png",
+    "name": "Hundezwinger und Auslauf",
+    "group": "Kleine Hoforte"
+  },
   // BEGIN TIRFELYN_HOF_MARKERS
   {
     "id": "icon-hoforte-herrenhaus",

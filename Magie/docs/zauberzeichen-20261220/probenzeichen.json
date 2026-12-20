@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/docs/zauberzeichen-20261220/aktionen.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria. A SINGLE landscape illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 3 columns × 2 rows = 6 emblems. Canvas aspect ratio 3:2. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 74% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the four provided images as exact visual style guide for a continuation of this same Aleria set. First and second reference: match the same warm antique copper circular collar, with the same two short ornamental tips at 1:30 and 7:30, the rim shape and its proportions and orientation identically repeated around all six new central glyphs. Third and fourth reference: match hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 40 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. All six emblems have a distinct, easy to read CENTER with transparent negative space between it and its thin copper frame. No backing disc.\nEdit these references into six new exploration and skill check symbols for the Aleria handbook. Preserve the rim. Replace every symbol inside.\nRow 1 left to right:\n1. Passive perception: a watchful tawny owl head, frontal with bright amber eyes and dark brown feathers.\n2. Line of sight: antique nautical spyglass in polished gold and dark leather with a blue glass lens, diagonal.\n3. Skill check success: bold simple emerald green check mark, its edge highlighted with gold.\nRow 2 left to right:\n4. Critical success: a bright gold check mark with a brilliant ivory sparkling starburst behind it, very clearly readable.\n5. Failure: a thick muted burnt red X cross with gold highlights.\n6. Critical failure: a broken red X with a visible jagged crack through its center and flying red fragments.\nKeep the copper rims identical across all six emblems. Exact 3 columns in EACH of the 2 rows. Uniform spacing.",
+  "styleReferences": [
+    "Magie/assets/zauberzeichen/zeichen/action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/special-action-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/mana-v1.webp",
+    "Magie/assets/zauberzeichen/zeichen/concentration-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberzeichen-20261220/originals/probenzeichen-v1.png",
+    "sha256": "a4ce64e156ea725944e4db002e172056c0a4d8414810924626243bd30ef94732",
+    "width": 1536,
+    "height": 1024
+  },
+  "cols": 3,
+  "rows": 2,
+  "dimension": 192,
+  "files": [
+    {
+      "id": "perception",
+      "file": "IconOrdner/Zauberkarten Icons/Verteidigung/Passive Wahrnehmung.svg",
+      "crop": [
+        43,
+        30,
+        430,
+        439
+      ],
+      "sha256": "8e9bd4b548573e79fccda1f6051cbfdd6e8ed592dd7a21e93936c55c374a271b"
+    },
+    {
+      "id": "sight",
+      "file": "IconOrdner/Zauberkarten Icons/Reichweite und Ziel/Sicht.svg",
+      "crop": [
+        555,
+        30,
+        431,
+        439
+      ],
+      "sha256": "637b8f2ccc0180423d2de226336e9e2abf24e5880e8e2b59a41d5c3b3eec471c"
+    },
+    {
+      "id": "check-pass",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/check-pass.webp",
+      "crop": [
+        1067,
+        30,
+        431,
+        439
+      ],
+      "sha256": "d3ffa25c1f7fbeda68ca7d6ca1af15ba91ae5793efb6f4b1e4bc48aaad2eebc3"
+    },
+    {
+      "id": "check-critical",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/check-critical.webp",
+      "crop": [
+        43,
+        542,
+        431,
+        440
+      ],
+      "sha256": "7c1fa0bedf425955999cb3e05100e1c822be42046f543e62c19a47dd194b830e"
+    },
+    {
+      "id": "check-fail",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/check-fail.webp",
+      "crop": [
+        555,
+        542,
+        431,
+        439
+      ],
+      "sha256": "82a14af71898a90dfe91e3aa4e42fd6269bd292648a0236c10221a61646da929"
+    },
+    {
+      "id": "check-fumble",
+      "file": "AleriaAlmanach/public/assets/combat-arsenal-icons/check-fumble.webp",
+      "crop": [
+        1067,
+        542,
+        431,
+        439
+      ],
+      "sha256": "2203820f4a5b2944e2b815e868dc72ed59821baa217438757413bb08177606dc"
+    }
+  ]
+}

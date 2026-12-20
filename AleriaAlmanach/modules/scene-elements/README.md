@@ -1,7 +1,7 @@
 # Szenenelemente
 
 Die bestehende Erzählerwerkstatt bietet fünf Elementarten. Menü, Vorschau und
-Szenenleiste verwenden dieselben eigenen roten/goldenen Medaillonicons.
+Szenenleiste verwenden dieselben Symbole für die jeweilige Elementart.
 
 | Art | Verhalten |
 | --- | --- |
@@ -13,7 +13,7 @@ Szenenleiste verwenden dieselben eigenen roten/goldenen Medaillonicons.
 
 ## Bedienung
 
-Im roten Dialog zunächst die Art wählen, dann sichtbaren Inhalt, Lösungswege und
+In der Erzählerwerkstatt zunächst die Art wählen, dann sichtbaren Inhalt, Lösungswege und
 gegebenenfalls „Auslösung & Entdeckung“ vorbereiten. „Versuchen“ öffnet die
 bestehende Probenauswahl und übergibt die gewählte Probe an den Beitragseditor.
 Erst „Eintragen“ führt den Versuch aus. Vorhandene Textentwürfe und die handelnden

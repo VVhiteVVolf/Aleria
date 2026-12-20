@@ -75,9 +75,9 @@ function populateCharacterProfileForm(c = {}) {
   };
 }
 
-function openCharProfile(id) {
+function openCharProfile(id, initialTab = 'info') {
   if (typeof AleriaCharacterDirectory !== 'undefined') {
-    if (AleriaCharacterDirectory.needsRecord(id)) { AleriaCharacterDirectory.openProfile(id); return; }
+    if (AleriaCharacterDirectory.needsRecord(id)) { AleriaCharacterDirectory.openProfile(id, initialTab); return; }
     AleriaCharacterDirectory.cancelOpening();
   }
   _pendingCharacterImport = null;
@@ -87,8 +87,11 @@ function openCharProfile(id) {
   populateCharacterProfileForm(c);
   document.getElementById('cp-delete-btn').style.display = id ? 'inline-block' : 'none';
   document.getElementById('cp-delete-btn').textContent = isBuiltin ? 'Ausblenden' : 'Löschen';
-  switchCharTab('info');
-  activateDialog('char-profile-overlay', { initialFocus: '#cp-name' });
+  const biography = initialTab === 'biography' && !isCharacterBiographyEmpty(collectCharacterProfileBiographyData());
+  switchCharTab(biography ? 'biography' : 'info');
+  activateDialog('char-profile-overlay', {
+    initialFocus: biography ? '[data-char-profile-tab="biography"]' : '#cp-name'
+  });
   if (c.inventory?.items?.some(item => item.definitionRef)) {
     import('../item-definitions/item-definition-client.js')
       .then(module => module.loadInventoryItemVersions([c]))
@@ -104,6 +107,10 @@ function syncPortraitDisplay(src, name) {
   const img2 = document.getElementById('cp-portrait-thumb-img');
   const ph2  = document.getElementById('cp-portrait-thumb-ph');
 
+  // Reset the display-only fallback when the active portrait changes.
+  for (const image of [img1, img2]) {
+    if (image.getAttribute('src') !== src) image.removeAttribute('srcset');
+  }
   if (src) {
     if (img1.getAttribute('src') !== src) img1.src = src;
     img1.style.display = 'block';
@@ -186,10 +193,18 @@ function syncCharacterGenealogyFields(character = {}) {
     : '';
 
   const relations = genealogy.relationships || {};
+  // Eine überlieferte Linie kann im Stammbaum mehrere Generationen überspringen.
+  const lineage = (people, directLabel, claimedLabel) => {
+    if (!Array.isArray(people)) return [];
+    return [
+      [directLabel, people.filter(person => person.type !== 'claimed')],
+      [claimedLabel, people.filter(person => person.type === 'claimed')]
+    ];
+  };
   const relationGroups = [
-    ['Eltern', relations.parents],
+    ...lineage(relations.parents, 'Eltern', 'Überlieferte Abstammung'),
     ['Partner', relations.partners],
-    ['Kinder', relations.children]
+    ...lineage(relations.children, 'Kinder', 'Überlieferte Nachkommen')
   ].filter(([, people]) => Array.isArray(people) && people.length);
   const relationBox = document.getElementById('cp-genealogy-relations');
   relationBox.hidden = relationGroups.length === 0;

@@ -5,8 +5,8 @@ window.KARTO_CONFIG = {
   "documentTitle": "Caer Ysgellfor – Aleria",
   "categoryBarMode": "used",
   "images": {
-    "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp",
-    "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v6.webp"
+    "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v7.webp",
+    "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v7.webp"
   },
   "layerNames": {
     "normal": "Normal",
@@ -16,235 +16,137 @@ window.KARTO_CONFIG = {
   "storage": {
     "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/data.json"
   },
+  "fitAboveCategoryBar": true,
+  "rasterImages": {
+    "normal": {
+      "source": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v7.webp",
+      "width": 4096,
+      "height": 3032,
+      "levels": [
+        {
+          "width": 2048,
+          "src": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/display/caer-ysgellfor-v7-2048.webp"
+        },
+        {
+          "width": 4096,
+          "src": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v7.webp"
+        }
+      ]
+    },
+    "pins": {
+      "source": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v7.webp",
+      "width": 4096,
+      "height": 3032,
+      "levels": [
+        {
+          "width": 2048,
+          "src": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/display/caer-ysgellfor-v7-2048.webp"
+        },
+        {
+          "width": 4096,
+          "src": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/caer-ysgellfor/Kartenbilder/caer-ysgellfor-v7.webp"
+        }
+      ]
+    }
+  },
   "householdLayer": false,
   "peopleLayer": {
-    "label": "Personen",
-    "scope": "places",
+    "label": "Bewohner",
+    "scope": "residences",
     "narrowPortraits": {
       "belowWidth": 360,
       "count": 1
     },
     "groups": [
       {
-        "pinId": "ysgellfor-zollstation-westen",
+        "pinId": "ysgellfor-muehle",
         "members": [
           {
-            "id": "caer-ysgellfor-nerys",
-            "name": "Nerys",
-            "role": "Torwächterin",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nerys"
+            "id": "caer-ysgellfor-neddric",
+            "name": "Neddric Nanthelyn",
+            "role": "Müller und Pächter der Windmühle",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddric.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-neddric"
           },
           {
-            "id": "person--haus-ysgellfor--rhiwallon-ysgellfor",
-            "name": "Rhiwallon Ysgellfor",
-            "role": "Zoll- und Abgabenverwalter",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhiwallon-ysgellfor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--rhiwallon-ysgellfor"
+            "id": "caer-ysgellfor-gwenia",
+            "name": "Gwenia Nanthelyn",
+            "role": "Bäckermeisterin und Inhaberin der Backstube",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenia.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-gwenia"
+          },
+          {
+            "id": "caer-ysgellfor-peren",
+            "name": "Peren Nanthelyn",
+            "role": "Bäckergeselle",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/peren.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-peren"
+          },
+          {
+            "id": "caer-ysgellfor-sairin",
+            "name": "Sairin Nanthelyn",
+            "role": "Müllerlehrling",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sairin.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-sairin"
           }
         ]
       },
       {
-        "pinId": "ysgellfor-zollstation-osten",
+        "pinId": "ysgellfor-gestuet",
         "members": [
           {
-            "id": "caer-ysgellfor-idwal",
-            "name": "Idwal",
-            "role": "Torwächter",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/idwal.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-idwal"
+            "id": "caer-ysgellfor-janric",
+            "name": "Janric Rhoslan",
+            "role": "Gestütsmeister der Burg",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/janric.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-janric"
           },
           {
-            "id": "person--haus-ysgellfor--gwenonwy-ysgellfor",
-            "name": "Gwenonwy Ysgellfor",
-            "role": "Schreiberin bei der Vorratsannahme",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenonwy-ysgellfor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--gwenonwy-ysgellfor"
+            "id": "caer-ysgellfor-oenella",
+            "name": "Oenella Rhoslan",
+            "role": "Sattlermeisterin und Riemerin",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oenella.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-oenella"
+          },
+          {
+            "id": "caer-ysgellfor-helian",
+            "name": "Helian Rhoslan",
+            "role": "Riemergeselle",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helian.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-helian"
+          },
+          {
+            "id": "caer-ysgellfor-thalyn",
+            "name": "Thalyn Rhoslan",
+            "role": "Stallhilfe",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalyn.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-thalyn"
           }
         ]
       },
       {
-        "pinId": "ysgellfor-burghof",
+        "pinId": "ysgellfor-kueferei",
         "members": [
           {
-            "id": "person--haus-argall--rhydric-argall",
-            "name": "Rhydric Argall",
-            "role": "Statthalter und Hauptmann",
-            "portrait": "/AleriaAlmanach/assets/fleischsammler-argall/portraits/rhydric-argall.png",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-argall--rhydric-argall"
+            "id": "caer-ysgellfor-dyric",
+            "name": "Dyric Porthonnen",
+            "role": "Küfermeister und Werkstattinhaber",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/dyric.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-dyric"
           },
           {
-            "id": "caer-ysgellfor-aelwyn",
-            "name": "Aelwyn",
-            "role": "Stellvertretender Leutnant",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/aelwyn.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-aelwyn"
+            "id": "caer-ysgellfor-avelena",
+            "name": "Avelena Porthonnen",
+            "role": "Küferin und Werkstattinhaberin",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelena.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-avelena"
           },
           {
-            "id": "person--haus-argall--perwyn-argall",
-            "name": "Perwyn Argall",
-            "role": "Knappe des Hauptmanns",
-            "portrait": "/AleriaAlmanach/assets/fleischsammler-argall/portraits/perwyn-argall.png",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-argall--perwyn-argall"
-          },
-          {
-            "id": "person--haus-ysgellfor--madog-ysgellfor",
-            "name": "Madog Ysgellfor",
-            "role": "Burgvogt und Leiter der Vorratsannahme",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--madog-ysgellfor"
-          },
-          {
-            "id": "caer-ysgellfor-iwrwyn",
-            "name": "Iwrwyn",
-            "role": "Burgschreiber",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwrwyn"
-          },
-          {
-            "id": "caer-ysgellfor-rhewella",
-            "name": "Rhewella",
-            "role": "Schreiberin der Burg",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhewella.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhewella"
-          },
-          {
-            "id": "caer-ysgellfor-helban",
-            "name": "Helban",
-            "role": "Amtsbursche",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helban.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-helban"
-          },
-          {
-            "id": "person--haus-swyll--helygae-swyll",
-            "name": "Helygae Swyll",
-            "role": "Grenzgesandte",
-            "portrait": "/Stammbäume/assets/images/portraits/haus-swyll/helygae-swyll-v1.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-swyll--helygae-swyll"
-          },
-          {
-            "id": "caer-ysgellfor-eluned",
-            "name": "Eluned",
-            "role": "Burgköchin",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eluned.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-eluned"
-          },
-          {
-            "id": "caer-ysgellfor-neryn",
-            "name": "Neryn",
-            "role": "Küchenmagd",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neryn.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-neryn"
-          },
-          {
-            "id": "caer-ysgellfor-perdwen",
-            "name": "Perdwen",
-            "role": "Hausmagd",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/perdwen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-perdwen"
-          },
-          {
-            "id": "caer-ysgellfor-firric",
-            "name": "Firic",
-            "role": "Kerkermeister",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-firric"
-          },
-          {
-            "id": "caer-ysgellfor-abaelor",
-            "name": "Abaelor",
-            "role": "Zwingermeister",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-abaelor"
-          },
-          {
-            "id": "caer-ysgellfor-oeneth",
-            "name": "Oeneth",
-            "role": "Hofbursche und Zwingerhilfe",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oeneth.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-oeneth"
-          },
-          {
-            "id": "caer-ysgellfor-brenor",
-            "name": "Brenor",
-            "role": "Metzgermeister",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenor"
-          },
-          {
-            "id": "caer-ysgellfor-kyrban",
-            "name": "Kyrban",
-            "role": "Metzgergeselle",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/kyrban.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-kyrban"
-          },
-          {
-            "id": "caer-ysgellfor-cyror",
-            "name": "Cyror",
-            "role": "Metzgerlehrling",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyror.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-cyror"
-          },
-          {
-            "id": "caer-ysgellfor-abaelen",
-            "name": "Abaelen",
-            "role": "Burgkaplan",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-abaelen"
-          },
-          {
-            "id": "caer-ysgellfor-neddyr",
-            "name": "Neddyr",
-            "role": "Kurator der Burgkapelle",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddyr.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-neddyr"
-          },
-          {
-            "id": "caer-ysgellfor-saithen",
-            "name": "Saithen",
-            "role": "Kapellenbursche und Akolyth",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-saithen"
-          },
-          {
-            "id": "caer-ysgellfor-kyror",
-            "name": "Kyror",
-            "role": "Büßer und Totengräber",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/kyror.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-kyror"
-          },
-          {
-            "id": "caer-ysgellfor-uwchban",
-            "name": "Uwchban",
-            "role": "Büßer und Totengräber",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/uwchban.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-uwchban"
-          }
-        ]
-      },
-      {
-        "pinId": "ysgellfor-brunnenhof",
-        "members": [
-          {
-            "id": "caer-ysgellfor-eluned",
-            "name": "Eluned",
-            "role": "Burgköchin",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eluned.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-eluned"
-          },
-          {
-            "id": "caer-ysgellfor-perdwen",
-            "name": "Perdwen",
-            "role": "Hausmagd",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/perdwen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-perdwen"
-          },
-          {
-            "id": "caer-ysgellfor-oeneth",
-            "name": "Oeneth",
-            "role": "Hofbursche und Zwingerhilfe",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oeneth.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-oeneth"
+            "id": "caer-ysgellfor-gwenys",
+            "name": "Gwenys Porthonnen",
+            "role": "Tochter von Dyric und Avelena",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenys.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-gwenys"
           }
         ]
       },
@@ -260,7 +162,7 @@ window.KARTO_CONFIG = {
           },
           {
             "id": "person--family-tree--angharad-spouse-ysgellfor",
-            "name": "Angharad",
+            "name": "Angharad Ysgellfor",
             "role": "Hofmeierin für Lager und Ausgabe",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--family-tree--angharad-spouse-ysgellfor"
@@ -285,337 +187,6 @@ window.KARTO_CONFIG = {
             "role": "Lehrling der Vorratswirtschaft",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iorwerth-ysgellfor.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--iorwerth-ysgellfor"
-          }
-        ]
-      },
-      {
-        "pinId": "ysgellfor-annahmehof",
-        "members": [
-          {
-            "id": "person--family-tree--angharad-spouse-ysgellfor",
-            "name": "Angharad",
-            "role": "Hofmeierin für Lager und Ausgabe",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--family-tree--angharad-spouse-ysgellfor"
-          },
-          {
-            "id": "person--haus-ysgellfor--gwenonwy-ysgellfor",
-            "name": "Gwenonwy Ysgellfor",
-            "role": "Schreiberin bei der Vorratsannahme",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenonwy-ysgellfor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--gwenonwy-ysgellfor"
-          },
-          {
-            "id": "caer-ysgellfor-briallen",
-            "name": "Briallen",
-            "role": "Waage und Lagerdienst",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-briallen"
-          },
-          {
-            "id": "person--haus-ysgellfor--madog-ysgellfor",
-            "name": "Madog Ysgellfor",
-            "role": "Burgvogt und Leiter der Vorratsannahme",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/madog-ysgellfor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--madog-ysgellfor"
-          },
-          {
-            "id": "person--haus-ysgellfor--iorwerth-ysgellfor",
-            "name": "Iorwerth Ysgellfor",
-            "role": "Lehrling der Vorratswirtschaft",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iorwerth-ysgellfor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--iorwerth-ysgellfor"
-          },
-          {
-            "id": "caer-ysgellfor-tegid",
-            "name": "Tegid",
-            "role": "Jäger und Lieferant",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-tegid"
-          },
-          {
-            "id": "caer-ysgellfor-iwrwyn",
-            "name": "Iwrwyn",
-            "role": "Burgschreiber · wohnt hier",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwrwyn"
-          },
-          {
-            "id": "caer-ysgellfor-lleuar",
-            "name": "Lleuar",
-            "role": "Lagerwart",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/lleuar.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-lleuar"
-          },
-          {
-            "id": "caer-ysgellfor-thalen",
-            "name": "Thalen",
-            "role": "Wagen- und Ladehilfe",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-thalen"
-          }
-        ]
-      },
-      {
-        "pinId": "ysgellfor-warenlager",
-        "members": [
-          {
-            "id": "person--family-tree--angharad-spouse-ysgellfor",
-            "name": "Angharad",
-            "role": "Hofmeierin für Lager und Ausgabe",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/angharad-spouse-ysgellfor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--family-tree--angharad-spouse-ysgellfor"
-          },
-          {
-            "id": "caer-ysgellfor-briallen",
-            "name": "Briallen",
-            "role": "Waage und Lagerdienst",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-briallen"
-          },
-          {
-            "id": "caer-ysgellfor-tegid",
-            "name": "Tegid",
-            "role": "Jäger und Lieferant",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-tegid"
-          }
-        ]
-      },
-      {
-        "pinId": "ysgellfor-mannschaftsstube",
-        "members": [
-          {
-            "id": "caer-ysgellfor-maeron",
-            "name": "Maeron",
-            "role": "Wachvogt",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/maeron.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-maeron"
-          },
-          {
-            "id": "caer-ysgellfor-cefin",
-            "name": "Cefin",
-            "role": "Waffenmeister der Burg",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-cefin"
-          },
-          {
-            "id": "person--haus-myrgath--selydr-myrgath",
-            "name": "Selydr Myrgath",
-            "role": "Abgeordneter Waffenknecht der Draig",
-            "portrait": "/Stammbäume/assets/images/portraits/haus-myrgath/selydr-myrgath-v2.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-myrgath--selydr-myrgath"
-          },
-          {
-            "id": "person--haus-brandyddyn--aerwych-brandyddyn",
-            "name": "Aerwych Brândyddyn",
-            "role": "Abgeordneter Waffenknecht der Draig",
-            "portrait": "/Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-brandyddyn--aerwych-brandyddyn"
-          },
-          {
-            "id": "caer-ysgellfor-eifion",
-            "name": "Eifion",
-            "role": "Waffenknecht",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eifion.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-eifion"
-          },
-          {
-            "id": "caer-ysgellfor-rhobert",
-            "name": "Rhobert",
-            "role": "Waffenknecht",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhobert.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhobert"
-          },
-          {
-            "id": "caer-ysgellfor-rhunon",
-            "name": "Rhunon",
-            "role": "Waffenknecht",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhunon"
-          },
-          {
-            "id": "caer-ysgellfor-stig",
-            "name": "Stig",
-            "role": "Waffenknecht",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/stig.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-stig"
-          },
-          {
-            "id": "caer-ysgellfor-nerys",
-            "name": "Nerys",
-            "role": "Torwächterin",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nerys"
-          },
-          {
-            "id": "caer-ysgellfor-idwal",
-            "name": "Idwal",
-            "role": "Torwächter",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/idwal.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-idwal"
-          },
-          {
-            "id": "person--haus-gwyllach--talyfer-gwyllach",
-            "name": "Talyfer Gwyllach",
-            "role": "Örtlicher Ermittler",
-            "portrait": "/Stammbäume/assets/images/portraits/haus-gwyllach/talyfer-gwyllach-v2.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-gwyllach--talyfer-gwyllach"
-          },
-          {
-            "id": "person--haus-brandyddyn--gweirlun-brandyddyn",
-            "name": "Gweirlun Brândyddyn",
-            "role": "Militärischer Ermittler auf Abordnung",
-            "portrait": "/Stammbäume/assets/images/portraits/haus-brandyddyn/gweirlun-brandyddyn-v1.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-brandyddyn--gweirlun-brandyddyn"
-          }
-        ]
-      },
-      {
-        "pinId": "ysgellfor-remise",
-        "members": [
-          {
-            "id": "person--haus-ysgellfor--iorwerth-ysgellfor",
-            "name": "Iorwerth Ysgellfor",
-            "role": "Lehrling der Vorratswirtschaft",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iorwerth-ysgellfor.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-ysgellfor--iorwerth-ysgellfor"
-          },
-          {
-            "id": "caer-ysgellfor-briallen",
-            "name": "Briallen",
-            "role": "Waage und Lagerdienst",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-briallen"
-          },
-          {
-            "id": "caer-ysgellfor-thalen",
-            "name": "Thalen",
-            "role": "Wagen- und Ladehilfe",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-thalen"
-          }
-        ]
-      },
-      {
-        "pinId": "ysgellfor-aehrengarbe-schankstube",
-        "members": [
-          {
-            "id": "caer-ysgellfor-sioned",
-            "name": "Sioned Gwenithen",
-            "role": "Wirtin und Köchin",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-sioned"
-          },
-          {
-            "id": "caer-ysgellfor-rhunedd",
-            "name": "Rhunedd Gwenithen",
-            "role": "Mitinhaber und Schankwirt",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunedd.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhunedd"
-          },
-          {
-            "id": "caer-ysgellfor-aderys",
-            "name": "Aderys Gwenithen",
-            "role": "Vorrats- und Wäscheführung",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/aderys.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-aderys"
-          },
-          {
-            "id": "caer-ysgellfor-sioned-ehemann",
-            "name": "Sioneds Ehemann",
-            "role": "Hof, Lieferungen und Brennholz",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned-ehemann.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-sioned-ehemann"
-          },
-          {
-            "id": "caer-ysgellfor-elen-gwenithen",
-            "name": "Elen Gwenithen",
-            "role": "Kalte Küche und Küchendienst",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/elen-gwenithen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-elen-gwenithen"
-          },
-          {
-            "id": "caer-ysgellfor-iwan-gwenithen",
-            "name": "Iwan Gwenithen",
-            "role": "Wasser und Holz für die Küche",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwan-gwenithen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwan-gwenithen"
-          },
-          {
-            "id": "caer-ysgellfor-nia-gwenithen",
-            "name": "Nia Gwenithen",
-            "role": "Tischdecken und Brot richten",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nia-gwenithen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nia-gwenithen"
-          },
-          {
-            "id": "caer-ysgellfor-rhunedd-ehefrau",
-            "name": "Rhunedds Ehefrau",
-            "role": "Zimmer und Abrechnung",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunedd-ehefrau.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhunedd-ehefrau"
-          },
-          {
-            "id": "caer-ysgellfor-bedwyr-gwenithen",
-            "name": "Bedwyr Gwenithen",
-            "role": "Becher und Löffel sortieren",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-bedwyr-gwenithen"
-          },
-          {
-            "id": "caer-ysgellfor-iestyn-gwenithen",
-            "name": "Iestyn Gwenithen",
-            "role": "Servietten falten",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iestyn-gwenithen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iestyn-gwenithen"
-          },
-          {
-            "id": "caer-ysgellfor-ifan",
-            "name": "Ifan",
-            "role": "Angestellter Stallwart",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ifan.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-ifan"
-          },
-          {
-            "id": "caer-ysgellfor-llinos",
-            "name": "Llinos",
-            "role": "Angestellte Schank- und Kammermagd",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/llinos.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-llinos"
-          }
-        ]
-      },
-      {
-        "pinId": "ysgellfor-schmiedewerkstatt",
-        "members": [
-          {
-            "id": "caer-ysgellfor-mabon",
-            "name": "Mabon",
-            "role": "Schmiedemeister",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mabon.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mabon"
-          },
-          {
-            "id": "caer-ysgellfor-celyn",
-            "name": "Celyn",
-            "role": "Stellmachermeisterin",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-celyn"
-          },
-          {
-            "id": "caer-ysgellfor-brenwyn",
-            "name": "Brenwyn",
-            "role": "Schmiedelehrling",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenwyn.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenwyn"
-          },
-          {
-            "id": "caer-ysgellfor-cyrwen",
-            "name": "Cyrwen",
-            "role": "Stellmacherlehrling",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-cyrwen"
           }
         ]
       },
@@ -646,39 +217,140 @@ window.KARTO_CONFIG = {
         ]
       },
       {
+        "pinId": "ysgellfor-aehrengarbe-schankstube",
+        "members": [
+          {
+            "id": "caer-ysgellfor-sioned",
+            "name": "Sioned Gwenithen",
+            "role": "Wirtin und Köchin",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-sioned"
+          },
+          {
+            "id": "caer-ysgellfor-rhunedd",
+            "name": "Rhunedd Gwenithen",
+            "role": "Mitinhaber und Schankwirt",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunedd.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhunedd"
+          },
+          {
+            "id": "caer-ysgellfor-aderys",
+            "name": "Aderys Gwenithen",
+            "role": "Vorrats- und Wäscheführung",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/aderys.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-aderys"
+          },
+          {
+            "id": "caer-ysgellfor-sioned-ehemann",
+            "name": "Dyren Gwenithen",
+            "role": "Hof, Lieferungen und Brennholz",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/sioned-ehemann.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-sioned-ehemann"
+          },
+          {
+            "id": "caer-ysgellfor-elen-gwenithen",
+            "name": "Elen Gwenithen",
+            "role": "Kalte Küche und Küchendienst",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/elen-gwenithen.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-elen-gwenithen"
+          },
+          {
+            "id": "caer-ysgellfor-iwan-gwenithen",
+            "name": "Iwan Gwenithen",
+            "role": "Wasser und Holz für die Küche",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwan-gwenithen.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwan-gwenithen"
+          },
+          {
+            "id": "caer-ysgellfor-nia-gwenithen",
+            "name": "Nia Gwenithen",
+            "role": "Tischdecken und Brot richten",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nia-gwenithen.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nia-gwenithen"
+          },
+          {
+            "id": "caer-ysgellfor-rhunedd-ehefrau",
+            "name": "Maelin Gwenithen",
+            "role": "Zimmer und Abrechnung",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunedd-ehefrau.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhunedd-ehefrau"
+          },
+          {
+            "id": "caer-ysgellfor-bedwyr-gwenithen",
+            "name": "Bedwyr Gwenithen",
+            "role": "Becher und Löffel sortieren",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/bedwyr-gwenithen.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-bedwyr-gwenithen"
+          },
+          {
+            "id": "caer-ysgellfor-iestyn-gwenithen",
+            "name": "Iestyn Gwenithen",
+            "role": "Servietten falten",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iestyn-gwenithen.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iestyn-gwenithen"
+          }
+        ]
+      },
+      {
+        "pinId": "ysgellfor-schmiedewerkstatt",
+        "members": [
+          {
+            "id": "caer-ysgellfor-mabon",
+            "name": "Mabon Haelarn",
+            "role": "Schmiedemeister",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mabon.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mabon"
+          },
+          {
+            "id": "caer-ysgellfor-celyn",
+            "name": "Celyn Haelarn",
+            "role": "Stellmachermeisterin",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/celyn.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-celyn"
+          },
+          {
+            "id": "caer-ysgellfor-cyrwen",
+            "name": "Cyrwen Haelarn",
+            "role": "Stellmacherlehrling",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyrwen.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-cyrwen"
+          }
+        ]
+      },
+      {
         "pinId": "ysgellfor-ackerhof",
         "members": [
           {
             "id": "caer-ysgellfor-mair",
-            "name": "Mair",
+            "name": "Mair Caeonwydd",
             "role": "Bäuerin am Ackerhof",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/mair.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-mair"
           },
           {
             "id": "caer-ysgellfor-brenor",
-            "name": "Brenor",
-            "role": "Metzgermeister · wohnt hier",
+            "name": "Brenor Caeonwydd",
+            "role": "Metzgermeister",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenor.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenor"
           },
           {
             "id": "caer-ysgellfor-gwenella",
-            "name": "Gwenella",
+            "name": "Gwenella Caeonwydd",
             "role": "Feldarbeit am Ackerhof",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwenella.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-gwenella"
           },
           {
             "id": "caer-ysgellfor-brenwyn",
-            "name": "Brenwyn",
-            "role": "Schmiedelehrling · wohnt hier",
+            "name": "Brenwyn Caeonwydd",
+            "role": "Schmiedelehrling",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/brenwyn.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-brenwyn"
           },
           {
             "id": "caer-ysgellfor-iwrban",
-            "name": "Iwrban",
+            "name": "Iwrban Caeonwydd",
             "role": "Hilft bei Hof und Garten",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrban.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwrban"
@@ -690,31 +362,153 @@ window.KARTO_CONFIG = {
         "members": [
           {
             "id": "caer-ysgellfor-guto",
-            "name": "Guto",
+            "name": "Guto Brynlaeth",
             "role": "Viehwart",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/guto.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-guto"
           },
           {
             "id": "caer-ysgellfor-nerys",
-            "name": "Nerys",
-            "role": "Torwächterin · wohnt hier",
+            "name": "Nerys Brynlaeth",
+            "role": "Torwächterin",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/nerys.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-nerys"
           },
           {
             "id": "caer-ysgellfor-saithwyn",
-            "name": "Saithwyn",
+            "name": "Saithwyn Brynlaeth",
             "role": "Stellvertretender Stallwart",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithwyn.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-saithwyn"
           },
           {
             "id": "caer-ysgellfor-avelin",
-            "name": "Avelin",
+            "name": "Avelin Dolhelyg",
             "role": "Hilfe für Milchwirtschaft und Futter",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/avelin.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-avelin"
+          }
+        ]
+      },
+      {
+        "pinId": "ysgellfor-burghof",
+        "members": [
+          {
+            "id": "person--haus-argall--rhydric-argall",
+            "name": "Rhydric Argall",
+            "role": "Statthalter und Hauptmann",
+            "portrait": "/AleriaAlmanach/assets/fleischsammler-argall/portraits/rhydric-argall.png",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-argall--rhydric-argall"
+          },
+          {
+            "id": "person--haus-argall--perwyn-argall",
+            "name": "Perwyn Argall",
+            "role": "Knappe des Hauptmanns",
+            "portrait": "/AleriaAlmanach/assets/fleischsammler-argall/portraits/perwyn-argall.png",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-argall--perwyn-argall"
+          },
+          {
+            "id": "caer-ysgellfor-aelwyn",
+            "name": "Aelwyn Glynarth",
+            "role": "Stellvertretender Leutnant · hier stationiert",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/aelwyn.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-aelwyn"
+          },
+          {
+            "id": "caer-ysgellfor-firric",
+            "name": "Firic Maenglas",
+            "role": "Kerkermeister · hier stationiert",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/firric.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-firric"
+          },
+          {
+            "id": "person--haus-gwyllach--talyfer-gwyllach",
+            "name": "Talyfer Gwyllach",
+            "role": "Örtlicher Ermittler · hier stationiert",
+            "portrait": "/Stammbäume/assets/images/portraits/haus-gwyllach/talyfer-gwyllach-v2.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-gwyllach--talyfer-gwyllach"
+          },
+          {
+            "id": "person--haus-swyll--helygae-swyll",
+            "name": "Helygae Swyll",
+            "role": "Grenzgesandte · hier stationiert",
+            "portrait": "/Stammbäume/assets/images/portraits/haus-swyll/helygae-swyll-v1.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-swyll--helygae-swyll"
+          },
+          {
+            "id": "person--haus-brandyddyn--gweirlun-brandyddyn",
+            "name": "Gweirlun Brândyddyn",
+            "role": "Militärischer Ermittler auf Abordnung · hier stationiert",
+            "portrait": "/Stammbäume/assets/images/portraits/haus-brandyddyn/gweirlun-brandyddyn-v1.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-brandyddyn--gweirlun-brandyddyn"
+          }
+        ]
+      },
+      {
+        "pinId": "ysgellfor-mannschaftsstube",
+        "members": [
+          {
+            "id": "caer-ysgellfor-maeron",
+            "name": "Maeron Penhydd",
+            "role": "Wachvogt · hier stationiert",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/maeron.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-maeron"
+          },
+          {
+            "id": "caer-ysgellfor-cefin",
+            "name": "Cefin Haelarn",
+            "role": "Waffenmeister der Burg · hier stationiert",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cefin.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-cefin"
+          },
+          {
+            "id": "person--haus-myrgath--selydr-myrgath",
+            "name": "Selydr Myrgath",
+            "role": "Abgeordneter Waffenknecht der Draig · hier stationiert",
+            "portrait": "/Stammbäume/assets/images/portraits/haus-myrgath/selydr-myrgath-v2.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-myrgath--selydr-myrgath"
+          },
+          {
+            "id": "person--haus-brandyddyn--aerwych-brandyddyn",
+            "name": "Aerwych Brândyddyn",
+            "role": "Abgeordneter Waffenknecht der Draig · hier stationiert",
+            "portrait": "/Stammbäume/assets/images/portraits/haus-brandyddyn/aerwych-brandyddyn-v1.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=person--haus-brandyddyn--aerwych-brandyddyn"
+          },
+          {
+            "id": "caer-ysgellfor-eifion",
+            "name": "Eifion Penhydd",
+            "role": "Waffenknecht · hier stationiert",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eifion.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-eifion"
+          },
+          {
+            "id": "caer-ysgellfor-rhobert",
+            "name": "Rhobert Gwernddu",
+            "role": "Waffenknecht · hier stationiert",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhobert.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhobert"
+          },
+          {
+            "id": "caer-ysgellfor-rhunon",
+            "name": "Rhunon Cefnlas",
+            "role": "Waffenknecht · hier stationiert",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhunon.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhunon"
+          },
+          {
+            "id": "caer-ysgellfor-stig",
+            "name": "Stig Birkhavn",
+            "role": "Waffenknecht · hier stationiert",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/stig.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-stig"
+          },
+          {
+            "id": "caer-ysgellfor-idwal",
+            "name": "Idwal Penllan",
+            "role": "Torwächter · hier stationiert",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/idwal.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-idwal"
           }
         ]
       },
@@ -723,83 +517,267 @@ window.KARTO_CONFIG = {
         "members": [
           {
             "id": "caer-ysgellfor-abaelen",
-            "name": "Abaelen",
-            "role": "Burgkaplan",
+            "name": "Abaelen Llynor",
+            "role": "Burgkaplan · hier stationiert",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelen.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-abaelen"
           },
           {
             "id": "caer-ysgellfor-neddyr",
-            "name": "Neddyr",
-            "role": "Kurator der Burgkapelle",
+            "name": "Neddyr Penrhos",
+            "role": "Kurator der Burgkapelle · hier stationiert",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddyr.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-neddyr"
           },
           {
             "id": "caer-ysgellfor-saithen",
-            "name": "Saithen",
-            "role": "Kapellenbursche und Akolyth",
+            "name": "Saithen Dolhelyg",
+            "role": "Kapellenbursche und Akolyth · hier stationiert",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithen.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-saithen"
           }
         ]
       },
       {
-        "pinId": "ysgellfor-burggrabfeld",
+        "home": {
+          "id": "ysgellfor-wohnhaus-porthonnen",
+          "title": "Wohnhaus der Porthonnen am Lagerhof",
+          "cat": "ysgellfor-vorraete",
+          "x": 0.365234375,
+          "y": 0.7628627968337731
+        },
         "members": [
           {
-            "id": "caer-ysgellfor-kyror",
-            "name": "Kyror",
-            "role": "Büßer und Totengräber",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/kyror.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-kyror"
+            "id": "caer-ysgellfor-briallen",
+            "name": "Briallen Porthonnen",
+            "role": "Waage und Lagerdienst",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/briallen.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-briallen"
           },
           {
-            "id": "caer-ysgellfor-uwchban",
-            "name": "Uwchban",
-            "role": "Büßer und Totengräber",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/uwchban.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-uwchban"
+            "id": "caer-ysgellfor-iwrwyn",
+            "name": "Iwrwyn Porthonnen",
+            "role": "Burgschreiber",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/iwrwyn.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-iwrwyn"
           },
           {
-            "id": "caer-ysgellfor-neddyr",
-            "name": "Neddyr",
-            "role": "Kurator der Burgkapelle",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neddyr.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-neddyr"
+            "id": "caer-ysgellfor-lleuar",
+            "name": "Lleuar Porthonnen",
+            "role": "Lagerwart",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/lleuar.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-lleuar"
           },
           {
-            "id": "caer-ysgellfor-saithen",
-            "name": "Saithen",
-            "role": "Kapellenbursche und Akolyth",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/saithen.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-saithen"
+            "id": "caer-ysgellfor-thalen",
+            "name": "Thalen Rhoslan",
+            "role": "Wagen- und Ladehilfe",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/thalen.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-thalen"
           }
         ]
       },
       {
-        "pinId": "ysgellfor-hundezwinger",
+        "home": {
+          "id": "ysgellfor-wohnhaus-herbergsweg",
+          "title": "Haus neben der Ährengarbe",
+          "cat": "ysgellfor-gewerbe",
+          "x": 0.4755859375,
+          "y": 0.6081794195250659
+        },
+        "members": [
+          {
+            "id": "caer-ysgellfor-ifan",
+            "name": "Ifan Penllan",
+            "role": "Angestellter Stallwart",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/ifan.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-ifan"
+          },
+          {
+            "id": "caer-ysgellfor-llinos",
+            "name": "Llinos Penllan",
+            "role": "Angestellte Schank- und Kammermagd",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/llinos.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-llinos"
+          }
+        ]
+      },
+      {
+        "home": {
+          "id": "ysgellfor-wohnhaus-westpalisade",
+          "title": "Haus am westlichen Gehege",
+          "cat": "ysgellfor-vorraete",
+          "x": 0.283203125,
+          "y": 0.5455145118733509
+        },
+        "members": [
+          {
+            "id": "caer-ysgellfor-tegid",
+            "name": "Tegid Coedlas",
+            "role": "Jäger und Lieferant",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/tegid.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-tegid"
+          }
+        ]
+      },
+      {
+        "home": {
+          "id": "ysgellfor-wohnhaus-nordwesttor",
+          "title": "Wohnhaus am Nordwesttor",
+          "cat": "ysgellfor-burg",
+          "x": 0.3525390625,
+          "y": 0.40732189973614774
+        },
+        "members": [
+          {
+            "id": "caer-ysgellfor-rhewella",
+            "name": "Rhewella Penrhos",
+            "role": "Schreiberin der Burg",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/rhewella.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-rhewella"
+          },
+          {
+            "id": "caer-ysgellfor-helban",
+            "name": "Helban Penrhos",
+            "role": "Amtsbursche",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/helban.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-helban"
+          }
+        ]
+      },
+      {
+        "home": {
+          "id": "ysgellfor-wohnhaus-osthof",
+          "title": "Großes Wohnhaus an der Ostpalisade",
+          "cat": "ysgellfor-burg",
+          "x": 0.720703125,
+          "y": 0.4495382585751979
+        },
+        "members": [
+          {
+            "id": "caer-ysgellfor-eluned",
+            "name": "Eluned Nanthelyn",
+            "role": "Burgköchin",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/eluned.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-eluned"
+          },
+          {
+            "id": "caer-ysgellfor-neryn",
+            "name": "Neryn Nanthelyn",
+            "role": "Küchenmagd",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/neryn.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-neryn"
+          },
+          {
+            "id": "caer-ysgellfor-perdwen",
+            "name": "Perdwen Penllan",
+            "role": "Hausmagd",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/perdwen.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-perdwen"
+          }
+        ]
+      },
+      {
+        "home": {
+          "id": "ysgellfor-wohnhaus-ostweg",
+          "title": "Kleines Haus am östlichen Weg",
+          "cat": "ysgellfor-burg",
+          "x": 0.69482421875,
+          "y": 0.4967018469656992
+        },
+        "members": [
+          {
+            "id": "caer-ysgellfor-kyrban",
+            "name": "Kyrban Rhosgarn",
+            "role": "Metzgergeselle",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/kyrban.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-kyrban"
+          },
+          {
+            "id": "caer-ysgellfor-cyror",
+            "name": "Cyror Rhosgarn",
+            "role": "Metzgerlehrling",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/cyror.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-cyror"
+          }
+        ]
+      },
+      {
+        "home": {
+          "id": "ysgellfor-wohnhaus-nordmauer",
+          "title": "Haus an der nördlichen Burgmauer",
+          "cat": "ysgellfor-burg",
+          "x": 0.6689453125,
+          "y": 0.5296833773087071
+        },
         "members": [
           {
             "id": "caer-ysgellfor-abaelor",
-            "name": "Abaelor",
+            "name": "Abaelor Cwmderi",
             "role": "Zwingermeister",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/abaelor.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-abaelor"
           },
           {
             "id": "caer-ysgellfor-oeneth",
-            "name": "Oeneth",
+            "name": "Oeneth Cwmderi",
             "role": "Hofbursche und Zwingerhilfe",
             "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/oeneth.webp",
             "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-oeneth"
-          },
+          }
+        ]
+      },
+      {
+        "home": {
+          "id": "ysgellfor-wohnhaus-huette-gwaedan-o-cenyr",
+          "title": "Gwaedans Holzhütte am Bach",
+          "cat": "ysgellfor-burg",
+          "x": 0.828369140625,
+          "y": 0.42018469656992086
+        },
+        "members": [
           {
-            "id": "caer-ysgellfor-maeron",
-            "name": "Maeron",
-            "role": "Wachvogt",
-            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/maeron.webp",
-            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-maeron"
+            "id": "caer-ysgellfor-gwaedan-o-cenyr",
+            "name": "Gwaedan O'Cenyr",
+            "role": "Henker von Caer Ysgellfor",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/gwaedan-o-cenyr.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-gwaedan-o-cenyr"
+          }
+        ]
+      },
+      {
+        "home": {
+          "id": "ysgellfor-wohnhaus-huette-kyror",
+          "title": "Kyrors Holzhütte hinter dem Friedhof",
+          "cat": "ysgellfor-burg",
+          "x": 0.93212890625,
+          "y": 0.9284300791556728
+        },
+        "members": [
+          {
+            "id": "caer-ysgellfor-kyror",
+            "name": "Kyror Llechwen",
+            "role": "Büßer und Totengräber",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/kyror.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-kyror"
+          }
+        ]
+      },
+      {
+        "home": {
+          "id": "ysgellfor-wohnhaus-huette-uwchban",
+          "title": "Uwchbans Holzhütte am Waldweg",
+          "cat": "ysgellfor-burg",
+          "x": 0.946044921875,
+          "y": 0.9676781002638523
+        },
+        "members": [
+          {
+            "id": "caer-ysgellfor-uwchban",
+            "name": "Uwchban Llysderi",
+            "role": "Büßer und Totengräber",
+            "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/uwchban.webp",
+            "href": "/AleriaAlmanach/AleriaAlmanach.html?character=caer-ysgellfor-uwchban"
           }
         ]
       }
@@ -822,6 +800,14 @@ window.KARTO_CONFIG = {
     "ysgellfor-viehhof": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/viehhof.webp",
     "ysgellfor-burgkapelle": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burgkapelle.webp",
     "ysgellfor-burggrabfeld": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/burggrabfeld.webp",
-    "ysgellfor-hundezwinger": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/hundezwinger.webp"
+    "ysgellfor-hundezwinger": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/hundezwinger.webp",
+    "ysgellfor-gestuet": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/gestuet.webp",
+    "ysgellfor-sattlerei": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/sattlerei.webp",
+    "ysgellfor-baeckerei": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/baeckerei.webp",
+    "ysgellfor-kueferei": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/kueferei.webp",
+    "ysgellfor-schafott": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/schafott.webp",
+    "ysgellfor-lagerhaus-bau": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/lagerhaus-bau.webp",
+    "ysgellfor-zimmerei": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/zimmerei.webp",
+    "ysgellfor-muehle": "/AleriaAlmanach/assets/caer-ysgellfor/scenes/muehle.webp"
   }
 };

@@ -9,8 +9,7 @@ import { inventoryWithCreatureIdentity } from '../modules/item-register/item-reg
 import { legacyOffers } from '../modules/item-register/item-register-migration.js';
 import { imageLayout } from '../modules/item-register/item-register-images.js';
 import { applySceneInventoryTransfer } from '../modules/scene-inventory/scene-inventory-transfer-model.js';
-import { readFile } from 'node:fs/promises';
-import { extractRossmarktEntries } from '../scripts/source-pages/rossmarkt-source.mjs';
+import { extractRossmarktEntries, readRossmarktSource } from '../scripts/source-pages/rossmarkt-source.mjs';
 import { classifyCharacterArchiveEntries, createArchiveMountEntry, getCharacterArchiveHorseGroups } from '../modules/character-archive/character-archive-classification.js';
 import { normalizeCharacterArchiveEntry, mergeCharacterArchiveEntries } from '../modules/character-archive/character-archive-model.js';
 
@@ -19,7 +18,7 @@ const character = () => ({ id: 'gawain', name: 'Gawain', ownerUid: 'player', inv
 const buy = (record, product = horse, extra = {}) => applyRegisterTrade(record, product, { direction: 'buy', quantity: 1, unitCopper: product.priceRange.minCopper, ...extra }, { instanceId: 'owned-afol', now: '2026-09-12' });
 
 test('all actual Rossmarkt rows retain their existing images, descriptions and currency-correct prices', async () => {
-  const mounts = extractRossmarktEntries(await readFile(new URL('../../Markt/Rossmarkt/Rossmarkt.html', import.meta.url), 'utf8'));
+  const mounts = extractRossmarktEntries(await readRossmarktSource());
   const registered = STANDARD_ITEMS.filter(item => item.mountId);
   assert.equal(registered.length, mounts.length);
   for (const mount of mounts) {

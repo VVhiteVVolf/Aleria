@@ -1,0 +1,540 @@
+{
+  "schema": "aleria.family-tree",
+  "schemaVersion": 1,
+  "document": {
+    "id": "corn1",
+    "title": "Corn1",
+    "motto": "",
+    "description": "In der Aleria-Stammbaum-Werkstatt angelegte Familienakte.",
+    "emblem": "https://i.imgur.com/XLr8KVZ.jpeg",
+    "houseProfile": {
+      "rankId": "unknown",
+      "seat": "",
+      "barony": "",
+      "county": "",
+      "kingdom": "",
+      "secondarySeats": [],
+      "liegeHouseId": "",
+      "liegeHouseName": "",
+      "regionEmblems": {
+        "seat": "",
+        "barony": "",
+        "county": "",
+        "kingdom": ""
+      }
+    }
+  },
+  "persons": [
+    {
+      "id": "corn1-gruender",
+      "worldPersonId": "person--corn1--corn1-gruender",
+      "name": "??",
+      "title": "Gründer des Hauses",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-corn1",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [
+        "Gründerfamilie"
+      ],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "corn1-gruenderin",
+      "worldPersonId": "person--corn1--corn1-gruenderin",
+      "name": "Unbekannter Partner",
+      "title": "Gründerin des Hauses",
+      "sex": "female",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-corn1",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [
+        "Gründerfamilie"
+      ],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-z0nufa-g2-1",
+      "worldPersonId": "person--corn1--template-person-z0nufa-g2-1",
+      "name": "Cadfan",
+      "title": "Ritterherr",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1669",
+      "death": "",
+      "portrait": "https://i.imgur.com/TS7yGCk.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-corn1",
+      "familyRole": "core",
+      "lineageRole": "head",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-z0nufa-g3-1",
+      "worldPersonId": "person--corn1--template-person-z0nufa-g3-1",
+      "name": "Maelgwn",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1692",
+      "death": "",
+      "portrait": "https://i.imgur.com/rLoi2Wn.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-corn1",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-z0nufa-g3-2",
+      "worldPersonId": "person--corn1--template-person-z0nufa-g3-2",
+      "name": "Ceredig",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1696",
+      "death": "1725",
+      "portrait": "https://i.imgur.com/a4vXWo9.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-corn1",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-z0nufa-g2-3",
+      "worldPersonId": "person--corn1--template-person-z0nufa-g2-3",
+      "name": "Unbekannter Partner",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1673",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-z0nufa-g3-5",
+      "worldPersonId": "person--corn1--template-person-z0nufa-g3-5",
+      "name": "Unbekannter Partner",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1659",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-person-z0nufa-g3-6",
+      "worldPersonId": "person--corn1--template-person-z0nufa-g3-6",
+      "name": "Unbekannter Partner",
+      "title": "",
+      "sex": "female",
+      "status": "alive",
+      "birth": "??",
+      "death": "",
+      "portrait": "",
+      "portraitPlaceholder": "auto",
+      "houseId": "template-unknown-house-z0nufa-g3-1",
+      "familyRole": "married",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-a4b7272d",
+      "worldPersonId": "person--corn1--person-a4b7272d",
+      "name": "Cynwal",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1714",
+      "death": "",
+      "portrait": "https://i.imgur.com/LKRSdCF.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-corn1",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-22ba737d",
+      "worldPersonId": "person--corn1--person-22ba737d",
+      "name": "Efrddyl",
+      "title": "Ritter",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1716",
+      "death": "",
+      "portrait": "https://i.imgur.com/gTcgjG7.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-corn1",
+      "familyRole": "core",
+      "lineageRole": "mainline",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-93bd1f87",
+      "worldPersonId": "person--corn1--person-93bd1f87",
+      "name": "Morfydd",
+      "title": "Barde",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1717",
+      "death": "",
+      "portrait": "https://i.imgur.com/TtJq7be.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-corn1",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "person-c6273455",
+      "worldPersonId": "person--corn1--person-c6273455",
+      "name": "Cwrgi",
+      "title": "Ritter",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1720",
+      "death": "",
+      "portrait": "https://i.imgur.com/ODaZCEU.jpeg",
+      "portraitPlaceholder": "auto",
+      "houseId": "house-corn1",
+      "familyRole": "core",
+      "lineageRole": "branch",
+      "tags": [],
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "partnerships": [
+    {
+      "id": "marriage-corn1-founders",
+      "participantIds": [
+        "corn1-gruender",
+        "corn1-gruenderin"
+      ],
+      "type": "marriage",
+      "status": "active",
+      "start": "",
+      "end": "",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "Gründerehe des Hauses.",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-z0nufa-g2-1",
+      "participantIds": [
+        "template-person-z0nufa-g2-1",
+        "template-person-z0nufa-g2-3"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1661",
+      "end": "1695",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-z0nufa-g3-1",
+      "participantIds": [
+        "template-person-z0nufa-g3-1",
+        "template-person-z0nufa-g3-5"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1687",
+      "end": "1715",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "template-partnership-z0nufa-g3-2",
+      "participantIds": [
+        "template-person-z0nufa-g3-2",
+        "template-person-z0nufa-g3-6"
+      ],
+      "type": "marriage",
+      "status": "ended",
+      "start": "1689",
+      "end": "1713",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "parentages": [
+    {
+      "id": "parentage-template-person-z0nufa-g2-1",
+      "childId": "template-person-z0nufa-g2-1",
+      "parentIds": [
+        "corn1-gruender",
+        "corn1-gruenderin"
+      ],
+      "partnershipId": "marriage-corn1-founders",
+      "type": "claimed",
+      "legitimacy": "unknown",
+      "certainty": "probable",
+      "visibility": "public",
+      "notes": "Nach dem Zeitsprung wieder belegte Linie.",
+      "extensions": {
+        "timeJumpId": "template-time-jump-z0nufa-g1-1"
+      }
+    },
+    {
+      "id": "parentage-template-person-z0nufa-g3-1",
+      "childId": "template-person-z0nufa-g3-1",
+      "parentIds": [
+        "template-person-z0nufa-g2-1",
+        "template-person-z0nufa-g2-3"
+      ],
+      "partnershipId": "template-partnership-z0nufa-g2-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-template-person-z0nufa-g3-2",
+      "childId": "template-person-z0nufa-g3-2",
+      "parentIds": [
+        "template-person-z0nufa-g2-1",
+        "template-person-z0nufa-g2-3"
+      ],
+      "partnershipId": "template-partnership-z0nufa-g2-1",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-b0216e26",
+      "childId": "person-a4b7272d",
+      "parentIds": [
+        "template-person-z0nufa-g3-1"
+      ],
+      "partnershipId": "",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-cd75f4e7",
+      "childId": "person-22ba737d",
+      "parentIds": [
+        "template-person-z0nufa-g3-1",
+        "template-person-z0nufa-g2-3"
+      ],
+      "partnershipId": "",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-d925eb35",
+      "childId": "person-93bd1f87",
+      "parentIds": [
+        "template-person-z0nufa-g3-2"
+      ],
+      "partnershipId": "",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    },
+    {
+      "id": "parentage-539c6a95",
+      "childId": "person-c6273455",
+      "parentIds": [
+        "template-person-z0nufa-g3-2"
+      ],
+      "partnershipId": "",
+      "type": "biological",
+      "legitimacy": "legitimate",
+      "certainty": "confirmed",
+      "visibility": "public",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "houses": [
+    {
+      "id": "house-corn1",
+      "name": "Corn1",
+      "motto": "",
+      "emblem": "https://i.imgur.com/XLr8KVZ.jpeg",
+      "status": "active"
+    },
+    {
+      "id": "template-unknown-house-z0nufa-g3-1",
+      "name": "Unbekanntes Haus",
+      "motto": "",
+      "emblem": "assets/images/placeholders/neutral-crest.png",
+      "status": "unknown"
+    }
+  ],
+  "cadetBranches": [],
+  "timeJumps": [
+    {
+      "id": "template-time-jump-z0nufa-g1-1",
+      "parentPartnershipId": "marriage-corn1-founders",
+      "sharedParentPartnershipIds": [],
+      "parentPersonId": "",
+      "childIds": [
+        "template-person-z0nufa-g2-1"
+      ],
+      "years": 0,
+      "fromYear": "????",
+      "toYear": "????",
+      "label": "Nicht einzeln überlieferte Generationen",
+      "notes": "",
+      "extensions": {}
+    }
+  ],
+  "lineage": {
+    "founderPartnershipId": "marriage-corn1-founders",
+    "houseId": "house-corn1",
+    "crestSubtitle": "",
+    "crestEmblemScale": 0.86,
+    "crestFrame": "gold",
+    "crestFrameScale": 1,
+    "timeGap": {
+      "enabled": false,
+      "years": 0,
+      "fromYear": "",
+      "toYear": "",
+      "label": ""
+    },
+    "originHouse": {
+      "enabled": false,
+      "id": "lineage-origin-house",
+      "houseId": "",
+      "name": "Ursprungshaus",
+      "subtitle": "",
+      "emblem": "",
+      "emblemScale": 0.86,
+      "crestFrame": "gold",
+      "frameScale": 1,
+      "childIds": [],
+      "targetFamilyId": "",
+      "notes": "",
+      "timeGap": {
+        "enabled": false,
+        "years": 0,
+        "fromYear": "",
+        "toYear": "",
+        "label": ""
+      }
+    }
+  },
+  "presentation": {
+    "relationshipColors": {
+      "marriage": "#326c4a",
+      "engagement": "#b88b37",
+      "union": "#8e2724",
+      "affair": "#704485",
+      "concubinage": "#704485",
+      "political": "#9d7d48",
+      "forced": "#c7a974",
+      "biological": "#8e2724",
+      "adoptive": "#2f75a8",
+      "foster": "#2f75a8",
+      "step": "#7eb4d7",
+      "magical": "#704485",
+      "claimed": "#62615e"
+    }
+  },
+  "view": {
+    "focusPersonId": "corn1-gruender",
+    "orientation": "vertical",
+    "ancestorDepth": 8,
+    "descendantDepth": 8,
+    "limitGenerations": false,
+    "showSiblings": true
+  },
+  "extensions": {
+    "generatorTemplate": {
+      "version": 2,
+      "templateId": "structure",
+      "generationCount": 3,
+      "seed": "corn1-struktur-0",
+      "currentYear": 1740
+    },
+    "registryTombstones": {
+      "cadetBranches": [
+        "template-married-away-z0nufa-g3-1"
+      ],
+      "persons": [
+        "template-person-z0nufa-g3-3",
+        "template-person-z0nufa-g3-4",
+        "template-person-z0nufa-g2-2",
+        "template-person-z0nufa-g2-4"
+      ],
+      "parentages": [
+        "parentage-template-person-z0nufa-g3-3",
+        "parentage-template-person-z0nufa-g3-4",
+        "parentage-template-person-z0nufa-g2-2"
+      ],
+      "partnerships": [
+        "template-partnership-z0nufa-g2-2"
+      ]
+    }
+  }
+}

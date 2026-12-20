@@ -1,13 +1,13 @@
 {
   "type": "aleria-character",
   "version": 1,
-  "exportedAt": "2026-11-28T00:00:00.000Z",
+  "exportedAt": "2026-12-20T00:00:00.000Z",
   "assignedTab": "Gwynthor",
   "mergeStrategy": "replace-exported-fields",
   "sourcePath": "Charakter Archiv Exporte/Caer Ysgellfor/uwchban.json",
   "character": {
     "id": "caer-ysgellfor-uwchban",
-    "name": "Uwchban",
+    "name": "Uwchban Llysderi",
     "title": "Büßer und Totengräber",
     "role": "Büßer und Totengräber",
     "gender": "männlich",
@@ -29,11 +29,11 @@
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
-      "pageTitle": "Uwchban",
+      "pageTitle": "Uwchban Llysderi",
       "stats": [
         {
           "label": "Name",
-          "value": "Uwchban"
+          "value": "Uwchban Llysderi"
         },
         {
           "label": "Alter 1740",
@@ -46,18 +46,27 @@
         {
           "label": "Arbeitsort",
           "value": "Caer Ysgellfor"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Uwchbans Holzhütte am Waldweg"
         }
       ],
       "biography": {
         "portrait": "/AleriaAlmanach/assets/caer-ysgellfor/portraits/uwchban.webp",
         "biographyTitle": "Büßer und Totengräber",
         "biographyText": "<p>Uwchban versieht mit Kyror den schweigenden Begräbnisdienst. Er richtet die einfachen Grabzeichen wieder auf. Wenn Neddyr zu ihnen kommt, hält Uwchban die helle Büßermaske in der Hand und zeigt sein Gesicht.</p>",
-        "documentsTitle": "Arbeitsort",
+        "documentsTitle": "Arbeitsort und Wohnort",
         "documents": [
           {
             "title": "Caer Ysgellfor",
             "text": "Kleine Straßenburg und Kontrollpunkt für Gwynthors Versorgung",
             "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=caer-ysgellfor"
+          },
+          {
+            "title": "Uwchbans Holzhütte am Waldweg",
+            "text": "Hinter Kyrors Hütte führt der Weg weiter nach Süden zu Uwchbans eigener Holzhütte.",
+            "link": "/Karten/karte.html?map=caer-ysgellfor"
           }
         ]
       }

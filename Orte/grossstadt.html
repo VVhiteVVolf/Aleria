@@ -12,12 +12,12 @@
   <link rel="stylesheet" href="/Kontinente/modules/territory-directory/directory.css?v=20261112a">
   <link rel="stylesheet" href="/Orte/assets/css/orte-place-merchants.css?v=merchant-directory-20261019">
   <link rel="stylesheet" href="/Orte/assets/css/orte-place-press.css?v=fluesterfaecher-layout-20260904b">
-  <link rel="stylesheet" href="/Orte/assets/css/orte-place-content.css?v=newspaper-scroll-20260904a">
+  <link rel="stylesheet" href="/Orte/assets/css/orte-place-content.css?v=20261215-ortslayout">
   <link rel="stylesheet" href="/Orte/modules/personalities/place-personalities.css?v=20260918b">
   <link rel="stylesheet" href="/Orte/modules/settlement-government/place-government.css">
   <script type="module" src="/Orte/modules/settlement-government/place-government.mjs"></script>
-  <link rel="stylesheet" href="/Orte/modules/introduction/place-introduction.css?v=20260913a">
-  <link rel="stylesheet" href="/Orte/modules/military/military-entry.css?v=20260913a">
+  <link rel="stylesheet" href="/Orte/modules/introduction/place-introduction.css?v=20261215-ortslayout">
+  <link rel="stylesheet" href="/Orte/modules/military/military-entry.css?v=20261215-ortslayout">
   <script src="/js/world-content/celtigerns-wacht-places.js?v=20261215-branwydd"></script>
   <script src="/Orte/orte.registry.js?v=merchant-directory-20261019"></script>
   <script src="/Orte/assets/js/orte-loader.js?v=celtigerns-orte-20260901a"></script>
@@ -32,11 +32,11 @@
   <script type="module" src="/Orte/modules/military/military-entry.mjs?v=20260904a"></script>
   <script src="/Orte/modules/personalities/place-personalities.js?v=20260918b" defer></script>
   <script type="module" src="/Orte/assets/js/orte-place-content.js?v=20260918b"></script>
-  <script src="/Orte/assets/js/orte-grossstadt.js?v=20261210-bannkreis" defer></script>
-  <link rel="stylesheet" href="/Orte/modules/layout/place-paired-panels.css?v=20260918b">
+  <script src="/Orte/assets/js/orte-grossstadt.js?v=20261215-ortslayout" defer></script>
+  <link rel="stylesheet" href="/Orte/modules/layout/place-paired-panels.css?v=20261215-ortslayout">
   <link rel="stylesheet" href="/Orte/modules/flavor/place-flavor.css?v=20260918b">
-  <link rel="stylesheet" href="../modules/world-codex/world-codex.css?v=20261018c">
-  <script type="module" src="../modules/world-codex/codex-navigation.mjs?v=20261018c"></script>
+  <link rel="stylesheet" href="../modules/world-codex/world-codex.css?v=20261215-ortslayout">
+  <script type="module" src="../modules/world-codex/codex-navigation.mjs?v=20261215-ortslayout"></script>
 </head>
 <body class="world-codex">
   <main class="place-page grossstadt-template" data-orte-static-template>
@@ -63,10 +63,12 @@
 		</tr>
 	</thead>
 	<tbody>
-		<tr>
+		<tr class="orte-paired-heading">
+			<td colspan="8"><h2>Einleitung</h2></td>
+		</tr>
+		<tr class="orte-paired-row">
 			<td class="pt-s-0007 orte-paired-copy" colspan="5">
 			<div class="orte-introduction-panel orte-paired-panel">
-			<h2>Einleitung</h2>
 			<div class="orte-paired-scroll" data-orte-content="introduction" tabindex="0" role="region" aria-label="Einleitung"><p>...</p></div>
 			</div>
 			</td>
@@ -74,11 +76,12 @@
 			<p class="orte-introduction-map"><span class="orte-image-slot" data-orte-image-key="karten-bild-png" data-orte-image-label="Stadtbild oder Stadtkarte" data-orte-image-format="landscape" data-orte-image-max-height="360" aria-label="Stadtbild oder Stadtkarte"></span></p>
 			</td>
 		</tr>
-		<tr>
+		<tr class="orte-paired-heading">
+			<td colspan="8"><h2>Hintergrund</h2></td>
+		</tr>
+		<tr class="orte-paired-row">
 			<td class="pt-s-0007 orte-paired-copy" colspan="5">
 			<div class="orte-balanced-text-panel orte-balanced-text-panel--background orte-paired-panel">
-			<h2>Hintergrund</h2>
-
 			<div class="orte-paired-scroll" tabindex="0" role="region" aria-label="Hintergrund, Lage und Verwaltung">
 			<div data-orte-content="background"><p>...</p></div>
 
@@ -251,18 +254,17 @@
 			<div data-orte-content="population"><p>...</p></div>
 			</td>
 		</tr>
-		<tr>
-			<td class="pt-s-0064" colspan="6" rowspan="1">
-			<h2>Zeitungsblatt</h2>
-
-			<div data-orte-content="newspaper"><p>...</p></div>
+		<tr class="orte-paired-heading">
+			<td colspan="8"><h2>Zeitungsblatt</h2></td>
+		</tr>
+		<tr class="orte-paired-row">
+			<td class="pt-s-0064 orte-paired-copy" colspan="6">
+			<div class="orte-paired-panel">
+			<div class="orte-paired-scroll" data-orte-content="newspaper" tabindex="0" role="region" aria-label="Zeitungsblatt"><p>...</p></div>
+			</div>
 			</td>
-			<td class="pt-s-0065" colspan="2"><p>&nbsp;</p>
-
-			<p>&nbsp;</p>
-
+			<td class="pt-s-0065" colspan="2">
 			<section class="orte-press-switcher" data-orte-press-switcher aria-label="Zeitungen dieses Ortes" hidden></section>
-
 			<p><span class="orte-image-slot orte-press-fallback" data-orte-press-fallback data-orte-image-key="zeitung-png" data-orte-image-label="Zeitungsblatt" data-orte-image-format="portrait" data-orte-image-max-height="420" aria-label="Zeitungsblatt"></span></p>
 			</td>
 		</tr>
@@ -291,19 +293,23 @@
 			<div data-orte-content="culture"><p>...</p></div>
 			</td>
 		</tr>
-		<tr data-orte-feature="districts">
+	</tbody>
+	<tbody data-orte-feature="districts">
+		<tr class="orte-paired-heading">
+			<td colspan="8"><h2>Bezirke</h2></td>
+		</tr>
+		<tr class="orte-paired-row">
 			<td class="pt-s-0064 orte-paired-copy" colspan="6">
 			<div class="orte-paired-panel">
-			<h2>Bezirke</h2>
-
 			<div class="orte-paired-scroll" data-orte-content="districts" tabindex="0" role="region" aria-label="Bezirke"><p>...</p></div>
 			</div>
 			</td>
-			<td class="pt-s-0065" colspan="2"><p>&nbsp;</p>
-
+			<td class="pt-s-0065" colspan="2">
 			<p><span class="orte-image-slot" data-orte-image-key="stadtsektionen-png" data-orte-image-label="Bezirkskarte" data-orte-image-format="landscape" data-orte-image-max-height="360" aria-label="Bezirkskarte"></span></p>
 			</td>
 		</tr>
+	</tbody>
+	<tbody>
 		<tr data-orte-section="built-environment">
 			<td class="pt-s-0064" colspan="8">
 			<h2 id="stadtbild-architektur">Stadtbild &amp; Architektur</h2>
@@ -311,11 +317,13 @@
 			<div data-orte-content="builtEnvironment"><p>...</p></div>
 			</td>
 		</tr>
-		<tr>
-			<td class="pt-s-0064" colspan="6">
-			<div class="orte-military-text-panel">
-			<h2>Milit&auml;r</h2>
-			<div data-orte-content="military" tabindex="0" role="region" aria-label="Militär"><p>...</p></div>
+		<tr class="orte-paired-heading">
+			<td colspan="8"><h2>Milit&auml;r</h2></td>
+		</tr>
+		<tr class="orte-paired-row">
+			<td class="pt-s-0064 orte-paired-copy" colspan="6">
+			<div class="orte-paired-panel">
+			<div class="orte-paired-scroll" data-orte-content="military" tabindex="0" role="region" aria-label="Militär"><p>...</p></div>
 			</div>
 			</td>
 			<td class="pt-s-0065" colspan="2">
@@ -339,6 +347,8 @@
 			<div class="merchant-directory" data-orte-merchants></div>
 			</td>
 		</tr>
+	</tbody>
+	<tbody data-orte-feature="personalities" hidden>
 		<tr data-orte-personalities-heading>
 			<td class="pt-s-0039" colspan="8">
 			<h2>Pers&ouml;nlichkeiten von Relevanz</h2>
@@ -346,6 +356,7 @@
 		</tr>
 		<tr data-orte-personalities-content>
 			<td class="pt-s-0039" colspan="8">
+			<div data-orte-personalities-empty hidden></div>
 			<table class="pt-s-0067" border="5" data-orte-personalities>
 				<tbody>
 					<tr>
@@ -781,6 +792,8 @@
 			</table>
 			</td>
 		</tr>
+	</tbody>
+	<tbody>
 		<tr>
 			<td class="pt-s-0039" colspan="8">
 			<h2>Trivia</h2>

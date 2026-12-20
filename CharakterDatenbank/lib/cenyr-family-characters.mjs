@@ -55,24 +55,26 @@ function calculateAge(candidate) {
   return age >= 0 ? age : undefined;
 }
 
-function sourcePath(candidate, suffix = '') {
+function sourcePath(candidate, suffix = '', directory = archive) {
   const { familyId, personId } = candidate;
   assert(/^[a-z0-9-]+$/iu.test(familyId) && /^[a-z0-9-]+$/iu.test(personId));
-  return `${archive}/${familyId}/${personId}${suffix}.json`;
+  return `${directory}/${familyId}/${personId}${suffix}.json`;
 }
 
-function standardSet(character) {
+function standardSet(character, timestamp = authoredAt) {
   const normalized = imageLibrary.get(character, imageLibrary.defaultId);
-  return { ...normalized, createdAt: normalized.createdAt || authoredAt, updatedAt: normalized.updatedAt || authoredAt };
+  return { ...normalized, createdAt: normalized.createdAt || timestamp, updatedAt: normalized.updatedAt || timestamp };
 }
 
-export function buildCenyrCharacterExport(candidate, id = candidate.worldPersonId) {
-  const base = buildImportedCharacter(candidate, null, authoredAt);
+export function buildCenyrCharacterExport(candidate, id = candidate.worldPersonId, {
+  exportedAt = authoredAt, archiveDirectory = archive
+} = {}) {
+  const base = buildImportedCharacter(candidate, null, exportedAt);
   const age = calculateAge(candidate);
-  const media = imageLibrary.prepareStorage({ imageSets: [standardSet(base)] });
+  const media = imageLibrary.prepareStorage({ imageSets: [standardSet(base, exportedAt)] });
   return {
-    type: 'aleria-character', version: 1, exportedAt: authoredAt,
-    sourcePath: sourcePath(candidate),
+    type: 'aleria-character', version: 1, exportedAt,
+    sourcePath: sourcePath(candidate, '', archiveDirectory),
     character: {
       ...base, ...media, id, gender: candidate.sex,
       ...(age === undefined ? {} : { age })

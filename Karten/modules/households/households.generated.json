@@ -152,6 +152,40 @@
       ]
     },
     {
+      "id": "pert",
+      "name": "Familie Pert",
+      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Pert/pert-emblem.png",
+      "href": "/Stammbäume/Stammbaum.html?family=pert&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        },
+        {
+          "seat": "Hof Maesglas",
+          "role": "Nebensitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
       "id": "gwniwr",
       "name": "Familie Gwniwr",
       "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Gwniwr/gwniwr-emblem.png",
@@ -222,40 +256,6 @@
         {
           "seat": "Gwynthor",
           "role": "Hauptsitz",
-          "kingdom": "Cenyr",
-          "county": "Celtigerns Wacht",
-          "territory": "Llamreis Ankunft",
-          "rank": "commoner"
-        }
-      ]
-    },
-    {
-      "id": "pert",
-      "name": "Familie Pert",
-      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Pert/pert-emblem.png",
-      "href": "/Stammbäume/Stammbaum.html?family=pert&mode=view",
-      "status": "active",
-      "formerSeat": "",
-      "territories": [
-        {
-          "name": "Llamreis Ankunft",
-          "kingdom": "Cenyr",
-          "county": "Celtigerns Wacht"
-        }
-      ],
-      "priority": 21,
-      "residences": [
-        {
-          "seat": "Gwynthor",
-          "role": "Hauptsitz",
-          "kingdom": "Cenyr",
-          "county": "Celtigerns Wacht",
-          "territory": "Llamreis Ankunft",
-          "rank": "commoner"
-        },
-        {
-          "seat": "Hof Maesglas",
-          "role": "Nebensitz",
           "kingdom": "Cenyr",
           "county": "Celtigerns Wacht",
           "territory": "Llamreis Ankunft",
@@ -5417,15 +5417,132 @@
       ]
     },
     {
-      "id": "haus-bwach",
-      "name": "Haus Bwach",
-      "crest": "/AleriaAlmanach/assets/schwarze-zitteraale/groups/icons/familie-bwch-v3.png",
-      "href": "/Stammbäume/Stammbaum.html?family=haus-bwach&mode=view",
+      "id": "haus-carn",
+      "name": "Haus Carn",
+      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Carn/carn-wappen-v2.png",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-carn&mode=view",
       "status": "active",
       "formerSeat": "",
-      "territories": [],
-      "priority": 22,
-      "residences": []
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 20,
+      "residences": [
+        {
+          "seat": "Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "knight"
+        }
+      ]
+    },
+    {
+      "id": "haus-clogwyn",
+      "name": "Haus Clogwyn",
+      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Clogwyn/clogwyn-wappen-v2.png",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-clogwyn&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 20,
+      "residences": [
+        {
+          "seat": "Morddwr",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "knight"
+        },
+        {
+          "seat": "Gwynthor",
+          "role": "Nebensitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "knight"
+        }
+      ]
+    },
+    {
+      "id": "haus-corn",
+      "name": "Haus Corn",
+      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Corn/corn-wappen-v2.png",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-corn&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 20,
+      "residences": [
+        {
+          "seat": "Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "knight"
+        },
+        {
+          "seat": "Mwyncairn",
+          "role": "Nebensitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "knight"
+        }
+      ]
+    },
+    {
+      "id": "haus-craig",
+      "name": "Haus Craig",
+      "crest": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Ritterliche/Craig/craig-wappen-v2.png",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-craig&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 20,
+      "residences": [
+        {
+          "seat": "Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "knight"
+        },
+        {
+          "seat": "Carregfael",
+          "role": "Nebensitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "knight"
+        }
+      ]
     },
     {
       "id": "haus-clawdd",
@@ -5452,6 +5569,17 @@
           "rank": "knight"
         }
       ]
+    },
+    {
+      "id": "haus-bwach",
+      "name": "Haus Bwach",
+      "crest": "/AleriaAlmanach/assets/schwarze-zitteraale/groups/icons/familie-bwch-v3.png",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-bwach&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [],
+      "priority": 22,
+      "residences": []
     },
     {
       "id": "haus-gwefrydd",
@@ -13639,6 +13767,458 @@
           "rank": "commoner"
         }
       ]
+    },
+    {
+      "id": "haus-penllan",
+      "name": "Familie Penllan",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/penllan-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-penllan&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Caer Ysgellfor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-nanthelyn",
+      "name": "Familie Nanthelyn",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/nanthelyn-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-nanthelyn&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Caer Ysgellfor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-penrhos",
+      "name": "Familie Penrhos",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/penrhos-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-penrhos&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Caer Ysgellfor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-cwmderi",
+      "name": "Familie Cwmderi",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/cwmderi-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-cwmderi&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Caer Ysgellfor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-rhosgarn",
+      "name": "Familie Rhosgarn",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/rhosgarn-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-rhosgarn&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Bannkreis Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-coedlas",
+      "name": "Familie Coedlas",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/coedlas-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-coedlas&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Caer Ysgellfor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-rhoslan",
+      "name": "Familie Rhoslan",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/rhoslan-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-rhoslan&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Bannkreis Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-dolhelyg",
+      "name": "Familie Dolhelyg",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/dolhelyg-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-dolhelyg&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Bannkreis Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-llechwen",
+      "name": "Familie Llechwen",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/llechwen-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-llechwen&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [],
+      "priority": 21,
+      "residences": []
+    },
+    {
+      "id": "haus-ffynnonlas",
+      "name": "Familie Ffynnonlas",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/ffynnonlas-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-ffynnonlas&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Östlicher Bannkreis Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-talwrn",
+      "name": "Familie Talwrn",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/talwrn-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-talwrn&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Bannkreis Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-glanfaen",
+      "name": "Familie Glanfaen",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/glanfaen-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-glanfaen&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Bannkreis Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-glynarth",
+      "name": "Familie Glynarth",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/glynarth-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-glynarth&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-penhydd",
+      "name": "Familie Penhydd",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/penhydd-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-penhydd&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Bannkreis Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-gwernddu",
+      "name": "Familie Gwernddu",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/gwernddu-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-gwernddu&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [],
+      "priority": 21,
+      "residences": []
+    },
+    {
+      "id": "haus-cefnlas",
+      "name": "Familie Cefnlas",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/cefnlas-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-cefnlas&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [],
+      "priority": 21,
+      "residences": []
+    },
+    {
+      "id": "haus-birkhavn",
+      "name": "Familie Birkhavn",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/birkhavn-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-birkhavn&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [],
+      "priority": 21,
+      "residences": []
+    },
+    {
+      "id": "haus-maenglas",
+      "name": "Familie Maenglas",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/maenglas-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-maenglas&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [],
+      "priority": 21,
+      "residences": []
+    },
+    {
+      "id": "haus-llynor",
+      "name": "Familie Llynor",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/llynor-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-llynor&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [
+        {
+          "name": "Llamreis Ankunft",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht"
+        }
+      ],
+      "priority": 21,
+      "residences": [
+        {
+          "seat": "Gwynthor",
+          "role": "Hauptsitz",
+          "kingdom": "Cenyr",
+          "county": "Celtigerns Wacht",
+          "territory": "Llamreis Ankunft",
+          "rank": "commoner"
+        }
+      ]
+    },
+    {
+      "id": "haus-llysderi",
+      "name": "Familie Llysderi",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/llysderi-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-llysderi&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [],
+      "priority": 21,
+      "residences": []
+    },
+    {
+      "id": "haus-kaldvik",
+      "name": "Familie Kaldvik",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/kaldvik-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-kaldvik&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [],
+      "priority": 21,
+      "residences": []
+    },
+    {
+      "id": "haus-graufjord",
+      "name": "Familie Graufjord",
+      "crest": "/AleriaAlmanach/assets/caer-ysgellfor/icons/graufjord-wappen.webp",
+      "href": "/Stammbäume/Stammbaum.html?family=haus-graufjord&mode=view",
+      "status": "active",
+      "formerSeat": "",
+      "territories": [],
+      "priority": 21,
+      "residences": []
     },
     {
       "id": "haus-haelarn",
