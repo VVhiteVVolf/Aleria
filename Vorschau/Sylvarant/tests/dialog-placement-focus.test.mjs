@@ -15,6 +15,7 @@ function fixture(t, { sharedDefault = false } = {}) {
     const listeners = new Map(), selectors = new Map(), classes = new Set();
     const node = {
       parent, ownerDocument:document, isConnected:true, dataset:{}, style:{}, children:[],
+      getBoundingClientRect: () => ({width:0,height:0}),
       classList:{ add:name => classes.add(name), remove:name => classes.delete(name),
         toggle:(name,on) => on ? classes.add(name) : classes.delete(name) },
       addEventListener(type,handler) {

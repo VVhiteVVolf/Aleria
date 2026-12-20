@@ -592,7 +592,7 @@ test('v4 military drafts keep house appointments and stationing while freeing th
 });
 
 test('local offices include settlements and documented seats, with previous assignments retained', () => {
-  assert.deepEqual(houses.map(house => house.plans.lehenswarte.slots.length), [5, 5, 5, 10, 13, 13, 15]);
+  assert.deepEqual(houses.map(house => house.plans.lehenswarte.slots.length), [5, 6, 5, 10, 13, 13, 15]);
   for (const [place, title] of [
     ['Côr Cwmfaen', 'Oberer von Côr Cwmfaen'],
     ['Tŵr Craigffordd', 'Hauptmann von Tŵr Craigffordd'],
@@ -601,10 +601,15 @@ test('local offices include settlements and documented seats, with previous assi
     assert.equal(office?.title, title);
     assert.equal(office.holder, null, place);
   }
-  assert.ok(houses.some(house => house.plans.lehenswarte.slots.some(slot => slot.place === 'Tŵr Traethlan')));
+  const traethlan = draig.plans.lehenswarte.slots.find(slot => slot.place === 'Tŵr Traethlan');
+  assert.equal(traethlan?.title, 'Hauptmann von Tŵr Traethlan');
   const aberllan = draig.plans.lehenswarte.slots.find(slot => slot.place === 'Aberllan');
   assert.equal(people.get(aberllan.holder).name, 'Lyonnel Garrael');
   const gafyr = houses.find(house => house.id === 'gafyr');
+  for (const [seat, official] of [['Morddwr', 'Madryn Clogwyn'], ['Gwynthor', 'Morfan Clogwyn']]) {
+    const post = gafyr.plans.lehenswarte.slots.find(slot => slot.place === seat);
+    assert.equal(people.get(post?.holder)?.name, official, seat);
+  }
   const eifion = gafyr.plans.lehenswarte.slots.find(slot => slot.place === 'Bronfelen');
   assert.equal(people.get(eifion.holder).name, 'Eifion Gostyn');
   assert(gafyr.candidates.some(candidate => candidate.id === eifion.holder));

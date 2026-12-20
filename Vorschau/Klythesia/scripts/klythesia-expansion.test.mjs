@@ -195,10 +195,22 @@ test('Canonical public source revisions retain the research hashes and document 
     const old=historic.find(source=>source.path===change.path);
     assert(old,change.path);
     assert.equal(change.researchSha256,old.sha256,change.path);
-    const current=await readFile(new URL(change.path,workspace));
-    assert.equal(hash(current),change.publicSha256,change.path);
+    const archived=change.path==='Markt/Rossmarkt/Rossmarkt.html';
+    const currentPath=archived?'Markt/Legacy/Rossmarkt/Rossmarkt.html':change.path;
+    const current=await readFile(new URL(currentPath,workspace));
+    assert.equal(active.find(source=>source.path===currentPath)?.sha256,hash(current),currentPath);
+    let original=current;
+    if(archived){
+      // The move changed one relative script link and added the final line feed.
+      const text=current.toString('utf8');
+      const script='../../Rossmarkt/data/kontext-pferde.js';
+      assert.equal(text.split(script).length,2);
+      assert.ok(text.endsWith('</html>\n'));
+      original=Buffer.from(text.slice(0,-1).replace(script,'data/kontext-pferde.js'));
+    }
+    assert.equal(original.length,change.publicBytes,change.path);
+    assert.equal(hash(original),change.publicSha256,change.path);
     assert.equal(change.normalizedResearchSha256,change.publicSha256,change.path);
-    assert.equal(active.find(source=>source.path===change.path)?.sha256,change.publicSha256,change.path);
   }
   for(const original of revision.preservedOriginals){
     assert.equal(hash(await readFile(new URL(original.path,workspace))),original.sha256,original.path);

@@ -37,7 +37,7 @@ export function classifyLocalAuthority(placeType = '') {
   const type = label.split('·', 1)[0].trim();
   if (/kirch(?:en)?siedlung|kloster|abtei|priorei|kathedrale|^kirche$/iu.test(type)) return 'church';
   if (/^befestigt\w*\s/iu.test(type)) return 'fortified';
-  if (/^militärisch\w*\s|^garnison|(?:burg|festung|turm|kastell)(?:s?siedlung)?$/iu.test(type)) return 'stronghold';
+  if (/^militärisch\w*\s|^garnison|(?:burg|festung|turm|kastell)(?:s?siedlung)?$|^turmsitz$/iu.test(type)) return 'stronghold';
   if (/^(?:weltliche )?siedlung$/iu.test(type)) return 'secular';
   return isSettlement({ type }) || /(?:dorf|weiler)$/iu.test(type) ? 'civic' : 'open';
 }

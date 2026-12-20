@@ -52,10 +52,16 @@ test('both revised map variants render only measured targets even if an old towe
   const previousWindow = globalThis.window;
   globalThis.window = {innerWidth:1200,innerHeight:900,addEventListener() {}};
   try {
-    const surface = {innerHTML:'',style:{},closest:() => null,addEventListener() {}};
-    const full = {innerHTML:'',style:{},closest:() => dialog,addEventListener() {}};
+    const mapSurface = closest => ({innerHTML:'',style:{},closest,addEventListener() {},
+      getBoundingClientRect: () => ({width:0,height:0})});
+    const surface = mapSurface(() => null);
+    const full = mapSurface(() => dialog);
     const zoom = {textContent:''},caption = {textContent:''};
-    const dialog = {querySelector:selector => selector.includes('zoom-label') ? zoom : full,addEventListener() {}};
+    const location = {innerHTML:'',value:'',addEventListener() {}};
+    const dialog = {querySelector(selector) {
+      if (selector.includes('map-location')) return location;
+      return selector.includes('zoom-label') ? zoom : full;
+    },addEventListener() {}};
     const root = {querySelector:selector => selector === '#map-dialog' ? dialog : caption,querySelectorAll:() => [surface,full]};
     const state = createAssignmentState({ houseIds:config.houseIds,districts,pointIds:pointsOfInterest.map(point => point.id),legacyPointIds });
     state.assign('avenicci','poi-r01');state.assign('avenicci','poi-d16');
@@ -69,6 +75,8 @@ test('both revised map variants render only measured targets even if an old towe
       assert(!content.includes('NaN'));assert(!content.includes('null%'));
     }
     assert.match(caption.textContent,/13 Stadtbezirke · 98 Außenorte/);
+    assert(location.innerHTML.includes('poi-d16'));
+    assert(!location.innerHTML.includes('poi-r01'));
     assert(surface.innerHTML.includes('assets/map-districts.webp'));
     map.toggleMode({setAttribute() {},textContent:''});
     assert(surface.innerHTML.includes('assets/map.webp'));

@@ -38,10 +38,12 @@ function arrange(surface, selector) {
 // A replaced layer can change at constant size (names, assignments, toggles).
 export function observeMapLabels(surfaces, selector) {
   const layout = () => surfaces.forEach(surface => arrange(surface, selector));
-  const observer = new ResizeObserver(entries => {
-    for (const { target } of entries) arrange(target, selector);
-  });
-  surfaces.forEach(surface => observer.observe(surface));
-  document.fonts.ready.then(layout);
+  if (typeof ResizeObserver === 'function') {
+    const observer = new ResizeObserver(entries => {
+      for (const { target } of entries) arrange(target, selector);
+    });
+    surfaces.forEach(surface => observer.observe(surface));
+  }
+  globalThis.document?.fonts?.ready?.then(layout);
   return layout;
 }
