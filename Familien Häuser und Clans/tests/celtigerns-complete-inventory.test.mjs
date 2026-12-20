@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { loadPublicCenyrCoverageInputs, auditCenyrHouseCoverage } from '../modules/house-coverage/cenyr-house-coverage-node.mjs';
 import { createRuralFamilyCoverageProfile } from '../modules/house-coverage/rural-family-profile.mjs';
 import { GWENITHEN_LOCALITY } from '../../Stammbäume/assets/js/data/caer-ysgellfor/gwenithen-family.js';
+import { YSGELLFOR_KIN_FAMILIES } from '../../Stammbäume/assets/js/data/caer-ysgellfor/kin-families.js';
 import { YSGELLFOR_NEW_FAMILIES } from '../../Stammbäume/assets/js/data/caer-ysgellfor/resident-families.js';
 import { FLEISCHSAMMLER_FAMILIES_INDEX } from '../../Stammbäume/assets/js/data/gwynthor-fleischsammler/localities.mjs';
 import warriorSources from '../../Stammbäume/assets/data/source-inventories/gwynthor-warrior-families-20261124.json' with { type: 'json' };
@@ -29,6 +30,9 @@ const expandedHouseIds = new Set(['haus-tirfelyn', 'haus-helfaen', 'haus-marchwe
 const ruralProfileIds = [...localityIds].filter(id => !expandedHouseIds.has(id));
 ruralProfileIds.push(GWENITHEN_LOCALITY.familyId);
 const newLocalProfileIds = YSGELLFOR_NEW_FAMILIES.map(({ locality }) => locality.familyId);
+const cenyrKinIds = YSGELLFOR_KIN_FAMILIES.map(({ document }) => document.id)
+  .filter(id => publicCenyrScope.some(record => record.id === id));
+const countyKinIds = cenyrKinIds.filter(id => areaFamilies.some(record => record.id === id));
 const sources = new Map();
 for (const record of families) {
   const entry = registry.byId(record.id);
@@ -46,6 +50,7 @@ const admittedGuardHouseRevisions = new Map([
   ['haus-caelrith', 5], ['haus-aelgorn', 5],
 ]);
 const newReleaseHouseIds = new Set([
+  'haus-carn', 'haus-corn', 'haus-craig', 'haus-clogwyn',
   ...newCenyrHouseIds, 'haus-maesren', 'haus-selfaen',
   ...newGuardHouseIds, 'haus-aurdden', 'haus-halenrhyd', 'haus-caeffyn', 'haus-ruddgraen', 'glynmor', 'haus-chamois',
   'haus-bwach', 'haus-afelwyn', 'haus-caehelyg', 'haus-cyffiniau', 'haus-gwerfil', 'haus-clawdd', ...serviceFamilyIds,
@@ -95,12 +100,14 @@ test('Die bisherigen Hausseiten samt historischer ID-Prüfsumme und die hinzugek
   }
 });
 
-test('Bisherige Landfamilien und vier Ortsfamilien aus Caer Ysgellfor sind über ihre Profile erreichbar', async () => {
+test('Landfamilien, vier Ortsfamilien und ihre Verwandten aus dem Umland sind über ihre Profile erreichbar', async () => {
   assert.equal(ruralProfileIds.length, 6);
-  assert.deepEqual(familiesWithoutHousePage.map(record => record.id).sort(), [...ruralProfileIds, ...newLocalProfileIds].sort());
+  assert.equal(cenyrKinIds.length, 19);
+  assert.equal(countyKinIds.length, 14);
+  assert.deepEqual(familiesWithoutHousePage.map(record => record.id).sort(), [...ruralProfileIds, ...newLocalProfileIds, ...countyKinIds].sort());
   assert.equal(profileCoverage.ok, true);
   assert.equal(profileCoverage.records.filter(record => record.existingPage.kind === 'family-record').length,
-    ruralProfileIds.length + newLocalProfileIds.length);
+    ruralProfileIds.length + newLocalProfileIds.length + cenyrKinIds.length);
   for (const record of familiesWithoutHousePage) {
     const profile = createRuralFamilyCoverageProfile(record, record.family.extensions.houseBiographyModule);
     const checked = profileCoverage.records.find(row => row.stableId === record.id);
