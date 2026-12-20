@@ -3,7 +3,7 @@
 export const COMBAT_SPELL_LEVEL_MINIMUM = 0;
 export const COMBAT_SPELL_LEVEL_MAXIMUM = 10;
 
-const ROMAN_SPELL_LEVELS = Object.freeze(['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X']);
+export const ROMAN_SPELL_LEVELS = Object.freeze(['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X']);
 
 export const COMBAT_SPELL_SLOT_DEFINITIONS = Object.freeze(
   Array.from({ length: COMBAT_SPELL_LEVEL_MAXIMUM }, (_entry, index) => {
