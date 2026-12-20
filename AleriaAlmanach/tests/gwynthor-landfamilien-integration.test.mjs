@@ -44,7 +44,14 @@ test('the Almanach loads the three modules and the normal build checks their act
 test('map profiles retain their seven coordinates and share the requested family and death facts', () => {
   const source = JSON.parse(read(`${mapRoot}fleischsammler-localities.source.json`));
   const map = JSON.parse(read(`${mapRoot}data.json`));
-  assert.equal(map.state.pins.length, 170);
+  assert.equal(map.state.pins.length, 172);
+  for (const [id, families] of [
+    ['gwynthor-anwesen-craig', ['haus-craig']],
+    ['gwynthor-anwesen-corn', ['haus-corn']],
+    ['muos7vubkfbt', ['haus-gafyr', 'haus-clogwyn']]
+  ]) {
+    assert.deepEqual(map.state.pins.find(pin => pin.id === id)?.residentFamilyIds, families, id);
+  }
   for (const location of source.locations) {
     const pin = map.state.pins.find(pin => pin.id === location.pinId);
     assert.deepEqual([pin.x, pin.y], location.position);
