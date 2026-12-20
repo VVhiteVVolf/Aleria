@@ -119,10 +119,16 @@ test('the two ports preserve their separate jurisdictions when geography and rul
   await access(new URL(morddyn.bannkreisBanner.slice(1), root));
   assert.equal(morddwr.under.name, 'Herrschaft der Gafyr');
   assert.match(morddwr.under.href, /\/Herrschaft der Gafyr\.html$/);
-  assert.match(morddwr.crest, /\/Morddwr\.png$/);
+  const port = state.pins.find(pin => pin.id === 'mmfmwhgs7uq5');
+  assert.equal(port.house, 'Haus Clogwyn');
+  assert.equal(port.crestLink, '/Familien Häuser und Clans/kleinehaeuser.html?haus=haus-clogwyn');
+  assert.match(port.crest, /\/Clogwyn\/clogwyn-wappen-v2\.png$/);
+  await access(new URL(port.crest.slice(1), root));
+  assert.equal(morddwr.crest, undefined);
+  assert.match(morddwr.districtCrest, /\/Morddwr\.png$/);
   assert.match(morddwr.bannkreisBanner, /\/morddwr-banner-v1\.webp$/);
   await access(new URL(morddwr.under.image.slice(1), root));
-  await access(new URL(morddwr.crest.slice(1), root));
+  await access(new URL(morddwr.districtCrest.slice(1), root));
   await access(new URL(morddwr.bannkreisBanner.slice(1), root));
 });
 
