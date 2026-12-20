@@ -10,6 +10,7 @@ import { projectNorthernFarmOriginalPins } from './support/northern-farms-pin-hi
 import { projectChamoisOriginalPin } from './support/chamois-estate-pin-history.mjs';
 import { projectCaerYsgellforOriginalPin } from './support/caer-ysgellfor-pin-history.mjs';
 import { projectGwynthorWorkshopOriginalPins } from './support/gwynthor-workshops-pin-history.mjs';
+import { projectOriginalGwynthorSeats } from './support/gwynthor-seats-pin-history.mjs';
 
 const root = new URL('../../', import.meta.url);
 const directory = new URL('../Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/', import.meta.url);
@@ -20,8 +21,8 @@ const pin = data.state.pins.find(pin => pin.id === source.pinId);
 const hash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 
 test('Maesglas fills the reviewed existing farm without creating or moving a marker', () => {
-  assert.equal(data.state.pins.length, 170);
-  assert.equal(new Set(data.state.pins.map(pin => pin.id)).size, 170);
+  assert.equal(data.state.pins.length, 172);
+  assert.equal(new Set(data.state.pins.map(pin => pin.id)).size, 172);
   assert.equal(source.pinId, 'gwynthor-marking-157');
   assert.deepEqual([pin.x, pin.y], [0.17822265625, 0.7861714285714286]);
   assert.deepEqual([pin.x, pin.y], source.position);
@@ -83,7 +84,7 @@ test('every unrelated pin and map setting remains byte-equivalent in its JSON mo
     ['gwynthor-marking-092', 'gwynthor-marking-107', 'gwynthor-marking-115']);
   const profilesById = new Map(priorProfiles.pins.map(item => [item.id, item]));
   const reviewedLocalities = read('fleischsammler-localities.source.json');
-  const beforeWorkshops = projectGwynthorWorkshopOriginalPins(pins);
+  const beforeWorkshops = projectGwynthorWorkshopOriginalPins(projectOriginalGwynthorSeats(pins));
   const priorToChamois = projectChamoisOriginalPin(projectCaerYsgellforOriginalPin(beforeWorkshops));
   const historicalPins = projectStilleEinkehrOriginalPins(projectTirfelynOriginalPinImages(projectHalenrhydOriginalPins(projectNorthernFarmOriginalPins(priorToChamois)))).map(item => {
     const prior = profilesById.get(item.id);

@@ -8,6 +8,7 @@ import { projectCaerYsgellforOriginalPin } from './support/caer-ysgellfor-pin-hi
 import {projectTirfelynOriginalPins} from './support/tirfelyn-hof-pin-history.mjs';
 import {projectPriorHalenrhydCover} from './support/halenrhyd-pin-history.mjs';
 import {projectGwynthorWorkshopOriginalPins} from './support/gwynthor-workshops-pin-history.mjs';
+import { projectOriginalGwynthorSeats } from './support/gwynthor-seats-pin-history.mjs';
 import { getRegisteredFamily } from '../../Stammbäume/assets/js/data/families.registry.js';
 import { NORTHERN_FARMS } from '../../shared/gwynthor-northern-farms/northern-farms.mjs';
 const read=path=>JSON.parse(readFileSync(new URL('../'+path,import.meta.url),'utf8'));
@@ -15,15 +16,15 @@ const source=read('Cenyr/celtigerns-wacht/llamrais-ankunft/northern-farms.source
 const gwynthor=read(source.maps.gwynthor),bronhir=read(source.maps.bronhir);
 const hash=value=>createHash('sha256').update(JSON.stringify(value)).digest('hex');
 
-test('Caehelyg replaces one unnamed farm while the other 169 entries remain intact',()=>{
- assert.equal(gwynthor.state.pins.length,170);
+test('Caehelyg replaces one unnamed farm while the other 169 original entries remain intact',()=>{
+ assert.equal(gwynthor.state.pins.length,172);
  const original=source.publicProjection.originalPins[0];
  const farm=source.publicProjection.admittedPins[0];
  assert.equal(farm.title,'Hof Caehelyg');assert.equal(farm.secret,false);
  assert.deepEqual({...farm,title:original.title,text:original.text,table:original.table},original);
  const changed=farm.table.filter((field,index)=>field.v!==original.table[index].v);
  assert.deepEqual(changed.map(field=>field.k),['Name','Typ','Bewirtschaftung']);
- const beforeWorkshops = projectGwynthorWorkshopOriginalPins(gwynthor.state.pins);
+ const beforeWorkshops = projectGwynthorWorkshopOriginalPins(projectOriginalGwynthorSeats(gwynthor.state.pins));
  const beforeNewFamilies = projectNorthernFarmOriginalPins(projectCaerYsgellforOriginalPin(beforeWorkshops));
  const priorToChamois = projectTirfelynOriginalPins(projectChamoisOriginalPin(projectPriorHalenrhydCover(beforeNewFamilies)))
   .map(pin => pin.id !== 'gwynthor-marking-157' ? pin : {

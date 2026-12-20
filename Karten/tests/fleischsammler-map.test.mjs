@@ -7,6 +7,7 @@ import { projectHalenrhydOriginalPins } from './support/halenrhyd-pin-history.mj
 import { projectNorthernFarmOriginalPins } from './support/northern-farms-pin-history.mjs';
 import { projectChamoisOriginalPin } from './support/chamois-estate-pin-history.mjs';
 import { projectGwynthorWorkshopOriginalPins } from './support/gwynthor-workshops-pin-history.mjs';
+import { projectOriginalGwynthorSeats } from './support/gwynthor-seats-pin-history.mjs';
 
 const directory = new URL('../Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/', import.meta.url);
 const read = file => JSON.parse(readFileSync(new URL(file, directory), 'utf8'));
@@ -19,8 +20,8 @@ const hash = value => createHash('sha256').update(JSON.stringify(value)).digest(
 
 test('seven marked places keep all reviewed coordinates and distinct resident families', () => {
   assert.equal(source.locations.length, 7);
-  assert.equal(data.state.pins.length, 170);
-  assert.equal(new Set(data.state.pins.map(pin => pin.id)).size, 170);
+  assert.equal(data.state.pins.length, 172);
+  assert.equal(new Set(data.state.pins.map(pin => pin.id)).size, 172);
   assert.equal(new Set(source.locations.flatMap(location => location.patch.residentFamilyIds)).size, 8);
   for (const location of source.locations) {
     const actual = data.state.pins.find(pin => pin.id === location.pinId);
@@ -78,7 +79,7 @@ test('the focused admission preserves every other pin and all map metadata', () 
   // farm. Project only that acknowledged patch back to its retained original
   // before checking this earlier seven-location admission's boundary.
   const pert = read('pert-maesglas.source.json');
-  const priorToChamois = projectChamoisOriginalPin(projectGwynthorWorkshopOriginalPins(pins));
+  const priorToChamois = projectChamoisOriginalPin(projectGwynthorWorkshopOriginalPins(projectOriginalGwynthorSeats(pins)));
   const earlierPins = projectStilleEinkehrOriginalPins(projectHalenrhydOriginalPins(projectNorthernFarmOriginalPins(priorToChamois)))
     .map(pin => pin.id === pert.pinId ? pert.originalPin : pin);
   const preservation = source.publicationPreservation || source.preservation;

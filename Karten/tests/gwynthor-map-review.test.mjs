@@ -14,8 +14,8 @@ const node = id => state.dominions.find(node => node.id === id);
 test('corrected source symbols retain unique IDs and their reviewed locations', () => {
   const review = read('marker-position-review.json');
   const inventory = read('markings.inventory.json');
-  assert.equal(state.pins.length, 170);
-  assert.equal(new Set(state.pins.map(pin => pin.id)).size, 170);
+  assert.equal(state.pins.length, 172);
+  assert.equal(new Set(state.pins.map(pin => pin.id)).size, 172);
   assert.equal(review.corrections.length, 21);
   for (const correction of review.corrections) {
     const marking = inventory.markings.find(marking => marking.id === correction.id);
