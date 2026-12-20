@@ -14,16 +14,20 @@ const books = new Map(schools.map(({ id }) => [id, listSpellCatalogEntries({ cat
 const current = [...books.values()].flat();
 const newBooks = ['verwandlung', 'entzauberung', 'beschwoerung', 'illusion', 'verzauberung',
   'schwarze-magie', 'toene', 'erkenntnis', 'bezauberung'];
-const additions = newBooks.flatMap(id => books.get(id));
+const earlier = new Map(newBooks.map(id => [id, listSpellCatalogEntries({ catalog: id, revision: 1 })]));
+const additions = newBooks.flatMap(id => earlier.get(id));
 
 test('Alle gelehrten Schulen haben einen eigenen Band und eindeutige Rückverweise', async () => {
   const overview = await readFile(new URL('Magie/index.html', root), 'utf8');
   assert.equal(books.size, 11);
-  assert.equal(books.get('elemente').length, 120);
-  assert.equal(books.get('restitution').length, 46);
-  assert.equal(new Set(current.map(entry => entry.id)).size, 598);
+  assert.equal(books.get('elemente').length, 124);
+  assert.equal(books.get('restitution').length, 19);
+  assert.equal(new Set(current.map(entry => entry.id)).size, 316);
+  assert.ok(overview.includes('11 Schulen · 316 Zauber'));
   for (const [id, entries] of books) {
     assert.ok(overview.includes('href="' + id + '/index.html"'), id);
+    const active = schools.find(school => school.id === id);
+    assert.deepEqual(new Set(entries.map(entry => entry.section)), new Set(active.sections.map(section => section.id)));
     for (const entry of entries) {
       const ref = { id: entry.id, revision: entry.revision };
       assert.deepEqual(normalizeSpellCatalogReference(ref), ref);
@@ -44,8 +48,8 @@ test('Neun Erstfassungen mit sechs Fachgebieten und eigenständigen Zaubern alle
   assert.equal(new Set(additions.map(entry => entry.sourceId)).size, 432);
   assert.equal(additions.flatMap(entry => entry.forms).length, 175);
   for (const id of newBooks) {
-    const entries = books.get(id);
-    const { sections } = schools.find(school => school.id === id);
+    const entries = earlier.get(id);
+    const { sections } = listSpellCatalogSchools({ revision: 1 }).find(school => school.id === id);
     assert.equal(entries.length, 48, id);
     assert.equal(sections.length, 6, id);
     for (const section of sections) {
@@ -85,6 +89,8 @@ test('Grund- und höhere Formen übernehmen Aktionspaket, Mana, Rettungswurf und
 test('Jedes aktuelle Zauberzeichen ist durch ein eigenes Bild mit Prüfsumme belegt', async () => {
   const sources = new URL('Magie/docs/zauberzeichen-20261215/', root);
   const receipts = (await readdir(sources)).filter(file => file.endsWith('.json'));
+  receipts.push('../schnellzauber-20261220/schnellzauber.json', '../schnellzauber-20261220/erweiterung.json');
+  receipts.push('../grundzauber-20261220/gestalten.json', '../grundzauber-20261220/wirkungen.json');
   const files = new Set(), hashes = new Set();
   for (const receipt of receipts) {
     const data = JSON.parse(await readFile(new URL(receipt, sources), 'utf8'));
@@ -97,8 +103,8 @@ test('Jedes aktuelle Zauberzeichen ist durch ein eigenes Bild mit Prüfsumme bel
       hashes.add(asset.sha256);
     }
   }
-  assert.equal(files.size, 626);
-  assert.equal(new Set(current.map(entry => entry.iconPath)).size, 598);
+  assert.equal(files.size, 626 + 32 + 32);
+  assert.equal(new Set(current.map(entry => entry.iconPath)).size, 316);
   for (const entry of current) assert.ok(files.has(entry.iconPath), entry.id);
   for (const school of ['magie', ...books.keys()]) {
     assert.ok(files.has('Magie/assets/zauberzeichen/schulen/' + school + '-v1.webp'), school);

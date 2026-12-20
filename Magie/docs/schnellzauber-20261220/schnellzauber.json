@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the final reference.\nRow 1 left to right: one pale turquoise spectral hand rising out of a curling translucent mist; one diagonal ethereal blue sword with a golden hilt; whirling wheel of three pointed silver short blades; moonlit blue spectral wolf head in profile, trailing mist.\nRow 2 left to right: a supple ivory hand with long green curving snake-like fingers; four golden floating orbs with dancing indigo trails; one ivory funerary face mask with closed eyes in a dark violet cowl; blue and gold ghostly footsteps dissolving into sound ripples.\nRow 3 left to right: a triangular cluster of three small glowing blue pebbles; a dark crimson droplet flowing from one small heart to another; a bowed exhausted figure bent over with a weak limp arm; a conch spiral with small red zigzag noise waves.\nRow 4 left to right: an emerald poison droplet with a tiny ivory skull in it beneath a magnifying glass; one open eye split in two tones, warm red against cold sapphire blue; a ghostly gold human silhouette shining through a low brown brick wall; a sharp blue eye framed by small bright icicles.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png"
+  ],
+  "original": {
+    "file": "Magie/docs/schnellzauber-20261220/originals/schnellzauber-v1.png",
+    "sha256": "5ee11a4f1708b58156e21168260a9484e7f2f556cf5f104ddff79dfbebce5764",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "magierhand",
+      "motif": "one pale turquoise spectral hand rising out of a curling translucent mist",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/magierhand-v1.webp",
+      "crop": [
+        29,
+        27,
+        275,
+        279
+      ],
+      "sha256": "2ee959d6e8bbbecdea41975be79fcef0f0d8ca84e9b3e36270930f416d884c73"
+    },
+    {
+      "id": "beschworenes-schwert",
+      "motif": "one diagonal ethereal blue sword with a golden hilt",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp",
+      "crop": [
+        329,
+        27,
+        277,
+        279
+      ],
+      "sha256": "3b516721e5ecb2569513ef1f26b91933206bbd3039c3298e96fe295f4fe243a4"
+    },
+    {
+      "id": "klingenkranz",
+      "motif": "whirling wheel of three pointed silver short blades",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/klingenkranz-v1.webp",
+      "crop": [
+        632,
+        28,
+        276,
+        279
+      ],
+      "sha256": "e7ca3f63f46201dc09613ec1da8f0235e80fc5eca3705e9d48c300da8d8a2aa5"
+    },
+    {
+      "id": "schutzgeist-beschwoeren",
+      "motif": "moonlit blue spectral wolf head in profile, trailing mist",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/schutzgeist-beschwoeren-v1.webp",
+      "crop": [
+        937,
+        27,
+        283,
+        280
+      ],
+      "sha256": "09fec2082ff34a228d677955ed1a30ac5739e04cef8da08ff0ee058691137e69"
+    },
+    {
+      "id": "schlangenhaende",
+      "motif": "a supple ivory hand with long green curving snake-like fingers",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/schlangenhaende-v1.webp",
+      "crop": [
+        28,
+        328,
+        279,
+        279
+      ],
+      "sha256": "3a7a77090c5e2dc717196e53ea02677a6d2991fcb8c011412d06aa99031ef68c"
+    },
+    {
+      "id": "tanzende-lichter",
+      "motif": "four golden floating orbs with dancing indigo trails",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/tanzende-lichter-v1.webp",
+      "crop": [
+        330,
+        329,
+        277,
+        279
+      ],
+      "sha256": "c3d73345769bd1e1027e54e7bce0202b0eecdcf30a2b1b6f70afad9f9af3c208"
+    },
+    {
+      "id": "totenmaske",
+      "motif": "one ivory funerary face mask with closed eyes in a dark violet cowl",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/totenmaske-v1.webp",
+      "crop": [
+        630,
+        329,
+        280,
+        278
+      ],
+      "sha256": "46f75131cbb3c1001b0aa620bcc86f2c02fe40b1c1b8e0e54ef49a8af6ea73bf"
+    },
+    {
+      "id": "geistergeraeusch",
+      "motif": "blue and gold ghostly footsteps dissolving into sound ripples",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/geistergeraeusch-v1.webp",
+      "crop": [
+        939,
+        328,
+        281,
+        279
+      ],
+      "sha256": "250068442d2ae1ca63d406a030c2f13ee2fafdd692af5d11945a51884dac0a19"
+    },
+    {
+      "id": "magischer-stein",
+      "motif": "a triangular cluster of three small glowing blue pebbles",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/magischer-stein-v1.webp",
+      "crop": [
+        26,
+        633,
+        281,
+        280
+      ],
+      "sha256": "d13b9262461e720fa9894e088ccf7be6849fd7873f063cbe59311cfb0f9ec9b1"
+    },
+    {
+      "id": "lebensentzug",
+      "motif": "a dark crimson droplet flowing from one small heart to another",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/lebensentzug-v1.webp",
+      "crop": [
+        328,
+        633,
+        279,
+        280
+      ],
+      "sha256": "98647aa3dc65bb2865a259d24ea34aac72f5cbefd99b3d3049f59e06cfd2fb45"
+    },
+    {
+      "id": "erschoepfende-beruehrung",
+      "motif": "a bowed exhausted figure bent over with a weak limp arm",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/erschoepfende-beruehrung-v1.webp",
+      "crop": [
+        630,
+        633,
+        282,
+        282
+      ],
+      "sha256": "ebf5de74c6b2dd4cc36caa3dce09cfd4808cd6d5b1749cb84366d984fae05096"
+    },
+    {
+      "id": "ohrwurm",
+      "motif": "a conch spiral with small red zigzag noise waves",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/ohrwurm-v1.webp",
+      "crop": [
+        935,
+        633,
+        288,
+        282
+      ],
+      "sha256": "72f2c93916faa9b84ff87a3bd761be2838c4ffd6fb1c0e8ac6a5a5e4667ba8da"
+    },
+    {
+      "id": "gift-entdecken",
+      "motif": "an emerald poison droplet with a tiny ivory skull in it beneath a magnifying glass",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/gift-entdecken-v1.webp",
+      "crop": [
+        25,
+        936,
+        281,
+        285
+      ],
+      "sha256": "3fa62a295c1e1222ecd47b2fcca1caf3bf49062deb5d6a725e6812d561a68d69"
+    },
+    {
+      "id": "waermesicht",
+      "motif": "one open eye split in two tones, warm red against cold sapphire blue",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/waermesicht-v1.webp",
+      "crop": [
+        328,
+        936,
+        280,
+        281
+      ],
+      "sha256": "b6d0cf331947722400784c0be477477937eadbb88d040fd3f32bddfbeac9b98a"
+    },
+    {
+      "id": "leben-entdecken",
+      "motif": "a ghostly gold human silhouette shining through a low brown brick wall",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/leben-entdecken-v1.webp",
+      "crop": [
+        629,
+        936,
+        283,
+        285
+      ],
+      "sha256": "d33cd570e1b1305833b96a8e163bcbee78a2a974caac4a3dbba715e7ca6e3f3a"
+    },
+    {
+      "id": "eiskalter-blick",
+      "motif": "a sharp blue eye framed by small bright icicles",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/eiskalter-blick-v1.webp",
+      "crop": [
+        937,
+        936,
+        281,
+        283
+      ],
+      "sha256": "b82a0eae4283435e45dc78bc1a2a7f5deb8b8da41944d1c0067665be64728769"
+    }
+  ]
+}

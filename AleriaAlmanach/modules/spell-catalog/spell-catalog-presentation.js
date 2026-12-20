@@ -7,6 +7,10 @@ const kindLabels = { healing: 'Heilung', 'temporary-hit-points': 'Temporäre TP'
 export function getCatalogOutcomePresentation(entry, form = entry) {
   const outcome = form?.outcome;
   if (!outcome) {
+    if (form?.damage?.length && entry?.revision === 2 && form.summary) {
+      return { label: form.summary, formula: form.damage[0].formula || '', average: null,
+        kind: 'damage', damageType: form.damage[0].damageType, averageLabel: '' };
+    }
     const { summary } = spellTableGuide(entry);
     return summary ? { label: summary, formula: '', average: null, kind: 'utility', damageType: '', averageLabel: '' } : null;
   }
@@ -21,7 +25,8 @@ export function getHealingSpellPresentation(spell, entry) {
   const form = entry && (Number(spell.level) === entry.level ? entry : entry.forms.find(form => form.level === Number(spell.level)));
   const catalog = getCatalogOutcomePresentation(entry, form);
   if (catalog) return catalog;
-  const effects = (spell.effects || []).filter(effect => ['healing', 'temporary-hit-points'].includes(effect.type));
+  const effects = (spell.effects || []).filter(effect => effect.scaling !== 'target-hit-points-lost'
+    && ['healing', 'temporary-hit-points'].includes(effect.type));
   if (!effects.length) return null;
   return { label: effects.map(effect => `${effect.formula ? dice(effect.formula) : effect.amount || 0} · ${kindLabels[effect.type]}`).join(' + '),
     formula: effects[0].formula || '', damageType: effects[0].type === 'healing' ? 'Heilung' : '', kind: effects[0].type };

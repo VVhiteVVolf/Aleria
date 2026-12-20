@@ -2,7 +2,7 @@ let _iconDirectorySearch = '';
 let _iconDirectoryFolder = 'all';
 let _iconDirectoryLoadRequest = null;
 let _iconDirectoryLoadError = false;
-const _iconDirectoryCatalogUrl = new URL('./icon-directory-data.js?v=20261220-zeichen-v1', document.currentScript?.src || document.baseURI).href;
+const _iconDirectoryCatalogUrl = new URL('./icon-directory-data.js?v=20261220-schnellzauber-v2', document.currentScript?.src || document.baseURI).href;
 
 function loadIconDirectoryCatalog() {
   if (Array.isArray(globalThis.ALERIA_ICON_DIRECTORY)) return Promise.resolve();

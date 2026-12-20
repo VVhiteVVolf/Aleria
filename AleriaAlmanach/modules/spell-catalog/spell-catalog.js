@@ -3,6 +3,8 @@ import { ELEMENTE_V2 } from './elemente-v2/index.js';
 import { RESTITUTION_V1 } from './restitution-v1/index.js';
 import { scholarlyEditions } from './scholarly-editions.js';
 import { prepareScholarlySpell } from './scholarly-spell.js';
+import { cantrips } from './schnellzauber-v2/index.js';
+import { gradedSpells } from './grundzauber-v2/index.js';
 import { getSpellCatalogSchool } from './spell-catalog-schools.js';
 import { getDefaultActivationCosts } from '../combat/combat-action-economy.js';
 import { getSpellManaCost } from '../combat/combat-resource-progression.js';
@@ -10,22 +12,31 @@ import { getSpellManaCost } from '../combat/combat-resource-progression.js';
 // Kept for older Elemente consumers. New consumers select a school explicitly.
 export const SPELL_CATALOG_SECTIONS = Object.freeze(getSpellCatalogSchool('elemente').sections);
 
-// Artwork follows the printed source number. An artwork update does not change learned rules.
+// A newer edition may reuse a previous illustration without taking over its spell ID.
 function illustrated(entries, catalog) {
   return entries.map(entry => ({
-    ...entry, iconPath: `Magie/assets/zauberzeichen/${catalog}/${entry.sourceId.toLowerCase()}-v1.webp`
+    ...entry, iconPath: `Magie/assets/zauberzeichen/${entry.art ?? catalog + '/' + entry.sourceId.toLowerCase()}-v1.webp`
   }));
 }
 
-// Revisions are immutable editions, not timestamps. Add a new edition instead
-// of silently changing the rules of an already learned character spell.
+// Historical entries and the original element forms retain their own rule data.
+function learnedSchool(id, firstEdition, existing = []) {
+  const school = getSpellCatalogSchool(id);
+  const secondEdition = [
+    ...existing,
+    ...(cantrips[id] ?? []).map(source => prepareScholarlySpell(school, { ...source, level: 0 }, 2)),
+    ...gradedSpells[id].map(source => prepareScholarlySpell(school, source, 2))
+  ];
+  return [id, { current: 2, editions: new Map([
+    [1, illustrated(firstEdition, id)], [2, illustrated(secondEdition, id)]
+  ]) }];
+}
+
 const catalogs = new Map([
-  ['elemente', { current: 2, editions: new Map([[1, illustrated(ELEMENTARISMUS_V1, 'elemente')], [2, illustrated(ELEMENTE_V2, 'elemente')]]) }],
-  ['restitution', { current: 1, editions: new Map([[1, illustrated(RESTITUTION_V1, 'restitution')]]) }],
-  ...scholarlyEditions.map(({ school, spells }) => {
-    const entries = spells.map(spell => prepareScholarlySpell(school, spell));
-    return [school.id, { current: 1, editions: new Map([[1, illustrated(entries, school.id)]]) }];
-  })
+  learnedSchool('elemente', ELEMENTARISMUS_V1, ELEMENTE_V2),
+  learnedSchool('restitution', RESTITUTION_V1),
+  ...scholarlyEditions.map(({ school, spells }) =>
+    learnedSchool(school.id, spells.map(spell => prepareScholarlySpell(school, spell))))
 ]);
 const editions = new Map([...catalogs.values()].flatMap(catalog => [...catalog.editions.values()].flat())
   .map(spell => [`${spell.id}@${spell.revision}`, spell]));
@@ -63,6 +74,7 @@ export function getSpellCatalogPageHref(reference, rootPrefix = '../') {
 function spellDescription(entry, form) {
   let effect = form.effect || entry.effect;
   entry.damage.forEach((part, index) => {
+    if (!part.formula) return;
     const replacement = form.damage[index];
     if (replacement) effect = effect.replace(part.formula.toUpperCase().replaceAll('D', 'W'), replacement.formula.toUpperCase().replaceAll('D', 'W'));
   });
@@ -97,7 +109,8 @@ export function createCatalogSpell(id, { revision, level, manaResourceId = 'mana
   // A narrated effect is a real, non-damaging combat action. Protection and
   // structure rolls are reported without applying them to a creature's HP.
   if (procedure || !effects.length) effects.push({
-    id: `${entry.id}-procedure`, type: 'narrative', target: form.maximumTargets > 1 ? 'selected' : 'target', on: 'always',
+    id: `${entry.id}-procedure`, type: 'narrative', target: entry.selfOnly ? 'self' : form.maximumTargets > 1 ? 'selected' : 'target',
+    on: form.guidedRollOn || 'always',
     formula: form.guidedRoll || form.protectionRoll || '', notes: procedure || entry.effect
   });
   return {
@@ -112,11 +125,11 @@ export function createCatalogSpell(id, { revision, level, manaResourceId = 'mana
       amount: getSpellManaCost(form.level), scope: 'persistent'
     }],
     resolutionType: entry.resolutionType, saveAttribute: entry.saveAttribute,
-    halfDamageOnSave: entry.resolutionType === 'saving-throw' && damageEffects.length > 0,
+    halfDamageOnSave: entry.resolutionType === 'saving-throw' && damageEffects.length > 0 && entry.halfDamageOnSave !== false,
     rollFormula: form.damage[0]?.formula || '', damageType: form.damage[0]?.damageType || '',
     description, effects,
     range: form.range || entry.range, duration: form.duration || entry.duration, requirements: form.requirements || entry.requirements,
-    tags: `${entry.school}; ${getSpellCatalogSchool(entry.catalog || 'elemente')?.sections.find(section => section.id === entry.section)?.name || ''}; ${entry.role}`,
+    tags: `${entry.school}; ${getSpellCatalogSchool(entry.catalog || 'elemente', entry.revision)?.sections.find(section => section.id === entry.section)?.name || ''}; ${entry.role}`,
     concentration: entry.concentration, channelComments: entry.channelComments,
     upcast: { enabled: entry.forms.length > 0, formulaPerLevel: '', amountPerLevel: 0,
       maximumLevel: entry.forms.at(-1)?.level || Math.max(1, entry.level) },

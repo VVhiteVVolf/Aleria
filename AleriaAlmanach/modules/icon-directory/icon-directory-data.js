@@ -21896,6 +21896,4884 @@ const ALERIA_ICON_DIRECTORY = [
     "width": 500,
     "height": 500,
     "ratio": "square"
+  },
+  {
+    "name": "Sterbende stabilisieren · Lebenszeichen",
+    "fileName": "r01-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r01-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wundverschluss",
+    "fileName": "r02-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r02-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Regeneration · Stillender Griff",
+    "fileName": "r03-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r03-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Heilsame Berührung · Heilende Hand",
+    "fileName": "r04-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r04-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Heilendes Wort · Lebensruf",
+    "fileName": "r05-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r05-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Auffangender Impuls",
+    "fileName": "r06-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r06-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Blutstillung",
+    "fileName": "r07-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r07-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Rettungsnaht",
+    "fileName": "r08-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r08-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Nachheilender Faden",
+    "fileName": "r09-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r09-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Knochenfügung",
+    "fileName": "r10-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r10-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Brandhaut erneuern",
+    "fileName": "r11-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r11-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wunden schließen · Organnaht",
+    "fileName": "r12-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r12-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gewebebrücke",
+    "fileName": "r13-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r13-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Sprossendes Glied",
+    "fileName": "r14-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r14-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wiederkehr der Sinne",
+    "fileName": "r15-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r15-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Todesschutz · Leibliche Vollendung",
+    "fileName": "r16-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r16-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Heilender Balsam · Bitterer Aufschub",
+    "fileName": "r17-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r17-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gegengift · Gift ausleiten",
+    "fileName": "r18-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r18-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Fieberbann",
+    "fileName": "r19-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r19-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Krankheit heilen · Keimruhe",
+    "fileName": "r20-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r20-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Nerven lösen",
+    "fileName": "r21-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r21-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schwache Genesung · Klarer Blick",
+    "fileName": "r22-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r22-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Reinigender Quell",
+    "fileName": "r23-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r23-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gebet der Heilung · Panazee",
+    "fileName": "r24-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r24-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schmerzlinderung",
+    "fileName": "r25-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r25-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Frischer Atem",
+    "fileName": "r26-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r26-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Erwachen",
+    "fileName": "r27-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r27-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Furcht bannen · Kraft zurückführen",
+    "fileName": "r28-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r28-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Lebenskraft ordnen",
+    "fileName": "r29-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r29-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schlaf · Genesungsschlaf",
+    "fileName": "r30-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/restitution/r30-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Geistige Sammlung",
+    "fileName": "r31-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r31-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Aura des Lebens · Tiefenrestitution",
+    "fileName": "r32-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r32-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Lebenspolster",
+    "fileName": "r33-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r33-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schnellheilung · Standhafter Kreislauf",
+    "fileName": "r34-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r34-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Reiner Blutstrom",
+    "fileName": "r35-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r35-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Heilung anderer · Letzter Halt",
+    "fileName": "r36-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r36-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Lebenswacht",
+    "fileName": "r37-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r37-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Licht der Genesung",
+    "fileName": "r38-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r38-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Narbenwacht",
+    "fileName": "r39-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r39-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Widerstand · Bewahrender Schlaf",
+    "fileName": "r40-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/restitution/r40-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Geteilte Heilung",
+    "fileName": "r41-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r41-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Heilendes Wort der Gruppe · Lebenskreis",
+    "fileName": "r42-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r42-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wanderndes Heillicht",
+    "fileName": "r43-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r43-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Lazarettkreis",
+    "fileName": "r44-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r44-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Heilender Gefährte · Große Heilung",
+    "fileName": "r45-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r45-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Strom des Lebens",
+    "fileName": "r46-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/restitution/r46-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Flaum im Ranzen",
+    "fileName": "vw01-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw01-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Dohlenfeder · Federsturz",
+    "fileName": "vw02-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw02-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Hast · Ankertritt",
+    "fileName": "vw03-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw03-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Festes Wasser · Wandel über Wasser",
+    "fileName": "vw04-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw04-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Sprung · Sprung der sieben Stufen",
+    "fileName": "vw05-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw05-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Bleierne Sohlen",
+    "fileName": "vw06-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw06-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Levitation · Gang durch die Luft",
+    "fileName": "vw07-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw07-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das umgekehrte Gewölbe",
+    "fileName": "vw08-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw08-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Finger des Siegelhebers",
+    "fileName": "vw09-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw09-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schwimmhäute · Hände des Fährmanns",
+    "fileName": "vw10-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw10-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Nachtsicht · Augen der Dämmerung",
+    "fileName": "vw11-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw11-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Atem unter Glas",
+    "fileName": "vw12-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw12-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Haut aus Schiefer",
+    "fileName": "vw13-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw13-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Griff der Mauerläufer",
+    "fileName": "vw14-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw14-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kleinere Erschaffung · Glieder aus Weidenholz",
+    "fileName": "vw15-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw15-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Penetrizzel · Blick durch die Steinader",
+    "fileName": "vw16-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw16-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Saum nach Maß",
+    "fileName": "vw17-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw17-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Einfaches Schloss öffnen · Der kurze Schlüssel",
+    "fileName": "vw18-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw18-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Handbreit Holz",
+    "fileName": "vw19-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw19-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schmaler Gast",
+    "fileName": "vw20-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw20-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Faustgroßer Karren",
+    "fileName": "vw21-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw21-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wuchs des Torhüters",
+    "fileName": "vw22-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw22-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die Pforte im Nadelöhr",
+    "fileName": "vw23-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw23-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das kleine Haus",
+    "fileName": "vw24-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw24-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Weiches Wachs",
+    "fileName": "vw25-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw25-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tuch der Regenfahrer",
+    "fileName": "vw26-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw26-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der gläserne Brief",
+    "fileName": "vw27-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw27-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ledernes Eisen",
+    "fileName": "vw28-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw28-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Brotkrume und Basalt",
+    "fileName": "vw29-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw29-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Den Stein durchlichten",
+    "fileName": "vw30-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw30-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Fabrizieren · Der schweigende Amboss",
+    "fileName": "vw31-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw31-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Glasfluss",
+    "fileName": "vw32-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw32-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ausbessern · Der gefügte Henkel",
+    "fileName": "vw33-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw33-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Treppenkerben",
+    "fileName": "vw34-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw34-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Fuge ohne Mörtel",
+    "fileName": "vw35-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw35-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das Knie des Balkens",
+    "fileName": "vw36-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw36-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der begehbare Riss",
+    "fileName": "vw37-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw37-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Nische im Fels",
+    "fileName": "vw38-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw38-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gewölbe der Pilger",
+    "fileName": "vw39-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw39-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der Bogen über dem Abgrund",
+    "fileName": "vw40-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw40-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der flache Ring",
+    "fileName": "vw41-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw41-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Bewegungsfreiheit · Glied aus Rauch",
+    "fileName": "vw42-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw42-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wandelnde Schrift",
+    "fileName": "vw43-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw43-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Quecksilberhaut",
+    "fileName": "vw44-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw44-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der Leib im Spiegel",
+    "fileName": "vw45-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw45-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gasgestalt · Das Tor aus Nebel",
+    "fileName": "vw46-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw46-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die steinerne Zuflucht",
+    "fileName": "vw47-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw47-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die wandernde Halle",
+    "fileName": "vw48-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/verwandlung/vw48-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zupfen am Saum",
+    "fileName": "ez01-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez01-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das lose Ende",
+    "fileName": "ez02-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez02-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gegenzauber · Stichprobe",
+    "fileName": "ez03-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez03-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der ausgesparte Finger",
+    "fileName": "ez04-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez04-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Einflussbann · Zwei Farben Garn",
+    "fileName": "ez05-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez05-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Den Knoten wenden",
+    "fileName": "ez06-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez06-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Fluch brechen · Das fünfte Siegel",
+    "fileName": "ez07-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez07-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die Kunst der leeren Masche",
+    "fileName": "ez08-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez08-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Fehlender Punkt",
+    "fileName": "ez09-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez09-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Hand der Antimagie · Der kurze Einspruch",
+    "fileName": "ez10-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez10-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Falsche Kadenz",
+    "fileName": "ez11-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez11-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Widerruf",
+    "fileName": "ez12-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez12-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die gestohlene Silbe",
+    "fileName": "ez13-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez13-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die geteilte Linie",
+    "fileName": "ez14-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez14-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der gebrochene Kreis",
+    "fileName": "ez15-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez15-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das letzte Wort",
+    "fileName": "ez16-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez16-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Illusionsbann · Lichterlöschen",
+    "fileName": "ez17-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez17-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schritt aus dem Trug",
+    "fileName": "ez18-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez18-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die abgeworfene Haut",
+    "fileName": "ez19-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez19-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Psychostabilis · Der freie Wille",
+    "fileName": "ez20-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez20-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Lösung von der Last",
+    "fileName": "ez21-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez21-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Bann der sechsten Stunde",
+    "fileName": "ez22-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez22-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die leere Schale",
+    "fileName": "ez23-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez23-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Magie bannen · Große Entflechtung",
+    "fileName": "ez24-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez24-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ascheprobe",
+    "fileName": "ez25-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez25-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der taube Dorn",
+    "fileName": "ez26-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez26-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schnitt im Schatten",
+    "fileName": "ez27-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez27-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die stumme Mahnung",
+    "fileName": "ez28-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez28-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Geringe Entzauberung · Fluch in Wachs",
+    "fileName": "ez29-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez29-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Magie aufheben · Das gelöste Pfand",
+    "fileName": "ez30-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez30-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der unbeschriebene Name",
+    "fileName": "ez31-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez31-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der letzte Widerhaken",
+    "fileName": "ez32-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez32-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der matte Buchstabe",
+    "fileName": "ez33-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez33-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kalte Fassung",
+    "fileName": "ez34-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez34-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Privates Refugium · Die blinde Schwelle",
+    "fileName": "ez35-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez35-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Entlassung des Trägers",
+    "fileName": "ez36-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez36-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schlafende Inschrift",
+    "fileName": "ez37-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez37-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der versiegelte Speicher",
+    "fileName": "ez38-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez38-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die rückläufige Gravur",
+    "fileName": "ez39-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez39-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das Ende des Meisterwerks",
+    "fileName": "ez40-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez40-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der unterbrochene Strich",
+    "fileName": "ez41-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez41-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Spur aus Salz",
+    "fileName": "ez42-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez42-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zauberspiegel · Die blinde Linse",
+    "fileName": "ez43-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez43-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ein Schritt aus dem Kreis",
+    "fileName": "ez44-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez44-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die geschlossene Ferne",
+    "fileName": "ez45-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez45-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Heimkehr des Gastes",
+    "fileName": "ez46-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez46-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die versiegte Pforte",
+    "fileName": "ez47-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez47-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Stille am Weltenrand",
+    "fileName": "ez48-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/entzauberung/ez48-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tintenläufer",
+    "fileName": "be01-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be01-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Glöckchenbote",
+    "fileName": "be02-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be02-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Unsichtbarer Diener · Seidenfinger",
+    "fileName": "be03-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be03-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Pförtner aus Wachs",
+    "fileName": "be04-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be04-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Grauer Lastenträger",
+    "fileName": "be05-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be05-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der zweite Schreiber",
+    "fileName": "be06-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be06-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Vertrauten finden · Krähe der Rückkehr",
+    "fileName": "be07-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be07-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Karawane im Nadelöhr",
+    "fileName": "be08-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be08-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Bettlerlicht",
+    "fileName": "be09-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be09-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Haken aus Mondglas",
+    "fileName": "be10-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be10-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Foramen · Wunschschlüssel",
+    "fileName": "be11-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be11-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der leere Becher",
+    "fileName": "be12-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be12-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Spindel ohne Ende",
+    "fileName": "be13-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be13-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Atlasfalt",
+    "fileName": "be14-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be14-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Brücke aus Bein",
+    "fileName": "be15-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be15-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der wandernde Turm",
+    "fileName": "be16-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be16-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wachmotte",
+    "fileName": "be17-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be17-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Treuer Wachhund · Hund an der Schwelle",
+    "fileName": "be18-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be18-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Beständiger Schutz · Wächters Hand",
+    "fileName": "be19-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be19-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Mantel der Türhüterin",
+    "fileName": "be20-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be20-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Eiserner Herold",
+    "fileName": "be21-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be21-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schutzschild · Schar der Schirmträger",
+    "fileName": "be22-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be22-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der schweigende Riese",
+    "fileName": "be23-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be23-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kastellan der letzten Pforte",
+    "fileName": "be24-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be24-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gästepfennig",
+    "fileName": "be25-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be25-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Dritter Stuhl",
+    "fileName": "be26-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be26-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Markt der Namen",
+    "fileName": "be27-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be27-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der stumme Dolmetscher",
+    "fileName": "be28-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be28-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Pfand des Gastes",
+    "fileName": "be29-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be29-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ruf der vielen Fenster",
+    "fileName": "be30-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be30-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der ferne Zeuge",
+    "fileName": "be31-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be31-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die Halle zwischen den Stunden",
+    "fileName": "be32-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be32-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Faden nach Hause",
+    "fileName": "be33-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be33-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Taschentausch",
+    "fileName": "be34-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be34-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Nebelschritt · Schritte durch Kreide",
+    "fileName": "be35-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be35-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tausch der Plätze",
+    "fileName": "be36-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be36-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schrank mit zwei Türen",
+    "fileName": "be37-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be37-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Fährmann im Nebel",
+    "fileName": "be38-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be38-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Reise im Türrahmen",
+    "fileName": "be39-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be39-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Prozession der Heimkehr",
+    "fileName": "be40-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be40-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kreidekreis",
+    "fileName": "be41-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be41-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kürzerer Zügel",
+    "fileName": "be42-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be42-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ruf ins Leere",
+    "fileName": "be43-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be43-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zweiter Anker",
+    "fileName": "be44-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be44-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die letzte Aufgabe",
+    "fileName": "be45-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be45-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Heimkehrklausel",
+    "fileName": "be46-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be46-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Bruch des Gastrechts",
+    "fileName": "be47-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be47-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Verschließen · Das geschlossene Tor",
+    "fileName": "be48-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/beschwoerung/be48-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Docht ohne Kerze",
+    "fileName": "il01-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il01-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der falsche Groschen",
+    "fileName": "il02-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il02-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kleine Illusion · Tinte aus Mondschein",
+    "fileName": "il03-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il03-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Flamme im Regen",
+    "fileName": "il04-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il04-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der leere Sockel",
+    "fileName": "il05-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il05-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Lautloses Trugbild · Fenster im Stein",
+    "fileName": "il06-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il06-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Rotglut über den Dächern",
+    "fileName": "il07-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il07-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die gläserne Menagerie",
+    "fileName": "il08-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il08-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Klopfgeist",
+    "fileName": "il09-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il09-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Duft des warmen Brotes",
+    "fileName": "il10-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il10-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schritte im Staub",
+    "fileName": "il11-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il11-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Bauchreden · Die Stimme hinterm Vorhang",
+    "fileName": "il12-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/illusion/il12-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Spur des Hirsches",
+    "fileName": "il13-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il13-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Fehlgeläut",
+    "fileName": "il14-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il14-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der Reiter ohne Ross",
+    "fileName": "il15-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il15-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Heimkehr der Flotte",
+    "fileName": "il16-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il16-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schminke der Gaukler",
+    "fileName": "il17-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il17-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ein Saum von Samt",
+    "fileName": "il18-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il18-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das zweite Wappen",
+    "fileName": "il19-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il19-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Maske des Fremden",
+    "fileName": "il20-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il20-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Selbstverkleidung · Bettler im Hermelin",
+    "fileName": "il21-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il21-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Haut des Greisen",
+    "fileName": "il22-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il22-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die ganze Zunft",
+    "fileName": "il23-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il23-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ball der Namenlosen",
+    "fileName": "il24-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il24-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kiesel im Kies",
+    "fileName": "il25-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il25-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Scheingelände · Farbe des Mooses",
+    "fileName": "il26-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il26-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Illusorische Schrift · Schrift im Schatten",
+    "fileName": "il27-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il27-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schattengestalt · Mantel der Dämmerung",
+    "fileName": "il28-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il28-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zuflucht · Der ungesehene Gast",
+    "fileName": "il29-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il29-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schleier über dem Wagen",
+    "fileName": "il30-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il30-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die verlorene Pforte",
+    "fileName": "il31-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il31-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Mächtige Unsichtbarkeit · Prozession der Unsichtbaren",
+    "fileName": "il32-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il32-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ungehorsames Spiegelbild",
+    "fileName": "il33-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il33-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Nachbild",
+    "fileName": "il34-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il34-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Verschwimmen · Der versetzte Schatten",
+    "fileName": "il35-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il35-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Spiegelknecht",
+    "fileName": "il36-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il36-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ein Schritt zur Seite",
+    "fileName": "il37-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il37-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Spiegelbilder · Die drei Schwestern",
+    "fileName": "il38-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il38-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der Vortänzer",
+    "fileName": "il39-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il39-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Rat der Spiegel",
+    "fileName": "il40-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il40-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Großes Trugbild · Kleine Kulisse",
+    "fileName": "il41-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il41-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ein Teppich aus Laub",
+    "fileName": "il42-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il42-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der längere Flur",
+    "fileName": "il43-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il43-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tafel für zwölf",
+    "fileName": "il44-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il44-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der verlassene Hof",
+    "fileName": "il45-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il45-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Nacht unter Tage",
+    "fileName": "il46-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il46-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die umgekehrte Burg",
+    "fileName": "il47-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il47-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Stadt aus Glas",
+    "fileName": "il48-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/illusion/il48-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Glühende Initiale",
+    "fileName": "vz01-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz01-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Alarm · Die zweite Glocke",
+    "fileName": "vz02-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz02-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wachs des Zeugen",
+    "fileName": "vz03-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz03-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tinte für einen Leser",
+    "fileName": "vz04-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz04-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Klingender Faden",
+    "fileName": "vz05-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz05-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die abgezählte Kerze",
+    "fileName": "vz06-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz06-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zwei Hälften eines Siegels",
+    "fileName": "vz07-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz07-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Falsche Aura · Der Wächter im Türsturz",
+    "fileName": "vz08-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz08-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Probe des Juweliers",
+    "fileName": "vz09-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz09-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Arkanes Zeichen · Der geliehene Funke",
+    "fileName": "vz10-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz10-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Rückhalt im Bernstein",
+    "fileName": "vz11-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz11-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die stille Fassung",
+    "fileName": "vz12-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz12-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die Brücke der Steine",
+    "fileName": "vz13-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz13-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der letzte Tropfen",
+    "fileName": "vz14-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz14-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der geteilte Kelch",
+    "fileName": "vz15-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz15-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Saphir der langen Nacht",
+    "fileName": "vz16-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz16-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Dauerhafte Flamme · Docht des Nachtlesers",
+    "fileName": "vz17-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz17-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Nadel der Heimkehr",
+    "fileName": "vz18-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz18-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der treue Riemen",
+    "fileName": "vz19-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz19-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Flüstermuschel",
+    "fileName": "vz20-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz20-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die unfehlbare Sanduhr",
+    "fileName": "vz21-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz21-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kreide des Rückwegs",
+    "fileName": "vz22-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz22-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der Knoten im Sturm",
+    "fileName": "vz23-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz23-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das Zelt der lautlosen Rast",
+    "fileName": "vz24-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz24-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Licht · Perle der ruhigen Hand",
+    "fileName": "vz25-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz25-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Objectofixo · Agraffe des Halts",
+    "fileName": "vz26-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz26-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der zweite Saum",
+    "fileName": "vz27-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz27-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ring der klaren Stirn",
+    "fileName": "vz28-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz28-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die Brosche aus Rauchquarz",
+    "fileName": "vz29-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz29-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gurt der Standhaften",
+    "fileName": "vz30-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz30-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Mantel der vier Winde",
+    "fileName": "vz31-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz31-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das Diadem der Gegenwart",
+    "fileName": "vz32-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz32-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der mahnende Griff",
+    "fileName": "vz33-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz33-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Feuerfalle · Siegel am Kasten",
+    "fileName": "vz34-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz34-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schwelle aus Kreide",
+    "fileName": "vz35-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz35-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die Schelle des Gastes",
+    "fileName": "vz36-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz36-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Widerhall im Pfeiler",
+    "fileName": "vz37-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz37-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der schlafende Riegel",
+    "fileName": "vz38-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz38-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Taschenspielerei · Die Wacht der vier Ecken",
+    "fileName": "vz39-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz39-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das Tor der sieben Namen",
+    "fileName": "vz40-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz40-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zauberfeder · Der ruhende Griffel",
+    "fileName": "vz41-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz41-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Nadel der Nachahmung",
+    "fileName": "vz42-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz42-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die geduldige Spindel",
+    "fileName": "vz43-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz43-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der einsame Taktstock",
+    "fileName": "vz44-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz44-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Arkanes Schloss · Schlüssel des Meisters",
+    "fileName": "vz45-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz45-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die Seiten des Gedächtnisses",
+    "fileName": "vz46-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz46-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der Kristallchor",
+    "fileName": "vz47-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz47-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das große Uhrwerk",
+    "fileName": "vz48-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/verzauberung/vz48-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Aschenmal",
+    "fileName": "sm01-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm01-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Verwünschen · Blinde Münze",
+    "fileName": "sm02-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm02-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Krähenzahl",
+    "fileName": "sm03-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm03-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die dreizehnte Stufe",
+    "fileName": "sm04-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm04-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Fluch · Schwarzer Faden",
+    "fileName": "sm05-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm05-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Siegel des Bettlers",
+    "fileName": "sm06-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm06-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wunden verursachen · Zeichen des Verräters",
+    "fileName": "sm07-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm07-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das Buch der Schuld",
+    "fileName": "sm08-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm08-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Fahle Lippen",
+    "fileName": "sm09-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm09-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Bleierne Knie",
+    "fileName": "sm10-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm10-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Mehltau",
+    "fileName": "sm11-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm11-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Corpofesso · Das kalte Zittern",
+    "fileName": "sm12-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm12-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Rostblüte",
+    "fileName": "sm13-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm13-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Dürre · Die graue Lunge",
+    "fileName": "sm14-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm14-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Mottenwinter",
+    "fileName": "sm15-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm15-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Hof der welken Rosen",
+    "fileName": "sm16-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm16-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Bitterer Kuss",
+    "fileName": "sm17-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm17-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Aderlass der Nacht",
+    "fileName": "sm18-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm18-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Grabeskälte · Durstige Hand",
+    "fileName": "sm19-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm19-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Vampirgriff · Kelch der Schmerzen",
+    "fileName": "sm20-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm20-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Hunger der Schatten",
+    "fileName": "sm21-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm21-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Blutsaugerkranz",
+    "fileName": "sm22-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm22-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die dürre Quelle",
+    "fileName": "sm23-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm23-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Abendmahl der Leere",
+    "fileName": "sm24-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm24-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Knoten in der Zunge",
+    "fileName": "sm25-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm25-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Blindheit oder Taubheit · Spiegel ohne Antlitz",
+    "fileName": "sm26-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm26-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schiefe Waage",
+    "fileName": "sm27-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm27-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ungastliches Bett",
+    "fileName": "sm28-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm28-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Boshafter Spott · Fluch des Echos",
+    "fileName": "sm29-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm29-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die unwillige Hand",
+    "fileName": "sm30-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm30-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Namensbann",
+    "fileName": "sm31-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm31-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Krone des Unheils",
+    "fileName": "sm32-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm32-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Grabdocht",
+    "fileName": "sm33-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm33-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Knochenuhr",
+    "fileName": "sm34-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm34-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Übergangen · Das letzte Bild",
+    "fileName": "sm35-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm35-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Finger des Totengräbers",
+    "fileName": "sm36-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm36-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schattenmantel · Leichentuch",
+    "fileName": "sm37-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm37-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Trauerzug",
+    "fileName": "sm38-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm38-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das leere Grab",
+    "fileName": "sm39-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm39-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Nekrolog der Stadt",
+    "fileName": "sm40-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm40-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Rußpfand",
+    "fileName": "sm41-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm41-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kerbe im Schatten",
+    "fileName": "sm42-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm42-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Erdrückende Verzweiflung · Die halbe Wunde",
+    "fileName": "sm43-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm43-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Leihgabe der Krähe",
+    "fileName": "sm44-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm44-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schwarzer Tausch",
+    "fileName": "sm45-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm45-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die Stunde auf Borg",
+    "fileName": "sm46-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm46-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schuldnerkreis",
+    "fileName": "sm47-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm47-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der letzte Groschen",
+    "fileName": "sm48-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schwarze-magie/sm48-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kehlenöl",
+    "fileName": "to01-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to01-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wort am Ohr",
+    "fileName": "to02-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to02-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Botschaft · Die zweite Stimme",
+    "fileName": "to03-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to03-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Silbenbrücke",
+    "fileName": "to04-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to04-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ruf über Wasser",
+    "fileName": "to05-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to05-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Thaumaturgie · Heroldsröhre",
+    "fileName": "to06-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to06-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Verständigung · Chor der Getrennten",
+    "fileName": "to07-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to07-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Rede an die Stadt",
+    "fileName": "to08-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to08-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tropfenklang",
+    "fileName": "to09-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to09-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Antwort der Wand",
+    "fileName": "to10-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to10-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die hohle Diele",
+    "fileName": "to11-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to11-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Lautlosigkeit · Fußfall im Dunkeln",
+    "fileName": "to12-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to12-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gesang der Tiefe",
+    "fileName": "to13-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to13-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Horchmuschel",
+    "fileName": "to14-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to14-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zungen · Blindenchor",
+    "fileName": "to15-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to15-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Grundriss aus Klang",
+    "fileName": "to16-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to16-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Filztritt",
+    "fileName": "to17-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to17-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zone der Stille · Verschwiegene Tür",
+    "fileName": "to18-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to18-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Verschluckter Schrei",
+    "fileName": "to19-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to19-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tonfänger",
+    "fileName": "to20-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to20-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Insel der Stille",
+    "fileName": "to21-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to21-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der taube Vorhang",
+    "fileName": "to22-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to22-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Geräuschschutz · Schweigen der Glocken",
+    "fileName": "to23-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to23-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die lautlose Stunde",
+    "fileName": "to24-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to24-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Begleitmusik · Zählvers",
+    "fileName": "to25-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to25-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Rudertakt",
+    "fileName": "to26-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to26-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Silentium · Ein guter Auftakt",
+    "fileName": "to27-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to27-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der dritte Schlag",
+    "fileName": "to28-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to28-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zwang · Wechselgesang",
+    "fileName": "to29-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to29-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Klang formen · Gegenmelodie",
+    "fileName": "to30-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to30-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tanz der sieben Schritte",
+    "fileName": "to31-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to31-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der große Gleichklang",
+    "fileName": "to32-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to32-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gläserne Note",
+    "fileName": "to33-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to33-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Sirrender Zahn",
+    "fileName": "to34-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to34-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Saitenriss",
+    "fileName": "to35-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to35-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Sprung in der Schale",
+    "fileName": "to36-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to36-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zerbersten · Zersungener Kreis",
+    "fileName": "to37-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to37-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Instrument beschwören · Berstender Akkord",
+    "fileName": "to38-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to38-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Klage des Erzes",
+    "fileName": "to39-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to39-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der tiefe Schlussakkord",
+    "fileName": "to40-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to40-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Flüsterstein",
+    "fileName": "to41-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to41-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Münze mit zwei Liedern",
+    "fileName": "to42-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to42-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die verlorene Strophe",
+    "fileName": "to43-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to43-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Glocke der Wiederkehr",
+    "fileName": "to44-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to44-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Dissonantes Flüstern · Lauschendes Siegel",
+    "fileName": "to45-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to45-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Windspiel im Bernstein",
+    "fileName": "to46-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to46-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Saal der Erinnerungen",
+    "fileName": "to47-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to47-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das unauslöschliche Lied",
+    "fileName": "to48-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/toene/to48-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Auge der Nadel",
+    "fileName": "er01-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er01-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Fernwahrnehmung · Ohr an der Wand",
+    "fileName": "er02-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er02-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Salz auf der Zunge",
+    "fileName": "er03-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er03-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Licht der Dämmerung",
+    "fileName": "er04-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er04-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Glas des Falken",
+    "fileName": "er05-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er05-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ein Fingerbreit Luft",
+    "fileName": "er06-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er06-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kreatur aufspüren · Der fünfte Schritt",
+    "fileName": "er07-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er07-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Weinendes Auge · Blick durch den Regen",
+    "fileName": "er08-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er08-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das verlorene Paar",
+    "fileName": "er09-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er09-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Unsichtbares sehen · Schlüsselblick",
+    "fileName": "er10-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er10-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Unter der Diele",
+    "fileName": "er11-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er11-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Puls im Gemäuer",
+    "fileName": "er12-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er12-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Faden zum Gepäck",
+    "fileName": "er13-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er13-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der fehlende Stein",
+    "fileName": "er14-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er14-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Magie entdecken · Kompass des Heimkehrers",
+    "fileName": "er15-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er15-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zug der Karawane",
+    "fileName": "er16-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er16-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Identifizieren · Lesestein",
+    "fileName": "er17-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er17-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Feder unter der Feder",
+    "fileName": "er18-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er18-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Siegelprobe",
+    "fileName": "er19-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er19-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Magische Schrift lesen · Das fehlende Wort",
+    "fileName": "er20-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er20-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der müde Übersetzer",
+    "fileName": "er21-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er21-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Stimme der Zahl",
+    "fileName": "er22-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er22-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die zweitälteste Hand",
+    "fileName": "er23-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er23-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Sprachen verstehen · Bibliothek im Sand",
+    "fileName": "er24-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er24-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Funkenlese",
+    "fileName": "er25-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er25-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gespür für Zauberwerk",
+    "fileName": "er26-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er26-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Saum des Banns",
+    "fileName": "er27-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er27-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zwei Farben einer Flamme",
+    "fileName": "er28-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er28-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die verborgene Naht",
+    "fileName": "er29-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er29-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Norden finden · Der falsche Stern",
+    "fileName": "er30-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er30-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die tragende Rune",
+    "fileName": "er31-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er31-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Atlas der unsichtbaren Linien",
+    "fileName": "er32-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er32-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Letzte Wärme",
+    "fileName": "er33-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er33-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Staub der Schwelle",
+    "fileName": "er34-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er34-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kerbe im Tisch",
+    "fileName": "er35-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er35-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der Klang im Krug",
+    "fileName": "er36-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er36-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schlüssel entdecken · Hände am Ring",
+    "fileName": "er37-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er37-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Erinnerung im Wasser",
+    "fileName": "er38-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er38-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die letzte Wache",
+    "fileName": "er39-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er39-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ein Tag im Bernstein",
+    "fileName": "er40-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er40-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Stinkende Wolke · Rauch über dem Hügel",
+    "fileName": "er41-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er41-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Arkanes Auge · Das Auge im Hof",
+    "fileName": "er42-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er42-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Blick vom Turm",
+    "fileName": "er43-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er43-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der zweite Spiegel",
+    "fileName": "er44-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er44-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gezeiten der Gefahr",
+    "fileName": "er45-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er45-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Hellsehen · Die Gabel im Weg",
+    "fileName": "er46-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er46-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Stern über dem Pass",
+    "fileName": "er47-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er47-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die ungeöffnete Tür",
+    "fileName": "er48-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/erkenntnis/er48-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Einnehmender Blick · Lächeln im Becher",
+    "fileName": "bz01-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz01-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Beruhigende Berührung · Die offene Hand",
+    "fileName": "bz02-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz02-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gunst des Pförtners",
+    "fileName": "bz03-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz03-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gastrecht",
+    "fileName": "bz04-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz04-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zwei Seiten der Münze",
+    "fileName": "bz05-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz05-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Befehl · Der leere Stuhl",
+    "fileName": "bz06-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz06-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gnade vor dem Urteil",
+    "fileName": "bz07-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz07-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Bannbaladin · Friede der Gesandten",
+    "fileName": "bz08-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz08-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Warme Decke",
+    "fileName": "bz09-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz09-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Benommenheit · Gleichmaß des Atems",
+    "fileName": "bz10-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz10-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Erzürnende Berührung · Die sinkende Faust",
+    "fileName": "bz11-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz11-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wiegenlied · Ein Korn vom Schlafmohn",
+    "fileName": "bz12-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz12-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Hafen nach dem Sturm",
+    "fileName": "bz13-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz13-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der sanfte Kreis",
+    "fileName": "bz14-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz14-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schlaf der Rosen",
+    "fileName": "bz15-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz15-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Verlangsamen · Die stille Stunde",
+    "fileName": "bz16-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz16-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ein Hauch von Kühnheit",
+    "fileName": "bz17-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz17-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Halt am Geländer",
+    "fileName": "bz18-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz18-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Das zweite Herz",
+    "fileName": "bz19-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz19-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Trotz der Finsternis",
+    "fileName": "bz20-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz20-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Heldenmut · Schulter an Schulter",
+    "fileName": "bz21-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz21-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die Fackel im Sturm",
+    "fileName": "bz22-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz22-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Sammeln · Banner der Standhaften",
+    "fileName": "bz23-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz23-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Morgen am letzten Tor",
+    "fileName": "bz24-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz24-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kaltes Eisen",
+    "fileName": "bz25-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz25-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Horriphobus · Der böse Blick",
+    "fileName": "bz26-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz26-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zweifel am Sprung",
+    "fileName": "bz27-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz27-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schauer im Nacken",
+    "fileName": "bz28-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz28-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Monster bezaubern · Der schwarze Hund",
+    "fileName": "bz29-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz29-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Angst vor der Schwelle",
+    "fileName": "bz30-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz30-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Feinde überall · Panik im Gedränge",
+    "fileName": "bz31-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz31-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Krone des Schreckens",
+    "fileName": "bz32-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz32-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der rote Faden",
+    "fileName": "bz33-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz33-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die verlorene Zahl",
+    "fileName": "bz34-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz34-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Neugier der Elster",
+    "fileName": "bz35-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz35-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Sensibar · Blick des Porträts",
+    "fileName": "bz36-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz36-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Verwirrung · Der vergessene Einsatz",
+    "fileName": "bz37-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz37-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der offene Käfig",
+    "fileName": "bz38-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz38-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Reigen der Motten",
+    "fileName": "bz39-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz39-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Einflüsterung · Das ruhende Pendel",
+    "fileName": "bz40-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz40-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Knoten ins Tuch",
+    "fileName": "bz41-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz41-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gefühle besänftigen · Mein eigener Name",
+    "fileName": "bz42-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz42-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die Stimme im Herzen",
+    "fileName": "bz43-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz43-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Magischer Mund · Ein Wort genügt",
+    "fileName": "bz44-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz44-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Beherrschende Berührung · Zügel aus Seide",
+    "fileName": "bz45-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz45-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ruf der Vertrauten",
+    "fileName": "bz46-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz46-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Die ungeteilte Stirn",
+    "fileName": "bz47-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz47-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Der freie Hof",
+    "fileName": "bz48-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/bezauberung/bz48-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Eismesser",
+    "fileName": "eismesser-v1.webp",
+    "folder": "Frei nutzbare Icons · Elemente",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/eismesser-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Flammenkugel",
+    "fileName": "flammenkugel-v1.webp",
+    "folder": "Frei nutzbare Icons · Elemente",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/flammenkugel-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Kleine Meteore",
+    "fileName": "kleine-meteore-v1.webp",
+    "folder": "Frei nutzbare Icons · Elemente",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/kleine-meteore-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wasserkugel",
+    "fileName": "wasserkugel-v1.webp",
+    "folder": "Frei nutzbare Icons · Elemente",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/wasserkugel-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Giftresistenz",
+    "fileName": "giftresistenz-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/giftresistenz-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Speisen und Getränke reinigen",
+    "fileName": "speisen-und-getraenke-reinigen-v1.webp",
+    "folder": "Frei nutzbare Icons · Restitution",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/speisen-und-getraenke-reinigen-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schlangenhände",
+    "fileName": "schlangenhaende-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/schlangenhaende-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Waffenfraß",
+    "fileName": "waffenfrass-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/waffenfrass-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Spinnenklettern",
+    "fileName": "spinnenklettern-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/spinnenklettern-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Vergrößern oder Verkleinern",
+    "fileName": "groessenwandel-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/groessenwandel-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Paralysis",
+    "fileName": "paralysis-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/paralysis-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tiergestalt",
+    "fileName": "tiergestalt-v1.webp",
+    "folder": "Frei nutzbare Icons · Verwandlung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/tiergestalt-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Magieresistenz",
+    "fileName": "magieresistenz-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/magieresistenz-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Untote vertreiben",
+    "fileName": "untote-vertreiben-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/untote-vertreiben-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Untote stören",
+    "fileName": "untote-stoeren-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/untote-stoeren-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Klingenbann",
+    "fileName": "klingenbann-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/klingenbann-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schild",
+    "fileName": "schild-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/schild-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schutzzirkel",
+    "fileName": "schutzzirkel-v1.webp",
+    "folder": "Frei nutzbare Icons · Entzauberung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/schutzzirkel-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Magierhand",
+    "fileName": "magierhand-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/magierhand-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Beschworenes Schwert",
+    "fileName": "beschworenes-schwert-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Klingenkranz",
+    "fileName": "klingenkranz-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/klingenkranz-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schutzgeist beschwören",
+    "fileName": "schutzgeist-beschwoeren-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/schutzgeist-beschwoeren-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Beschworener Langbogen",
+    "fileName": "beschworener-langbogen-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/beschworener-langbogen-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Beschworener Schild",
+    "fileName": "beschworener-schild-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/beschworener-schild-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ungezieferplage",
+    "fileName": "ungezieferplage-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/ungezieferplage-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Beschworene Kriegsaxt",
+    "fileName": "beschworene-kriegsaxt-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/beschworene-kriegsaxt-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Spinnennetz",
+    "fileName": "spinnennetz-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/spinnennetz-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Beschworener Kürass",
+    "fileName": "beschworener-kuerass-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/beschworener-kuerass-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Feuergeist beschwören",
+    "fileName": "feuergeist-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/feuergeist-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Phantomross",
+    "fileName": "phantomross-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/phantomross-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Frostgeist beschwören",
+    "fileName": "frostgeist-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/frostgeist-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schwarze Tentakel",
+    "fileName": "schwarze-tentakel-v1.webp",
+    "folder": "Frei nutzbare Icons · Beschwörung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/schwarze-tentakel-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tanzende Lichter",
+    "fileName": "tanzende-lichter-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/tanzende-lichter-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Totenmaske",
+    "fileName": "totenmaske-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/totenmaske-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Geistergeräusch",
+    "fileName": "geistergeraeusch-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/geistergeraeusch-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Chamäleon",
+    "fileName": "chamaeleon-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/chamaeleon-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Farbspray",
+    "fileName": "farbspray-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/farbspray-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Hypnotisches Muster",
+    "fileName": "hypnotisches-muster-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/hypnotisches-muster-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tödliches Phantom",
+    "fileName": "toedliches-phantom-v1.webp",
+    "folder": "Frei nutzbare Icons · Illusion",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/toedliches-phantom-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Magischer Stein",
+    "fileName": "magischer-stein-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/magischer-stein-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Zielsicherer Schlag",
+    "fileName": "zielsicherer-schlag-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/zielsicherer-schlag-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Dröhnende Klinge",
+    "fileName": "droehnende-klinge-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/droehnende-klinge-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Magische Waffe",
+    "fileName": "magische-waffe-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/magische-waffe-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Elementarwaffe",
+    "fileName": "elementarwaffe-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/elementarwaffe-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schutzglyphe",
+    "fileName": "schutzglyphe-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/schutzglyphe-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Winziger Diener",
+    "fileName": "winziger-diener-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/winziger-diener-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Rune der Erzürnung",
+    "fileName": "rune-der-erzuernung-v1.webp",
+    "folder": "Frei nutzbare Icons · Verzauberung",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/rune-der-erzuernung-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Lebensentzug",
+    "fileName": "lebensentzug-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/lebensentzug-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Erschöpfende Berührung",
+    "fileName": "erschoepfende-beruehrung-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/erschoepfende-beruehrung-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Seelenfalle",
+    "fileName": "seelenfalle-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/seelenfalle-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Totenglocke",
+    "fileName": "totenglocke-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/totenglocke-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gedankensplitter",
+    "fileName": "gedankensplitter-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/gedankensplitter-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Strahl der Übelkeit",
+    "fileName": "strahl-der-uebelkeit-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/strahl-der-uebelkeit-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Magieentzug",
+    "fileName": "magieentzug-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/magieentzug-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Tote beleben",
+    "fileName": "tote-beleben-v1.webp",
+    "folder": "Frei nutzbare Icons · Schwarze Magie",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/tote-beleben-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Ohrwurm",
+    "fileName": "ohrwurm-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/ohrwurm-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Schrei",
+    "fileName": "schrei-v1.webp",
+    "folder": "Frei nutzbare Icons · Töne",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/schrei-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gift entdecken",
+    "fileName": "gift-entdecken-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/gift-entdecken-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Wärmesicht",
+    "fileName": "waermesicht-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/waermesicht-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Leben entdecken",
+    "fileName": "leben-entdecken-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/leben-entdecken-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Gedanken lesen",
+    "fileName": "gedanken-lesen-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/gedanken-lesen-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Mit Toten sprechen",
+    "fileName": "mit-toten-sprechen-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/mit-toten-sprechen-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Untote entdecken",
+    "fileName": "untote-entdecken-v1.webp",
+    "folder": "Frei nutzbare Icons · Erkenntnis",
+    "path": "../Magie/assets/zauberzeichen/grundzauber/untote-entdecken-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
+  },
+  {
+    "name": "Eiskalter Blick",
+    "fileName": "eiskalter-blick-v1.webp",
+    "folder": "Frei nutzbare Icons · Bezauberung",
+    "path": "../Magie/assets/zauberzeichen/schnellzauber/eiskalter-blick-v1.webp",
+    "width": 168,
+    "height": 168,
+    "ratio": "square"
   }
 ];
 globalThis.ALERIA_ICON_DIRECTORY = ALERIA_ICON_DIRECTORY;

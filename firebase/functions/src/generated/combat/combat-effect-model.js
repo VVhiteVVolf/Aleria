@@ -20,6 +20,17 @@ export function resolveCombatEffectDamageType(effect = {}, weapon = {}) {
   return (effect?.inheritWeaponDamageType ? weapon.damageType : (effect?.damageType || weapon.damageType)) || 'physisch';
 }
 
+// Pick the die at resolution time. A target can lose or regain HP after selecting the spell.
+export function resolveCombatEffectFormula(effect, actor, target) {
+  if (effect.scaling === 'hit-die-and-tenth-maximum') {
+    return { ...effect, formula: `1d${actor.hitPoints?.hitDie || 8}+${Math.ceil(actor.maximumHitPoints / 10)}` };
+  }
+  if (effect.woundedFormula && target.currentHitPoints < target.maximumHitPoints) {
+    return { ...effect, formula: effect.woundedFormula };
+  }
+  return effect;
+}
+
 function text(value, maximum = 240) {
   return String(value || '').trim().slice(0, maximum);
 }
@@ -68,9 +79,12 @@ export function normalizeCombatEffect(value = {}, index = 0) {
     target: TARGETS.has(target) ? target : 'target',
     amount: number(source.amount, 0, 0),
     ...(source.scaling === 'hit-die-and-tenth-maximum' ? { scaling: source.scaling } : {}),
+    ...(type === 'healing' && source.target === 'self' && source.scaling === 'target-hit-points-lost'
+      ? { scaling: source.scaling, ...(source.scalingFactor === 0.5 ? { scalingFactor: 0.5 } : {}) } : {}),
     ...(type === 'temporary-hit-points' && source.temporaryUntilOwnContribution === true ? { temporaryUntilOwnContribution: true } : {}),
     ...(['strength', 'dexterity', 'constitution', 'intelligence', 'wisdom', 'charisma'].includes(source.bonusAttribute) ? { bonusAttribute: source.bonusAttribute } : {}),
     formula: text(source.formula || source.amountFormula || source.damageFormula, 80),
+    ...(type === 'damage' && source.woundedFormula ? { woundedFormula: text(source.woundedFormula, 80) } : {}),
     damageType: text(source.damageType || 'physisch', 100),
     inheritWeaponDamageType: boolean(source.inheritWeaponDamageType),
     magical: boolean(source.magical),

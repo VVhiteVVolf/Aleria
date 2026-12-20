@@ -2,26 +2,6 @@ import { listSpellCatalogSchools } from '../../../AleriaAlmanach/modules/spell-c
 import { escapeSpellText as escape } from './spell-list-markup.mjs';
 import { getSpellManaCost } from '../../../AleriaAlmanach/modules/combat/combat-resource-progression.js';
 
-const restitution = {
-  volume: 'II', subtitle: 'Heilen und Wiederherstellen.',
-  intro: 'Den Lebensfaden halten. Wunden schließen. Geschädigte Kraft erneuern.<br>Das Zauberverzeichnis der gelehrten Restitution.',
-  countLabel: 'Bereiche', count: 6, sigil: 'VITA · CORPUS · LUMEN', navigation: 'Behandlungsbereiche',
-  register: 'Jede Behandlung hat ihre Grenzen. Heilung, Körperreparatur und Zustandsbehandlung werden einzeln erlernt.',
-  noticeTitle: 'Von der Heilenden Hand zur Großen Heilung',
-  notice: `Heilende Hand beginnt auf Grad I mit 2W6 und wächst bis Grad VI auf 7W6. Große Heilung ist ein eigener Zauber ab Grad VII: feste 35 TP, ${getSpellManaCost(7)} Mana sowie Aktion + Besondere Aktion. Ein geheilter Körper erhält keine verbrauchten Aktionen oder Mana zurück.`,
-  conventions: [
-    '<b>Gezielt wiederherstellen.</b> Reguläre Heilung endet am TP-Maximum. Temporäre TP sind ein eigener Vorrat; es gilt der höhere Wert, keine Addition. Kein allgemeiner Attributsbonus und keine kritische Heilung. Heilwürfel beseitigen nur dann weitere Beeinträchtigungen, wenn die Karte sie ausdrücklich nennt.',
-    '<b>Leben und Behandlung.</b> 0 TP allein bedeutet nicht Tod. Behandelbare Lebende können durch geeignete Heilzauber wieder TP erhalten; bestätigter Tod, Untote und Konstrukte sind keine gewöhnlichen Heilziele. Zustimmung, Sicht und Wirkungslinie gelten weiterhin. Arkanistenfieber, besondere Seuchen und aktive Flüche werden nicht durch eine allgemeine Krankheitsheilung aufgehoben.',
-    '<b>Zeit und Konzentration.</b> Folgende Zielbeiträge und eigene Beiträge des Zaubernden sind verschiedene Zeitgeber. Der Entstehungsbeitrag zählt nicht; zusätzliche Abschnitte eines Posts erzeugen keine weiteren Pulse. Nachheilung hat feste Grenzen. Die Karte nennt, welche Pulse, Ladungen oder Befunde gemeinsam nachgehalten werden.',
-    '<b>Rituale und Rast.</b> Ein Ritual wird erst nach der genannten Dauer als Abschluss verbucht. Genesungsschlaf bezahlt ausdrücklich beim Beginn des eigentlichen Heilschlafs. Eine kurze Rast stellt schon nach einer Stunde reguläre TP wieder her; ein Heilritual löst keine zusätzliche Rast oder Ressourcenregeneration aus.',
-    '<b>Gemeinsam mit dem Charakterbogen.</b> Die Vorlagen stehen im Archiv unter Restitution. Gelernte eigene Zauber und frühere Fassungen werden nicht automatisch ersetzt. Die Hinweise „Am Spieltisch“ benennen Befunde, Reaktionen und Folgeeffekte, die gemeinsam aufgelöst werden; eine Karte entfernt niemals still sämtliche Zustände.'
-  ],
-  pending: [
-    { id: 'rueckruf-des-letzten-funkens', name: 'Rückruf des letzten Funkens', source: 'R47', text: 'Die Grenze zwischen einem erlöschenden Leben und der Rückkehr eines Verstorbenen ist noch nicht festgelegt. Regeln zu Tod, Körper und Seele folgen.' },
-    { id: 'vollstaendige-restitution', name: 'Vollständige Restitution', source: 'R48', text: 'Körperneubildung und die Rückkehr einer Seele bleiben offene Grenzkunst. Zeitfenster, Materialien und zulässige Wiederbelebung sind noch auszuarbeiten.' }
-  ]
-};
-
 const elemente = {
   volume: 'I', subtitle: 'Die Kräfte der stofflichen Welt.',
   intro: 'Feuer bündeln. Wasser formen. Wind und Gewitter lenken.<br>Das Zauberverzeichnis der gelehrten Elementarschule.',
@@ -38,6 +18,7 @@ const elemente = {
 
 const volumes = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'];
 const mottos = {
+  restitution: 'VITA · CORPUS · LUMEN',
   verwandlung: 'FORMA · PONDUS · MUTATIO',
   entzauberung: 'NEXUS · VINCULUM · SOLUTIO',
   beschwoerung: 'VOX · LIMEN · REDITUS',
@@ -49,23 +30,34 @@ const mottos = {
   bezauberung: 'COR · ANIMUS · VOLUNTAS'
 };
 
-export function getSpellListCopy(catalog) {
+// The new volumes describe only the published cantrips. The earlier editions
+// retain their own rules and descriptions in the spell catalogue.
+const introductions = {
+  restitution: ['Verletzungen und Vergiftungen', '„Heilsame Berührung“ kostet nur eine Bonusaktion. Mit „Heilender Gefährte“ gibst du einem Verletzten 6 bis 15 TP zurück. Sterbende kannst du auch auf kurze Entfernung stabilisieren.'],
+  verwandlung: ['Leib und Material', 'Biege deine Finger durch einen Spalt, schwimme schneller oder setze einen zerbrochenen Gegenstand wieder zusammen.'],
+  entzauberung: ['Abwehr und Bann', 'Reagiere mit Schild auf einen Treffer, errichte vorab einen Schutzschild mit temporären TP oder unterbrich einen fremden Zauber.'],
+  beschwoerung: ['Geister und magische Waffen', 'Eine schwebende Hand arbeitet auf Entfernung. Ein gerufener Wolf kämpft an deiner Seite. Ein beschworenes Schwert führst du selbst.'],
+  illusion: ['Trugbilder und Geräusche', 'Eine Kiste versperrt den Blick. Ein Griff durch den Deckel verrät die Täuschung. Entscheidend ist, welchen Sinn der Zauber erreicht.'],
+  verzauberung: ['Magie in Gegenständen', 'Licht lässt sich mit einer Laterne weiterreichen. Verzauberte Steine können auch Gefährten verschießen.'],
+  'schwarze-magie': ['Entzug und Flüche', 'Grabeskälte unterbindet die Heilung eines Gegners. Lebensentzug nutzt seine verlorene Kraft, um deine Wunden zu schließen.'],
+  toene: ['Stimme, Gehör und Musik', 'Flüstere einem Gefährten vertraulich zu, schirme dich vor Geräuschen ab oder störe die Konzentration eines Magiers.'],
+  erkenntnis: ['Spuren und verborgene Gefahren', 'Prüfe ein Getränk auf Gift, bestimme die Lage einer magischen Aura oder erkenne ein Wesen hinter einer verschlossenen Tür.'],
+  bezauberung: ['Gefühle und Aufmerksamkeit', 'Du kannst jemandem Mut machen, ein aufgebrachtes Wesen besänftigen oder eine Begegnung durch deinen Blick beeinflussen.']
+};
+
+export function getSpellListCopy(catalog, sections) {
   if (catalog === 'elemente') return elemente;
-  if (catalog === 'restitution') return restitution;
-  const schools = listSpellCatalogSchools();
-  const index = schools.findIndex(entry => entry.id === catalog);
-  const school = schools[index];
-  if (!school || !mottos[catalog]) throw new Error(`Kein Band für ${catalog}`);
+  const index = listSpellCatalogSchools().findIndex(school => school.id === catalog);
+  const [subtitle, intro] = introductions[catalog];
   return {
-    volume: volumes[index], sigil: mottos[catalog],
-    subtitle: escape(school.subtitle), intro: escape(school.introduction),
-    countLabel: 'Fachgebiete', count: school.sections.length, navigation: 'Fachgebiete',
-    register: 'Die Zahl am Rand nennt die Sprüche eines Fachgebiets. Öffne einen Eintrag, um Grenzen und höhere Formen nachzulesen.',
-    noticeTitle: 'Eine Regel der Schule', notice: escape(school.guidance),
+    volume: volumes[index], sigil: mottos[catalog], subtitle: escape(subtitle), intro: escape(intro),
+    countLabel: sections.length === 1 ? 'Fachgebiet' : 'Fachgebiete', count: sections.length,
+    navigation: 'Fachgebiete', register: 'Öffne eine Karte für Wirkung, Voraussetzungen und Grenzen.',
+    noticeTitle: 'Zaubertricks und Zauber der Grade 1 bis 4',
+    notice: `Ein Zaubertrick kostet regulär ${getSpellManaCost(0)} Mana. Für die Grade 1 bis 4 fallen ${[1, 2, 3].map(getSpellManaCost).join(', ')} und ${getSpellManaCost(4)} Mana an. Die auf der Karte gezeigten Aktionen werden zusammen ausgegeben.`,
     conventions: [
-      '<b>Die höhere Form.</b> Wähle den Wirkungsgrad vor dem Wirken. Es gelten die Kosten dieser Zeile. Wo die höhere Form nur eine Angabe ändert, bleiben die übrigen Grenzen des Grundzaubers bestehen.',
-      '<b>Die Spielleitung.</b> Prüft gemeinsam das Ziel, die Voraussetzungen und den Auslöser einer Reaktion. Bei einer geführten Wirkung entscheidet die Spielleitung über die beschriebene Veränderung. Eine Schilderung allein bucht keinen zusätzlichen Schaden.',
-      '<b>Dauer und Bindung.</b> Bei einem Ritual gilt die angegebene Vorbereitungszeit. Haltet Beginn und Ende einer anhaltenden Wirkung im Beitrag fest. Bricht die Konzentration, endet die daran gebundene Wirkung.'
+      '<b>Zeit und Auslöser.</b> Bei einem reaktiven Zauber steht der Auslöser auf der Karte. Ist die Reaktion Teil der Kosten einer eigenen Aktion, wird sie beim Wirken mitbezahlt. Schließt ein Ritual erst nach der vollen Vorbereitungszeit ab. Zum späteren Lenken einer Wirkung bezahlt ihr nur die jeweils genannte Folgeaktion.',
+      '<b>Am Spieltisch.</b> Prüft Reichweite, Ziel und Voraussetzungen vor dem Wirken. Haltet die Dauer anhaltender Effekte fest. Endet die Konzentration, folgt die Wirkung der Angabe auf der Karte.'
     ], pending: []
   };
 }

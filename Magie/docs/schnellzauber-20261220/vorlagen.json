@@ -1,0 +1,570 @@
+[
+  {
+    "id": "restitution-heilsame-beruehrung",
+    "name": "Heilsame Berührung",
+    "system": "DSA 5 · Zaubertrick",
+    "original": "Heilsame Berührung",
+    "url": "https://dsa.ulisses-regelwiki.de/zaubertrick.html?zaubertrick=Heilsame+Ber%C3%BChrung",
+    "icon": "Magie/assets/zauberzeichen/restitution/r04-v1.webp"
+  },
+  {
+    "id": "restitution-sterbende-stabilisieren",
+    "name": "Sterbende stabilisieren",
+    "system": "D&D 5 · 2024 · Zaubertrick",
+    "original": "Spare the Dying",
+    "url": "https://www.dndbeyond.com/spells/2619067-spare-the-dying",
+    "icon": "Magie/assets/zauberzeichen/restitution/r01-v1.webp"
+  },
+  {
+    "id": "restitution-heilender-balsam",
+    "name": "Heilender Balsam",
+    "system": "Morrowind · 2 Magiepunkte",
+    "original": "Balynas beruhigender Balsam",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Lebensenergie_wiederherstellen",
+    "icon": "Magie/assets/zauberzeichen/restitution/r17-v1.webp"
+  },
+  {
+    "id": "restitution-gegengift",
+    "name": "Gegengift",
+    "system": "Morrowind · 5 Magiepunkte",
+    "original": "Seryns Geschenk",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Gift_neutralisieren",
+    "icon": "Magie/assets/zauberzeichen/restitution/r18-v1.webp"
+  },
+  {
+    "id": "restitution-heilender-gefaehrte",
+    "name": "Heilender Gefährte",
+    "system": "Morrowind · 3 Magiepunkte",
+    "original": "Heilender Gefährte",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Lebensenergie_wiederherstellen",
+    "icon": "Magie/assets/zauberzeichen/restitution/r45-v1.webp"
+  },
+  {
+    "id": "restitution-giftresistenz",
+    "name": "Giftresistenz",
+    "system": "Morrowind · 10 Magiepunkte",
+    "original": "Giftresistenz",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Giftresistenz",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/giftresistenz-v1.webp"
+  },
+  {
+    "id": "restitution-speisen-und-getraenke-reinigen",
+    "name": "Speisen und Getränke reinigen",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Purify Food and Drink",
+    "url": "https://www.d20srd.org/srd/spells/purifyFoodAndDrink.htm",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/speisen-und-getraenke-reinigen-v1.webp"
+  },
+  {
+    "id": "verwandlung-schlangenhaende",
+    "name": "Schlangenhände",
+    "system": "DSA 5 · Zaubertrick",
+    "original": "Schlangenhände",
+    "url": "https://dsa.ulisses-regelwiki.de/zaubertrick.html?zaubertrick=Schlangenh%C3%A4nde",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/schlangenhaende-v1.webp"
+  },
+  {
+    "id": "verwandlung-schwimmhaeute",
+    "name": "Schwimmhäute",
+    "system": "Morrowind · 2 Magiepunkte",
+    "original": "Schwimmhäute",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Flossen",
+    "icon": "Magie/assets/zauberzeichen/verwandlung/vw10-v1.webp"
+  },
+  {
+    "id": "verwandlung-ausbessern",
+    "name": "Ausbessern",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Mending",
+    "url": "https://www.d20srd.org/srd/spells/mending.htm",
+    "icon": "Magie/assets/zauberzeichen/verwandlung/vw33-v1.webp"
+  },
+  {
+    "id": "verwandlung-verschliessen",
+    "name": "Verschließen",
+    "system": "Morrowind · 1 Magiepunkt",
+    "original": "Fenricks Schlösser",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Schloss",
+    "icon": "Magie/assets/zauberzeichen/beschwoerung/be48-v1.webp"
+  },
+  {
+    "id": "verwandlung-einfaches-schloss-oeffnen",
+    "name": "Einfaches Schloss öffnen",
+    "system": "Oblivion · Novize",
+    "original": "Open Very Easy Lock",
+    "url": "https://oblivion-db.elderscrolls.top/spells/standardopen1novice/",
+    "icon": "Magie/assets/zauberzeichen/verwandlung/vw18-v1.webp"
+  },
+  {
+    "id": "verwandlung-festes-wasser",
+    "name": "Festes Wasser",
+    "system": "Morrowind · 9 Magiepunkte",
+    "original": "Festes Wasser",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Festes_Wasser",
+    "icon": "Magie/assets/zauberzeichen/verwandlung/vw04-v1.webp"
+  },
+  {
+    "id": "verwandlung-waffenfrass",
+    "name": "Waffenfraß",
+    "system": "Morrowind · 5 Magiepunkte",
+    "original": "Waffenfraß",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Waffe_aufl%C3%B6sen",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/waffenfrass-v1.webp"
+  },
+  {
+    "id": "entzauberung-hand-der-antimagie",
+    "name": "Hand der Antimagie",
+    "system": "DSA 5 · Zaubertrick",
+    "original": "Hand der Antimagie",
+    "url": "https://dsa.ulisses-regelwiki.de/zaubertrick.html?zaubertrick=Hand+der+Antimagie",
+    "icon": "Magie/assets/zauberzeichen/entzauberung/ez10-v1.webp"
+  },
+  {
+    "id": "entzauberung-geringe-entzauberung",
+    "name": "Geringe Entzauberung",
+    "system": "Oblivion · Novize",
+    "original": "Minor Dispel",
+    "url": "https://oblivion-db.elderscrolls.top/spells/standarddispelself1novice/",
+    "icon": "Magie/assets/zauberzeichen/entzauberung/ez29-v1.webp"
+  },
+  {
+    "id": "entzauberung-magieresistenz",
+    "name": "Magieresistenz",
+    "system": "Morrowind · 5 Magiepunkte",
+    "original": "Magieresistenz",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Magieresistenz",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/magieresistenz-v1.webp"
+  },
+  {
+    "id": "entzauberung-untote-vertreiben",
+    "name": "Untote vertreiben",
+    "system": "Morrowind · 5 Magiepunkte",
+    "original": "Untote vertreiben",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Untote_vertreiben",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/untote-vertreiben-v1.webp"
+  },
+  {
+    "id": "entzauberung-untote-stoeren",
+    "name": "Untote stören",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Disrupt Undead",
+    "url": "https://www.d20srd.org/srd/spells/disruptUndead.htm",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/untote-stoeren-v1.webp"
+  },
+  {
+    "id": "entzauberung-widerstand",
+    "name": "Widerstand",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Resistance",
+    "url": "https://www.d20srd.org/srd/spells/resistance.htm",
+    "icon": "Magie/assets/zauberzeichen/restitution/r40-v1.webp"
+  },
+  {
+    "id": "entzauberung-klingenbann",
+    "name": "Klingenbann",
+    "system": "D&D 5 · 2014 · Zaubertrick",
+    "original": "Blade Ward",
+    "url": "https://dnd5e.wikidot.com/spell:blade-ward",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/klingenbann-v1.webp"
+  },
+  {
+    "id": "beschwoerung-magierhand",
+    "name": "Magierhand",
+    "system": "D&D 5 · 2024 · Zaubertrick",
+    "original": "Mage Hand",
+    "url": "https://www.dndbeyond.com/spells/2619008-mage-hand",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/magierhand-v1.webp"
+  },
+  {
+    "id": "beschwoerung-beschworenes-schwert",
+    "name": "Beschworenes Schwert",
+    "system": "Skyrim · Novize",
+    "original": "Bound Sword",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  },
+  {
+    "id": "beschwoerung-klingenkranz",
+    "name": "Klingenkranz",
+    "system": "D&D 5 · Tasha · Zaubertrick",
+    "original": "Sword Burst",
+    "url": "https://dnd5e.wikidot.com/spell:sword-burst",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/klingenkranz-v1.webp"
+  },
+  {
+    "id": "beschwoerung-schutzgeist-beschwoeren",
+    "name": "Schutzgeist beschwören",
+    "system": "Skyrim · Novize",
+    "original": "Conjure Familiar",
+    "url": "https://tamrielsaga.com/spells/conjure-familiar/",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/schutzgeist-beschwoeren-v1.webp"
+  },
+  {
+    "id": "beschwoerung-beschworener-langbogen",
+    "name": "Beschworener Langbogen",
+    "system": "Morrowind · 6 Magiepunkte",
+    "original": "Beschworener Langbogen",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Beschworener_Langbogen",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/beschworener-langbogen-v1.webp"
+  },
+  {
+    "id": "beschwoerung-beschworener-schild",
+    "name": "Beschworener Schild",
+    "system": "Morrowind · 6 Magiepunkte",
+    "original": "Beschworener Schild",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Beschworener_Schild",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/beschworener-schild-v1.webp"
+  },
+  {
+    "id": "beschwoerung-ungezieferplage",
+    "name": "Ungezieferplage",
+    "system": "D&D 5 · Xanathar · Zaubertrick",
+    "original": "Infestation",
+    "url": "https://dnd5e.wikidot.com/spell:infestation",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/ungezieferplage-v1.webp"
+  },
+  {
+    "id": "illusion-kleine-illusion",
+    "name": "Kleine Illusion",
+    "system": "D&D 5 · 2024 · Zaubertrick",
+    "original": "Minor Illusion",
+    "url": "https://www.dndbeyond.com/spells/2619039-minor-illusion",
+    "icon": "Magie/assets/zauberzeichen/illusion/il03-v1.webp"
+  },
+  {
+    "id": "illusion-tanzende-lichter",
+    "name": "Tanzende Lichter",
+    "system": "D&D 5 · 2024 · Zaubertrick",
+    "original": "Dancing Lights",
+    "url": "https://www.dndbeyond.com/spells/2619058-dancing-lights",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/tanzende-lichter-v1.webp"
+  },
+  {
+    "id": "illusion-totenmaske",
+    "name": "Totenmaske",
+    "system": "DSA 5 · Zaubertrick",
+    "original": "Totenmaske",
+    "url": "https://dsa.ulisses-regelwiki.de/zaubertrick.html?zaubertrick=Totenmaske",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/totenmaske-v1.webp"
+  },
+  {
+    "id": "illusion-geistergeraeusch",
+    "name": "Geistergeräusch",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Ghost Sound",
+    "url": "https://www.d20srd.org/srd/spells/ghostSound.htm",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/geistergeraeusch-v1.webp"
+  },
+  {
+    "id": "illusion-zuflucht",
+    "name": "Zuflucht",
+    "system": "Morrowind · 3 Magiepunkte",
+    "original": "Sothas Gnade",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Zuflucht",
+    "icon": "Magie/assets/zauberzeichen/illusion/il29-v1.webp"
+  },
+  {
+    "id": "illusion-chamaeleon",
+    "name": "Chamäleon",
+    "system": "Morrowind · 13 Magiepunkte",
+    "original": "Golanars Augen-Labyrinth",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Cham%C3%A4leon",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/chamaeleon-v1.webp"
+  },
+  {
+    "id": "illusion-weinendes-auge",
+    "name": "Weinendes Auge",
+    "system": "Morrowind · 2 Magiepunkte",
+    "original": "Weinendes Auge",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Blindheit",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er08-v1.webp"
+  },
+  {
+    "id": "verzauberung-licht",
+    "name": "Licht",
+    "system": "D&D 5 · 2024 · Zaubertrick",
+    "original": "Light",
+    "url": "https://www.dndbeyond.com/spells/2618996-light",
+    "icon": "Magie/assets/zauberzeichen/verzauberung/vz25-v1.webp"
+  },
+  {
+    "id": "verzauberung-arkanes-zeichen",
+    "name": "Arkanes Zeichen",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Arcane Mark",
+    "url": "https://www.d20srd.org/srd/spells/arcaneMark.htm",
+    "icon": "Magie/assets/zauberzeichen/verzauberung/vz10-v1.webp"
+  },
+  {
+    "id": "verzauberung-zauberfeder",
+    "name": "Zauberfeder",
+    "system": "DSA 5 · Zaubertrick",
+    "original": "Zauberfeder",
+    "url": "https://dsa.ulisses-regelwiki.de/zaubertrick.html?zaubertrick=Zauberfeder",
+    "icon": "Magie/assets/zauberzeichen/verzauberung/vz41-v1.webp"
+  },
+  {
+    "id": "verzauberung-magischer-stein",
+    "name": "Magischer Stein",
+    "system": "D&D 5 · Elemental Evil · Zaubertrick",
+    "original": "Magic Stone",
+    "url": "https://www.dndbeyond.com/spells/2391-magic-stone",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/magischer-stein-v1.webp"
+  },
+  {
+    "id": "verzauberung-taschenspielerei",
+    "name": "Taschenspielerei",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Prestidigitation",
+    "url": "https://www.d20srd.org/srd/spells/prestidigitation.htm",
+    "icon": "Magie/assets/zauberzeichen/verzauberung/vz39-v1.webp"
+  },
+  {
+    "id": "verzauberung-zielsicherer-schlag",
+    "name": "Zielsicherer Schlag",
+    "system": "D&D 5 · 2024 · Zaubertrick",
+    "original": "True Strike",
+    "url": "https://www.dndbeyond.com/spells/2619204-true-strike",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/zielsicherer-schlag-v1.webp"
+  },
+  {
+    "id": "verzauberung-droehnende-klinge",
+    "name": "Dröhnende Klinge",
+    "system": "D&D 5 · Tasha · Zaubertrick",
+    "original": "Booming Blade",
+    "url": "https://dnd5e.wikidot.com/spell:booming-blade",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/droehnende-klinge-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-grabeskaelte",
+    "name": "Grabeskälte",
+    "system": "D&D 5 · 2024 · Zaubertrick",
+    "original": "Chill Touch",
+    "url": "https://www.dndbeyond.com/spells/2618965-chill-touch",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm19-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-lebensentzug",
+    "name": "Lebensentzug",
+    "system": "Oblivion · Novize",
+    "original": "Absorb Health",
+    "url": "https://oblivion-db.elderscrolls.top/spells/standardabsorbhealth1novice/",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/lebensentzug-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-erschoepfende-beruehrung",
+    "name": "Erschöpfende Berührung",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Touch of Fatigue",
+    "url": "https://www.d20srd.org/srd/spells/touchOfFatigue.htm",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/erschoepfende-beruehrung-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-uebergangen",
+    "name": "Übergangen",
+    "system": "DSA 5 · Zaubertrick",
+    "original": "Übergangen",
+    "url": "https://dsa.ulisses-regelwiki.de/zaubertrick.html?zaubertrick=%C3%9Cbergangen",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm35-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-seelenfalle",
+    "name": "Seelenfalle",
+    "system": "Morrowind · 6 Magiepunkte",
+    "original": "Seelenfalle",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Seelenfalle",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/seelenfalle-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-totenglocke",
+    "name": "Totenglocke",
+    "system": "D&D 5 · Xanathar · Zaubertrick",
+    "original": "Toll the Dead",
+    "url": "https://dnd5e.wikidot.com/spell:toll-the-dead",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/totenglocke-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-gedankensplitter",
+    "name": "Gedankensplitter",
+    "system": "D&D 5 · Tasha · Zaubertrick",
+    "original": "Mind Sliver",
+    "url": "https://dnd5e.wikidot.com/spell:mind-sliver",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/gedankensplitter-v1.webp"
+  },
+  {
+    "id": "toene-botschaft",
+    "name": "Botschaft",
+    "system": "D&D 5 · 2024 · Zaubertrick",
+    "original": "Message",
+    "url": "https://www.dndbeyond.com/spells/2619034-message",
+    "icon": "Magie/assets/zauberzeichen/toene/to03-v1.webp"
+  },
+  {
+    "id": "toene-geraeuschschutz",
+    "name": "Geräuschschutz",
+    "system": "DSA 5 · Zaubertrick",
+    "original": "Geräuschschutz",
+    "url": "https://dsa.ulisses-regelwiki.de/zaubertrick.html?zaubertrick=Ger%C3%A4uschschutz",
+    "icon": "Magie/assets/zauberzeichen/toene/to23-v1.webp"
+  },
+  {
+    "id": "toene-ohrwurm",
+    "name": "Ohrwurm",
+    "system": "Morrowind · 6 Magiepunkte",
+    "original": "Ohrwurm",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:L%C3%A4rm",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/ohrwurm-v1.webp"
+  },
+  {
+    "id": "toene-begleitmusik",
+    "name": "Begleitmusik",
+    "system": "DSA 5 · Zaubertrick",
+    "original": "Hintergrundmusik",
+    "url": "https://dsa.ulisses-regelwiki.de/zaubertrick.html?zaubertrick=Hintergrundmusik",
+    "icon": "Magie/assets/zauberzeichen/toene/to25-v1.webp"
+  },
+  {
+    "id": "toene-instrument-beschwoeren",
+    "name": "Instrument beschwören",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Summon Instrument",
+    "url": "https://www.d20srd.org/srd/spells/summonInstrument.htm",
+    "icon": "Magie/assets/zauberzeichen/toene/to38-v1.webp"
+  },
+  {
+    "id": "toene-boshafter-spott",
+    "name": "Boshafter Spott",
+    "system": "D&D 5 · 2024 · Zaubertrick",
+    "original": "Vicious Mockery",
+    "url": "https://www.dndbeyond.com/spells/2619216-vicious-mockery",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm29-v1.webp"
+  },
+  {
+    "id": "toene-thaumaturgie",
+    "name": "Thaumaturgie",
+    "system": "D&D 5 · 2024 · Zaubertrick",
+    "original": "Thaumaturgy",
+    "url": "https://www.dndbeyond.com/spells/2619174-thaumaturgy",
+    "icon": "Magie/assets/zauberzeichen/toene/to06-v1.webp"
+  },
+  {
+    "id": "erkenntnis-magie-entdecken",
+    "name": "Magie entdecken",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Detect Magic",
+    "url": "https://www.d20srd.org/srd/spells/detectMagic.htm",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er15-v1.webp"
+  },
+  {
+    "id": "erkenntnis-magische-schrift-lesen",
+    "name": "Magische Schrift lesen",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Read Magic",
+    "url": "https://www.d20srd.org/srd/spells/readMagic.htm",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er20-v1.webp"
+  },
+  {
+    "id": "erkenntnis-gift-entdecken",
+    "name": "Gift entdecken",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Detect Poison",
+    "url": "https://www.d20srd.org/srd/spells/detectPoison.htm",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/gift-entdecken-v1.webp"
+  },
+  {
+    "id": "erkenntnis-waermesicht",
+    "name": "Wärmesicht",
+    "system": "DSA 5 · Zaubertrick",
+    "original": "Warmes Blut",
+    "url": "https://dsa.ulisses-regelwiki.de/zaubertrick.html?zaubertrick=Warmes+Blut",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/waermesicht-v1.webp"
+  },
+  {
+    "id": "erkenntnis-leben-entdecken",
+    "name": "Leben entdecken",
+    "system": "Oblivion · Novize",
+    "original": "Minor Life Detection",
+    "url": "https://www.tesguides.com/tes4/classes/skills/mysticism.htm",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/leben-entdecken-v1.webp"
+  },
+  {
+    "id": "erkenntnis-schluessel-entdecken",
+    "name": "Schlüssel entdecken",
+    "system": "Morrowind · 5 Magiepunkte",
+    "original": "Tevrals Gefühl",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Schl%C3%BCssel_entdecken",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er37-v1.webp"
+  },
+  {
+    "id": "erkenntnis-nachtsicht",
+    "name": "Nachtsicht",
+    "system": "Morrowind · 6 Magiepunkte",
+    "original": "Infravision",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Infravision",
+    "icon": "Magie/assets/zauberzeichen/verwandlung/vw11-v1.webp"
+  },
+  {
+    "id": "erkenntnis-norden-finden",
+    "name": "Norden finden",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Know Direction",
+    "url": "https://www.d20srd.org/srd/spells/knowDirection.htm",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er30-v1.webp"
+  },
+  {
+    "id": "bezauberung-einnehmender-blick",
+    "name": "Einnehmender Blick",
+    "system": "Oblivion · Novize",
+    "original": "Alluring Gaze",
+    "url": "https://oblivion-db.elderscrolls.top/spells/standardcharmtarget1novice/",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz01-v1.webp"
+  },
+  {
+    "id": "bezauberung-beruhigende-beruehrung",
+    "name": "Beruhigende Berührung",
+    "system": "Oblivion · Novize",
+    "original": "Soothing Touch",
+    "url": "https://www.tesguides.com/tes4/classes/skills/illusion.htm",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz02-v1.webp"
+  },
+  {
+    "id": "bezauberung-heldenmut",
+    "name": "Heldenmut",
+    "system": "Skyrim · Novize",
+    "original": "Courage",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Heldenmut",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz21-v1.webp"
+  },
+  {
+    "id": "bezauberung-eiskalter-blick",
+    "name": "Eiskalter Blick",
+    "system": "DSA 5 · Zaubertrick",
+    "original": "Eiskalter Blick",
+    "url": "https://dsa.ulisses-regelwiki.de/zaubertrick.html?zaubertrick=Eiskalter+Blick",
+    "icon": "Magie/assets/zauberzeichen/schnellzauber/eiskalter-blick-v1.webp"
+  },
+  {
+    "id": "bezauberung-wiegenlied",
+    "name": "Wiegenlied",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Lullaby",
+    "url": "https://www.d20srd.org/srd/spells/lullaby.htm",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz12-v1.webp"
+  },
+  {
+    "id": "bezauberung-erzuernende-beruehrung",
+    "name": "Erzürnende Berührung",
+    "system": "Morrowind · 3 Magiepunkte",
+    "original": "Erzürnende Berührung",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Humanoiden_erz%C3%BCrnen",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz11-v1.webp"
+  },
+  {
+    "id": "bezauberung-benommenheit",
+    "name": "Benommenheit",
+    "system": "D&D 3.5 · Grad 0",
+    "original": "Daze",
+    "url": "https://www.d20srd.org/srd/spells/daze.htm",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz10-v1.webp"
+  }
+]

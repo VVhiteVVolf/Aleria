@@ -1,5 +1,5 @@
-import { getConditionClockContributors } from '../combat/combat-condition-duration.js';
-import { replacesRuntimeCondition } from '../combat/combat-condition-lifecycle.js';
+import { getConditionClockContributors, normalizeRuntimeCondition } from '../combat/combat-condition-duration.js';
+import { refreshRuntimeCondition, replacesRuntimeCondition } from '../combat/combat-condition-lifecycle.js';
 
 export function criticalConditionIds(states) {
   return new Map([...states].map(([id, state]) => [id, new Set((state.temporaryConditions || []).map(c => c.id))]));
@@ -104,4 +104,24 @@ export function grantCriticalTemporaryHitPoints(state, consequence) {
 export function releaseCriticalTemporaryOwnership(conditions, before, after) {
   return after.temporary > before.temporary
     ? conditions.map(c => ownsExpiringTemporaryHitPoints(c) ? releaseTemporaryOwner(c) : c) : conditions;
+}
+
+// Only the winning pool owns its clock. A tie can refresh that same source,
+// never take ownership of another spell's temporary hit points.
+export function trackTemporaryHitPoints(conditions, applied, effect, sourceActorId, createId) {
+  const { before, after, offered } = applied;
+  const remaining = releaseCriticalTemporaryOwnership(conditions, before, after);
+  const template = effect.condition;
+  const legacy = effect.temporaryUntilOwnContribution;
+  if (!legacy && template?.durationModel?.kind !== 'actor-comments') return remaining;
+  const sourceConditionId = template?.id || effect.id;
+  const refresh = !legacy && offered > 0 && offered === before.temporary && remaining.some(condition =>
+    condition.temporaryHitPointsOwner && condition.sourceActorId === sourceActorId &&
+    condition.sourceConditionId === sourceConditionId);
+  if (!refresh && after.temporary <= before.temporary) return remaining;
+  return refreshRuntimeCondition(remaining, normalizeRuntimeCondition({
+    id: `${sourceConditionId}-${createId()}`, sourceConditionId, sourceActorId,
+    name: template?.name || 'Deckung des stillen Tiefwassers', temporaryHitPointsOwner: true,
+    durationModel: template?.durationModel || { kind: 'actor-comments', remainingActorComments: 1 }
+  }));
 }

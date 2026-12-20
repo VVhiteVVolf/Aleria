@@ -5,6 +5,8 @@ const SOURCE_ARCHIVE_ROOTS = [
   'Markt/Legacy/',
   'Magie/docs/zauberzeichen-20261218/',
   'Magie/docs/zauberzeichen-20261220/',
+  'Magie/docs/grundzauber-20261220/',
+  'Magie/docs/schnellzauber-20261220/',
   'Charakter Archiv Exporte/Ortsabgleich-20261220/',
   'Charakter Archiv Exporte/Clogwyn-20261220/',
   'Charakter Archiv Exporte/Craig-20261220/',

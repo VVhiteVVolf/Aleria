@@ -48,12 +48,12 @@ test('Schulwahl priorisiert und filtert alle Grade ohne andere Schulen zu sperre
   choose(plan, { developmentSchool: 'toene' });
   const spells = getLearningChoices(profile, plan, 'spell');
   const sorted = filterLearningChoices(spells, {});
-  assert.equal(sorted.length, 598);
-  assert.equal(sorted.findIndex(row => !row.mastered), 96);
-  assert.equal(filterLearningChoices(spells, { school: 'mastered' }).length, 96);
-  assert.equal(filterLearningChoices(spells, { school: 'illusion', grade: '0', search: 'falsche groschen' }).length, 1);
-  assert.ok(filterLearningChoices(spells, { search: 'toene' }).length >= 48);
-  const foreign = filterLearningChoices(spells, { school: 'beschwoerung', grade: '10' })[0];
+  assert.equal(sorted.length, 316);
+  assert.equal(sorted.findIndex(row => !row.mastered), 38);
+  assert.equal(filterLearningChoices(spells, { school: 'mastered' }).length, 38);
+  assert.equal(filterLearningChoices(spells, { school: 'illusion', grade: '0', search: 'kleine illusion' }).length, 1);
+  assert.ok(filterLearningChoices(spells, { search: 'toene' }).length >= 7);
+  const foreign = filterLearningChoices(spells, { school: 'elemente', grade: '9' })[0];
   choose(plan, { developmentSpell: foreign.id });
   assert.equal(previewCharacterLevelUp(profile, plan).profile.magic.spells[0].catalogReference.id, foreign.id);
   assert.match(renderLearningRow(sorted[0]), /is-mastered/);

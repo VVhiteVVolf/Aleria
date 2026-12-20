@@ -13,13 +13,13 @@ import { getCharacterSpellPresentation } from '../modules/characters/character-s
 import { getCombatDamagePreview } from '../modules/combat/combat-action-estimates.js';
 import { renderCombatEvaluation } from '../modules/combat/ui/combat-ui.js';
 
-const entries = listSpellCatalogEntries({ catalog: 'restitution' });
+const entries = listSpellCatalogEntries({ catalog: 'restitution', revision: 1 });
 const reference = JSON.parse(await readFile(new URL('../../Charakter%20Archiv%20Exporte/rhiannon-draig.json', import.meta.url), 'utf8')).character;
 function actorFor(slug, castLevel) {
   const character = structuredClone(reference);
   character.id = 'restitution-test-caster'; character.name = 'Restitutionsgelehrte';
   character.combatProfile.progression.level = 20;
-  const spell = createCatalogSpell(`restitution-${slug}`);
+  const spell = createCatalogSpell(`restitution-${slug}`, { revision: 1 });
   character.combatProfile.magic.spells = [spell];
   const actor = resolveCombatProfile(character, { segmentKind: 'spell', actionId: `spell:${spell.id}`, castLevel });
   actor.resources = actor.resources.map(resource => ({ ...resource, current: resource.maximum }));
@@ -42,20 +42,20 @@ function dice(total = 8) {
   };
 }
 
-test('Restitution has 46 independent spells, 18 complete forms and a full set of illustrated icons', async () => {
+test('Restitution v1 has 46 independent spells, 18 complete forms and a full set of illustrated icons', async () => {
   assert.equal(entries.length, 46);
   assert.equal(new Set(entries.map(entry => entry.id)).size, 46);
   assert.equal(entries.reduce((sum, entry) => sum + entry.forms.length, 0), 18);
   assert.equal(entries.filter(entry => entry.iconPath).length, 46);
-  assert.equal(listSpellCatalogEntries().length, 120, 'legacy default is still Elemente');
+  assert.equal(listSpellCatalogEntries().length, 124, 'legacy default is still Elemente');
   assert.equal(listSpellCatalogEntries({ catalog: 'elemente', revision: 1 }).length, 72);
-  assert.deepEqual(listSpellCatalogEntries({ catalog: 'restitution', revision: 2 }), []);
+  assert.deepEqual(listSpellCatalogEntries({ catalog: 'restitution', revision: 3 }), []);
   assert.equal(getSpellCatalogEntry('restitution-vollstaendige-restitution'), null);
   for (const entry of entries) {
     assert.ok(entry.effect && entry.limits && entry.requirements);
     if (entry.iconPath) await access(new URL(`../../${entry.iconPath}`, import.meta.url));
     for (const form of [entry, ...entry.forms]) {
-      const spell = createCatalogSpell(entry.id, { level: form.level });
+      const spell = createCatalogSpell(entry.id, { revision: 1, level: form.level });
       assert.equal(spell.manaCost, getSpellManaCost(form.level));
       assert.deepEqual(spell.costs.filter(cost => cost.resourceId !== 'mana-focus').map(cost => cost.resourceId), form.actionIds);
       assert.ok(spell.effects.length);
@@ -68,18 +68,18 @@ test('Restitution has 46 independent spells, 18 complete forms and a full set of
 
 test('archive references survive learning and serialization without replacing a same-name personal spell', () => {
   const archive = buildSpellCatalogArchiveEntries().map(normalizeCharacterArchiveEntry);
-  assert.equal(archive.filter(entry => entry.data.school === 'Restitution').length, 46);
-  const template = archive.find(entry => entry.data.catalogReference?.id === 'restitution-heilende-hand');
+  assert.equal(archive.filter(entry => entry.data.school === 'Restitution').length, 19);
+  const template = archive.find(entry => entry.data.catalogReference?.id === 'restitution-heilsame-beruehrung');
   const index = createCharacterArchiveIndex(archive);
-  assert.equal(queryCharacterArchive(index, { kind: 'spell', search: 'restitution' }).length, 46);
-  assert.deepEqual(queryCharacterArchive(index, { kind: 'spell', search: 'restitution-heilende-hand' }).map(entry => entry.id), [template.id]);
+  assert.equal(queryCharacterArchive(index, { kind: 'spell', search: 'restitution' }).length, 19);
+  assert.deepEqual(queryCharacterArchive(index, { kind: 'spell', search: 'restitution-heilsame-beruehrung' }).map(entry => entry.id), [template.id]);
   const learned = createCharacterArchiveProfileItem(template, 'magic.spells');
   assert.notEqual(learned.id, template.data.id);
-  const own = { id: 'old-healing', name: 'Heilende Hand', level: 1, effects: [{ type: 'healing', amount: 3, on: 'always' }] };
+  const own = { id: 'old-healing', name: 'Heilsame Berührung', level: 1, effects: [{ type: 'healing', amount: 3, on: 'always' }] };
   const profile = sanitizeCharacterCombatProfile(JSON.parse(JSON.stringify({ magic: { spells: [own, learned] } })));
   assert.equal(profile.magic.spells[0].catalogReference, undefined);
   assert.equal(profile.magic.spells[0].effects[0].amount, 3);
-  assert.deepEqual(profile.magic.spells[1].catalogReference, { id: 'restitution-heilende-hand', revision: 1 });
+  assert.deepEqual(profile.magic.spells[1].catalogReference, { id: 'restitution-heilsame-beruehrung', revision: 2 });
   assert.equal(profile.magic.spells[1].id, learned.id);
   const missing = { ...own, catalogReference: { id: 'restitution-missing', revision: 9 } };
   assert.deepEqual(resolveCatalogSpellSnapshot(missing), missing);
@@ -109,7 +109,7 @@ test('higher healing forms replace amounts, action costs and descriptions in com
   assert.equal(actor.selectedAction.effects[0].formula, '6d6');
   assert.deepEqual(actor.resourceCosts.map(cost => [cost.resourceId, cost.amount]), [['action',1],['special-action',1],['mana-focus',9]]);
   assert.equal(getCombatDamagePreview(actor), null);
-  const text = getCharacterSpellPresentation(createCatalogSpell('restitution-heilende-hand'));
+  const text = getCharacterSpellPresentation(createCatalogSpell('restitution-heilende-hand', { revision: 1 }));
   assert.match(text.damage.label, /2W6 Heilung/);
   assert.match(text.higherForms.at(-1), /11 Mana.*7W6/);
   assert.match(text.catalogHref, /Magie\/restitution\/index.html#restitution-heilende-hand/);

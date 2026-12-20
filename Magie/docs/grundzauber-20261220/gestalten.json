@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: an emerald spider walking on the side of a vertical brick wall; two upright silhouettes of the same person one large sage green and a tiny one in gold with a small double arrow between them; a stiff stone grey statue of a person arms tight against body, sapphire facets on legs; a profile half ivory human face half russet wolf face for animal transformation.\nRow 2 left to right: a silver arrow bouncing off a curved blue magic shield; white radiant circle in perspective with a small skull retreating upwards; a single sharp steel battle axe edged with cobalt ghost fire; a full silver cobweb against a dark blue circular field.\nRow 3 left to right: a spectral sapphire steel breastplate with a gold collar; a fiery orange humanoid spirit emerging from swirling flames with its two arms raised; the head and neck of a pale spectral horse with silver blue streaming mane; a hulking icy humanoid spirit made of jagged light blue ice crystals.\nRow 4 left to right: three black-purple octopus tentacles writhing up from black smoke; an open fan of distinct vermilion, gold, green and blue magic rays; a lavender and golden hypnotic spiral dotted with stars on dark indigo; a fearsome purple specter with two white glowing eyes and clawed hands rising from shadow.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/grundzauber-20261220/originals/gestalten-v1.png",
+    "sha256": "d74dcceb0409de99d80dab00b974cb9d7c3b82d386266c78effb0ead187cccb7",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "spinnenklettern",
+      "motif": "an emerald spider walking on the side of a vertical brick wall",
+      "file": "Magie/assets/zauberzeichen/grundzauber/spinnenklettern-v1.webp",
+      "crop": [
+        37,
+        36,
+        272,
+        276
+      ],
+      "sha256": "7ff0c0f359a1e132adcaddea53c11dd97a9c5bb5aee5a49153046906a22a582b"
+    },
+    {
+      "id": "groessenwandel",
+      "motif": "two upright silhouettes of the same person one large sage green and a tiny one in gold with a small double arrow between them",
+      "file": "Magie/assets/zauberzeichen/grundzauber/groessenwandel-v1.webp",
+      "crop": [
+        336,
+        36,
+        274,
+        275
+      ],
+      "sha256": "4a62abbb7665b6711d20e63b1326c5ad254e20ae5eed06f03047e31d42b301e2"
+    },
+    {
+      "id": "paralysis",
+      "motif": "a stiff stone grey statue of a person arms tight against body, sapphire facets on legs",
+      "file": "Magie/assets/zauberzeichen/grundzauber/paralysis-v1.webp",
+      "crop": [
+        637,
+        36,
+        274,
+        276
+      ],
+      "sha256": "8256a1cec4f5393f2587db44d69f12d1a23485d67abddec270368790d3be5179"
+    },
+    {
+      "id": "tiergestalt",
+      "motif": "a profile half ivory human face half russet wolf face for animal transformation",
+      "file": "Magie/assets/zauberzeichen/grundzauber/tiergestalt-v1.webp",
+      "crop": [
+        939,
+        36,
+        273,
+        276
+      ],
+      "sha256": "6df03218f5ff590cfc55855dc650f9d95de266c0c2c76bccdfc5b169d34a361d"
+    },
+    {
+      "id": "schild",
+      "motif": "a silver arrow bouncing off a curved blue magic shield",
+      "file": "Magie/assets/zauberzeichen/grundzauber/schild-v1.webp",
+      "crop": [
+        37,
+        337,
+        273,
+        276
+      ],
+      "sha256": "1915324ac5194f3ec502cc69c11e9c1bbbee9fb88fdf27b7f7ca4bf507e0a7ec"
+    },
+    {
+      "id": "schutzzirkel",
+      "motif": "white radiant circle in perspective with a small skull retreating upwards",
+      "file": "Magie/assets/zauberzeichen/grundzauber/schutzzirkel-v1.webp",
+      "crop": [
+        337,
+        337,
+        272,
+        276
+      ],
+      "sha256": "6c4adace53146e75c30151d3884ea5efc6e7a8f97264f4c8c0ac5df6fbea88bb"
+    },
+    {
+      "id": "beschworene-kriegsaxt",
+      "motif": "a single sharp steel battle axe edged with cobalt ghost fire",
+      "file": "Magie/assets/zauberzeichen/grundzauber/beschworene-kriegsaxt-v1.webp",
+      "crop": [
+        637,
+        337,
+        274,
+        276
+      ],
+      "sha256": "0a2042c7d59e1cfd9920791fb3b6683354768f35c8d8422d7960c345b7d3aab7"
+    },
+    {
+      "id": "spinnennetz",
+      "motif": "a full silver cobweb against a dark blue circular field",
+      "file": "Magie/assets/zauberzeichen/grundzauber/spinnennetz-v1.webp",
+      "crop": [
+        938,
+        337,
+        274,
+        276
+      ],
+      "sha256": "46641041ca6ea3102f7f15ae84f80cbbbd7a1f265a57e01d3f164e085e85bf8c"
+    },
+    {
+      "id": "beschworener-kuerass",
+      "motif": "a spectral sapphire steel breastplate with a gold collar",
+      "file": "Magie/assets/zauberzeichen/grundzauber/beschworener-kuerass-v1.webp",
+      "crop": [
+        36,
+        637,
+        273,
+        277
+      ],
+      "sha256": "e47ffe0e11975f7ed097cbfdb8a023d12a1180f7d56b548e7490f8436223c1d3"
+    },
+    {
+      "id": "feuergeist",
+      "motif": "a fiery orange humanoid spirit emerging from swirling flames with its two arms raised",
+      "file": "Magie/assets/zauberzeichen/grundzauber/feuergeist-v1.webp",
+      "crop": [
+        337,
+        637,
+        274,
+        277
+      ],
+      "sha256": "61388e9dc948fd2fcbe9d340c4750a032ae47c132c43d7eafc7d3639cb09adeb"
+    },
+    {
+      "id": "phantomross",
+      "motif": "the head and neck of a pale spectral horse with silver blue streaming mane",
+      "file": "Magie/assets/zauberzeichen/grundzauber/phantomross-v1.webp",
+      "crop": [
+        637,
+        637,
+        274,
+        277
+      ],
+      "sha256": "9e56df447735880262a634a65d1421c86f63c3a8c2b4ef2548b3f78a5a5485cf"
+    },
+    {
+      "id": "frostgeist",
+      "motif": "a hulking icy humanoid spirit made of jagged light blue ice crystals",
+      "file": "Magie/assets/zauberzeichen/grundzauber/frostgeist-v1.webp",
+      "crop": [
+        939,
+        637,
+        273,
+        277
+      ],
+      "sha256": "53da3a4b2fd9010c64929c20a5b70c54a594838a37b1a91ee1f7a62d2f75c576"
+    },
+    {
+      "id": "schwarze-tentakel",
+      "motif": "three black-purple octopus tentacles writhing up from black smoke",
+      "file": "Magie/assets/zauberzeichen/grundzauber/schwarze-tentakel-v1.webp",
+      "crop": [
+        36,
+        938,
+        274,
+        277
+      ],
+      "sha256": "c10fd869b924879ebd02e29cba793c0027637eef4b5a4d83eee4776e019f61ea"
+    },
+    {
+      "id": "farbspray",
+      "motif": "an open fan of distinct vermilion, gold, green and blue magic rays",
+      "file": "Magie/assets/zauberzeichen/grundzauber/farbspray-v1.webp",
+      "crop": [
+        336,
+        938,
+        275,
+        277
+      ],
+      "sha256": "3c253583989586d4bf1cab30c04348d5769291f54edd3e66522a2203e434246d"
+    },
+    {
+      "id": "hypnotisches-muster",
+      "motif": "a lavender and golden hypnotic spiral dotted with stars on dark indigo",
+      "file": "Magie/assets/zauberzeichen/grundzauber/hypnotisches-muster-v1.webp",
+      "crop": [
+        637,
+        938,
+        274,
+        277
+      ],
+      "sha256": "75e5f955a4185c0d29a2ad74b5a2c84768a29a9ca9b4de99a93a634edfc02157"
+    },
+    {
+      "id": "toedliches-phantom",
+      "motif": "a fearsome purple specter with two white glowing eyes and clawed hands rising from shadow",
+      "file": "Magie/assets/zauberzeichen/grundzauber/toedliches-phantom-v1.webp",
+      "crop": [
+        939,
+        939,
+        274,
+        276
+      ],
+      "sha256": "16a86ee621ad17a614cd588262cf8eb40116216176fe5cd95056d290618b6224"
+    }
+  ]
+}

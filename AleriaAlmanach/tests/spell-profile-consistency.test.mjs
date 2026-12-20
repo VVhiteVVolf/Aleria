@@ -127,11 +127,15 @@ for (const revision of [1, 2]) test(`Katalogfassung ${revision}: alle Formen üb
       assert.equal(preview == null, form.damage.length === 0, context);
       const gradeSpell = createCatalogSpell(entry.id, { revision, level: form.level });
       const card = getCharacterSpellPresentation(gradeSpell, character.combatProfile);
-      if (preview) assert.equal(card.damage.label, `${preview.notation.toUpperCase().replaceAll('D', 'W')} · ${preview.damageType}`, context);
+      if (preview) {
+        const dice = preview.notation.toUpperCase().replaceAll('D', 'W');
+        assert.equal(card.damage.label, form.summary || `${dice} · ${preview.damageType}`, context);
+        assert.ok(card.damage.label.includes(dice) && card.damage.label.includes(preview.damageType), context);
+      }
       const service = new CombatResolutionService(new SeededCombatDice(1, 10));
       if (entry.channelComments > 1) actor.channeling = { actionId: actor.profileActionId, progress: entry.channelComments - 1,
         requiredComments: entry.channelComments, lastProgressCommentKey: 'earlier' };
-      const result = await service.resolveAttack({ actor, target }, { rulePeriods: { comment: 'completion' } });
+      const result = await service.resolveAttack({ actor, target: entry.selfOnly ? actor : target }, { rulePeriods: { comment: 'completion' } });
       assert.equal(result.effectResults.filter(effect => effect.effect.type === 'damage').length, form.damage.length, context);
       for (const cost of actor.resourceCosts) {
         const before = result.actorResourceSnapshot.before.find(resource => resource.id === cost.resourceId);

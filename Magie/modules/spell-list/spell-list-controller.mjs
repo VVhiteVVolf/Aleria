@@ -10,7 +10,7 @@ function initializeSpellList(root) {
     const terms = normalize(values.get('search')).trim().split(/\s+/).filter(Boolean);
     for (const card of cards) {
       const matches = terms.every(term => normalize(card.dataset.search).includes(term));
-      card.hidden = !matches || (values.get('grade') !== 'all' && card.dataset.grade !== values.get('grade'))
+      card.hidden = !matches || (values.has('grade') && values.get('grade') !== 'all' && card.dataset.grade !== values.get('grade'))
         || (values.get('role') !== 'all' && card.dataset.role !== values.get('role'))
         || (values.has('delivery') && values.get('delivery') !== 'all' && card.dataset.delivery !== values.get('delivery'))
         || (values.has('concentration') && values.get('concentration') !== 'all' && card.dataset.concentration !== values.get('concentration'));
@@ -20,8 +20,22 @@ function initializeSpellList(root) {
     root.querySelector('[data-role="result-count"]').textContent = `${count} Zauber im Verzeichnis`;
     root.querySelector('[data-role="empty"]').hidden = count !== 0;
   }
-  function openLinkedSpell() {
-    const card = cards.find(entry => `#${entry.id}` === location.hash);
+  async function openLinkedSpell() {
+    root.querySelector('[data-earlier-spell]')?.remove();
+    const id = location.hash.slice(1);
+    const school = document.body.dataset.school;
+    let card = cards.find(entry => entry.id === id);
+    if (!card && school !== 'elemente' && id.startsWith(school + '-')) {
+      const { renderEarlierSpell } = await import('./spell-list-template.mjs');
+      if (location.hash.slice(1) !== id) return;
+      const html = renderEarlierSpell(id, school);
+      if (!html) return;
+      const earlier = document.createElement('section');
+      earlier.dataset.earlierSpell = '';
+      earlier.innerHTML = '<h2>Archivfassung für gelernte Zauber</h2>' + html;
+      root.querySelector('.spell-register-layout').before(earlier);
+      card = earlier.querySelector('[data-spell]');
+    }
     if (!card) return;
     form.reset(); filter(); card.open = true;
     requestAnimationFrame(() => card.scrollIntoView({ block: 'start' }));
@@ -37,7 +51,7 @@ function initializeSpellList(root) {
     if (!button) return;
     if (button.dataset.action === 'reset-filters') { form.reset(); filter(); }
     if (button.dataset.action === 'collapse-spells') {
-      cards.forEach(card => { card.open = false; });
+      root.querySelectorAll('[data-spell]').forEach(card => { card.open = false; });
       root.querySelectorAll('.spell-pending').forEach(section => { section.open = false; });
     }
     if (button.dataset.action === 'copy-spell-link') {

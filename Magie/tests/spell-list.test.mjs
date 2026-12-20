@@ -4,13 +4,13 @@ import { readFile, access } from 'node:fs/promises';
 import { listSpellCatalogEntries } from '../../AleriaAlmanach/modules/spell-catalog/spell-catalog.js';
 import { renderSpellListPage } from '../modules/spell-list/spell-list-template.mjs';
 
-test('learned Elemente page stays generated from the current catalog with 120 links and seven sections', async () => {
+test('learned Elemente page stays generated from the current catalog with 124 links and seven sections', async () => {
   const pageUrl = new URL('../elemente/index.html', import.meta.url);
   const page = await readFile(pageUrl,'utf8');
   assert.equal(page, renderSpellListPage(listSpellCatalogEntries()));
-  assert.equal((page.match(/data-spell data-section=/g)||[]).length,120);
+  assert.equal((page.match(/data-spell data-section=/g)||[]).length,124);
   assert.equal((page.match(/data-spell-section aria-labelledby=/g)||[]).length,7);
-  assert.equal((page.match(/\?zauberkatalog=(?:elementarismus|elemente)-/g)||[]).length,120);
+  assert.equal((page.match(/\?zauberkatalog=(?:elementarismus|elemente)-/g)||[]).length,124);
   assert.match(page, /<h1>Elemente<\/h1>/);
   assert.match(page, /Magie \/ Die gelehrten Schulen/);
   assert.doesNotMatch(page, /druidic\/|Die druidischen Wege|unter Elementarismus/);

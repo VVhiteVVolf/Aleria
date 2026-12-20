@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a broad steel sword with two bright golden four-point stars sparkling next to its keen edge; an upright sword split between orange flames and jagged blue ice on opposite sides; a round stone seal engraved with a luminous geometric sapphire star; a tiny enchanted walking teapot with arms and legs made of brass.\nRow 2 left to right: an angry scarlet staring eye inside a flaming golden triangular magic seal; a lurid poison-green ray fired from lower left with 3 sickly droplets at the impact point; a cobalt blue drop of magic being pulled out of an ivory hand into a dark violet vortex; an ivory skeletal hand reaching up through brown earth beside a tombstone.\nRow 3 left to right: a face in profile left to right shouting three widening orange sound waves; an ivory skull on dark blue with its jaw open and gold sound waves coming out; an upright ivory skull with a large luminous blue eye hovering overhead; two overlapping profiles one violet one ivory with a small bright golden spark between the foreheads.\nRow 4 left to right: a single sharp diagonal light blue ice dagger with small flying frost splinters; a large rolling sphere of fire with a golden core and trailing curved red flame streaks; three clearly separate small burning rocks with bright orange tails flying diagonally downwards in parallel; a round clear turquoise sphere of swirling water with a curled white wave and two droplets.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/grundzauber-20261220/originals/wirkungen-v1.png",
+    "sha256": "e196b017dd874ceef446c06d600496706fc6bc1d911413547e75c3487b89456e",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "magische-waffe",
+      "motif": "a broad steel sword with two bright golden four-point stars sparkling next to its keen edge",
+      "file": "Magie/assets/zauberzeichen/grundzauber/magische-waffe-v1.webp",
+      "crop": [
+        37,
+        38,
+        264,
+        272
+      ],
+      "sha256": "d833a7adf1a2b6c08983b8af5fe91f0dcd4d6ab3b0bb34ac7d231c7513ef1286"
+    },
+    {
+      "id": "elementarwaffe",
+      "motif": "an upright sword split between orange flames and jagged blue ice on opposite sides",
+      "file": "Magie/assets/zauberzeichen/grundzauber/elementarwaffe-v1.webp",
+      "crop": [
+        335,
+        38,
+        267,
+        273
+      ],
+      "sha256": "f7854787f3ebfbdcd478979f4e7f4eedb30de901c7174e956b6f5979c79b6121"
+    },
+    {
+      "id": "schutzglyphe",
+      "motif": "a round stone seal engraved with a luminous geometric sapphire star",
+      "file": "Magie/assets/zauberzeichen/grundzauber/schutzglyphe-v1.webp",
+      "crop": [
+        633,
+        39,
+        269,
+        269
+      ],
+      "sha256": "36c2bb1d787de23bae8d1ce9c4f0f720187b2b6cf814176ef1ee60926a4fabcc"
+    },
+    {
+      "id": "winziger-diener",
+      "motif": "a tiny enchanted walking teapot with arms and legs made of brass",
+      "file": "Magie/assets/zauberzeichen/grundzauber/winziger-diener-v1.webp",
+      "crop": [
+        939,
+        40,
+        270,
+        271
+      ],
+      "sha256": "6a3e60c717c6948832c7fc429edb054aa3d283754660696cfc742efcb4c12fba"
+    },
+    {
+      "id": "rune-der-erzuernung",
+      "motif": "an angry scarlet staring eye inside a flaming golden triangular magic seal",
+      "file": "Magie/assets/zauberzeichen/grundzauber/rune-der-erzuernung-v1.webp",
+      "crop": [
+        37,
+        330,
+        266,
+        276
+      ],
+      "sha256": "3043c781603b61acf63d84a5b109f99a1a78472d9d8a3eb163824abf6af631d4"
+    },
+    {
+      "id": "strahl-der-uebelkeit",
+      "motif": "a lurid poison-green ray fired from lower left with 3 sickly droplets at the impact point",
+      "file": "Magie/assets/zauberzeichen/grundzauber/strahl-der-uebelkeit-v1.webp",
+      "crop": [
+        333,
+        331,
+        271,
+        271
+      ],
+      "sha256": "379403b01cc5bae2cbccfb012bd8a0be1688aebd82c816e508df9747a70db838"
+    },
+    {
+      "id": "magieentzug",
+      "motif": "a cobalt blue drop of magic being pulled out of an ivory hand into a dark violet vortex",
+      "file": "Magie/assets/zauberzeichen/grundzauber/magieentzug-v1.webp",
+      "crop": [
+        631,
+        332,
+        271,
+        271
+      ],
+      "sha256": "84c9a39245930ea76757b13012a1eeffce036a78361b61283811fd11c8ef4b36"
+    },
+    {
+      "id": "tote-beleben",
+      "motif": "an ivory skeletal hand reaching up through brown earth beside a tombstone",
+      "file": "Magie/assets/zauberzeichen/grundzauber/tote-beleben-v1.webp",
+      "crop": [
+        934,
+        332,
+        272,
+        271
+      ],
+      "sha256": "a555696b0a33144b6954a094d8b4ca3ea4e80ddd9999c1150c9064b437135160"
+    },
+    {
+      "id": "schrei",
+      "motif": "a face in profile left to right shouting three widening orange sound waves",
+      "file": "Magie/assets/zauberzeichen/grundzauber/schrei-v1.webp",
+      "crop": [
+        36,
+        630,
+        271,
+        268
+      ],
+      "sha256": "7420ed8cceebb9cc1d59485cff03d9e0ecca442cd38562290fbbf8e45f316028"
+    },
+    {
+      "id": "mit-toten-sprechen",
+      "motif": "an ivory skull on dark blue with its jaw open and gold sound waves coming out",
+      "file": "Magie/assets/zauberzeichen/grundzauber/mit-toten-sprechen-v1.webp",
+      "crop": [
+        335,
+        630,
+        269,
+        269
+      ],
+      "sha256": "1e8a1cac14a2f33fd96dfd5bd48f97c38f87856b6be05a24e5995b93a0b6d8ac"
+    },
+    {
+      "id": "untote-entdecken",
+      "motif": "an upright ivory skull with a large luminous blue eye hovering overhead",
+      "file": "Magie/assets/zauberzeichen/grundzauber/untote-entdecken-v1.webp",
+      "crop": [
+        632,
+        630,
+        274,
+        270
+      ],
+      "sha256": "cb0e8603774b23b9102e628983430b159b62b889b7086992c610aa672194c750"
+    },
+    {
+      "id": "gedanken-lesen",
+      "motif": "two overlapping profiles one violet one ivory with a small bright golden spark between the foreheads",
+      "file": "Magie/assets/zauberzeichen/grundzauber/gedanken-lesen-v1.webp",
+      "crop": [
+        934,
+        630,
+        275,
+        270
+      ],
+      "sha256": "1f7c0d43b2454c43d8d8abaa02be8692f235563f5e5b3fc044bc523c2ead18a3"
+    },
+    {
+      "id": "eismesser",
+      "motif": "a single sharp diagonal light blue ice dagger with small flying frost splinters",
+      "file": "Magie/assets/zauberzeichen/grundzauber/eismesser-v1.webp",
+      "crop": [
+        32,
+        929,
+        271,
+        278
+      ],
+      "sha256": "a462a9a090e4bd59f9a290f289fd544c69bfa4cab8a6864247a88a5bf627d998"
+    },
+    {
+      "id": "flammenkugel",
+      "motif": "a large rolling sphere of fire with a golden core and trailing curved red flame streaks",
+      "file": "Magie/assets/zauberzeichen/grundzauber/flammenkugel-v1.webp",
+      "crop": [
+        332,
+        929,
+        274,
+        275
+      ],
+      "sha256": "0b80301d81d8b41651ae7d7f9a0350627089f8e4d2ef6ca946f37d05eeff4412"
+    },
+    {
+      "id": "kleine-meteore",
+      "motif": "three clearly separate small burning rocks with bright orange tails flying diagonally downwards in parallel",
+      "file": "Magie/assets/zauberzeichen/grundzauber/kleine-meteore-v1.webp",
+      "crop": [
+        632,
+        929,
+        272,
+        275
+      ],
+      "sha256": "2a948156eed20f5ef6d64b025eb540984313edb5733a62d0d9f343448bb572b9"
+    },
+    {
+      "id": "wasserkugel",
+      "motif": "a round clear turquoise sphere of swirling water with a curled white wave and two droplets",
+      "file": "Magie/assets/zauberzeichen/grundzauber/wasserkugel-v1.webp",
+      "crop": [
+        933,
+        929,
+        277,
+        276
+      ],
+      "sha256": "1f41681413e5e83ce3b89c9183eafb84cec8730161dff4ef5159a22344796fbe"
+    }
+  ]
+}

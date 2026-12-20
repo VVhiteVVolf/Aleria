@@ -7,7 +7,7 @@ import { spellTableGuide } from '../modules/spell-catalog/spell-table-guide.js';
 import { getCatalogOutcomePresentation } from '../modules/spell-catalog/spell-catalog-presentation.js';
 
 test('Kehlenöl gibt eine eigene Stimme für zehn Szenenminuten und heilt keine TP', () => {
-  const voice = createCatalogSpell('toene-kehlenoel');
+  const voice = createCatalogSpell('toene-kehlenoel', { revision: 1 });
   assert.equal(voice.maximumTargets, 1);
   assert.equal(voice.level, 0);
   assert.deepEqual(voice.effects.map(effect => effect.type), ['narrative']);
@@ -18,17 +18,17 @@ test('Kehlenöl gibt eine eigene Stimme für zehn Szenenminuten und heilt keine 
 });
 
 test('Zählvers, Silbenbrücke und Flüstermuschel unterscheiden Teilnehmer, Reichweite und Übermittlung', () => {
-  const signal = createCatalogSpell('toene-zaehlvers');
+  const signal = createCatalogSpell('toene-zaehlvers', { revision: 1 });
   assert.equal(signal.maximumTargets, 3);
   assert.equal(signal.effects[0].target, 'selected');
-  const bridge = createCatalogSpell('toene-silbenbruecke');
-  const far = createCatalogSpell(bridge.id, { level: 4 });
+  const bridge = createCatalogSpell('toene-silbenbruecke', { revision: 1 });
+  const far = createCatalogSpell(bridge.id, { revision: 1, level: 4 });
   assert.equal(bridge.maximumTargets, 2);
   assert.match(bridge.range, /^30 m/);
   assert.match(far.range, /^90 m/);
   assert.equal(far.duration, bridge.duration);
   for (const level of [2, 4]) {
-    const message = createCatalogSpell('verzauberung-fluestermuschel', { level });
+    const message = createCatalogSpell('verzauberung-fluestermuschel', { revision: 1, level });
     assert.match(message.description, /Losungswort/);
     assert.match(message.description, /Antwort/);
     assert.match(message.aiInstructions, /Nur du kannst die Antwort abhören/);
@@ -38,7 +38,7 @@ test('Zählvers, Silbenbrücke und Flüstermuschel unterscheiden Teilnehmer, Rei
 
 test('Beispiele sind beim Lernen durchsuchbar und lassen Regeln und Archiv unberührt', () => {
   const rows = getLearningChoices({}, { development: { schoolIds: [] }, spellIds: [], traitIds: [] }, 'spell');
-  for (const [id, search] of [['elemente-ladungsgriff', 'Dielen'], ['restitution-erwachen', 'Ausguck']]) {
+  for (const [id, search] of [['elemente-ladungsgriff', 'Dielen'], ['toene-botschaft', 'Fallgatter']]) {
     const entry = getSpellCatalogEntry(id);
     const guide = spellTableGuide(entry);
     assert.ok(guide.example.includes(search));
@@ -52,5 +52,6 @@ test('Beispiele sind beim Lernen durchsuchbar und lassen Regeln und Archiv unber
   for (const entry of listSpellCatalogEntries({ catalog: 'elemente', revision: 1 })) {
     assert.deepEqual(spellTableGuide(entry), {});
   }
+  assert.match(spellTableGuide(getSpellCatalogEntry('restitution-erwachen', 1)).example, /Ausguck/);
   assert.deepEqual(spellTableGuide(null), {});
 });

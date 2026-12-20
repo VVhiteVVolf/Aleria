@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { withHandbookIcons } from './handbook-icon-directory.mjs';
+import { withSpellIcons } from './spell-icon-directory.mjs';
 
 const scriptDir = path.dirname(fileURLToPath(import.meta.url));
 const almanachRoot = path.resolve(scriptDir, '..');
@@ -93,12 +94,15 @@ if (!fs.existsSync(iconRoot)) {
   throw new Error(`IconOrdner wurde nicht gefunden: ${iconRoot}`);
 }
 
-// A handbook refresh keeps the existing selection outside this collection intact.
+// Refresh one collection without scanning or changing the remaining directory.
 const refreshHandbook = process.argv.includes('--handbook-only');
-if (refreshHandbook) await import(pathToFileURL(outputFile).href);
-const catalog = refreshHandbook ? globalThis.ALERIA_ICON_DIRECTORY : readIconFiles(iconRoot)
+const refreshSpells = process.argv.includes('--spells-only');
+const partial = refreshHandbook || refreshSpells;
+if (partial) await import(pathToFileURL(outputFile).href);
+let icons = partial ? globalThis.ALERIA_ICON_DIRECTORY : readIconFiles(iconRoot)
   .sort((a, b) => `${a.folder}/${a.fileName}`.localeCompare(`${b.folder}/${b.fileName}`, 'de'));
-const icons = withHandbookIcons(catalog);
+if (!partial || refreshHandbook) icons = withHandbookIcons(icons);
+if (!partial || refreshSpells) icons = withSpellIcons(icons);
 
 const source = `// Generated from ../IconOrdner. Refresh with: node ./AleriaAlmanach/tools/update-icon-directory.mjs\nconst ALERIA_ICON_DIRECTORY = ${JSON.stringify(icons, null, 2)};\nglobalThis.ALERIA_ICON_DIRECTORY = ALERIA_ICON_DIRECTORY;\n`;
 

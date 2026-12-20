@@ -72,6 +72,9 @@ const restitution = {
 export function spellTableGuide(entry) {
   if (!entry) return {};
   const { catalog, revision, sourceId } = entry;
+  if (entry.id === 'toene-botschaft' && revision === 2) {
+    return { example: 'Am Tor flüsterst du der Kundschafterin auf der Mauer zu, dass alle bereit sind. Nur du hörst ihre Antwort, wann sich das Fallgatter hebt.' };
+  }
   if (catalog === 'elemente' && revision === 2 && Object.hasOwn(elemente, sourceId)) {
     const [summary, example] = elemente[sourceId];
     return { summary, example };

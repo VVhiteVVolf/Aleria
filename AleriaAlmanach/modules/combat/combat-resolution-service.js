@@ -4,7 +4,7 @@ import { resolveMountedHits } from './combat-mounted-hit.js';
 import { resolveFollowUpAttacks } from './combat-follow-up-resolution.js?v=20261015-graded-challenges-v1';
 import { attachPreparedCounter } from './combat-counter-resolution.js';
 import { attachTechniqueDisarm } from './combat-technique-disarm.js';
-import { releaseCriticalTemporaryOwnership } from '../combat-critical/combat-critical-lifecycle.js';
+import { trackTemporaryHitPoints } from '../combat-critical/combat-critical-lifecycle.js';
 import { getActionPaymentCosts } from './combat-action-economy.js';
 import { applyCombatAbilityUse } from './combat-ability-uses.js';
 import {
@@ -44,6 +44,7 @@ import {
   applyTypedCombatDamage,
   needsImplicitCombatDamage,
   resolveCombatEffectDamageType,
+  resolveCombatEffectFormula,
   normalizeCombatEffect,
   normalizeCombatEffects
 } from './combat-effect-model.js?v=20260928-equipment-art-v4';
@@ -332,9 +333,9 @@ export class CombatResolutionService {
     if (!actorCheck.ready) throw new Error(getCombatActorValidationMessage(actor, actorCheck));
     const targetCheck = validateCombatTargetProfile(target);
     if (!targetCheck.ready) throw new Error('Für das Ziel fehlt die Verteidigung in den Kampfdaten.');
-    validateSpellCatalogTarget(actor.selectedAction, target);
-    const structuredEffects = normalizeCombatEffects(actor.selectedAction?.effects || []).map(effect => effect.scaling === 'hit-die-and-tenth-maximum'
-      ? { ...effect, formula: `1d${actor.hitPoints?.hitDie || 8}+${Math.ceil(actor.maximumHitPoints / 10)}` } : effect);
+    validateSpellCatalogTarget(actor.selectedAction, target, actor);
+    const structuredEffects = normalizeCombatEffects(actor.selectedAction?.effects || [])
+      .map(effect => resolveCombatEffectFormula(effect, actor, target));
     const actionEffects = needsImplicitCombatDamage(actor.selectedAction, actor.profileActionKind) ? [...normalizeCombatEffects([{
       id: 'implicit-weapon-damage',
       type: 'damage',
@@ -642,6 +643,11 @@ export class CombatResolutionService {
         continue;
       }
       if (effect.type === 'healing') {
+        // A drain transfers only regular HP lost to the preceding damage, after mitigation.
+        if (effect.scaling === 'target-hit-points-lost') {
+          const lost = Math.max(0, target.currentHitPoints - targetHitPoints.current);
+          amount = Math.min(amount, Math.floor(lost * (effect.scalingFactor ?? 1)));
+        }
         const applied = applyCombatHealing(recipientHitPoints, amount);
         const afterHealing = conditionsAfterHealing(recipientConditions, applied.before, applied.after);
         const removed = recipientConditions.filter(condition => !afterHealing.includes(condition));
@@ -653,14 +659,7 @@ export class CombatResolutionService {
       }
       if (effect.type === 'temporary-hit-points') {
         const applied = applyTemporaryHitPoints(recipientHitPoints, amount);
-        recipientConditions = releaseCriticalTemporaryOwnership(recipientConditions, applied.before, applied.after);
-        if (effect.temporaryUntilOwnContribution && applied.after.temporary > applied.before.temporary) {
-          recipientConditions = refreshRuntimeCondition(recipientConditions, normalizeRuntimeCondition({
-            id: `${effect.id}-${createResolutionId()}`, sourceConditionId: effect.id, sourceActorId: actor.characterId,
-            name: 'Deckung des stillen Tiefwassers', temporaryHitPointsOwner: true,
-            durationModel: { kind: 'actor-comments', remainingActorComments: 1 }
-          }));
-        }
+        recipientConditions = trackTemporaryHitPoints(recipientConditions, applied, effect, actor.characterId, createResolutionId);
         if (appliesToActor) { actorHitPoints = applied.after; actorConditions = recipientConditions; }
         else { targetHitPoints = applied.after; targetConditions = recipientConditions; }
         effectResults.push({ effect, amount, roll, applied, recipient });

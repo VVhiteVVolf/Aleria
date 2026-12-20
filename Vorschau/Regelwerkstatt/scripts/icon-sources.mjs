@@ -4,7 +4,7 @@ import { ATTRIBUTE_ICON_DEFINITIONS } from '../../../AleriaAlmanach/modules/skil
 import { SKILL_ICON_DEFINITIONS } from '../../../AleriaAlmanach/modules/skill-checks/skill-icon-registry.js';
 import { COMBAT_STATUS_PRESETS } from '../../../AleriaAlmanach/modules/combat-status/combat-status-catalog.js';
 import { getCombatConditionIconId } from '../../../AleriaAlmanach/modules/combat-status/combat-condition-icons.js';
-import { listSpellCatalogEntries } from '../../../AleriaAlmanach/modules/spell-catalog/spell-catalog.js';
+import { spellIllustrations } from '../../../AleriaAlmanach/tools/spell-icon-directory.mjs';
 import { listSpellCatalogSchools } from '../../../AleriaAlmanach/modules/spell-catalog/spell-catalog-schools.js';
 
 const assets = 'AleriaAlmanach/public/assets/';
@@ -57,11 +57,8 @@ export function iconCategory(source, defaultCategory) {
 
 export function gameIconTitles() {
   const titles = new Map();
+  for (const sign of spellIllustrations()) titles.set(sign.path, [sign.name, sign.terms]);
   for (const school of listSpellCatalogSchools()) {
-    for (const spell of listSpellCatalogEntries({ catalog: school.id })) {
-      const area = school.sections.find(row => row.id === spell.section);
-      titles.set(spell.iconPath, [spell.name, [school.name, area?.name, spell.sourceId].filter(Boolean).join(' ')]);
-    }
     titles.set(`Magie/assets/zauberzeichen/schulen/${school.id}-v1.webp`, [school.name]);
   }
   for (const trait of DEVELOPMENT_TRAITS) titles.set(trait.icon.slice(1), [trait.name]);

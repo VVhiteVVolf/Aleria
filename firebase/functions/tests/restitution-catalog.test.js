@@ -5,8 +5,8 @@ import { createCatalogSpell as browserSpell } from '../../../AleriaAlmanach/modu
 import { resolveCombatProfile } from '../src/generated/combat/combat-profile-resolver.js';
 import { CombatResolutionService } from '../src/generated/combat/combat-resolution-service.js';
 
-test('all 64 Restitution base and higher forms are identical in browser and server', () => {
-  const entries = listSpellCatalogEntries({ catalog: 'restitution' });
+test('all 64 Restitution v1 base and higher forms are identical in browser and server', () => {
+  const entries = listSpellCatalogEntries({ catalog: 'restitution', revision: 1 });
   assert.equal(entries.length, 46);
   for (const entry of entries) for (const level of [entry.level, ...entry.forms.map(form => form.level)]) {
     assert.deepEqual(createCatalogSpell(entry.id, { revision: 1, level }), browserSpell(entry.id, { revision: 1, level }));
@@ -14,7 +14,7 @@ test('all 64 Restitution base and higher forms are identical in browser and serv
 });
 
 test('server replaces tampered healing and zero costs with the referenced higher form', async () => {
-  const original = createCatalogSpell('restitution-heilende-hand');
+  const original = createCatalogSpell('restitution-heilende-hand', { revision: 1 });
   const character = { id: 'server-healer', name: 'Heilerin', combatProfile: {
     progression: { level: 20 }, hitPoints: { current: 50, maximumOverride: 50 },
     magic: { enabled: true, casterTier: 'full', manaResourceId: 'mana-focus', spells: [{

@@ -1,4 +1,4 @@
-// Shared adapter for the hand-authored, first editions of the learned schools.
+// Shared adapter for the hand-authored editions of the learned schools.
 // Action and mana costs are still resolved by combat-action-economy and combat-resource-progression.
 import { decodeSpellActions } from './spell-action-codes.js';
 
@@ -25,14 +25,14 @@ function higherForm(base, higher) {
   };
 }
 
-export function prepareScholarlySpell(school, source) {
+export function prepareScholarlySpell(school, source, revision = 1) {
   const { forms = [], ...fields } = source;
   const base = {
     maximumTargets: 1, resolutionType: 'automatic', saveAttribute: '', concentration: false,
     channelComments: 0, manualResolution: '', ...fields
   };
   return {
-    ...base, ...ruleFields(base), id: `${school.id}-${base.slug}`, revision: 1,
+    ...base, ...ruleFields(base), id: `${school.id}-${base.slug}`, revision,
     school: school.name, catalog: school.id, pagePath: `Magie/${school.id}/index.html`,
     forms: forms.map(higher => higherForm(base, higher))
   };

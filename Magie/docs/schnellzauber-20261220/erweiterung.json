@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: an emerald-green snake coiled around a silver shield for poison resistance; a fresh golden loaf of bread with a single sparkling clear blue water drop above it; one rusty broken sword with dark corrosion eating away the center of the blade; an indigo spiral of magic bouncing off a blue protective arc.\nRow 2 left to right: a frightened ivory skull turning away from a small golden sunburst; a golden lance of light piercing a grey skull and splitting it in two; a blue sword stopped by a curved golden ward and two sparks; an elegant tall longbow formed from pale turquoise spirit mist with a single string.\nRow 3 left to right: a round shield made of pale translucent blue spirit mist with one golden boss; three dark green fleas in a small swarm; a curled green chameleon lizard with a spiral tail, side view; a small golden arrow piercing a scarlet bullseye at the exact center.\nRow 4 left to right: a sharp silver short sword vibrating with three sapphire shock waves; a small wispy pale ghost being drawn into a single amethyst soul gem; a sinister heavy black iron bell with a small ivory skull on its side; a human head silhouette in profile with one jagged purple crystal sliver piercing the temple.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/schnellzauber-20261220/originals/erweiterung-v1.png",
+    "sha256": "eaa385c465a665fbcd7f38082fe94965ed3300d229c18f217f26af79fca1904e",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "giftresistenz",
+      "motif": "an emerald-green snake coiled around a silver shield for poison resistance",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/giftresistenz-v1.webp",
+      "crop": [
+        23,
+        25,
+        273,
+        276
+      ],
+      "sha256": "8fc7a1361db0aff4aa215b35fd55f2e4ee29ce46a9f41efe99765bef699e3260"
+    },
+    {
+      "id": "speisen-und-getraenke-reinigen",
+      "motif": "a fresh golden loaf of bread with a single sparkling clear blue water drop above it",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/speisen-und-getraenke-reinigen-v1.webp",
+      "crop": [
+        332,
+        25,
+        276,
+        276
+      ],
+      "sha256": "f9367049a5effaa533e06659b3475a0b6d6364402a241ddc5f201a2ddfa0e8fb"
+    },
+    {
+      "id": "waffenfrass",
+      "motif": "one rusty broken sword with dark corrosion eating away the center of the blade",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/waffenfrass-v1.webp",
+      "crop": [
+        643,
+        26,
+        275,
+        276
+      ],
+      "sha256": "d80232b02c63892fc4a77a5b4e3071d457182cf8ddd213171d8cd9283d5c7888"
+    },
+    {
+      "id": "magieresistenz",
+      "motif": "an indigo spiral of magic bouncing off a blue protective arc",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/magieresistenz-v1.webp",
+      "crop": [
+        953,
+        26,
+        275,
+        276
+      ],
+      "sha256": "5cf8095b54b4c69ec854f8b98b519db58c979303905a2fec03cc0755fefcb557"
+    },
+    {
+      "id": "untote-vertreiben",
+      "motif": "a frightened ivory skull turning away from a small golden sunburst",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/untote-vertreiben-v1.webp",
+      "crop": [
+        23,
+        338,
+        273,
+        276
+      ],
+      "sha256": "7e6edb64a1f2f88da0d733a20906332d1ea06955a0be0d292273a1c19996d427"
+    },
+    {
+      "id": "untote-stoeren",
+      "motif": "a golden lance of light piercing a grey skull and splitting it in two",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/untote-stoeren-v1.webp",
+      "crop": [
+        333,
+        338,
+        276,
+        276
+      ],
+      "sha256": "3aa30b2008ac5286f74bf3fb21cab1e7fdd19fb92ee9fa9585388cc855c3acc6"
+    },
+    {
+      "id": "klingenbann",
+      "motif": "a blue sword stopped by a curved golden ward and two sparks",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/klingenbann-v1.webp",
+      "crop": [
+        643,
+        338,
+        275,
+        276
+      ],
+      "sha256": "458eaa36d73dcf04b4da869a73e3b54994c9ca296d023a355d86304e9496ea0b"
+    },
+    {
+      "id": "beschworener-langbogen",
+      "motif": "an elegant tall longbow formed from pale turquoise spirit mist with a single string",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/beschworener-langbogen-v1.webp",
+      "crop": [
+        953,
+        337,
+        277,
+        277
+      ],
+      "sha256": "aa5bdd1736a7c579d44251c119ed922a8b115e8d2581901750b73e9f1fb1e143"
+    },
+    {
+      "id": "beschworener-schild",
+      "motif": "a round shield made of pale translucent blue spirit mist with one golden boss",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/beschworener-schild-v1.webp",
+      "crop": [
+        23,
+        648,
+        275,
+        277
+      ],
+      "sha256": "d44b5ba2b7765cd7f614f0caa3a718e37695a40e6afb9448fbc1ea3b5ecc8696"
+    },
+    {
+      "id": "ungezieferplage",
+      "motif": "three dark green fleas in a small swarm",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/ungezieferplage-v1.webp",
+      "crop": [
+        332,
+        649,
+        277,
+        275
+      ],
+      "sha256": "c6cd4e180671835ca1e9e1bebf5a63d7b044bd0a2887ed4250c427d1ba6a4d36"
+    },
+    {
+      "id": "chamaeleon",
+      "motif": "a curled green chameleon lizard with a spiral tail, side view",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/chamaeleon-v1.webp",
+      "crop": [
+        642,
+        651,
+        278,
+        274
+      ],
+      "sha256": "47158a5ebccaa24b13c5b0ee07233180070b60a0dd8ee269ad1e47a232a5d25d"
+    },
+    {
+      "id": "zielsicherer-schlag",
+      "motif": "a small golden arrow piercing a scarlet bullseye at the exact center",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/zielsicherer-schlag-v1.webp",
+      "crop": [
+        954,
+        649,
+        276,
+        276
+      ],
+      "sha256": "f80b9494ddf08e8d8b8bc50c55a11f275fec9d030f3bac6019480a08edd4967c"
+    },
+    {
+      "id": "droehnende-klinge",
+      "motif": "a sharp silver short sword vibrating with three sapphire shock waves",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/droehnende-klinge-v1.webp",
+      "crop": [
+        20,
+        961,
+        278,
+        277
+      ],
+      "sha256": "5a3ef2bb0a8f23c028989dfde8c33db76760079d0c146192f49a88e9aab79d64"
+    },
+    {
+      "id": "seelenfalle",
+      "motif": "a small wispy pale ghost being drawn into a single amethyst soul gem",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/seelenfalle-v1.webp",
+      "crop": [
+        332,
+        960,
+        275,
+        277
+      ],
+      "sha256": "a0f5c0392d6155333d6323a244717234d78796387097c01426a1f81f5053c3a3"
+    },
+    {
+      "id": "totenglocke",
+      "motif": "a sinister heavy black iron bell with a small ivory skull on its side",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/totenglocke-v1.webp",
+      "crop": [
+        641,
+        960,
+        280,
+        277
+      ],
+      "sha256": "2c4d32c7a16a0efc3ad69506f3a5ffb1130179df62a842fcf88c5682dca4ad3b"
+    },
+    {
+      "id": "gedankensplitter",
+      "motif": "a human head silhouette in profile with one jagged purple crystal sliver piercing the temple",
+      "file": "Magie/assets/zauberzeichen/schnellzauber/gedankensplitter-v1.webp",
+      "crop": [
+        955,
+        961,
+        276,
+        276
+      ],
+      "sha256": "8dd42b3689360a759fc9b20126dd56f1fe1f280b08249e8edecb7f83ed51bfa6"
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import { scholarlyEditions } from './scholarly-editions.js';
+import { cantripSections } from './schnellzauber-v2/sections.js';
 
-// School metadata belongs to the catalogue, independently of edition numbers.
+// The school identity is stable. Saved spells retain the sections of their own edition.
 const schools = [
   { id: 'elemente', name: 'Elemente', sections: [
     { id: 'F', name: 'Feuer', subtitle: 'Glut, Wärme und verzehrende Flammen' },
@@ -22,8 +23,14 @@ const schools = [
   ...scholarlyEditions.map(({ school }) => school)
 ];
 
-export function listSpellCatalogSchools() { return structuredClone(schools); }
-export function getSpellCatalogSchool(id = 'elemente') {
-  const school = schools.find(entry => entry.id === id);
+const currentSchools = schools.map(school => ({
+  ...school, sections: cantripSections[school.id] ?? school.sections
+}));
+
+export function listSpellCatalogSchools({ revision } = {}) {
+  return structuredClone(revision === 1 ? schools : currentSchools);
+}
+export function getSpellCatalogSchool(id = 'elemente', revision) {
+  const school = (revision === 1 ? schools : currentSchools).find(entry => entry.id === id);
   return school ? structuredClone(school) : null;
 }

@@ -17,16 +17,16 @@ const spells = getDevelopmentSpellCatalog();
 const schools = getDevelopmentSchoolCatalog();
 const companion = getDevelopmentAbilityCatalog().find(entry => entry.id === 'shared-animal-companion');
 const cantrip = spells.find(entry => entry.level === 0);
-const highSpell = spells.find(entry => entry.level === 10);
+const highSpell = spells.find(entry => entry.level === 9);
 const skillId = 'default-skill-1';
 const pointPlan = {
   targetLevel: 1, spellIds: [highSpell.id, highSpell.id], abilityIds: [companion.id],
   skillRanks: { [skillId]: 'expertise' }, development: { schoolIds: ['illusion', 'toene', 'illusion', 'invalid'] }
 };
 
-test('Die elf gelehrten Schulen teilen 598 Grundzauber mit dem Katalog. Grade bestimmen nur den Kaufpreis.', () => {
+test('Die elf gelehrten Schulen teilen 316 Grundzauber mit dem Katalog. Grade bestimmen nur den Kaufpreis.', () => {
   assert.equal(schools.length, 11);
-  assert.equal(new Set(spells.map(entry => entry.id)).size, 598);
+  assert.equal(new Set(spells.map(entry => entry.id)).size, 316);
   assert.deepEqual(new Set(spells.map(entry => entry.schoolId)), new Set(schools.map(entry => entry.id)));
   for (const entry of spells) {
     const spell = createCatalogSpell(entry.id);
