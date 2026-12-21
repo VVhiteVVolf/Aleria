@@ -1,17 +1,16 @@
 import { readArchiveRoute } from './archive-route.js';
 
-function restoreEntry(route, threadId) {
+function resolveBookDestination(route, threadId) {
   const { entry: id, pageIndex } = route;
   const destination = threadId && parseCommentThreadLocation(threadId).baseEntryId === id
     ? findCommentThreadDestination(threadId, getValidSections()) : null;
   if (destination) {
-    openArchiveEntryById(destination.entry.id, { pageIndex: destination.pageIndex, revealRegister: true });
-    return;
+    return { id: destination.entry.id, pageIndex: destination.pageIndex, revealRegister: true };
   }
   const found = threadId ? findCurrentSectionByEntryId(id) : null;
   const index = found?.entry ? getPages(found.entry).findIndex((page, i) =>
     (getCommentThreadForPage(page, found.entry, i) || getInlineCommentThreadForPage(page, found.entry, i))?.threadId === threadId) : -1;
-  openArchiveEntryById(id, { pageIndex: index >= 0 ? index : pageIndex, revealRegister: !route.tab });
+  return { id, pageIndex: index >= 0 ? index : pageIndex, revealRegister: !route.tab };
 }
 
 function resolveArchiveTab(tab) {
@@ -52,21 +51,28 @@ async function openProfile(parameters, isCurrent) {
   }
 }
 
-// Initial links and native history traversal must resolve the same register, folder and page.
-export async function openArchiveDestination(url, isCurrent, { initial = false } = {}) {
-  const route = readArchiveRoute(url);
+async function restoreRegister(route, isCurrent) {
   const tab = route.group ? 'Charaktere' : resolveArchiveTab(route.tab);
   const path = decodeArchivePathData(route.path);
   if (_activeTab !== tab || !archivePathsEqual(getActiveArchivePath(tab), path)) {
     switchTab(tab, { path });
   }
-  if (tab === 'Charaktere') {
-    await restoreCharacterGroup(route, isCurrent);
+  if (tab === 'Charaktere') await restoreCharacterGroup(route, isCurrent);
+}
+
+// Initial links and native history traversal must resolve the same register, folder and page.
+export async function openArchiveDestination(url, isCurrent, { initial = false } = {}) {
+  const route = readArchiveRoute(url);
+  const book = route.reader === 'book' ? resolveBookDestination(route, url.searchParams.get('thread')) : null;
+  // A direct scene link only names a thread. Preserve the register revealed on first open.
+  const sameBook = book && currentEntry?.id === book.id;
+  if (!sameBook || route.tab || route.path || route.group) {
+    await restoreRegister(route, isCurrent);
     if (!isCurrent()) return;
   }
-  if (route.reader === 'book') {
-    if (currentEntry?.id === route.entry) jumpToPage(route.pageIndex);
-    else restoreEntry(route, url.searchParams.get('thread'));
+  if (book) {
+    if (sameBook) jumpToPage(book.pageIndex);
+    else openArchiveEntryById(book.id, { pageIndex: book.pageIndex, revealRegister: book.revealRegister });
   } else if (route.reader === 'archive') {
     void window.AleriaCharacterArchive.open();
   } else if (initial && !route.reader) {

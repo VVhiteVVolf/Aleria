@@ -18,6 +18,32 @@ async function openRegister(key) {
   await item.click();
 }
 
+async function checkSceneReturn(width) {
+  const thread = 'coeddu-schmiede::session:coeddu-szene-schmiedewerkstatt';
+  const query = new URLSearchParams({ entry: 'coeddu-schmiede', thread, ansicht: 'klassisch' });
+  await page.goto(preview.origin + '/AleriaAlmanach/AleriaAlmanach.html?' + query);
+  await page.waitForFunction(() => ['ready', 'slow'].includes(document.querySelector('[data-loading-screen]')?.dataset.state));
+  const enter = page.locator('[data-loading-action=enter]');
+  await (await enter.isEnabled() ? enter : page.locator('[data-loading-action=continue]')).click();
+  const book = page.locator('#modal-overlay.active');
+  await book.waitFor();
+  await page.waitForFunction(value => getCurrentCommentThreadId() === value, thread);
+  assert.equal(await page.locator('body').getAttribute('data-almanach-design'), 'handbook');
+  const start = await page.evaluate(() => [currentPage, _activeTab, getActiveArchivePath()]);
+  assert.ok(start[0] > 0);
+  await book.locator('[data-modal-action=flip-page][data-direction="-1"]').click();
+  await page.waitForFunction(index => currentPage === index, start[0] - 1);
+  await book.locator('[data-modal-menu] > summary').click();
+  await book.locator('.aleria-history [data-traverse=back]').click();
+  await page.waitForFunction(value => getCurrentCommentThreadId() === value, thread);
+  assert.deepEqual(await page.evaluate(() => [currentPage, _activeTab, getActiveArchivePath()]), start);
+  await page.goForward();
+  await page.waitForFunction(index => currentPage === index, start[0] - 1);
+  await book.locator('.modal-close').first().click();
+  await book.waitFor({ state: 'hidden' });
+  assert.equal(new URL(page.url()).searchParams.has('entry'), false, 'Direktlink schließen bei ' + width);
+}
+
 try {
   for (const width of [1440, 390]) {
     await page.setViewportSize({ width, height: width === 1440 ? 920 : 844 });
@@ -62,6 +88,7 @@ try {
     await search.clear();
     await page.waitForFunction(() => document.getElementById('main-content').dataset.archiveRenderedSearch === '');
     await strip.dispose();
+    await checkSceneReturn(width);
   }
   assert.deepEqual(errors, []);
   console.log('Verlauf in beiden Richtungen geprüft, 1440 und 390 Pixel.', preview.output);
