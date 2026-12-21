@@ -47,7 +47,7 @@ test('Restitution v1 has 46 independent spells, 18 complete forms and a full set
   assert.equal(new Set(entries.map(entry => entry.id)).size, 46);
   assert.equal(entries.reduce((sum, entry) => sum + entry.forms.length, 0), 18);
   assert.equal(entries.filter(entry => entry.iconPath).length, 46);
-  assert.equal(listSpellCatalogEntries().length, 124, 'legacy default is still Elemente');
+  assert.equal(listSpellCatalogEntries().length, 174, 'legacy default is still Elemente');
   assert.equal(listSpellCatalogEntries({ catalog: 'elemente', revision: 1 }).length, 72);
   assert.deepEqual(listSpellCatalogEntries({ catalog: 'restitution', revision: 3 }), []);
   assert.equal(getSpellCatalogEntry('restitution-vollstaendige-restitution'), null);
@@ -68,10 +68,10 @@ test('Restitution v1 has 46 independent spells, 18 complete forms and a full set
 
 test('archive references survive learning and serialization without replacing a same-name personal spell', () => {
   const archive = buildSpellCatalogArchiveEntries().map(normalizeCharacterArchiveEntry);
-  assert.equal(archive.filter(entry => entry.data.school === 'Restitution').length, 19);
+  assert.equal(archive.filter(entry => entry.data.school === 'Restitution').length, 59);
   const template = archive.find(entry => entry.data.catalogReference?.id === 'restitution-heilsame-beruehrung');
   const index = createCharacterArchiveIndex(archive);
-  assert.equal(queryCharacterArchive(index, { kind: 'spell', search: 'restitution' }).length, 19);
+  assert.equal(queryCharacterArchive(index, { kind: 'spell', search: 'restitution' }).length, 59);
   assert.deepEqual(queryCharacterArchive(index, { kind: 'spell', search: 'restitution-heilsame-beruehrung' }).map(entry => entry.id), [template.id]);
   const learned = createCharacterArchiveProfileItem(template, 'magic.spells');
   assert.notEqual(learned.id, template.data.id);

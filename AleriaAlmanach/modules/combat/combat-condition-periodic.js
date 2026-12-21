@@ -18,6 +18,7 @@ function conditionContributors(comment, clock) {
 export function getPeriodicConditionContributors(states, comment, clock) {
   const contributors = new Map();
   for (const id of conditionContributors(comment, clock)) {
+    if (states.get(id)?.godModeEncounterId) continue;
     const conditions = (states.get(id)?.temporaryConditions || []).map(normalizeRuntimeCondition).filter(condition => condition.active);
     const periodic = conditions.flatMap(condition => {
       const damage = getPeriodicConditionDamage(condition);

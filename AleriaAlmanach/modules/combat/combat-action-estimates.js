@@ -1,3 +1,4 @@
+import { encounterCombatant, godModeAttack } from './combat-god-mode.js';
 import { resolvePreparedCounterProfile } from './combat-counter-resolution.js';
 import { getCombatRollContext } from './combat-resolution-service.js?v=20260928-equipment-art-v4';
 import { getCombatAttackNumbers, evaluateCombatAttackRoll } from './combat-attack-evaluation.js?v=20260928-equipment-art-v4';
@@ -10,6 +11,9 @@ import { getNaturalRollPolicy } from './combat-profile-model.js';
 export function estimateCombatHitChance(actor, target, options = {}) {
   if (!actor || !target || actor.selectedAction?.compatible === false || actor.equipmentPreparation?.error
     || target.totalDefense == null || actor.selectedAction?.kind === 'equipment-switch') return null;
+  actor = encounterCombatant(actor, options.encounter);
+  if (godModeAttack(actor, target, actor.selectedAction?.effects, options))
+    return { probability:1, label:'Treffer', rollMode:'normal', godModeHit:true };
   const context = getCombatRollContext(actor, target, options);
   if (context.automaticMode) return { probability: 1, label: 'Automatisch', rollMode: 'normal' };
   const numbers = getCombatAttackNumbers(actor, target, context);

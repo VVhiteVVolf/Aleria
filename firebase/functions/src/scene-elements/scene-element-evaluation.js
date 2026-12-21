@@ -1,3 +1,4 @@
+import { addFieldEntrant, fieldEntry, validateFieldInteraction } from './scene-element-field.js';
 import { randomInt } from 'node:crypto';
 import { HttpsError } from 'firebase-functions/v2/https';
 import { collectSceneElementParticipants, getSceneElementContributors, evaluateSceneElementConditions } from '../generated/scene-elements/scene-element-conditions.js';
@@ -63,11 +64,14 @@ export async function prepareSceneElementReaction({ event, evaluation, target, h
 
 export function assertPublicInteraction(history, interaction) {
   if (!interaction) return;
+  validateFieldInteraction(history,interaction);
   const source = history.find(comment => comment.id === interaction.sourceId
-    || (comment.sceneElementSignal?.id === interaction.sourceId && comment.sceneElementSignal.visible));
+    || (comment.sceneElementSignal?.id === interaction.sourceId && (comment.sceneElementSignal.visible || interaction.fromField && comment.sceneElementSignal.field)));
   if (!source || source.serverValidatedMechanics !== true || source.importedHistoricalMechanics || !(source.herausforderung?.elementType === 'item' || source.herausforderung?.elementType === 'puzzle'
-    || source.sceneElementSignal?.visible)) throw new HttpsError('failed-precondition', 'Diese Interaktionsquelle ist nicht verfügbar.');
-  if (!collectSceneElementParticipants(history).some(actor => actor.actorId === interaction.actorId)) throw new HttpsError('failed-precondition', 'Die interagierende Figur muss bereits in dieser Szene kommentiert haben.');
+    || source.sceneElementSignal?.visible || (interaction.fromField && source.sceneElementSignal?.field))) throw new HttpsError('failed-precondition', 'Diese Interaktionsquelle ist nicht verfügbar.');
+  const participant = collectSceneElementParticipants(history).find(actor => actor.actorId === interaction.actorId);
+  if (!participant) throw new HttpsError('failed-precondition', 'Die interagierende Figur muss bereits in dieser Szene kommentiert haben.');
+  return { source, participant };
 }
 
 export async function evaluateSceneElement(database, entryId, id, { interaction = null, validatedInteraction = false, now = Date.now(), rollDie, selectIndex } = {}) {
@@ -98,31 +102,37 @@ export async function evaluateSceneElement(database, entryId, id, { interaction 
       transaction.update(signalRef, { sceneElementSignal: sceneElementSignal(id, event, 'expired', definition.revision) });
       return { id, state: 'expired' };
     }
-    const profiles = (await readParticipantProfiles(database, transaction, history))
-      .filter(actor => !getChallengeCombatBindingError(event, encounter, actor.actorId));
     const baseline = new Set(definition.baselineCommentIds);
+    const step = fieldEntry(event.activation.field, history, baseline);
+    const participants = addFieldEntrant(collectSceneElementParticipants(history), encounter, step);
+    const profiles = (await readParticipantProfiles(database, transaction, history, participants))
+      .filter(actor => !getChallengeCombatBindingError(event, encounter, actor.actorId));
     const commentCount = history.filter(comment => !baseline.has(comment.id) && getSceneElementContributors(comment).length).length;
+    const activation = step ? { ...step, sourceId:id } : interaction;
     const interactionSources = new Set(event.activation.conditions.filter(condition => condition.type === 'interaction').map(condition => condition.sourceId || id));
     const interactions = (definition.interactions || []).filter(previous => interactionSources.has(previous.sourceId));
-    const relevantInteraction = interaction && interactionSources.has(interaction.sourceId)
-      && (!interaction.receiptId || !baseline.has(interaction.receiptId));
-    if (relevantInteraction && !interactions.some(previous => previous.sourceId === interaction.sourceId)) {
-      interactions.push({ sourceId: interaction.sourceId, actorId: interaction.actorId });
+    const relevantInteraction = activation && interactionSources.has(activation.sourceId)
+      && (!activation.receiptId || !baseline.has(activation.receiptId));
+    if (relevantInteraction && !interactions.some(previous => previous.sourceId === activation.sourceId)) {
+      interactions.push({ sourceId: activation.sourceId, actorId: activation.actorId });
     }
     const evaluation = evaluateSceneElementConditions(event.activation, { commentCount, profiles, interactions, elementId: id });
-    const eligible = event.activation.target.mode === 'fixed' ? profiles.filter(actor => actor.actorId === event.activation.target.actorId) : profiles;
+    // Never redirect a triggered trap to a random bystander if the mover's sheet is unavailable.
+    const boundId = event.activation.target.mode === 'fixed' ? event.activation.target.actorId : step?.actorId;
+    const eligible = boundId ? profiles.filter(actor => actor.actorId === boundId) : profiles;
     if (!evaluation.satisfied || !eligible.length) {
       if (relevantInteraction) transaction.update(ref, { interactions });
       return { id, state: 'armed' };
     }
     const selectionKey = eligible.map(actor => actor.actorId).join('\0');
     if (!choices.has(selectionKey)) choices.set(selectionKey, selectIndex ? selectIndex(eligible.length) : randomInt(eligible.length));
-    const interactingActor = relevantInteraction ? interaction.actorId : evaluation.receipts.find(receipt => receipt.type === 'interaction' && receipt.satisfied)?.actorId;
+    const interactingActor = relevantInteraction ? activation.actorId : evaluation.receipts.find(receipt => receipt.type === 'interaction' && receipt.satisfied)?.actorId;
     const target = eligible.find(actor => actor.actorId === interactingActor) || eligible[choices.get(selectionKey)];
     const detection = await prepareSceneElementReaction({ event, evaluation, target, history, entryId, revealId: revealRef.id, dice, now });
     const orderKey = nextMechanicalCommentOrderKey(history, null, now);
     if (detection?.update) transaction.update(target.ref, detection.update);
     return stageSceneElementReveal(database, transaction, { id, definition, event, orderKey, now, evaluation, interactions,
+      triggerCommentId: relevantInteraction && activation.receiptId,
       targetActorId: target.actorId, detection: detection?.resolution });
   });
 }

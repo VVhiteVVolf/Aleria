@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a deep blue watery whirlpool with a large white spiral funnel going down seen from above; a square cut stone block whose bottom melts into a brown pool of mud; a luminous purple flower made from six crackling yellow lightning bolts; three hexagonal pillars of ochre rock thrusting straight up from the earth.\nRow 2 left to right: a head and shoulders transformed into flowing jade ribbons of wind; a single orb of periwinkle ice surrounded by sharp frost spikes; a jagged curtain of many orange flames in a curving line; a tall mint green tornado lifting a twisting slender brown tree.\nRow 3 left to right: a broad shouldered humanoid warrior made of gray stone blocks; one gigantic dark turquoise breaking ocean wave about to swallow a very small wooden sailing boat; a brilliant golden sun with broad ivory light rays against a dark background; a bright silver figure with two outstretched palms discharging many purple lightning bolts.\nRow 4 left to right: a lance of deep cobalt blue ice with a white streak carving through a small jagged glacier; four orange flaming meteors plummeting diagonally against a dark red sky; a snow covered pine tree under an enormous six pointed snowflake; a tall rocky island with a grass-covered plateau dramatically rising above broken waves of the ocean.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/meisterzauber-20261221/originals/naturgewalten-v1.png",
+    "sha256": "85a11716b5ee61b1652d3299d3e46fa854d4a82a4d2516f87e99c6b814253283",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "mahlstrom",
+      "motif": "a deep blue watery whirlpool with a large white spiral funnel going down seen from above",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/mahlstrom-v1.webp",
+      "crop": [
+        25,
+        24,
+        274,
+        275
+      ],
+      "sha256": "9f12d8b6805fdd432042a88bd864180ed485df9a7058beab602bd96e6e358742"
+    },
+    {
+      "id": "stein-und-schlamm",
+      "motif": "a square cut stone block whose bottom melts into a brown pool of mud",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/stein-und-schlamm-v1.webp",
+      "crop": [
+        335,
+        23,
+        272,
+        277
+      ],
+      "sha256": "a6ce565d72e1eb81baa7992305d4929ccc381719de482531f07cd5d20f82e1b6"
+    },
+    {
+      "id": "blitzbluete",
+      "motif": "a luminous purple flower made from six crackling yellow lightning bolts",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/blitzbluete-v1.webp",
+      "crop": [
+        644,
+        23,
+        273,
+        276
+      ],
+      "sha256": "59ff2033222669f24b71e2399a222a6ace9c5e56b32eb2e527fef46c6e41d6d9"
+    },
+    {
+      "id": "erdsaeulen",
+      "motif": "three hexagonal pillars of ochre rock thrusting straight up from the earth",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/erdsaeulen-v1.webp",
+      "crop": [
+        953,
+        24,
+        272,
+        275
+      ],
+      "sha256": "a78645f0789820ea5d43ca6b218e5ccd65ff56bfeb0ea817024f61622823ad23"
+    },
+    {
+      "id": "windgestalt",
+      "motif": "a head and shoulders transformed into flowing jade ribbons of wind",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/windgestalt-v1.webp",
+      "crop": [
+        25,
+        336,
+        274,
+        276
+      ],
+      "sha256": "f83b5dabe800ea9aa5853775e4fac64f337cd8756b93318e8368df4269dcad09"
+    },
+    {
+      "id": "frostkugel",
+      "motif": "a single orb of periwinkle ice surrounded by sharp frost spikes",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/frostkugel-v1.webp",
+      "crop": [
+        335,
+        336,
+        272,
+        275
+      ],
+      "sha256": "ed6c816b5984ad8551941d152b65f084ffef719b50b5074753882fad3590eb5b"
+    },
+    {
+      "id": "feuersturm",
+      "motif": "a jagged curtain of many orange flames in a curving line",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/feuersturm-v1.webp",
+      "crop": [
+        644,
+        336,
+        272,
+        275
+      ],
+      "sha256": "358d8ec073defe9631e0ccde00c9afa2fc5b4cf10225c0c5f8bf62a974185549"
+    },
+    {
+      "id": "wirbelsturm",
+      "motif": "a tall mint green tornado lifting a twisting slender brown tree",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/wirbelsturm-v1.webp",
+      "crop": [
+        954,
+        336,
+        272,
+        275
+      ],
+      "sha256": "e6c20652a03bb3860f39ea522eaea545ea9d8dee4387214b79c8f28359dcbd56"
+    },
+    {
+      "id": "steingestalt",
+      "motif": "a broad shouldered humanoid warrior made of gray stone blocks",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/steingestalt-v1.webp",
+      "crop": [
+        25,
+        644,
+        273,
+        276
+      ],
+      "sha256": "8f96d1ef7a19fc934c740f4e5bf675aa801164876e4c8bc231b00d185db00ab6"
+    },
+    {
+      "id": "tsunami",
+      "motif": "one gigantic dark turquoise breaking ocean wave about to swallow a very small wooden sailing boat",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/tsunami-v1.webp",
+      "crop": [
+        334,
+        644,
+        273,
+        276
+      ],
+      "sha256": "b894dbeb28550b6d28f6ef09c372a1f8eb07bd23c749fc27a7698a136d72cc23"
+    },
+    {
+      "id": "sonnenfeuer",
+      "motif": "a brilliant golden sun with broad ivory light rays against a dark background",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/sonnenfeuer-v1.webp",
+      "crop": [
+        644,
+        645,
+        273,
+        275
+      ],
+      "sha256": "64ff3546cb3dbba8b764ac60338c4d8a6b6d1ba176c3068e86a6fe99df2d9411"
+    },
+    {
+      "id": "entfesselter-sturm",
+      "motif": "a bright silver figure with two outstretched palms discharging many purple lightning bolts",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/entfesselter-sturm-v1.webp",
+      "crop": [
+        953,
+        645,
+        276,
+        275
+      ],
+      "sha256": "32110d70e8f4e8cca62f902e119722ff9809dbb84ed6cf198c39049f4b2e4cef"
+    },
+    {
+      "id": "polarstrahl",
+      "motif": "a lance of deep cobalt blue ice with a white streak carving through a small jagged glacier",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/polarstrahl-v1.webp",
+      "crop": [
+        23,
+        955,
+        275,
+        279
+      ],
+      "sha256": "e5055997d3418f34af63735f2b61617d3e5b918f1ea938a6a22853b46221849b"
+    },
+    {
+      "id": "meteorschwarm",
+      "motif": "four orange flaming meteors plummeting diagonally against a dark red sky",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/meteorschwarm-v1.webp",
+      "crop": [
+        334,
+        954,
+        274,
+        278
+      ],
+      "sha256": "f1a5d1a02bee36f5375956a90130637efc5844c3808c1fed3d3fcb86e5d1881f"
+    },
+    {
+      "id": "ewiger-winter",
+      "motif": "a snow covered pine tree under an enormous six pointed snowflake",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/ewiger-winter-v1.webp",
+      "crop": [
+        641,
+        956,
+        276,
+        279
+      ],
+      "sha256": "a3124175a720e20f2072bb4cd0b4f8cfde759fbc802e2b7e008040ece4163a42"
+    },
+    {
+      "id": "insel-erheben",
+      "motif": "a tall rocky island with a grass-covered plateau dramatically rising above broken waves of the ocean",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/insel-erheben-v1.webp",
+      "crop": [
+        951,
+        956,
+        277,
+        278
+      ],
+      "sha256": "88bb0a864b62c2f784e3a7d457971b6139cf9a3f4f7ed0875d39dfa1781eaa31"
+    }
+  ]
+}

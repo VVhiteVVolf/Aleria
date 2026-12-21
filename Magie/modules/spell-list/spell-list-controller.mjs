@@ -26,7 +26,8 @@ function initializeSpellList(root) {
     const id = location.hash.slice(1);
     const school = document.body.dataset.school;
     let card = cards.find(entry => entry.id === id);
-    if (!card && school !== 'elemente' && id.startsWith(school + '-')) {
+    const matchesSchool = id.startsWith(school + '-') || (school === 'elemente' && id.startsWith('elementarismus-'));
+    if (!card && matchesSchool) {
       const { renderEarlierSpell } = await import('./spell-list-template.mjs');
       if (location.hash.slice(1) !== id) return;
       const html = renderEarlierSpell(id, school);

@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a short double edged dagger with wispy violet fire; a golden pack resting on a floating blue disk of force; a leather boot skidding across a glossy green grease puddle; a heavy flanged mace with sapphire flames.\nRow 2 left to right: three little daggers spinning over purple mist; a simple silver hooded ghost with raised empty hands; an enchanted purple quiver of glowing white arrows; a humanoid warrior made of orange embers with a rocky grey crust.\nRow 3 left to right: a loaf of bread next to a brimming blue pitcher; a spectral warrior rising from icy mist with a bow; three tiny winged pixies one flame one rock one ice; dark clawed humanoid with bright teal eyes and wispy legs.\nRow 4 left to right: a white winged horse with gold reins; a gigantic upright glowing sky blue clenched fist; a hulking ash torso with a red crystal in the center of the chest; silver blue dragon curled around a pale glowing orb.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/herbeirufung-v1.png",
+    "sha256": "448ebe546b65739de5724ebe11d3e1e5e5abb2414a328d7215fcb31c6108d646",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "beschworener-dolch",
+      "motif": "a short double edged dagger with wispy violet fire",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/beschworener-dolch-v1.webp",
+      "crop": [
+        20,
+        27,
+        278,
+        271
+      ],
+      "sha256": "94a3aa847ae50a538501c1fb91f947913c5fccfe6e354074517eef195835e78d"
+    },
+    {
+      "id": "schwebende-scheibe",
+      "motif": "a golden pack resting on a floating blue disk of force",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schwebende-scheibe-v1.webp",
+      "crop": [
+        333,
+        26,
+        278,
+        272
+      ],
+      "sha256": "3e888d29e20871736a5b96ca115317ab26c136749d9c98a401572b3fa6f97d82"
+    },
+    {
+      "id": "schmierfett",
+      "motif": "a leather boot skidding across a glossy green grease puddle",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schmierfett-v1.webp",
+      "crop": [
+        647,
+        27,
+        278,
+        271
+      ],
+      "sha256": "2953d66a5ee99f11b4218b7f6cdb19ddfe648eb45f7bb7ac162a11e634a49e19"
+    },
+    {
+      "id": "beschworener-streitkolben",
+      "motif": "a heavy flanged mace with sapphire flames",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/beschworener-streitkolben-v1.webp",
+      "crop": [
+        960,
+        27,
+        279,
+        271
+      ],
+      "sha256": "fc864419049a9eecf2756f6cd8fa6f8d61ce9465774fa611e16f8aa460be0113"
+    },
+    {
+      "id": "wolke-aus-dolchen",
+      "motif": "three little daggers spinning over purple mist",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wolke-aus-dolchen-v1.webp",
+      "crop": [
+        20,
+        340,
+        278,
+        271
+      ],
+      "sha256": "782f70710d42c6f7054d86adb4f8e90bfe2bc161e13255a7222ee598eb51bb61"
+    },
+    {
+      "id": "geist-beschwoeren",
+      "motif": "a simple silver hooded ghost with raised empty hands",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/geist-beschwoeren-v1.webp",
+      "crop": [
+        333,
+        340,
+        279,
+        272
+      ],
+      "sha256": "fbecec9d4ff2d2abed2292cdd21806bdf7105204e3dbac22c8863dbb61670b7a"
+    },
+    {
+      "id": "beschworener-koecher",
+      "motif": "an enchanted purple quiver of glowing white arrows",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/beschworener-koecher-v1.webp",
+      "crop": [
+        647,
+        340,
+        278,
+        272
+      ],
+      "sha256": "3a4a8e573fe26b643858fc20b88ea0749a3b82d7b279549c3e3f43cdf4d0dff3"
+    },
+    {
+      "id": "aschenbrut-beschwoeren",
+      "motif": "a humanoid warrior made of orange embers with a rocky grey crust",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/aschenbrut-beschwoeren-v1.webp",
+      "crop": [
+        960,
+        340,
+        279,
+        272
+      ],
+      "sha256": "58fdc9e6f03d9f0771c88c27c4bcdf3f8144f316cb66d3c3a80413dd114a3686"
+    },
+    {
+      "id": "nahrung-und-wasser-erschaffen",
+      "motif": "a loaf of bread next to a brimming blue pitcher",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/nahrung-und-wasser-erschaffen-v1.webp",
+      "crop": [
+        20,
+        654,
+        278,
+        271
+      ],
+      "sha256": "dfea63621a6c57efdb4da8e8f5f0bffeb81542bb3aa98f2bbc81e4aa70ef994f"
+    },
+    {
+      "id": "nebelkrieger-beschwoeren",
+      "motif": "a spectral warrior rising from icy mist with a bow",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/nebelkrieger-beschwoeren-v1.webp",
+      "crop": [
+        333,
+        654,
+        279,
+        271
+      ],
+      "sha256": "3f2d87835198375884b76115dfc650ebcedd151e891bc01696b033f5052785d0"
+    },
+    {
+      "id": "schwaermende-elementargeister",
+      "motif": "three tiny winged pixies one flame one rock one ice",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schwaermende-elementargeister-v1.webp",
+      "crop": [
+        647,
+        654,
+        278,
+        271
+      ],
+      "sha256": "2daa6ac0bee3b9984e2e93e42a0eb0ccde2574a861e1b535cd6d5e547c182c58"
+    },
+    {
+      "id": "schattengeist-beschwoeren",
+      "motif": "dark clawed humanoid with bright teal eyes and wispy legs",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schattengeist-beschwoeren-v1.webp",
+      "crop": [
+        960,
+        653,
+        279,
+        272
+      ],
+      "sha256": "248483286fc26a3f94153b9e2273072aaeb5aac1b8a36e52d6dce58d28c5ab49"
+    },
+    {
+      "id": "grosses-reittier-rufen",
+      "motif": "a white winged horse with gold reins",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/grosses-reittier-rufen-v1.webp",
+      "crop": [
+        20,
+        967,
+        278,
+        271
+      ],
+      "sha256": "35547cf94adfbb4ecc85ff74434567203f8b00c207c178349e666e365e2cebc4"
+    },
+    {
+      "id": "maechtige-hand",
+      "motif": "a gigantic upright glowing sky blue clenched fist",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/maechtige-hand-v1.webp",
+      "crop": [
+        333,
+        967,
+        279,
+        271
+      ],
+      "sha256": "a6689da24fbfa95f2e548f58fe9e9d42165786cdac901d81feb66f2725e32fd2"
+    },
+    {
+      "id": "aschenwaechter-beschwoeren",
+      "motif": "a hulking ash torso with a red crystal in the center of the chest",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/aschenwaechter-beschwoeren-v1.webp",
+      "crop": [
+        647,
+        967,
+        278,
+        271
+      ],
+      "sha256": "3cbd2448d580ca927a628741efb68d859b5ccd56a8fec43bbadcefa5dafc2940"
+    },
+    {
+      "id": "drachengeist-beschwoeren",
+      "motif": "silver blue dragon curled around a pale glowing orb",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/drachengeist-beschwoeren-v1.webp",
+      "crop": [
+        960,
+        967,
+        279,
+        271
+      ],
+      "sha256": "2d8e4581006c4e1d44a1e787b9036331c155432a5565b3a801cb05c3994da5c1"
+    }
+  ]
+}

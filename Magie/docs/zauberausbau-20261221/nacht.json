@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a purple curse sigil and a small black needle piercing a doll; a purple heart stitched from leather with small skull; a dark ribbon constricting pale lungs; sleeping face with a coin over each eye.\nRow 2 left to right: long green bony fingers with a sickly halo; dark tendrils pulling energy from a nimble hand; a thin dark ray striking a kneeling gray person; a skeleton stopped by a red raised palm.\nRow 3 left to right: black thorns wrapped around a red hourglass dripping blood; a green poison drop on claw fingertips; a shivering violet figure with ice on the shoulders; a black sword wielding shadow emerging from a purple figure.\nRow 4 left to right: a violet mental spark being pulled through a human temple; a black rat in a green cloud of plague mist; skull rising from a black and purple wave; two crouching tired silhouettes below rolling violet waves.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/nacht-v1.png",
+    "sha256": "b26ef02f40f5beee022b5662f82b0b4080ff0986edbd0c52dfbb809e96e79dcb",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "hexenmal",
+      "motif": "a purple curse sigil and a small black needle piercing a doll",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/hexenmal-v1.webp",
+      "crop": [
+        28,
+        36,
+        272,
+        274
+      ],
+      "sha256": "876d32115e75000cd39db96896ca88d8a5c69132ad8f95ff5eb8f86374e53524"
+    },
+    {
+      "id": "falsches-leben",
+      "motif": "a purple heart stitched from leather with small skull",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/falsches-leben-v1.webp",
+      "crop": [
+        329,
+        36,
+        277,
+        274
+      ],
+      "sha256": "cd42795f33147c341de9d94f102bc036ed85a2fc1b9bb0c86617c094ca7ad742"
+    },
+    {
+      "id": "atemnot",
+      "motif": "a dark ribbon constricting pale lungs",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/atemnot-v1.webp",
+      "crop": [
+        633,
+        36,
+        276,
+        274
+      ],
+      "sha256": "80cddcf72d49ca332066f0e6451662b39306f8110f58794dc579d0ab9b243941"
+    },
+    {
+      "id": "leichenruhe",
+      "motif": "sleeping face with a coin over each eye",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/leichenruhe-v1.webp",
+      "crop": [
+        939,
+        37,
+        274,
+        273
+      ],
+      "sha256": "0b3b3fd7fcb5bc4b60ef77f9366f6da1a8df4e7b0e20cd5a20088dac5ead16fe"
+    },
+    {
+      "id": "ghulfinger",
+      "motif": "long green bony fingers with a sickly halo",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/ghulfinger-v1.webp",
+      "crop": [
+        29,
+        337,
+        272,
+        274
+      ],
+      "sha256": "b238def65a8aa256fb07949032727d46e229e9ce61525c5771b93ec447f2b587"
+    },
+    {
+      "id": "geschicklichkeit-rauben",
+      "motif": "dark tendrils pulling energy from a nimble hand",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/geschicklichkeit-rauben-v1.webp",
+      "crop": [
+        331,
+        338,
+        275,
+        275
+      ],
+      "sha256": "20455a719126f2ddbe756c42efd0444a90b3a1731382f076f437591a2e8ba774"
+    },
+    {
+      "id": "strahl-der-erschoepfung",
+      "motif": "a thin dark ray striking a kneeling gray person",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/strahl-der-erschoepfung-v1.webp",
+      "crop": [
+        633,
+        338,
+        276,
+        275
+      ],
+      "sha256": "e59abcbbf3ad02a3baae77c89578f3e744e0054a87c4d0510a2f037650268b8b"
+    },
+    {
+      "id": "untote-anhalten",
+      "motif": "a skeleton stopped by a red raised palm",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/untote-anhalten-v1.webp",
+      "crop": [
+        939,
+        338,
+        275,
+        275
+      ],
+      "sha256": "82ae9c2377ff52de09b89853588b4c074ac2e01a150a77934ebe60271909391a"
+    },
+    {
+      "id": "blutfluch",
+      "motif": "black thorns wrapped around a red hourglass dripping blood",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/blutfluch-v1.webp",
+      "crop": [
+        30,
+        640,
+        273,
+        276
+      ],
+      "sha256": "f7f3ae1204ad79645d159fbaca05131e9dc24b663717395b2c3f963b7c79dad9"
+    },
+    {
+      "id": "giftgriff",
+      "motif": "a green poison drop on claw fingertips",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/giftgriff-v1.webp",
+      "crop": [
+        331,
+        640,
+        275,
+        276
+      ],
+      "sha256": "4665bcf5189598a21944e7eb28de2f21c46f05dcc58db261db28780945cd6ccf"
+    },
+    {
+      "id": "kaeltestarre",
+      "motif": "a shivering violet figure with ice on the shoulders",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/kaeltestarre-v1.webp",
+      "crop": [
+        632,
+        641,
+        278,
+        276
+      ],
+      "sha256": "4daea5eee62dd18a0ad670b2f60fa862c1d86253b05b401996d0528c5924aec6"
+    },
+    {
+      "id": "schattenkaempfer",
+      "motif": "a black sword wielding shadow emerging from a purple figure",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schattenkaempfer-v1.webp",
+      "crop": [
+        938,
+        641,
+        278,
+        276
+      ],
+      "sha256": "2476ed19906554d92cc5ed6c2417487c90605ceeeb98b685740265a7ee8358bc"
+    },
+    {
+      "id": "willenskraft-rauben",
+      "motif": "a violet mental spark being pulled through a human temple",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/willenskraft-rauben-v1.webp",
+      "crop": [
+        28,
+        942,
+        275,
+        277
+      ],
+      "sha256": "f0ff37b6ed7c14d8f88988c6275b488bf48b48bd2357e90750d8eb1adb864262"
+    },
+    {
+      "id": "ansteckung",
+      "motif": "a black rat in a green cloud of plague mist",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/ansteckung-v1.webp",
+      "crop": [
+        330,
+        942,
+        277,
+        277
+      ],
+      "sha256": "8b5b5e3d73b7f9b05e67f19ff0a7c1832e6097c37e1f23681f5bccb5efbb96d0"
+    },
+    {
+      "id": "flut-negativer-energie",
+      "motif": "skull rising from a black and purple wave",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/flut-negativer-energie-v1.webp",
+      "crop": [
+        632,
+        942,
+        277,
+        279
+      ],
+      "sha256": "850e2767ef7a6b0defdf7152cb1d648a705ae05db174f026e2499b0bae9b6425"
+    },
+    {
+      "id": "wellen-der-muedigkeit",
+      "motif": "two crouching tired silhouettes below rolling violet waves",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wellen-der-muedigkeit-v1.webp",
+      "crop": [
+        937,
+        942,
+        282,
+        278
+      ],
+      "sha256": "1a78cf6fc33c3f5ecfddb7a480dc349984609a7f23513d674532929e50e0be5a"
+    }
+  ]
+}

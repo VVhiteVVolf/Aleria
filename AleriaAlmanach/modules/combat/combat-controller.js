@@ -1,3 +1,12 @@
+import { checkSpellFacts, factTargets } from './combat-spell-delivery.js';
+import { disengageReceipt } from '../battlefield/field-opportunity.js';
+import { areaPolicy, checkAreaSelection } from '../battlefield/field-targets.js';
+import { renderFieldMove } from '../battlefield/field-board.js';
+import { mountFieldComposer, previewRoll } from '../battlefield/field-composer.js';
+import { fieldFromHistory, fieldActor } from '../battlefield/field-state.js';
+import { beginFieldTurn } from '../battlefield/field-turn.js';
+import { fieldRoll, checkItemReach } from '../battlefield/field-actions.js';
+import { finishAction } from '../battlefield/field-surfaces.js';
 import { getCommentActorIds } from './combat-condition-duration.js';
 import { normalizeCombatDistance } from './combat-rule-distance.js';
 import { getCombatSupportAuraOptions } from './combat-support-aura.js';
@@ -83,7 +92,7 @@ import { getEncounterActionValidationError } from './combat-encounter-lifecycle.
 import { getCombatSegmentMode, isCombatSegment, getEffectiveCombatSegmentKind } from './combat-segment-model.js';
 import { createCombatProfileCache } from './combat-profile-cache.js';
 import { getCombatPreviewActorIds, createCombatTargetSummary } from './combat-composer-roster.js?v=20260928-equipment-art-v4';
-import { actionAllowsSelfTarget, getCombatTargetSelection, isSelfTargetAction } from './combat-action-targeting.js';
+import { combatTargetLimit, actionAllowsSelfTarget, getCombatTargetSelection, isSelfTargetAction } from './combat-action-targeting.js';
 import { getSceneCombatDocumentation } from '../combat-status/combat-scene-documentation.js';
 import { projectCombatEquipmentFromInventory } from '../character-equipment/character-equipment-sync.js';
 import { projectSceneCreatureActors, resolveSceneCreatureSource } from '../creatures/creature-scene-source.js';
@@ -105,7 +114,7 @@ function getProfileOptionCacheKey(options = {}) {
     options.segmentKind || '',
     options.paymentMode || 'standard',
     options.weaponGrip || 'one-handed',
-    options.castLevel || 0,
+    options.castLevel || 0, options.spellChoice || '',
     options.hostileOpponentCount ?? '',
     options.includeAiSnapshot !== false
   ].join('|');
@@ -227,6 +236,7 @@ function buildCombatRuleOptions({ characters, actorCharacter, actor, targetChara
           ruleName: rule.name || rule.entryName,
           costs: rule.costs,
           selected: !!selected,
+          recipient: rule.recipient,
           supportDistance: rule.radiusMeters != null && source.characterId !== actorCharacter.id && source.characterId !== targetCharacter.id,
           distanceMeters: normalizeCombatDistance(selected?.distanceMeters),
           phaseLabel: combatRulePhaseLabels[rule.phase] || ''
@@ -316,7 +326,7 @@ function resolveActorProfile(character, options = {}) {
     segmentKind: options.segmentKind,
     paymentMode: options.paymentMode,
     weaponGrip: options.weaponGrip,
-    castLevel: options.castLevel,
+    castLevel: options.castLevel, spellChoice:options.spellChoice,
     hostileOpponentCount: options.hostileOpponentCount,
     includeAiSnapshot: options.includeAiSnapshot
   });
@@ -340,8 +350,23 @@ function resolveTargetPickerProfile(character, options = {}) {
   return overlayCombatHitPointState(resolveCachedCombatTarget(equippedCharacter), state);
 }
 
-function synchronizeSegmentTargets(segment, actor) {
+function clearFieldAim(segment) {
+  if (!segment.battlefieldOrder?.aim) return;
+  delete segment.battlefieldOrder.aim;
+  delete segment.battlefieldOrder.additionalAims;
+  if (!segment.battlefieldOrder.path?.length && !segment.battlefieldOrder.opportunity) delete segment.battlefieldOrder;
+  segment.combatTargetIds = [];
+  segment.combatTargetId = '';
+}
+
+function synchronizeSegmentTargets(segment, actor, map) {
   if (!actor) return;
+  if (map?.enabled && areaPolicy(actor.selectedAction)) {
+    // The map includes allies and the caster when a blast catches them.
+    if (!segment.battlefieldOrder?.aim) segment.combatTargetIds = [];
+    segment.combatTargetId = segment.combatTargetIds?.[0] || '';
+    return;
+  }
   segment.combatTargetIds = getCombatTargetSelection(actor.selectedAction, actor.characterId,
     segment.combatTargetIds?.length ? segment.combatTargetIds : [segment.combatTargetId]);
   segment.combatTargetId = segment.combatTargetIds[0] || '';
@@ -397,16 +422,34 @@ function previewConsumedItem(segment, characters, fallbackActorId, workingStates
     { seconds: options.sceneClockSeconds, sceneId: options.sceneId }));
 }
 
-function mountComposers(context = {}) {
+function reserveDisengage(segment, characters, fallback, context) {
+  const order = segment.battlefieldOrder;
+  if (!order?.disengage || !order.path?.length) return;
+  const actorId = fieldActor(segment,fallback);
+  if (context.disengaged.has(actorId)) return;
+  const actor = characters.find(c=>String(c.id) === actorId);
+  if (!actor) throw Error('Die Figur für den Rückzug fehlt.');
+  const profile = resolveActorProfile(actor,{ ...context, actorId, resetCommentResources:true, includeAiSnapshot:false });
+  const receipt = disengageReceipt(profile);
+  const old = context.workingStates.get(actorId) || {};
+  context.workingStates.set(actorId,{...old,resources:receipt.actorResourceSnapshot.after});
+  context.disengaged.add(actorId);
+}
+
+function mountComposers(context = {}, paidSegment = null) {
   latestComposerContext = context;
   const segments = Array.isArray(context.segments) ? context.segments : [];
   mountCommentConditionTracker(context, actorId => {
     const character = getSceneContextActor(context, actorId);
     return character ? resolveActorProfile(character, { actorId, storedStates: getStoredCombatStates(context.threadId || ''), includeAiSnapshot: false }) : null;
   }, (profile, method) => rollCreatureEscape(profile, method, new CombatDiceAdapter().forCounter()));
-  if (!segments.some(isCombatSegment)) return;
   const cachedComments = globalThis.getCachedCommentsForThread?.(context.threadId || '') || [];
   const encounter = getActiveCombatEncounter(cachedComments);
+  const battlefield = mountFieldComposer(context, cachedComments, encounter, actorId => {
+    const character = getSceneContextActor(context, actorId);
+    return character && resolveActorProfile(character, { actorId, storedStates: getStoredCombatStates(context.threadId), includeAiSnapshot: false });
+  });
+  if (!segments.some(isCombatSegment)) return;
   const activeEncounterPartyMap = getCombatEncounterPartyMap(encounter);
   const characters = applyEncounterParties(mergeCombatActors(getCharacters(), context.sceneActors || []), activeEncounterPartyMap);
   const storedStates = getStoredCombatStates(context.threadId || '');
@@ -420,6 +463,7 @@ function mountComposers(context = {}) {
     { characterId: context.selectedCharacterId, commentSegments: segments });
   const previewFrequencyKeys = deriveCombatRuleFrequencyKeys(cachedComments, previewRulePeriods);
   const composerResourceResets = new Set();
+  const disengaged = new Set();
   const composerSceneItems = deriveSceneItems(cachedComments);
   const targetCharacters = characters;
   const previewActorIds = getCombatPreviewActorIds({ segments, characters, selectedCharacterId: context.selectedCharacterId,
@@ -431,7 +475,10 @@ function mountComposers(context = {}) {
   ]));
 
   segments.forEach((segment, segmentIndex) => {
-    try { previewConsumedItem(segment, characters, context.selectedCharacterId, composerStates, storedStates,
+    try {
+      reserveDisengage(segment,characters,context.selectedCharacterId,{disengaged,workingStates:composerStates,
+        storedStates,commentResourceResetActors:composerResourceResets,recoveryDayKey,phaseClock});
+      previewConsumedItem(segment, characters, context.selectedCharacterId, composerStates, storedStates,
       { sceneItems: composerSceneItems, resourceResetActors: composerResourceResets, recoveryDayKey,
         sceneClockSeconds: sceneClockBeforeSegment(conditionClock, segments, segmentIndex), sceneId: context.threadId }); }
     catch { /* Invalid consumption is rejected explicitly during submission. */ }
@@ -455,7 +502,7 @@ function mountComposers(context = {}) {
       segmentKind: getEffectiveCombatSegmentKind(segment),
       paymentMode: segment.combatPaymentMode,
       weaponGrip: segment.combatWeaponGrip,
-      castLevel: segment.combatCastLevel,
+      castLevel: segment.combatCastLevel, spellChoice:segment.combatSpellChoice,
       hostileOpponentCount: countActiveHostileOpponents(actorId,
         getCombatEncounterPartyMap(encounter, runtime)),
       includeAiSnapshot: false,
@@ -471,6 +518,7 @@ function mountComposers(context = {}) {
     const abilityReservation = actor
       ? applyCombatAbilityUse(actor.abilities, actor.profileActionId, recoveryDayKey)
       : { sufficient: true, changed: false, abilities: [] };
+    if (actor?.selectedAction?.choice) segment.combatSpellChoice = actor.selectedAction.choice;
     const actorReady = actorValidation.ready && abilityReservation.sufficient && !encounterError;
     const actorProblem = encounterError || (!abilityReservation.sufficient
       ? `${actor?.name || 'Die handelnde Figur'} hat keine Nutzung von ${abilityReservation.missing?.name || 'dieser Fähigkeit'} mehr übrig.`
@@ -503,7 +551,8 @@ function mountComposers(context = {}) {
         ...(equippedWeaponId ? { equippedWeaponId } : {})
       });
     }
-    synchronizeSegmentTargets(segment, actor);
+    const fieldMap = battlefield?.mapFor(segment);
+    synchronizeSegmentTargets(segment, actor, fieldMap);
     const previewProfiles = new Map(targetProfiles);
     for (const character of targetCharacters) {
       if (composerStates.has(String(character.id))) previewProfiles.set(String(character.id), resolveTargetPickerProfile(character, {
@@ -520,9 +569,10 @@ function mountComposers(context = {}) {
         if (target?.previewPending) return target;
         const sources = actor && target ? buildCombatRuleSources({ characters, actorCharacter, targetCharacter: character, segment,
           stateContext: { storedStates, workingStates: composerStates, recoveryDayKey }, profileOverrides: previewProfiles }) : [];
-        return target ? { ...target, hitChance: estimateCombatHitChance(actor, target, {
-          relationship: actorCharacter ? getCombatRelationship(actorCharacter, character) : 'enemy',
-          distanceMeters: segment.combatDistanceMeters, ruleSources: sources,
+        const projected = previewRoll(fieldMap, actor, target, segment, sources, composerStates);
+        return target ? { ...target, hitChance: projected?.error ? null : estimateCombatHitChance(projected?.actor || actor, projected?.target || target, {
+          encounter, relationship: actorCharacter ? getCombatRelationship(actorCharacter, character) : 'enemy',
+          distanceMeters: projected ? projected.distance : segment.combatDistanceMeters, ruleSources: projected?.sources || sources,
           rulePeriods: previewRulePeriods, usedRuleFrequencyKeys: previewFrequencyKeys
         }) } : null;
       })
@@ -542,15 +592,18 @@ function mountComposers(context = {}) {
     const previewTarget = targetCharacter ? previewProfiles.get(String(targetCharacter.id)) : {};
     const previewRules = actorCharacter && targetCharacter ? buildCombatRuleSources({ characters, actorCharacter, targetCharacter, segment,
       stateContext: { storedStates, workingStates: composerStates, recoveryDayKey }, profileOverrides: previewProfiles }) : undefined;
-    const rollPreview = actor ? getCombatRollContext(actor, previewTarget, {
+    const measured = previewRoll(fieldMap, actor, previewTarget, segment, previewRules, composerStates);
+    const rollPreview = actor ? getCombatRollContext(measured?.actor || actor, measured?.target || previewTarget, {
       relationship: targetCharacter ? getCombatRelationship(actorCharacter, targetCharacter) : 'enemy',
-      distanceMeters: segment.combatDistanceMeters, ruleSources: previewRules,
+      distanceMeters: measured ? measured.distance : segment.combatDistanceMeters, ruleSources: measured?.sources || previewRules,
       usedRuleFrequencyKeys: previewFrequencyKeys, rulePeriods: previewRulePeriods
     }) : null;
     mountCombatComposer({
       card,
       segment: { ...segment, kind: getEffectiveCombatSegmentKind(segment) },
       actor,
+      fieldActive: !!fieldMap && !!actor,
+      fieldArea: !!fieldMap && !!actor && !!areaPolicy(actor.selectedAction),
       freeEquipment: !actorsWithPosts.has(actorId),
       rollModes: rollPreview ? [rollPreview.profileRollModes, rollPreview.auraRollMode, ...rollPreview.preRollApplications.map(application => application.effects?.rollMode)] : [],
       targets,
@@ -563,6 +616,8 @@ function mountComposers(context = {}) {
       auraPaymentAvailable,
       manaSubstitutePaymentAvailable
     });
+    battlefield?.decorate(segment, actor, ruleOptions, measured, paymentConfirmed,
+      paidSegment === segment && actorReady && paymentConfirmed);
   });
 }
 
@@ -605,6 +660,15 @@ function updateEquipmentSelection(segmentId, field, value, composer) {
 function updateSegmentSetting(segmentId, field, value) {
   const segment = latestComposerContext?.segments?.find(item => String(item.id || '') === String(segmentId || ''));
   if (!segment) return;
+  if (['targetId','targetIds','actionId','spellChoice','castLevel'].includes(field)) delete segment.combatSpellFactFor;
+  if (field === 'spellFact') segment.combatSpellFactFor = value ? factTargets(segment.combatTargetIds) : '';
+  if (field === 'spellChoice') {
+    segment.combatSpellChoice = String(value || '');
+    clearFieldAim(segment);
+    segment.combatTargetIds = [];
+    segment.combatTargetId = '';
+    segment.combatPaymentConfirmed = false;
+  }
   if (field === 'targetId') {
     segment.combatTargetId = String(value || '');
     segment.combatTargetIds = segment.combatTargetId ? [segment.combatTargetId] : [];
@@ -614,7 +678,9 @@ function updateSegmentSetting(segmentId, field, value) {
     segment.combatTargetId = segment.combatTargetIds[0] || '';
   }
   if (field === 'actionId') {
+    delete segment.combatSpellChoice;
     segment.combatActionId = String(value || '');
+    clearFieldAim(segment);
     segment.combatTargetIds = segment.combatTargetId ? [segment.combatTargetId] : [];
     segment.combatWeaponGrip = 'one-handed';
     segment.combatCastLevel = 0;
@@ -623,15 +689,17 @@ function updateSegmentSetting(segmentId, field, value) {
   if (field === 'rollMode') return; // Wurfarten kommen ausschließlich aus aktiven Regelquellen.
   if (field === 'weaponGrip') segment.combatWeaponGrip = String(value || '') === 'two-handed' ? 'two-handed' : 'one-handed';
   if (field === 'castLevel') {
+    clearFieldAim(segment);
     segment.combatCastLevel = Math.max(0, Math.min(10, Number(value) || 0));
     segment.combatPaymentConfirmed = false;
   }
   if (field === 'distanceMeters') segment.combatDistanceMeters = normalizeCombatDistance(value);
   if (field === 'paymentMode') {
+    clearFieldAim(segment);
     segment.combatPaymentMode = ['aura', 'mana-substitute', 'cheat'].includes(value) ? value : 'standard';
     segment.combatPaymentConfirmed = false;
   }
-  if (['actionId', 'paymentMode', 'weaponGrip', 'castLevel', 'targetId', 'targetIds', 'distanceMeters'].includes(field)) mountComposers(latestComposerContext || {});
+  if (['actionId', 'spellChoice', 'spellFact', 'paymentMode', 'weaponGrip', 'castLevel', 'targetId', 'targetIds', 'distanceMeters'].includes(field)) mountComposers(latestComposerContext || {});
   globalThis.persistCommentDraft?.();
 }
 
@@ -639,8 +707,9 @@ function setSegmentPaymentConfirmation(segmentId, confirmed) {
   const segment = latestComposerContext?.segments?.find(item => String(item.id || '') === String(segmentId || ''));
   if (!segment || !isCombatSegment(segment)) return;
   segment.combatPaymentConfirmed = !!confirmed;
+  if (!confirmed) clearFieldAim(segment);
   globalThis.persistCommentDraft?.();
-  mountComposers(latestComposerContext || {});
+  mountComposers(latestComposerContext || {}, confirmed ? segment : null);
 }
 
 function chooseSegmentPayment(segmentId, paymentMode) {
@@ -649,9 +718,7 @@ function chooseSegmentPayment(segmentId, paymentMode) {
   const normalizedMode = ['aura', 'mana-substitute'].includes(paymentMode) ? paymentMode : 'standard';
   const releasesCurrent = segment.combatPaymentConfirmed && segment.combatPaymentMode === normalizedMode;
   segment.combatPaymentMode = normalizedMode;
-  segment.combatPaymentConfirmed = !releasesCurrent;
-  globalThis.persistCommentDraft?.();
-  mountComposers(latestComposerContext || {});
+  setSegmentPaymentConfirmation(segmentId, !releasesCurrent);
 }
 
 function updateRuleSelection(segmentId, field, checked = null) {
@@ -759,12 +826,11 @@ async function resolveCombatTarget(segment, characters, index, total, fallbackAc
     segmentKind: getEffectiveCombatSegmentKind(segment),
     paymentMode: segment.combatPaymentMode,
     weaponGrip: segment.combatWeaponGrip,
-    castLevel: segment.combatCastLevel,
+    castLevel: segment.combatCastLevel, spellChoice:segment.combatSpellChoice,
     hostileOpponentCount: resolutionOptions.hostileOpponentCount,
     recoveryDayKey: stateContext.recoveryDayKey
   });
-  const broadTargetEffect = (actor.selectedAction?.effects || []).some(effect => ['selected', 'allies', 'enemies', 'all'].includes(String(effect?.target || '')));
-  const maximumTargets = Math.max(1, Number(actor.selectedAction?.maximumTargets) || (broadTargetEffect ? 20 : 1));
+  const maximumTargets = combatTargetLimit(actor.selectedAction);
   if (Math.max(1, Number(resolutionOptions.targetCount) || 1) > maximumTargets) {
     throw new Error(`${actor.selectedAction?.name || 'Diese Technik'} erlaubt höchstens ${maximumTargets} Ziele.`);
   }
@@ -788,14 +854,16 @@ async function resolveCombatTarget(segment, characters, index, total, fallbackAc
     recoveryDayKey: stateContext.recoveryDayKey
   });
   const ruleSources = buildCombatRuleSources({ characters, actorCharacter, targetCharacter, segment, stateContext });
+  checkSpellFacts(actor.selectedAction,segment.combatSpellFactFor,target,actor,segment.combatTargetIds);
+  const spatial = stateContext.fieldTurn && fieldRoll(stateContext.fieldTurn.map, actor, target, segment, ruleSources, segment.combatTargetIds, stateContext.workingStates, resolutionOptions.exposure);
   const stage = document.getElementById('combat-dice-stage');
   setCombatResolutionStatus(
     total > 1 ? `Kampfauswertung ${index + 1} von ${total} …` : 'Angriffswurf …',
     `${actor.name} gegen ${target.name}`
   );
   const resolution = await resolutionService.resolveAttack({
-    actor,
-    target,
+    actor: spatial?.actor || actor,
+    target: spatial?.target || target,
     description: segment.text,
     rollMode: segment.combatRollMode
   }, {
@@ -804,8 +872,8 @@ async function resolveCombatTarget(segment, characters, index, total, fallbackAc
     sceneClockSeconds: stateContext.sceneClockSeconds,
     encounter: stateContext.encounter,
     relationship: getCombatRelationship(actorCharacter, targetCharacter),
-    distanceMeters: segment.combatDistanceMeters,
-    ruleSources,
+    distanceMeters: spatial ? spatial.distance : segment.combatDistanceMeters,
+    ruleSources: spatial?.sources || ruleSources,
     rulePeriods: stateContext.rulePeriods,
     usedRuleFrequencyKeys: stateContext.usedRuleFrequencyKeys,
     escapePreview: stateContext.escapePreviews?.get(actorId),
@@ -896,6 +964,7 @@ async function resolveCombatTarget(segment, characters, index, total, fallbackAc
   stateContext.usedRuleFrequencyKeys = new Set(resolution.usedRuleFrequencyKeys || []);
   resolution.multiTargetIndex = Math.max(0, Number(resolutionOptions.targetIndex) || 0);
   resolution.multiTargetCount = Math.max(1, Number(resolutionOptions.targetCount) || 1);
+  if (spatial) stateContext.fieldHits.push({ info: spatial.info, action: actor.selectedAction, resolution, order: segment.battlefieldOrder });
   return resolution;
 }
 
@@ -913,14 +982,21 @@ async function resolveCombatSegment(segment, characters, index, total, fallbackA
   }
   const hostileOpponentCount = countActiveHostileOpponents(actorId, getCombatEncounterPartyMap(encounter, runtime));
   const character = characters.find(entry => String(entry.id || '') === actorId);
-  if (character) synchronizeSegmentTargets(segment, resolveActorProfile(character, {
+  const actor = character && resolveActorProfile(character, {
     actionId: segment.combatActionId, actorId, segmentKind: getEffectiveCombatSegmentKind(segment),
-    castLevel: segment.combatCastLevel, weaponGrip: segment.combatWeaponGrip,
+    castLevel: segment.combatCastLevel, spellChoice:segment.combatSpellChoice, weaponGrip: segment.combatWeaponGrip,
     storedStates: stateContext.storedStates, workingStates: stateContext.workingStates, includeAiSnapshot: false
-  }));
+  });
+  const map = stateContext.fieldTurn?.map;
+  synchronizeSegmentTargets(segment, actor, map);
   const targetIds = [...new Set((Array.isArray(segment.combatTargetIds) && segment.combatTargetIds.length
     ? segment.combatTargetIds
     : [segment.combatTargetId]).map(String).filter(Boolean))].slice(0, 20);
+  let exposure;
+  if (map?.enabled && actor && areaPolicy(actor.selectedAction)) {
+    if (!segment.combatPaymentConfirmed && !actor.cheats?.enabled) throw Error('Reserviere zuerst die Zauberkosten.');
+    exposure = checkAreaSelection(map, actor, segment.battlefieldOrder, targetIds);
+  }
   if (!targetIds.length) throw new Error('Wähle für jede Kampfbeschreibung mindestens ein Ziel.');
   const resolutions = [];
   for (let targetIndex = 0; targetIndex < targetIds.length; targetIndex += 1) {
@@ -931,12 +1007,13 @@ async function resolveCombatSegment(segment, characters, index, total, fallbackA
       total,
       fallbackActorId,
       stateContext,
-      { targetId: targetIds[targetIndex], targetIndex, targetCount: targetIds.length, primary: targetIndex === 0,
+      { exposure, targetId: targetIds[targetIndex], targetIndex, targetCount: targetIds.length, primary: targetIndex === 0,
         startedAction: resolutions[0], hostileOpponentCount }
     );
     resolutions.push(resolution);
     if (resolution.actionType === 'channeling') break;
   }
+  if (stateContext.fieldTurn) finishAction(stateContext.fieldTurn.map, stateContext.fieldHits.splice(0));
   return resolutions;
 }
 
@@ -979,7 +1056,19 @@ async function handleSubmission(submission = {}) {
   const escapePreviews = await getCommentCreatureEscapePreviews(composer?.list);
   const segments = withCreatureContribution(sourceSegments, submission.characterId, profileFor, escapePreviews, phaseClock);
   const combatSegments = segments.filter(isCombatSegment);
-  if (!combatSegments.length) return { handled: false, published: false };
+  const map = encounter && fieldFromHistory(cachedComments, encounter);
+  const hasOrder = segments.some(s => s.battlefieldOrder);
+  if (!combatSegments.length) {
+    if (hasOrder || map?.enabled && segments.some(s => s.sceneItemId)) {
+      const field = beginFieldTurn(map, segments, submission.characterId, profileFor);
+      segments.forEach((s, i) => {
+        field.advance(i);
+        if (map?.enabled && s.sceneItemId) checkItemReach(map, fieldActor(s, submission.characterId), s.sceneItemId);
+      });
+    }
+    return { handled: false, published: false };
+  }
+  if (hasOrder && !map?.enabled) throw new Error('Die Kampfkarte ist nicht mehr aktiv. Entferne den Bewegungsplan.');
   const encounterId = encounter?.encounterId || '';
   const conditionClock = getSceneConditionClock(cachedComments);
   const stateContext = {
@@ -989,7 +1078,7 @@ async function handleSubmission(submission = {}) {
     storedStates,
     escapePreviews,
     workingStates: new Map(),
-    commentResourceResetActors: new Set(),
+    commentResourceResetActors: new Set(), disengaged:new Set(),
     phaseClock,
     recoveryDayKey: getCombatRecoveryDayKey(submission.threadId || ''),
     actorsWithPosts: getActorsWithCombatPosts(globalThis.getCachedCommentsForThread?.(submission.threadId || submission.entryId || '') || []),
@@ -1004,6 +1093,13 @@ async function handleSubmission(submission = {}) {
     stateContext.rulePeriods
   );
   stateContext.workingStates = new Map(stateContext.storedStates);
+  if (map?.enabled) {
+    stateContext.fieldHits = [];
+    stateContext.fieldTurn = beginFieldTurn(map, segments, submission.characterId, actorId => {
+      const character = characters.find(c => String(c.id) === actorId);
+      return character && resolveActorProfile(character, { actorId, storedStates, workingStates: stateContext.workingStates, includeAiSnapshot: false });
+    });
+  }
   const contribution = { characterId: submission.characterId, commentSegments: segments };
   beginCombatContribution(stateContext.workingStates, contribution, stateContext.phaseClock);
   for (const actorId of getCommentActorIds({ characterId: submission.characterId, commentSegments: segments })) {
@@ -1039,6 +1135,9 @@ async function handleSubmission(submission = {}) {
     };
     for (const [segmentIndex, segment] of segments.entries()) {
       stateContext.sceneClockSeconds = sceneClockBeforeSegment(conditionClock, segments, segmentIndex);
+      stateContext.fieldTurn?.advance(segmentIndex);
+      if (stateContext.fieldTurn) reserveDisengage(segment,characters,submission.characterId,stateContext);
+      if (stateContext.fieldTurn && segment.sceneItemId) checkItemReach(map, fieldActor(segment, submission.characterId), segment.sceneItemId);
       previewConsumedItem(segment, characters, submission.characterId, stateContext.workingStates, stateContext.storedStates,
         { sceneItems: stateContext.sceneItems, resourceResetActors: stateContext.commentResourceResetActors, recoveryDayKey: stateContext.recoveryDayKey,
           phaseClock: stateContext.phaseClock,
@@ -1079,12 +1178,15 @@ async function handleSubmission(submission = {}) {
           presentationKind: storedSegment.commentKind || storedSegment.kind,
           actorId: combatResolution.actorId,
           targetId: combatResolution.targetId,
-          targetIds: combatResolutions.map(resolution => resolution.targetId),
+          targetIds: combatResolution.actionType === 'channeling' && storedSegment.battlefieldOrder?.aim
+            ? segment.combatTargetIds.slice() : combatResolutions.map(resolution => resolution.targetId),
           profileActionId: combatResolution.profileActionId || storedSegment.combatActionId || '',
           profileActionKind: combatResolution.profileActionKind || '',
           rollMode: combatResolution.attack.rollMode,
           loadout: normalizeCombatLoadout(storedSegment.combatLoadout),
           weaponGrip: combatResolution.weaponGrip || storedSegment.combatWeaponGrip || 'one-handed',
+          ...(storedSegment.combatSpellChoice ? {spellChoice:storedSegment.combatSpellChoice} : {}),
+          ...(storedSegment.combatSpellFactFor ? {spellFactFor:storedSegment.combatSpellFactFor} : {}),
           castLevel: combatResolution.castLevel ?? storedSegment.combatCastLevel ?? 0,
           paymentMode: storedSegment.combatPaymentMode || 'standard',
           resourceCosts: combatResolution.resourceCosts || [],
@@ -1132,7 +1234,7 @@ document.addEventListener('change', event => {
   const composer = field.closest('[data-combat-composer]');
   updateSegmentSetting(composer?.dataset.combatSegmentId, field.dataset.combatInput, field.multiple
     ? [...field.selectedOptions].map(option => option.value).filter(Boolean)
-    : field.value);
+    : field.type === 'checkbox' ? field.checked : field.value);
 });
 
 document.addEventListener('click', event => {
@@ -1194,6 +1296,7 @@ globalThis.AleriaCombat = Object.freeze({
   mountComposer(list, context = {}) {
     mountComposers({
       list,
+      onFieldChange: context.onFieldChange, onFieldPickup: context.onFieldPickup,
       segments: Array.isArray(context.segments) ? context.segments : [],
       selectedCharacterId: String(context.selectedCharacterId || ''),
       sceneActors: Array.isArray(context.sceneActors) ? context.sceneActors : [],
@@ -1203,7 +1306,7 @@ globalThis.AleriaCombat = Object.freeze({
   releaseComposer(list) {
     if (!list) return;
     releaseCommentConditionTracker(list);
-    list.querySelectorAll('[data-combat-composer]').forEach(composer => composer.remove());
+    list.querySelectorAll('[data-combat-composer], .bf-segment').forEach(composer => composer.remove());
     if (latestComposerContext?.list === list) latestComposerContext = null;
     resolvedCombatProfileCache.clear();
     resolvedCombatTargetCache = new WeakMap();
@@ -1211,6 +1314,7 @@ globalThis.AleriaCombat = Object.freeze({
   handleSubmission,
   hasCombatSegments: hasCombatContribution,
   narrateCommittedMechanics,
+  renderFieldMove,
   renderEvaluation: renderCombatEvaluation
 });
 bindCombatTooltips(document);

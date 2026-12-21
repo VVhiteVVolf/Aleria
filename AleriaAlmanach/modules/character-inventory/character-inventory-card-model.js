@@ -21,6 +21,32 @@ export function inventoryCardKind(item = {}) {
   return 'equipment';
 }
 
+function inventoryCardRows(item, rules) {
+  const ruleLabels = new Set(rules.map(row => row.label.toLocaleLowerCase('de')));
+  const info = (item.infoRows || []).filter(row => !ruleLabels.has(String(row.label).toLocaleLowerCase('de'))
+    && !/^(?:Status|Wert|Preis|Handelspreis|Handelswert)$/i.test(row.label));
+  const isEffect = row => /effekt|wirkung|qualität|verbesserung/i.test(row.label);
+  const primary = [
+    ...rules,
+    ...(item.mechanicsStatus === 'provisional' ? [{ label: 'Regelstand', value: 'Vorläufige Standardwerte' }] : [])
+  ];
+  const price = { label: 'Handelspreis / Stück', value: formatInventoryPrice(inventoryValuation(item)) };
+  const note = item.valuationNote ? [{ label: 'Preisgrundlage', value: item.valuationNote }] : [];
+  const paid = item.purchase?.unitCopper;
+  const purchase = paid == null ? [] : [{ label: 'Gezahlter Kaufpreis', value: formatInventoryPrice({ minCopper: paid, maxCopper: paid }) }];
+  const stock = [
+    ...(item.weight && item.weight !== 'Noch festlegen' ? [{ label: 'Gewicht', value: item.weight }] : []),
+    { label: 'Bestand', value: `${item.quantity ?? 1} Stück` }
+  ];
+  // Keep the original row order for compact readers. The sheet has dedicated
+  // sections for price notes and effects and must only show them once.
+  return {
+    rows: [...primary, price, ...note, ...purchase, ...info, ...stock],
+    facts: [...primary, ...info.filter(row => !isEffect(row)), ...stock, price, ...purchase],
+    price: price.value, valuationNote: item.valuationNote, effects: info.filter(isEffect)
+  };
+}
+
 export function inventoryCardModel(item = {}) {
   item = balanceArmorInventoryItem(materializeInventoryItem(item));
   const kind = inventoryCardKind(item);
@@ -49,29 +75,18 @@ export function inventoryCardModel(item = {}) {
       ? 'Im Abschnitt „Konsumieren“ einsetzen. Der Bestand wird beim Eintragen abgezogen.'
       : 'Im Abschnitt „Interagieren“ benutzen. Der Gegenstand bleibt erhalten.' });
   }
-  const ruleLabels = new Set(rules.map(row => row.label.toLocaleLowerCase('de')));
-  const rows = [
-    ...rules,
-    ...(item.mechanicsStatus === 'provisional' ? [{ label: 'Regelstand', value: 'Vorläufige Standardwerte' }] : []),
-    { label: 'Handelspreis / Stück', value: formatInventoryPrice(inventoryValuation(item)) },
-    ...(item.valuationNote ? [{ label: 'Preisgrundlage', value: item.valuationNote }] : []),
-    ...(item.purchase?.unitCopper != null ? [{ label: 'Gezahlter Kaufpreis', value: formatInventoryPrice({minCopper:item.purchase.unitCopper,maxCopper:item.purchase.unitCopper}) }] : []),
-    ...(item.infoRows || []).filter(row => !ruleLabels.has(String(row.label).toLocaleLowerCase('de')) && !/^(?:Status|Wert|Preis|Handelspreis|Handelswert)$/i.test(row.label)),
-    ...(item.weight && item.weight !== 'Noch festlegen' ? [{ label: 'Gewicht', value: item.weight }] : []),
-    { label: 'Bestand', value: `${item.quantity ?? 1} Stück` }
-  ];
-  const effects = (item.infoRows || []).filter(row => /effekt|wirkung|qualität|verbesserung/i.test(row.label));
-  effects.push(...normalizeEquipmentPassiveEffects(item.passiveEffects).map(effect => ({ label: effect.name,
+  const { rows, facts, price, valuationNote, effects } = inventoryCardRows(item, rules);
+  effects.push(...normalizeEquipmentPassiveEffects(item.passiveEffects).map(effect => ({ label: effect.name, featured: true,
     value: `${effect.amount} weniger magischer Schaden ${effect.activation === 'equipped' ? 'bei angelegtem Gegenstand' : 'solange im Besitz'}.` })));
   const protection = describeEquipmentDamageProtection(definition.damageProtection);
-  if (protection) effects.push({ label: definition.damageProtection.name || 'Rüstungsschutz', value: protection });
+  if (protection) effects.push({ label: definition.damageProtection.name || 'Rüstungsschutz', value: protection, featured: true });
   const saveLabels = { poison: 'Gift', fear: 'Furcht', prone: 'Niederwerfen', 'forced-movement': 'erzwungene Bewegung' };
   effects.push(...(definition.mechanics?.saveModifiers || []).filter(m => saveLabels[m.kind] && m.bonus)
     .map(m => ({ label: 'Widerstand', value: `${signed(m.bonus)} auf Rettungswürfe gegen ${saveLabels[m.kind]}, solange angelegt.` })));
   effects.push(...(definition.triggerRules || []).filter(rule => rule.enabled !== false && rule.description)
-    .map(rule => ({ label: rule.name || 'Ausrüstungseffekt', value: rule.description })));
-  return { kind, label: labels[kind][0], symbol: labels[kind][1], rows, actions, effects,
-    price: formatInventoryPrice(inventoryValuation(item)),
+    .map(rule => ({ label: rule.name || 'Ausrüstungseffekt', value: rule.description, featured: true, ruleId: rule.id })));
+  return { kind, label: labels[kind][0], symbol: labels[kind][1], rows, facts, actions, effects,
+    price, valuationNote, primaryFactCount: rules.length, equipped: Boolean(item.equipped),
     status: item.equipped ? (kind === 'armor' ? 'Angelegt' : 'Ausgerüstet') : 'Im Inventar',
     description: item.flavorText || item.description || 'Zu diesem Gegenstand ist noch keine Beschreibung hinterlegt.' };
 }

@@ -13,6 +13,8 @@ const number = (value, fallback, min, max) => Number.isInteger(Number(value))
   ? Math.max(min, Math.min(max, Number(value))) : fallback;
 export const getSceneElementType = id => SCENE_ELEMENT_TYPES.find(type => type.id === id) || SCENE_ELEMENT_TYPES[0];
 
+const fieldModes = ['pin', 'inspect', 'either', 'enter'];
+export const isFieldTrigger = field => fieldModes.includes(field?.mode) && field.mode !== 'pin';
 export function normalizeSceneElementActivation(value = {}, elementType = 'challenge') {
   const source = value && typeof value === 'object' ? value : {};
   const enabled = source.enabled === true || (elementType === 'danger' && source.enabled !== false);
@@ -25,7 +27,8 @@ export function normalizeSceneElementActivation(value = {}, elementType = 'chall
         : condition?.type === 'interaction' ? { sourceId: text(condition.sourceId) }
           : { minimum: number(condition?.minimum, 6, 1, 999) })
     }));
-  return { enabled, showSignal: !phase && source.showSignal === true, mode: source.mode === 'all' ? 'all' : 'any', conditions: phase ? [] : conditions,
+  const field = source.field;
+  return { enabled, ...(fieldModes.includes(field?.mode) ? { field:{ mode:field.mode, x:field.x, y:field.y } } : {}), showSignal: !phase && source.showSignal === true, mode: source.mode === 'all' ? 'all' : 'any', conditions: phase ? [] : conditions,
     ...(phase ? { phase } : {}),
     saveContext: normalizeSkillCheckSettings({ saveContext: source.saveContext }).saveContext,
     target: { mode: source.target?.mode === 'fixed' ? 'fixed' : 'random', actorId: text(source.target?.actorId) },
@@ -51,7 +54,13 @@ export function validateSceneElementConfiguration(event = {}) {
   if (activation?.enabled != null && typeof activation.enabled !== 'boolean') error('Die verzögerte Auslösung muss true oder false sein.');
   if (activation?.showSignal != null && typeof activation.showSignal !== 'boolean') error('Das Interaktionssymbol muss true oder false sein.');
   for (const key of ['target', 'detection', 'saveContext']) if (activation?.[key] != null && (typeof activation[key] !== 'object' || Array.isArray(activation[key]))) error(`Die Einstellung ${key} muss ein Objekt sein.`);
-  if (event.elementType === 'narration' && (event.approaches?.length || activation?.enabled)) error('Ein Erzählelement hat keine Proben oder Auslöser.');
+  const field = activation?.field, mapped = isFieldTrigger(field);
+  if (field && (!fieldModes.includes(field.mode) || !Number.isInteger(field.x) || field.x<0 || !Number.isInteger(field.y) || field.y<0))
+    error('Wähle ein Hexfeld auf der Karte.');
+  if (mapped && activation?.enabled && (activation.phase || activation.conditions?.length !== 1 ||
+      activation.conditions[0]?.type !== 'interaction' || activation.conditions[0]?.sourceId))
+    error('Für diesen Kartenauslöser muss die Interaktion am eigenen Feld gewählt sein.');
+  if (event.elementType === 'narration' && (event.approaches?.length || activation?.enabled && !mapped)) error('Ein Erzählelement hat keine Proben oder regulären Auslöser.');
   if (event.elementType === 'danger' && activation?.enabled === false && !event.sceneElementId) error('Eine Gefahr benötigt einen Auslöser.');
   if (!normalizeSceneElementActivation(activation, event.elementType).enabled) return issues;
   if (activation?.phase != null) {
@@ -70,7 +79,7 @@ export function validateSceneElementConfiguration(event = {}) {
     }
     if (condition?.type === 'passive' && !getSkillDefinition(condition.skillId)) error('Für eine passive Bedingung eine gültige Fertigkeit wählen.');
     if (condition?.type === 'interaction' && condition.sourceId != null && (typeof condition.sourceId !== 'string' || condition.sourceId.length > 240 || condition.sourceId.includes('/'))) error('Die Interaktionsquelle ist ungültig.');
-    if (condition?.type === 'interaction' && !condition.sourceId && event.elementType !== 'item' && activation.showSignal !== true) error('Für eine Interaktion mit diesem verborgenen Element vorher das Interaktionssymbol zeigen oder eine vorhandene Quelle wählen.');
+    if (condition?.type === 'interaction' && !condition.sourceId && !mapped && event.elementType !== 'item' && activation.showSignal !== true) error('Für eine Interaktion mit diesem verborgenen Element vorher das Interaktionssymbol zeigen oder eine vorhandene Quelle wählen.');
     if (condition?.requiredSense && !normalizeSense(condition.requiredSense)) error('Der benötigte Sinn ist ungültig.');
   }
   if (activation?.target?.mode != null && !['fixed', 'random'].includes(activation.target.mode)) error('Die Zielwahl ist ungültig.');

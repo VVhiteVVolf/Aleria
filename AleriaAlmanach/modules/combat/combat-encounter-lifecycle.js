@@ -40,6 +40,8 @@ export function getEncounterValidationError(event, current = null) {
   if (!current?.active) return 'Dieser Kampf ist nicht mehr aktiv. Lade den aktuellen Stand.';
   if (event.expectedRevision && current.revision !== event.expectedRevision) return 'Seit dem Öffnen wurde der Kampf verändert. Lade den aktuellen Stand und prüfe das Fazit erneut.';
   if (['add', 'remove'].includes(event.operation) && !participants.length) return 'Wähle mindestens eine Figur aus.';
+  if (event.operation === 'add' && participants.some(participant => current.participants.get(participant.actorId)?.status === 'active'))
+    return 'Diese Figur nimmt bereits am Kampf teil. Aktualisiere die Kampfliste.';
   if (event.operation === 'add' && participants.some(participant => !participant.partyId || participant.partyId === 'neutral')) return 'Ordne jeden neuen Kämpfer einer Seite zu.';
   if (['remove', 'end'].includes(event.operation) && participants.some(participant => !current.participants.has(participant.actorId))) return 'Diese Figur gehört nicht zum laufenden Kampf.';
   if (event.operation === 'end') {
@@ -60,7 +62,7 @@ export function prepareEncounterParticipants(event, current, profiles = new Map(
       const profile = profiles.get(incoming.actorId) || {};
       const existing = current?.participants?.get(incoming.actorId);
       const snapshot = captureEncounterSnapshot(profile, states.get(incoming.actorId));
-      const canActAtZeroHitPoints = profile.combat?.canActAtZeroHitPoints === true;
+      const canActAtZeroHitPoints = participant.godMode === true || profile.combat?.canActAtZeroHitPoints === true;
       merged.set(incoming.actorId, { ...participant,
         level: profile.progression?.level ?? participant.level,
         experienceValue: existing?.experienceValue ?? getDefeatExperienceReward(profile.progression?.level, profile.progression?.experienceReward),

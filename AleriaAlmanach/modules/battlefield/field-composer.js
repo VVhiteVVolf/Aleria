@@ -1,0 +1,158 @@
+import { opportunityLabel } from './field-reaction-view.js';
+import { areaPolicy } from './field-targets.js';
+import { areaReceipt, selectionError } from './field-area-receipt.js';
+import { describePosition } from './field-tactics.js';
+import { fieldPins } from './field-elements.js';
+import { glyph } from './field-art.js';
+import { showSceneField } from './field-encounter.js';
+import { escapeCombatHtml as esc } from '../combat/ui/combat-presentation-markup.js';
+import { isCombatSegment } from '../combat/combat-segment-model.js';
+import { deriveSceneItems } from '../scene-items/scene-items-model.js';
+import { fieldFromHistory, fieldActor, readField } from './field-state.js';
+import { describeRange } from './field-planner.js';
+import { checkItemReach, fieldRoll } from './field-actions.js';
+import { availableMovement, beginFieldTurn } from './field-turn.js';
+import { metres, tokenFor, distance } from './field-geometry.js';
+import { openField } from './field-dialog.js';
+
+export function previewRoll(map, actor, target, segment, sources, states) {
+  if (!map || !actor || !target?.characterId) return null;
+  try {
+    const ids = segment.combatTargetIds?.includes(target.characterId) ? segment.combatTargetIds : [target.characterId];
+    return fieldRoll(map, actor, target, segment, sources, ids, states);
+  } catch (error) { return { error: error.message }; }
+}
+
+function showMeasurements(card, map, actor, segment, ruleOptions) {
+  const from = tokenFor(map, actor.characterId), to = tokenFor(map, segment.combatTargetId);
+  for (const input of card.querySelectorAll('[data-combat-input="distanceMeters"], [data-combat-rule-distance]')) {
+    const id = input.dataset.sourceActorId;
+    const source = id ? tokenFor(map, id) : from;
+    const option = id && ruleOptions.find(o => o.sourceActorId === id && o.ruleId === input.dataset.ruleId);
+    const recipient = option?.recipient === 'actor' ? from : to;
+    input.value = source && recipient ? Number(distance(source, recipient, map).toFixed(2)) : '';
+    input.disabled = true;
+    input.title = 'Auf der Kampfkarte gemessen';
+  }
+}
+
+function movementBar(context, frame, history, encounter) {
+  const { segment, card, actor, start, spent, movement, error, map } = frame;
+  const id = actor?.characterId;
+  const enabled = id && encounter?.participants.get(id)?.status === 'active' && tokenFor(start, id);
+  if (!card || !enabled && !segment.battlefieldOrder) return;
+  const combat = isCombatSegment(segment);
+  const policy = combat && enabled && areaPolicy(actor.selectedAction);
+  const targetIds = combat ? segment.combatTargetIds || [] : [];
+  const checks = enabled ? targetIds.map(t => previewRoll(map, actor, { characterId: t, totalDefense: 0 }, segment, [])) : [];
+  const order = segment.battlefieldOrder;
+  const mistake = error || (policy && order?.aim && selectionError(map, actor, order, targetIds)) || checks.find(check => check?.error)?.error;
+  const summary = mistake || [movement?.disengage && 'Sicher lösen · 1 Aktion', order?.opportunity && 'Reaktion · ' + opportunityLabel(start,order.opportunity), movement?.cost && 'Weg ' + metres(movement.cost), ...(movement?.hazards || []),
+    describePosition(frame.measured?.actor?.fieldPosition || []), ...checks.map(c => c?.info && describeRange(c.info))].filter(Boolean).join(' · ') || (enabled ? 'Bewegung ' +
+      metres(Math.max(0, availableMovement(actor) - spent)) : 'Die Karte oder Figur ist nicht mehr aktiv.');
+  const bar = document.createElement('div');
+  bar.className = 'bf-controls bf-segment';
+  const prompt = policy ? policy.label + (order?.aim ? ' ändern' : policy.centered ? ' prüfen' : ' wählen') : 'Schlachtfeld';
+  const ready = !policy || frame.paymentConfirmed;
+  const description = !ready ? 'Nach der Kostenwahl öffnet sich die Karte.' :
+    policy && !mistake ? areaReceipt(map, actor, policy, order, targetIds) :
+    '<span class="' + (mistake || !enabled ? 'bf-warn' : '') + '">' + esc(summary) + '</span>';
+  bar.setAttribute('role','status');
+  bar.innerHTML = description + (enabled && ready ?
+    '<button type="button" data-bf-open>' + glyph('map') + esc(prompt) + '</button>' : '') +
+    (order ? '<button type="button" data-bf-discard>Plan löschen</button>' : '');
+  bar.addEventListener('click', e => {
+    if (e.target.closest('[data-bf-discard]')) {
+      delete segment.battlefieldOrder;
+      if (policy) { segment.combatTargetIds = []; segment.combatTargetId = ''; delete segment.combatSpellFactFor; }
+      context.onFieldChange();
+    } else if (e.target.closest('[data-bf-open]')) {
+      openField({ map: start, pins:fieldPins(history,start), participants: encounter.participants.values(), actors: [...globalThis.getAvailableCommentCharacters?.() || [], ...context.sceneActors],
+        actor, combat, targetIds, order, spent, alreadySafe:frame.alreadySafe, profileFor:frame.profileFor, applyLabel: policy ? 'Auswahl übernehmen' : undefined, items: deriveSceneItems(history),
+        onPickup: context.onFieldPickup && ((item, name) => context.onFieldPickup(segment, id, item, name)),
+        onApply({ order, targetIds: ids }) {
+          if (order) segment.battlefieldOrder = order;
+          else delete segment.battlefieldOrder;
+          if (combat && (policy || ids.length !== targetIds.length || ids.some(id => !targetIds.includes(id)))) delete segment.combatSpellFactFor;
+          if (combat) { segment.combatTargetIds = ids; segment.combatTargetId = ids[0] || ''; }
+          context.onFieldChange();
+          if (policy) context.list.querySelector('[data-segment-id="' + CSS.escape(segment.id) + '"] [data-bf-open]')?.focus();
+        }
+      });
+    }
+  });
+  const host = card.querySelector('[data-segment-mechanics-host]');
+  const slot = card.querySelector('[data-bf-plan-slot]');
+  if (slot) slot.append(bar);
+  else if (host) host.before(bar);
+  else card.prepend(bar);
+  if (policy && frame.startSelection && !order?.aim) {
+    const button = bar.querySelector('[data-bf-open]');
+    const editor = card.querySelector('.comment-segment-textarea');
+    if (!editor || editor.value.trim()) button?.click();
+    else editor.focus();
+  }
+}
+
+function mountQuickAccess(context, map, encounter) {
+  const { list, selectedCharacterId, threadId } = context;
+  if (list.id !== 'cf-segment-list') return;
+  const host = document.querySelector('#cf-actor-heading')?.parentElement;
+  if (!host) return;
+  host.querySelector('.bf-quick')?.remove();
+  const id = selectedCharacterId || context.segments.find(s => s.actorId)?.actorId;
+  if (!map?.enabled || !id) return;
+  const quick = document.createElement('span');
+  quick.className = 'bf-controls bf-quick';
+  quick.innerHTML = '<button type="button">' + glyph('map') + 'Schlachtfeld</button>';
+  quick.addEventListener('click', () => {
+    const current = context.segments.find(s => fieldActor(s,id) === id && isCombatSegment(s))
+      || context.segments.find(s => fieldActor(s,id) === id && !['sceneitem','action','foreignvoice'].includes(s.kind));
+    const trigger = current && encounter && list.querySelector('.comment-segment-card[data-segment-id="' + CSS.escape(current.id) + '"] [data-bf-open]');
+    if (trigger) trigger.click();
+    else showSceneField(threadId,false);
+  });
+  host.append(quick);
+}
+
+export function mountFieldComposer(context, history, encounter, profileFor) {
+  const { list, segments, selectedCharacterId } = context;
+  if (!list?.querySelectorAll || !context.onFieldChange) return null;
+  list.querySelectorAll('.bf-segment').forEach(bar => bar.remove());
+  const map = fieldFromHistory(history, encounter);
+  mountQuickAccess(context, map, encounter);
+  if ((!map?.enabled || !encounter) && !segments.some(s => s.battlefieldOrder)) return null;
+  const turn = beginFieldTurn(map, segments, selectedCharacterId, profileFor);
+  const frames = new Map(), profiles = new Map();
+  function previewProfile(id) {
+    if (!profiles.has(id)) profiles.set(id,profileFor(id));
+    return profiles.get(id);
+  }
+  segments.forEach((segment, i) => {
+    if (['sceneitem', 'action', 'foreignvoice'].includes(segment.kind) && !segment.battlefieldOrder) return;
+    const id = fieldActor(segment, selectedCharacterId);
+    const card = list.querySelector('.comment-segment-card[data-segment-id="' + CSS.escape(segment.id) + '"]');
+    const start = map?.enabled ? readField(map) : null;
+    const frame = { segment, card, start, alreadySafe:turn.safe.has(id), profileFor:previewProfile, spent: turn.spent.get(id) || 0 };
+    try {
+      turn.advance(i);
+      if (map?.enabled && segment.sceneItemId) checkItemReach(map, id, segment.sceneItemId);
+    } catch (error) { frame.error = error.message; }
+    frame.map = map?.enabled ? readField(map) : null;
+    frame.movement = turn.movements.find(m => m.index === i);
+    if (isCombatSegment(segment)) frames.set(segment, frame);
+    else {
+      frame.actor = tokenFor(start, id) ? profileFor(id) : null;
+      movementBar(context, frame, history, encounter);
+    }
+  });
+  return {
+    mapFor: segment => frames.get(segment)?.map,
+    decorate(segment, actor, ruleOptions, measured, paymentConfirmed, startSelection) {
+      const frame = frames.get(segment);
+      if (!frame) return;
+      if (frame.map && actor && frame.card) showMeasurements(frame.card, frame.map, actor, segment, ruleOptions);
+      movementBar(context, { ...frame, actor, measured, paymentConfirmed, startSelection }, history, encounter);
+    }
+  };
+}

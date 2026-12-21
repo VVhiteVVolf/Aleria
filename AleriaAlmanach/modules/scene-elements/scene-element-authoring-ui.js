@@ -1,4 +1,5 @@
-import { SCENE_ELEMENT_TYPES, getSceneElementType, normalizeSceneElementActivation } from './scene-element-model.js';
+import { bindingMarkup, pickBinding, activationForBinding } from '../battlefield/field-binding.js';
+import { isFieldTrigger, SCENE_ELEMENT_TYPES, getSceneElementType, normalizeSceneElementActivation } from './scene-element-model.js';
 import { SKILL_DEFINITIONS, normalizeSkillCheckSettings } from '../skill-checks/skill-check-model.js';
 import { renderSkillSaveContext } from '../skill-checks/skill-save-context-view.js';
 import { sceneElementEscape } from './scene-element-markup.js';
@@ -18,8 +19,10 @@ export function renderSceneElementTypeEditor() {
 
 export function createSceneElementAuthoringEditor(root, { getActors = () => [], getSources = () => [], onChange = () => {} } = {}) {
   let elementType = 'challenge', completionMode = 'all', activation = normalizeSceneElementActivation(), sceneElementId = '';
-  let prepared = false, revealed = false;
+  let prepared = false, revealed = false, published = false;
+  const binding = document.createElement('div');
   const host = root.querySelector('[data-scene-element-activation]');
+  host.before(binding);
 
   function conditionRow(condition, index) {
     const field = name => `data-se-condition="${index}" data-se-field="${name}"`;
@@ -32,16 +35,19 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
   }
 
   function renderActivation() {
-    const enabled = activation.enabled;
+    binding.innerHTML = bindingMarkup(activation.field, published);
+    binding.hidden = !binding.innerHTML;
+    const mapped = isFieldTrigger(activation.field) && !published;
+    const enabled = activation.enabled || mapped;
     const phaseBound = Object.hasOwn(activation, 'phase');
     const hazardous = elementType === 'danger' || elementType === 'item';
     const actors = getActors();
-    host.hidden = elementType === 'narration';
+    host.hidden = elementType === 'narration' || mapped && !hazardous;
     host.innerHTML = `<div class="scene-element-trigger-heading"><h3>03 <span>Auslösung & Entdeckung</span></h3><span class="scene-element-private-badge">Vorbereitung</span></div>
-      ${revealed ? '<p class="herausforderung-note">Bereits ausgelöst. Die Entdeckungsprüfung und ihre Zielfigur bleiben erhalten.</p>' : `<label class="scene-element-toggle"><input type="checkbox" data-se-field="enabled"${enabled ? ' checked' : ''}${elementType === 'danger' || prepared ? ' disabled' : ''}><span>${elementType === 'danger' ? 'Bis zur Auslösung verborgen halten' : 'Erst nach festgelegten Bedingungen freigeben'}</span></label>`}
+      ${mapped ? '' : revealed ? '<p class="herausforderung-note">Bereits ausgelöst. Die Entdeckungsprüfung und ihre Zielfigur bleiben erhalten.</p>' : `<label class="scene-element-toggle"><input type="checkbox" data-se-field="enabled"${enabled ? ' checked' : ''}${elementType === 'danger' || prepared ? ' disabled' : ''}><span>${elementType === 'danger' ? 'Bis zur Auslösung verborgen halten' : 'Erst nach festgelegten Bedingungen freigeben'}</span></label>`}
       ${enabled && !revealed ? `<div class="scene-element-trigger-settings">
-        ${['challenge', 'danger'].includes(elementType) ? `<label><span>Auslöser</span><select data-se-field="trigger">${option('conditions', 'Bedingungen in der Szene', phaseBound ? 'phase' : 'conditions')}${option('phase', 'Manueller Szenenzähler', phaseBound ? 'phase' : 'conditions')}</select></label>` : ''}
-        ${phaseBound ? `<label><span>Verborgen bis Phase</span><input type="number" min="1" max="${MAX_COMBAT_PHASE}" step="1" data-se-field="phase" value="${escape(activation.phase)}"></label>
+        ${!mapped && ['challenge', 'danger'].includes(elementType) ? `<label><span>Auslöser</span><select data-se-field="trigger">${option('conditions', 'Bedingungen in der Szene', phaseBound ? 'phase' : 'conditions')}${option('phase', 'Manueller Szenenzähler', phaseBound ? 'phase' : 'conditions')}</select></label>` : ''}
+        ${mapped ? '' : phaseBound ? `<label><span>Verborgen bis Phase</span><input type="number" min="1" max="${MAX_COMBAT_PHASE}" step="1" data-se-field="phase" value="${escape(activation.phase)}"></label>
         <p class="herausforderung-note">Der Eintrag erscheint direkt nach dem Wechsel auf diese Phase.</p>`
         : `<p class="herausforderung-note">Die Vorbereitung wird einmalig freigegeben. Vorhandene Beiträge zählen nicht mit; erneutes Laden und Bearbeiten erzeugen keinen weiteren Beitrag.</p>
         <label><span>Bedingungen verknüpfen</span><select data-se-field="mode">${option('any', 'ODER · eine Bedingung genügt', activation.mode)}${option('all', 'UND · alle Bedingungen erforderlich', activation.mode)}</select></label>
@@ -138,6 +144,19 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
     else if (rerender) renderActivation();
     onChange({ typeChanged, elementType });
   }
+  function updateField(field) {
+    if (field) activation.field = field;
+    else delete activation.field;
+    renderActivation();
+    onChange({typeChanged:false,elementType});
+  }
+  binding.addEventListener('change', event => {
+    const mode = event.target.value;
+    updateField(mode ? { x:activation.field?.x ?? -1, y:activation.field?.y ?? -1, mode } : null);
+  });
+  binding.addEventListener('click', event => {
+    if (event.target.closest('[data-bf-choose]')) pickBinding(activation.field,updateField);
+  });
   root.addEventListener('input', changed);
   root.addEventListener('change', changed);
   root.addEventListener('click', event => {
@@ -154,9 +173,11 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
       activation = normalizeSceneElementActivation(event.activation, elementType);
       sceneElementId = event.sceneElementId || '';
       prepared = options.prepared === true; revealed = !!event.sceneElementId;
+      published = revealed || options.published === true;
+      if (published && activation.field) activation.field.mode = 'pin';
       root.querySelectorAll('[data-se-field="elementType"]').forEach(input => { input.disabled = prepared || revealed; });
       refreshType();
     },
-    read() { return { elementType, completionMode, activation: structuredClone(activation), ...(sceneElementId ? { sceneElementId } : {}) }; }
+    read() { return { elementType, completionMode, activation: activationForBinding(activation,published), ...(sceneElementId ? { sceneElementId } : {}) }; }
   };
 }

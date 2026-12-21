@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a hand emitting a continuous bright red jet of flame; two boots knocked off balance on rippling brown ground; a violet lightning tether joining two fingertips; three golden fire rays flying in parallel.\nRow 2 left to right: a cluster of powdery white snowballs with blue speed streaks; pale blue wind and angular frost crystals wrapping a boot; jagged brown stones exploding upward through a fracture; cloud pouring pale blue slanted rain and hail onto ice.\nRow 3 left to right: strung golden bow firing an electrified arrow; a blue steel shield wreathed in a red flame; a dark spherical storm cloud laced with pale lightning; three parallel tall lightning columns in a row.\nRow 4 left to right: a midnight blue cloak rimmed in long icicles; a broad triangle of blizzard wind blasting from a sapphire bead; a small blazing red humanoid silhouette breaking up into grey ash; a green hooded cape encircled by spirals of ivory wind.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/elementarkraft-v1.png",
+    "sha256": "704c81f070d977c011c0083910c5ff3262f9bebad937d3a6e1a9ae82972cf374",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "flammenstrahl",
+      "motif": "a hand emitting a continuous bright red jet of flame",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/flammenstrahl-v1.webp",
+      "crop": [
+        19,
+        20,
+        282,
+        284
+      ],
+      "sha256": "ab778d886fcdf99d97acf902d5e5cfb0b824e5347a6b0093f564eb367e3212de"
+    },
+    {
+      "id": "erdstoss",
+      "motif": "two boots knocked off balance on rippling brown ground",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/erdstoss-v1.webp",
+      "crop": [
+        331,
+        20,
+        283,
+        284
+      ],
+      "sha256": "3b2cf5afa7d0ba3fe4c0cc587f37bb9f6602a32e51e28e9fd8f5cbb346780fa1"
+    },
+    {
+      "id": "hexenpfeil",
+      "motif": "a violet lightning tether joining two fingertips",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/hexenpfeil-v1.webp",
+      "crop": [
+        640,
+        20,
+        283,
+        284
+      ],
+      "sha256": "8a7d0f9141a399c2d2084c2ef9e6449b31d1e736b23b5e3f4fce6d7c2f346252"
+    },
+    {
+      "id": "sengender-strahl",
+      "motif": "three golden fire rays flying in parallel",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/sengender-strahl-v1.webp",
+      "crop": [
+        949,
+        20,
+        282,
+        284
+      ],
+      "sha256": "49148237f5590038fbbe330e8873597bd2672f79e7e0d715c90b2f9634371b25"
+    },
+    {
+      "id": "schneeballschwarm",
+      "motif": "a cluster of powdery white snowballs with blue speed streaks",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schneeballschwarm-v1.webp",
+      "crop": [
+        20,
+        329,
+        283,
+        283
+      ],
+      "sha256": "f65b2b35682031292744911ec31cadbc83b1d1bb21b002e922a30c1a016577dd"
+    },
+    {
+      "id": "frostbiss",
+      "motif": "pale blue wind and angular frost crystals wrapping a boot",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/frostbiss-v1.webp",
+      "crop": [
+        331,
+        329,
+        283,
+        283
+      ],
+      "sha256": "5b39b4510b410cb236ab2eacdc024f110fc10f0a143b1c014b20c1c93cc58350"
+    },
+    {
+      "id": "erdbruch",
+      "motif": "jagged brown stones exploding upward through a fracture",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/erdbruch-v1.webp",
+      "crop": [
+        639,
+        330,
+        283,
+        283
+      ],
+      "sha256": "02e78b647bcd0c9aea21eecea5c851b65cb6a0603ff27c6a2c7347542d3adeda"
+    },
+    {
+      "id": "schneeregen",
+      "motif": "cloud pouring pale blue slanted rain and hail onto ice",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schneeregen-v1.webp",
+      "crop": [
+        947,
+        330,
+        283,
+        283
+      ],
+      "sha256": "f36db8c25252f6fa7a34c2df10a7b3860042eb9cd357fa78433bfe98765729a3"
+    },
+    {
+      "id": "blitzgeschoss",
+      "motif": "strung golden bow firing an electrified arrow",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/blitzgeschoss-v1.webp",
+      "crop": [
+        20,
+        639,
+        284,
+        285
+      ],
+      "sha256": "803a6f4cd6cc236e022d2ff4551d523832a97065861d7c9fb677660416b7e53c"
+    },
+    {
+      "id": "feuerschild",
+      "motif": "a blue steel shield wreathed in a red flame",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/feuerschild-v1.webp",
+      "crop": [
+        331,
+        639,
+        283,
+        285
+      ],
+      "sha256": "a62a8d983596a1d7d0146edb7b3dabc4f2848347d0b1a21105b7912bc730f37f"
+    },
+    {
+      "id": "sturmkugel",
+      "motif": "a dark spherical storm cloud laced with pale lightning",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/sturmkugel-v1.webp",
+      "crop": [
+        639,
+        639,
+        283,
+        285
+      ],
+      "sha256": "54612e42961dbd1fc53991256a2642c07b4f2d3c65eed2b909f4925d3bceb1ac"
+    },
+    {
+      "id": "sturmwand",
+      "motif": "three parallel tall lightning columns in a row",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/sturmwand-v1.webp",
+      "crop": [
+        948,
+        640,
+        283,
+        284
+      ],
+      "sha256": "378eb650a5a0d46e453fe9aef82bc699bd7fb7274963464ae30a9491d6f37951"
+    },
+    {
+      "id": "frostmantel",
+      "motif": "a midnight blue cloak rimmed in long icicles",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/frostmantel-v1.webp",
+      "crop": [
+        21,
+        949,
+        284,
+        286
+      ],
+      "sha256": "e05dea65b8c6fcb3959c78e6e210d072b71f006d0bb3a22809abf675e4560566"
+    },
+    {
+      "id": "kaeltekegel",
+      "motif": "a broad triangle of blizzard wind blasting from a sapphire bead",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/kaeltekegel-v1.webp",
+      "crop": [
+        333,
+        948,
+        282,
+        287
+      ],
+      "sha256": "2f18dc2d20eaa7b5466af9cb1ac6aeded1afb3b98011df6d790cd788947287e7"
+    },
+    {
+      "id": "einaescherung",
+      "motif": "a small blazing red humanoid silhouette breaking up into grey ash",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/einaescherung-v1.webp",
+      "crop": [
+        638,
+        949,
+        283,
+        286
+      ],
+      "sha256": "5b057f6a79f2f09899462eb61e41748f407cf822db7b0c7b1fb564d9323518c1"
+    },
+    {
+      "id": "wirbelwindmantel",
+      "motif": "a green hooded cape encircled by spirals of ivory wind",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wirbelwindmantel-v1.webp",
+      "crop": [
+        947,
+        949,
+        285,
+        287
+      ],
+      "sha256": "7dd5de110f33ee39b372772a52060924f5cca07fabc9065a30c14aac4a6cfda4"
+    }
+  ]
+}

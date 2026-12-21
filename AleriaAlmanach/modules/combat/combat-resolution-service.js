@@ -1,3 +1,4 @@
+import { encounterCombatant, godModeAttack } from './combat-god-mode.js';
 import { getConditionUsageBenefits, consumeConditionUsage } from './combat-condition-usage.js?v=20261015-graded-challenges-v1';
 import { resolveTechniqueSecondarySave } from './combat-technique-secondary-save.js';
 import { resolveMountedHits } from './combat-mounted-hit.js';
@@ -56,6 +57,7 @@ import { consumeCombatRuleResources, createCombatReactionBudget } from './combat
 import { resolveCombatWard } from './combat-ward-resolution.js?v=20260906-character-vitality-v1';
 import { conditionsAfterHealing, refreshRuntimeCondition } from './combat-condition-lifecycle.js?v=20260906-character-vitality-v1';
 import { getActionLockPrevention } from './combat-action-lock-recovery.js';
+import { getPhysicalConditionProtection } from './combat-condition-protection.js';
 import { resolveCombatConcentration } from './combat-concentration-resolution.js?v=20260928-equipment-art-v4';
 import {
   collectApplicableCombatRules,
@@ -69,6 +71,7 @@ import { prepareCombatTurnStart, attachCombatTurnStart } from './combat-turn-sta
 import { isVoluntaryCombatMove, withCurrentCombatPermissionState } from './combat-action-permission.js';
 import { getMovementBlockingCondition } from '../character-health/health-trait-policy.js';
 import { normalizeCombatDistance } from './combat-rule-distance.js';
+import { nextChannelProgress } from './combat-action-targeting.js';
 import { buildSupportAuraApplications } from './combat-support-aura.js';
 import { getDerwynChannelingFocus } from '../classes/combat-passives/derwyn-passives.js';
 import { getCombatPassiveClassId } from '../classes/combat-passives/class-passive-curriculum.js';
@@ -181,7 +184,7 @@ function buildChannelingResolution(actor, target, description, rollMode, require
   if (commentKey && before?.lastProgressCommentKey === commentKey) {
     throw new Error('Die Kanalisierung kann pro Gesamtbeitrag nur einmal fortschreiten. Setze sie im nächsten Beitrag fort.');
   }
-  const progress = Math.min(requiredComments, Math.max(0, Number(before?.progress) || 0) + 1);
+  const progress = nextChannelProgress(actor, requiredComments);
   if (progress >= requiredComments) return null;
   const after = {
     actionId,
@@ -287,7 +290,8 @@ export function getCombatRollContext(actor, target = {}, options = {}) {
   if (firstHitDefenseRule) preRollApplications.push(firstHitDefenseRule);
   const preRollEffects = mergeCombatRuleEffects(preRollApplications);
   const conditionUsage = getConditionUsageBenefits(actor, target, { enabled: !savingThrowMode && !automaticMode, startedAction: options.startedAction });
-  const profileRollModes = [requestedRollMode, ...(savingThrowMode
+  const fieldModes = savingThrowMode || automaticMode ? [] : (actor.fieldPosition || []).map(e => e.mode);
+  const profileRollModes = [requestedRollMode, ...fieldModes, ...(savingThrowMode
     ? getSavingThrowRollModes(target, actor.actionSaveAttribute)
     : getActiveRollModes(actor)), ...conditionUsage.rollModes];
   const profileRollMode = mergeRollModes(profileRollModes);
@@ -312,8 +316,9 @@ export class CombatResolutionService {
     if (actor.selectedAction?.kind === 'wait' && actor.characterId !== target.characterId) throw Error('Diese Handlung gilt für die eigene Figur.');
     if (actor.selectedAction?.requiresOwnHold && !hasOwnHold(actor, target)) throw Error('Der Biss ist nur gegen das selbst festgehaltene Ziel möglich.');
     const distance = normalizeCombatDistance(options.distanceMeters);
-    if ((actor.selectedAction?.holdAction || actor.selectedAction?.requiresOwnHold) && distance != null && distance > 1.5) {
-      throw Error('Für diese Handlung muss das Ziel höchstens 1,5 m entfernt sein.');
+    const inContact = actor.fieldContact ?? (distance == null || distance <= 1.5);
+    if ((actor.selectedAction?.holdAction || actor.selectedAction?.requiresOwnHold) && !inContact) {
+      throw Error(actor.fieldContact === false ? 'Für diese Handlung muss das Ziel im Nachbarfeld sein.' : 'Für diese Handlung muss das Ziel höchstens 1,5 m entfernt sein.');
     }
     const ending = actor.selectedAction?.creatureTurnEnd ? prepareCreatureTurnEnd(actor) : null;
     const prepared = ending || await prepareCombatTurnStart(actor, this.dice, options);
@@ -326,6 +331,8 @@ export class CombatResolutionService {
   }
 
   async resolvePreparedAttack({ actor, target, description = '', rollMode = 'normal' } = {}, options = {}) {
+    actor = encounterCombatant(actor,options.encounter);
+    target = encounterCombatant(target,options.encounter);
     if (isSkjaldrBerserkAbility(actor?.profileActionId) && hasActiveBerserk(actor.conditions || [])) {
       throw new Error('Der Berserkergang ist bereits aktiv. Eine erneute Aktivierung ist erst nach seinem Ende möglich.');
     }
@@ -354,7 +361,7 @@ export class CombatResolutionService {
       ? (options.skipSelfEffects ? actor.concentration?.instanceId : createResolutionId()) : '';
     // A source may explicitly pay a health cost or inflict a self-directed
     // penalty. Ordinary hostile target effects must still reject self-targets.
-    if (actor.characterId === target.characterId && hasHostileEffects(effectiveEffects.filter(effect => effect.target !== 'self'))) {
+    if (actor.characterId === target.characterId && actor.fieldAreaExposure !== true && hasHostileEffects(effectiveEffects.filter(effect => effect.target !== 'self'))) {
       throw new Error('Diese schädliche Handlung kann nicht gegen die handelnde Figur selbst gerichtet werden.');
     }
 
@@ -438,7 +445,8 @@ export class CombatResolutionService {
       targetName: savingThrowMode ? actor.name : target.name,
       container: options.container
     }, savingThrowMode ? target : actor);
-    const evaluated = evaluateCombatAttackRoll(actor, target, attackRoll, rollContext, { attackModifier, targetDefense });
+    const godModeHit = godModeAttack(actor,target,effectiveEffects,options);
+    const evaluated = evaluateCombatAttackRoll(actor, target, attackRoll, { ...rollContext,godModeHit }, { attackModifier, targetDefense });
     let { attack } = evaluated;
     const { cheatEnabled, baseAttackState, postRollAttackState, postHitAttackState, preDamageAttackState,
       postRollApplications, postHitApplications, preDamageApplications, postHitEffects, preDamageEffects,
@@ -455,7 +463,7 @@ export class CombatResolutionService {
     let appliedTemporaryCondition = null;
     const primaryWard = await resolveCombatWard({
       attack, conditions: existingTemporaryConditions, dice: this.dice,
-      actor, target, container: options.container, enabled: !savingThrowMode
+      actor, target, container: options.container, enabled: !savingThrowMode && !godModeHit && !target.godMode
         && actor.characterId !== target.characterId
         && hasHostileEffects(effectiveEffects.filter(effect => effect.target !== 'self'))
     });
@@ -540,7 +548,7 @@ export class CombatResolutionService {
     if (primarySave.save) secondarySaves.push(primarySave.save);
     allRuleApplications.push(...primarySave.applications);
     appliedTemporaryCondition = primarySave.targetCondition;
-    const followResult = await resolveFollowUpAttacks({ dice: this.dice, actor, target, weapon, attack, secondarySaves,
+    const followResult = godModeHit ? {attacks:[], conflicts:[], applications:[], conditions:preWardTargetConditions} : await resolveFollowUpAttacks({ dice: this.dice, actor, target, weapon, attack, secondarySaves,
       ruleSources, ruleProfileState, actionKind, profileActionId, rulePeriods, usedRuleFrequencyKeys,
       profileRollModes, auraRollMode, targetAuraOnActor, actorAuraOnTarget, supportAuras, targetConditions: preWardTargetConditions, options });
     followUpAttacks.push(...followResult.attacks);
@@ -629,11 +637,18 @@ export class CombatResolutionService {
           amount = Math.floor(amount / 2);
           if (roll) roll = { ...roll, rawTotal, total: amount, halvedBySave: true };
         }
+        if (actor.selectedAction?.shadowDivisor && primarySave.save?.succeeded && effect.target !== 'self') {
+          const before = amount;
+          amount = Math.floor(amount / actor.selectedAction.shadowDivisor);
+          if (roll) {
+            Object.assign(roll,{ beforeShadowSave:before, total:amount, shadowDivisor:actor.selectedAction.shadowDivisor });
+          }
+        }
         const damageType = resolveCombatEffectDamageType(effect, weapon);
-        const applied = effect.id === 'creature-turn-fire' && actor.selectedAction?.creatureTurnEnd
+        const applied = effect.id === 'creature-turn-fire' && actor.selectedAction?.creatureTurnEnd && !actor.godMode
           ? applyCreatureBurnDamage(recipientHitPoints, amount, recipientConditions)
           : applyTypedCombatDamage(recipientHitPoints, amount, appliesToActor ? actor : target, {
-          damageType,
+          damageType, godModeHit:godModeHit && attack.hit && !appliesToActor,
           magical: effect.magical, conditions: recipientConditions, weaponMaterial: appliesToActor || effect.magical ? '' : weaponMaterial,
           reductionBypass: !appliesToActor && roll === damageRoll ? reductionBypass : 0
         });
@@ -666,7 +681,9 @@ export class CombatResolutionService {
         continue;
       }
       if (['apply-condition', 'buff', 'debuff'].includes(effect.type) && effect.condition) {
-        const prevented = getActionLockPrevention(recipientConditions, effect.condition);
+        const prevented = getPhysicalConditionProtection(recipientConditions, recipientHitPoints.temporary, effect.condition,
+          { martial: actionKind === 'weapon' || actionKind === 'technique' })
+          || getActionLockPrevention(recipientConditions, effect.condition);
         if (prevented) { effectResults.push({ effect, applied: false, prevented, recipient }); continue; }
         // Ein effect.formula (z.B. "1w4") wird einmalig gewürfelt und als negativer
         // Angriffsmalus in die Zustandsmechanik eingebacken - für Effekte wie Spottvers,
@@ -722,6 +739,11 @@ export class CombatResolutionService {
     };
     const timedAction = bindActionDuration(actor.selectedAction, effectiveEffects, options);
     await applyEffectList(timedAction.effects);
+    // A successful offensive manoeuvre can carry a condition instead of an
+    // authored damage effect. Resolve its GOD hit through the same HP ledger.
+    if (godModeHit && attack.hit && !effectResults.some(result => result.effect?.type === 'damage' && result.recipient === 'target')) {
+      await applyEffectList([{ id: 'god-mode-hit', type: 'damage', target: 'target', on: 'hit', amount: 0 }]);
+    }
     if (timedAction.markerDuration && attack.hit && effectiveEffects.length) {
       const marker = createTimedActionMarker(actor, timedAction.markerDuration, createResolutionId(), concentrationInstanceId);
       const onlySelf = effectiveEffects.every(effect => effect.target === 'self');
@@ -757,7 +779,7 @@ export class CombatResolutionService {
       if (target.combat?.mounted) mountedHits.push({ index: index + 1, damage: [applied] });
     });
     const burningBonus = getRegenerationTrait(target)?.regeneration.incomingBurningBonus;
-    if (burningBonus && actor.characterId !== target.characterId && isActivelyBurning(target.conditions || [])) {
+    if (burningBonus && !godModeHit && !target.godMode && actor.characterId !== target.characterId && isActivelyBurning(target.conditions || [])) {
       const mainHit = attack.hit && effectResults.some(result => result.effect?.type === 'damage' && result.recipient === 'target' && result.applied);
       const hits = Number(mainHit) + followUpAttacks.filter(result => result.attack?.hit && result.damage).length;
       for (let index = 0; index < hits; index += 1) {
@@ -770,7 +792,8 @@ export class CombatResolutionService {
       }
     }
     if (appliedTemporaryCondition) {
-      const prevented = getActionLockPrevention(targetConditions, appliedTemporaryCondition);
+      const prevented = getPhysicalConditionProtection(targetConditions, targetHitPoints.temporary, appliedTemporaryCondition, { martial: true })
+        || getActionLockPrevention(targetConditions, appliedTemporaryCondition);
       if (prevented) {
         effectResults.push({ effect: { type: 'apply-condition' }, applied: false, prevented, recipient: 'target' });
         appliedTemporaryCondition = null;
@@ -789,7 +812,9 @@ export class CombatResolutionService {
     const healed = effectResults.reduce((sum, result) => sum + Number(result.applied?.restored || 0), 0);
     const conditionsApplied = effectResults.filter(result => result.condition).length + (appliedTemporaryCondition ? 1 : 0);
     const conditionsRemoved = effectResults.reduce((sum, result) => sum + (Array.isArray(result.removed) ? result.removed.length : 0), 0);
-    const targetCanBeDefeated = target.combat?.canActAtZeroHitPoints !== true && Number(target.currentHitPoints) > 0;
+    const decisive = damageEffectResults.some(result=>result.applied.godMode === 'defeat');
+    const targetCanBeDefeated = !target.godMode && (decisive ||
+      (target.combat?.canActAtZeroHitPoints !== true && Number(target.currentHitPoints) > 0));
     let defeated = targetCanBeDefeated && targetHitPoints.current === 0;
     let nonlethalDefeat = defeated && damageEffectResults.some(result => result.effect?.nonlethal === true);
     let targetConcentrationSnapshot = null;
@@ -989,6 +1014,7 @@ export class CombatResolutionService {
       targetChannelingSnapshot,
       defeat: defeated ? {
         occurred: true,
+        ...(decisive ? {godMode:true} : {}),
         status: 'incapacitated',
         nonlethal: nonlethalDefeat,
         dead: false,
@@ -1018,6 +1044,7 @@ export class CombatResolutionService {
       originalDescription: String(description || '').slice(0, 5000),
       attack: {
         ...naturalRollReceipt(attackRoll),
+        ...(actor.fieldPosition?.length && !savingThrowMode && !automaticMode ? { fieldPosition: actor.fieldPosition } : {}),
         notation: attackNotation,
         naturalRoll: Number(attackRoll.natural),
         diceResults: Array.isArray(attackRoll.dice) ? attackRoll.dice.slice() : [],
@@ -1030,6 +1057,8 @@ export class CombatResolutionService {
         saveAttribute: savingThrowMode ? actor.actionSaveAttribute : '',
         saveSucceeded: attack.saveSucceeded,
         forcedSuccess: cheatEnabled,
+        ...(godModeHit ? {godModeHit:true} : {}),
+        ...(target.godMode && damageEffectResults.length ? {godModeProtected:true} : {}),
         rollMode: safeRollMode,
         criticalSuccess: attack.criticalSuccess,
         criticalFailure: attack.criticalFailure,
@@ -1079,10 +1108,11 @@ export class CombatResolutionService {
     }
     if (rollContext.conditionUsage.actorIds.length || rollContext.conditionUsage.targetIds.length) baseResolution.conditionUsage = { actorConditionIds: rollContext.conditionUsage.actorIds, targetConditionIds: rollContext.conditionUsage.targetIds };
     attachTechniqueDisarm(baseResolution, target);
+    if (options.opportunityAttack) return baseResolution;
     return attachPreparedCounter(baseResolution, actor, target, options, (counterActor, counterTarget) => {
       const dice = this.dice.forCounter?.(0) || this.dice;
       return new CombatResolutionService(dice).resolvePreparedAttack({ actor: counterActor, target: counterTarget }, {
-        counterAttack: true, skipResourceCosts: true, skipChanneling: true,
+        counterAttack: true, skipResourceCosts: true, skipChanneling: true, encounter: options.encounter,
         relationship: options.relationship, distanceMeters: options.distanceMeters,
         rulePeriods: options.rulePeriods, usedRuleFrequencyKeys: new Set(baseResolution.usedRuleFrequencyKeys)
       });

@@ -1,4 +1,4 @@
-﻿// Comment segment editor.
+// Comment segment editor.
 // Shared by compose and edit flows for segmented speech/action/thought content.
 
 function normalizeCommentSegmentSide(side) {
@@ -49,6 +49,8 @@ function getCommentCombatSelection(settings = {}) {
     combatRollMode: ['advantage', 'disadvantage'].includes(rollMode) ? rollMode : 'normal',
     combatWeaponGrip: (settings.weaponGrip ?? settings.combatWeaponGrip ?? action.weaponGrip ?? receipt.weaponGrip) === 'two-handed'
       ? 'two-handed' : 'one-handed',
+    ...(settings.combatSpellChoice || action.spellChoice ? {combatSpellChoice:String(settings.combatSpellChoice || action.spellChoice).slice(0,240)} : {}),
+    ...(settings.combatSpellFactFor || action.spellFactFor ? {combatSpellFactFor:String(settings.combatSpellFactFor || action.spellFactFor).slice(0,4096)} : {}),
     combatCastLevel: Math.max(0, Math.min(10, Number(settings.castLevel ?? settings.combatCastLevel ?? action.castLevel) || 0)),
     combatDistanceMeters: distance ?? null,
     combatPaymentMode: ['aura', 'mana-substitute', 'cheat'].includes(payment) ? payment : 'standard',
@@ -105,6 +107,7 @@ function makeCommentSegment(kind = 'speech', text = '', emoteIndex = null, side 
     challengeReplyToCommentId: String(combatSettings?.challengeReplyToCommentId || '').slice(0, 200),
     ...(normalizedKind === 'foreignvoice' ? AleriaCommentForeignVoice.normalize(combatSettings) : {}),
     text: String(text || ''),
+    ...(combatSettings.battlefieldOrder ? { battlefieldOrder: structuredClone(combatSettings.battlefieldOrder) } : {}),
     sceneItemDraft: combatSettings.sceneItemDraft ? JSON.parse(JSON.stringify(combatSettings.sceneItemDraft)) : null,
     sceneItemOperationId: String(combatSettings.sceneItemOperationId || ''),
     emoteIndex: normalizedKind !== 'foreignvoice' && Number.isInteger(emoteIndex) ? emoteIndex : null,

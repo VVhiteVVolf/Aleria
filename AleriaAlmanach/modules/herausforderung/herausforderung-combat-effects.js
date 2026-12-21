@@ -1,3 +1,4 @@
+import { withGodMode } from '../combat/combat-god-mode.js';
 import { parseDamageFormula } from '../combat/rules/combat-mvp-rules.js';
 import { applyTypedCombatDamage, applyCombatHealing, applyTemporaryHitPoints } from '../combat/combat-effect-model.js';
 import { conditionsAfterHealing } from '../combat/combat-condition-lifecycle.js';
@@ -75,7 +76,8 @@ export async function applyChallengeCombatBenefits({ actorId, benefits = {}, rec
       const recipient = recipients.get(id);
       if (!recipient) throw Error('Der Empfänger der Kampfwirkung ist nicht verfügbar.');
       const state = recipientState(recipient.profile, recipient.state);
-      contexts.set(id, { ...recipient, actorId: id, state, before: copy(state) });
+      const profile = withGodMode(recipient.profile,recipient.state?.godModeEncounterId);
+      contexts.set(id, { ...recipient, profile, actorId: id, state, before: copy(state) });
     }
     return contexts.get(id);
   };

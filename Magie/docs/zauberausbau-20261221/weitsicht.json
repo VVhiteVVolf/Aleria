@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: an eagle eye framed by a feather; a golden eye over a hairline seam of a concealed door; an open book within a mind silhouette; an arcane compass pointing to a lost ring.\nRow 2 left to right: a golden lens revealing a steel bear trap; three carved bones falling across a gold and black disc; a blue crystal spike piercing a violet head silhouette; an open purple eye with three floating colored motes.\nRow 3 left to right: a glowing manuscript opening over a human head; a red forked tongue reflected in a small gold lens; a dark eye inside a shimmering blue mirror being watched by a golden eye; a golden bowl emitting an ominous spiral of smoke.\nRow 4 left to right: a golden hawk and human eye joined by a magic thread; four tiny heads linked by blue light beams; a weathered face speaking from a granite stone; a pale mind staring at a large star in a violet cosmos.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/weitsicht-v1.png",
+    "sha256": "faf0fd9b3ab6fbc7319376ede57fbfaccdbd0ebf816de05d6a3f51092a91fe51",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "adlerauge",
+      "motif": "an eagle eye framed by a feather",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/adlerauge-v1.webp",
+      "crop": [
+        36,
+        43,
+        269,
+        271
+      ],
+      "sha256": "c68b91c0d322d2740a04acf7c08a180cf6ce059535bf66c56f2d22e3ff895ae0"
+    },
+    {
+      "id": "geheimtueren-entdecken",
+      "motif": "a golden eye over a hairline seam of a concealed door",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/geheimtueren-entdecken-v1.webp",
+      "crop": [
+        341,
+        44,
+        270,
+        271
+      ],
+      "sha256": "dc356e2254c5fa6d24fcf09b4d88efd16f1b11e51b7b4073cdb6175c41006a7c"
+    },
+    {
+      "id": "memorans",
+      "motif": "an open book within a mind silhouette",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/memorans-v1.webp",
+      "crop": [
+        644,
+        43,
+        272,
+        272
+      ],
+      "sha256": "e100417683a1e0e5539f3b6a316e82361b59f4acf505982ce97e64edb6303b7f"
+    },
+    {
+      "id": "gegenstand-aufspueren",
+      "motif": "an arcane compass pointing to a lost ring",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/gegenstand-aufspueren-v1.webp",
+      "crop": [
+        946,
+        43,
+        273,
+        272
+      ],
+      "sha256": "dee098eec7901e9a2195e5bccfdb223a2bd05efdb9654c91bbbe52090ca2551d"
+    },
+    {
+      "id": "fallen-finden",
+      "motif": "a golden lens revealing a steel bear trap",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/fallen-finden-v1.webp",
+      "crop": [
+        36,
+        339,
+        270,
+        273
+      ],
+      "sha256": "47053e0f729fd03afddc6a2b5f335947ec89311f5a7d209049d8db6821567edb"
+    },
+    {
+      "id": "vorzeichen",
+      "motif": "three carved bones falling across a gold and black disc",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/vorzeichen-v1.webp",
+      "crop": [
+        341,
+        338,
+        271,
+        274
+      ],
+      "sha256": "f45b7fe294979f195d7483ed189601f7e3fbad8dc78511c2403ac420c31ad160"
+    },
+    {
+      "id": "gedankendorn",
+      "motif": "a blue crystal spike piercing a violet head silhouette",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/gedankendorn-v1.webp",
+      "crop": [
+        642,
+        338,
+        275,
+        274
+      ],
+      "sha256": "1c63f53f1d11da6f1801cef2e7cde046c50bdc2e44adb0809ca4074536764c74"
+    },
+    {
+      "id": "arkane-sicht",
+      "motif": "an open purple eye with three floating colored motes",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/arkane-sicht-v1.webp",
+      "crop": [
+        946,
+        339,
+        275,
+        273
+      ],
+      "sha256": "23644e9d722d7e54face32188b81ce5b9d1b73af0cfa472c22f3cdebb7d20ef3"
+    },
+    {
+      "id": "geliehenes-wissen",
+      "motif": "a glowing manuscript opening over a human head",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/geliehenes-wissen-v1.webp",
+      "crop": [
+        36,
+        638,
+        270,
+        270
+      ],
+      "sha256": "669417fbde320ec106bd614a67fe47a59b3bf418aa26742c6a66b8f90a4ccb92"
+    },
+    {
+      "id": "luegen-erkennen",
+      "motif": "a red forked tongue reflected in a small gold lens",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/luegen-erkennen-v1.webp",
+      "crop": [
+        340,
+        638,
+        271,
+        271
+      ],
+      "sha256": "313487c5ff42ac62d3cdee995a4ba4502ad513c0c80dde6b51d87ac16c09344f"
+    },
+    {
+      "id": "ausspaehung-entdecken",
+      "motif": "a dark eye inside a shimmering blue mirror being watched by a golden eye",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/ausspaehung-entdecken-v1.webp",
+      "crop": [
+        645,
+        637,
+        274,
+        274
+      ],
+      "sha256": "55ade748018237a8b21f7afd6a97d2ba8fb1f7cfe6378fd63f9ff4084ba9e229"
+    },
+    {
+      "id": "weissagung",
+      "motif": "a golden bowl emitting an ominous spiral of smoke",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/weissagung-v1.webp",
+      "crop": [
+        946,
+        637,
+        277,
+        271
+      ],
+      "sha256": "c6a51422f96d56c2495925d888e180fd257cba9381588887858e4e165f3062e0"
+    },
+    {
+      "id": "tierblick",
+      "motif": "a golden hawk and human eye joined by a magic thread",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/tierblick-v1.webp",
+      "crop": [
+        35,
+        936,
+        272,
+        271
+      ],
+      "sha256": "817d9902aca666cb0159ceae56ec6026f42b1ac13479f25966885fb957b41568"
+    },
+    {
+      "id": "telepathisches-band",
+      "motif": "four tiny heads linked by blue light beams",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/telepathisches-band-v1.webp",
+      "crop": [
+        339,
+        934,
+        274,
+        272
+      ],
+      "sha256": "51bb82e1957397f5fbe80af41280a3aa9ff84826bc0e4206c12d5c0fd51daf9f"
+    },
+    {
+      "id": "steinbefragung",
+      "motif": "a weathered face speaking from a granite stone",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/steinbefragung-v1.webp",
+      "crop": [
+        641,
+        934,
+        278,
+        274
+      ],
+      "sha256": "3fde6a1d609a7fc71cdfc546c429b0af54da751d8c208745bdea693a7b7f5de2"
+    },
+    {
+      "id": "kontakt-zu-fremden-gedanken",
+      "motif": "a pale mind staring at a large star in a violet cosmos",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/kontakt-zu-fremden-gedanken-v1.webp",
+      "crop": [
+        944,
+        934,
+        278,
+        274
+      ],
+      "sha256": "4e7bde7a9f79a1b58afaf3b2409c5ab29eedc9bcc28ce12f24560d564f4734f5"
+    }
+  ]
+}

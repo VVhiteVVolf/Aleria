@@ -366,10 +366,15 @@ Online-Beiträge ohne Verfasserfeld.
 
 ## Kampfdaten am Beitrag
 
-Das Kampfprofil öffnet sich am Porträt über den Knopf mit den gekreuzten
-Schwertern. Der Pfeil rechts erweitert die Karte. Auf schmalen Ansichten
-liegt die Karte in einem eigenen Dialog. Das Profil verwendet dieselben
-berechneten Szenenwerte und dieselbe Zustandsverwaltung wie der Kampfeditor.
+Der Schwertknopf am Porträt öffnet die breite Kampfleiste mit Lebenspunkten,
+Kampfwerten, Aktionsvorräten und Szenenzuständen. Arsenal, Attribute und
+Fertigkeiten lassen sich bei vorhandenen Einträgen aufklappen. Der Knopf
+unter dem Schließen-Symbol wechselt zwischen Breitbild und Kompaktansicht.
+Auf schmalen Bildschirmen liegt das Profil in einem eigenen Dialog.
+Die Vorschau auf dem Schlachtfeld verwendet die kompakte, schreibgeschützte
+Ansicht. Beide beziehen ihre Werte vom Kampfprofil. Die Aktionszähler
+zeigen den aktuellen Stand. Änderungen der Szenenzustände laufen weiterhin
+über die Zustandsverwaltung des Kampfeditors.
 
 Die Rauten unter den Beiträgen folgen dem aktuellen Szenenverlauf.
 `comments-combat-status-strip.js` wertet den Verlauf einmal je Darstellung

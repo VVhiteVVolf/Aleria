@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a diagonal golden arrow wrapped in red-orange flames, flying upwards to upper right; a diagonal blue arrow formed from bright turquoise surging water with a splash of droplets, flying upwards to upper right; a diagonal white arrow of swirling mint-green wind ribbons with two flying leaves, flying upwards to upper right; a diagonal jagged stone arrow of brown slate trailing little rocks, flying upwards to upper right.\nRow 2 left to right: a bright golden warhammer head with violet concentric sound arcs; blue forked lightning between an open ivory hand and small golden spark; a blue-white frost ray ending in a snowflake; two palms together fanning out orange fire rays.\nRow 3 left to right: a short ochre dust devil swirling up loose dust and stones; a tall mint green wall of air deflecting a snapped silver arrow; an undulating golden screen made of sand hiding half of a red sun; a downward golden chain grasping a pair of white wings.\nRow 4 left to right: a dark red open mouth of flame biting inwards with fangs; a pale blue diamond-shaped angular frost sigil between two spikes of ice; a yellow lightning sigil within a purple triangular magic seal; a tall vertical wall made of water with three crested waves.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/meisterzauber-20261221/originals/geschosse-v1.png",
+    "sha256": "fc2e3a14c8b4bce3dbc4ff2caac10bd28538ed82168b0694076b81fc6b826797",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "feuerpfeil",
+      "motif": "a diagonal golden arrow wrapped in red-orange flames, flying upwards to upper right",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/feuerpfeil-v1.webp",
+      "crop": [
+        24,
+        23,
+        281,
+        282
+      ],
+      "sha256": "37b1a67d68036ce30f7e1cec554a4b1b5ca556aa5e5c50377a780f525ad093a4"
+    },
+    {
+      "id": "wasserpfeil",
+      "motif": "a diagonal blue arrow formed from bright turquoise surging water with a splash of droplets, flying upwards to upper right",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/wasserpfeil-v1.webp",
+      "crop": [
+        334,
+        23,
+        280,
+        282
+      ],
+      "sha256": "235d2f34ea4f1b1fa2fae59278838b80734a6f561715ecbef27ab6722742b7b8"
+    },
+    {
+      "id": "windpfeil",
+      "motif": "a diagonal white arrow of swirling mint-green wind ribbons with two flying leaves, flying upwards to upper right",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/windpfeil-v1.webp",
+      "crop": [
+        643,
+        24,
+        281,
+        281
+      ],
+      "sha256": "c544926b9e089f6a3e6ca8eb3b62d97e1fd79630b33a415b9e675728c701ce39"
+    },
+    {
+      "id": "steinpfeil",
+      "motif": "a diagonal jagged stone arrow of brown slate trailing little rocks, flying upwards to upper right",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/steinpfeil-v1.webp",
+      "crop": [
+        952,
+        24,
+        282,
+        281
+      ],
+      "sha256": "6700df726211a571f01a9f0fad91d1075c4d76747c7cff5117919df7607a836e"
+    },
+    {
+      "id": "donnerschlag",
+      "motif": "a bright golden warhammer head with violet concentric sound arcs",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/donnerschlag-v1.webp",
+      "crop": [
+        24,
+        334,
+        281,
+        280
+      ],
+      "sha256": "ff0774f6cc9679eb65c497e4fafe3f85dfe8007099a379948a9f31a82f26391d"
+    },
+    {
+      "id": "blitzgriff",
+      "motif": "blue forked lightning between an open ivory hand and small golden spark",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/blitzgriff-v1.webp",
+      "crop": [
+        335,
+        334,
+        280,
+        280
+      ],
+      "sha256": "9a65e4492147e0fee7de7cf26b30606d1c96c6ac68a00be1d3af247fa03ab69e"
+    },
+    {
+      "id": "froststrahl",
+      "motif": "a blue-white frost ray ending in a snowflake",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/froststrahl-v1.webp",
+      "crop": [
+        643,
+        334,
+        282,
+        280
+      ],
+      "sha256": "b3e09bae47f4351a6ac88c3368f80659968a12dcea748999e087bac09389bfcc"
+    },
+    {
+      "id": "brennende-haende",
+      "motif": "two palms together fanning out orange fire rays",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/brennende-haende-v1.webp",
+      "crop": [
+        952,
+        334,
+        282,
+        281
+      ],
+      "sha256": "ab2f3b3b79ad7b356166577e673cea59eedf3eceaa3c09dad1ea509400cc6de7"
+    },
+    {
+      "id": "staubteufel",
+      "motif": "a short ochre dust devil swirling up loose dust and stones",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/staubteufel-v1.webp",
+      "crop": [
+        24,
+        644,
+        281,
+        280
+      ],
+      "sha256": "5a5dd5670af7586f0c091682091dfe7e775b94a7519010be30d25cffe8959b16"
+    },
+    {
+      "id": "windwall",
+      "motif": "a tall mint green wall of air deflecting a snapped silver arrow",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/windwall-v1.webp",
+      "crop": [
+        334,
+        644,
+        281,
+        279
+      ],
+      "sha256": "1d1decf894efe75809a72d86bc4d9719f2bc75fb4c533ee81b12c4f49fe5e5a1"
+    },
+    {
+      "id": "sandwand",
+      "motif": "an undulating golden screen made of sand hiding half of a red sun",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/sandwand-v1.webp",
+      "crop": [
+        643,
+        644,
+        282,
+        280
+      ],
+      "sha256": "5b009aa9409c381cce340f7a159e5ee041a9e7be20d3a8097a5e7663ebd9263e"
+    },
+    {
+      "id": "erdung",
+      "motif": "a downward golden chain grasping a pair of white wings",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/erdung-v1.webp",
+      "crop": [
+        953,
+        644,
+        281,
+        280
+      ],
+      "sha256": "fed48aea07cb234e01401ce958f1369b78fd2b72de3f45663b2faa21e6e5bea0"
+    },
+    {
+      "id": "feuerbiss",
+      "motif": "a dark red open mouth of flame biting inwards with fangs",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/feuerbiss-v1.webp",
+      "crop": [
+        24,
+        955,
+        281,
+        280
+      ],
+      "sha256": "7b70daa90a43b4ada137281f2d314921f7403dee95065a5b41bf5dd175fa0786"
+    },
+    {
+      "id": "frostrune",
+      "motif": "a pale blue diamond-shaped angular frost sigil between two spikes of ice",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/frostrune-v1.webp",
+      "crop": [
+        335,
+        956,
+        280,
+        280
+      ],
+      "sha256": "9a99dc70983e1b200bd56905dad1ee1f601dc5f82e6e0f092e314767b5e23d4e"
+    },
+    {
+      "id": "blitzrune",
+      "motif": "a yellow lightning sigil within a purple triangular magic seal",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/blitzrune-v1.webp",
+      "crop": [
+        644,
+        955,
+        281,
+        280
+      ],
+      "sha256": "d40e00410115beed49fb92741383c55863be7e23b8f516aca2e128be5692fd2c"
+    },
+    {
+      "id": "wasserwand",
+      "motif": "a tall vertical wall made of water with three crested waves",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/wasserwand-v1.webp",
+      "crop": [
+        953,
+        955,
+        281,
+        280
+      ],
+      "sha256": "b087b3e87d3173d4090d2e3bac0a0cf790f5444a39e4b105c68be6a26aedddfa"
+    }
+  ]
+}

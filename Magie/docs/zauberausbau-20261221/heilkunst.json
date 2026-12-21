@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a thorn lifted away from a reddish wrist by white sparkles; a golden eye over a red pulsing lifeline; three ruby red berries on one sprig lit by a golden star; three little rising red hearts joined by gold light.\nRow 2 left to right: two golden rings linked by a glowing red thread; two profile faces linked by a heartbeat line; gold beacon on a rocky hill in a pink dawn; a bright green healing circle beneath red floating droplets.\nRow 3 left to right: a red droplet traveling from a pale hand to a tan hand; a white lily blowing away green poison fumes; a muscular bicep with a green upward arrow; a gold wave reaching a kneeling red figure.\nRow 4 left to right: an ivory skull behind a bright red protective slash; heart behind a golden plate of armor; two sets of feet stepping out of broken grey shackles; a standing figure free of a fallen dark cloak raising both arms.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/heilkunst-v1.png",
+    "sha256": "1d9e19f03413d5580c4382cf93a861eb62ed3baad07ae135197c0573c18a64ca",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "schmerzen-lindern",
+      "motif": "a thorn lifted away from a reddish wrist by white sparkles",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schmerzen-lindern-v1.webp",
+      "crop": [
+        31,
+        38,
+        266,
+        264
+      ],
+      "sha256": "f0354206996db34a354536ac55c37438cd2b0c6a3bfaa8ae93e755274514619e"
+    },
+    {
+      "id": "lebenszeichen",
+      "motif": "a golden eye over a red pulsing lifeline",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/lebenszeichen-v1.webp",
+      "crop": [
+        334,
+        36,
+        268,
+        265
+      ],
+      "sha256": "faa0a11171acbb74c5507947e14eb30c33eb54c17807233e8a632aeb31ee42dd"
+    },
+    {
+      "id": "lebensbeeren",
+      "motif": "three ruby red berries on one sprig lit by a golden star",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/lebensbeeren-v1.webp",
+      "crop": [
+        639,
+        36,
+        267,
+        266
+      ],
+      "sha256": "0992541627424b7d4d53557a3eace95c4749928f76e8bf4b14d15ad87788d05d"
+    },
+    {
+      "id": "beistand",
+      "motif": "three little rising red hearts joined by gold light",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/beistand-v1.webp",
+      "crop": [
+        941,
+        37,
+        270,
+        265
+      ],
+      "sha256": "8822a3e78066d449cb52e1e366a10140346a184a3640ef8e7989e84e52f0a7a4"
+    },
+    {
+      "id": "schuetzendes-band",
+      "motif": "two golden rings linked by a glowing red thread",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schuetzendes-band-v1.webp",
+      "crop": [
+        29,
+        335,
+        272,
+        268
+      ],
+      "sha256": "06ea64ffd1027d8b23e1302889e158c05ada253da9772d235e9f3001776749ca"
+    },
+    {
+      "id": "zustand-spueren",
+      "motif": "two profile faces linked by a heartbeat line",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/zustand-spueren-v1.webp",
+      "crop": [
+        333,
+        333,
+        271,
+        269
+      ],
+      "sha256": "e4c0042a32712eb991d33048acde1d41600e2b5c912850e555fe877e3fa6725f"
+    },
+    {
+      "id": "leuchtfeuer-der-hoffnung",
+      "motif": "gold beacon on a rocky hill in a pink dawn",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/leuchtfeuer-der-hoffnung-v1.webp",
+      "crop": [
+        637,
+        337,
+        272,
+        266
+      ],
+      "sha256": "5a95fbf749d6ba2afd7625ba52c52c8468d217e056fc9159ea1c3d3b80d8c70b"
+    },
+    {
+      "id": "aura-der-lebenskraft",
+      "motif": "a bright green healing circle beneath red floating droplets",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/aura-der-lebenskraft-v1.webp",
+      "crop": [
+        941,
+        335,
+        274,
+        268
+      ],
+      "sha256": "448f4c72191bfce31de8e3f258ad5f355a8a746284efdf4eb0b342e4b4f8593e"
+    },
+    {
+      "id": "lebenskraft-uebertragen",
+      "motif": "a red droplet traveling from a pale hand to a tan hand",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/lebenskraft-uebertragen-v1.webp",
+      "crop": [
+        28,
+        636,
+        273,
+        268
+      ],
+      "sha256": "7adb43a5f024f70e98a3bdf1fd9df10280a9034a3000af7f875e420670ae015e"
+    },
+    {
+      "id": "aura-der-reinheit",
+      "motif": "a white lily blowing away green poison fumes",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/aura-der-reinheit-v1.webp",
+      "crop": [
+        336,
+        636,
+        268,
+        268
+      ],
+      "sha256": "669f6a6da51a6706199b5501622e5bdb155c8689be8bcdbb15cb7e883bc9dbec"
+    },
+    {
+      "id": "staerke-wiederherstellen",
+      "motif": "a muscular bicep with a green upward arrow",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/staerke-wiederherstellen-v1.webp",
+      "crop": [
+        634,
+        636,
+        275,
+        268
+      ],
+      "sha256": "ad680feff01dc8ad8b05d33856d1d854df0113dcaa487517c73a1bf63201ee0d"
+    },
+    {
+      "id": "grosse-genesungswelle",
+      "motif": "a gold wave reaching a kneeling red figure",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/grosse-genesungswelle-v1.webp",
+      "crop": [
+        940,
+        637,
+        277,
+        268
+      ],
+      "sha256": "a40756173b84802bce85ac4eea88247b513ab7853d0994264a785cae1b1f7774"
+    },
+    {
+      "id": "schutz-gegen-todesmagie",
+      "motif": "an ivory skull behind a bright red protective slash",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schutz-gegen-todesmagie-v1.webp",
+      "crop": [
+        29,
+        934,
+        273,
+        273
+      ],
+      "sha256": "88ba21b68c15515d12b606c494e63a93906e46e24ef2ac6be710855a3adfb832"
+    },
+    {
+      "id": "lebenskraft-festigen",
+      "motif": "heart behind a golden plate of armor",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/lebenskraft-festigen-v1.webp",
+      "crop": [
+        334,
+        935,
+        271,
+        271
+      ],
+      "sha256": "f175bfcaae417603f15d767ce5a718aa31ec6f60849ff21fc78120f3a94a2b00"
+    },
+    {
+      "id": "laehmung-der-gruppe-loesen",
+      "motif": "two sets of feet stepping out of broken grey shackles",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/laehmung-der-gruppe-loesen-v1.webp",
+      "crop": [
+        636,
+        936,
+        273,
+        270
+      ],
+      "sha256": "083f0e3a6211eb7b59b554a326390374dd25dba43421f7b599c0194aeb584d1f"
+    },
+    {
+      "id": "koerperliche-genesung",
+      "motif": "a standing figure free of a fallen dark cloak raising both arms",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/koerperliche-genesung-v1.webp",
+      "crop": [
+        937,
+        935,
+        281,
+        272
+      ],
+      "sha256": "956d6c14b9fd544dba1ff0bbb6094902c470b5bc75f4c6f5d99eb1d6d14af29e"
+    }
+  ]
+}

@@ -51,7 +51,7 @@ export function beginCriticalContribution(states, comment, clock) {
   if (comment.combatEncounter || comment.combatStatus || comment.combatRulesRelease || comment.sceneRest) return events;
   for (const id of getConditionClockContributors(comment, clock)) {
     const state = states.get(id);
-    if (!state) continue;
+    if (!state || state.godModeEncounterId) continue;
     const effects = (state.temporaryConditions || []).filter(c => c.active !== false && c.criticalPeriodicLoss > 0);
     if (!effects.length) continue;
     const before = hitPoints(state);

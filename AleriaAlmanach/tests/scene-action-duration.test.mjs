@@ -17,7 +17,8 @@ const segment = (durationSeconds, combatResolution) => ({
   entryId: 'clock', serverValidatedMechanics: true, characterId: 'caster',
   commentSegments: [{ actorId: 'caster', text: 'Ein Atemzug.', durationSeconds, combatResolution }]
 });
-const byId = code => listSpellCatalogEntries({ catalog: 'verwandlung' }).find(entry => entry.sourceId === code);
+// This duration was issued in edition 1. Old comments must keep that edition's clock.
+const byId = code => listSpellCatalogEntries({ catalog:'verwandlung', revision:1, includeRetired:true }).find(entry => entry.sourceId === code);
 
 function magicActor(spell, castLevel) {
   return resolveCombatProfile({ id: 'caster', name: 'Zauberin',
@@ -55,7 +56,8 @@ test('Feste Wirkzeiten einschließlich Aleria-Kalender und Zahlwörtern', () => 
 
 test('Katalogzauber verwenden den gewirkten Grad und überstehen den gespeicherten Szenenverlauf', async () => {
   const entry = byId('VW12');
-  const resolved = await cast(magicActor(createCatalogSpell(entry.id), 5));
+  const spell = createCatalogSpell(entry.id, { revision:entry.revision });
+  const resolved = await cast(magicActor(spell, 5));
   const history = JSON.parse(JSON.stringify([anchor(100), segment(5, resolved), segment(55)]));
   const timed = deriveCombatStateFromComments(history).get('target').temporaryConditions[0];
   assert.equal(timed.durationModel.sceneId, 'clock');
@@ -68,7 +70,7 @@ test('Katalogzauber verwenden den gewirkten Grad und überstehen den gespeichert
   const end = deriveCombatStateFromComments([...history, anchor(1900), anchor(150)]);
   assert.deepEqual(end.get('target').temporaryConditions, []);
   assert.equal(deriveCombatStateFromComments(history, { sceneId: 'elsewhere' }).get('target').temporaryConditions[0].durationModel.remainingSeconds, 1800);
-  assert.equal((await cast(magicActor(createCatalogSpell(entry.id)), {})).targetConditionSnapshot, null);
+  assert.equal((await cast(magicActor(spell), {})).targetConditionSnapshot, null);
 });
 
 test('Temporäre Fähigkeiten mit eigener Wirkung, Auffrischen und Konzentrationsende', async () => {

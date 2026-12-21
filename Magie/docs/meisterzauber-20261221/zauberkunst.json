@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: three leaping small animals morphing rabbit, fox and bird with green sparkles; clock face with golden clock hands trapped in blue ice, no numerals; three standing gold people joined by a bright ring of power at their feet; robed figure inside a spherical clear blue force bubble deflecting a tiny fireball.\nRow 2 left to right: open palm absorbing spiral violet energy with glowing center; bright blue lightning bolt bending into a U-turn to hit the casting hand; a jagged sharp pitch-black longsword with indigo flames against silver light; three small different elementals of rock, flame and water side by side.\nRow 3 left to right: blue glowing ghostly projection of a woman above an open hand; a small golden seven pointed star sigil surrounded by orbiting dots circling a dazed head; screaming mouth struck with a jagged red shock of pain; open mouth shouting jagged sound waves that become a broken erratic violet spiral.\nRow 4 left to right: human head silhouette of clear blue glass with a tiny glowing point and surrounding emptiness; panicked wide-eyed face screaming in fear with hands on cheeks; two furious red silhouetted fighters turning their swords against each other; horned furious minotaur head dominated by golden puppet strings above it.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/meisterzauber-20261221/originals/zauberkunst-v1.png",
+    "sha256": "68c7ea4e812ff678e19672392070a43a6177c6381e710b9f5f3fdae420cf9189",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "massenverwandlung",
+      "motif": "three leaping small animals morphing rabbit, fox and bird with green sparkles",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/massenverwandlung-v1.webp",
+      "crop": [
+        28,
+        18,
+        275,
+        285
+      ],
+      "sha256": "36c99115b627490700af46d36694e93cad1d5a4dc40ab2118d5ddf44e8c78a85"
+    },
+    {
+      "id": "zeitstopp",
+      "motif": "clock face with golden clock hands trapped in blue ice, no numerals",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/zeitstopp-v1.webp",
+      "crop": [
+        329,
+        19,
+        283,
+        285
+      ],
+      "sha256": "b6a7073c5aed5c2532f23b07b9ea5d29d1de8e8102ef0a7611f8ad6f6f362eec"
+    },
+    {
+      "id": "kreis-der-macht",
+      "motif": "three standing gold people joined by a bright ring of power at their feet",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/kreis-der-macht-v1.webp",
+      "crop": [
+        635,
+        19,
+        281,
+        284
+      ],
+      "sha256": "f7c1d264379e8afca1720902196eae64ea4cf292a35026d35cec91edbdd9e6b8"
+    },
+    {
+      "id": "schutzkugel",
+      "motif": "robed figure inside a spherical clear blue force bubble deflecting a tiny fireball",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/schutzkugel-v1.webp",
+      "crop": [
+        941,
+        21,
+        285,
+        282
+      ],
+      "sha256": "6894ca6931b00169f592e14c63910396f1a1e21351831da8247efffb4066dc42"
+    },
+    {
+      "id": "absorption",
+      "motif": "open palm absorbing spiral violet energy with glowing center",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/absorption-v1.webp",
+      "crop": [
+        26,
+        326,
+        278,
+        286
+      ],
+      "sha256": "fc06b6f50fd23410ba8cef3080bd57690576f2f0a9e434304a388efa88570f56"
+    },
+    {
+      "id": "rueckwurf",
+      "motif": "bright blue lightning bolt bending into a U-turn to hit the casting hand",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/rueckwurf-v1.webp",
+      "crop": [
+        328,
+        326,
+        283,
+        286
+      ],
+      "sha256": "734ad49d070b5636a06325897a99f67ab158f0f0b7be93e5de01d7f3d860942f"
+    },
+    {
+      "id": "unheil",
+      "motif": "a jagged sharp pitch-black longsword with indigo flames against silver light",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/unheil-v1.webp",
+      "crop": [
+        631,
+        328,
+        286,
+        285
+      ],
+      "sha256": "6bf3874eace82a41b20844ef2251257ce24bc23941aad5dd2b19343666c18e87"
+    },
+    {
+      "id": "elementarschwarm",
+      "motif": "three small different elementals of rock, flame and water side by side",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/elementarschwarm-v1.webp",
+      "crop": [
+        940,
+        326,
+        287,
+        286
+      ],
+      "sha256": "686a55e46ea70d78eecb6460256a2af544e9e4c23818e0a5ffe0052430e2bf00"
+    },
+    {
+      "id": "projektion",
+      "motif": "blue glowing ghostly projection of a woman above an open hand",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/projektion-v1.webp",
+      "crop": [
+        25,
+        635,
+        280,
+        284
+      ],
+      "sha256": "fde09d34d64328e9722cb077b2e0145447b8f3c1d71ca8df57a9d2b7e1368ea4"
+    },
+    {
+      "id": "sternsiegel",
+      "motif": "a small golden seven pointed star sigil surrounded by orbiting dots circling a dazed head",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/sternsiegel-v1.webp",
+      "crop": [
+        328,
+        635,
+        284,
+        284
+      ],
+      "sha256": "8cf498c4b13f8e10150d5246c6e8d6a713715a6588b7b94dc03eb61342c849ef"
+    },
+    {
+      "id": "schmerz",
+      "motif": "screaming mouth struck with a jagged red shock of pain",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/schmerz-v1.webp",
+      "crop": [
+        632,
+        635,
+        284,
+        285
+      ],
+      "sha256": "fbd61f9258a8784d228f4b7ad721d43c3fb8256729a7991b1a88dc8ffa0cf12d"
+    },
+    {
+      "id": "chaoswort",
+      "motif": "open mouth shouting jagged sound waves that become a broken erratic violet spiral",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/chaoswort-v1.webp",
+      "crop": [
+        941,
+        635,
+        290,
+        284
+      ],
+      "sha256": "47b3e3848506419e348ced24a63a67f04bc6999b6510aeee5cde31ae9a9bad3d"
+    },
+    {
+      "id": "gedankenleere",
+      "motif": "human head silhouette of clear blue glass with a tiny glowing point and surrounding emptiness",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/gedankenleere-v1.webp",
+      "crop": [
+        24,
+        941,
+        279,
+        288
+      ],
+      "sha256": "412439c9675f13c805d63fc32e19f2b746e375d7af11d131462f9a9fd42a571e"
+    },
+    {
+      "id": "hysterie",
+      "motif": "panicked wide-eyed face screaming in fear with hands on cheeks",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/hysterie-v1.webp",
+      "crop": [
+        328,
+        942,
+        284,
+        287
+      ],
+      "sha256": "a1cee53f73723de374d2d3fae2280ca3e737ae2f234d855856495e7751708a6a"
+    },
+    {
+      "id": "chaos",
+      "motif": "two furious red silhouetted fighters turning their swords against each other",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/chaos-v1.webp",
+      "crop": [
+        633,
+        942,
+        285,
+        287
+      ],
+      "sha256": "302789de9c6467892c0ea2c46f2b6f9401186cb8e5eb8cc8f3323f1b03302303"
+    },
+    {
+      "id": "monsterbann",
+      "motif": "horned furious minotaur head dominated by golden puppet strings above it",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/monsterbann-v1.webp",
+      "crop": [
+        940,
+        941,
+        288,
+        288
+      ],
+      "sha256": "783b23c84b9716e430e9ef9d980d6a970675e1ecdb690c973127fca5aaaedfac"
+    }
+  ]
+}

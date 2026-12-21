@@ -63,7 +63,9 @@ export function readEncounterParticipants(root, candidates, operation) {
     const candidate = byId.get(row.dataset.actorId);
     if (!candidate) return [];
     const partyName = String(row.querySelector('[data-combat-encounter-field="party"]')?.value || candidate.partyName || candidate.partyId || '').trim();
+    const godMode = row.querySelector('[data-combat-encounter-field="god-mode"]');
     return [{ ...candidate,
+      ...(godMode ? { godMode:godMode.checked } : {}),
       partyName,
       partyId: ['end', 'remove'].includes(operation) ? candidate.partyId
         : partyName.toLocaleLowerCase('de').replace(/[^a-z0-9äöüß]+/g, '-').replace(/^-|-$/g, '') || 'neutral',
@@ -76,6 +78,7 @@ export function readEncounterParticipants(root, candidates, operation) {
 export function captureEncounterCandidateDraft(root) {
   return new Map([...root.querySelectorAll('[data-combat-encounter-candidate]')].map(row => [row.dataset.actorId, {
     selected: !!row.querySelector('[data-combat-encounter-field="participant"]')?.checked,
+    godMode: row.querySelector('[data-combat-encounter-field="god-mode"]')?.checked,
     partyName: row.querySelector('[data-combat-encounter-field="party"]')?.value,
     status: row.querySelector('[data-combat-encounter-field="status"]')?.value
   }]));

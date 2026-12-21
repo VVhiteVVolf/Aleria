@@ -27,6 +27,23 @@ test('trade values follow explicit estimates, legacy values and register ranges 
   assert.equal(item.purchase.unitCopper, 900);
 });
 
+test('the full sheet separates its facts, price note, quality and enabled effects without changing compact rows', () => {
+  const item = { category: 'weapon', weight: '1,5 kg', quantity: 1, valuationNote: 'Handarbeit',
+    purchase: { unitCopper: 900 }, infoRows: [{ label: 'Qualität', value: 'Schliff' }, { label: 'Herkunft', value: 'Gwynthor' }],
+    combatDefinition: { kind: 'weapon', damageFormula: '1d8', triggerRules: [
+      { id: 'hit', name: 'Kerbe', description: 'Zusatzschaden' },
+      { id: 'off', enabled: false, description: 'Inaktiv' }
+    ] } };
+  const original = structuredClone(item);
+  const model = inventoryCardModel(item);
+  assert.deepEqual(model.facts.map(row => row.label), ['Schaden', 'Herkunft', 'Gewicht', 'Bestand', 'Handelspreis / Stück', 'Gezahlter Kaufpreis']);
+  assert.equal(model.valuationNote, 'Handarbeit');
+  assert.equal(model.rows.find(row => row.label === 'Qualität').value, 'Schliff');
+  assert.deepEqual(model.effects.map(effect => effect.label), ['Qualität', 'Kerbe']);
+  assert.deepEqual(model.effects.filter(effect => effect.featured).map(effect => effect.ruleId), ['hit']);
+  assert.deepEqual(item, original);
+});
+
 test('inventory and register resolve the same image by equipment or template identity, without changing the stored instance', () => {
   const template={id:'sword',section:'standard',title:'Sword',image:'https://example.com/template.png',aliases:['old-sword']};
   const item={id:'one',name:'Personal sword',icon:'*',templateId:'old-sword',quantity:'0',equipmentLink:{combatEntryId:'blade'}};

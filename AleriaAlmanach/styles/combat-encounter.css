@@ -87,3 +87,30 @@
   .combat-encounter-card footer { padding: .65rem; }
   [data-combat-encounter-preview] { padding: .45rem; }
 }
+
+.combat-encounter-control:has(.combat-encounter-god) { display: grid; gap: .28rem; }
+.combat-encounter-god {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .35rem;
+  min-height: 2rem;
+  padding: .15rem .4rem;
+  color: var(--handbook-wine, #742d21);
+  border: 1px solid #aa8752;
+  background: #fff8df99;
+  font: 700 .88rem/1.2 var(--handbook-text, Georgia, serif);
+  cursor: pointer;
+}
+.combat-encounter-god .encounter-sign { width: 1.3rem; height: 1.3rem; }
+.combat-encounter-god input[type="checkbox"] { width: 1.05rem; height: 1.05rem; margin: 0; cursor: pointer; }
+.combat-encounter-god:has(:checked) {
+  color: #ffedae;
+  background: #53241b;
+  border-color: #b98535;
+  box-shadow: inset 0 0 0 2px #53241b, inset 0 0 0 3px #ab773c;
+}
+.combat-encounter-god:focus-within { outline: 2px solid currentColor; outline-offset: 2px; }
+@media (max-width: 680px) {
+  .combat-encounter-god { min-height: 2.45rem; }
+}

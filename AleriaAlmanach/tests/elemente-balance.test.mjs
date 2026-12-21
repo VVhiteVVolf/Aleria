@@ -29,11 +29,11 @@ const dice={
 };
 const pairs=result=>result.actorResourceSnapshot.before.map(before=>[before.id,before.current-result.actorResourceSnapshot.after.find(after=>after.id===before.id).current]).filter(([,spent])=>spent);
 
-test('120 current learned spells include six middle additions per element and expanded lightning/thunder',async()=>{
-  assert.equal(entries.length,120);
-  assert.equal(new Set(entries.map(s=>s.id)).size,120);
-  assert.equal(new Set(entries.map(s=>s.name)).size,120);
-  assert.deepEqual(Object.fromEntries(['F','W','L','DN','BL','E','Z'].map(section=>[section,entries.filter(s=>s.section===section).length])),{F:20,W:20,L:16,DN:14,BL:14,E:20,Z:16});
+test('174 active elemental spells cover all ten grades and at least six middle additions per element',async()=>{
+  assert.equal(entries.length,174);
+  assert.equal(new Set(entries.map(s=>s.id)).size,174);
+  assert.equal(new Set(entries.map(s=>s.name)).size,174);
+  assert.deepEqual(Object.fromEntries(['F','W','L','DN','BL','E','Z'].map(section=>[section,entries.filter(s=>s.section===section).length])),{F:34,W:39,L:20,DN:13,BL:24,E:28,Z:16});
   const oldIds=new Set(listSpellCatalogEntries({revision:1}).map(s=>s.id));
   for(const section of ['F','W','L','DN','BL','E']) {
     const middle=entries.filter(s=>s.section===section&&!oldIds.has(s.id)&&s.level>=2&&s.level<=5);
@@ -47,7 +47,7 @@ test('120 current learned spells include six middle additions per element and ex
     if(entry.iconPath)await access(new URL(`../../${entry.iconPath}`,import.meta.url));
     let previous=entry.level-1;
     for(const form of [entry,...entry.forms]) {
-      assert.ok(form.level>previous&&form.level<=9,entry.name);previous=form.level;
+      assert.ok(form.level>previous&&form.level<=10,entry.name);previous=form.level;
       assert.ok(allowedPackages.has(form.actionIds.join(',')),entry.name);
       const spell=createCatalogSpell(entry.id,{level:form.level});
       assert.equal(spell.manaCost,getSpellManaCost(form.level));

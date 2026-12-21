@@ -1,3 +1,5 @@
+import { requireFieldDirector } from './scene-element-field.js';
+import { isDirector } from '../generated/battlefield/field-state.js';
 import { getFirestore } from 'firebase-admin/firestore';
 import { HttpsError, onCall } from 'firebase-functions/v2/https';
 import { onDocumentCreated } from 'firebase-functions/v2/firestore';
@@ -17,13 +19,14 @@ export async function commitSceneElementOperation(request, { database = getFires
   const entryId = identifier(payload.entryId, 'Die Szene');
   if (payload.action === 'interact') {
     const interaction = { sourceId: identifier(payload.sourceId, 'Die Interaktionsquelle'), actorId: identifier(payload.actorId, 'Die Figur') };
+    if (payload.fromField === true) interaction.fromField = true;
     const id = await recordSceneElementInteraction(database, entryId, interaction, payload.operationId, request.auth, now);
     return { id, elements: await evaluateSceneElements(database, entryId, { interaction: { ...interaction, receiptId: id }, validatedInteraction: true, now, rollDie, selectIndex }) };
   }
   if (payload.action === 'evaluate') return { elements: await evaluateSceneElements(database, entryId, { now, rollDie, selectIndex }) };
   if (payload.action === 'list') return database.runTransaction(async transaction => {
     const snapshot = await transaction.get(database.collection('scene_elements').where('entryId', '==', entryId));
-    return { elements: snapshot.docs.map(doc => {
+    return { elements: snapshot.docs.filter(doc => !doc.data().event.activation?.field || isDirector(request.auth.token?.aleriaRole)).map(doc => {
       const data = doc.data();
       return { id: doc.id, title: data.event.title, elementType: data.event.elementType, state: data.state, revision: data.revision,
         ...(data.event.activation.phase ? { phase: data.event.activation.phase } : {}),
@@ -36,6 +39,7 @@ export async function commitSceneElementOperation(request, { database = getFires
     const snapshot = await transaction.get(ref);
     if (!snapshot.exists || snapshot.data().entryId !== entryId) throw new HttpsError('not-found', 'Dieses vorbereitete Element ist nicht mehr vorhanden.');
     const definition = snapshot.data();
+    if (definition.event.activation?.field) requireFieldDirector(request.auth);
     // Explicit authoring access is shared by signed-in coauthors. The public
     // scene and direct Firestore clients never receive the private definition.
     if (payload.action === 'read') return { id, event: definition.event, revision: definition.revision, state: definition.state };

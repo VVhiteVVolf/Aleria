@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a walking armored iron safe with four stubby feet and a keyhole; one skeleton bowing before an outstretched hand; a cloaked warrior surrounded by blue spirits; a cracked red heart black veins spreading across it.\nRow 2 left to right: a wisp with a face trapped in a dark silver cage; a sinister floating shadow emerging from a cracked tomb lid; a row of skulls and skeletal warriors beneath a black crown; a fierce white snowstorm swirling around a black skull.\nRow 3 left to right: a sword knocked from open fingers by sound rings; two storm clouds separated by clear blue sunlight; a battle horn sounding over crossed battle axes; a dark cracked iron breastplate marked with a blood red downward slash.\nRow 4 left to right: a silver head shouting a long blue shock wave hitting an armored foe; a translucent golden warrior appearing from a horn blast; an hourglass slowed by rings of blue sound; a map of gleaming forests mountains and a winding river inside a leaf.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/resonanz-v1.png",
+    "sha256": "11343548bffc782696497fe9b736f9b4629acd81569c9788375d2929c637b4bf",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "lebender-tresor",
+      "motif": "a walking armored iron safe with four stubby feet and a keyhole",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/lebender-tresor-v1.webp",
+      "crop": [
+        30,
+        37,
+        273,
+        279
+      ],
+      "sha256": "0a192d7599846752c371d3e3f000282c49fa83f881622cd117b664a6baae43ff"
+    },
+    {
+      "id": "untote-befehligen",
+      "motif": "one skeleton bowing before an outstretched hand",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/untote-befehligen-v1.webp",
+      "crop": [
+        336,
+        37,
+        275,
+        280
+      ],
+      "sha256": "33cc9f61330492bc68afeb19d174331429ded837059203518f1d6fa904fb23ce"
+    },
+    {
+      "id": "geisterschleier",
+      "motif": "a cloaked warrior surrounded by blue spirits",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/geisterschleier-v1.webp",
+      "crop": [
+        642,
+        37,
+        274,
+        280
+      ],
+      "sha256": "76c444a70f25c75694b4b02971aacc8f6ad2388528d26ceffd3a08f7d8bb9fbf"
+    },
+    {
+      "id": "verderben",
+      "motif": "a cracked red heart black veins spreading across it",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/verderben-v1.webp",
+      "crop": [
+        948,
+        37,
+        273,
+        279
+      ],
+      "sha256": "102e91bc7e3ffe991853cccbadf1b25555269e07eaa47aa01112740c71cb2d1e"
+    },
+    {
+      "id": "seelenkaefig",
+      "motif": "a wisp with a face trapped in a dark silver cage",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/seelenkaefig-v1.webp",
+      "crop": [
+        30,
+        343,
+        273,
+        277
+      ],
+      "sha256": "aefb24cd2c79eb6ae6be3bc49f55b3dcaf20d14f5ae4c2a043e3ed3276e5d152"
+    },
+    {
+      "id": "hoehere-untote-erschaffen",
+      "motif": "a sinister floating shadow emerging from a cracked tomb lid",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/hoehere-untote-erschaffen-v1.webp",
+      "crop": [
+        338,
+        343,
+        274,
+        276
+      ],
+      "sha256": "d7160de9bb2900bfc67972b5df594cde7745fa2997d6794ccd92f39369290a7c"
+    },
+    {
+      "id": "heer-der-toten-beherrschen",
+      "motif": "a row of skulls and skeletal warriors beneath a black crown",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/heer-der-toten-beherrschen-v1.webp",
+      "crop": [
+        642,
+        343,
+        274,
+        277
+      ],
+      "sha256": "dbda04cf8778888322f88903a98010f37c1dcfd0b0520639456817ac7cc8b558"
+    },
+    {
+      "id": "totensturm",
+      "motif": "a fierce white snowstorm swirling around a black skull",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/totensturm-v1.webp",
+      "crop": [
+        947,
+        342,
+        275,
+        277
+      ],
+      "sha256": "a0d75ac148bd870e7b9b649f247eb540ae9e20478e8c27aaf55b2e2df5a467ce"
+    },
+    {
+      "id": "entwaffnender-ruf",
+      "motif": "a sword knocked from open fingers by sound rings",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/entwaffnender-ruf-v1.webp",
+      "crop": [
+        29,
+        638,
+        277,
+        280
+      ],
+      "sha256": "75d5ce44c2e0e4a56dbb1d7bd8d8615c791e86bc058b12fe979669d0e5b824d8"
+    },
+    {
+      "id": "wolkenloser-himmel",
+      "motif": "two storm clouds separated by clear blue sunlight",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wolkenloser-himmel-v1.webp",
+      "crop": [
+        336,
+        639,
+        275,
+        281
+      ],
+      "sha256": "5dcb3d8da7ed0ac3348c6cb7f91777f8b9fbfa5e84f595d5643ca3b93e01d33d"
+    },
+    {
+      "id": "kampfeswut",
+      "motif": "a battle horn sounding over crossed battle axes",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/kampfeswut-v1.webp",
+      "crop": [
+        642,
+        640,
+        277,
+        280
+      ],
+      "sha256": "c43a0a05ddddba0cce5dbb3707ea9e31b1f16b342c9c0f577943f57332413e35"
+    },
+    {
+      "id": "todeszeichen",
+      "motif": "a dark cracked iron breastplate marked with a blood red downward slash",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/todeszeichen-v1.webp",
+      "crop": [
+        947,
+        640,
+        277,
+        279
+      ],
+      "sha256": "560b80082430c570058845318ed34278702187afdc114b5d13fd4c1c70e2714d"
+    },
+    {
+      "id": "unerbittliche-macht",
+      "motif": "a silver head shouting a long blue shock wave hitting an armored foe",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/unerbittliche-macht-v1.webp",
+      "crop": [
+        29,
+        945,
+        275,
+        276
+      ],
+      "sha256": "581b68bb8f02bea32ccca7f1afd55a92cdce514e395013520976284c2d6053a6"
+    },
+    {
+      "id": "ruf-der-tapferkeit",
+      "motif": "a translucent golden warrior appearing from a horn blast",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/ruf-der-tapferkeit-v1.webp",
+      "crop": [
+        337,
+        945,
+        275,
+        275
+      ],
+      "sha256": "9f687ea466f1a8e1202650fd77e4336a9b1bcf5ca7a73fb9d334f8f4d43f3ccf"
+    },
+    {
+      "id": "zeit-verlangsamen",
+      "motif": "an hourglass slowed by rings of blue sound",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/zeit-verlangsamen-v1.webp",
+      "crop": [
+        642,
+        946,
+        275,
+        276
+      ],
+      "sha256": "5484bbf5c6224e22c71ee2ff694a0cd1a5084db93d434c108663d9ba6d9cf1a0"
+    },
+    {
+      "id": "landeskunde",
+      "motif": "a map of gleaming forests mountains and a winding river inside a leaf",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/landeskunde-v1.webp",
+      "crop": [
+        948,
+        945,
+        277,
+        276
+      ],
+      "sha256": "9d6ba6f2a42a9669203c6b3d55c115e4805cedb3045d5e594beefabe1bbe6efb"
+    }
+  ]
+}

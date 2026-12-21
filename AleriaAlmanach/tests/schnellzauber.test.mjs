@@ -14,7 +14,7 @@ import { withSpellIcons } from '../tools/spell-icon-directory.mjs';
 import { renderEarlierSpell } from '../../Magie/modules/spell-list/spell-list-template.mjs';
 
 const schools = listSpellCatalogSchools().filter(school => school.id !== 'elemente');
-const current = schools.flatMap(({ id }) => listSpellCatalogEntries({ catalog: id })).filter(entry => entry.level === 0);
+const current = schools.flatMap(({ id }) => listSpellCatalogEntries({ catalog: id })).filter(entry => entry.sourceId.startsWith('ZT'));
 const earlier = schools.flatMap(({ id }) => listSpellCatalogEntries({ catalog: id, revision: 1 }));
 
 test('71 Schnellzauber aus fünf Vorlagen haben dieselbe Lern-, Archiv- und Serverfassung', async () => {
@@ -23,7 +23,7 @@ test('71 Schnellzauber aus fünf Vorlagen haben dieselbe Lern-, Archiv- und Serv
   const learnable = getDevelopmentSpellCatalog();
   assert.equal(current.length, 71);
   assert.equal(sources.length, current.length);
-  assert.equal(archive.length, 316);
+  assert.equal(archive.length, 756);
   assert.deepEqual(new Set(sources.map(row => row.system.split(' ')[0])), new Set(['Morrowind', 'Oblivion', 'Skyrim', 'D&D', 'DSA']));
   for (const { id } of schools) assert.ok(current.filter(entry => entry.catalog === id).length >= 7);
   for (const entry of current) {
@@ -47,7 +47,7 @@ test('71 Schnellzauber aus fünf Vorlagen haben dieselbe Lern-, Archiv- und Serv
 test('478 alte Zauber bleiben nur über gespeicherte Referenzen erreichbar und die Zeichen frei wählbar', async () => {
   const custom = { path: '../IconOrdner/custom.png' };
   const icons = withSpellIcons([custom]);
-  assert.equal(icons.length, 1 + 478 + 32 + 32);
+  assert.equal(icons.length, 1 + 478 + 32 + 32 + 80 + 16 + 256 + 48);
   assert.deepEqual(withSpellIcons(icons), icons);
   assert.equal(icons[0], custom);
   await import('../modules/icon-directory/icon-directory-data.js');

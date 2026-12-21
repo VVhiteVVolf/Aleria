@@ -83,6 +83,26 @@ test('alle Ressourcen, Restdauern und sichere Namen erscheinen in der Karte', ()
   assert.equal(safeCombatImage('javascript:alert(1)'), '');
 });
 
+test('Kampfleiste sortiert die Aktionszeichen, ohne Vorräte oder den Szenenstand zu ändern', () => {
+  const profile = { maximumHitPoints: 8, resources: [
+    { id: 'inspiration', name: 'Inspiration', current: 0, maximum: 1 },
+    ...resources,
+    { id: 'reaction', name: 'Reaktion', current: 1, maximum: 1 },
+    { id: 'mana', name: 'Mana', current: 5, maximum: 8 },
+    { id: 'bonus-action', name: 'Bonusaktion', current: 1, maximum: 1 }
+  ] };
+  const before = structuredClone(profile);
+  const html = renderMiniCombatProfile(profile, 'Nia', { wide: true, historical: true, canManage: true });
+  const actions = html.match(/<ul class="comment-combat-card-actions">([\s\S]*?)<\/ul>/)[1];
+  assert.deepEqual([...actions.matchAll(/<span>([^<]+)<\/span>/g)].map(match => match[1]),
+    ['Aktion', 'Bonusaktion', 'Reaktion', 'Inspiration', 'Besondere Aktion']);
+  assert.equal(actions.match(/<img /g).length, 5);
+  assert.match(html, /Mana<\/span><b>5\/8/);
+  assert.match(html, /Szenenzustände <span>0<\/span>/);
+  assert.doesNotMatch(html, /<button|<details/);
+  assert.deepEqual(profile, before);
+});
+
 test('alle angebotenen Zustandsicons liegen lokal vor', async () => {
   for (const preset of COMBAT_STATUS_PRESETS) {
     const path = getStatusIcon({ presetId: preset.id }).replace(/^\/|^\.\.\//, '');

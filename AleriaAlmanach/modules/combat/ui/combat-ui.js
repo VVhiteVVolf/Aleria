@@ -16,6 +16,7 @@ import { renderAutomaticRollMode } from './combat-roll-mode-view.js?v=20260906-e
 import { bindActionPicker, renderActionPicker } from './combat-action-picker.js?v=20261218-oekonomie-v1';
 import { bindTargetPortraitFallback, optionLabel, renderSelectedTargetPortraits, renderTargetOptions } from './combat-target-picker.js?v=20261215-handbuch-v2';
 import { renderCombatWeaponGrip } from './combat-weapon-grip-view.js';
+import { spellDelivery, factTargets } from '../combat-spell-delivery.js';
 import { isSelfTargetAction } from '../combat-action-targeting.js';
 import { renderCounterConsequences } from './combat-counter-view.js?v=20261218-oekonomie-v1';
 import { getStoredCriticalConsequences, getAttackSequenceOutcome } from '../combat-resolution-tree.js';
@@ -47,7 +48,7 @@ function renderRuleOption(option, segmentId) {
   </div>`;
 }
 
-export function mountCombatComposer({ card, segment, actor, freeEquipment = false, rollModes = null, targets = [], ruleOptions = [], actorReady = false, actorProblem = '', payment = null, paymentOptions = [], paymentConfirmed = false, auraPaymentAvailable = false } = {}) {
+export function mountCombatComposer({ card, segment, actor, freeEquipment = false, fieldActive = false, fieldArea = false, rollModes = null, targets = [], ruleOptions = [], actorReady = false, actorProblem = '', payment = null, paymentOptions = [], paymentConfirmed = false, auraPaymentAvailable = false } = {}) {
   if (!card) return;
   const previousComposer = card.querySelector('[data-combat-composer]');
   const viewState = captureComposerViewState(previousComposer);
@@ -70,6 +71,8 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
 
   const selectedTargetId = String(segment?.combatTargetId || '');
   const selectedTargetIds = new Set((segment?.combatTargetIds || [selectedTargetId]).map(String).filter(Boolean));
+  const protectedTargets = targets.filter(t=>selectedTargetIds.has(t.characterId) && t.godMode);
+  const guaranteed = targets.some(t=>selectedTargetIds.has(t.characterId) && t.hitChance?.godModeHit);
   const selectedActionId = String(actor.selectedAction?.id || actor.profileActionId || segment?.combatActionId || '');
   const segmentKind = String(segment?.kind || 'combataction');
   const magic = isMagicSegmentKind(segmentKind);
@@ -115,6 +118,15 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
     actorReady,
     payment
   });
+  const delivery = spellDelivery(actor.selectedAction);
+  const choices = actor.selectedAction?.choices || [];
+  const spellOptions = choices.length ? `<label>${delivery.mode === 'shadow' ? 'Nachgeahmter Angriff' : 'Schadensart'}
+    <select data-combat-input="spellChoice">${choices.map(c=>'<option value="' + escapeHtml(c.value) + '"' +
+      (actor.selectedAction.choice === c.value ? ' selected' : '') + '>' + escapeHtml(c.label) + '</option>').join('')}</select>
+    <small>${escapeHtml(actor.selectedAction.range)}${delivery.limit ? ' · höchstens ' + delivery.limit + ' m' : ''}</small></label>` : '';
+  const fact = delivery?.fact && selectedTargetId ? `<label class="combat-target-fact">
+    <input type="checkbox" data-combat-input="spellFact" ${segment.combatSpellFactFor === factTargets(selectedTargetIds) ? 'checked' : ''}>
+    <span>${escapeHtml(delivery.fact)}</span></label>` : '';
   const targetField = isSelfTargetAction(actor.selectedAction)
     ? `<div class="combat-composer-field-static" data-combat-self-target="${escapeHtml(actor.characterId)}"><span>Ziel</span><strong>${escapeHtml(actor.name)} · Eigene Figur</strong><small>${equipmentSwitch ? 'Der Wechsel gilt für alle folgenden Kampfhandlungen.' : 'Wird automatisch auf dich angewandt.'}</small></div>`
     : `<label class="combat-target-field">${supportsMultipleTargets ? 'Ziele' : 'Ziel'}
@@ -130,7 +142,7 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
   composer.innerHTML = `
     <div class="combat-composer-title">
       <div class="combat-composer-heading"><span aria-hidden="true"><img src="${escapeHtml(composerIcon)}" alt="" width="32" height="32"></span><b>${composerLabel}</b></div>
-      <div class="combat-composer-profile"><strong>${escapeHtml(actor.name)}</strong><small>${composerHint}</small></div>
+      <div class="combat-composer-profile"><strong>${escapeHtml(actor.name)}</strong><small>${actor.godMode ? 'GOD-Modus · ' : ''}${composerHint}</small></div>
     </div>
     ${magic ? '' : renderWeaponLoadout(actor, { freeEquipment, requestedLoadout: segment.combatLoadout })}
     <div class="combat-composer-fields combat-composer-fields--${magic ? 'magic' : 'martial'}">
@@ -140,21 +152,27 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
         </select>
         ${renderActionPicker(actor, selectedActionId, actionGroups)}
         ${renderActionMetadata(actor)}
+        ${spellOptions}
       </div>
-      ${targetField}
+      ${fieldArea ? '' : targetField}
+      ${fact}
     </div>
     <div class="combat-action-resolution">
-      ${magic ? renderMagicValueStrip(actor) : renderCombatValueStrip(actor)}
+      ${guaranteed ? '<p class="combat-action-notice"><strong>GOD-Modus</strong> · Garantierter Treffer. Gegner ohne GOD-Modus fallen sofort auf 0 TP.</p>'
+        : magic ? renderMagicValueStrip(actor) : renderCombatValueStrip(actor)}
+      ${protectedTargets.length && !equipmentSwitch ? '<p class="combat-action-notice">GOD-Modus · Vor Schaden geschützt · ' +
+        escapeHtml(protectedTargets.map(t=>t.name).join(', ')) + '</p>' : ''}
       <div class="combat-action-controls">
       ${magic && spellAction ? `<label>Wirkungsgrad<select data-combat-input="castLevel">${castLevelOptions}</select></label>` : ''}
-      ${equipmentSwitch ? '' : renderAutomaticRollMode(rollModes || [...getActiveRollModes(actor), actor.forcedRollMode], { resolutionMode: actor.actionResolutionMode })}
-      ${isSelfTargetAction(actor.selectedAction) ? '' : `<label>Zielabstand (m)<input type="number" min="0" max="9999" step="any" placeholder="Unbekannt" data-combat-input="distanceMeters" value="${escapeHtml(segment.combatDistanceMeters ?? '')}"></label>`}
+      ${equipmentSwitch || guaranteed ? '' : renderAutomaticRollMode(rollModes || [...getActiveRollModes(actor), actor.forcedRollMode], { resolutionMode: actor.actionResolutionMode })}
+      ${fieldActive || isSelfTargetAction(actor.selectedAction) ? '' : `<label>Zielabstand (m)<input type="number" min="0" max="9999" step="any" placeholder="Unbekannt" data-combat-input="distanceMeters" value="${escapeHtml(segment.combatDistanceMeters ?? '')}"></label>`}
       ${!magic && !equipmentSwitch ? renderCombatWeaponGrip(actor) : ''}
       </div>
     </div>
     ${actor.selectedAction?.kind === 'wait' ? '<p class="combat-action-notice" data-combat-wait-guidance>Abwarten lässt den Beitrag verstreichen. Eine kurze Beschreibung des Zustands genügt; du musst keine bewusste Handlung erfinden.</p>' : ''}
     ${actorReady ? '' : `<div class="combat-composer-warning" role="status"><p>${escapeHtml(actorProblem || actor.selectedAction?.disabledReason || 'Ergänze auf dem Charakter- oder Kreaturenbogen einen passenden Angriff mit Schadenswurf.')}</p>${waitAvailable ? '<p>Du kannst den Zug ohne Angriff abschließen. <button type="button" data-combat-select-action="combat:wait">Abwarten wählen</button></p>' : ''}<small>Die Sperre betrifft diese Handlung. Du kannst eine andere zulässige Handlung oder einen Abschnitt ohne Kampfmechanik wählen.</small></div>`}
     ${paymentPanel}
+    ${fieldActive ? '<div data-bf-plan-slot></div>' : ''}
     ${renderActionDetails(actor)}
     ${ruleOptions.length ? `<div class="combat-rule-selection">
       <div class="combat-rule-heading"><span>Reaktionen & Eingriffe</span><small>Optional</small></div>
@@ -209,6 +227,9 @@ export function setCombatResolutionStatus(message, detail = '') {
 }
 
 function getEvaluationLabel(resolution) {
+  if (resolution.attack?.godModeProtected) return 'GOD-Modus · Kein Schaden';
+  if (resolution.defeat?.godMode) return 'GOD-Modus · Gegner besiegt';
+  if (resolution.attack?.godModeHit) return 'GOD-Modus · Treffer';
   if (getEvaluationScenario(resolution).self) return `${resolution.attack?.forcedSuccess ? 'Cheat · ' : ''}${getEvaluationSelfLabel(resolution)}`;
   const sequence = getAttackSequenceOutcome(resolution);
   if (sequence.count > 1) return `Angriffsfolge · ${sequence.hits}/${sequence.count} Treffer${sequence.criticalHits ? ' · kritisch' : ''}${sequence.failures ? ' · Patzer' : ''}`;

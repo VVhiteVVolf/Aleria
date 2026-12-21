@@ -1,0 +1,1370 @@
+[
+  {
+    "id": "elemente-feuerpfeil",
+    "name": "Feuerpfeil",
+    "level": 1,
+    "system": "DSA 5",
+    "original": "Ignifaxius",
+    "url": "https://dsa.ulisses-regelwiki.de/zauber.html?zauber=Ignifaxius",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/feuerpfeil-v1.webp"
+  },
+  {
+    "id": "elemente-wasserpfeil",
+    "name": "Wasserpfeil",
+    "level": 1,
+    "system": "DSA 5",
+    "original": "Aquafaxius",
+    "url": "https://dsa.ulisses-regelwiki.de/zauber.html?zauber=Aquafaxius",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/wasserpfeil-v1.webp"
+  },
+  {
+    "id": "elemente-windpfeil",
+    "name": "Windpfeil",
+    "level": 1,
+    "system": "DSA 5",
+    "original": "Orcanofaxius",
+    "url": "https://dsa.ulisses-regelwiki.de/zauber.html?zauber=Orcanofaxius",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/windpfeil-v1.webp"
+  },
+  {
+    "id": "elemente-steinpfeil",
+    "name": "Steinpfeil",
+    "level": 1,
+    "system": "DSA 5",
+    "original": "Archofaxius",
+    "url": "https://dsa.ulisses-regelwiki.de/zauber.html?zauber=Archofaxius",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/steinpfeil-v1.webp"
+  },
+  {
+    "id": "elemente-donnerschlag",
+    "name": "Donnerschlag",
+    "level": 1,
+    "system": "D&D 5e",
+    "original": "Thunderous Smite",
+    "url": "https://dnd5e.wikidot.com/spell:thunderous-smite",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/donnerschlag-v1.webp"
+  },
+  {
+    "id": "elemente-blitzgriff",
+    "name": "Blitzgriff",
+    "level": 1,
+    "system": "D&D 5e",
+    "original": "Lightning Lure",
+    "url": "https://dnd5e.wikidot.com/spell:lightning-lure",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/blitzgriff-v1.webp"
+  },
+  {
+    "id": "elemente-froststrahl",
+    "name": "Froststrahl",
+    "level": 1,
+    "system": "DSA 5",
+    "original": "Frigifaxius",
+    "url": "https://dsa.ulisses-regelwiki.de/zauber.html?zauber=Frigifaxius",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/froststrahl-v1.webp"
+  },
+  {
+    "id": "elemente-brennende-haende",
+    "name": "Brennende Hände",
+    "level": 1,
+    "system": "D&D 5e",
+    "original": "Burning Hands",
+    "url": "https://dnd5e.wikidot.com/spell:burning-hands",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/brennende-haende-v1.webp"
+  },
+  {
+    "id": "elemente-staubteufel",
+    "name": "Staubteufel",
+    "level": 2,
+    "system": "D&D 5e",
+    "original": "Dust Devil",
+    "url": "https://dnd5e.wikidot.com/spell:dust-devil",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/staubteufel-v1.webp"
+  },
+  {
+    "id": "elemente-windwall",
+    "name": "Windwall",
+    "level": 3,
+    "system": "D&D 5e",
+    "original": "Wind Wall",
+    "url": "https://dnd5e.wikidot.com/spell:wind-wall",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/windwall-v1.webp"
+  },
+  {
+    "id": "elemente-sandwand",
+    "name": "Sandwand",
+    "level": 3,
+    "system": "D&D 5e",
+    "original": "Wall of Sand",
+    "url": "https://dnd5e.wikidot.com/spell:wall-of-sand",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/sandwand-v1.webp"
+  },
+  {
+    "id": "elemente-erdung",
+    "name": "Erdung",
+    "level": 2,
+    "system": "D&D 5e",
+    "original": "Earthbind",
+    "url": "https://dnd5e.wikidot.com/spell:earthbind",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/erdung-v1.webp"
+  },
+  {
+    "id": "elemente-feuerbiss",
+    "name": "Feuerbiss",
+    "level": 2,
+    "system": "Morrowind",
+    "original": "Feuerbiss",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Feuerschaden",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/feuerbiss-v1.webp"
+  },
+  {
+    "id": "elemente-frostrune",
+    "name": "Frostrune",
+    "level": 3,
+    "system": "Skyrim",
+    "original": "Frostrune",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/frostrune-v1.webp"
+  },
+  {
+    "id": "elemente-blitzrune",
+    "name": "Blitzrune",
+    "level": 3,
+    "system": "Skyrim",
+    "original": "Blitzrune",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/blitzrune-v1.webp"
+  },
+  {
+    "id": "elemente-wasserwand",
+    "name": "Wasserwand",
+    "level": 4,
+    "system": "D&D 5e",
+    "original": "Wall of Water",
+    "url": "https://dnd5e.wikidot.com/spell:wall-of-water",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/wasserwand-v1.webp"
+  },
+  {
+    "id": "elemente-mahlstrom",
+    "name": "Mahlstrom",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Maelstrom",
+    "url": "https://dnd5e.wikidot.com/spell:maelstrom",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/mahlstrom-v1.webp"
+  },
+  {
+    "id": "elemente-stein-und-schlamm",
+    "name": "Stein und Schlamm",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Transmute Rock",
+    "url": "https://dnd5e.wikidot.com/spell:transmute-rock",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/stein-und-schlamm-v1.webp"
+  },
+  {
+    "id": "elemente-blitzbluete",
+    "name": "Blitzblüte",
+    "level": 5,
+    "system": "Morrowind",
+    "original": "Blitzblüte",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Blitzschaden",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/blitzbluete-v1.webp"
+  },
+  {
+    "id": "elemente-erdsaeulen",
+    "name": "Erdsäulen",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Bones of the Earth",
+    "url": "https://dnd5e.wikidot.com/spell:bones-of-the-earth",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/erdsaeulen-v1.webp"
+  },
+  {
+    "id": "elemente-windgestalt",
+    "name": "Windgestalt",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Investiture of Wind",
+    "url": "https://dnd5e.wikidot.com/spell:investiture-of-wind",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/windgestalt-v1.webp"
+  },
+  {
+    "id": "elemente-frostkugel",
+    "name": "Frostkugel",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Otiluke's Freezing Sphere",
+    "url": "https://dnd5e.wikidot.com/spell:otilukes-freezing-sphere",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/frostkugel-v1.webp"
+  },
+  {
+    "id": "elemente-feuersturm",
+    "name": "Feuersturm",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Fire Storm",
+    "url": "https://dnd5e.wikidot.com/spell:fire-storm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/feuersturm-v1.webp"
+  },
+  {
+    "id": "elemente-wirbelsturm",
+    "name": "Wirbelsturm",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Whirlwind",
+    "url": "https://dnd5e.wikidot.com/spell:whirlwind",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/wirbelsturm-v1.webp"
+  },
+  {
+    "id": "elemente-steingestalt",
+    "name": "Steingestalt",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Investiture of Stone",
+    "url": "https://dnd5e.wikidot.com/spell:investiture-of-stone",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/steingestalt-v1.webp"
+  },
+  {
+    "id": "elemente-tsunami",
+    "name": "Tsunami",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Tsunami",
+    "url": "https://dnd5e.wikidot.com/spell:tsunami",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/tsunami-v1.webp"
+  },
+  {
+    "id": "elemente-sonnenfeuer",
+    "name": "Sonnenfeuer",
+    "level": 8,
+    "system": "D&D 3.5",
+    "original": "Sunburst",
+    "url": "https://www.d20srd.org/srd/spells/sunburst.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/sonnenfeuer-v1.webp"
+  },
+  {
+    "id": "elemente-entfesselter-sturm",
+    "name": "Entfesselter Sturm",
+    "level": 9,
+    "system": "Skyrim",
+    "original": "Entfesselter Sturm",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/entfesselter-sturm-v1.webp"
+  },
+  {
+    "id": "elemente-polarstrahl",
+    "name": "Polarstrahl",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Polar Ray",
+    "url": "https://www.d20srd.org/srd/spells/polarRay.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/polarstrahl-v1.webp"
+  },
+  {
+    "id": "elemente-meteorschwarm",
+    "name": "Meteorschwarm",
+    "level": 10,
+    "system": "D&D 5e",
+    "original": "Meteor Swarm",
+    "url": "https://dnd5e.wikidot.com/spell:meteor-swarm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/meteorschwarm-v1.webp"
+  },
+  {
+    "id": "elemente-ewiger-winter",
+    "name": "Ewiger Winter",
+    "level": 10,
+    "system": "D&D 3.5 Epic",
+    "original": "Dire Winter",
+    "url": "https://www.d20srd.org/srd/epic/spells/direWinter.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/ewiger-winter-v1.webp"
+  },
+  {
+    "id": "elemente-insel-erheben",
+    "name": "Insel erheben",
+    "level": 10,
+    "system": "D&D 3.5 Epic",
+    "original": "Raise Island",
+    "url": "https://www.d20srd.org/srd/epic/spells/raiseIsland.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/insel-erheben-v1.webp"
+  },
+  {
+    "id": "restitution-massenwundenheilung",
+    "name": "Massenwundenheilung",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Mass Cure Wounds",
+    "url": "https://dnd5e.wikidot.com/spell:mass-cure-wounds",
+    "icon": "Magie/assets/zauberzeichen/restitution/r41-v1.webp"
+  },
+  {
+    "id": "restitution-grosse-genesung",
+    "name": "Große Genesung",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Greater Restoration",
+    "url": "https://dnd5e.wikidot.com/spell:greater-restoration",
+    "icon": "Magie/assets/zauberzeichen/restitution/r31-v1.webp"
+  },
+  {
+    "id": "restitution-heilung",
+    "name": "Heilung",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Heal",
+    "url": "https://dnd5e.wikidot.com/spell:heal",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/heilende-haende-v1.webp"
+  },
+  {
+    "id": "restitution-heldenmahl",
+    "name": "Heldenmahl",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Heroes' Feast",
+    "url": "https://dnd5e.wikidot.com/spell:heroes-feast",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/festmahl-v1.webp"
+  },
+  {
+    "id": "restitution-gliedmassen-regenerieren",
+    "name": "Gliedmaßen regenerieren",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Regenerate",
+    "url": "https://dnd5e.wikidot.com/spell:regenerate",
+    "icon": "Magie/assets/zauberzeichen/restitution/r13-v1.webp"
+  },
+  {
+    "id": "restitution-schutzkreis-der-heilung",
+    "name": "Schutzkreis der Heilung",
+    "level": 7,
+    "system": "Skyrim",
+    "original": "Schutzkreis",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/schutzkreis-v1.webp"
+  },
+  {
+    "id": "restitution-aura-des-schutzes",
+    "name": "Aura des Schutzes",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Holy Aura",
+    "url": "https://dnd5e.wikidot.com/spell:holy-aura",
+    "icon": "Magie/assets/zauberzeichen/restitution/r11-v1.webp"
+  },
+  {
+    "id": "restitution-starke-heilung",
+    "name": "Starke Heilung",
+    "level": 8,
+    "system": "Skyrim",
+    "original": "Starke Heilung",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/restitution/r19-v1.webp"
+  },
+  {
+    "id": "restitution-wort-der-vollstaendigen-heilung",
+    "name": "Wort der vollständigen Heilung",
+    "level": 9,
+    "system": "D&D 5e",
+    "original": "Power Word: Heal",
+    "url": "https://dnd5e.wikidot.com/spell:power-word-heal",
+    "icon": "Magie/assets/zauberzeichen/restitution/r29-v1.webp"
+  },
+  {
+    "id": "restitution-lebenskraft-wiederherstellen",
+    "name": "Lebenskraft wiederherstellen",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Restoration, Greater",
+    "url": "https://www.d20srd.org/srd/spells/restorationGreater.htm",
+    "icon": "Magie/assets/zauberzeichen/restitution/r14-v1.webp"
+  },
+  {
+    "id": "restitution-massenheilung",
+    "name": "Massenheilung",
+    "level": 10,
+    "system": "D&D 5e",
+    "original": "Mass Heal",
+    "url": "https://dnd5e.wikidot.com/spell:mass-heal",
+    "icon": "Magie/assets/zauberzeichen/restitution/r27-v1.webp"
+  },
+  {
+    "id": "restitution-schutz-vor-zaubern",
+    "name": "Schutz vor Zaubern",
+    "level": 10,
+    "system": "D&D 3.5",
+    "original": "Protection from Spells",
+    "url": "https://www.d20srd.org/srd/spells/protectionFromSpells.htm",
+    "icon": "Magie/assets/zauberzeichen/restitution/r33-v1.webp"
+  },
+  {
+    "id": "verwandlung-gegenstaende-beleben",
+    "name": "Gegenstände beleben",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Animate Objects",
+    "url": "https://dnd5e.wikidot.com/spell:animate-objects",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/schwarm-v1.webp"
+  },
+  {
+    "id": "verwandlung-salander",
+    "name": "Salander",
+    "level": 5,
+    "system": "DSA 5",
+    "original": "Salander",
+    "url": "https://dsa.ulisses-regelwiki.de/zauber.html?zauber=Salander",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/salander-v1.webp"
+  },
+  {
+    "id": "verwandlung-fleisch-zu-stein",
+    "name": "Fleisch zu Stein",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Flesh to Stone",
+    "url": "https://dnd5e.wikidot.com/spell:flesh-to-stone",
+    "icon": "Magie/assets/zauberzeichen/verwandlung/vw22-v1.webp"
+  },
+  {
+    "id": "verwandlung-kampfgestalt",
+    "name": "Kampfgestalt",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Tenser's Transformation",
+    "url": "https://dnd5e.wikidot.com/spell:tensers-transformation",
+    "icon": "Magie/assets/zauberzeichen/verwandlung/vw44-v1.webp"
+  },
+  {
+    "id": "verwandlung-schwerkraft-umkehren",
+    "name": "Schwerkraft umkehren",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Reverse Gravity",
+    "url": "https://dnd5e.wikidot.com/spell:reverse-gravity",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/schwerkraft-v1.webp"
+  },
+  {
+    "id": "verwandlung-drachengestalt",
+    "name": "Drachengestalt",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Draconic Transformation",
+    "url": "https://dnd5e.wikidot.com/spell:draconic-transformation",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/drache-v1.webp"
+  },
+  {
+    "id": "verwandlung-tiergestalten",
+    "name": "Tiergestalten",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Animal Shapes",
+    "url": "https://dnd5e.wikidot.com/spell:animal-shapes",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/tiergestalten-v1.webp"
+  },
+  {
+    "id": "verwandlung-eisenleib",
+    "name": "Eisenleib",
+    "level": 8,
+    "system": "D&D 3.5",
+    "original": "Iron Body",
+    "url": "https://www.d20srd.org/srd/spells/ironBody.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/eisenleib-v1.webp"
+  },
+  {
+    "id": "verwandlung-massenverwandlung",
+    "name": "Massenverwandlung",
+    "level": 9,
+    "system": "D&D 5e",
+    "original": "Mass Polymorph",
+    "url": "https://dnd5e.wikidot.com/spell:mass-polymorph",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/massenverwandlung-v1.webp"
+  },
+  {
+    "id": "verwandlung-zeitstopp",
+    "name": "Zeitstopp",
+    "level": 9,
+    "system": "D&D 5e",
+    "original": "Time Stop",
+    "url": "https://dnd5e.wikidot.com/spell:time-stop",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/zeitstopp-v1.webp"
+  },
+  {
+    "id": "verwandlung-gestaltwandel",
+    "name": "Gestaltwandel",
+    "level": 10,
+    "system": "D&D 5e",
+    "original": "Shapechange",
+    "url": "https://dnd5e.wikidot.com/spell:shapechange",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/gestaltwandel-v1.webp"
+  },
+  {
+    "id": "verwandlung-wahre-verwandlung",
+    "name": "Wahre Verwandlung",
+    "level": 10,
+    "system": "D&D 5e",
+    "original": "True Polymorph",
+    "url": "https://dnd5e.wikidot.com/spell:true-polymorph",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/wahre-wandlung-v1.webp"
+  },
+  {
+    "id": "entzauberung-gardianum",
+    "name": "Gardianum",
+    "level": 5,
+    "system": "DSA 5",
+    "original": "Gardianum",
+    "url": "https://dsa.ulisses-regelwiki.de/zauber.html?zauber=Gardianum",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/magiekuppel-v1.webp"
+  },
+  {
+    "id": "entzauberung-kreis-der-macht",
+    "name": "Kreis der Macht",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Circle of Power",
+    "url": "https://dnd5e.wikidot.com/spell:circle-of-power",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/kreis-der-macht-v1.webp"
+  },
+  {
+    "id": "entzauberung-kugel-der-unverwundbarkeit",
+    "name": "Kugel der Unverwundbarkeit",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Globe of Invulnerability",
+    "url": "https://dnd5e.wikidot.com/spell:globe-of-invulnerability",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/schutzkugel-v1.webp"
+  },
+  {
+    "id": "entzauberung-starke-zauberabsorption",
+    "name": "Starke Zauberabsorption",
+    "level": 6,
+    "system": "Oblivion",
+    "original": "Superior Spell Absorption",
+    "url": "https://www.tesguides.com/tes4/classes/skills/mysticism.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/absorption-v1.webp"
+  },
+  {
+    "id": "entzauberung-zauberrueckwurf",
+    "name": "Zauberrückwurf",
+    "level": 7,
+    "system": "D&D 3.5",
+    "original": "Spell Turning",
+    "url": "https://www.d20srd.org/srd/spells/spellTurning.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/rueckwurf-v1.webp"
+  },
+  {
+    "id": "entzauberung-grosse-entzauberung",
+    "name": "Große Entzauberung",
+    "level": 7,
+    "system": "D&D 3.5",
+    "original": "Dispel Magic, Greater",
+    "url": "https://www.d20srd.org/srd/spells/dispelMagicGreater.htm",
+    "icon": "Magie/assets/zauberzeichen/entzauberung/ez26-v1.webp"
+  },
+  {
+    "id": "entzauberung-antimagisches-feld",
+    "name": "Antimagisches Feld",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Antimagic Field",
+    "url": "https://dnd5e.wikidot.com/spell:antimagic-field",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/antimagie-v1.webp"
+  },
+  {
+    "id": "entzauberung-gedankenleere",
+    "name": "Gedankenleere",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Mind Blank",
+    "url": "https://dnd5e.wikidot.com/spell:mind-blank",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/gedankenleere-v1.webp"
+  },
+  {
+    "id": "entzauberung-unverwundbarkeit",
+    "name": "Unverwundbarkeit",
+    "level": 9,
+    "system": "D&D 5e",
+    "original": "Invulnerability",
+    "url": "https://dnd5e.wikidot.com/spell:invulnerability",
+    "icon": "Magie/assets/zauberzeichen/entzauberung/ez36-v1.webp"
+  },
+  {
+    "id": "entzauberung-prismatische-wand",
+    "name": "Prismatische Wand",
+    "level": 9,
+    "system": "D&D 5e",
+    "original": "Prismatic Wall",
+    "url": "https://dnd5e.wikidot.com/spell:prismatic-wall",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/prismenwand-v1.webp"
+  },
+  {
+    "id": "entzauberung-epischer-gegenzauber",
+    "name": "Epischer Gegenzauber",
+    "level": 10,
+    "system": "D&D 3.5 Epic",
+    "original": "Epic Counterspell",
+    "url": "https://www.d20srd.org/srd/epic/spells/epicCounterspell.htm",
+    "icon": "Magie/assets/zauberzeichen/entzauberung/ez14-v1.webp"
+  },
+  {
+    "id": "entzauberung-geschossumkehr",
+    "name": "Geschossumkehr",
+    "level": 10,
+    "system": "D&D 3.5 Epic",
+    "original": "Peripety",
+    "url": "https://www.d20srd.org/srd/epic/spells/peripety.htm",
+    "icon": "Magie/assets/zauberzeichen/entzauberung/ez41-v1.webp"
+  },
+  {
+    "id": "beschwoerung-todeswolke",
+    "name": "Todeswolke",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Cloudkill",
+    "url": "https://dnd5e.wikidot.com/spell:cloudkill",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/todeswolke-v1.webp"
+  },
+  {
+    "id": "beschwoerung-sturmgeist-beschwoeren",
+    "name": "Sturmgeist beschwören",
+    "level": 5,
+    "system": "Skyrim",
+    "original": "Sturm-Atronach beschwören",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/sturmgeist-v1.webp"
+  },
+  {
+    "id": "beschwoerung-saeurenebel",
+    "name": "Säurenebel",
+    "level": 6,
+    "system": "D&D 3.5",
+    "original": "Acid Fog",
+    "url": "https://www.d20srd.org/srd/spells/acidFog.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/saeurewolke-v1.webp"
+  },
+  {
+    "id": "beschwoerung-skelettchampion-beschwoeren",
+    "name": "Skelettchampion beschwören",
+    "level": 6,
+    "system": "Oblivion",
+    "original": "Summon Skeleton Champion",
+    "url": "https://www.tesguides.com/tes4/classes/skills/conjuration.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/skelettkrieger-v1.webp"
+  },
+  {
+    "id": "beschwoerung-schwebendes-schwert",
+    "name": "Schwebendes Schwert",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Mordenkainen's Sword",
+    "url": "https://dnd5e.wikidot.com/spell:mordenkainens-sword",
+    "icon": "Magie/assets/zauberzeichen/verwandlung/vw28-v1.webp"
+  },
+  {
+    "id": "beschwoerung-goldene-waechterin-beschwoeren",
+    "name": "Goldene Wächterin beschwören",
+    "level": 7,
+    "system": "Morrowind",
+    "original": "Goldene Heilige beschwören",
+    "url": "https://www.elderscrollsportal.de/almanach/Morrowind:Goldenen_Heiligen_beschw%C3%B6ren",
+    "icon": "Magie/assets/zauberzeichen/beschwoerung/be04-v1.webp"
+  },
+  {
+    "id": "beschwoerung-brandwolke",
+    "name": "Brandwolke",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Incendiary Cloud",
+    "url": "https://dnd5e.wikidot.com/spell:incendiary-cloud",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/flammende-wolke-v1.webp"
+  },
+  {
+    "id": "beschwoerung-festung-beschwoeren",
+    "name": "Festung beschwören",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Mighty Fortress",
+    "url": "https://dnd5e.wikidot.com/spell:mighty-fortress",
+    "icon": "Magie/assets/zauberzeichen/beschwoerung/be24-v1.webp"
+  },
+  {
+    "id": "beschwoerung-klinge-des-unheils",
+    "name": "Klinge des Unheils",
+    "level": 9,
+    "system": "D&D 5e",
+    "original": "Blade of Disaster",
+    "url": "https://dnd5e.wikidot.com/spell:blade-of-disaster",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/unheil-v1.webp"
+  },
+  {
+    "id": "beschwoerung-knochenkoloss-beschwoeren",
+    "name": "Knochenkoloss beschwören",
+    "level": 9,
+    "system": "Skyrim",
+    "original": "Knochenkoloss beschwören",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/knochenkoloss-v1.webp"
+  },
+  {
+    "id": "beschwoerung-elementarschwarm",
+    "name": "Elementarschwarm",
+    "level": 10,
+    "system": "D&D 3.5",
+    "original": "Elemental Swarm",
+    "url": "https://www.d20srd.org/srd/spells/elementalSwarm.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/elementarschwarm-v1.webp"
+  },
+  {
+    "id": "beschwoerung-drachenruf",
+    "name": "Drachenruf",
+    "level": 10,
+    "system": "D&D 3.5 Epic",
+    "original": "Dragon Strike",
+    "url": "https://www.d20srd.org/srd/epic/spells/dragonStrike.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/drachenruf-v1.webp"
+  },
+  {
+    "id": "illusion-gruppenverkleidung",
+    "name": "Gruppenverkleidung",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Seeming",
+    "url": "https://dnd5e.wikidot.com/spell:seeming",
+    "icon": "Magie/assets/zauberzeichen/illusion/il24-v1.webp"
+  },
+  {
+    "id": "illusion-ablenkendes-ebenbild",
+    "name": "Ablenkendes Ebenbild",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Mislead",
+    "url": "https://dnd5e.wikidot.com/spell:mislead",
+    "icon": "Magie/assets/zauberzeichen/illusion/il36-v1.webp"
+  },
+  {
+    "id": "illusion-ausgeloestes-trugbild",
+    "name": "Ausgelöstes Trugbild",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Programmed Illusion",
+    "url": "https://dnd5e.wikidot.com/spell:programmed-illusion",
+    "icon": "Magie/assets/zauberzeichen/illusion/il31-v1.webp"
+  },
+  {
+    "id": "illusion-geistiges-gefaengnis",
+    "name": "Geistiges Gefängnis",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Mental Prison",
+    "url": "https://dnd5e.wikidot.com/spell:mental-prison",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz38-v1.webp"
+  },
+  {
+    "id": "illusion-truglandschaft",
+    "name": "Truglandschaft",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Mirage Arcane",
+    "url": "https://dnd5e.wikidot.com/spell:mirage-arcane",
+    "icon": "Magie/assets/zauberzeichen/illusion/il48-v1.webp"
+  },
+  {
+    "id": "illusion-bild-projizieren",
+    "name": "Bild projizieren",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Project Image",
+    "url": "https://dnd5e.wikidot.com/spell:project-image",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/projektion-v1.webp"
+  },
+  {
+    "id": "illusion-trugdrache",
+    "name": "Trugdrache",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Illusory Dragon",
+    "url": "https://dnd5e.wikidot.com/spell:illusory-dragon",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/schattendrache-v1.webp"
+  },
+  {
+    "id": "illusion-flimmerndes-muster",
+    "name": "Flimmerndes Muster",
+    "level": 8,
+    "system": "D&D 3.5",
+    "original": "Scintillating Pattern",
+    "url": "https://www.d20srd.org/srd/spells/scintillatingPattern.htm",
+    "icon": "Magie/assets/zauberzeichen/illusion/il02-v1.webp"
+  },
+  {
+    "id": "illusion-trugschirm",
+    "name": "Trugschirm",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Screen",
+    "url": "https://www.d20srd.org/srd/spells/screen.htm",
+    "icon": "Magie/assets/zauberzeichen/illusion/il45-v1.webp"
+  },
+  {
+    "id": "illusion-grosse-schattenhervorrufung",
+    "name": "Große Schattenhervorrufung",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Shadow Evocation, Greater",
+    "url": "https://www.d20srd.org/srd/spells/shadowEvocationGreater.htm",
+    "icon": "Magie/assets/zauberzeichen/illusion/il04-v1.webp"
+  },
+  {
+    "id": "illusion-massenphantom",
+    "name": "Massenphantom",
+    "level": 10,
+    "system": "D&D 5e",
+    "original": "Weird",
+    "url": "https://dnd5e.wikidot.com/spell:weird",
+    "icon": "Magie/assets/zauberzeichen/illusion/il46-v1.webp"
+  },
+  {
+    "id": "illusion-schattenbeschwoerung",
+    "name": "Schattenbeschwörung",
+    "level": 10,
+    "system": "D&D 3.5",
+    "original": "Shades",
+    "url": "https://www.d20srd.org/srd/spells/shades.htm",
+    "icon": "Magie/assets/zauberzeichen/illusion/il34-v1.webp"
+  },
+  {
+    "id": "verzauberung-schneller-koecher",
+    "name": "Schneller Köcher",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Swift Quiver",
+    "url": "https://dnd5e.wikidot.com/spell:swift-quiver",
+    "icon": "Magie/assets/zauberzeichen/verzauberung/vz32-v1.webp"
+  },
+  {
+    "id": "verzauberung-applicatus",
+    "name": "Applicatus",
+    "level": 5,
+    "system": "DSA 5",
+    "original": "Applicatus",
+    "url": "https://dsa.ulisses-regelwiki.de/ritual.html?ritual=Applicatus",
+    "icon": "Magie/assets/zauberzeichen/verzauberung/vz03-v1.webp"
+  },
+  {
+    "id": "verzauberung-notfallzauber",
+    "name": "Notfallzauber",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Contingency",
+    "url": "https://dnd5e.wikidot.com/spell:contingency",
+    "icon": "Magie/assets/zauberzeichen/verzauberung/vz21-v1.webp"
+  },
+  {
+    "id": "verzauberung-adamantium",
+    "name": "Adamantium",
+    "level": 6,
+    "system": "DSA 5",
+    "original": "Adamantium",
+    "url": "https://dsa.ulisses-regelwiki.de/ritual.html?ritual=Adamantium",
+    "icon": "Magie/assets/zauberzeichen/verwandlung/vw30-v1.webp"
+  },
+  {
+    "id": "verzauberung-simulakrum",
+    "name": "Simulakrum",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Simulacrum",
+    "url": "https://dnd5e.wikidot.com/spell:simulacrum",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/eisbild-v1.webp"
+  },
+  {
+    "id": "verzauberung-waechter-und-hueter",
+    "name": "Wächter und Hüter",
+    "level": 7,
+    "system": "D&D 3.5",
+    "original": "Guards and Wards",
+    "url": "https://www.d20srd.org/srd/spells/guardsAndWards.htm",
+    "icon": "Magie/assets/zauberzeichen/verzauberung/vz40-v1.webp"
+  },
+  {
+    "id": "verzauberung-arcanovi",
+    "name": "Arcanovi",
+    "level": 8,
+    "system": "DSA 5",
+    "original": "Arcanovi",
+    "url": "https://dsa.ulisses-regelwiki.de/ritual.html?ritual=Arcanovi",
+    "icon": "Magie/assets/zauberzeichen/verzauberung/vz28-v1.webp"
+  },
+  {
+    "id": "verzauberung-symbol-der-betaeubung",
+    "name": "Symbol der Betäubung",
+    "level": 8,
+    "system": "D&D 3.5",
+    "original": "Symbol of Stunning",
+    "url": "https://www.d20srd.org/srd/spells/symbolOfStunning.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/sternsiegel-v1.webp"
+  },
+  {
+    "id": "verzauberung-symbol-des-todes",
+    "name": "Symbol des Todes",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Symbol of Death",
+    "url": "https://www.d20srd.org/srd/spells/symbolOfDeath.htm",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm22-v1.webp"
+  },
+  {
+    "id": "verzauberung-zeitliche-starre",
+    "name": "Zeitliche Starre",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Temporal Stasis",
+    "url": "https://www.d20srd.org/srd/spells/temporalStasis.htm",
+    "icon": "Magie/assets/zauberzeichen/entzauberung/ez22-v1.webp"
+  },
+  {
+    "id": "verzauberung-dauerhaftigkeit",
+    "name": "Dauerhaftigkeit",
+    "level": 10,
+    "system": "D&D 3.5",
+    "original": "Permanency",
+    "url": "https://www.d20srd.org/srd/spells/permanency.htm",
+    "icon": "Magie/assets/zauberzeichen/verzauberung/vz13-v1.webp"
+  },
+  {
+    "id": "verzauberung-epische-magierruestung",
+    "name": "Epische Magierrüstung",
+    "level": 10,
+    "system": "D&D 3.5 Epic",
+    "original": "Epic Mage Armor",
+    "url": "https://www.d20srd.org/srd/epic/spells/epicMageArmor.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/zauberruestung-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-auszehrung",
+    "name": "Auszehrung",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Enervation",
+    "url": "https://dnd5e.wikidot.com/spell:enervation",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm25-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-totentanz",
+    "name": "Totentanz",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Danse Macabre",
+    "url": "https://dnd5e.wikidot.com/spell:danse-macabre",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/totenreigen-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-todeskreis",
+    "name": "Todeskreis",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Circle of Death",
+    "url": "https://dnd5e.wikidot.com/spell:circle-of-death",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/totenwelle-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-untote-erschaffen",
+    "name": "Untote erschaffen",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Create Undead",
+    "url": "https://dnd5e.wikidot.com/spell:create-undead",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm38-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-finger-des-todes",
+    "name": "Finger des Todes",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Finger of Death",
+    "url": "https://dnd5e.wikidot.com/spell:finger-of-death",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm36-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-wellen-der-erschoepfung",
+    "name": "Wellen der Erschöpfung",
+    "level": 7,
+    "system": "D&D 3.5",
+    "original": "Waves of Exhaustion",
+    "url": "https://www.d20srd.org/srd/spells/wavesOfExhaustion.htm",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm16-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-verdorren",
+    "name": "Verdorren",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Abi-Dalzim's Horrid Wilting",
+    "url": "https://dnd5e.wikidot.com/spell:abi-dalzims-horrid-wilting",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm11-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-totendiener",
+    "name": "Totendiener",
+    "level": 8,
+    "system": "Skyrim",
+    "original": "Totendiener",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm30-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-wort-der-macht-tod",
+    "name": "Wort der Macht – Tod",
+    "level": 9,
+    "system": "D&D 5e",
+    "original": "Power Word: Kill",
+    "url": "https://dnd5e.wikidot.com/spell:power-word-kill",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm40-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-energieentzug",
+    "name": "Energieentzug",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Energy Drain",
+    "url": "https://www.d20srd.org/srd/spells/energyDrain.htm",
+    "icon": "Magie/assets/zauberzeichen/schwarze-magie/sm34-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-klage-der-todesfee",
+    "name": "Klage der Todesfee",
+    "level": 10,
+    "system": "D&D 3.5",
+    "original": "Wail of the Banshee",
+    "url": "https://www.d20srd.org/srd/spells/wailOfTheBanshee.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/kreischende-seele-v1.webp"
+  },
+  {
+    "id": "schwarze-magie-mumienstaub",
+    "name": "Mumienstaub",
+    "level": 10,
+    "system": "D&D 3.5 Epic",
+    "original": "Mummy Dust",
+    "url": "https://www.d20srd.org/srd/epic/spells/mummyDust.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/mumienstaub-v1.webp"
+  },
+  {
+    "id": "toene-zerstoererische-welle",
+    "name": "Zerstörerische Welle",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Destructive Wave",
+    "url": "https://dnd5e.wikidot.com/spell:destructive-wave",
+    "icon": "Magie/assets/zauberzeichen/toene/to05-v1.webp"
+  },
+  {
+    "id": "toene-lied-der-zwietracht",
+    "name": "Lied der Zwietracht",
+    "level": 5,
+    "system": "D&D 3.5",
+    "original": "Song of Discord",
+    "url": "https://www.d20srd.org/srd/spells/songOfDiscord.htm",
+    "icon": "Magie/assets/zauberzeichen/toene/to26-v1.webp"
+  },
+  {
+    "id": "toene-zerstoerende-schwingung",
+    "name": "Zerstörende Schwingung",
+    "level": 6,
+    "system": "D&D 3.5",
+    "original": "Sympathetic Vibration",
+    "url": "https://www.d20srd.org/srd/spells/sympatheticVibration.htm",
+    "icon": "Magie/assets/zauberzeichen/toene/to10-v1.webp"
+  },
+  {
+    "id": "toene-unwiderstehlicher-tanz",
+    "name": "Unwiderstehlicher Tanz",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Otto's Irresistible Dance",
+    "url": "https://dnd5e.wikidot.com/spell:ottos-irresistible-dance",
+    "icon": "Magie/assets/zauberzeichen/toene/to31-v1.webp"
+  },
+  {
+    "id": "toene-wort-der-macht-schmerz",
+    "name": "Wort der Macht – Schmerz",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Power Word: Pain",
+    "url": "https://dnd5e.wikidot.com/spell:power-word-pain",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/schmerz-v1.webp"
+  },
+  {
+    "id": "toene-ruf-zu-den-waffen",
+    "name": "Ruf zu den Waffen",
+    "level": 7,
+    "system": "Skyrim",
+    "original": "Ruf zu den Waffen",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/beschwoerung/be21-v1.webp"
+  },
+  {
+    "id": "toene-wort-der-macht-betaeubung",
+    "name": "Wort der Macht – Betäubung",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Power Word: Stun",
+    "url": "https://dnd5e.wikidot.com/spell:power-word-stun",
+    "icon": "Magie/assets/zauberzeichen/toene/to42-v1.webp"
+  },
+  {
+    "id": "toene-grosser-schrei",
+    "name": "Großer Schrei",
+    "level": 8,
+    "system": "D&D 3.5",
+    "original": "Shout, Greater",
+    "url": "https://www.d20srd.org/srd/spells/shoutGreater.htm",
+    "icon": "Magie/assets/zauberzeichen/toene/to40-v1.webp"
+  },
+  {
+    "id": "toene-wort-der-macht-blindheit",
+    "name": "Wort der Macht – Blindheit",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Power Word Blind",
+    "url": "https://www.d20srd.org/srd/spells/powerWordBlind.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/blinder-blick-v1.webp"
+  },
+  {
+    "id": "toene-wort-der-ordnung",
+    "name": "Wort der Ordnung",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Dictum",
+    "url": "https://www.d20srd.org/srd/spells/dictum.htm",
+    "icon": "Magie/assets/zauberzeichen/toene/to44-v1.webp"
+  },
+  {
+    "id": "toene-psychischer-schrei",
+    "name": "Psychischer Schrei",
+    "level": 10,
+    "system": "D&D 5e",
+    "original": "Psychic Scream",
+    "url": "https://dnd5e.wikidot.com/spell:psychic-scream",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/gedankenschrei-v1.webp"
+  },
+  {
+    "id": "toene-wort-des-chaos",
+    "name": "Wort des Chaos",
+    "level": 10,
+    "system": "D&D 3.5",
+    "original": "Word of Chaos",
+    "url": "https://www.d20srd.org/srd/spells/wordOfChaos.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/chaoswort-v1.webp"
+  },
+  {
+    "id": "erkenntnis-sagenkunde",
+    "name": "Sagenkunde",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Legend Lore",
+    "url": "https://dnd5e.wikidot.com/spell:legend-lore",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er21-v1.webp"
+  },
+  {
+    "id": "erkenntnis-ausspaehung",
+    "name": "Ausspähung",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Scrying",
+    "url": "https://dnd5e.wikidot.com/spell:scrying",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er27-v1.webp"
+  },
+  {
+    "id": "erkenntnis-wahrer-blick",
+    "name": "Wahrer Blick",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "True Seeing",
+    "url": "https://dnd5e.wikidot.com/spell:true-seeing",
+    "icon": "Magie/assets/zauberzeichen/restitution/r15-v1.webp"
+  },
+  {
+    "id": "erkenntnis-weg-finden",
+    "name": "Weg finden",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Find the Path",
+    "url": "https://dnd5e.wikidot.com/spell:find-the-path",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er01-v1.webp"
+  },
+  {
+    "id": "erkenntnis-magie-analysieren",
+    "name": "Magie analysieren",
+    "level": 7,
+    "system": "D&D 3.5",
+    "original": "Analyze Dweomer",
+    "url": "https://www.d20srd.org/srd/spells/analyzeDweomer.htm",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er03-v1.webp"
+  },
+  {
+    "id": "erkenntnis-grosse-arkane-sicht",
+    "name": "Große Arkane Sicht",
+    "level": 7,
+    "system": "D&D 3.5",
+    "original": "Arcane Sight, Greater",
+    "url": "https://www.d20srd.org/srd/spells/arcaneSightGreater.htm",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er31-v1.webp"
+  },
+  {
+    "id": "erkenntnis-grosse-ausspaehung",
+    "name": "Große Ausspähung",
+    "level": 8,
+    "system": "D&D 3.5",
+    "original": "Scrying, Greater",
+    "url": "https://www.d20srd.org/srd/spells/scryingGreater.htm",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er44-v1.webp"
+  },
+  {
+    "id": "erkenntnis-grosse-spaehaugen",
+    "name": "Große Spähaugen",
+    "level": 8,
+    "system": "D&D 3.5",
+    "original": "Prying Eyes, Greater",
+    "url": "https://www.d20srd.org/srd/spells/pryingEyesGreater.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/augenschwarm-v1.webp"
+  },
+  {
+    "id": "erkenntnis-aufenthaltsort-ergruenden",
+    "name": "Aufenthaltsort ergründen",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Discern Location",
+    "url": "https://www.d20srd.org/srd/spells/discernLocation.htm",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er47-v1.webp"
+  },
+  {
+    "id": "erkenntnis-augenblick-der-eingebung",
+    "name": "Augenblick der Eingebung",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Moment of Prescience",
+    "url": "https://www.d20srd.org/srd/spells/momentOfPrescience.htm",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er25-v1.webp"
+  },
+  {
+    "id": "erkenntnis-voraussicht",
+    "name": "Voraussicht",
+    "level": 10,
+    "system": "D&D 5e",
+    "original": "Foresight",
+    "url": "https://dnd5e.wikidot.com/spell:foresight",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er32-v1.webp"
+  },
+  {
+    "id": "erkenntnis-blick-in-die-vergangenheit",
+    "name": "Blick in die Vergangenheit",
+    "level": 10,
+    "system": "DSA 5",
+    "original": "Blick in die Vergangenheit",
+    "url": "https://dsa.ulisses-regelwiki.de/ritual.html?ritual=Blick+in+die+Vergangenheit",
+    "icon": "Magie/assets/zauberzeichen/erkenntnis/er38-v1.webp"
+  },
+  {
+    "id": "bezauberung-person-beherrschen",
+    "name": "Person beherrschen",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Dominate Person",
+    "url": "https://dnd5e.wikidot.com/spell:dominate-person",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz18-v1.webp"
+  },
+  {
+    "id": "bezauberung-erinnerung-veraendern",
+    "name": "Erinnerung verändern",
+    "level": 5,
+    "system": "D&D 5e",
+    "original": "Modify Memory",
+    "url": "https://dnd5e.wikidot.com/spell:modify-memory",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz09-v1.webp"
+  },
+  {
+    "id": "bezauberung-masseneinfluesterung",
+    "name": "Masseneinflüsterung",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Mass Suggestion",
+    "url": "https://dnd5e.wikidot.com/spell:mass-suggestion",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz43-v1.webp"
+  },
+  {
+    "id": "bezauberung-boeser-blick",
+    "name": "Böser Blick",
+    "level": 6,
+    "system": "D&D 5e",
+    "original": "Eyebite",
+    "url": "https://dnd5e.wikidot.com/spell:eyebite",
+    "icon": "Magie/assets/zauberzeichen/restitution/r37-v1.webp"
+  },
+  {
+    "id": "bezauberung-magischer-auftrag",
+    "name": "Magischer Auftrag",
+    "level": 7,
+    "system": "D&D 5e",
+    "original": "Geas",
+    "url": "https://dnd5e.wikidot.com/spell:geas",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz34-v1.webp"
+  },
+  {
+    "id": "bezauberung-hysterie",
+    "name": "Hysterie",
+    "level": 7,
+    "system": "Skyrim",
+    "original": "Hysterie",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/hysterie-v1.webp"
+  },
+  {
+    "id": "bezauberung-monster-beherrschen",
+    "name": "Monster beherrschen",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Dominate Monster",
+    "url": "https://dnd5e.wikidot.com/spell:dominate-monster",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/monsterbann-v1.webp"
+  },
+  {
+    "id": "bezauberung-geistesschwund",
+    "name": "Geistesschwund",
+    "level": 8,
+    "system": "D&D 5e",
+    "original": "Feeblemind",
+    "url": "https://dnd5e.wikidot.com/spell:feeblemind",
+    "icon": "Magie/assets/zauberzeichen/entzauberung/ez40-v1.webp"
+  },
+  {
+    "id": "bezauberung-chaos",
+    "name": "Chaos",
+    "level": 9,
+    "system": "Skyrim",
+    "original": "Chaos",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/chaos-v1.webp"
+  },
+  {
+    "id": "bezauberung-massenbezauberung",
+    "name": "Massenbezauberung",
+    "level": 9,
+    "system": "D&D 3.5",
+    "original": "Charm Monster, Mass",
+    "url": "https://www.d20srd.org/srd/spells/charmMonsterMass.htm",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz19-v1.webp"
+  },
+  {
+    "id": "bezauberung-zauberwurm",
+    "name": "Zauberwurm",
+    "level": 10,
+    "system": "D&D 3.5 Epic",
+    "original": "Spell Worm",
+    "url": "https://www.d20srd.org/srd/epic/spells/spellWorm.htm",
+    "icon": "Magie/assets/zauberzeichen/meisterzauber/zauberwurm-v1.webp"
+  },
+  {
+    "id": "bezauberung-harmonie",
+    "name": "Harmonie",
+    "level": 10,
+    "system": "Skyrim",
+    "original": "Harmonie",
+    "url": "https://www.elderscrollsportal.de/almanach/Skyrim:Zauber",
+    "icon": "Magie/assets/zauberzeichen/bezauberung/bz46-v1.webp"
+  }
+]

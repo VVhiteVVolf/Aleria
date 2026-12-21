@@ -33,9 +33,11 @@ Der [Schutzschild](../../entzauberung/index.html#entzauberung-schutzschild) kost
 | 3 | +3 | 15 |
 | 4 | +4 | 20 |
 
-Bei RK 13 und 20 regulären TP hast du nach einem Schutzschild auf Grad 2 **RK 15 und 10 temporäre TP**. Ein Treffer für 12 Schaden verbraucht alle Schildpunkte und 2 reguläre TP. Bis zum Ablauf bleiben dir RK 15 und 18 reguläre TP. Danach beträgt deine RK wieder 13.
+Solange der Schutzschild aktiv ist und mindestens **1 temporärer TP aus diesem Schild** bleibt, bist du immun gegen neue negative körperliche Zustände. Dazu gehören Blutung, Vergiftung, Verbrennung, Lähmung, Betäubung und Festhalten. Die Immunität verhindert auch, dass ein körperlicher Zustand erneut angewendet wird. Bereits vorhandene Zustände, Furcht und Flüche wirken weiter.
 
-Beim erneuten Wirken ersetzt der neue RK-Bonus den vorherigen. Von zwei Angeboten an temporären TP gilt der höhere Vorrat. Ein bereits bestehender gleich hoher fremder Vorrat behält seine Quelle. Der Ablauf des Schilds lässt fremde TP unangetastet. Der getrennte [Schild](../../entzauberung/index.html#entzauberung-schild) ist die schnelle Reaktion auf einen Angriff.
+Bei RK 13 und 20 regulären TP hast du nach einem Schutzschild auf Grad 2 **RK 15 und 10 temporäre TP**. Verursacht ein Treffer 9 Schaden und eine Blutung, bleibt 1 Schildpunkt übrig und die Blutung entfällt. Bei 10 Schaden verbraucht derselbe Treffer den letzten Schildpunkt und die Blutung kann eintreten. Die RK bleibt in beiden Fällen bis zum Ablauf bei 15 und sinkt dann wieder auf 13.
+
+Beim erneuten Wirken ersetzt der neue RK-Bonus den vorherigen. Von zwei Angeboten an temporären TP gilt der höhere Vorrat. Ein bereits bestehender gleich hoher fremder Vorrat behält seine Quelle. Fremde temporäre TP geben keine Zustandsimmunität und verfallen beim Ablauf des Schilds nicht. Der getrennte [Schild](../../entzauberung/index.html#entzauberung-schild) ist die schnelle Reaktion auf einen Angriff.
 
 ## Vorlagen und Anpassungen
 
@@ -54,6 +56,6 @@ Der Kampf verarbeitet die hinterlegten Angriffe, Rettungen, direkten Schadens- u
 
 ## Bilder und Pflege
 
-Die 125 Zuordnungen verwenden 93 vorhandene und [32 neue Zauberzeichen](../../assets/zauberzeichen/grundzauber/). Die Bildbelege [Gestalten](gestalten.json) und [Wirkungen](wirkungen.json) enthalten Prompt, Referenzbilder, Ausschnitte, Prüfsummen und Dateipfade. Die beiden unveränderten Bildtafeln liegen im lokalen Originalarchiv.
+Die 125 Zuordnungen verwenden 93 vorhandene und [32 neue Zauberzeichen](../../assets/zauberzeichen/grundzauber/). Die Bildbelege [Gestalten](gestalten.json) und [Wirkungen](wirkungen.json) enthalten Prompt, Referenzbilder, Ausschnitte, Prüfsummen und Dateipfade. Die [erste](originals/gestalten-v1.png) und [zweite Bildtafel](originals/wirkungen-v1.png) sind unveränderte Generatororiginale.
 
 Die [Daten je Schule](../../../AleriaAlmanach/modules/spell-catalog/grundzauber-v2/) speisen Archiv, Lernen und Kampf. Die Buchseiten werden mit `node Magie/scripts/build-spell-lists.mjs` erzeugt. Die [Fachtests](../../../AleriaAlmanach/tests/graded-spells.test.mjs) prüfen die Zuordnung, Kosten, mehrfaches Wirken, Verfall und das Zusammenspiel mit den übrigen Kampfwirkungen.

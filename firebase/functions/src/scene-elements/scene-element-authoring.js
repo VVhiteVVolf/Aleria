@@ -1,3 +1,4 @@
+import { checkFieldBinding, requireFieldDirector } from './scene-element-field.js';
 import { createHash } from 'node:crypto';
 import { FieldValue } from 'firebase-admin/firestore';
 import { HttpsError } from 'firebase-functions/v2/https';
@@ -20,9 +21,12 @@ export function assertFutureScenePhase(scene, phase) {
 }
 
 export function sceneElementSignal(id, event, state, revision, challengeId = '') {
-  const publicItem = event.elementType === 'item';
-  return { id, elementType: event.elementType, state, revision, challengeId,
-    visible: (publicItem || event.activation.showSignal) && state === 'armed', title: publicItem ? event.title : '',
+  const field = event.activation.field;
+  const privateTrigger = field && field.mode !== 'pin';
+  const publicItem = event.elementType === 'item' && !privateTrigger;
+  return { id, elementType: privateTrigger ? 'challenge' : event.elementType, state, revision, challengeId,
+    ...(state === 'armed' && ['inspect','either'].includes(field?.mode) ? { field } : {}),
+    visible: (privateTrigger ? field.mode === 'either' : publicItem || event.activation.showSignal) && state === 'armed', title: publicItem ? event.title : '',
     ...(publicItem ? { publicDescription: event.publicDescription, sceneImage: event.sceneImage } : {}) };
 }
 
@@ -44,6 +48,7 @@ export async function commitArmedSceneElement({ database, request, metadata, eve
   await database.runTransaction(async transaction => {
     const snapshot = await transaction.get(ref);
     const previous = snapshot.exists ? snapshot.data() : null;
+    if (previous?.event?.activation?.field) requireFieldDirector(request.auth);
     if (previous?.lastOperationId === operationId && previous.fingerprint === fingerprint) return;
     if (metadata.sceneElementId) {
       if (!previous || previous.entryId !== entryId) throw new HttpsError('not-found', 'Dieses vorbereitete Element ist nicht mehr vorhanden.');
@@ -53,6 +58,7 @@ export async function commitArmedSceneElement({ database, request, metadata, eve
     if (!event.activation.enabled) throw new HttpsError('invalid-argument', 'Eine gespeicherte Vorbereitung benötigt weiterhin Auslösebedingungen.');
     const scene = await transaction.get(database.collection('comments').where('entryId', '==', entryId));
     const definitions = await transaction.get(database.collection('scene_elements').where('entryId', '==', entryId));
+    checkFieldBinding(request.auth,event,scene);
     if (event.activation.phase) assertFutureScenePhase(scene, event.activation.phase);
     if (!previous && definitions.size >= 50) throw new HttpsError('resource-exhausted', 'Diese Szene enthält bereits 50 vorbereitete Elemente.');
     // Validate a fixed future target now; it must additionally participate before activation.
@@ -69,8 +75,8 @@ export async function commitArmedSceneElement({ database, request, metadata, eve
     await prepareHerausforderungRewards(database, transaction, event);
     const definition = { entryId, event,
       state: previous?.state || 'armed', revision: (previous?.revision || 0) + 1,
-      baselineCommentIds: previous?.baselineCommentIds || scene.docs.map(doc => doc.id),
-      interactions: previous?.interactions || [], createdBy: previous?.createdBy || request.auth.uid,
+      baselineCommentIds: event.activation.field ? scene.docs.map(doc => doc.id) : previous?.baselineCommentIds || scene.docs.map(doc => doc.id),
+      interactions: event.activation.field ? [] : previous?.interactions || [], createdBy: previous?.createdBy || request.auth.uid,
       armedAt: previous?.armedAt ?? now, orderKey: previous?.orderKey ?? now,
       lastOperationId: operationId, fingerprint, updatedAt: now };
     transaction.set(ref, definition);

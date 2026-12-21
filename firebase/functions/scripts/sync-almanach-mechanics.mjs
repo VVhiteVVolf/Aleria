@@ -1,5 +1,6 @@
-import { cp, mkdir, readFile, rm } from 'node:fs/promises';
-import { dirname, isAbsolute, relative, resolve } from 'node:path';
+import { collectMechanicsGraph } from './mechanics-module-graph.mjs';
+import { cp, mkdir, rm } from 'node:fs/promises';
+import { dirname, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { buildSceneTradeBuiltins } from '../../../AleriaAlmanach/scripts/build-scene-trade-builtins.mjs';
 
@@ -14,6 +15,11 @@ for (let index = 2; index < process.argv.length; index += 2) {
   selectedFiles.push(process.argv[index + 1]);
 }
 const files = [
+  'battlefield/field-state.js',
+  'battlefield/field-actions.js',
+  'battlefield/field-targets.js',
+  'battlefield/field-turn.js',
+  'battlefield/field-opportunity.js',
   'inventory-documents/document-notes-model.js',
   'character-development/development-state.js',
   'item-definitions/authored-item-catalog.js',
@@ -155,33 +161,12 @@ const files = [
   'skill-checks/skill-resolution-service.js'
 ];
 
-// Follow the same local imports as the browser so newly extracted rule modules
-// cannot silently go missing from the server copy.
-async function collectMechanicsFiles(entryPoints) {
-  const pending = [...entryPoints];
-  const collected = new Set();
-  while (pending.length) {
-    const relativePath = pending.pop();
-    if (collected.has(relativePath)) continue;
-    const source = resolve(sourceRoot, relativePath);
-    const withinSource = relative(sourceRoot, source);
-    if (withinSource.startsWith('..') || isAbsolute(withinSource)) throw new Error(`Mechanics import outside source root: ${relativePath}`);
-    const code = await readFile(source, 'utf8');
-    collected.add(relativePath);
-    for (const match of code.matchAll(/(?:\bfrom\s*|\bimport\s*\(\s*|\bimport\s*)['"]([^'"]+)['"]/g)) {
-      const specifier = match[1].split(/[?#]/)[0];
-      if (!specifier.startsWith('.') || !/\.(?:m?js)$/.test(specifier)) continue;
-      pending.push(relative(sourceRoot, resolve(dirname(source), specifier)).replaceAll('\\', '/'));
-    }
-  }
-  return [...collected].sort();
-}
-
 // Build the canonical public source snapshot first, then use the ordinary
 // shared-mechanics projection so browser/server bytes have one owner.
 // A bounded projection never rebuilds merchant sources or removes other modules.
 if (!selectedFiles.length) await buildSceneTradeBuiltins({ root });
-const mechanicsFiles = await collectMechanicsFiles(files);
+const graph = await collectMechanicsGraph(sourceRoot, files);
+const mechanicsFiles = [...graph.keys()].sort();
 const expectedTarget = resolve(root, 'firebase/functions/src/generated');
 if (targetRoot !== expectedTarget || relative(root, targetRoot).startsWith('..')) throw new Error('Unsafe generated mechanics target');
 const projectedFiles = selectedFiles.length ? [...new Set(selectedFiles)] : mechanicsFiles;

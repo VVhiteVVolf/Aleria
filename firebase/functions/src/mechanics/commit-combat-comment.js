@@ -1,3 +1,8 @@
+import { checkSpellFacts } from '../generated/combat/combat-spell-delivery.js';
+import { reactionDescriptors, reactionDice } from './battlefield-reactions.js';
+import { fieldActor } from '../generated/battlefield/field-state.js';
+import { combatTargetLimit } from '../generated/combat/combat-action-targeting.js';
+import { fieldMoveDescriptors, fieldTransaction } from './battlefield-transaction.js';
 import { prepareCombatEquipment, reserveCombatEquipment } from '../generated/combat/combat-equipment-preparation.js';
 import { normalizeCombatDistance } from '../generated/combat/combat-rule-distance.js';
 import { withClassPassivePeriods } from '../generated/classes/combat-passives/class-passive-periods.js';
@@ -218,7 +223,7 @@ function consumeAbilityUse(sourceAbilities, resolution, recoveryDayKey = '') {
 }
 
 export async function commitCombatCommentOperation(request, {
-  database = getFirestore(), rollCritical = () => randomInt(1, CRITICAL_CONSEQUENCE_DIE + 1), nowClient = Date.now()
+  database = getFirestore(), rollOpportunityDie, rollCritical = () => randomInt(1, CRITICAL_CONSEQUENCE_DIE + 1), nowClient = Date.now()
 } = {}) {
   if (!request.auth) fail('unauthenticated', 'Eine Firebase-Anmeldung ist erforderlich.');
   const payload = clonePayload(request.data);
@@ -228,9 +233,11 @@ export async function commitCombatCommentOperation(request, {
   const entries = combatSegments(metadata);
   // Stable across Firestore retries, never chosen by the submitting browser.
   const criticalRolls = new Map();
+  const dice = reactionDice(rollOpportunityDie);
   const inventoryEntries = inventorySegments(metadata);
   const skillEntries = skillSegments(metadata);
-  if (!entryId || !text || (!entries.length && !inventoryEntries.length && !skillEntries.length)) {
+  const moves = Array.isArray(metadata.commentSegments) && metadata.commentSegments.some(s => s?.battlefieldOrder?.path?.length || s?.battlefieldOrder?.opportunity);
+  if (!entryId || !text || (!entries.length && !inventoryEntries.length && !skillEntries.length && !moves)) {
     fail('invalid-argument', 'Beitrag und mindestens ein mechanischer Vorgang sind erforderlich.');
   }
 
@@ -272,10 +279,13 @@ export async function commitCombatCommentOperation(request, {
     let usedRuleFrequencyKeys = deriveCombatRuleFrequencyKeys(trustedHistory, rulePeriods);
     const usedConsequenceKeys = new Set();
 
+    const movers = fieldMoveDescriptors(metadata, encounter, normalizePersistence);
+    const reactors = reactionDescriptors(trustedHistory,encounter,movers,normalizePersistence);
+    const fieldActors = new Map([...reactors,...movers]);
     const descriptors = entries.flatMap(({ submitted }) => [
       { role: 'actor', actorId: submitted.actorId, persistence: normalizePersistence(submitted.actorPersistence, submitted.actorId) },
       { role: 'target', actorId: submitted.targetId, persistence: normalizePersistence(submitted.targetPersistence, submitted.targetId) }
-    ]).concat(entries.flatMap(ruleSelectionDescriptors), inventoryEntries.map(inventoryDescriptor));
+    ]).concat(entries.flatMap(ruleSelectionDescriptors), inventoryEntries.map(inventoryDescriptor), [...fieldActors.values()]);
     inventoryEntries.forEach(({ submitted }) => {
       const item = sceneItems.get(submitted.sceneItemId);
       if (submitted.source === 'scene' && item?.sourceActorId) descriptors.push({ role: 'item-source', actorId: item.sourceActorId,
@@ -304,12 +314,29 @@ export async function commitCombatCommentOperation(request, {
 
     const workingStates = new Map(historyStates);
     const conditionClock = getSceneConditionClock(allHistory.filter(isTrustedSceneContributionComment));
-    const advanceToSegment = index => {
+    const workingInventories = new Map();
+    const profileFor = actorId => {
+      const { persistence } = fieldActors.get(actorId);
+      const record = records.get(`${persistence.kind}:${persistence.recordId}`);
+      const state = workingStates.get(actorId);
+      const inventory = currentCombatInventory(record,persistence,state,workingInventories);
+      return applyStoredState(resolveCombatProfile(makeCharacterWithCombatState({ ...record,inventory }, persistence, actorId, state),
+        { definitions: itemDefinitions, includeAiSnapshot:false }), state);
+    };
+    for (const {persistence} of movers.values()) {
+      const record = records.get(`${persistence.kind}:${persistence.recordId}`);
+      if (record.ownerUid && record.ownerUid !== request.auth.uid && !['admin', 'moderator'].includes(request.auth.token?.aleriaRole)) {
+        fail('permission-denied', 'Diese Figur wird von einer anderen Person geführt.');
+      }
+    }
+    const field = fieldTransaction({ history: allHistory, encounter, metadata, states:workingStates, profileFor });
+    const advanceToSegment = async index => {
+      await field?.advanceWithReactions(index, cursor => advanceTimedCombatState(workingStates,
+        sceneClockBeforeSegment(conditionClock, metadata.commentSegments, cursor), entryId), reactionContext);
       const seconds = sceneClockBeforeSegment(conditionClock, metadata.commentSegments, index);
       advanceTimedCombatState(workingStates, seconds, entryId);
       return seconds;
     };
-    const workingInventories = new Map();
     const persistentUpdates = new Map();
     const phaseClock = getCombatPhaseClock(getLatestCombatPhase(contributionHistory));
     const lifecycle = await prepareCriticalCommentLifecycle({ database, transaction, states: workingStates, metadata,
@@ -327,7 +354,8 @@ export async function commitCombatCommentOperation(request, {
     const uniqueItemMoves = [];
     const locallyClaimedSkills = new Set();
     const resolveSkillEntry = async entry => {
-      advanceToSegment(entry.index);
+      await advanceToSegment(entry.index);
+      if (interrupted(entry.index)) return;
       const validated = await validateSkillCommentSegments({ database, transaction, request,
         metadata: { ...metadata, commentSegments: enhancedSegments }, history: trustedHistory, sceneClock: conditionClock,
         challengeHistory: allHistory.filter(comment => isTrustedSkillChallengeComment(comment) || isTrustedHerausforderungComment(comment)),
@@ -339,7 +367,8 @@ export async function commitCombatCommentOperation(request, {
     };
 
     const resolveInventoryEntry = async entry => {
-      advanceToSegment(entry.index);
+      await advanceToSegment(entry.index);
+      if (interrupted(entry.index)) return;
       const descriptor = inventoryDescriptor(entry);
       const recordKey = `${descriptor.persistence.kind}:${descriptor.persistence.recordId}`;
       const record = records.get(recordKey);
@@ -361,6 +390,7 @@ export async function commitCombatCommentOperation(request, {
       const actorBase = resolveCombatProfile(makeCharacterWithCombatState({ ...record, inventory: currentInventory }, descriptor.persistence, descriptor.actorId, actorState), { definitions: itemDefinitions });
       const actorResources = getEffectiveCommentResources(actorBase.resources, actorState?.resources, recoveryDayKey);
       const actorProfile = applyStoredState(actorBase, { ...(actorState || {}), resources: actorResources });
+      if (submittedUse.source === 'scene') field?.pickup(descriptor.actorId, submittedUse.sceneItemId);
       const sceneItem = submittedUse.source === 'scene' ? sceneItems.get(submittedUse.sceneItemId) : null;
       const sourceDescriptor = sceneItem?.sourceActorId ? descriptors.find(candidate => candidate.role === 'item-source' && candidate.actorId === sceneItem.sourceActorId) : null;
       const sourceKey = sourceDescriptor ? `${sourceDescriptor.persistence.kind}:${sourceDescriptor.persistence.recordId}` : '';
@@ -457,6 +487,28 @@ export async function commitCombatCommentOperation(request, {
     const pendingWeaponDrops = new Map();
     const withPendingDrops = profile => ({ ...profile, droppedWeapons: [
       ...(profile.droppedWeapons || []), ...(pendingWeaponDrops.get(profile.characterId) || [])] });
+    function validateResult(resolution, actor, target, stamp) {
+      usedRuleFrequencyKeys = new Set(resolution.usedRuleFrequencyKeys || []);
+      resolution.resolutionId = randomUUID();
+      const consequences = attachCriticalConsequences(resolution, { encounter, usedConsequenceKeys,
+        rollFor({ path, index: attackIndex }) {
+          const key = `${stamp}:${path.join('.')}:${attackIndex}`;
+          if (!criticalRolls.has(key)) criticalRolls.set(key, rollCritical());
+          return criticalRolls.get(key);
+        }, id: `${commentRef.id}:${stamp}`,
+        actor: withPendingDrops(actor), target: withPendingDrops(target) });
+      for (const consequence of consequences) if (consequence.sceneItemEvent) {
+        const event = consequence.sceneItemEvent;
+        pendingWeaponDrops.set(event.sourceActorId, [...(pendingWeaponDrops.get(event.sourceActorId) || []), event]);
+      }
+      resolution.serverValidated = true;
+      resolution.validatedAt = new Date(nowClient).toISOString();
+      resolution.narration = null;
+    }
+    const reactionContext = { dice, profileFor, sceneItems, validateResult, encounter, entryId, periods:rulePeriods, reactors,
+      descriptors:fieldActors, states:workingStates, updates:persistentUpdates, records, entries:uniqueRecords,
+      inventories:workingInventories, usedKeys:()=>usedRuleFrequencyKeys };
+    const interrupted = index => field?.stopped.has(fieldActor(metadata.commentSegments[index],metadata.characterId));
     const precedingEntries = [...inventoryEntries.map(entry => ({ ...entry, mechanic: 'inventory' })),
       ...skillEntries.map(entry => ({ ...entry, mechanic: 'skill' }))].sort((a, b) => a.index - b.index);
     let nextPrecedingEntry = 0;
@@ -468,7 +520,8 @@ export async function commitCombatCommentOperation(request, {
       while (nextPrecedingEntry < precedingEntries.length && precedingEntries[nextPrecedingEntry].index <= index) {
         await resolvePreceding(precedingEntries[nextPrecedingEntry++]);
       }
-      const sceneClockSeconds = advanceToSegment(index);
+      const sceneClockSeconds = await advanceToSegment(index);
+      if (interrupted(index)) continue;
       if (primary) {
         const runtime = { beforeStates: historyStates, afterStates: workingStates };
         const error = getEncounterActionValidationError({ ...segment.combatAction, actorId: submitted.actorId }, encounter, runtime);
@@ -498,6 +551,7 @@ export async function commitCombatCommentOperation(request, {
         paymentMode,
         hostileOpponentCount,
         weaponGrip: String(segment.combatAction?.weaponGrip || '') === 'two-handed' ? 'two-handed' : 'one-handed',
+        spellChoice:segment.combatAction?.spellChoice,
         castLevel: Math.max(0, Math.min(10, Number(segment.combatAction?.castLevel) || 0))
       });
       if (actionId && actorBase.profileActionId !== actionId) {
@@ -513,6 +567,9 @@ export async function commitCombatCommentOperation(request, {
       }), prepared.preparation);
       if (actor.equipmentPreparation?.error) fail('failed-precondition', actor.equipmentPreparation.error);
       const target = applyStoredState(targetBase, targetState);
+      const targetIds = entries.filter(e => e.index === index).map(e => e.submitted.targetId);
+      try { checkSpellFacts(actor.selectedAction,segment.combatAction?.spellFactFor,target,actor,targetIds); }
+      catch (error) { fail('failed-precondition',error.message); }
       if (primary && hasCreatureTurnEnd(actor)) {
         if (actionId === CREATURE_TURN_END_ID) {
           if (phaseClock.deferConditionTime) fail('failed-precondition', 'Trollblut wird beim nächsten manuellen Phasenwechsel ausgewertet.');
@@ -522,8 +579,7 @@ export async function commitCombatCommentOperation(request, {
           creatureEndResolved.add(submitted.actorId);
         } else if (!phaseClock.deferConditionTime) creatureEndRequired.add(submitted.actorId);
       }
-      const broadTargetEffect = (actor.selectedAction?.effects || []).some(effect => ['selected', 'allies', 'enemies', 'all'].includes(String(effect?.target || '')));
-      const maximumTargets = Math.max(1, Number(actor.selectedAction?.maximumTargets) || (broadTargetEffect ? 20 : 1));
+      const maximumTargets = combatTargetLimit(actor.selectedAction);
       if (targetCount > maximumTargets) {
         fail('failed-precondition', `${actor.selectedAction?.name || 'Diese Technik'} erlaubt höchstens ${maximumTargets} Ziele.`);
       }
@@ -567,17 +623,18 @@ export async function commitCombatCommentOperation(request, {
         };
       });
       const service = new CombatResolutionService(new ProvidedDiceAdapter(submitted));
-      const distanceMeters = normalizeCombatDistance(segment.combatDistanceMeters);
+      const spatial = field?.roll(actor, target, segment, ruleSources, targetIds);
+      const distanceMeters = spatial ? spatial.distance : normalizeCombatDistance(segment.combatDistanceMeters);
       const resolution = await service.resolveAttack({
-        actor,
-        target,
+        actor: spatial?.actor ?? actor,
+        target: spatial?.target ?? target,
         description: String(segment.text || submitted.originalDescription || ''),
         rollMode: String(segment.combatAction?.rollMode || submitted.attack?.rollMode || 'normal')
       }, {
         encounter,
         relationship: relationshipForActors(actorRecord, targetRecord, submitted.actorId, submitted.targetId, sceneActorTeams),
         distanceMeters,
-        ruleSources,
+        ruleSources: spatial?.sources ?? ruleSources,
         rulePeriods,
         usedRuleFrequencyKeys,
         sceneId: entryId,
@@ -590,22 +647,8 @@ export async function commitCombatCommentOperation(request, {
       });
       resolution.multiTargetIndex = targetIndex;
       resolution.multiTargetCount = targetCount;
-      usedRuleFrequencyKeys = new Set(resolution.usedRuleFrequencyKeys || []);
-      resolution.resolutionId = randomUUID();
-      const consequences = attachCriticalConsequences(resolution, { encounter, usedConsequenceKeys,
-        rollFor({ path, index: attackIndex }) {
-          const key = `${index}:${targetIndex}:${path.join('.')}:${attackIndex}`;
-          if (!criticalRolls.has(key)) criticalRolls.set(key, rollCritical());
-          return criticalRolls.get(key);
-        }, id: `${commentRef.id}:${index}:${targetIndex}`,
-        actor: withPendingDrops(actor), target: withPendingDrops(target) });
-      for (const consequence of consequences) if (consequence.sceneItemEvent) {
-        const event = consequence.sceneItemEvent;
-        pendingWeaponDrops.set(event.sourceActorId, [...(pendingWeaponDrops.get(event.sourceActorId) || []), event]);
-      }
-      resolution.serverValidated = true;
-      resolution.validatedAt = new Date(nowClient).toISOString();
-      resolution.narration = null;
+      validateResult(resolution,actor,target,index+':'+targetIndex);
+      field?.hit(spatial.info, actor.selectedAction, resolution, segment, targetIndex + 1 === targetCount);
       if (primary) startedAreaActions.set(index, resolution);
 
       const abilityUse = resolution.actionType === 'channeling' || !primary
@@ -725,8 +768,23 @@ export async function commitCombatCommentOperation(request, {
         fail('failed-precondition', 'Die Auswertung von Trollblut am Beitragsende fehlt. Bitte lade die Seite neu.');
       }
     }
+    if (field) await advanceToSegment(metadata.commentSegments.length);
+    const fieldSnapshot = field?.finish(enhancedSegments);
+    // Interrupted text remains in the history. No later draft can masquerade as an executed attack.
+    for (const move of fieldSnapshot?.battlefieldMoves || []) {
+      if (!move.stopped) continue;
+      for (const [index,segment] of enhancedSegments.entries()) {
+        if (index < move.index || fieldActor(segment,metadata.characterId) !== move.id) continue;
+        delete segment.combatAction;
+        delete segment.skillResolution;
+        delete segment.skillChallenge;
+        delete segment.battlefieldOrder;
+        segment.mechanicMode='none';
+      }
+    }
     const commitUniqueMoves = await prepareUniqueItemClaims(database, transaction, uniqueItemMoves, { actorUid: request.auth.uid });
-    criticalLifecycle = lifecycle.finish({ ...metadata, commentSegments: enhancedSegments });
+    criticalLifecycle = lifecycle.finish({ ...metadata, commentSegments: enhancedSegments, ...fieldSnapshot,
+      serverValidatedMechanics:true, combatTransaction:{validatedBy:'commitCombatComment'} });
     persistSkillChallengeClaims(transaction, skillClaimWrites);
     commitUniqueMoves();
     const mechanicalUndo = {};
@@ -808,6 +866,7 @@ export async function commitCombatCommentOperation(request, {
       commentMode: cleanText(metadata.commentMode, 40),
       commentKind: cleanText(metadata.commentKind, 80),
       commentSegments: storedSegments,
+      ...fieldSnapshot,
       sceneStartDateAleria: normalizeCommentSceneStartDate(metadata.sceneStartDateAleria),
       combatAction: resolutions.length === 1 ? storedSegments.find(segment => segment?.combatAction)?.combatAction || null : null,
       combatResolution: resolutions.length === 1 ? resolutions[0] : null,
@@ -848,6 +907,7 @@ export async function commitCombatCommentOperation(request, {
     id: commentRef.id,
     profileUpdates,
     mechanics: {
+      ...(committedComment.battlefieldMoves ? {battlefieldMoves:committedComment.battlefieldMoves} : {}),
       ...(criticalLifecycle.length ? { criticalLifecycle } : {}),
       commentSegments: responseSegments,
       combatResolution: responseSegments.map(segment => segment?.combatResolution).filter(Boolean).length === 1

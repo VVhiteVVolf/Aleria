@@ -1,0 +1,127 @@
+{
+  "tool": "Built-in image_gen",
+  "version": 1,
+  "style": "anime-scene-portrait",
+  "source": "AleriaAlmanach/docs/art/portrait-scene-approved-20261109.txt",
+  "adaptation": "Senkrechte Bodentextur, 3:2. Die Spielobjekte werden separat als Grundriss gezeichnet.",
+  "prompt": "Create a NEW terrain texture, strictly a flat, orthographic ground plane texture for a medieval tabletop battlemat. LANDSCAPE 3:2 tile, edge to edge ONLY GOLDEN SANDY EARTH. Imagine a satellite photo pointed straight down 90 degrees at a section of completely flat level bare sandy ground of a courtyard. The image is the two-dimensional texture of the ground, to be applied to a flat surface. Reference 1 (Kyrwyn) only for the delicate, matte watercolor anime painting style, reference 2 only for the warm honey colour of the sand at Castell Draig. Absolutely no perspective whatsoever. The scale of the texture is UNIFORM everywhere from top to bottom. Show a lovely warm ochre sandy dusty earth with tiny sparse natural pebbles, delicate scuffs from foot traffic and slightly lighter compacted patches in the middle and a few very soft, diffuse small irregular patches of dappled leafy shadow in the very corners. Some tiny tufts of sparse moss along the extreme left and right edges, less than 2% of canvas. Everywhere is open level ground. Even lighting, airy soft hand-colored illustration. No footprints or imposed patterns. No grid, people, animals, buildings, fences, borders, architecture, planks, walls, banners, weapons, signs, UI, obstacles, symbols, directions or horizon. Only the flat earth as if scanned on a flatbed scanner. Tiled sand, no paths. The playing pieces and boundaries will be added separately by our software.",
+  "styleReferences": [
+    "AleriaAlmanach/docs/art/portrait-experiments/2026-11-09/kyrwyn-experimental-v3.png",
+    "AleriaAlmanach/public/assets/castell-draig/2026-10-15/aussenanlagen-trainingsplatz.png"
+  ],
+  "original": {
+    "file": "AleriaAlmanach/docs/art/kampfkarte-20261221/originals/draig-boden-v1.png",
+    "sha256": "d9c192d653360a476f16fa1f37b28e072aed05ef2bdb0bafd53a7defef5ac9cc"
+  },
+  "active": {
+    "file": "AleriaAlmanach/assets/kampfkarte/draig-boden-v1.webp",
+    "width": 1536,
+    "height": 1024,
+    "sha256": "6e105b06175f515e14a801dfd9fef01449dac0a18fa9eda5c2fd5df23c2a112d"
+  },
+  "sheets": [
+    {
+      "key": "props",
+      "version": 1,
+      "tool": "Built-in image_gen",
+      "style": "fantasy-inventory-item",
+      "source": "AleriaAlmanach/docs/art/image-style-presets.json",
+      "prompt": "Create one square 1:1 TRANSPARENT PNG game asset sheet, 3 columns by 3 rows. Nine SEPARATE mutually isolated individual fantasy RPG battlemap sprites of equal scale, each dead-centred in its own invisible equal square third, 10% clear padding inside each third. No grid, dividers, writing, labels, frame, background, checkerboard, scenery or UI. Nothing cut off. STRICT ORTHOGRAPHIC OVERHEAD TOP DOWN floorplan view, looking down the y axis exactly vertically like a satellite at 90 degrees. NEVER ISOMETRIC. Every flat square parallel to canvas edges; circles perfectly circular. Only the horizontal TOP surfaces of all objects are visible, NEVER any front face or vertical surface. Inspired by the highest quality hand-painted virtual tabletop map art. Reference 1 (Castell Draig) is for the color and materials of oak, steel, sandstone and foliage in that location ONLY, absolutely ignore its viewing angle. Reference 2 (silver breastplate) is ONLY the approved fantasy-inventory-item art style: premium, hand-painted illustrated fantasy RPG inventory art, painterly textured metal, leather, wood and cloth, crisp dark outlines, soft simplified shading, muted warm colors, gentle illustrated highlights, readable details and a clear silhouette at small thumbnail size. Never include the armor, dragon symbol or colors of reference 2. Not photorealistic, not CGI, no gloss 3D render. Transparent outside every separate motif. Precisely these 9 individual items in this order, richly textured and readable. Row 1: LEFT one square wooden shipping crate LID with a diagonal X of weathered oak boards, dark iron corner fittings with rivets (only top face). CENTRE one round oak barrel LID seen directly overhead with a circular dark metal hoop and a wooden bung. RIGHT one richly decorated rectangular medieval treasure coffer LID flush overhead with gilded corner hinges, dark oak planks and two inlaid steel bands, ornate central golden diamond plate with a ruby. Row 2: LEFT one square area of six close fitting uneven light grey-beige rectangular fortress coping stones with chipped corners, staggered arrangement of bricks, moss in hairline seams, creating a complete square capstone texture. CENTRE three tightly stuffed beige canvas sandbags overlapping in a small low defensive barricade row, ropes and seams, visible tops only. RIGHT round braided straw practice archery target laid FLAT face up, painted with deep red bullseye and two concentric circular red rings. Row 3: LEFT a brown leather drawstring purse with four loose gold coins by it, bright gold glints. CENTRE a haphazard scatter of jagged cracked stones ranging from large angular boulders to little pebbles, broken rubble. RIGHT a small clump of olive green ivy leaves and wild grass with two golden yellow flowers, transparent outside the foliage. Every item isolated on transparent alpha, no ground, no pedestal, no cast shadows except delicate occlusion within objects. Keep rows and columns evenly distributed.",
+      "styleReferences": [
+        "AleriaAlmanach/public/assets/castell-draig/2026-10-15/aussenanlagen-trainingsplatz.png",
+        "AleriaAlmanach/public/assets/character-equipment/gawain-silberschuppe-v4.png"
+      ],
+      "referenceRoles": [
+        "Materialien und Farben auf dem Übungsplatz",
+        "Malweise und Konturen"
+      ],
+      "original": {
+        "file": "AleriaAlmanach/docs/art/kampfkarte-20261221/originals/props-v1.png",
+        "size": [
+          1254,
+          1254
+        ],
+        "sha256": "cdda6147d510b34fae02c1e4ede8cce7caeec13e0a4306bb9e40d8b02d15feea"
+      },
+      "active": {
+        "file": "AleriaAlmanach/assets/kampfkarte/props-v1.webp",
+        "width": 768,
+        "height": 768,
+        "alpha": true,
+        "cellSize": 256,
+        "labels": [
+          "block",
+          "barrel",
+          "chest",
+          "wall",
+          "cover",
+          "target",
+          "loot",
+          "rough",
+          "ivy"
+        ],
+        "sourceRectangles": [
+          [
+            57,
+            57,
+            331,
+            337
+          ],
+          [
+            454,
+            53,
+            334,
+            345
+          ],
+          [
+            841,
+            83,
+            370,
+            279
+          ],
+          [
+            49,
+            449,
+            346,
+            352
+          ],
+          [
+            431,
+            501,
+            381,
+            248
+          ],
+          [
+            845,
+            439,
+            363,
+            372
+          ],
+          [
+            38,
+            866,
+            352,
+            336
+          ],
+          [
+            438,
+            851,
+            359,
+            352
+          ],
+          [
+            848,
+            851,
+            367,
+            357
+          ]
+        ],
+        "sha256": "c63a0596a0b05f889e3dee659c6de09110b8cf628ca65c3989958d4f5d61bdc0"
+      }
+    }
+  ],
+  "preview": {
+    "file": "AleriaAlmanach/docs/art/kampfkarte-20261221/Draig-Kampfkarte.mp4",
+    "description": "Aufnahme der lokalen Kampfkarte mit animierten Bodeneffekten bei 60 % Intensität. Beispielbelegung für die Vorschau."
+  }
+}

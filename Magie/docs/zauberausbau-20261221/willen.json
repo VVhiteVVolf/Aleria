@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a gold tongue trailing a smooth red silk ribbon; two crossed rapiers inside a ring of challenge; a laughing face with tears in its eyes; a rigid person within three glowing orange bands.\nRow 2 left to right: a jagged iron crown with wild violet eyes; a purple whip lashing a human head; true false pair of ivory and onyx beads before an open mouth; a sleeping silver face nestled against three blue stars.\nRow 3 left to right: red glare stopping a raised knife; three running figures fleeing in different directions; a wolf head bowing to a gloved palm; a shouting bearded warrior with orange flames in his eyes.\nRow 4 left to right: tiny closed scroll bound to a wrist by red string; a horned green ogre tied in thick magical rope; a brain surrounded by branching purple sparks; a wise fox with a bright star above its brow.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/willen-v1.png",
+    "sha256": "c6834147c6ff51fef02fb126d589ee4ef674c4b7c910ac010de27fc7adcba760",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "seidenzunge",
+      "motif": "a gold tongue trailing a smooth red silk ribbon",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/seidenzunge-v1.webp",
+      "crop": [
+        32,
+        33,
+        274,
+        274
+      ],
+      "sha256": "868db032507e9daebf10648fa06af53a1cd79c0bfd0837f88b5448ad8179bbd1"
+    },
+    {
+      "id": "erzwungenes-duell",
+      "motif": "two crossed rapiers inside a ring of challenge",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/erzwungenes-duell-v1.webp",
+      "crop": [
+        334,
+        34,
+        271,
+        273
+      ],
+      "sha256": "8f3a8c5f868f4270d3c2ded2f55faa2d375c522c0d749913d6e8027b83a14de1"
+    },
+    {
+      "id": "unbaendiges-gelaechter",
+      "motif": "a laughing face with tears in its eyes",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/unbaendiges-gelaechter-v1.webp",
+      "crop": [
+        635,
+        33,
+        274,
+        274
+      ],
+      "sha256": "98f47b43e4797010af817ee621278927ab2efa61d29d0ba939f6a64087db22a5"
+    },
+    {
+      "id": "person-festhalten",
+      "motif": "a rigid person within three glowing orange bands",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/person-festhalten-v1.webp",
+      "crop": [
+        938,
+        34,
+        273,
+        274
+      ],
+      "sha256": "23412a9d933d98307928a729419103b8ff534d79ec5f6f16ce4d96bc8e7c2f9f"
+    },
+    {
+      "id": "krone-des-wahnsinns",
+      "motif": "a jagged iron crown with wild violet eyes",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/krone-des-wahnsinns-v1.webp",
+      "crop": [
+        31,
+        336,
+        276,
+        273
+      ],
+      "sha256": "3faef819659da6567f001bb08cf9c5e6867fdc0738608767d649812c1fe17310"
+    },
+    {
+      "id": "peitsche-des-geistes",
+      "motif": "a purple whip lashing a human head",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/peitsche-des-geistes-v1.webp",
+      "crop": [
+        333,
+        336,
+        276,
+        275
+      ],
+      "sha256": "81ff908c98a60dba8e85253c6afbfaf86fb4d71d5454130db70fbf68c1b070ab"
+    },
+    {
+      "id": "wahrheitszwang",
+      "motif": "true false pair of ivory and onyx beads before an open mouth",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wahrheitszwang-v1.webp",
+      "crop": [
+        635,
+        336,
+        275,
+        275
+      ],
+      "sha256": "9a40f5616c04180337bcf69f1ae5e000fba3bf96bdcbbf3e58fdd86aec30d41d"
+    },
+    {
+      "id": "tiefschlaf",
+      "motif": "a sleeping silver face nestled against three blue stars",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/tiefschlaf-v1.webp",
+      "crop": [
+        940,
+        336,
+        276,
+        275
+      ],
+      "sha256": "48a6d93552c65de31529388b7cbd1f4e39354278f941f11d820e1c03e6b8cfa0"
+    },
+    {
+      "id": "boeser-blick",
+      "motif": "red glare stopping a raised knife",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/boeser-blick-v1.webp",
+      "crop": [
+        30,
+        635,
+        278,
+        276
+      ],
+      "sha256": "64d3198bc64ed2884882014048a37c79a43e0c457a7e83ddedf036dbfe3c758f"
+    },
+    {
+      "id": "panik-ueberkomme-euch",
+      "motif": "three running figures fleeing in different directions",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/panik-ueberkomme-euch-v1.webp",
+      "crop": [
+        332,
+        636,
+        277,
+        273
+      ],
+      "sha256": "b2542b17e6fea92c7fc2d4578bfff83eba4655abb0aadf902e54ef32bd7694ad"
+    },
+    {
+      "id": "beherrschung-der-tiere",
+      "motif": "a wolf head bowing to a gloved palm",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/beherrschung-der-tiere-v1.webp",
+      "crop": [
+        633,
+        636,
+        279,
+        273
+      ],
+      "sha256": "4d0fbc23e30a7bd5a8cefe35dc6bb6f245db56cc0538e6045275cd6a0ac971dc"
+    },
+    {
+      "id": "woge-des-zorns",
+      "motif": "a shouting bearded warrior with orange flames in his eyes",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/woge-des-zorns-v1.webp",
+      "crop": [
+        938,
+        636,
+        276,
+        274
+      ],
+      "sha256": "08d0ee14d0f762f3a556baccfdf26f0631f1b495acb3906b6f34d668e6de0b40"
+    },
+    {
+      "id": "kleiner-zwang",
+      "motif": "tiny closed scroll bound to a wrist by red string",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/kleiner-zwang-v1.webp",
+      "crop": [
+        30,
+        938,
+        277,
+        275
+      ],
+      "sha256": "052520b0b5ac647db6c7c879fd8f1c9661d4be92e3247829399c111b0731a66c"
+    },
+    {
+      "id": "monster-festhalten",
+      "motif": "a horned green ogre tied in thick magical rope",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/monster-festhalten-v1.webp",
+      "crop": [
+        333,
+        939,
+        275,
+        273
+      ],
+      "sha256": "ec45758d09fb7e1ca0445934078527c6d966e4a3e65a3b1379b1e2a31e88ee19"
+    },
+    {
+      "id": "synaptischer-schock",
+      "motif": "a brain surrounded by branching purple sparks",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/synaptischer-schock-v1.webp",
+      "crop": [
+        633,
+        939,
+        279,
+        274
+      ],
+      "sha256": "82815ca294481f07781be756fd7fdc55ff9aa2f31d21b4692fb660d73d10b6f1"
+    },
+    {
+      "id": "erwecken",
+      "motif": "a wise fox with a bright star above its brow",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/erwecken-v1.webp",
+      "crop": [
+        938,
+        939,
+        279,
+        275
+      ],
+      "sha256": "57157f25f2e4f66896a3d48213287a749155e74a5654182b234f765104714dbe"
+    }
+  ]
+}

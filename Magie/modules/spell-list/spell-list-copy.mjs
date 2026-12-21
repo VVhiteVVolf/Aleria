@@ -30,7 +30,7 @@ const mottos = {
   bezauberung: 'COR · ANIMUS · VOLUNTAS'
 };
 
-// The new volumes describe only the published cantrips. The earlier editions
+// The new volumes describe the active spell selection. The earlier editions
 // retain their own rules and descriptions in the spell catalogue.
 const introductions = {
   restitution: ['Verletzungen und Vergiftungen', '„Heilsame Berührung“ kostet nur eine Bonusaktion. Mit „Heilender Gefährte“ gibst du einem Verletzten 6 bis 15 TP zurück. Sterbende kannst du auch auf kurze Entfernung stabilisieren.'],
@@ -53,8 +53,8 @@ export function getSpellListCopy(catalog, sections) {
     volume: volumes[index], sigil: mottos[catalog], subtitle: escape(subtitle), intro: escape(intro),
     countLabel: sections.length === 1 ? 'Fachgebiet' : 'Fachgebiete', count: sections.length,
     navigation: 'Fachgebiete', register: 'Öffne eine Karte für Wirkung, Voraussetzungen und Grenzen.',
-    noticeTitle: 'Zaubertricks und Zauber der Grade 1 bis 4',
-    notice: `Ein Zaubertrick kostet regulär ${getSpellManaCost(0)} Mana. Für die Grade 1 bis 4 fallen ${[1, 2, 3].map(getSpellManaCost).join(', ')} und ${getSpellManaCost(4)} Mana an. Die auf der Karte gezeigten Aktionen werden zusammen ausgegeben.`,
+    noticeTitle: 'Zaubertricks und Zauber der Grade 1 bis 10',
+    notice: `Ein Zaubertrick kostet regulär ${getSpellManaCost(0)} Mana. Ein Zauber auf Grad 1 kostet ${getSpellManaCost(1)} Mana, auf Grad 5 ${getSpellManaCost(5)} und auf Grad 10 ${getSpellManaCost(10)}. Die auf der Karte gezeigten Aktionen werden zusammen ausgegeben.`,
     conventions: [
       '<b>Zeit und Auslöser.</b> Bei einem reaktiven Zauber steht der Auslöser auf der Karte. Ist die Reaktion Teil der Kosten einer eigenen Aktion, wird sie beim Wirken mitbezahlt. Schließt ein Ritual erst nach der vollen Vorbereitungszeit ab. Zum späteren Lenken einer Wirkung bezahlt ihr nur die jeweils genannte Folgeaktion.',
       '<b>Am Spieltisch.</b> Prüft Reichweite, Ziel und Voraussetzungen vor dem Wirken. Haltet die Dauer anhaltender Effekte fest. Endet die Konzentration, folgt die Wirkung der Angabe auf der Karte.'

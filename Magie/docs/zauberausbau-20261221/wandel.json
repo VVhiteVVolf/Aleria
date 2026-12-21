@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: fingers with long curved obsidian claws; a pair of red lungs breathing a gust of blue wind; two leather boots sprinting left with gold streaks; forearm half covered by emerald lizard scales.\nRow 2 left to right: a human profile breathing orange dragon fire; two halves of quite different faces joining seamlessly; a half visible face merging into grey rock; a large and a tiny identical wooden chest with an inward gold arrow.\nRow 3 left to right: a raised arm turning into a golden eagle wing; a grey ash cocoon with a petrified face; a chunk of iron ore transforming into gleaming silver; a huge green beetle with powerful mandibles.\nRow 4 left to right: iron breastplate corroded by falling rust flakes; a hand levitating a marble boulder on blue wisps; a walking person passing through an opening in a solid brick wall; a huge wooden brown bear paw beside a smaller paw.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/wandel-v1.png",
+    "sha256": "3ebab9820fcda2d5a32d4044cd593cb781e542c366798b95d14af7d0a7801bf5",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "hexenkrallen",
+      "motif": "fingers with long curved obsidian claws",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/hexenkrallen-v1.webp",
+      "crop": [
+        11,
+        22,
+        290,
+        287
+      ],
+      "sha256": "bc414f965b5862bbdfeb1ce67fb8512d3c87145ffb19f27ba4dc7060b88f163e"
+    },
+    {
+      "id": "lunge-des-leviatan",
+      "motif": "a pair of red lungs breathing a gust of blue wind",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/lunge-des-leviatan-v1.webp",
+      "crop": [
+        321,
+        22,
+        292,
+        287
+      ],
+      "sha256": "79666e557704e52748581a5c7e8193dd887f90ac61236018e408b0ed049ec4be"
+    },
+    {
+      "id": "schneller-rueckzug",
+      "motif": "two leather boots sprinting left with gold streaks",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schneller-rueckzug-v1.webp",
+      "crop": [
+        632,
+        23,
+        290,
+        286
+      ],
+      "sha256": "547cff82722ff30d6b0482345881418f78aa95ea67a91db6a19465846a65cd13"
+    },
+    {
+      "id": "schuppenhaut",
+      "motif": "forearm half covered by emerald lizard scales",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schuppenhaut-v1.webp",
+      "crop": [
+        942,
+        24,
+        292,
+        285
+      ],
+      "sha256": "23af0ab535c71a6f9b7278cf4817c7cf6049b6678eb22dd02f83a125c1898b1a"
+    },
+    {
+      "id": "drachenodem",
+      "motif": "a human profile breathing orange dragon fire",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/drachenodem-v1.webp",
+      "crop": [
+        12,
+        330,
+        289,
+        288
+      ],
+      "sha256": "3ebf226ed18aadf1e6c76468cf6d731d651b4e82b55057a7b3d755380db257e9"
+    },
+    {
+      "id": "selbstveraenderung",
+      "motif": "two halves of quite different faces joining seamlessly",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/selbstveraenderung-v1.webp",
+      "crop": [
+        321,
+        330,
+        290,
+        287
+      ],
+      "sha256": "8518874327b9079b469fe44aa63097ba1f38e109d5e2b2ca492c3bd2fe7a1d61"
+    },
+    {
+      "id": "mit-stein-verschmelzen",
+      "motif": "a half visible face merging into grey rock",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/mit-stein-verschmelzen-v1.webp",
+      "crop": [
+        633,
+        331,
+        289,
+        287
+      ],
+      "sha256": "23428d6d7ea144e1b95522975996fc660f712c495cc77178bda92147fbe33678"
+    },
+    {
+      "id": "gegenstand-schrumpfen",
+      "motif": "a large and a tiny identical wooden chest with an inward gold arrow",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/gegenstand-schrumpfen-v1.webp",
+      "crop": [
+        944,
+        331,
+        291,
+        287
+      ],
+      "sha256": "be4888e348bc85f2556f1166ee492a5c5804387c7c4ab10c6aac8fa130ea79b4"
+    },
+    {
+      "id": "adlerschwinge",
+      "motif": "a raised arm turning into a golden eagle wing",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/adlerschwinge-v1.webp",
+      "crop": [
+        11,
+        641,
+        291,
+        291
+      ],
+      "sha256": "0d5c7b9cbfb3f92c8446063eae4fef5f8b0d007b004abd441541e2955a56ef31"
+    },
+    {
+      "id": "aschenhuelle",
+      "motif": "a grey ash cocoon with a petrified face",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/aschenhuelle-v1.webp",
+      "crop": [
+        320,
+        642,
+        291,
+        290
+      ],
+      "sha256": "a57f75744a5831f66e884afe76010d4d34b4dc5219bc39b4864c88d534ae1942"
+    },
+    {
+      "id": "mineralerz-umwandeln",
+      "motif": "a chunk of iron ore transforming into gleaming silver",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/mineralerz-umwandeln-v1.webp",
+      "crop": [
+        631,
+        642,
+        294,
+        290
+      ],
+      "sha256": "8a6d6c66e7b5f2bac2e663fedbd76b3f1ec8e4c17e5c0db02b38184b8f656d0e"
+    },
+    {
+      "id": "rieseninsekten",
+      "motif": "a huge green beetle with powerful mandibles",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/rieseninsekten-v1.webp",
+      "crop": [
+        944,
+        643,
+        290,
+        289
+      ],
+      "sha256": "068f64b29afc4240ea568decc8a8a5cb07371d78f8e8ce13fa6b655ebb9e0228"
+    },
+    {
+      "id": "ruestungsfrass",
+      "motif": "iron breastplate corroded by falling rust flakes",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/ruestungsfrass-v1.webp",
+      "crop": [
+        11,
+        952,
+        290,
+        289
+      ],
+      "sha256": "cbf69be57a718e52186ca8c14a21388f9ee68534f520460e868474f105036108"
+    },
+    {
+      "id": "telekinese",
+      "motif": "a hand levitating a marble boulder on blue wisps",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/telekinese-v1.webp",
+      "crop": [
+        320,
+        952,
+        293,
+        290
+      ],
+      "sha256": "798bc0f6d3429c0f513a99b61f4779e39ca6c1ea58b076f58b549c6ef1da411c"
+    },
+    {
+      "id": "durchgang",
+      "motif": "a walking person passing through an opening in a solid brick wall",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/durchgang-v1.webp",
+      "crop": [
+        633,
+        951,
+        291,
+        291
+      ],
+      "sha256": "c2b0b7aab6679be503dba3a4aece2095ec8da0377422149f48a7dabd87c6c1b0"
+    },
+    {
+      "id": "tierwachstum",
+      "motif": "a huge wooden brown bear paw beside a smaller paw",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/tierwachstum-v1.webp",
+      "crop": [
+        944,
+        953,
+        293,
+        289
+      ],
+      "sha256": "41f43eecf9d6d143b966ef9de4d3692e6933088c648cb3d284c53ebd42fb76c1"
+    }
+  ]
+}

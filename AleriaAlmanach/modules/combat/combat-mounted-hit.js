@@ -3,6 +3,7 @@ import { getVoluntaryCombatActionBlock, withCurrentCombatPermissionState } from 
 import { getSavingThrowTotal } from './combat-profile-model.js';
 import { normalizeRuntimeCondition } from './combat-condition-duration.js';
 import { refreshRuntimeCondition } from './combat-condition-lifecycle.js';
+import { getPhysicalConditionProtection } from './combat-condition-protection.js';
 import { rollCombatSecondarySave } from './combat-secondary-saving-throw.js';
 import { getDismountSnapshot } from './combat-support-equipment.js';
 import { collectApplicableCombatRules, markCombatRuleApplications, mergeCombatRuleEffects } from './combat-trigger-rules.js';
@@ -73,7 +74,12 @@ export async function resolveMountedHits(context, hits, conditions) {
       name: 'Liegend', presetId: 'prone', tags: 'liegend', active: true, blockedResource: 'bonus-action',
       description: 'Die Bonusaktion entfällt im nächsten eigenen Beitrag.',
       durationModel: { kind: 'actor-comments', remainingActorComments: 1 } });
-    result.conditions = refreshRuntimeCondition(result.conditions, result.condition);
+    const prevented = getPhysicalConditionProtection(result.conditions, damage.at(-1).after.temporary, result.condition);
+    if (prevented) {
+      result.condition = null;
+      check.outcome = 'landed';
+      check.reason = prevented;
+    } else result.conditions = refreshRuntimeCondition(result.conditions, result.condition);
     break;
   }
   return result;

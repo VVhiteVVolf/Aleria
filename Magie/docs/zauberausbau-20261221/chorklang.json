@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a golden stitch silencing burgundy lips; human lips facing a fox muzzle joined by a sound wave; a hand blasting away three stones with sound rings; an ivory whisper on two swirling wind trails moving toward a house.\nRow 2 left to right: an exploding blue circular sound ripple with golden shards; a mouth speaking as two small faces listen; a fearsome black face screaming with scarlet sound streaks; a lifted fist and three radiating gold vocal lines.\nRow 3 left to right: a metal lock bursting apart from a sonic boom; a pair of lips exhaling three little pink hearts; three golden faces mouths covered by a single violet band; a speaking face formed in the bark of a small tree.\nRow 4 left to right: a golden lyre beside an upright steel sword; a crowned mouth issuing three bright arrows; a silver teardrop falling from a broken lute; a golden forked tongue curled around a small mask.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/chorklang-v1.png",
+    "sha256": "677f1f5b2204ac5a0a7090aa88c54f50bbc7adb636c2580bade140fa6641fd6e",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "verstummen",
+      "motif": "a golden stitch silencing burgundy lips",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/verstummen-v1.webp",
+      "crop": [
+        28,
+        34,
+        282,
+        282
+      ],
+      "sha256": "7913ed3af4ecdd8adad9d170930423c8f7a04eda914ac23f95d302d581e4e651"
+    },
+    {
+      "id": "mit-tieren-sprechen",
+      "motif": "human lips facing a fox muzzle joined by a sound wave",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/mit-tieren-sprechen-v1.webp",
+      "crop": [
+        328,
+        34,
+        284,
+        282
+      ],
+      "sha256": "6256354d53945f4225b80b392ee5bd65acf3f88b0c0b3cfbe8af03513c5e7154"
+    },
+    {
+      "id": "donnerwoge",
+      "motif": "a hand blasting away three stones with sound rings",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/donnerwoge-v1.webp",
+      "crop": [
+        630,
+        35,
+        285,
+        282
+      ],
+      "sha256": "8632f8072ee1f6f9073bee1d5884c81c26aa5ab78fc38a5dd8c6baaec809f34f"
+    },
+    {
+      "id": "fluesternder-wind",
+      "motif": "an ivory whisper on two swirling wind trails moving toward a house",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/fluesternder-wind-v1.webp",
+      "crop": [
+        931,
+        36,
+        293,
+        282
+      ],
+      "sha256": "a1ec6f8d538df72db6d54cf2060a12d2686be19f85b89747572fc8c90e34983f"
+    },
+    {
+      "id": "schallstoss",
+      "motif": "an exploding blue circular sound ripple with golden shards",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schallstoss-v1.webp",
+      "crop": [
+        23,
+        332,
+        283,
+        286
+      ],
+      "sha256": "1f0d7b19bf6b4a05c3006343819bc18f63c21e3ec45df3fb101541fb403bb6cd"
+    },
+    {
+      "id": "fesselnde-rede",
+      "motif": "a mouth speaking as two small faces listen",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/fesselnde-rede-v1.webp",
+      "crop": [
+        328,
+        333,
+        283,
+        285
+      ],
+      "sha256": "dc6834a993c651bb96fd79c3b6ce527c780dd13b18c9a4f9aecb7d7a3175412c"
+    },
+    {
+      "id": "stimme-des-schreckens",
+      "motif": "a fearsome black face screaming with scarlet sound streaks",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/stimme-des-schreckens-v1.webp",
+      "crop": [
+        631,
+        333,
+        285,
+        285
+      ],
+      "sha256": "7425ccc6c25def217fa501cd33bbf9020b82347b032b08f6ce31e19de79048e7"
+    },
+    {
+      "id": "anfeuernde-rede",
+      "motif": "a lifted fist and three radiating gold vocal lines",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/anfeuernde-rede-v1.webp",
+      "crop": [
+        938,
+        333,
+        291,
+        285
+      ],
+      "sha256": "7ff7300e20bbcc7857a1a2849a6ba4a8878f96b6c4273245a0593f2f2cb0879f"
+    },
+    {
+      "id": "entriegeln",
+      "motif": "a metal lock bursting apart from a sonic boom",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/entriegeln-v1.webp",
+      "crop": [
+        24,
+        633,
+        284,
+        286
+      ],
+      "sha256": "1be210de93a2c029ebcd92858bf5b5c4de40b4b232c9caa15b20db4fe14cd1ef"
+    },
+    {
+      "id": "stimme-der-verzueckung",
+      "motif": "a pair of lips exhaling three little pink hearts",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/stimme-der-verzueckung-v1.webp",
+      "crop": [
+        329,
+        632,
+        281,
+        286
+      ],
+      "sha256": "8d1e0844624ad9380521e90f2b9cdc08c3dae65f1382f1fb16324d08ef526c97"
+    },
+    {
+      "id": "stummheit-der-gruppe",
+      "motif": "three golden faces mouths covered by a single violet band",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/stummheit-der-gruppe-v1.webp",
+      "crop": [
+        630,
+        635,
+        286,
+        285
+      ],
+      "sha256": "47d23c212e6fa0663c8be424015e3f74a9ad6b669f540475931b85c87b300de3"
+    },
+    {
+      "id": "mit-pflanzen-sprechen",
+      "motif": "a speaking face formed in the bark of a small tree",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/mit-pflanzen-sprechen-v1.webp",
+      "crop": [
+        938,
+        633,
+        289,
+        286
+      ],
+      "sha256": "7859ce1e104d393ea95f8ba3d8d9b9113bc26da85301ac4964dd57c25f7093f5"
+    },
+    {
+      "id": "schlachthymne",
+      "motif": "a golden lyre beside an upright steel sword",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schlachthymne-v1.webp",
+      "crop": [
+        24,
+        936,
+        285,
+        290
+      ],
+      "sha256": "5e5ee3ba955f1e6322a7b642e865f10c6708a5e4d0056de59dddd122c7966e55"
+    },
+    {
+      "id": "maechtiger-befehl",
+      "motif": "a crowned mouth issuing three bright arrows",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/maechtiger-befehl-v1.webp",
+      "crop": [
+        329,
+        937,
+        283,
+        289
+      ],
+      "sha256": "91fe72acacaf27f0534450c3e3fa7fcec1c059fcc4d329a98645bb34c597da45"
+    },
+    {
+      "id": "trauerlied",
+      "motif": "a silver teardrop falling from a broken lute",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/trauerlied-v1.webp",
+      "crop": [
+        631,
+        937,
+        285,
+        290
+      ],
+      "sha256": "453bf503bb0e832573261cff195c3cab958307db34ec8982cb93a253a72ab96d"
+    },
+    {
+      "id": "stimme-des-verfuehrers",
+      "motif": "a golden forked tongue curled around a small mask",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/stimme-des-verfuehrers-v1.webp",
+      "crop": [
+        939,
+        938,
+        290,
+        289
+      ],
+      "sha256": "f6df19ec77d3c7c30d11331a4f8b6cde823436eece5536e3d0a558842f059b08"
+    }
+  ]
+}

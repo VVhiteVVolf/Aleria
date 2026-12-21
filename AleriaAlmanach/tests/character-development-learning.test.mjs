@@ -24,9 +24,9 @@ const pointPlan = {
   skillRanks: { [skillId]: 'expertise' }, development: { schoolIds: ['illusion', 'toene', 'illusion', 'invalid'] }
 };
 
-test('Die elf gelehrten Schulen teilen 316 Grundzauber mit dem Katalog. Grade bestimmen nur den Kaufpreis.', () => {
+test('Die elf gelehrten Schulen teilen 756 Grundzauber mit dem Katalog. Grade bestimmen nur den Kaufpreis.', () => {
   assert.equal(schools.length, 11);
-  assert.equal(new Set(spells.map(entry => entry.id)).size, 316);
+  assert.equal(new Set(spells.map(entry => entry.id)).size, 756);
   assert.deepEqual(new Set(spells.map(entry => entry.schoolId)), new Set(schools.map(entry => entry.id)));
   for (const entry of spells) {
     const spell = createCatalogSpell(entry.id);

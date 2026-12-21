@@ -94,20 +94,21 @@ export function evaluateCombatAttackRoll(actor, target, attackRoll, context, num
       ? evaluateSavingThrowRoll(attackRoll, targetDefense)
       : evaluateAttackRoll(attackRoll, targetDefense, actor.selectedAction?.criticalThreshold, getNaturalRollPolicy(actor).criticalFailureMaximum);
     const cheatEnabled = actor.cheats?.enabled === true;
+    const forcedHit = cheatEnabled || context.godModeHit === true;
     let attack = savingThrowMode ? {
       ...evaluatedRoll,
-      hit: cheatEnabled ? true : !evaluatedRoll.hit,
+      hit: forcedHit ? true : !evaluatedRoll.hit,
       criticalSuccess: false,
       criticalFailure: false,
-      saveSucceeded: cheatEnabled ? false : evaluatedRoll.hit
+      saveSucceeded: forcedHit ? false : evaluatedRoll.hit
     } : {
       ...evaluatedRoll,
-      hit: automaticMode || cheatEnabled ? true : evaluatedRoll.hit,
+      hit: automaticMode || forcedHit ? true : evaluatedRoll.hit,
       criticalSuccess: cheatEnabled ? !!actor.cheats?.automaticCritical : (automaticMode ? false : evaluatedRoll.criticalSuccess),
-      criticalFailure: cheatEnabled || automaticMode ? false : evaluatedRoll.criticalFailure,
+      criticalFailure: forcedHit || automaticMode ? false : evaluatedRoll.criticalFailure,
       saveSucceeded: null
     };
-    if (savingThrowMode && !cheatEnabled) attack = applyOutcome(attack, context.preRollEffects.outcome, true);
+    if (savingThrowMode && !forcedHit) attack = applyOutcome(attack, context.preRollEffects.outcome, true);
     const baseAttackState = { ...attack };
     const postRollApplications = collectApplicableCombatRules({
       phase: 'post-roll', actionKind, profileActionId, sources: ruleSources, periods: rulePeriods,
@@ -119,7 +120,7 @@ export function evaluateCombatAttackRoll(actor, target, attackRoll, context, num
       ? mergeCombatRuleEffects([...context.preRollApplications, ...postRollApplications]) : postRollEffects;
     const postAttackModifier = savingThrowMode ? postRollEffects.savingThrowModifier : postRollEffects.attackModifier;
     const postDefenseModifier = savingThrowMode ? postRollEffects.spellSaveDcModifier : postRollEffects.defenseModifier;
-    if (!cheatEnabled && !automaticMode && (savingThrowMode || postAttackModifier || postDefenseModifier)) {
+    if (!forcedHit && !automaticMode && (savingThrowMode || postAttackModifier || postDefenseModifier)) {
       const reevaluated = (savingThrowMode ? evaluateSavingThrowRoll : evaluateAttackRoll)({
         ...attackRoll,
         total: Number(attackRoll.total) + postAttackModifier
@@ -133,7 +134,7 @@ export function evaluateCombatAttackRoll(actor, target, attackRoll, context, num
         saveSucceeded: reevaluated.hit
       } : { ...attack, ...reevaluated };
     }
-    if (!cheatEnabled && !automaticMode) attack = applyOutcome(attack, outcomeEffects.outcome, savingThrowMode);
+    if (!forcedHit && !automaticMode) attack = applyOutcome(attack, outcomeEffects.outcome, savingThrowMode);
     const postRollAttackState = { ...attack };
     const postHitApplications = collectApplicableCombatRules({
       phase: 'post-hit', actionKind, profileActionId, sources: ruleSources, periods: rulePeriods,
@@ -141,7 +142,7 @@ export function evaluateCombatAttackRoll(actor, target, attackRoll, context, num
     });
     markCombatRuleApplications(postHitApplications, usedRuleFrequencyKeys);
     const postHitEffects = mergeCombatRuleEffects(postHitApplications);
-    if (!cheatEnabled && !automaticMode) attack = applyOutcome(attack, postHitEffects.outcome, savingThrowMode);
+    if (!forcedHit && !automaticMode) attack = applyOutcome(attack, postHitEffects.outcome, savingThrowMode);
     const postHitAttackState = { ...attack };
     const preDamageApplications = collectApplicableCombatRules({
       phase: 'pre-damage', actionKind, profileActionId, sources: ruleSources, periods: rulePeriods,
@@ -149,8 +150,8 @@ export function evaluateCombatAttackRoll(actor, target, attackRoll, context, num
     });
     markCombatRuleApplications(preDamageApplications, usedRuleFrequencyKeys);
     const preDamageEffects = mergeCombatRuleEffects(preDamageApplications);
-    if (!cheatEnabled && !automaticMode) attack = applyOutcome(attack, preDamageEffects.outcome, savingThrowMode);
-    if (cheatEnabled || automaticMode) {
+    if (!forcedHit && !automaticMode) attack = applyOutcome(attack, preDamageEffects.outcome, savingThrowMode);
+    if (forcedHit || automaticMode) {
       attack = {
         ...attack,
         hit: true,

@@ -1,7 +1,10 @@
+const shieldPoolId = 'schutzschild-vorrat';
+
 // The same grade supplies the book's numbers and both combat effects.
 function shieldForm(level) {
   const amount = 5 * level;
-  const summary = `+${level} RK und ${amount} temporäre TP`;
+  const values = `+${level} RK und ${amount} temporäre TP`;
+  const summary = level === 1 ? `${values} mit Schutz vor negativen körperlichen Zuständen` : values;
   const durationModel = { kind: 'actor-comments', remainingActorComments: 2 };
   return {
     level, summary, outcomeKind: 'protection',
@@ -10,11 +13,13 @@ function shieldForm(level) {
       {
         type: 'apply-condition', target: 'self', on: 'always', magical: true,
         condition: { id: 'schutzschild-rk', name: 'Schutzschild', kind: 'buff',
+          physicalConditionShield: shieldPoolId,
+          description: 'Solange der Schild eigene temporäre TP hat, wehrt er neue negative körperliche Zustände ab.',
           mechanics: { armorClass: level }, durationModel }
       },
       {
         type: 'temporary-hit-points', amount, target: 'self', on: 'always', magical: true,
-        condition: { id: 'schutzschild-vorrat', name: 'Schutzschild · temporäre TP', durationModel }
+        condition: { id: shieldPoolId, name: 'Schutzschild · temporäre TP', durationModel }
       }
     ]
   };
@@ -250,9 +255,9 @@ export const spells = [
     range: "Selbst",
     duration: "Bis zum Ende deiner nächsten zwei eigenen Züge",
     requirements: "Hebe eine freie Hand und ziehe einen Bogen vor dir.",
-    effect: "Ein Schild aus Magie umschließt dich. Pro gewirktem Grad steigt deine RK um 1 und du erhältst 5 temporäre TP. Der RK-Bonus bleibt auch bei verbrauchten Schildpunkten bestehen.",
-    limits: "Bei erneutem Wirken ersetzt der neue RK-Bonus den alten. Von mehreren temporären TP-Vorräten gilt nur der höhere. Am Ende verfallen ausschließlich die verbliebenen TP dieses Schilds.",
-    manualResolution: "Die RK und der Puffer gelten ab dem Wirken. Jeder der beiden folgenden eigenen Beiträge zählt einmal. Der Schild heilt keine regulären TP.",
+    effect: "Ein magischer Schild umschließt dich. Pro gewirktem Grad erhältst du +1 RK und 5 temporäre TP. Solange der Schild aktiv ist und du noch mindestens einen seiner temporären TP hast, bist du immun gegen neue negative körperliche Zustände wie Blutung, Vergiftung, Lähmung und Betäubung.",
+    limits: "Die Immunität endet mit dem letzten Schildpunkt. Der RK-Bonus bleibt bis zum Ablauf bestehen. Bereits bestehende Zustände und geistige Einflüsse bleiben unberührt. Erneutes Wirken ersetzt den RK-Bonus. Nur der höhere TP-Vorrat gilt. Fremde temporäre TP gewähren keine Immunität.",
+    manualResolution: "Verrechne bei einem Treffer zuerst den Schaden. Bleibt ein Schildpunkt übrig, entfällt der körperliche Zustand. Am Ende deines zweiten folgenden Beitrags verfallen nur die übrigen TP dieses Schilds.",
     selfOnly: true
   }
 ];

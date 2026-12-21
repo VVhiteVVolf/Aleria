@@ -1475,6 +1475,7 @@
                 "skillModifier": 0,
                 "damageModifier": 2,
                 "damageReduction": 0,
+                "damageReductionBypass": 0,
                 "rollMode": "normal",
                 "outcome": "none"
               },
@@ -2035,6 +2036,14 @@
               {
                 "level": 17,
                 "formula": "1d10"
+              },
+              {
+                "level": 25,
+                "formula": "1d10+1"
+              },
+              {
+                "level": 30,
+                "formula": "1d10+1d6"
               }
             ]
           },
@@ -2201,6 +2210,14 @@
               {
                 "level": 17,
                 "formula": "1d10"
+              },
+              {
+                "level": 25,
+                "formula": "1d10+1"
+              },
+              {
+                "level": 30,
+                "formula": "1d10+1d6"
               }
             ]
           },
@@ -2546,6 +2563,14 @@
               {
                 "level": 17,
                 "formula": "1d10"
+              },
+              {
+                "level": 25,
+                "formula": "1d10+1"
+              },
+              {
+                "level": 30,
+                "formula": "1d10+1d6"
               }
             ]
           },
@@ -2719,6 +2744,14 @@
               {
                 "level": 17,
                 "formula": "1d10"
+              },
+              {
+                "level": 25,
+                "formula": "1d10+1"
+              },
+              {
+                "level": 30,
+                "formula": "1d10+1d6"
               }
             ]
           },
@@ -3397,6 +3430,14 @@
               {
                 "level": 17,
                 "formula": "1d10"
+              },
+              {
+                "level": 25,
+                "formula": "1d10+1"
+              },
+              {
+                "level": 30,
+                "formula": "1d10+1d6"
               }
             ]
           },
@@ -3926,7 +3967,7 @@
           "category": "technique",
           "description": "Der Blick folgt der gegnerischen Deckung, bis sich die passende Angriffslinie öffnet.",
           "effect": "+2 auf den nächsten Waffen- oder Technikangriff; auch ein Fehlschlag verbraucht die Vorbereitung.",
-          "activationType": "reaction",
+          "activationType": "bonus-action",
           "weaponTypes": [],
           "compatibleWeaponIds": [],
           "damageFormula": "",
@@ -4039,13 +4080,6 @@
               "id": "combat-style-drachentanz-jungdrache-gesammelter-blick-bonus-action-1",
               "resourceId": "bonus-action",
               "name": "Bonusaktion",
-              "amount": 1,
-              "scope": "comment"
-            },
-            {
-              "id": "combat-style-drachentanz-jungdrache-gesammelter-blick-reaction-2",
-              "resourceId": "reaction",
-              "name": "Reaktion",
               "amount": 1,
               "scope": "comment"
             }
@@ -4389,7 +4423,7 @@
           "minimumLevel": 3,
           "category": "technique",
           "description": "Ein präziser Treffer kippt den Gegner aus seinem sicheren Stand.",
-          "effect": "Normaler Waffenschaden; GES-Rettung SG 13, bei Scheitern Liegend: keine Bonusaktion im nächsten eigenen Beitrag.",
+          "effect": "Normaler Waffenschaden; GES-Rettung SG 10 + Waffenattribut + Kompetenz, bei Scheitern Liegend: keine Bonusaktion im nächsten eigenen Beitrag.",
           "activationType": "action",
           "weaponTypes": [],
           "compatibleWeaponIds": [],
@@ -4414,7 +4448,7 @@
           "duration": "Sofort",
           "requirements": "Waffe: Beliebig. Geführte Waffe, ihre Reichweite und gegebenenfalls Munition beachten.",
           "tags": "Drachentanz · Tanz des Jungdrachens · Gemeinsame Grundform",
-          "aiInstructions": "Normaler Waffenschaden; GES-Rettung SG 13, bei Scheitern Liegend: keine Bonusaktion im nächsten eigenen Beitrag. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
+          "aiInstructions": "Normaler Waffenschaden; GES-Rettung SG 10 + Waffenattribut + Kompetenz, bei Scheitern Liegend: keine Bonusaktion im nächsten eigenen Beitrag. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
           "mechanicNotes": [],
           "effects": [
             {
@@ -4484,12 +4518,11 @@
           "secondarySave": {
             "enabled": true,
             "attributeKey": "dexterity",
-            "dcBase": 8,
-            "fixedDc": 13,
+            "dcBase": 10,
+            "useWeaponAttribute": true,
             "dcAttributeKey": "strength",
             "addProficiency": true,
             "failureCondition": {
-              "blockedResource": "bonus-action",
               "id": "jungdrache-shared-liegend",
               "name": "Liegend",
               "duration": "1 eigener Beitrag",
@@ -4511,7 +4544,8 @@
                 "bonusDamageFormula": "",
                 "savingThrowAdvantageAttributes": [],
                 "savingThrowDisadvantageAttributes": []
-              }
+              },
+              "blockedResource": "bonus-action"
             }
           },
           "followUpAttack": {
@@ -4554,7 +4588,7 @@
           "minimumLevel": 3,
           "category": "technique",
           "description": "Die Waffe bindet die gegnerische Gegenwehr, während der Treffer seinen Griff erschüttert.",
-          "effect": "Normaler Waffenschaden; STÄ-Rettung SG 13, bei Scheitern keine Reaktion im nächsten eigenen Beitrag.",
+          "effect": "Normaler Waffenschaden; KRF-Rettung SG 10 + Waffenattribut + Kompetenz, bei Scheitern keine Reaktion im nächsten eigenen Beitrag.",
           "activationType": "action",
           "weaponTypes": [],
           "compatibleWeaponIds": [],
@@ -4579,7 +4613,7 @@
           "duration": "Sofort",
           "requirements": "Waffe: Beliebig. Geführte Waffe, ihre Reichweite und gegebenenfalls Munition beachten.",
           "tags": "Drachentanz · Tanz des Jungdrachens · Gemeinsame Grundform",
-          "aiInstructions": "Normaler Waffenschaden; STÄ-Rettung SG 13, bei Scheitern keine Reaktion im nächsten eigenen Beitrag. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
+          "aiInstructions": "Normaler Waffenschaden; KRF-Rettung SG 10 + Waffenattribut + Kompetenz, bei Scheitern keine Reaktion im nächsten eigenen Beitrag. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
           "mechanicNotes": [],
           "effects": [
             {
@@ -4649,12 +4683,11 @@
           "secondarySave": {
             "enabled": true,
             "attributeKey": "strength",
-            "dcBase": 8,
-            "fixedDc": 13,
+            "dcBase": 10,
+            "useWeaponAttribute": true,
             "dcAttributeKey": "strength",
             "addProficiency": true,
             "failureCondition": {
-              "blockedResource": "reaction",
               "id": "jungdrache-shared-gebundene-klaue",
               "name": "Gebundene Klaue",
               "duration": "1 eigener Beitrag",
@@ -4676,7 +4709,8 @@
                 "bonusDamageFormula": "",
                 "savingThrowAdvantageAttributes": [],
                 "savingThrowDisadvantageAttributes": []
-              }
+              },
+              "blockedResource": "reaction"
             }
           },
           "followUpAttack": {
@@ -4719,7 +4753,7 @@
           "minimumLevel": 4,
           "category": "technique",
           "description": "Ein gezielter Treffer stört die schnelle Folgebewegung des Gegners.",
-          "effect": "Normaler Waffenschaden; STÄ-Rettung SG 13, bei Scheitern keine Bonusaktion im nächsten eigenen Beitrag.",
+          "effect": "Normaler Waffenschaden; KRF-Rettung SG 10 + Waffenattribut + Kompetenz, bei Scheitern keine Bonusaktion im nächsten eigenen Beitrag.",
           "activationType": "action",
           "weaponTypes": [],
           "compatibleWeaponIds": [],
@@ -4744,7 +4778,7 @@
           "duration": "Sofort",
           "requirements": "Waffe: Beliebig. Geführte Waffe, ihre Reichweite und gegebenenfalls Munition beachten.",
           "tags": "Drachentanz · Tanz des Jungdrachens · Gemeinsame Grundform",
-          "aiInstructions": "Normaler Waffenschaden; STÄ-Rettung SG 13, bei Scheitern keine Bonusaktion im nächsten eigenen Beitrag. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
+          "aiInstructions": "Normaler Waffenschaden; KRF-Rettung SG 10 + Waffenattribut + Kompetenz, bei Scheitern keine Bonusaktion im nächsten eigenen Beitrag. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
           "mechanicNotes": [],
           "effects": [
             {
@@ -4814,12 +4848,11 @@
           "secondarySave": {
             "enabled": true,
             "attributeKey": "strength",
-            "dcBase": 8,
-            "fixedDc": 13,
+            "dcBase": 10,
+            "useWeaponAttribute": true,
             "dcAttributeKey": "strength",
             "addProficiency": true,
             "failureCondition": {
-              "blockedResource": "bonus-action",
               "id": "jungdrache-shared-unruhiger-griff",
               "name": "Unruhiger Griff",
               "duration": "1 eigener Beitrag",
@@ -4841,7 +4874,8 @@
                 "bonusDamageFormula": "",
                 "savingThrowAdvantageAttributes": [],
                 "savingThrowDisadvantageAttributes": []
-              }
+              },
+              "blockedResource": "bonus-action"
             }
           },
           "followUpAttack": {
@@ -5000,13 +5034,6 @@
               "name": "Reaktion",
               "amount": 1,
               "scope": "comment"
-            },
-            {
-              "id": "combat-style-drachentanz-jungdrache-gleitende-schuppe-special-action-2",
-              "resourceId": "special-action",
-              "name": "Besondere Aktion",
-              "amount": 1,
-              "scope": "persistent"
             }
           ],
           "auraBypass": {
@@ -5105,7 +5132,7 @@
           "minimumLevel": 3,
           "category": "technique",
           "description": "Der Jungdrache lässt dem Gegner eine scheinbare Lücke und hält die Antwort bereit.",
-          "effect": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
+          "effect": "Nach dem nächsten verfehlten Waffen- oder Technikangriff folgt einmal ein automatischer Gegenangriff mit Vorteil: normaler Waffenschaden + Schadensbonus der dann geführten Waffe. Bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
           "activationType": "reaction",
           "weaponTypes": [],
           "compatibleWeaponIds": [],
@@ -5130,7 +5157,7 @@
           "duration": "Bis zum Ende des nächsten eigenen Beitrags",
           "requirements": "Waffe: Beliebig. Geführte Waffe, ihre Reichweite und gegebenenfalls Munition beachten.",
           "tags": "Drachentanz · Tanz des Jungdrachens · Gemeinsame Grundform",
-          "aiInstructions": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
+          "aiInstructions": "Nach dem nächsten verfehlten Waffen- oder Technikangriff folgt einmal ein automatischer Gegenangriff mit Vorteil: normaler Waffenschaden + Schadensbonus der dann geführten Waffe. Bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
           "mechanicNotes": [],
           "effects": [
             {
@@ -5147,7 +5174,7 @@
               "condition": {
                 "id": "jungdrache-shared-lauernde-klaue-condition",
                 "name": "Lauernde Klaue",
-                "description": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
+                "description": "Nach dem nächsten verfehlten Waffen- oder Technikangriff folgt einmal ein automatischer Gegenangriff mit Vorteil: normaler Waffenschaden + Schadensbonus der dann geführten Waffe. Bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
                 "duration": "Bis zum Ende des nächsten eigenen Beitrags",
                 "durationModel": {
                   "kind": "actor-comments",
@@ -5185,7 +5212,7 @@
               "concentration": false,
               "channelComments": 0,
               "nonlethal": false,
-              "notes": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus."
+              "notes": "Nach dem nächsten verfehlten Waffen- oder Technikangriff folgt einmal ein automatischer Gegenangriff mit Vorteil: normaler Waffenschaden + Schadensbonus der dann geführten Waffe. Bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus."
             }
           ],
           "costs": [
@@ -5300,8 +5327,8 @@
           "minimumLevel": 4,
           "category": "technique",
           "description": "Der Jungdrache lässt dem Gegner eine scheinbare Lücke und hält die Antwort bereit.",
-          "effect": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: STÄ-Rettungswurf SG 13; bei Scheitern Die geführte Waffe wird entwaffnet und liegt aufnehmbar in der Szene. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
-          "activationType": "action",
+          "effect": "Nach dem nächsten verfehlten Waffen- oder Technikangriff folgt einmal ein automatischer Gegenangriff mit Vorteil: Waffenbasis + 1 zusätzlicher Waffenwürfel + Ausbildungswürfel + Schadensbonus der dann geführten Waffe. Bei Treffer: KRF-Rettung SG 11 + Waffenattribut + Kompetenz; bei Scheitern Die geführte Waffe wird entwaffnet und liegt aufnehmbar in der Szene. Bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
+          "activationType": "reaction",
           "weaponTypes": [],
           "compatibleWeaponIds": [],
           "damageFormula": "",
@@ -5325,7 +5352,7 @@
           "duration": "Bis zum Ende des nächsten eigenen Beitrags",
           "requirements": "Waffe: Beliebig. Geführte Waffe, ihre Reichweite und gegebenenfalls Munition beachten.",
           "tags": "Drachentanz · Tanz des Jungdrachens · Gemeinsame Grundform",
-          "aiInstructions": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: STÄ-Rettungswurf SG 13; bei Scheitern Die geführte Waffe wird entwaffnet und liegt aufnehmbar in der Szene. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
+          "aiInstructions": "Nach dem nächsten verfehlten Waffen- oder Technikangriff folgt einmal ein automatischer Gegenangriff mit Vorteil: Waffenbasis + 1 zusätzlicher Waffenwürfel + Ausbildungswürfel + Schadensbonus der dann geführten Waffe. Bei Treffer: KRF-Rettung SG 11 + Waffenattribut + Kompetenz; bei Scheitern Die geführte Waffe wird entwaffnet und liegt aufnehmbar in der Szene. Bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
           "mechanicNotes": [],
           "effects": [
             {
@@ -5342,7 +5369,7 @@
               "condition": {
                 "id": "jungdrache-shared-entwaffnende-klaue-condition",
                 "name": "Entwaffnende Klaue",
-                "description": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: STÄ-Rettungswurf SG 13; bei Scheitern Die geführte Waffe wird entwaffnet und liegt aufnehmbar in der Szene. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
+                "description": "Nach dem nächsten verfehlten Waffen- oder Technikangriff folgt einmal ein automatischer Gegenangriff mit Vorteil: Waffenbasis + 1 zusätzlicher Waffenwürfel + Ausbildungswürfel + Schadensbonus der dann geführten Waffe. Bei Treffer: KRF-Rettung SG 11 + Waffenattribut + Kompetenz; bei Scheitern Die geführte Waffe wird entwaffnet und liegt aufnehmbar in der Szene. Bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
                 "duration": "Bis zum Ende des nächsten eigenen Beitrags",
                 "durationModel": {
                   "kind": "actor-comments",
@@ -5360,12 +5387,50 @@
                 "stanceGroup": "jungdrache-guard",
                 "counterAttack": {
                   "enabled": true,
+                  "damageModel": {
+                    "mode": "weapon-dice",
+                    "weaponDiceMultiplier": 1,
+                    "bonusFormula": "",
+                    "weaponBonuses": [
+                      {
+                        "diceCount": 1,
+                        "dieCap": 12
+                      }
+                    ],
+                    "bonusWeaponDice": 0,
+                    "bonusWeaponDieCap": 12,
+                    "scalingSteps": [
+                      {
+                        "level": 7,
+                        "formula": "1d4"
+                      },
+                      {
+                        "level": 9,
+                        "formula": "1d6"
+                      },
+                      {
+                        "level": 13,
+                        "formula": "1d8"
+                      },
+                      {
+                        "level": 17,
+                        "formula": "1d10"
+                      },
+                      {
+                        "level": 25,
+                        "formula": "1d10+1"
+                      },
+                      {
+                        "level": 30,
+                        "formula": "1d10+1d6"
+                      }
+                    ]
+                  },
                   "secondarySave": {
                     "enabled": true,
                     "attributeKey": "strength",
-                    "fixedDc": 13,
-                    "dcBase": 8,
-                    "dcAttributeKey": "strength",
+                    "dcBase": 11,
+                    "useWeaponAttribute": true,
                     "addProficiency": true,
                     "failureCondition": {
                       "id": "jungdrache-shared-entwaffnet",
@@ -5395,14 +5460,14 @@
               "concentration": false,
               "channelComments": 0,
               "nonlethal": false,
-              "notes": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: STÄ-Rettungswurf SG 13; bei Scheitern Die geführte Waffe wird entwaffnet und liegt aufnehmbar in der Szene. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus."
+              "notes": "Nach dem nächsten verfehlten Waffen- oder Technikangriff folgt einmal ein automatischer Gegenangriff mit Vorteil: Waffenbasis + 1 zusätzlicher Waffenwürfel + Ausbildungswürfel + Schadensbonus der dann geführten Waffe. Bei Treffer: KRF-Rettung SG 11 + Waffenattribut + Kompetenz; bei Scheitern Die geführte Waffe wird entwaffnet und liegt aufnehmbar in der Szene. Bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus."
             }
           ],
           "costs": [
             {
-              "id": "combat-style-drachentanz-jungdrache-entwaffnende-klaue-action-1",
-              "resourceId": "action",
-              "name": "Aktion",
+              "id": "combat-style-drachentanz-jungdrache-entwaffnende-klaue-bonus-action-1",
+              "resourceId": "bonus-action",
+              "name": "Bonusaktion",
               "amount": 1,
               "scope": "comment"
             },
@@ -5516,19 +5581,50 @@
           "combatStyleFormId": "drachentanz-form-i-jungdrache",
           "minimumLevel": 5,
           "category": "technique",
-          "description": "Der Jungdrache lässt dem Gegner eine scheinbare Lücke und hält die Antwort bereit.",
-          "effect": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: GES-Rettungswurf SG 13; bei Scheitern Liegend: Die Bonusaktion entfällt im nächsten eigenen Beitrag. Kein Bewegungsabzug und kein Angriffsnachteil. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
+          "description": "Die Waffe trifft hoch, bevor ein tiefer Schaftzug den gegnerischen Stand öffnet.",
+          "effect": "Direkter Angriff: Waffenbasis + 1 Waffenwürfel + Ausbildungswürfel + Schadensbonus. Nach Treffer GES-Rettung SG 11 + Waffenattribut + Kompetenz; bei Scheitern Liegend: keine Bonusaktion im nächsten eigenen Beitrag.",
           "activationType": "action",
           "weaponTypes": [],
           "compatibleWeaponIds": [],
           "damageFormula": "",
           "damageModel": {
-            "mode": "fixed",
+            "mode": "weapon-dice",
             "weaponDiceMultiplier": 1,
             "bonusFormula": "",
             "bonusWeaponDice": 0,
             "bonusWeaponDieCap": 12,
-            "scalingSteps": []
+            "weaponBonuses": [
+              {
+                "diceCount": 1,
+                "dieCap": 12
+              }
+            ],
+            "scalingSteps": [
+              {
+                "level": 7,
+                "formula": "1d4"
+              },
+              {
+                "level": 9,
+                "formula": "1d6"
+              },
+              {
+                "level": 13,
+                "formula": "1d8"
+              },
+              {
+                "level": 17,
+                "formula": "1d10"
+              },
+              {
+                "level": 25,
+                "formula": "1d10+1"
+              },
+              {
+                "level": 30,
+                "formula": "1d10+1d6"
+              }
+            ]
           },
           "damageType": "",
           "attackBonus": 0,
@@ -5538,72 +5634,25 @@
           "criticalThreshold": 20,
           "maximumTargets": 1,
           "range": "Waffenreichweite",
-          "target": "Selbst",
-          "duration": "Bis zum Ende des nächsten eigenen Beitrags",
+          "target": "Ein Gegner",
+          "duration": "Sofort",
           "requirements": "Waffe: Beliebig. Geführte Waffe, ihre Reichweite und gegebenenfalls Munition beachten.",
           "tags": "Drachentanz · Tanz des Jungdrachens · Gemeinsame Grundform",
-          "aiInstructions": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: GES-Rettungswurf SG 13; bei Scheitern Liegend: Die Bonusaktion entfällt im nächsten eigenen Beitrag. Kein Bewegungsabzug und kein Angriffsnachteil. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
+          "aiInstructions": "Direkter Angriff: Waffenbasis + 1 Waffenwürfel + Ausbildungswürfel + Schadensbonus. Nach Treffer GES-Rettung SG 11 + Waffenattribut + Kompetenz; bei Scheitern Liegend: keine Bonusaktion im nächsten eigenen Beitrag. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
           "mechanicNotes": [],
           "effects": [
             {
-              "id": "jungdrache-shared-fallende-schwinge-condition",
-              "type": "buff",
-              "target": "self",
+              "id": "combat-style-drachentanz-jungdrache-fallende-schwinge-weapon-damage",
+              "type": "damage",
+              "target": "target",
               "amount": 0,
               "formula": "",
               "damageType": "physisch",
-              "inheritWeaponDamageType": false,
+              "inheritWeaponDamageType": true,
               "magical": false,
-              "on": "always",
+              "on": "hit",
               "resourceId": "",
-              "condition": {
-                "id": "jungdrache-shared-fallende-schwinge-condition",
-                "name": "Fallende Schwinge",
-                "description": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: GES-Rettungswurf SG 13; bei Scheitern Liegend: Die Bonusaktion entfällt im nächsten eigenen Beitrag. Kein Bewegungsabzug und kein Angriffsnachteil. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
-                "duration": "Bis zum Ende des nächsten eigenen Beitrags",
-                "durationModel": {
-                  "kind": "actor-comments",
-                  "remainingActorComments": 1,
-                  "remainingSceneComments": 0,
-                  "expiresOnRest": "",
-                  "expiresOnDayChange": false,
-                  "encounterId": "",
-                  "concentrationOwnerId": "",
-                  "channelOwnerId": "",
-                  "label": "Bis zum Ende des nächsten eigenen Beitrags"
-                },
-                "tags": "Drachentanz",
-                "mechanics": {},
-                "stanceGroup": "jungdrache-guard",
-                "counterAttack": {
-                  "enabled": true,
-                  "secondarySave": {
-                    "enabled": true,
-                    "attributeKey": "dexterity",
-                    "fixedDc": 13,
-                    "dcBase": 8,
-                    "dcAttributeKey": "strength",
-                    "addProficiency": true,
-                    "failureCondition": {
-                      "id": "jungdrache-shared-liegend",
-                      "name": "Liegend",
-                      "duration": "1 eigener Beitrag",
-                      "description": "Liegend: Die Bonusaktion entfällt im nächsten eigenen Beitrag. Kein Bewegungsabzug und kein Angriffsnachteil.",
-                      "mechanics": {},
-                      "blockedResource": "bonus-action"
-                    }
-                  }
-                },
-                "active": true,
-                "remainingActorComments": 1,
-                "remainingSceneComments": 0,
-                "ward": {
-                  "enabled": false,
-                  "charges": 0,
-                  "deflectChance": 100,
-                  "breaksOnCriticalHit": false
-                }
-              },
+              "condition": null,
               "conditionId": "",
               "conditionTags": "",
               "movementMeters": 0,
@@ -5612,7 +5661,7 @@
               "concentration": false,
               "channelComments": 0,
               "nonlethal": false,
-              "notes": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: GES-Rettungswurf SG 13; bei Scheitern Liegend: Die Bonusaktion entfällt im nächsten eigenen Beitrag. Kein Bewegungsabzug und kein Angriffsnachteil. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus."
+              "notes": "Verwendet die zur Laufzeit berechnete Schadensformel der Technik."
             }
           ],
           "costs": [
@@ -5664,16 +5713,17 @@
           },
           "triggerRules": [],
           "secondarySave": {
-            "enabled": false,
-            "attributeKey": "constitution",
-            "dcBase": 8,
+            "enabled": true,
+            "attributeKey": "dexterity",
+            "dcBase": 11,
+            "useWeaponAttribute": true,
             "dcAttributeKey": "strength",
             "addProficiency": true,
             "failureCondition": {
-              "id": "technique-save-condition",
-              "name": "",
-              "duration": "",
-              "description": "",
+              "id": "jungdrache-shared-liegend",
+              "name": "Liegend",
+              "duration": "1 eigener Beitrag",
+              "description": "Liegend: Die Bonusaktion entfällt im nächsten eigenen Beitrag. Kein Bewegungsabzug und kein Angriffsnachteil.",
               "mechanics": {
                 "attack": 0,
                 "damage": 0,
@@ -5691,7 +5741,8 @@
                 "bonusDamageFormula": "",
                 "savingThrowAdvantageAttributes": [],
                 "savingThrowDisadvantageAttributes": []
-              }
+              },
+              "blockedResource": "bonus-action"
             }
           },
           "followUpAttack": {
@@ -5733,19 +5784,50 @@
           "combatStyleFormId": "drachentanz-form-i-jungdrache",
           "minimumLevel": 5,
           "category": "technique",
-          "description": "Der Jungdrache lässt dem Gegner eine scheinbare Lücke und hält die Antwort bereit.",
-          "effect": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: STÄ-Rettungswurf SG 13; bei Scheitern Im nächsten eigenen Beitrag ist die Reaktion gesperrt. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
+          "description": "Der Treffer drückt den Waffenarm zur Seite und unterbricht den angesetzten Gegenschlag.",
+          "effect": "Direkter Angriff: Waffenbasis + 1 Waffen-Zusatzwürfel (höchstens W4) + Ausbildungswürfel + Schadensbonus. Nach Treffer KRF-Rettung SG 10 + Waffenattribut + Kompetenz; bei Scheitern keine Reaktion im nächsten eigenen Beitrag.",
           "activationType": "action",
           "weaponTypes": [],
           "compatibleWeaponIds": [],
           "damageFormula": "",
           "damageModel": {
-            "mode": "fixed",
+            "mode": "weapon-dice",
             "weaponDiceMultiplier": 1,
             "bonusFormula": "",
             "bonusWeaponDice": 0,
             "bonusWeaponDieCap": 12,
-            "scalingSteps": []
+            "weaponBonuses": [
+              {
+                "diceCount": 1,
+                "dieCap": 4
+              }
+            ],
+            "scalingSteps": [
+              {
+                "level": 7,
+                "formula": "1d4"
+              },
+              {
+                "level": 9,
+                "formula": "1d6"
+              },
+              {
+                "level": 13,
+                "formula": "1d8"
+              },
+              {
+                "level": 17,
+                "formula": "1d10"
+              },
+              {
+                "level": 25,
+                "formula": "1d10+1"
+              },
+              {
+                "level": 30,
+                "formula": "1d10+1d6"
+              }
+            ]
           },
           "damageType": "",
           "attackBonus": 0,
@@ -5755,72 +5837,25 @@
           "criticalThreshold": 20,
           "maximumTargets": 1,
           "range": "Waffenreichweite",
-          "target": "Selbst",
-          "duration": "Bis zum Ende des nächsten eigenen Beitrags",
+          "target": "Ein Gegner",
+          "duration": "Sofort",
           "requirements": "Waffe: Beliebig. Geführte Waffe, ihre Reichweite und gegebenenfalls Munition beachten.",
           "tags": "Drachentanz · Tanz des Jungdrachens · Gemeinsame Grundform",
-          "aiInstructions": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: STÄ-Rettungswurf SG 13; bei Scheitern Im nächsten eigenen Beitrag ist die Reaktion gesperrt. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
+          "aiInstructions": "Direkter Angriff: Waffenbasis + 1 Waffen-Zusatzwürfel (höchstens W4) + Ausbildungswürfel + Schadensbonus. Nach Treffer KRF-Rettung SG 10 + Waffenattribut + Kompetenz; bei Scheitern keine Reaktion im nächsten eigenen Beitrag. Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern.",
           "mechanicNotes": [],
           "effects": [
             {
-              "id": "jungdrache-shared-erstickte-antwort-condition",
-              "type": "buff",
-              "target": "self",
+              "id": "combat-style-drachentanz-jungdrache-erstickte-antwort-weapon-damage",
+              "type": "damage",
+              "target": "target",
               "amount": 0,
               "formula": "",
               "damageType": "physisch",
-              "inheritWeaponDamageType": false,
+              "inheritWeaponDamageType": true,
               "magical": false,
-              "on": "always",
+              "on": "hit",
               "resourceId": "",
-              "condition": {
-                "id": "jungdrache-shared-erstickte-antwort-condition",
-                "name": "Erstickte Antwort",
-                "description": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: STÄ-Rettungswurf SG 13; bei Scheitern Im nächsten eigenen Beitrag ist die Reaktion gesperrt. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus.",
-                "duration": "Bis zum Ende des nächsten eigenen Beitrags",
-                "durationModel": {
-                  "kind": "actor-comments",
-                  "remainingActorComments": 1,
-                  "remainingSceneComments": 0,
-                  "expiresOnRest": "",
-                  "expiresOnDayChange": false,
-                  "encounterId": "",
-                  "concentrationOwnerId": "",
-                  "channelOwnerId": "",
-                  "label": "Bis zum Ende des nächsten eigenen Beitrags"
-                },
-                "tags": "Drachentanz",
-                "mechanics": {},
-                "stanceGroup": "jungdrache-guard",
-                "counterAttack": {
-                  "enabled": true,
-                  "secondarySave": {
-                    "enabled": true,
-                    "attributeKey": "strength",
-                    "fixedDc": 13,
-                    "dcBase": 8,
-                    "dcAttributeKey": "strength",
-                    "addProficiency": true,
-                    "failureCondition": {
-                      "id": "jungdrache-shared-erstickte-antwort",
-                      "name": "Erstickte Antwort",
-                      "duration": "1 eigener Beitrag",
-                      "description": "Im nächsten eigenen Beitrag ist die Reaktion gesperrt.",
-                      "blockedResource": "reaction",
-                      "mechanics": {}
-                    }
-                  }
-                },
-                "active": true,
-                "remainingActorComments": 1,
-                "remainingSceneComments": 0,
-                "ward": {
-                  "enabled": false,
-                  "charges": 0,
-                  "deflectChance": 100,
-                  "breaksOnCriticalHit": false
-                }
-              },
+              "condition": null,
               "conditionId": "",
               "conditionTags": "",
               "movementMeters": 0,
@@ -5829,7 +5864,7 @@
               "concentration": false,
               "channelComments": 0,
               "nonlethal": false,
-              "notes": "Lauert auf den nächsten verfehlten Waffen- oder Technikangriff: ein automatischer Gegenangriff mit Vorteil und normalem Schaden der aktuell geführten Waffe. Bei Treffer: STÄ-Rettungswurf SG 13; bei Scheitern Im nächsten eigenen Beitrag ist die Reaktion gesperrt. Einmalig, bis zum Ende des nächsten eigenen Beitrags; keine Konterketten. Treffer des Gegners lösen den Konter nicht aus."
+              "notes": "Verwendet die zur Laufzeit berechnete Schadensformel der Technik."
             }
           ],
           "costs": [
@@ -5846,13 +5881,6 @@
               "name": "Reaktion",
               "amount": 1,
               "scope": "comment"
-            },
-            {
-              "id": "combat-style-drachentanz-jungdrache-erstickte-antwort-special-action-3",
-              "resourceId": "special-action",
-              "name": "Besondere Aktion",
-              "amount": 1,
-              "scope": "persistent"
             }
           ],
           "auraBypass": {
@@ -5881,16 +5909,17 @@
           },
           "triggerRules": [],
           "secondarySave": {
-            "enabled": false,
-            "attributeKey": "constitution",
-            "dcBase": 8,
+            "enabled": true,
+            "attributeKey": "strength",
+            "dcBase": 10,
+            "useWeaponAttribute": true,
             "dcAttributeKey": "strength",
             "addProficiency": true,
             "failureCondition": {
-              "id": "technique-save-condition",
-              "name": "",
-              "duration": "",
-              "description": "",
+              "id": "jungdrache-shared-erstickte-antwort",
+              "name": "Erstickte Antwort",
+              "duration": "1 eigener Beitrag",
+              "description": "Im nächsten eigenen Beitrag ist die Reaktion gesperrt.",
               "mechanics": {
                 "attack": 0,
                 "damage": 0,
@@ -5908,7 +5937,8 @@
                 "bonusDamageFormula": "",
                 "savingThrowAdvantageAttributes": [],
                 "savingThrowDisadvantageAttributes": []
-              }
+              },
+              "blockedResource": "reaction"
             }
           },
           "followUpAttack": {
@@ -6322,6 +6352,7 @@
                 "skillModifier": 0,
                 "damageModifier": 0,
                 "damageReduction": 0,
+                "damageReductionBypass": 0,
                 "rollMode": "normal",
                 "outcome": "none"
               },
@@ -6489,6 +6520,7 @@
                 "skillModifier": 0,
                 "damageModifier": 0,
                 "damageReduction": 0,
+                "damageReductionBypass": 0,
                 "rollMode": "disadvantage",
                 "outcome": "none"
               },
@@ -6585,6 +6617,7 @@
                 "skillModifier": 1,
                 "damageModifier": 0,
                 "damageReduction": 0,
+                "damageReductionBypass": 0,
                 "rollMode": "normal",
                 "outcome": "none"
               },

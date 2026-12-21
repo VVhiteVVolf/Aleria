@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a magic rope coiling itself into a neat knot; a wooden arrowhead exploding into green thorns; a leather loop catching a boot upside down; a sword glowing red hot at the hilt.\nRow 2 left to right: a dark scimitar made of wisps of shadow; a burning red sword striking a black anvil; a brown quiver of burning arrows; silver whetstone throwing bright sparks from a sharp blade.\nRow 3 left to right: a radiant white tunic edged with golden runes without letters; a violet diamond rune between two rigid stone arms; a grey rune stone throwing a shower of hot ash; a heavy hammer striking a shocked head.\nRow 4 left to right: a curled golden snake rising from parchment; a bright long blade with gold sun rays; a dense shower of falling silver arrows; a red hand stamped with golden balance scales.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/runen-v1.png",
+    "sha256": "a4e065e5ddc8f4a8a668aa5295ebde5dc299fb7befe073b7780f2bbfd10ee7e6",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "seil-beleben",
+      "motif": "a magic rope coiling itself into a neat knot",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/seil-beleben-v1.webp",
+      "crop": [
+        17,
+        24,
+        280,
+        283
+      ],
+      "sha256": "2c366de725a5be7ef02a10a2e3eb9f5dc7f0d799035f0f8f4dde9cc914a471d0"
+    },
+    {
+      "id": "dornenhagel",
+      "motif": "a wooden arrowhead exploding into green thorns",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/dornenhagel-v1.webp",
+      "crop": [
+        328,
+        24,
+        283,
+        283
+      ],
+      "sha256": "db1d7dec0f278d65441899e27ecf1fc048d954caede2d1ee40727c0fc8005c95"
+    },
+    {
+      "id": "schlingenfalle",
+      "motif": "a leather loop catching a boot upside down",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schlingenfalle-v1.webp",
+      "crop": [
+        642,
+        24,
+        282,
+        283
+      ],
+      "sha256": "d42018d765ddecd375148f84fe092301a7958081e9d94d4c5dbd7b972c934caa"
+    },
+    {
+      "id": "metall-erhitzen",
+      "motif": "a sword glowing red hot at the hilt",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/metall-erhitzen-v1.webp",
+      "crop": [
+        955,
+        24,
+        283,
+        283
+      ],
+      "sha256": "43e8f66ffc8e0bfdb17e0f288f39abd9696c6542b111de19f6df85cae95d8fc6"
+    },
+    {
+      "id": "schattenklinge",
+      "motif": "a dark scimitar made of wisps of shadow",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schattenklinge-v1.webp",
+      "crop": [
+        15,
+        339,
+        282,
+        281
+      ],
+      "sha256": "c3e9b4db6b430af0c9d263c14c3a76145df3f918e6f6fcaeea010eec8b0253d1"
+    },
+    {
+      "id": "flammender-hieb",
+      "motif": "a burning red sword striking a black anvil",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/flammender-hieb-v1.webp",
+      "crop": [
+        328,
+        339,
+        282,
+        281
+      ],
+      "sha256": "3f33b924ff6a6e1f6d44ae5eab54ed857007e80826655927349c07578594fba5"
+    },
+    {
+      "id": "flammenpfeile",
+      "motif": "a brown quiver of burning arrows",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/flammenpfeile-v1.webp",
+      "crop": [
+        642,
+        339,
+        282,
+        281
+      ],
+      "sha256": "81cb088267f24a742d3011b9001a86ccbf239f3e8dc21312b0cdbe86eb47d6b0"
+    },
+    {
+      "id": "scharfe-schneide",
+      "motif": "silver whetstone throwing bright sparks from a sharp blade",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/scharfe-schneide-v1.webp",
+      "crop": [
+        956,
+        339,
+        282,
+        281
+      ],
+      "sha256": "943a2d64d3e531458d9e65b60ed8987145d27eb52e846b2da04694e4ce22c8d6"
+    },
+    {
+      "id": "zaubergewand",
+      "motif": "a radiant white tunic edged with golden runes without letters",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/zaubergewand-v1.webp",
+      "crop": [
+        15,
+        652,
+        282,
+        281
+      ],
+      "sha256": "6bff02ef4a0f9b0449c4c53cdee0de9bdc587644584e86ae2fb37eb39bfd0be2"
+    },
+    {
+      "id": "laehmende-rune",
+      "motif": "a violet diamond rune between two rigid stone arms",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/laehmende-rune-v1.webp",
+      "crop": [
+        328,
+        652,
+        282,
+        281
+      ],
+      "sha256": "5f71b4c69dfc74487264bd7338df64bcebf7cc7e654af0afcac814c17c3fa5d4"
+    },
+    {
+      "id": "rune-der-asche",
+      "motif": "a grey rune stone throwing a shower of hot ash",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/rune-der-asche-v1.webp",
+      "crop": [
+        642,
+        652,
+        282,
+        281
+      ],
+      "sha256": "9c60218a281f2a62f0e5346635df526bdbf7a4cda5815f49165a7c32fa5eb17b"
+    },
+    {
+      "id": "wankender-schlag",
+      "motif": "a heavy hammer striking a shocked head",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wankender-schlag-v1.webp",
+      "crop": [
+        955,
+        652,
+        283,
+        281
+      ],
+      "sha256": "471e3363834e8b54e37e24c2d6d086e2d4c207ad7a6902b2fc99b85b9e49ee23"
+    },
+    {
+      "id": "schlangenwaechter",
+      "motif": "a curled golden snake rising from parchment",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schlangenwaechter-v1.webp",
+      "crop": [
+        15,
+        966,
+        282,
+        281
+      ],
+      "sha256": "70486406d987c5b988d33286925bf99d4ac95574cd7c1fc012bcc7385271d626"
+    },
+    {
+      "id": "lichtklinge",
+      "motif": "a bright long blade with gold sun rays",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/lichtklinge-v1.webp",
+      "crop": [
+        328,
+        966,
+        282,
+        280
+      ],
+      "sha256": "065704d67fed6879772460a26fefdea5086528c3c965a70df732f7c3ec0d35d8"
+    },
+    {
+      "id": "tanzende-geschosse",
+      "motif": "a dense shower of falling silver arrows",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/tanzende-geschosse-v1.webp",
+      "crop": [
+        642,
+        966,
+        282,
+        280
+      ],
+      "sha256": "80233fdabd27e0432364769ad5e524974033fbc576ae8e3ccef42b472261f527"
+    },
+    {
+      "id": "zeichen-der-gerechtigkeit",
+      "motif": "a red hand stamped with golden balance scales",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/zeichen-der-gerechtigkeit-v1.webp",
+      "crop": [
+        955,
+        966,
+        283,
+        281
+      ],
+      "sha256": "d83b12aab9cefe0aa433ffeaeee4ddbceaf88831a7f9f6276052b40ae7e9752c"
+    }
+  ]
+}

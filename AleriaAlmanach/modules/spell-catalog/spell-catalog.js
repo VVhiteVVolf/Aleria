@@ -4,6 +4,10 @@ import { RESTITUTION_V1 } from './restitution-v1/index.js';
 import { scholarlyEditions } from './scholarly-editions.js';
 import { prepareScholarlySpell } from './scholarly-spell.js';
 import { cantrips } from './schnellzauber-v2/index.js';
+import { divinitySpells } from './divinity-v2/index.js';
+import { additionalSpells } from './zauberausbau-v2/index.js';
+import { masterSpells } from './meisterzauber-v2/index.js';
+import { isRetiredSpell } from './meisterzauber-v2/elemente-auswahl.js';
 import { gradedSpells } from './grundzauber-v2/index.js';
 import { getSpellCatalogSchool } from './spell-catalog-schools.js';
 import { getDefaultActivationCosts } from '../combat/combat-action-economy.js';
@@ -22,10 +26,11 @@ function illustrated(entries, catalog) {
 // Historical entries and the original element forms retain their own rule data.
 function learnedSchool(id, firstEdition, existing = []) {
   const school = getSpellCatalogSchool(id);
+  const graded = [...gradedSpells[id], ...masterSpells[id], ...additionalSpells[id], ...divinitySpells[id]];
   const secondEdition = [
     ...existing,
     ...(cantrips[id] ?? []).map(source => prepareScholarlySpell(school, { ...source, level: 0 }, 2)),
-    ...gradedSpells[id].map(source => prepareScholarlySpell(school, source, 2))
+    ...graded.map(source => prepareScholarlySpell(school, source, 2))
   ];
   return [id, { current: 2, editions: new Map([
     [1, illustrated(firstEdition, id)], [2, illustrated(secondEdition, id)]
@@ -40,7 +45,8 @@ const catalogs = new Map([
 ]);
 const editions = new Map([...catalogs.values()].flatMap(catalog => [...catalog.editions.values()].flat())
   .map(spell => [`${spell.id}@${spell.revision}`, spell]));
-const currentEntries = new Map([...catalogs.values()].flatMap(catalog => catalog.editions.get(catalog.current)).map(spell => [spell.id, spell]));
+const currentEntries = new Map([...catalogs.values()].flatMap(catalog => catalog.editions.get(catalog.current))
+  .filter(entry => !isRetiredSpell(entry)).map(spell => [spell.id, spell]));
 const clone = value => JSON.parse(JSON.stringify(value));
 
 export function normalizeSpellCatalogReference(value) {
@@ -56,9 +62,10 @@ export function getSpellCatalogEntry(id, revision) {
   return entry ? clone(entry) : null;
 }
 
-export function listSpellCatalogEntries({ catalog = 'elemente', revision } = {}) {
+export function listSpellCatalogEntries({ catalog = 'elemente', revision, includeRetired = false } = {}) {
   const selected = catalogs.get(catalog);
-  return (selected?.editions.get(revision ?? selected.current) || []).map(clone);
+  return (selected?.editions.get(revision ?? selected.current) || [])
+    .filter(entry => includeRetired || !isRetiredSpell(entry)).map(clone);
 }
 
 export function getSpellCatalogForm(entry, level = entry.level) {

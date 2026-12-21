@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a narrow emerald ray disintegrating a brick block into grey dust; a bronze statue of a kneeling soldier with one golden eye open; a steel axe head turning into wood and sprouting a small leaf; a grey pebble morphing into a colorful butterfly.\nRow 2 left to right: three green frogs of different sizes under a violet star; a robed silhouette with tiny colored spells bouncing off a gold halo; a black spider retreating from a bright circle of white light; an armored attacker pushed backwards by green light from a palm.\nRow 3 left to right: a purple glowing cage made of straight rays of force; three magical jewels on an indigo shield; a person encased inside a swirling rainbow sphere; a radiant magic wand breaking a circle of jeweled runes.\nRow 4 left to right: a giant blue palm shoving away a small crimson shield; a humanoid bronze automaton with an orange gem in its chest; a spinning ring of razor sharp silver blades; a nearly invisible white wraith emerging from a coiling trail of spectral bones.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/gewalten-v1.png",
+    "sha256": "e90191b34bf5ec00fe808b34da756db4a577c02fe94ead623c23a40cbd624ce2",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "aufloesung",
+      "motif": "a narrow emerald ray disintegrating a brick block into grey dust",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/aufloesung-v1.webp",
+      "crop": [
+        12,
+        18,
+        295,
+        291
+      ],
+      "sha256": "6135263610ea3d71b63e009b8aba1780394d54aa7628025333728103c970279e"
+    },
+    {
+      "id": "statuengestalt",
+      "motif": "a bronze statue of a kneeling soldier with one golden eye open",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/statuengestalt-v1.webp",
+      "crop": [
+        322,
+        19,
+        295,
+        290
+      ],
+      "sha256": "551cc7120e17446286d262955a7ff5444ff95ac36048d8acd7406189c907cbb7"
+    },
+    {
+      "id": "metall-zu-holz",
+      "motif": "a steel axe head turning into wood and sprouting a small leaf",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/metall-zu-holz-v1.webp",
+      "crop": [
+        633,
+        18,
+        293,
+        291
+      ],
+      "sha256": "e442051cc2d655567b07d9d43590717e42b4770692f2f52cefff9ae0d802d365"
+    },
+    {
+      "id": "beliebige-verwandlung",
+      "motif": "a grey pebble morphing into a colorful butterfly",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/beliebige-verwandlung-v1.webp",
+      "crop": [
+        943,
+        19,
+        293,
+        290
+      ],
+      "sha256": "3cec9b9b4d20c2122be7384c9c59aebccd5cea1a1def0d3741d7a2f88e9f95b0"
+    },
+    {
+      "id": "froschschwarm",
+      "motif": "three green frogs of different sizes under a violet star",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/froschschwarm-v1.webp",
+      "crop": [
+        13,
+        327,
+        295,
+        292
+      ],
+      "sha256": "d8a1ffc15fd2259e84f97122319aea1f556ac2e9c1c308920d2f42b1b4afd968"
+    },
+    {
+      "id": "zauberresistenz",
+      "motif": "a robed silhouette with tiny colored spells bouncing off a gold halo",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/zauberresistenz-v1.webp",
+      "crop": [
+        320,
+        327,
+        298,
+        292
+      ],
+      "sha256": "8cb16b5eae80b63981a416060c805b9a47b846fa94f108ae0e3595e500ff4243"
+    },
+    {
+      "id": "ungeziefer-abweisen",
+      "motif": "a black spider retreating from a bright circle of white light",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/ungeziefer-abweisen-v1.webp",
+      "crop": [
+        634,
+        328,
+        292,
+        291
+      ],
+      "sha256": "211d55dd70a325cb9d435feee56d1b215406d8bd4838bd7f0c4c75ac4b4d016e"
+    },
+    {
+      "id": "abstossung",
+      "motif": "an armored attacker pushed backwards by green light from a palm",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/abstossung-v1.webp",
+      "crop": [
+        941,
+        327,
+        296,
+        291
+      ],
+      "sha256": "61b3120e0f65bfa98601f694bceebce71dac4aca49e21a7e492f4c8addd97411"
+    },
+    {
+      "id": "kraftkaefig",
+      "motif": "a purple glowing cage made of straight rays of force",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/kraftkaefig-v1.webp",
+      "crop": [
+        12,
+        638,
+        296,
+        290
+      ],
+      "sha256": "a25505b1286b318f7df351c3dd7f9dbe4b874a31b3c2b4a29da2b7f84aab7424"
+    },
+    {
+      "id": "grosse-zauberimmunitaet",
+      "motif": "three magical jewels on an indigo shield",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/grosse-zauberimmunitaet-v1.webp",
+      "crop": [
+        323,
+        639,
+        293,
+        289
+      ],
+      "sha256": "df7714cad39f50d7521e3fab47e285f991cf80283d1efad64f0cf7a26c221e6d"
+    },
+    {
+      "id": "prismatische-kugel",
+      "motif": "a person encased inside a swirling rainbow sphere",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/prismatische-kugel-v1.webp",
+      "crop": [
+        633,
+        639,
+        292,
+        287
+      ],
+      "sha256": "a7e40f868823787a3da9f90382ae30ed824ed44d4fa8d573806024730ace773b"
+    },
+    {
+      "id": "vollstaendige-entzauberung",
+      "motif": "a radiant magic wand breaking a circle of jeweled runes",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/vollstaendige-entzauberung-v1.webp",
+      "crop": [
+        941,
+        639,
+        297,
+        289
+      ],
+      "sha256": "e10917ce92250306d1ca8857e9fb6c58ef1a14aec78a71c46bbbc182e25fdab2"
+    },
+    {
+      "id": "spektrale-faust",
+      "motif": "a giant blue palm shoving away a small crimson shield",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/spektrale-faust-v1.webp",
+      "crop": [
+        13,
+        946,
+        294,
+        291
+      ],
+      "sha256": "9e20a1e35387c459b4de7e0260df38fb55e27e29a965cbd0f9e5f411a7458c7b"
+    },
+    {
+      "id": "waechterkonstrukt",
+      "motif": "a humanoid bronze automaton with an orange gem in its chest",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/waechterkonstrukt-v1.webp",
+      "crop": [
+        322,
+        946,
+        295,
+        291
+      ],
+      "sha256": "2f9d75fed3b03551a54663470f435c1d09cca318946ca4bc0f3b57fbb1953da1"
+    },
+    {
+      "id": "klingenbarriere",
+      "motif": "a spinning ring of razor sharp silver blades",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/klingenbarriere-v1.webp",
+      "crop": [
+        633,
+        946,
+        294,
+        291
+      ],
+      "sha256": "618d7514a363996f5efed65781519d99d350e49588ef147239d1bbe442525a56"
+    },
+    {
+      "id": "bleicher-schemen",
+      "motif": "a nearly invisible white wraith emerging from a coiling trail of spectral bones",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/bleicher-schemen-v1.webp",
+      "crop": [
+        943,
+        946,
+        295,
+        291
+      ],
+      "sha256": "c1fd634d233a09fda6e88793e49075d5f54da3b546ebdb006e7accc12bc4b0a1"
+    }
+  ]
+}

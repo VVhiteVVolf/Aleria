@@ -1,0 +1,234 @@
+/* Shared by the scene sheet and the read-only, narrow battlefield preview. */
+.comment-combat-card {
+  --card-wine: #791d17;
+  --card-rule: #b48b54;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(.55rem, 1.35cqi, .9rem);
+  overflow-wrap: anywhere;
+  color: #381e0f;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.comment-combat-card-overview {
+  display: grid;
+  grid-template-columns: 17% minmax(0, .96fr) minmax(0, 1.04fr);
+  grid-template-areas: "portrait name life" "portrait stats stats";
+  align-items: center;
+  column-gap: 1.6cqi;
+  row-gap: 1.15cqi;
+  padding-bottom: 1.05cqi;
+  border-bottom: 1px solid var(--card-rule);
+}
+
+.comment-combat-card-avatar {
+  grid-area: portrait;
+  align-self: stretch;
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 17cqi;
+  background: var(--hb-key);
+  color: var(--handbook-light);
+  font: 700 clamp(1.35rem, 4cqi, 2.8rem)/1 var(--handbook-display);
+  box-shadow: 0 2px 4px #62320355;
+}
+.comment-combat-card-avatar img {
+  position: absolute;
+  inset: 3px;
+  width: calc(100% - 6px);
+  height: calc(100% - 6px);
+  object-fit: cover;
+  object-position: center top;
+  clip-path: polygon(7% 0, 93% 0, 100% 7%, 100% 93%, 93% 100%, 7% 100%, 0 93%, 0 7%);
+}
+.comment-combat-card-name { grid-area: name; }
+.comment-combat-card-name h3 {
+  margin: 0;
+  color: var(--card-wine);
+  font: 700 clamp(1.65rem, 4.9cqi, 3rem)/1.02 var(--handbook-display);
+}
+.comment-combat-card-name p { margin: .25em 0 0; font-size: clamp(.85rem, 1.92cqi, 1.16rem); }
+.comment-combat-card-name strong { color: var(--card-wine); }
+
+.comment-combat-card-hp {
+  grid-area: life;
+  display: grid;
+  grid-template-columns: 6cqi minmax(0, 1fr);
+  align-content: center;
+  align-items: center;
+  gap: .24rem .55rem;
+  margin-right: var(--mini-tools-space, 0px);
+  min-height: 4.45rem;
+  padding-left: 1.4cqi;
+  border-left: 1px solid var(--card-rule);
+}
+.comment-combat-card-hp::before {
+  content: "";
+  grid-row: 1 / 3;
+  width: 100%;
+  aspect-ratio: 1;
+  background: url("../public/assets/combat-arsenal-icons/hit-points.png") center / contain no-repeat;
+}
+.comment-combat-card-hp > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .2em;
+  font-size: clamp(.88rem, 2.12cqi, 1.35rem);
+  font-weight: 600;
+}
+.comment-combat-card-hp b { color: var(--card-wine); font-size: 1.5em; line-height: 1.07; }
+.comment-combat-card-hp em { grid-column: 2; font-size: .85rem; color: #355575; }
+.comment-combat-card-hp meter {
+  --life-fill: linear-gradient(#ac1812, #ff5343 32%, #ca1a10 48%, #700802);
+  display: block;
+  width: 100%;
+  height: clamp(.8rem, 2cqi, 1.2rem);
+  appearance: none;
+  background: #d3b88a;
+  border: 2px solid #efbc57;
+  border-radius: 2rem;
+  box-shadow: 0 0 0 1px #633615, 0 2px 2px #4e250f55;
+  overflow: hidden;
+}
+.comment-combat-card-hp meter::-webkit-meter-bar { grid-row: 1 / -1; height: 100%; background: transparent; border: 0; }
+.comment-combat-card-hp meter::-webkit-meter-optimum-value { background: var(--life-fill); }
+.comment-combat-card-hp meter::-moz-meter-bar { background: var(--life-fill); }
+
+.comment-combat-card-stats {
+  grid-area: stats;
+  display: grid;
+  grid-template-columns: .82fr 1fr 1.08fr 1.1fr 1.22fr;
+  margin: 0;
+  padding-top: 1cqi;
+  border-top: 1px solid var(--card-rule);
+}
+.comment-combat-card-stats > div {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 5.65cqi minmax(0, 1fr);
+  column-gap: .35cqi;
+  align-content: center;
+  padding-inline: .62cqi;
+  font-size: clamp(.77rem, 1.85cqi, 1.14rem);
+  line-height: 1.15;
+}
+.comment-combat-card-stats > div:first-child { padding-left: 0; }
+.comment-combat-card-stats > div:last-child { padding-right: 0; }
+.comment-combat-card-stats > div + div { border-left: 1px solid var(--card-rule); }
+.comment-combat-card-stats dt { display: contents; }
+.comment-combat-card-stats dt > :first-child { grid-row: 1 / 3; align-self: center; width: 100%; aspect-ratio: 1; object-fit: contain; }
+.comment-combat-card-stats dd { margin: .07em 0 0; font-size: 1.5em; font-weight: 650; }
+
+.comment-combat-card-economy h4,
+.comment-combat-card-status h4 {
+  display: flex;
+  margin: 0;
+  align-items: center;
+  gap: .45em;
+  font: 700 clamp(1.22rem, 3.15cqi, 2rem)/1.1 var(--handbook-display);
+  color: var(--card-wine);
+  text-transform: none;
+  letter-spacing: normal;
+}
+.comment-combat-card-economy h4::before,
+.comment-combat-card-economy h4::after,
+.comment-combat-card-status h4::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #903e26;
+}
+.comment-combat-card-actions {
+  --seal-size: clamp(3rem, 9.5cqi, 5.8rem);
+  display: flex;
+  flex-wrap: wrap;
+  gap: .64cqi;
+  padding: 0;
+  margin: .35rem 0 0;
+  list-style: none;
+}
+.comment-combat-card-actions li {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  align-items: center;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: 0 1cqi 1.1cqi;
+  margin-top: calc(var(--seal-size) * .3);
+  border-image: var(--hb-key-light-image) 32 fill / clamp(1rem, 2.85cqi, 1.75rem);
+  text-align: center;
+  color: #591a0c;
+  box-shadow: 0 2px 3px #642e1444;
+  font: 650 clamp(.78rem, 1.91cqi, 1.13rem)/1.15 var(--handbook-text);
+}
+.comment-combat-card-actions li > :first-child {
+  justify-self: center;
+  margin-top: calc(var(--seal-size) * -.3);
+  width: var(--seal-size);
+  height: var(--seal-size);
+  object-fit: contain;
+  filter: drop-shadow(0 2px 2px #51200259);
+}
+.comment-combat-card-actions li > span:not(:first-child) { padding: .22em 0 .45em; text-wrap: balance; }
+.comment-combat-card-actions b {
+  margin-inline: 8%;
+  padding: .21em .28em;
+  background: var(--hb-button-dark);
+  color: #fff2d6;
+  font-size: 1.3em;
+  font-weight: 600;
+}
+.comment-combat-card-actions :is(.is-depleted, .is-blocked) > :first-child {
+  filter: grayscale(1) drop-shadow(0 1px 2px #43200955);
+}
+.comment-combat-card-actions .is-blocked b { color: #ffcdad; }
+.comment-combat-card-actions small { display: block; font-size: .79em; margin-top: .15em; color: #96281a; }
+
+@container combat-profile (max-width: 735px) {
+  .comment-combat-card-overview {
+    grid-template-columns: 16% minmax(0, 1fr) minmax(0, 1.1fr);
+    grid-template-areas: "portrait name life" "stats stats stats";
+    row-gap: .55rem;
+  }
+  .comment-combat-card-hp { grid-template-columns: 5.8cqi minmax(0, 1fr); gap: .35rem; }
+  .comment-combat-card-stats > div { grid-template-columns: 6.7cqi minmax(0, 1fr); }
+}
+@container combat-profile (max-width: 560px) {
+  .comment-combat-card-overview {
+    grid-template-columns: clamp(4rem, 22cqi, 6rem) minmax(0, 1fr);
+    grid-template-areas: "portrait name" "life life" "stats stats";
+    column-gap: .65rem;
+    padding-bottom: .45rem;
+  }
+  .comment-combat-card-avatar { min-height: 4.7rem; }
+  .comment-combat-card-name { padding-right: var(--mini-tools-space, 0px); }
+  .comment-combat-card-name h3 { font-size: clamp(1.42rem, 7.6cqi, 2rem); }
+  .comment-combat-card-name p { font-size: .8rem; }
+  .comment-combat-card-hp { grid-template-columns: 2.25rem 1fr; min-height: 0; margin: 0; border: 0; padding: 0 .15rem 0 0; }
+  .comment-combat-card-hp meter { height: .7rem; }
+  .comment-combat-card-stats { grid-template-columns: .74fr 1fr 1.05fr 1.1fr; padding-top: .45rem; }
+  .comment-combat-card-stats > div {
+    grid-template-columns: 1fr;
+    font-size: clamp(.68rem, 3.65cqi, .9rem);
+    text-align: center;
+  }
+  .comment-combat-card-stats dt > :first-child { grid-row: auto; width: 2rem; justify-self: center; }
+  .comment-combat-card-stats > div:last-child {
+    grid-column: 1/-1;
+    grid-template-columns: 2rem 1fr auto;
+    align-items: center;
+    border: 0;
+    border-top: 1px solid var(--card-rule);
+    margin-top: .45rem;
+    padding: .35rem .2rem 0;
+    text-align: left;
+    gap: .45rem;
+    font-size: .9rem;
+  }
+  .comment-combat-card-stats > div:last-child dd { font-size: 1.12em; }
+  .comment-combat-card-actions { --seal-size: clamp(2.6rem, 14cqi, 3.3rem); gap: .38rem; }
+  .comment-combat-card-actions li { flex-basis: 27%; font-size: clamp(.68rem, 3.85cqi, .92rem); padding: 0 .25rem .4rem; }
+}

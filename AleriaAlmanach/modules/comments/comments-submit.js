@@ -1,4 +1,4 @@
-﻿// Comment submit flow.
+// Comment submit flow.
 // Keeps save, fallback, and post-save reload behavior separate from form rendering.
 
 function reportSavedCommentRefreshError(error) {
@@ -218,7 +218,9 @@ async function submitComment() {
     requestState.metadata = structuredClone(commentMetadata);
     }
     backend = await getCommentBackend({ timeoutMs: 1200 });
-    const hasProfileTransaction = (commentMetadata.commentSegments || [])
+    const hasFieldOrder = commentSegments.some(segment => segment.battlefieldOrder);
+    if (hasFieldOrder && (!backend?.addCombatComment || backend._localFallback)) throw new Error('Die Kampfkarte benötigt die gemeinsame Online-Szene. Dein Entwurf bleibt erhalten.');
+    const hasProfileTransaction = hasFieldOrder || (commentMetadata.commentSegments || [])
       .some(segment => segment?.combatResolution?.resolutionId || segment?.inventoryUse?.usageId);
     const hasSkillTransaction = (commentMetadata.commentSegments || [])
       .some(segment => segment?.skillResolution?.resolutionId);
@@ -273,7 +275,7 @@ async function submitComment() {
         && segment?.inventoryUse?.actorPersistence?.recordId)
     ));
     const hasSkillAttempt = commentSegments.some(segment => segment.mechanicMode === 'skill' || segment.skillResolution);
-    if (backend && !backend._localFallback && !hasPersistentCombatTransaction && !hasSkillAttempt && !commentSegments.some(segment => segment.kind === 'sceneitem')) {
+    if (backend && !backend._localFallback && !hasPersistentCombatTransaction && !hasSkillAttempt && !commentSegments.some(segment => segment.kind === 'sceneitem' || segment.battlefieldOrder)) {
       try {
         const localBackend = getLocalCommentBackend();
         const hasProfileTransaction = (commentMetadata.commentSegments || [])

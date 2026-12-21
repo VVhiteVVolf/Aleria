@@ -1,3 +1,4 @@
+import { godModeMember } from './combat-god-mode.js';
 import { splitEncounterExperience } from './combat-progression.js?v=20260807-magic-system-v1';
 import { isSilentSceneRegeneration } from '../scene-regeneration/scene-regeneration-model.js';
 import { normalizeCombatEncounterStartApplications, applyCombatEncounterStartApplicationsToStateMap } from './combat-encounter-start-effects.js';
@@ -39,6 +40,7 @@ export function normalizeEncounterParticipant(value = {}, index = 0) {
     partyId: text(source.partyId || 'neutral', 100),
     partyName: text(source.partyName || source.partyId || 'Neutral', 140),
     status: STATUSES.has(status) ? status : 'active',
+    ...(source.godMode === true ? {godMode:true} : {}),
     canActAtZeroHitPoints: source.canActAtZeroHitPoints === true,
     experienceValue: integer(source.experienceValue),
     entrySnapshot: normalizeEncounterSnapshot(source.entrySnapshot),
@@ -102,15 +104,17 @@ export function mergeEncounterParticipantUpdates(previousParticipants = [], even
     merged.set(participant.actorId, previous ? {
       ...previous, status,
       ...(event.operation === 'add' ? {
-        partyId: participant.partyId, partyName: participant.partyName, canActAtZeroHitPoints: participant.canActAtZeroHitPoints
+        partyId: participant.partyId, partyName: participant.partyName, canActAtZeroHitPoints: participant.canActAtZeroHitPoints,
+        ...((previous.godMode || participant.godMode) ? { godMode:participant.godMode === true } : {})
       } : {})
     } : { ...participant, status });
   }
   return merged;
 }
 
-function participantStatusAfterHitPoints(participant, before, after, explicitDefeat = false) {
-  if (participant.status === 'active' && !participant.canActAtZeroHitPoints
+function participantStatusAfterHitPoints(participant, before, after, explicitDefeat = false, decisive = false) {
+  if (godModeMember(participant)) return 'active';
+  if (participant.status === 'active' && (decisive || !participant.canActAtZeroHitPoints)
     && (explicitDefeat || (Number(before) > 0 && after != null && after !== '' && Number(after) === 0))) {
     return 'defeated';
   }
@@ -120,13 +124,13 @@ function participantStatusAfterHitPoints(participant, before, after, explicitDef
   return participant.status;
 }
 
-function applyParticipantHitPoints(encounters, actorId, before, after, explicitDefeat = false) {
+function applyParticipantHitPoints(encounters, actorId, before, after, explicitDefeat = false, decisive = false) {
   const id = text(actorId, 180);
   if (!id) return;
   const encounter = [...encounters.values()].reverse().find(candidate => candidate.active && candidate.participants.has(id));
   const participant = encounter?.participants.get(id);
   if (!participant) return;
-  const status = participantStatusAfterHitPoints(participant, before, after, explicitDefeat);
+  const status = participantStatusAfterHitPoints(participant, before, after, explicitDefeat, decisive);
   if (status !== participant.status) encounter.participants.set(id, { ...participant, status });
 }
 
@@ -137,7 +141,7 @@ function applyCombatResolutionToEncounters(encounters, root) {
     // State replay gives the actor's final snapshot precedence on self-targets.
     if (resolution.targetId !== resolution.actorId || actorSnapshot?.after?.current == null) {
       applyParticipantHitPoints(encounters, resolution.targetId, targetSnapshot?.hitPointsBefore,
-        targetSnapshot?.hitPointsAfter, resolution.defeat?.occurred === true);
+        targetSnapshot?.hitPointsAfter, resolution.defeat?.occurred === true, resolution.defeat?.godMode === true);
     }
     if (actorSnapshot) applyParticipantHitPoints(encounters, resolution.actorId, actorSnapshot.before?.current, actorSnapshot.after?.current);
     for (const snapshot of resolution.herausforderungCombatSnapshots || []) {
@@ -151,8 +155,8 @@ function applyContributionToEncounters(encounters, comment) {
   const hasSegmentCombat = segments.some(segment => getSegmentCombatResolutions(segment).length || getSegmentSkillCombatResolutions(segment).length);
   const legacyResolution = hasSegmentCombat ? null : comment.combatResolution;
   if (legacyResolution) applyCombatResolutionToEncounters(encounters, legacyResolution);
-  for (const segment of segments) {
-    for (const receipt of getSegmentCombatStateReceipts(segment)) applyCombatResolutionToEncounters(encounters, receipt);
+  for (const [index,segment] of segments.entries()) {
+    for (const receipt of getSegmentCombatStateReceipts(segment,comment,index)) applyCombatResolutionToEncounters(encounters, receipt);
     if (!segment?.skillResolution?.herausforderungCombatSnapshots?.length) {
       for (const receipt of getSegmentSkillCombatResolutions(segment)) applyCombatResolutionToEncounters(encounters, receipt);
     }
@@ -296,7 +300,9 @@ export function applyCombatEncounterCommentToStateMap(states, comment = {}) {
         if (resources) initial.resources = resources.map(resource => resource.recovery === 'combat'
           ? { ...resource, current: resource.maximum } : resource);
       }
-      states.set(participant.actorId, { ...previous, ...initial,
+      const { godModeEncounterId, ...prior } = previous || {};
+      states.set(participant.actorId, { ...prior, ...initial,
+        ...(godModeMember(participant) ? {godModeEncounterId:event.encounterId} : {}),
         combatRecoveryEncounterIds: [...new Set([...combatRecoveryEncounterIds, event.encounterId])],
         encounterIds: [...new Set([...(previous?.encounterIds || []), event.encounterId])], encounterStatus: participant.status });
     });
@@ -317,8 +323,9 @@ export function applyCombatEncounterCommentToStateMap(states, comment = {}) {
     const temporaryConditions = (Array.isArray(previous.temporaryConditions) ? previous.temporaryConditions : [])
       .filter(condition => (condition.durationModel?.encounterId && condition.durationModel.encounterId !== event.encounterId)
         || !['combat', 'concentration', 'channeling'].includes(String(condition?.durationModel?.kind || '')));
+    const { godModeEncounterId, ...remaining } = previous;
     states.set(actorId, {
-      ...previous,
+      ...remaining,
       temporaryConditions,
       concentration: null,
       channeling: null,

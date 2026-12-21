@@ -31,6 +31,7 @@ export function ensureCombatEncounterDialog() {
       </header>
       <div class="combat-encounter-body">
         <nav data-combat-encounter-operations></nav>
+        <div class="bf-controls" data-field-setup hidden></div>
         <div class="combat-encounter-fields">
           <label><span>Titel</span><input data-combat-encounter-field="title" maxlength="180" value="Kampfankündigung"></label>
           <label data-combat-encounter-type><span>Kampfart</span><select data-combat-encounter-field="combat-type">${options(ENCOUNTER_TYPE_LABELS)}</select></label>
@@ -63,7 +64,7 @@ export function renderOperationButtons(active, operation) {
   host.innerHTML = operations.map(([id, label]) => `<button type="button" data-combat-encounter-action="operation" data-operation="${id}" class="${operation === id ? 'active' : ''}" aria-pressed="${operation === id}">${encounterIcon(eventLabels[id][1])}${label}</button>`).join('');
 }
 
-export function renderEncounterCandidates(candidates = [], operation = 'start') {
+export function renderEncounterCandidates(candidates = [], operation = 'start', allowGodMode = false) {
   const host = document.querySelector('[data-combat-encounter-list]');
   if (!host) return;
   if (!candidates.length) {
@@ -75,7 +76,12 @@ export function renderEncounterCandidates(candidates = [], operation = 'start') 
       ? `<select data-combat-encounter-field="status" aria-label="Kampfstatus von ${escapeMarkup(candidate.name)}">${Object.entries(ENCOUNTER_STATUS_LABELS).map(([value, label]) => `<option value="${value}"${candidate.status === value ? ' selected' : ''}>${label}</option>`).join('')}</select>`
       : `<input data-combat-encounter-field="party" aria-label="Seite von ${escapeMarkup(candidate.name)}" value="${escapeMarkup(candidate.partyName || candidate.partyId || '')}" placeholder="Seite, z. B. Draig">`;
     const checked = operation === 'end' || candidate.selected;
+    const special = allowGodMode && ['start','add'].includes(operation)
+      ? `<label class="combat-encounter-god" title="Nur für diesen Kampf. Treffer besiegen Gegner sofort. Die Figur erleidet keinen Schaden.">
+          <input type="checkbox" data-combat-encounter-field="god-mode" aria-label="GOD-Modus für ${escapeMarkup(candidate.name)}"${candidate.godMode ? ' checked' : ''}>
+          ${encounterIcon('sieg')}GOD-Modus</label>` : '';
     const runtimeDetails = [
+      candidate.godMode && !special ? 'GOD-Modus' : '',
       Number(candidate.maximumHitPoints) > 0 ? `TP ${Number(candidate.currentHitPoints) || 0}/${Number(candidate.maximumHitPoints)}` : '',
       ...(Array.isArray(candidate.conditionNames) ? candidate.conditionNames.slice(0, 3) : []),
       candidate.concentrationName ? `Konzentration: ${candidate.concentrationName}` : '',
@@ -85,7 +91,7 @@ export function renderEncounterCandidates(candidates = [], operation = 'start') 
       <input type="checkbox" data-combat-encounter-field="participant" aria-label="${escapeMarkup(candidate.name)} auswählen"${checked ? ' checked' : ''}${operation === 'end' ? ' hidden' : ''}>
       <span class="combat-encounter-portrait">${candidate.portrait ? `<img src="${escapeMarkup(candidate.portrait)}" alt="">` : escapeMarkup((candidate.name || '?').slice(0, 1))}</span>
       <span class="combat-encounter-copy"><strong>${escapeMarkup(candidate.name)}</strong><small>${escapeMarkup(candidate.title || (candidate.entityType === 'creature' ? 'Kreatur' : 'Charakter'))}</small>${runtimeDetails ? `<small class="combat-encounter-runtime">${escapeMarkup(runtimeDetails)}</small>` : ''}</span>
-      <span class="combat-encounter-control">${statusControl}</span>
+      <span class="combat-encounter-control">${statusControl}${special}</span>
     </div>`;
   }).join('');
 }
@@ -131,6 +137,8 @@ export function setEncounterMode(operation, outcome = '') {
     ? 'Wähle die Beteiligten. Gleiche Seitennamen bilden eine Partei. Die Suche durchsucht immer das gesamte Register.'
     : operation === 'end' ? 'Prüfe die Kampfstände und bestätige den Ausgang. Das Fazit erscheint als eigener Abschluss unter derselben Kampfankündigung.'
       : 'Änderungen gelten für die ausgewählten Figuren im laufenden Kampf.';
+  if (root.querySelector('[data-combat-encounter-field="god-mode"]'))
+    root.querySelector('[data-combat-encounter-hint]').textContent += ' Im GOD-Modus besiegt jeder Angriffstreffer den Gegner sofort. Die Figur trifft immer und nimmt keinen Schaden.';
 }
 
 export function setEncounterPreview(event) {

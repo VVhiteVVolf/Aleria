@@ -20,6 +20,17 @@ Die Darstellung verwendet die [Kampfzeichen](../art/kampfbogen-20261220/generati
 - **Fazit:** Ergebnis, Grund, TP bei Eintritt und Abschluss, ausgewertete Handlungen, verursachter Schaden, dokumentierte Handlungs- und Reaktionskosten, besondere Treffer/Kampfunfähigkeit und EP. Eine Mehrzielhandlung zählt als eine Handlung. Frühere Ankündigungen ohne Eintrittssnapshot zeigen unbekannte Anfangswerte ausdrücklich als „nicht erfasst“.
 - **EP:** Übungskämpfe ohne EP als Vorgabe; bewusst aktivierbar. Unentschieden und Abbruch vergeben keine Sieg-EP. Die Vorschau verwendet dieselbe Aufteilung wie der Server. Der Server ermittelt Profilwerte und das endgültige Fazit selbst.
 
+## GOD-Modus für einzelne Beteiligte
+
+Die Spielleitung kann unter **Kampf eröffnen** oder **Beteiligte verwalten → Kämpfer hinzufügen** bei einer Figur oder Kreatur **GOD-Modus** ankreuzen. Das wählt die Figur mit aus. Die Auswahl ist freiwillig und unabhängig von Stufe, Karte und Vollständigkeit des Kampfbogens. Ohne hinterlegte Waffe steht der gewöhnliche Nahkampf zur Verfügung.
+
+- Angriffe gegen die Gegenseite treffen auch bei einer natürlichen 1. Bei einem Schadenszauber verhindert eine erfolgreiche Rettung den Treffer ebenfalls nicht. Der erste Treffer setzt reguläre und temporäre TP auf 0 und markiert das Ziel als besiegt. Über den Tod entscheidet weiterhin die Spielleitung.
+- GOD-Figuren verlieren durch Angriffe, Fallen oder laufende Schadenseffekte keine TP. Der Schutz hat Vorrang, wenn zwei GOD-Figuren gegeneinander antreten. Auch eine Figur mit 0 TP kann in diesem Modus antreten.
+- Bei Flächen zählt die Seite jedes einzelnen Ziels. Für Verbündete gelten die gewöhnlichen Wirkungen. Heilung bleibt Heilung. Reichweite, Sicht, Bewegung, Aktionskosten und Reaktionsbereitschaft bleiben erhalten. Das gilt auch für [Gelegenheitsangriffe](KAMPFKARTE_ZIELE_UND_RUECKZUG.md).
+- Der Modus endet beim Ausscheiden oder mit dem Kampfabschluss. Beim erneuten Beitritt ist eine neue Wahl erforderlich. Das Charakterprofil behält seine eigenen Werte.
+
+Die Serverfunktion prüft die Rolle der Spielleitung bei der Eröffnung und beim Beitritt. Nur `admin` und `moderator` dürfen den Modus vergeben. Der Beitrag bezieht die Entscheidung aus der bestätigten Kampfliste. Die Regeln liegen in [combat-god-mode.js](../../modules/combat/combat-god-mode.js). Die [Regeltests](../../tests/combat-god-mode.test.mjs) und [Transaktionstests](../../../firebase/functions/tests/combat-god-mode.test.js) decken auch die Rücknahme und manipulierte Angaben im Wurfergebnis ab.
+
 ## Zuständigkeiten
 
 `modules/combat/combat-encounter-model.js` besitzt Ereignisse, Parteizugehörigkeit und Replay. `combat-encounter-lifecycle.js` validiert Übergänge und übernimmt Teilnehmerdaten aus ihren autoritativen Quellen. `combat-encounter-summary.js` erstellt begrenzte, deterministische Snapshots und Statistiken; `combat-encounter-outcome.js` besitzt Ergebnisbegriffe und Vorschläge.

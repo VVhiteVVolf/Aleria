@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a spread palm drawing in a flame and a snowflake together; a skull facing a pale translucent human profile; a transparent blue cuirass suspended on sparkles; a wood target with two broken arrows falling.\nRow 2 left to right: a violet spiral devouring an electric spark; a sapphire cut crystal in a flame; a closed eye covered by a dark blue hood; a glowing human head topped by battlements.\nRow 3 left to right: a shimmering straight translucent wall barring a spiked iron ball; a dark magic glyph blocked by a silver kite shield; a tiny magic blue orb sheltered inside a large clear golden sphere; a curled person rolling safely in a vivid purple glass ball.\nRow 4 left to right: two skeletal faces recoiling from golden rays; a broken jewel releasing purple sparks as a hand opens; a protective pale dome stopping a lunging snarling wolf; a vertical glowing violet barrier made of hexagons behind a soldier.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/bannkunst-v1.png",
+    "sha256": "2b9b853f82a4fbfae95c6d0124bd33df6fcd675d8c20fab4904a8724c2be7df9",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "elemente-absorbieren",
+      "motif": "a spread palm drawing in a flame and a snowflake together",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/elemente-absorbieren-v1.webp",
+      "crop": [
+        21,
+        22,
+        281,
+        289
+      ],
+      "sha256": "a403377a7e5328ada0dd0b271a67e99df89417f4cc7c2e04de725a459e5834d1"
+    },
+    {
+      "id": "schutz-vor-untoten",
+      "motif": "a skull facing a pale translucent human profile",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schutz-vor-untoten-v1.webp",
+      "crop": [
+        329,
+        23,
+        282,
+        287
+      ],
+      "sha256": "99fde5f5faee089da3b89b4c372f8f5af5554f4cd5a85c1a352a3372415830f3"
+    },
+    {
+      "id": "ruestung-des-magiers",
+      "motif": "a transparent blue cuirass suspended on sparkles",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/ruestung-des-magiers-v1.webp",
+      "crop": [
+        639,
+        23,
+        282,
+        289
+      ],
+      "sha256": "b04556ee9956b77fcff4159d943a52a2e7076870eb5f8d0af74c7d5590399194"
+    },
+    {
+      "id": "schutz-vor-geschossen",
+      "motif": "a wood target with two broken arrows falling",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schutz-vor-geschossen-v1.webp",
+      "crop": [
+        947,
+        24,
+        282,
+        288
+      ],
+      "sha256": "457e8588cf12ea77e5ab80335bd2092ed7a9843fc6b48677cd36473feb069d40"
+    },
+    {
+      "id": "magiestrudel",
+      "motif": "a violet spiral devouring an electric spark",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/magiestrudel-v1.webp",
+      "crop": [
+        20,
+        330,
+        284,
+        287
+      ],
+      "sha256": "967fdd8899ffbf0be0e071351c9a14835769b0d3cf7cf5b8001aa64c2d0c6bf1"
+    },
+    {
+      "id": "energiewiderstand",
+      "motif": "a sapphire cut crystal in a flame",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/energiewiderstand-v1.webp",
+      "crop": [
+        328,
+        330,
+        284,
+        288
+      ],
+      "sha256": "fc936ed17309a2fbefcdfab9313e8c8a494aa9fca410ff598c8546ece82d4547"
+    },
+    {
+      "id": "unauffindbarkeit",
+      "motif": "a closed eye covered by a dark blue hood",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/unauffindbarkeit-v1.webp",
+      "crop": [
+        638,
+        330,
+        283,
+        289
+      ],
+      "sha256": "a9b10142bad96f34e716a64bcffe7de0d0bc5ba40ec06b4c7f7a304ec34cfba5"
+    },
+    {
+      "id": "festung-des-geistes",
+      "motif": "a glowing human head topped by battlements",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/festung-des-geistes-v1.webp",
+      "crop": [
+        946,
+        330,
+        284,
+        289
+      ],
+      "sha256": "1f5cc1299cf89e8a3ddfcffba975cfc8a240fe7dc52aab0c1bd30539475f7d4d"
+    },
+    {
+      "id": "fortifex",
+      "motif": "a shimmering straight translucent wall barring a spiked iron ball",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/fortifex-v1.webp",
+      "crop": [
+        20,
+        637,
+        283,
+        289
+      ],
+      "sha256": "0166bec2dfe577d8e2ef83846412336707c6224afaa77f65c78c1a94761586f9"
+    },
+    {
+      "id": "zauberimmunitaet",
+      "motif": "a dark magic glyph blocked by a silver kite shield",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/zauberimmunitaet-v1.webp",
+      "crop": [
+        329,
+        636,
+        284,
+        290
+      ],
+      "sha256": "2007baecc744dcd0b1e61a6710855520c7e11ea9381f22d36feb33a6ecc1232e"
+    },
+    {
+      "id": "leichte-schutzkugel",
+      "motif": "a tiny magic blue orb sheltered inside a large clear golden sphere",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/leichte-schutzkugel-v1.webp",
+      "crop": [
+        637,
+        636,
+        283,
+        289
+      ],
+      "sha256": "edcaabc94cbb2552e3de710a86b21051216233d6c01c7fab1ce8bc4c9f16c95d"
+    },
+    {
+      "id": "widerstandskugel",
+      "motif": "a curled person rolling safely in a vivid purple glass ball",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/widerstandskugel-v1.webp",
+      "crop": [
+        946,
+        637,
+        285,
+        289
+      ],
+      "sha256": "5f2d6e623690991611cab6dc30ce9ade1c3b35dded12c9a0db15d83730660b3e"
+    },
+    {
+      "id": "untote-abwehren",
+      "motif": "two skeletal faces recoiling from golden rays",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/untote-abwehren-v1.webp",
+      "crop": [
+        19,
+        945,
+        286,
+        290
+      ],
+      "sha256": "01c3cccc8f5ad0fb3fda914fa1fbaf43a967fa61c9143a96650835daf6cadb98"
+    },
+    {
+      "id": "verzauberung-brechen",
+      "motif": "a broken jewel releasing purple sparks as a hand opens",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/verzauberung-brechen-v1.webp",
+      "crop": [
+        329,
+        946,
+        286,
+        290
+      ],
+      "sha256": "ea009d7c18fe53865ecbd72981ae7bb0ec309770bd705e86c39b9c04437d2e36"
+    },
+    {
+      "id": "lebenssperre",
+      "motif": "a protective pale dome stopping a lunging snarling wolf",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/lebenssperre-v1.webp",
+      "crop": [
+        639,
+        947,
+        283,
+        289
+      ],
+      "sha256": "ac9d08a3e8c4143bbc2df2f0ba2ab7b3753d7d588e65720cfcf746581a04b201"
+    },
+    {
+      "id": "kraftwand",
+      "motif": "a vertical glowing violet barrier made of hexagons behind a soldier",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/kraftwand-v1.webp",
+      "crop": [
+        948,
+        946,
+        282,
+        290
+      ],
+      "sha256": "b9e056d02d7d56fdbcb232138491347b486756b52d060c303433779bef1a5463"
+    }
+  ]
+}

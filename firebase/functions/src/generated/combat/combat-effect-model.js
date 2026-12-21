@@ -141,6 +141,7 @@ function affinityMatches(affinity, kinds, magical) {
 }
 
 export function resolveDamageResponse(profile = {}, { damageType = 'physisch', magical = false, weaponMaterial = '', conditions } = {}) {
+  if (profile.godMode) return { response:'immune', multiplier:0, sources:[{source:'GOD-Modus',response:'immune'}] };
   const conditionSources = conditions == null ? profile.conditions || [] : [...getCombatStoredConditions(profile), ...conditions];
   const traitAffinities = [...(profile.quirks || []), ...conditionSources].filter(q => q.active !== false)
     .flatMap(q => (q.mechanics?.damageAffinities || []).map(a => ({ ...a, source: q.name })));
@@ -155,6 +156,14 @@ export function resolveDamageResponse(profile = {}, { damageType = 'physisch', m
 }
 
 export function applyTypedCombatDamage(state = {}, amount = 0, profile = {}, options = {}) {
+  // Invulnerability wins even against a second GOD participant. An ordinary
+  // target loses exactly the two remaining HP pools, independent of reductions.
+  if (profile.godMode || options.godModeHit) {
+    const incoming = profile.godMode ? 0 : (Number(state.current) || 0) + (Number(state.temporary) || 0);
+    return { ...applyCombatDamage(state,incoming), conditions:options.conditions || profile.temporaryConditions || [],
+      rawIncoming:incoming, damageResponse:profile.godMode ? resolveDamageResponse(profile,options)
+        : {response:'normal',multiplier:1,sources:[]}, godMode:profile.godMode ? 'protected' : 'defeat' };
+  }
   const damageResponse = resolveDamageResponse(profile, options);
   const adjusted = damageResponse.response === 'resistant'
     ? Math.floor(Math.max(0, Number(amount) || 0) / 2)
@@ -167,7 +176,7 @@ export function applyTypedCombatDamage(state = {}, amount = 0, profile = {}, opt
   const bypassed = (guarded.bypassedReduction || 0) + (equipmentProtection.bypassedReduction || 0);
   const protectedAmount = Math.max(0, adjusted - guarded.reduction - equipmentProtection.reduction);
   const applied = applyBerserkSurvival(applyCombatDamage(state, protectedAmount), guarded.conditions);
-  const fireState = applyRegenerationFireExposure(applied.conditions, profile, damageKind(options.damageType), protectedAmount);
+  const fireState = applyRegenerationFireExposure(applied.conditions, profile, damageKind(options.damageType), protectedAmount, applied.after.temporary);
   return { ...applied, ...(bypassed ? { bypassedReduction: bypassed } : {}), ...(equipmentProtection.reduction > 0 ? { equipmentProtection } : {}),
     conditions: applyTenebriumExposure(fireState, profile, [damageKind(options.damageType), options.weaponMaterial], protectedAmount),
     ...(guarded.guard ? { damageGuard: guarded.guard } : {}), rawIncoming: Math.max(0, Number(amount) || 0), damageResponse };

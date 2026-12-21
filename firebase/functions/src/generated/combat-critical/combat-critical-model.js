@@ -4,6 +4,7 @@ import { grantCriticalTemporaryHitPoints } from './combat-critical-lifecycle.js'
 import { createWeaponDrop } from '../scene-items/scene-items-model.js';
 import { createPositionCondition } from '../combat-styles/martial-position-effects.js';
 import { refreshRuntimeCondition } from '../combat/combat-condition-lifecycle.js';
+import { getPhysicalConditionProtection } from '../combat/combat-condition-protection.js';
 import { getDismountSnapshot } from '../combat/combat-support-equipment.js';
 import { getStoredCriticalConsequences, getCommentCombatResolutionGroups } from '../combat/combat-resolution-tree.js';
 
@@ -11,6 +12,7 @@ export function createCriticalConsequence(resolution, { encounter, roll, id, act
   const criticalAttack = selectedAttack || getCriticalWeaponAttack(resolution);
   if (encounter?.criticalEffectsVersion !== 1 || !criticalAttack) return null;
   const failure = criticalAttack.criticalFailure === true;
+  if ((failure ? actor : target)?.godMode || (!failure && resolution.attack?.godModeProtected)) return null;
   const key = failure ? `failure:${resolution.actorId}` : `hit:${resolution.actorId}:${resolution.targetId}`;
   if (usedConsequenceKeys?.has(key)) {
     resolution.mechanicNotes = [...(resolution.mechanicNotes || []), failure
@@ -24,6 +26,12 @@ export function createCriticalConsequence(resolution, { encounter, roll, id, act
   const affected = effect.recipient === 'actor' ? actor : target;
   const result = { id, roll, version: CRITICAL_CONSEQUENCE_VERSION, dieSides: CRITICAL_CONSEQUENCE_DIE, kind: failure ? 'failure' : 'hit', name: effect.name,
     description: effect.description, actorId: affected.characterId, actorName: affected.name, encounterId: encounter.encounterId };
+  // Store the prevention with the roll. Historical consequences replay unchanged.
+  const conditions = resolution[`${effect.recipient}ConditionSnapshot`]?.after ?? affected.temporaryConditions ?? [];
+  const remaining = effect.recipient === 'target' ? resolution.targetSnapshot?.temporaryHitPointsAfter
+    : resolution.actorHitPointSnapshot?.after?.temporary;
+  const prevented = getPhysicalConditionProtection(conditions, remaining ?? affected.temporaryHitPoints, effect);
+  if (prevented) return { ...result, description: prevented, prevented };
   if (effect.disarm) {
     result.sceneItemEvent = createWeaponDrop(affected, { id, encounterId: encounter.encounterId, reason: result.kind, usedWeaponId });
     if (result.sceneItemEvent) return result;

@@ -11,13 +11,14 @@ function firestoreCopy(value, path) {
 }
 export function database(initial) {
   const data=new Map(Object.entries(copy(initial)));let id=0,queue=Promise.resolve();
-  const doc=path=>({path,id:path.split('/').at(-1)});
+  const doc=path=>({path,id:path.split('/').at(-1),
+    collection:name=>({doc:key=>doc(path+'/'+name+'/'+key)})});
   const query=source=>({...source,orderBy:(sortField,sortDirection)=>query({...source,sorts:[...(source.sorts||[]),{field:typeof sortField==='string'?sortField:'__name__',direction:sortDirection}]}),startAfter:(...cursor)=>query({...source,cursor}),limit:count=>query({...source,count})});
   return {data,doc,collection:path=>({...query({collection:path}),doc:key=>doc(`${path}/${key || `comment-${++id}`}`),where:(field,operator,value)=>query({collection:path,field,value})}),
     runTransaction(work){const task=queue.catch(()=>{}).then(async()=>{const writes=[];
       const result=await work({async get(ref){assert.equal(writes.length,0,'reads precede writes');
         const snapshot=(path,value)=>({id:path.split('/').at(-1),exists:value!=null,data:()=>copy(value)});
-        if(ref.collection){let rows=[...data].filter(([key,value])=>key.startsWith(ref.collection+'/') && (!ref.field || value[ref.field]===ref.value));
+        if(typeof ref.collection==='string'){let rows=[...data].filter(([key,value])=>key.startsWith(ref.collection+'/') && (!ref.field || value[ref.field]===ref.value));
           const compare=(first,second)=>typeof first==='string' && typeof second==='string'?first.localeCompare(second):first-second;
           const fieldValue=(row,field)=>field==='__name__'?row[0].split('/').at(-1):row[1][field];
           const sortValues=row=>(ref.sorts||[]).map(sort=>fieldValue(row,sort.field));

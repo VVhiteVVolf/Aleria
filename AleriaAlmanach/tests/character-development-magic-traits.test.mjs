@@ -60,7 +60,7 @@ test('Alle Schulen und Elemente im Punktekauf, Wechsel zwischen Trait und passiv
   assert.equal(preview.balance.traitCost, school.cost + low.cost);
   assert.equal(preview.balance.abilityCost, 0);
   assert.match(preview.balance.warnings.join(' '), /bereits abgedeckt/);
-  const spell = getLearningChoices(profile, plan, 'spell').find(e => e.id === elemental('F04').id);
+  const spell = getLearningChoices(profile, plan, 'spell').find(e => e.id === elemental('M01-1-1').id);
   assert.equal(spell.cost, 2);
   assert.match(spell.meta, /2 Mana · Affinität/);
   assert.equal(spell.mastered, false);
@@ -90,7 +90,7 @@ test('Blitz und Donner teilen eine Begabung. Freie Angabe, gemischte Magie und e
     prepared: true, rollFormula: '1d4', school: ' Illusion ' };
   assert.equal(mana(cast(personal, [fire, storm, school]).resourceCosts), 3);
   assert.equal(mana(cast(personal, [trait('schulaffinitaet-illusion')]).resourceCosts), 2);
-  assert.equal(mana(cast(elemental('F04'), [trait('feueraffinitaet')]).resourceCosts), 3);
+  assert.equal(mana(cast(elemental('M01-1-1'), [trait('feueraffinitaet')]).resourceCosts), 3);
 });
 
 test('Aktuelle und archivierte Zaubertricks behalten ihren Regelstand, Mana fällt nie unter eins', () => {
@@ -108,7 +108,7 @@ test('Aktuelle und archivierte Zaubertricks behalten ihren Regelstand, Mana fäl
 });
 
 test('Kosten stimmen in Bogen, Arsenal, Server, Hochwirken und tatsächlicher Abbuchung überein', async () => {
-  const spell = elemental('F04');
+  const spell = elemental('M01-1-1');
   const character = caster(spell, [school, fire]);
   const target = resolveCombatProfile({ id: 'ziel', name: 'Ziel', combatProfile: { hitPoints: { current: 30, maximumOverride: 30 } } });
   for (const castLevel of [1, 2, 3]) {
@@ -132,7 +132,7 @@ test('Kosten stimmen in Bogen, Arsenal, Server, Hochwirken und tatsächlicher Ab
 });
 
 test('Pakt, Aura und Ersatzzahlungen bleiben vom Mananachlass unberührt', () => {
-  const spell = elemental('F04');
+  const spell = elemental('M01-1-1');
   const options = { actionId: 'spell:' + spell.id, castLevel: 3 };
   const pact = resolveCombatProfile(caster(spell, [fire], { manaResourceId: 'pact-points' }), options);
   assert.equal(mana(pact.resourceCosts, 'pact-points'), getSpellManaCost(3));

@@ -30,7 +30,7 @@ test('eigene Zauberfassungen behalten ihre Zielgrenze auch in der autoritativen 
 });
 
 for (const revision of [1, 2]) test(`Katalogfassung ${revision}: Server berechnet jeden Archivzauber und Grad aus Einzelwürfeln erneut`, async () => {
-  for (const entry of listSpellCatalogEntries({ revision })) {
+  for (const entry of listSpellCatalogEntries({ revision, includeRetired: true })) {
     const item = createCharacterArchiveProfileItem(normalizeCharacterArchiveEntry({ kind: 'spell', name: entry.name,
       data: createCatalogSpell(entry.id, { revision }) }), 'magic.spells');
     const record = caster(item);
@@ -65,11 +65,12 @@ for (const revision of [1, 2]) test(`Katalogfassung ${revision}: Server berechne
   }
 });
 
-test('Schnellzauber und neue Grundgrade im Charakterbogen und in der serverseitigen Nachrechnung', async () => {
+test('Schnellzauber und alle Grundgrade im Charakterbogen und in der serverseitigen Nachrechnung', async () => {
   const entries = listSpellCatalogSchools().flatMap(school => listSpellCatalogEntries({ catalog: school.id }))
     .filter(spell => spell.catalog !== 'elemente' || /^G01-/.test(spell.sourceId));
-  assert.equal(entries.filter(entry => entry.level === 0).length, 71);
-  assert.equal(entries.filter(entry => entry.level > 0).length, 125);
+  assert.equal(entries.filter(entry => entry.level === 0).length, 73);
+  assert.equal(entries.filter(entry => entry.level > 0 && entry.level <= 4).length, 287);
+  assert.equal(entries.filter(entry => entry.level >= 5).length, 226);
   for (const entry of entries) {
     for (const level of [entry.level, ...entry.forms.map(form => form.level)]) await verifySpellReplay(entry, level);
   }
@@ -77,6 +78,14 @@ test('Schnellzauber und neue Grundgrade im Charakterbogen und in der serverseiti
 
 async function verifySpellReplay(entry, castLevel) {
   const record = caster(createCatalogSpell(entry.id));
+  // These spells derive their roll and reach from another known attack or the equipped weapon.
+  if (['illusion-schattenhervorrufung','illusion-grosse-schattenhervorrufung'].includes(entry.id)) {
+    record.combatProfile.magic.spells.push(createCatalogSpell('elemente-feuerball'));
+  }
+  if (entry.id === 'verzauberung-zielsicherer-schlag') {
+    record.combatProfile.weapons = [{id:'spear',name:'Speer',equipped:true,weaponType:'spear',
+      range:'Nahkampf',damageFormula:'1d8',damageType:'Stich'}];
+  }
   record.combatProfile.hitPoints.current = 40;
   const pair = resolve => {
     const actor = resolve(record, { actionId: 'spell:' + entry.id, castLevel });

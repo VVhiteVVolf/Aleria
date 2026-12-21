@@ -108,7 +108,7 @@ test('alle 31 persönlichen Zauber von Rhiannon und Freya behalten ihre Regeln n
 
 for (const revision of [1, 2]) test(`Katalogfassung ${revision}: alle Formen über Archiv, JSON, Profil, Vorschau und tatsächliches Wirken`, async () => {
   let checked = 0;
-  for (const entry of listSpellCatalogEntries({ revision })) {
+  for (const entry of listSpellCatalogEntries({ revision, includeRetired: true })) {
     const base = createCatalogSpell(entry.id, { revision });
     const archive = normalizeCharacterArchiveEntry({ kind: 'spell', name: entry.name, data: base, iconAssignmentVersion: 1 });
     const learned = createCharacterArchiveProfileItem(archive, 'magic.spells');

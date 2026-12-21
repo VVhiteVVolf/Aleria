@@ -19,7 +19,7 @@ export function renderFighter(person, { showParty = false, winner = false } = {}
   const name = person.name || 'Unbekannte Figur';
   const party = showParty && person.partyName && person.partyName !== name ? person.partyName : '';
   const status = ENCOUNTER_STATUS_LABELS[person.status];
-  const facts = [person.level != null ? `Stufe ${person.level}` : '', status].filter(Boolean).join(' · ');
+  const facts = [person.godMode ? 'GOD-Modus' : '', person.level != null ? `Stufe ${person.level}` : '', status].filter(Boolean).join(' · ');
   return `<span class="encounter-fighter" data-status="${escape(person.status)}">
     <span class="encounter-portrait" aria-hidden="true">${escape(name.slice(0, 1))}${person.portrait ? `<img alt="" decoding="async" src="${escape(person.portrait)}">` : ''}</span>
     <span class="encounter-identity">

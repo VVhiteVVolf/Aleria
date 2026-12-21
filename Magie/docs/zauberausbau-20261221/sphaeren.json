@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a golden guiding hand leading a smaller hand with a blue quill; a wise grey owl above three faces; a bright silver lance of light entering an open mind; heads at either side of a world sphere linked by a fine glowing line.\nRow 2 left to right: a head interior connecting small stars by a lightning pattern; a glowing human soul inside a large gold eye; a human profile lost in lavender clouds; a hand touching a head with a dissolving jigsaw.\nRow 3 left to right: a proud knight wearing a luminous gold laurel wreath; a fractured bronze face splitting into three conflicting expressions; a ruby magnet drawing and repelling tiny gold figures; a wolf a man and a beast bound by glowing restraints.\nRow 4 left to right: an ethereal crowned puppet master pulling the strings of a human silhouette; a small galloping horse sculpted entirely of blue water; two clapping palms with bright white shock rays; three bright purple darts with curved golden comet tails.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/sphaeren-v1.png",
+    "sha256": "209fd10b185f41dbe7586f368cbea485aac0d58f9c8a3be912057d6ed644b252",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "meister-der-fertigkeit",
+      "motif": "a golden guiding hand leading a smaller hand with a blue quill",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/meister-der-fertigkeit-v1.webp",
+      "crop": [
+        24,
+        23,
+        278,
+        281
+      ],
+      "sha256": "971a641703d6145e33d1e5d7d53e61983e19216d830f77793ecf39891b6be073"
+    },
+    {
+      "id": "eulenweisheit-der-gruppe",
+      "motif": "a wise grey owl above three faces",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/eulenweisheit-der-gruppe-v1.webp",
+      "crop": [
+        329,
+        23,
+        278,
+        280
+      ],
+      "sha256": "756c334267758514381b362af8c705660b3647de928a394aec8c1794610e443c"
+    },
+    {
+      "id": "gedankensonde",
+      "motif": "a bright silver lance of light entering an open mind",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/gedankensonde-v1.webp",
+      "crop": [
+        634,
+        23,
+        282,
+        280
+      ],
+      "sha256": "8cd009bfb027cc16f621c8cd7f8446a537824ad07ff47a7d92d230195c3697d4"
+    },
+    {
+      "id": "gedankengespraech",
+      "motif": "heads at either side of a world sphere linked by a fine glowing line",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/gedankengespraech-v1.webp",
+      "crop": [
+        941,
+        23,
+        286,
+        281
+      ],
+      "sha256": "d03ba72d120f5bd955cc9f88c3577ec47c07e9c5b681ca6037bde0b8f9a28325"
+    },
+    {
+      "id": "ueberragende-einsicht",
+      "motif": "a head interior connecting small stars by a lightning pattern",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/ueberragende-einsicht-v1.webp",
+      "crop": [
+        21,
+        333,
+        280,
+        281
+      ],
+      "sha256": "1ebe65d6a04d72220905498150474f38db018b39eba770926929bb3403245a36"
+    },
+    {
+      "id": "seelenschau",
+      "motif": "a glowing human soul inside a large gold eye",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/seelenschau-v1.webp",
+      "crop": [
+        327,
+        333,
+        280,
+        281
+      ],
+      "sha256": "7d685d0efd86efaa79e171126bfe7629ef623bcda22ff1b7d4b8c2074cd9641f"
+    },
+    {
+      "id": "gedankennebel",
+      "motif": "a human profile lost in lavender clouds",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/gedankennebel-v1.webp",
+      "crop": [
+        635,
+        332,
+        284,
+        282
+      ],
+      "sha256": "a27bca627c17e751119a7f6016b159ca6f9fe4f2cfb590eea46da4ea9040f549"
+    },
+    {
+      "id": "fluch-der-torheit",
+      "motif": "a hand touching a head with a dissolving jigsaw",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/fluch-der-torheit-v1.webp",
+      "crop": [
+        944,
+        331,
+        286,
+        284
+      ],
+      "sha256": "28c527d37ad6d55dae710d83312eacb8e5c5bec709702f62a1a541c96ea2ffa4"
+    },
+    {
+      "id": "ueberragender-heldenmut",
+      "motif": "a proud knight wearing a luminous gold laurel wreath",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/ueberragender-heldenmut-v1.webp",
+      "crop": [
+        20,
+        642,
+        281,
+        283
+      ],
+      "sha256": "94430ce226ca8dd46bbd38ca3488da5d8c1af185bb909b7d8d14e2f743488150"
+    },
+    {
+      "id": "wahnsinn",
+      "motif": "a fractured bronze face splitting into three conflicting expressions",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wahnsinn-v1.webp",
+      "crop": [
+        324,
+        642,
+        283,
+        279
+      ],
+      "sha256": "1f73e14bb12a74f07e4325189e0ffcbd56e9bc9499dcdf859bec90319b1966ea"
+    },
+    {
+      "id": "anziehung-und-abstossung",
+      "motif": "a ruby magnet drawing and repelling tiny gold figures",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/anziehung-und-abstossung-v1.webp",
+      "crop": [
+        632,
+        642,
+        286,
+        282
+      ],
+      "sha256": "94868d960cb228579e5cf35ada2f3eb888602c6b98b053fa830537a0f9fe1616"
+    },
+    {
+      "id": "massenlaehmung",
+      "motif": "a wolf a man and a beast bound by glowing restraints",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/massenlaehmung-v1.webp",
+      "crop": [
+        946,
+        642,
+        284,
+        283
+      ],
+      "sha256": "4bfad4229ca31dd8624f9b43ecdafeed5cac166f8a8756773018f78918ec8fab"
+    },
+    {
+      "id": "seelenherrschaft",
+      "motif": "an ethereal crowned puppet master pulling the strings of a human silhouette",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/seelenherrschaft-v1.webp",
+      "crop": [
+        16,
+        951,
+        287,
+        287
+      ],
+      "sha256": "4daa696fc67a0548e132c2c991b98e8d6a8df30613199993b84290a901175a14"
+    },
+    {
+      "id": "wasser-formen",
+      "motif": "a small galloping horse sculpted entirely of blue water",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wasser-formen-v1.webp",
+      "crop": [
+        324,
+        951,
+        283,
+        285
+      ],
+      "sha256": "7f934311ef75b954303c78db130fef3ce8f70c7db51068c6b1f25ba1003c9c4f"
+    },
+    {
+      "id": "donnerklatschen",
+      "motif": "two clapping palms with bright white shock rays",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/donnerklatschen-v1.webp",
+      "crop": [
+        632,
+        952,
+        285,
+        286
+      ],
+      "sha256": "69b9f80903324b8be5339993a5c649c921df95d74318d6c7616342adfde24329"
+    },
+    {
+      "id": "magisches-geschoss",
+      "motif": "three bright purple darts with curved golden comet tails",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/magisches-geschoss-v1.webp",
+      "crop": [
+        944,
+        952,
+        286,
+        284
+      ],
+      "sha256": "7ad37c5fcbdecb23f857f23828c9e273fbbd1ff113716fb3ce33e59b8a778f3a"
+    }
+  ]
+}

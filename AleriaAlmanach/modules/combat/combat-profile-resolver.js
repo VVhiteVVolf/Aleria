@@ -1,3 +1,4 @@
+import { resolveSpellDelivery } from './combat-spell-delivery.js';
 import { affinityManaCost, spellManaDiscount } from '../character-development/spell-affinities.js';
 import { createCatalogSpell } from '../spell-catalog/spell-catalog.js';
 import {
@@ -181,7 +182,9 @@ function buildCombatProfileActions(character, profile, options = {}) {
           damageFormula: formula,
           versatileDamageFormula: versatileFormula,
           damageType: technique.damageType || activeWeapon?.damageType || 'physisch',
-          range: technique.range || activeWeapon?.range || 'Nahkampf',
+          range: !technique.range || /^Waffenreichweite$/i.test(technique.range) ||
+            (/^Fernkampf$/i.test(technique.range) && /^Fernkampf\b/i.test(activeWeapon?.range))
+            ? activeWeapon?.range || 'Nahkampf' : technique.range,
           ...(['melee', 'ranged'].includes(technique.attackRange) ? { attackRange: technique.attackRange } : {}),
           properties: [activeWeapon?.properties, technique.tags].filter(Boolean).join(' · '),
           notes: [technique.description, technique.effect, technique.requirements].filter(Boolean).join('\n')
@@ -243,7 +246,7 @@ function buildCombatProfileActions(character, profile, options = {}) {
           name: ability.name,
           damageFormula: ability.rollFormula,
           damageType: ability.damageType || (isSpell ? 'Magie' : activeWeapon?.damageType || 'physisch'),
-          range: ability.range || activeWeapon?.range || '',
+          range: /^Waffenreichweite$/i.test(ability.range) ? activeWeapon?.range || 'Nahkampf' : ability.range || activeWeapon?.range || '',
           properties: ability.tags,
           notes: [ability.description, ability.requirements].filter(Boolean).join('\n')
         },
@@ -472,7 +475,7 @@ export function resolveCombatProfile(character = {}, options = {}) {
     || actions[0]
     || null;
   const { action: selectedAction, weaponGrip, supportsVersatileGrip, weaponGripBlockedReason } = resolveCombatWeaponGrip(
-    applySpellCastLevel(selectedActionBase, profile, options.castLevel), profile, options.weaponGrip);
+    resolveSpellDelivery(applySpellCastLevel(selectedActionBase, profile, options.castLevel), allActions, options.spellChoice), profile, options.weaponGrip);
   const empowered = empowerAuraAttack(selectedAction, selectedAction?.weapon || profile.weapon, options.paymentMode, profile);
   return {
     ...profile,

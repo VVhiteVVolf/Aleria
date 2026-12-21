@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: dancing enchanted chair with winglike armrests; emerald frog under falling magic sparks; small man falling upwards beside an inverted tree; bronze dragon snout breathing amber flame.\nRow 2 left to right: emerald paw print with bird wing; silvery metal armored torso; purple spiral of animal heads wolf hawk snake; glowing green apple halfway becoming a small bird.\nRow 3 left to right: poison green vapor with a skull shape; floating blue lightning golem with charged fists; corrosive green drop dissolving a steel shield; skeletal warrior wearing a battered helmet.\nRow 4 left to right: swirling orange fire cloud; hulking giant made of bones with horns; pair of crimson flying dragons in a team; dark violet spectral dragon with glowing eyes.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/meisterzauber-20261221/originals/wesen-v1.png",
+    "sha256": "bc4499528a5ed654f2c81217646d312376f8591829dfbfade7bb51f904c5752e",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "schwarm",
+      "motif": "dancing enchanted chair with winglike armrests",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/schwarm-v1.webp",
+      "crop": [
+        31,
+        32,
+        274,
+        278
+      ],
+      "sha256": "ea291823a58c1e2bfdfc6f2e560fb26afb84ce08c9d1f9ad186dde16b7353275"
+    },
+    {
+      "id": "salander",
+      "motif": "emerald frog under falling magic sparks",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/salander-v1.webp",
+      "crop": [
+        333,
+        32,
+        275,
+        279
+      ],
+      "sha256": "29485e67ef263b6de21953919c775dec9251ebb77d7ce7dbab734e80cf6ac8b7"
+    },
+    {
+      "id": "schwerkraft",
+      "motif": "small man falling upwards beside an inverted tree",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/schwerkraft-v1.webp",
+      "crop": [
+        636,
+        32,
+        279,
+        278
+      ],
+      "sha256": "79da0f43e14e2e99d24016363f8698ad66b4ab0a3122f4834d5d0cbc5948d8f2"
+    },
+    {
+      "id": "drache",
+      "motif": "bronze dragon snout breathing amber flame",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/drache-v1.webp",
+      "crop": [
+        940,
+        33,
+        279,
+        277
+      ],
+      "sha256": "619760fc158de70f4613531fa18f664d81c626af2dd52c2a6b86d00b7b49d4db"
+    },
+    {
+      "id": "tiergestalten",
+      "motif": "emerald paw print with bird wing",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/tiergestalten-v1.webp",
+      "crop": [
+        31,
+        330,
+        275,
+        279
+      ],
+      "sha256": "f26239e8576e75a0b10dd33ccdee83a5ef75c00cea4b9d67bf9a511fd248ad90"
+    },
+    {
+      "id": "eisenleib",
+      "motif": "silvery metal armored torso",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/eisenleib-v1.webp",
+      "crop": [
+        332,
+        331,
+        275,
+        280
+      ],
+      "sha256": "f55933652b2843d8ab90057dac33db5148a9e6dc141e5c9a6f8f472921b50638"
+    },
+    {
+      "id": "gestaltwandel",
+      "motif": "purple spiral of animal heads wolf hawk snake",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/gestaltwandel-v1.webp",
+      "crop": [
+        636,
+        331,
+        277,
+        278
+      ],
+      "sha256": "7f03f26c13d8feef83dd4801dc36e18571b7365d714cc06a8a0e536cc5d8733d"
+    },
+    {
+      "id": "wahre-wandlung",
+      "motif": "glowing green apple halfway becoming a small bird",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/wahre-wandlung-v1.webp",
+      "crop": [
+        941,
+        331,
+        276,
+        279
+      ],
+      "sha256": "e52aff76a6e9034a8f4372291ac9320b5432f81ed633a8c0aeb3c5c2f2b8a523"
+    },
+    {
+      "id": "todeswolke",
+      "motif": "poison green vapor with a skull shape",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/todeswolke-v1.webp",
+      "crop": [
+        29,
+        631,
+        276,
+        279
+      ],
+      "sha256": "180fcf91c18900ced09b9b0be2eed0d00ecb50b9d5993a5da939452f85f639ad"
+    },
+    {
+      "id": "sturmgeist",
+      "motif": "floating blue lightning golem with charged fists",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/sturmgeist-v1.webp",
+      "crop": [
+        331,
+        631,
+        278,
+        280
+      ],
+      "sha256": "753af1e562d4c67a0d0fbe108444db1f1201b627bddd610f9da857f995055dab"
+    },
+    {
+      "id": "saeurewolke",
+      "motif": "corrosive green drop dissolving a steel shield",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/saeurewolke-v1.webp",
+      "crop": [
+        636,
+        631,
+        278,
+        277
+      ],
+      "sha256": "5af115b0124c645b98d566b55862aa340073a5a11d82b0578cb4f32123a3c1df"
+    },
+    {
+      "id": "skelettkrieger",
+      "motif": "skeletal warrior wearing a battered helmet",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/skelettkrieger-v1.webp",
+      "crop": [
+        940,
+        631,
+        281,
+        280
+      ],
+      "sha256": "7e292e1800156fbd2b229d2aec05e2947dd576202cab6bfe29de63a236b8f8cd"
+    },
+    {
+      "id": "flammende-wolke",
+      "motif": "swirling orange fire cloud",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/flammende-wolke-v1.webp",
+      "crop": [
+        28,
+        934,
+        277,
+        279
+      ],
+      "sha256": "c1c295c28016da0c62da1fcab539420e603a4f58e177addda020615f571f3c7e"
+    },
+    {
+      "id": "knochenkoloss",
+      "motif": "hulking giant made of bones with horns",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/knochenkoloss-v1.webp",
+      "crop": [
+        332,
+        933,
+        276,
+        281
+      ],
+      "sha256": "d6a00d51dab4b3bd19218e9812b3c56c342e9ce7a5649f2f23a7897b8240057e"
+    },
+    {
+      "id": "drachenruf",
+      "motif": "pair of crimson flying dragons in a team",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/drachenruf-v1.webp",
+      "crop": [
+        635,
+        933,
+        279,
+        279
+      ],
+      "sha256": "1b589562239db553978490aeaa4480a7c92b154faf9126e027c15a6aa24dfc07"
+    },
+    {
+      "id": "schattendrache",
+      "motif": "dark violet spectral dragon with glowing eyes",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/schattendrache-v1.webp",
+      "crop": [
+        940,
+        933,
+        281,
+        282
+      ],
+      "sha256": "8efe60e57d8b31b31eeca59678e17cbfe08d8812ddc0e97de295101f864bf520"
+    }
+  ]
+}

@@ -7,6 +7,7 @@ export function containsPersistentMechanics(comment = {}) {
   return !!(
     comment.combatResolution
     || comment.combatResolutions
+    || comment.battlefield
     || comment.combatTransaction
     || comment.inventoryTransaction
     || comment.restTransaction

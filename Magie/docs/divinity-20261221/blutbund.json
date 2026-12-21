@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a small smith hammer mending a crack in a blue steel breastplate with a line of gold; a dark iron plate cuirass projecting long sharp steel spikes; a large black mosquito with translucent wings and a red drop hanging from its mouth; two crimson wrists bound by a short iron chain with a scarlet spark.\nRow 2 left to right: a dark maroon storm cloud raining large red drops into a crimson pool; a pale cupped hand drawing up a crimson spiral of blood; two skeletal hands clutching upward out of a dark red puddle; a curved white ribcage forming a protective cage around a black heart.\nRow 3 left to right: a golden war horn sounding three arcs of emerald light; a pale screaming mask with two purple jagged sound waves; golden dust outlining the silhouette of a running midnight blue person; a blue hawk eye with a long slender golden arrow flying forward.\nRow 4 left to right: a wispy mint green ghost rising from an open purple eye; a tranquil ivory head in profile with a glowing golden sun at the temple; a roaring crimson face with blazing golden eyes; two facing profiles of gold and blue people connected with one luminous silver loop.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/divinity-20261221/originals/blutbund-v1.png",
+    "sha256": "f2ee141b7d4ebe40ab66aeeb3abc5fe8c3c442f24787272a75082b6c0388e852",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "metall-flicken",
+      "motif": "a small smith hammer mending a crack in a blue steel breastplate with a line of gold",
+      "file": "Magie/assets/zauberzeichen/divinity/metall-flicken-v1.webp",
+      "crop": [
+        25,
+        32,
+        272,
+        278
+      ],
+      "sha256": "17fca4fe55f0bb3a02edc451ac09515aeac95abc4a5417dd3adda976140622e8"
+    },
+    {
+      "id": "reaktive-ruestung",
+      "motif": "a dark iron plate cuirass projecting long sharp steel spikes",
+      "file": "Magie/assets/zauberzeichen/divinity/reaktive-ruestung-v1.webp",
+      "crop": [
+        334,
+        32,
+        273,
+        278
+      ],
+      "sha256": "6f3dc42294bfa304db9780b34e0dbfff3dbfe693846167ff8d49439942b8c1c6"
+    },
+    {
+      "id": "mueckenschwarm",
+      "motif": "a large black mosquito with translucent wings and a red drop hanging from its mouth",
+      "file": "Magie/assets/zauberzeichen/divinity/mueckenschwarm-v1.webp",
+      "crop": [
+        644,
+        32,
+        272,
+        279
+      ],
+      "sha256": "8f3e5f93c0d9a26b05c134b63f992b8cd0399b351d0ada844ff1c2272891e852"
+    },
+    {
+      "id": "schmerzfesseln",
+      "motif": "two crimson wrists bound by a short iron chain with a scarlet spark",
+      "file": "Magie/assets/zauberzeichen/divinity/schmerzfesseln-v1.webp",
+      "crop": [
+        953,
+        32,
+        275,
+        278
+      ],
+      "sha256": "2f7c09b3f470564260b93c118a69b4bb16721fa8df386453e03bad36900087e7"
+    },
+    {
+      "id": "blutregen",
+      "motif": "a dark maroon storm cloud raining large red drops into a crimson pool",
+      "file": "Magie/assets/zauberzeichen/divinity/blutregen-v1.webp",
+      "crop": [
+        24,
+        341,
+        274,
+        278
+      ],
+      "sha256": "79c6de3fdb60a6991ab3389e21e78ecd52ce2acdcb1cf0df467bf75e0855f780"
+    },
+    {
+      "id": "blutsauger",
+      "motif": "a pale cupped hand drawing up a crimson spiral of blood",
+      "file": "Magie/assets/zauberzeichen/divinity/blutsauger-v1.webp",
+      "crop": [
+        334,
+        341,
+        273,
+        277
+      ],
+      "sha256": "f78717b0adaae6a7b31bef6b391bf5dda94df9c6ed33985dc73fba03bd593b9a"
+    },
+    {
+      "id": "griff-der-verhungerten",
+      "motif": "two skeletal hands clutching upward out of a dark red puddle",
+      "file": "Magie/assets/zauberzeichen/divinity/griff-der-verhungerten-v1.webp",
+      "crop": [
+        644,
+        341,
+        272,
+        278
+      ],
+      "sha256": "ee360556f9bd69e24e4b4fc7d89f21fb866dfbefaee5b48edc59ce20bb914834"
+    },
+    {
+      "id": "knochenkaefig",
+      "motif": "a curved white ribcage forming a protective cage around a black heart",
+      "file": "Magie/assets/zauberzeichen/divinity/knochenkaefig-v1.webp",
+      "crop": [
+        953,
+        342,
+        276,
+        276
+      ],
+      "sha256": "3f4cba944cb8f29be81ee82fd592204fbd82a3ef18c072538995d327c87dd273"
+    },
+    {
+      "id": "schlachtruf",
+      "motif": "a golden war horn sounding three arcs of emerald light",
+      "file": "Magie/assets/zauberzeichen/divinity/schlachtruf-v1.webp",
+      "crop": [
+        23,
+        648,
+        274,
+        279
+      ],
+      "sha256": "64fb6248a267ac7b3d1b2818ba39b2996124e5871a28cfc9295bbc3bb2545d67"
+    },
+    {
+      "id": "entsetzensschrei",
+      "motif": "a pale screaming mask with two purple jagged sound waves",
+      "file": "Magie/assets/zauberzeichen/divinity/entsetzensschrei-v1.webp",
+      "crop": [
+        334,
+        647,
+        274,
+        281
+      ],
+      "sha256": "78f9795c1812ad5a6ed89734d1e66712479fb0d9731615fb6cf4d93686f95bd1"
+    },
+    {
+      "id": "glitzerstaub",
+      "motif": "golden dust outlining the silhouette of a running midnight blue person",
+      "file": "Magie/assets/zauberzeichen/divinity/glitzerstaub-v1.webp",
+      "crop": [
+        643,
+        648,
+        273,
+        280
+      ],
+      "sha256": "822440ccd4f6b32d4df8b1efca2c078f966118a7fc78b77c5a4e6a295355e4b8"
+    },
+    {
+      "id": "weitsicht",
+      "motif": "a blue hawk eye with a long slender golden arrow flying forward",
+      "file": "Magie/assets/zauberzeichen/divinity/weitsicht-v1.webp",
+      "crop": [
+        953,
+        649,
+        281,
+        278
+      ],
+      "sha256": "2b2a21b6e1fcd0d4577e2b937894454245fca7c0e52deaad995486d45831a91c"
+    },
+    {
+      "id": "geistersicht",
+      "motif": "a wispy mint green ghost rising from an open purple eye",
+      "file": "Magie/assets/zauberzeichen/divinity/geistersicht-v1.webp",
+      "crop": [
+        22,
+        956,
+        274,
+        279
+      ],
+      "sha256": "6009ebbc0f0b150a142ee749ed86d16378a079c9903ac9d5586f6752803dae11"
+    },
+    {
+      "id": "seelenfrieden",
+      "motif": "a tranquil ivory head in profile with a glowing golden sun at the temple",
+      "file": "Magie/assets/zauberzeichen/divinity/seelenfrieden-v1.webp",
+      "crop": [
+        334,
+        956,
+        274,
+        280
+      ],
+      "sha256": "ea3add5e5ef32f75aae02bcc01fd170911dbf7d055bd130aae5a3306c713e409"
+    },
+    {
+      "id": "kampfrausch",
+      "motif": "a roaring crimson face with blazing golden eyes",
+      "file": "Magie/assets/zauberzeichen/divinity/kampfrausch-v1.webp",
+      "crop": [
+        643,
+        956,
+        275,
+        280
+      ],
+      "sha256": "a798a19247c002456616d5e382800d1d094ecad04f56e393b52902169fb6c5e9"
+    },
+    {
+      "id": "seelenverwandtschaft",
+      "motif": "two facing profiles of gold and blue people connected with one luminous silver loop",
+      "file": "Magie/assets/zauberzeichen/divinity/seelenverwandtschaft-v1.webp",
+      "crop": [
+        953,
+        957,
+        277,
+        279
+      ],
+      "sha256": "7e5d3d66d2c04f05dbceaf43c6f41be0a2a433de2268971dac0491573d81e005"
+    }
+  ]
+}

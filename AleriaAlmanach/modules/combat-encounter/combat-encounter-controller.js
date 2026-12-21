@@ -1,3 +1,5 @@
+import { canAssignGodMode } from '../combat/combat-god-mode.js';
+import { renderFieldSetup, setupField, showSceneField } from '../battlefield/field-encounter.js';
 import { deriveCombatEncounterState, getActiveCombatEncounter, normalizeCombatEncounterEvent, buildEncounterExperienceAwards } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
 import { getEncounterValidationError, prepareEncounterParticipants } from '../combat/combat-encounter-lifecycle.js?v=20260928-equipment-art-v4';
 import { buildCombatEncounterSummary } from '../combat/combat-encounter-summary.js';
@@ -71,13 +73,15 @@ function initializeOutcome() {
   dialog.summary = dialog.encounter ? buildCombatEncounterSummary({
     encounterId: dialog.encounter.encounterId, participants: roster, comments: comments(), states: dialog.states, profiles: dialog.profiles
   }) : null;
-  setEncounterStatus(suggestion ? 'Der Kampfstand legt einen Sieger nahe. Prüfe den Vorschlag vor dem Abschluss.' : 'Wähle den Ausgang des Kampfes. Es wird keine Siegerseite vorgegeben.');
+  dialog.outcomeHint = suggestion ? 'Der Kampfstand legt einen Sieger nahe. Prüfe den Vorschlag vor dem Abschluss.' : 'Wähle den Ausgang des Kampfes. Es wird keine Siegerseite vorgegeben.';
 }
 
 function renderDialog({ initial = false } = {}) {
   loadCandidates();
   renderOperationButtons(!!dialog.encounter, dialog.operation);
-  renderEncounterCandidates(dialog.candidates, dialog.operation);
+  const access = globalThis._fbAuth?.getAccess?.();
+  renderEncounterCandidates(dialog.candidates, dialog.operation, canAssignGodMode(access?.role) || access?.canModerate === true);
+  renderFieldSetup(root().querySelector('[data-field-setup]'), dialog);
   if (initial) {
     const sides = [...new Map([...(dialog.encounter?.participants.values() || [])].filter(participant => participant.partyId !== 'neutral')
       .map(participant => [participant.partyId, { id: participant.partyId, name: participant.partyName }])).values()];
@@ -85,6 +89,8 @@ function renderDialog({ initial = false } = {}) {
     field('scope').value = dialog.candidates.some(candidate => candidate.inScene) ? 'scene' : 'all';
     initializeOutcome();
   }
+  if (dialog.encounter) setEncounterStatus(dialog.operation === 'end' ? dialog.outcomeHint :
+    dialog.operation === 'add' ? 'Wähle die neuen Kämpfer und ordne ihnen eine Seite zu.' : 'Wähle aus, wer den Kampf verlässt.');
   applyFilter();
   updatePreview();
 }
@@ -111,7 +117,7 @@ function openDialog(operation, trigger) {
   renderDialog({ initial: true });
   setEncounterSubmitting(false);
   if (!encounter) setEncounterStatus('Bei der Auswahl erhält jede Figur zunächst eine eigene Seite. Passe die Namen für gemeinsame Parteien an.');
-  globalThis.activateDialog?.('combat-encounter-overlay', { initialFocus: encounter ? '[data-combat-encounter-field="outcome"]' : '[data-combat-encounter-field="title"]' });
+  globalThis.activateDialog?.('combat-encounter-overlay', { initialFocus: dialog.operation === 'end' ? '[data-combat-encounter-field="outcome"]' : encounter ? '[data-combat-encounter-field="search"]' : '[data-combat-encounter-field="title"]' });
 }
 
 function closeDialog() {
@@ -175,6 +181,7 @@ async function submitEvent() {
     const threadId = dialog.threadId;
     const result = await backend.addCombatEncounter(threadId, [labels[event.operation], event.body].filter(Boolean).join('\n\n'), '7777', {
       commentMode: 'combat-encounter', commentKind: 'combat-encounter-event', combatEncounter: event,
+      ...(dialog.battlefield ? { battlefield: dialog.battlefield } : {}),
       orderKey: globalThis.getNextCommentOrderKey?.(threadId, null) ?? Date.now()
     });
     if (result?.profileUpdates?.length) document.dispatchEvent(new CustomEvent('aleria:combat-profile-committed', { detail: { updates: result.profileUpdates } }));
@@ -210,6 +217,11 @@ document.addEventListener('click', event => {
   const trigger = event.target?.closest?.('[data-combat-encounter-action]');
   if (!trigger || dialog?.submitting) return;
   const action = trigger.dataset.combatEncounterAction;
+  if (action === 'edit-field' || action === 'view-field') showSceneField(trigger.dataset.threadId, action === 'edit-field');
+  if (dialog && ['setup-field', 'draig-field'].includes(action)) {
+    try { setupField(root(), dialog, participants, action === 'draig-field', () => { applyFilter(); updatePreview(); }); }
+    catch (error) { setEncounterStatus(error.message, 'error'); }
+  }
   if (action === 'sort') sortEncounterLedger(trigger);
   if (action === 'open') openDialog(trigger.dataset.operation, trigger);
   if (action === 'close') closeDialog();
@@ -232,10 +244,14 @@ document.addEventListener('change', event => {
   if (!dialog || dialog.submitting || !event.target?.closest?.('#combat-encounter-overlay')) return;
   const target = event.target;
   if (target.matches('[data-combat-encounter-field="scope"]')) applyFilter();
-  if (target.matches('[data-combat-encounter-field="participant"]') && target.checked) {
+  if (target.matches('[data-combat-encounter-field="participant"],[data-combat-encounter-field="god-mode"]')) {
     const row = target.closest('[data-combat-encounter-candidate]');
+    const participant = row.querySelector('[data-combat-encounter-field="participant"]');
+    const godMode = row.querySelector('[data-combat-encounter-field="god-mode"]');
+    if (target === godMode && godMode.checked) participant.checked = true;
+    if (target === participant && !participant.checked && godMode) godMode.checked = false;
     const party = row.querySelector('[data-combat-encounter-field="party"]');
-    if (party && !party.value.trim()) party.value = dialog.candidates.find(candidate => candidate.actorId === row.dataset.actorId)?.name || '';
+    if (participant.checked && party && !party.value.trim()) party.value = dialog.candidates.find(candidate => candidate.actorId === row.dataset.actorId)?.name || '';
   }
   if (target.matches('[data-combat-encounter-field="outcome"]')) {
     if (target.value === 'draw') field('end-reason').value = 'agreement';

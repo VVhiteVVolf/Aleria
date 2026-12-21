@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: blooming flower made of sharp blue icicles; a bright yellow lightning lance shattering a small blue magic crystal; a standing figure of pure orange flames raising a burning hand; a wave of white frost knocking a warrior down.\nRow 2 left to right: a hand dividing a small thundercloud and golden sun; a robed caster streaming three lightning beams from raised hands; a cloud raining burning drops on a black mountain; an ethereal green winged sprite hovering over a bandaged arm.\nRow 3 left to right: two forearms with a bright red cut knit by golden rays; a brown bear head behind three raised fists; a stone hand returning to healthy pink skin; a pair of healing green hands over three bright gold crosses.\nRow 4 left to right: an open iron trap split by a beam of white light; a golden bird soaring out of broken chains in a sunburst; a rough wooden branch twisting itself into a chair; a flexed arm in bright red dragon scales with sharp ridges.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/hohekunst-v1.png",
+    "sha256": "db62bbd7ab53f811ceae71e30bffac1976d1670dfd873fbfce51bc454b341b1a",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "eisbluete",
+      "motif": "blooming flower made of sharp blue icicles",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/eisbluete-v1.webp",
+      "crop": [
+        14,
+        25,
+        281,
+        278
+      ],
+      "sha256": "1de501e5988040a4fbe60bff8e84ca93c8dc8c300bcacecf737eb35d879fc306"
+    },
+    {
+      "id": "donnerkeil",
+      "motif": "a bright yellow lightning lance shattering a small blue magic crystal",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/donnerkeil-v1.webp",
+      "crop": [
+        328,
+        25,
+        281,
+        278
+      ],
+      "sha256": "a7f01740ce795c6a62d98edcaf92ba1cf5edbe63e0a0b1f4753972e9447a1e6b"
+    },
+    {
+      "id": "flammengestalt",
+      "motif": "a standing figure of pure orange flames raising a burning hand",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/flammengestalt-v1.webp",
+      "crop": [
+        641,
+        25,
+        281,
+        278
+      ],
+      "sha256": "6170b4f0b0754f21b78a82b2cd136624ece2c6c635bb69f38eef2a8d7d1d4917"
+    },
+    {
+      "id": "entfesselter-frost",
+      "motif": "a wave of white frost knocking a warrior down",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/entfesselter-frost-v1.webp",
+      "crop": [
+        955,
+        25,
+        281,
+        278
+      ],
+      "sha256": "799d8c50c03b501fde639a8a3601d7959ed5f2689f065590b3e38dab9fa8cbf8"
+    },
+    {
+      "id": "wetter-beherrschen",
+      "motif": "a hand dividing a small thundercloud and golden sun",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wetter-beherrschen-v1.webp",
+      "crop": [
+        14,
+        339,
+        281,
+        277
+      ],
+      "sha256": "40ac7dd1cbd76e40e6bad7738a3c57d904ab5186652d2b7be7b0a895b9c17d58"
+    },
+    {
+      "id": "blitzgewitter",
+      "motif": "a robed caster streaming three lightning beams from raised hands",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/blitzgewitter-v1.webp",
+      "crop": [
+        328,
+        339,
+        281,
+        278
+      ],
+      "sha256": "c0f066740e50a37dac452fc29ca9221251bb5388c40341771de19f48d37c4bff"
+    },
+    {
+      "id": "feuerregen",
+      "motif": "a cloud raining burning drops on a black mountain",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/feuerregen-v1.webp",
+      "crop": [
+        641,
+        339,
+        282,
+        278
+      ],
+      "sha256": "dc0ce3ee9c82125c6b9f6bfcdd3cbf6752c8065fd849f38cf065426e6d2952d6"
+    },
+    {
+      "id": "heilgeist",
+      "motif": "an ethereal green winged sprite hovering over a bandaged arm",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/heilgeist-v1.webp",
+      "crop": [
+        955,
+        339,
+        281,
+        278
+      ],
+      "sha256": "b82b75b78e4bc121d016e6ba5c8f1925ec67d1c252098548025e2e378af20ee8"
+    },
+    {
+      "id": "grosse-wundheilung",
+      "motif": "two forearms with a bright red cut knit by golden rays",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/grosse-wundheilung-v1.webp",
+      "crop": [
+        14,
+        652,
+        281,
+        278
+      ],
+      "sha256": "392059788df4b6a6c1e072a52479b0c9de65b83e3fe2595e071e0f2064cbecd5"
+    },
+    {
+      "id": "baerenkraft-der-gruppe",
+      "motif": "a brown bear head behind three raised fists",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/baerenkraft-der-gruppe-v1.webp",
+      "crop": [
+        328,
+        652,
+        281,
+        278
+      ],
+      "sha256": "794d842779d446a1740cd8523a00c8529e1204e65818337fe7fb63b741e13d27"
+    },
+    {
+      "id": "stein-zu-fleisch",
+      "motif": "a stone hand returning to healthy pink skin",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/stein-zu-fleisch-v1.webp",
+      "crop": [
+        641,
+        652,
+        282,
+        278
+      ],
+      "sha256": "b3f09251af3e007011e4b1c1d9f9a2b66dddf881b4cfe6fe95793ee590d49b94"
+    },
+    {
+      "id": "schwere-wunden-der-gruppe-heilen",
+      "motif": "a pair of healing green hands over three bright gold crosses",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schwere-wunden-der-gruppe-heilen-v1.webp",
+      "crop": [
+        955,
+        652,
+        281,
+        278
+      ],
+      "sha256": "79206e23b30a622590d6e511a56e1cff91e4a8243f9a78233b0b1949ea1183ec"
+    },
+    {
+      "id": "befreiung",
+      "motif": "an open iron trap split by a beam of white light",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/befreiung-v1.webp",
+      "crop": [
+        14,
+        966,
+        281,
+        277
+      ],
+      "sha256": "829f1bddd001b186fcf41daae0a22f6509e92d2e28c6381988386851ccc7f870"
+    },
+    {
+      "id": "ewige-freiheit",
+      "motif": "a golden bird soaring out of broken chains in a sunburst",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/ewige-freiheit-v1.webp",
+      "crop": [
+        328,
+        966,
+        281,
+        277
+      ],
+      "sha256": "d4c9eb0c5edf7ee8bbf68b3e196cd1465329495346324d5e55e1f4077ca48dee"
+    },
+    {
+      "id": "holz-formen",
+      "motif": "a rough wooden branch twisting itself into a chair",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/holz-formen-v1.webp",
+      "crop": [
+        641,
+        966,
+        281,
+        277
+      ],
+      "sha256": "04f46e8e28683ba04e70415c1437f3fcc46cb597f80787f4992c1fa965b7ff84"
+    },
+    {
+      "id": "drachenhaut",
+      "motif": "a flexed arm in bright red dragon scales with sharp ridges",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/drachenhaut-v1.webp",
+      "crop": [
+        955,
+        966,
+        281,
+        277
+      ],
+      "sha256": "b09fad07cbaad3c2f33e3540ee1a7e4b6f33890aadb79bb00205fcbd69360219"
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+import { getPhysicalConditionProtection } from './combat-condition-protection.js';
+
 // Passive creature rules are data on the sheet; only their runtime conditions
 // and per-post resource are stored on a scene instance.
 export function sanitizeRegeneration(value) {
@@ -35,7 +37,7 @@ export function getBurningArmorPenalty(profile = {}) {
     ? Number(trait.regeneration.burningArmorPenalty || 0) : 0;
 }
 
-export function applyRegenerationFireExposure(conditions, profile, damageType, incoming) {
+export function applyRegenerationFireExposure(conditions, profile, damageType, incoming, temporary) {
   const trait = getRegenerationTrait(profile);
   if (!(incoming > 0) || !/^(feuer|fire)$/i.test(String(damageType || '').trim())
     || !trait?.regeneration.blockedByBurning) return conditions;
@@ -47,6 +49,7 @@ export function applyRegenerationFireExposure(conditions, profile, damageType, i
     durationModel: { kind: 'actor-comments', remainingActorComments: 1 },
     remainingActorComments: 1, mechanics: {}
   };
+  if (getPhysicalConditionProtection(conditions, temporary, burn)) return conditions;
   return [...conditions.filter(condition => condition.id !== burn.id), burn];
 }
 

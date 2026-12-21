@@ -33,7 +33,9 @@ const condition = presetId => createManualCombatCondition(
 const wet = profile => overlayCombatHitPointState(profile, { temporaryConditions: [condition('wet')] });
 const entries = listSpellCatalogEntries();
 const cast = sourceId => {
-  const spell = createCatalogSpell(entries.find(s => s.sourceId === sourceId).id);
+  const entry = entries.find(s => s.id === sourceId || s.sourceId === sourceId);
+  assert.ok(entry, 'Aktiver Testzauber fehlt: ' + sourceId);
+  const spell = createCatalogSpell(entry.id);
   return resolveCombatProfile({ id: 'caster', name: 'Zauberin', combatProfile: {
     progression: { level: 20 }, magic: { casterTier: 'full', enabled: true, spells: [spell] }
   } }, { actionId: 'spell:' + spell.id });
@@ -49,7 +51,7 @@ const ability = (effect, duration = '') => resolveCombatProfile({
 test('Feuerempfindlichkeit greift beim Treffer, niemals beim Fehlschlag. Ein kritischer Treffer wird erst ausgewürfelt', async () => {
   assert.equal(trait('feuerempfindlich').cost, -2);
   const target = createTarget(['feuerempfindlich']);
-  const actor = cast('F04');
+  const actor = cast('elemente-feuerpfeil');
   const miss = await resolve(actor, target, 1);
   assert.ok(miss.attack.criticalFailure);
   assert.deepEqual(hits(miss), []);
@@ -74,7 +76,7 @@ test('Feuerphobie ändert nur den Rettungswurf. Feuerresistenz halbiert erst nac
   const [fire] = hits(saved);
   assert.ok(fire.roll.halvedBySave);
   assert.deepEqual([fire.roll.rawTotal, fire.roll.total, fire.applied.incoming], [6, 3, 1]);
-  const roll = await resolve(cast('F04'), target);
+  const roll = await resolve(cast('elemente-feuerpfeil'), target);
   assert.equal(roll.attack.rollMode, 'normal');
   assert.equal(hits(roll)[0].applied.incoming, 3);
   assert.equal((await resolve(cast('BL06'), target, 17)).attack.rollMode, 'normal');
@@ -82,7 +84,7 @@ test('Feuerphobie ändert nur den Rettungswurf. Feuerresistenz halbiert erst nac
 
 test('Nässe und Traits stapeln sich je Schadensart höchstens einmal. Immunität hat Vorrang', async () => {
   for (const [sourceId, suffix, incoming] of [
-    ['F04', 'feuerempfindlich', 6], ['F04', 'feueraffinitaet', 3],
+    ['elemente-feuerpfeil', 'feuerempfindlich', 6], ['elemente-feuerpfeil', 'feueraffinitaet', 3],
     ['BL05', 'blitzempfindlich', 18], ['BL05', 'blitzaffinitaet', 9],
     ['DN05', 'blitzaffinitaet', 9], ['DN05', 'schallaffinitaet', 4],
     ['DN05', 'schallempfindlich', 18]
@@ -93,9 +95,9 @@ test('Nässe und Traits stapeln sich je Schadensart höchstens einmal. Immunitä
   const immune = createTarget(['feuerempfindlich'], 'Immun', {
     damageAffinities: [{ damageType: 'fire', response: 'immune' }]
   });
-  assert.equal(hits(await resolve(cast('F04'), wet(immune)))[0].applied.incoming, 0);
+  assert.equal(hits(await resolve(cast('elemente-feuerpfeil'), wet(immune)))[0].applied.incoming, 0);
   const inactive = createTarget([], 'Inaktiv', { quirks: [{ ...trait('feuerempfindlich'), active: false }] });
-  assert.equal(hits(await resolve(cast('F04'), inactive))[0].applied.incoming, 6);
+  assert.equal(hits(await resolve(cast('elemente-feuerpfeil'), inactive))[0].applied.incoming, 6);
 });
 
 test('Blitzbahn wird einmal bezahlt. Nässe, Rettung und Abwehr werden pro Ziel ermittelt', async () => {

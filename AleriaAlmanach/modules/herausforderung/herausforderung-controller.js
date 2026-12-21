@@ -110,7 +110,7 @@ function importDraft(event, issues) {
   draftAudience = normalizeChallengeAudience(event.audience);
   draftTargetActor = normalizeChallengeTarget(event.targetActor);
   draftCombatBound = event.combatBound;
-  ensureElementEditor(root).set(event, { prepared: !!preparedElementId });
+  ensureElementEditor(root).set(event, { prepared: !!preparedElementId, published:!!editingComment && !preparedElementId });
   operationId = crypto.randomUUID();
   submittedDraft = '';
   renderDialog();
@@ -278,7 +278,8 @@ async function submitEvent() {
   if (!published) return;
   const edited = !!editingComment;
   closeDialog();
-  globalThis.showAppStatus?.(edited ? 'Die Änderungen wurden gespeichert.' : event.activation.phase
+  globalThis.showAppStatus?.(edited ? 'Die Änderungen wurden gespeichert.' : event.activation.field && event.activation.enabled
+    ? 'Das Szenenelement ist auf der Karte vorbereitet.' : event.activation.phase
     ? `Der Eintrag ist für Phase ${event.activation.phase} vorbereitet.` : 'Die Herausforderung wurde veröffentlicht.', 'success');
   try {
     await globalThis.loadCommentsIntoPage?.(threadId, true, edited ? {} : { page: 'last' });

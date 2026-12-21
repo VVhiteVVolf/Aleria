@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "elementarismus-glutfunke",
+    "sourceId": "F01",
+    "name": "Glutfunke",
+    "level": 0,
+    "entscheidung": "behalten",
+    "grund": "Zunder entzünden oder ein einzelnes Ziel treffen."
+  },
+  {
+    "id": "elementarismus-herdhauch",
+    "sourceId": "F02",
+    "name": "Herdhauch",
+    "level": 0,
+    "entscheidung": "behalten",
+    "grund": "Eine messbare Wassermenge erwärmen oder Kleidung trocknen."
+  },
+  {
+    "id": "elementarismus-flammenlenkung",
+    "sourceId": "F03",
+    "name": "Flammenlenkung",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Ein bestehendes Feuer umlenken, etwa vom Vorhang auf Stein."
+  },
+  {
+    "id": "elementarismus-funkenlanze",
+    "sourceId": "F04",
+    "name": "Funkenlanze",
+    "level": 1,
+    "entscheidung": "ausgesondert",
+    "grund": "Die neue Pfeilreihe deckt dieselbe Einzelzielrolle und dieselbe Zunder-Anwendung ab.",
+    "ersatz": "Feuerpfeil"
+  },
+  {
+    "id": "elementarismus-aschenbiss",
+    "sourceId": "F05",
+    "name": "Aschenbiss",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Ein Nahkampftreffer löst eine Gegenreaktion aus."
+  },
+  {
+    "id": "elementarismus-glutsiegel",
+    "sourceId": "F06",
+    "name": "Glutsiegel",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Eine einzelne Fläche mit einer sichtbaren Falle sichern."
+  },
+  {
+    "id": "elementarismus-feuerdaempfung",
+    "sourceId": "F07",
+    "name": "Feuerdämpfung",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Unmittelbar eintreffenden Feuerschaden verringern."
+  },
+  {
+    "id": "elementarismus-schmiedeglut",
+    "sourceId": "F08",
+    "name": "Schmiedeglut",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Begrenzte Menge Metall erhitzen, auch an Ausrüstung."
+  },
+  {
+    "id": "elemente-feuerball",
+    "sourceId": "F15",
+    "name": "Feuerball",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Früh verfügbare, skalierbare Feuerfläche um einen Zielpunkt."
+  },
+  {
+    "id": "elemente-waermemantel",
+    "sourceId": "F19",
+    "name": "Wärmemantel",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Eine lebende Person bei bis zu −10 °C schützen. Herdhauch trocknet nur Kleidung."
+  },
+  {
+    "id": "elementarismus-aschenacker",
+    "sourceId": "F11",
+    "name": "Aschenacker",
+    "level": 3,
+    "entscheidung": "ausgesondert",
+    "grund": "Ein Viertelstundenritual allein zum Verbrennen abgestorbener Pflanzen rechtfertigt Grad 3 nicht.",
+    "ersatz": "Brennende Hände"
+  },
+  {
+    "id": "elemente-brandgasse",
+    "sourceId": "F16",
+    "name": "Brandgasse",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Bodennaher Angriff auf einer Geraden."
+  },
+  {
+    "id": "elemente-glutpfeil",
+    "sourceId": "F17",
+    "name": "Glutpfeil",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Mehr Reichweite und größere Würfel als der Feuerpfeil. Die Glutform reicht bis Grad 5."
+  },
+  {
+    "id": "elemente-flammenkrone",
+    "sourceId": "F18",
+    "name": "Flammenkrone",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Angreifer unmittelbar um den Zaubernden treffen."
+  },
+  {
+    "id": "elemente-glutbruecke",
+    "sourceId": "F20",
+    "name": "Glutbrücke",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Bodenfeuer für eine Rettungsgasse teilen."
+  },
+  {
+    "id": "elementarismus-brandgasse",
+    "sourceId": "F10",
+    "name": "Große Brandgasse",
+    "level": 5,
+    "entscheidung": "behalten",
+    "grund": "Großer, geradliniger Bodenangriff mit eigener Kostenstaffel."
+  },
+  {
+    "id": "elementarismus-flammenwall",
+    "sourceId": "F12",
+    "name": "Flammenwall",
+    "level": 5,
+    "entscheidung": "behalten",
+    "grund": "Einen Durchgang über mehrere Beiträge mit Feuer sperren."
+  },
+  {
+    "id": "elementarismus-feuerball",
+    "sourceId": "F09",
+    "name": "Großer Feuerball",
+    "level": 7,
+    "entscheidung": "behalten",
+    "grund": "Eigener Flächenangriff für die Grade 7 bis 9."
+  },
+  {
+    "id": "elementarismus-flammenkrone",
+    "sourceId": "F13",
+    "name": "Große Flammenkrone",
+    "level": 7,
+    "entscheidung": "behalten",
+    "grund": "Großflächiger einmaliger Angriff um den eigenen Standort."
+  },
+  {
+    "id": "elementarismus-grosser-brandkreis",
+    "sourceId": "F14",
+    "name": "Großer Brandkreis",
+    "level": 8,
+    "entscheidung": "behalten",
+    "grund": "Vorwarnzeit erlaubt die Flucht aus dem Brandkreis."
+  },
+  {
+    "id": "elementarismus-tropfengriff",
+    "sourceId": "W01",
+    "name": "Tropfengriff",
+    "level": 0,
+    "entscheidung": "behalten",
+    "grund": "Wasser beim Umfüllen bis zu drei Meter bewegen."
+  },
+  {
+    "id": "elementarismus-reiffinger",
+    "sourceId": "W02",
+    "name": "Reiffinger",
+    "level": 0,
+    "entscheidung": "behalten",
+    "grund": "Kleine Oberfläche vereisen oder mit Kälte treffen."
+  },
+  {
+    "id": "elementarismus-quellwasser",
+    "sourceId": "W03",
+    "name": "Quellwasser",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Trinkwasservorrat bis 20 Liter ergänzen."
+  },
+  {
+    "id": "elementarismus-klarwasser",
+    "sourceId": "W04",
+    "name": "Klarwasser",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Größere Mengen vorhandenen Wassers aufbereiten."
+  },
+  {
+    "id": "elementarismus-wasserpeitsche",
+    "sourceId": "W05",
+    "name": "Wasserpeitsche",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Greift auf kürzere Distanz als der Wasserpfeil an und zieht das Ziel heran."
+  },
+  {
+    "id": "elementarismus-eisgleit",
+    "sourceId": "W06",
+    "name": "Eisgleit",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Einen nassen Boden gezielt zur Rutschfläche machen."
+  },
+  {
+    "id": "elementarismus-wasseratmung",
+    "sourceId": "W07",
+    "name": "Wasseratmung",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Zwei Tauchern das Atmen ermöglichen."
+  },
+  {
+    "id": "elementarismus-wellenritt",
+    "sourceId": "W08",
+    "name": "Wellenritt",
+    "level": 2,
+    "entscheidung": "ausgesondert",
+    "grund": "Der kurze Gang auf ruhigem Wasser ist bereits durch Festes Wasser abgedeckt. Im Wasserzweig fehlte ein frühes Geschoss.",
+    "ersatz": "Wasserpfeil"
+  },
+  {
+    "id": "elementarismus-brandungswehr",
+    "sourceId": "W09",
+    "name": "Brandungswehr",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Einen nahenden Treffer abfangen."
+  },
+  {
+    "id": "elementarismus-stroemungsgriff",
+    "sourceId": "W10",
+    "name": "Strömungsgriff",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Schwimmer oder Treibgut per Strömung versetzen."
+  },
+  {
+    "id": "elemente-eislanze",
+    "sourceId": "W15",
+    "name": "Eislanze",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Kälteangriff auf ein einzelnes Ziel aus der Entfernung."
+  },
+  {
+    "id": "elemente-flutstoss",
+    "sourceId": "W16",
+    "name": "Flutstoß",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Eine Welle nach vorn durch die Gegner schicken."
+  },
+  {
+    "id": "elemente-hagelschauer",
+    "sourceId": "W17",
+    "name": "Hagelschauer",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Eng begrenzten Hagelschlag auf einen Zielpunkt richten."
+  },
+  {
+    "id": "elemente-eispanzer",
+    "sourceId": "W19",
+    "name": "Eispanzer",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Kurzzeitig einen Treffer mit Eis abfangen."
+  },
+  {
+    "id": "elementarismus-eiswall",
+    "sourceId": "W12",
+    "name": "Eiswall",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Ein Hindernis mit zerstörbaren Abschnitten errichten."
+  },
+  {
+    "id": "elemente-frostfaecher",
+    "sourceId": "W18",
+    "name": "Frostfächer",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Mehrere Gegner in einem Kegel erreichen."
+  },
+  {
+    "id": "elemente-wassersteg",
+    "sourceId": "W20",
+    "name": "Wassersteg",
+    "level": 4,
+    "entscheidung": "ausgesondert",
+    "grund": "Für nur drei Beiträge und sechs Meter Weg wiederholt der Steg eine günstigere Fortbewegung. Die Wand bietet echte Deckung gegen Feuer.",
+    "ersatz": "Wasserwand"
+  },
+  {
+    "id": "elementarismus-eislanze",
+    "sourceId": "W11",
+    "name": "Große Eislanze",
+    "level": 6,
+    "entscheidung": "behalten",
+    "grund": "Eigener starker Eisdorn für höhere Grade."
+  },
+  {
+    "id": "elementarismus-flussgebot",
+    "sourceId": "W14",
+    "name": "Flussgebot",
+    "level": 6,
+    "entscheidung": "behalten",
+    "grund": "Die Strömung eines Gewässers längerfristig verändern."
+  },
+  {
+    "id": "elementarismus-flutstoss",
+    "sourceId": "W13",
+    "name": "Großer Flutstoß",
+    "level": 7,
+    "entscheidung": "behalten",
+    "grund": "Breite Welle mit vorhandenem Gewässer als Voraussetzung."
+  },
+  {
+    "id": "elementarismus-windfinger",
+    "sourceId": "L01",
+    "name": "Windfinger",
+    "level": 0,
+    "entscheidung": "behalten",
+    "grund": "Leichte Objekte aus sicherer Entfernung bewegen."
+  },
+  {
+    "id": "elementarismus-windfluestern",
+    "sourceId": "L02",
+    "name": "Windflüstern",
+    "level": 0,
+    "entscheidung": "behalten",
+    "grund": "Kurze vertrauliche Mitteilung an einen sichtbaren Ort senden."
+  },
+  {
+    "id": "elementarismus-federfall",
+    "sourceId": "L03",
+    "name": "Federfall",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Sturz unmittelbar abfangen."
+  },
+  {
+    "id": "elementarismus-luftlanze",
+    "sourceId": "L04",
+    "name": "Luftlanze",
+    "level": 1,
+    "entscheidung": "ausgesondert",
+    "grund": "Die bisherige 2W6-Lanze geht in der gemeinsamen Geschossstaffel auf.",
+    "ersatz": "Windpfeil"
+  },
+  {
+    "id": "elementarismus-boeenabwehr",
+    "sourceId": "L05",
+    "name": "Böenabwehr",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Im richtigen Moment die RK gegen ein Geschoss erhöhen."
+  },
+  {
+    "id": "elementarismus-sturmstoss",
+    "sourceId": "L06",
+    "name": "Sturmstoß",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Gegner und Luft auf einer festgelegten Bahn verschieben."
+  },
+  {
+    "id": "elementarismus-tragender-aufwind",
+    "sourceId": "L07",
+    "name": "Tragender Aufwind",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Auch Lasten bis 150 kg anheben."
+  },
+  {
+    "id": "elementarismus-atemkugel",
+    "sourceId": "L08",
+    "name": "Atemkugel",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Eine Person mit einer örtlichen Luftreserve versorgen."
+  },
+  {
+    "id": "elemente-windsichel",
+    "sourceId": "L11",
+    "name": "Windsichel",
+    "level": 2,
+    "entscheidung": "ausgesondert",
+    "grund": "Die Luftkante verdoppelt das einzelne 3W6-Windgeschoss auf Grad 2.",
+    "ersatz": "Windpfeil"
+  },
+  {
+    "id": "elemente-windtritt",
+    "sourceId": "L14",
+    "name": "Windtritt",
+    "level": 2,
+    "entscheidung": "ausgesondert",
+    "grund": "Der Sprunggewinn fällt kleiner aus als beim günstigeren Sprung. Der neue Windzauber kontrolliert fliegende Ziele.",
+    "ersatz": "Erdung"
+  },
+  {
+    "id": "elementarismus-sturmflug",
+    "sourceId": "L09",
+    "name": "Sturmflug",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Sich selbst oder ein anderes Wesen fliegen lassen."
+  },
+  {
+    "id": "elemente-druckstoss",
+    "sourceId": "L12",
+    "name": "Druckstoß",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Wuchtangriff im Kegel ohne Ortswechsel."
+  },
+  {
+    "id": "elemente-luftschirm",
+    "sourceId": "L15",
+    "name": "Luftschirm",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Einen bereits angekündigten Wuchttreffer mindern."
+  },
+  {
+    "id": "elemente-sturmfront",
+    "sourceId": "L13",
+    "name": "Sturmfront",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Angriff entlang einer schmalen Front."
+  },
+  {
+    "id": "elemente-luftkorridor",
+    "sourceId": "L16",
+    "name": "Luftkorridor",
+    "level": 4,
+    "entscheidung": "ausgesondert",
+    "grund": "Nur dünnen Rauch zu verdrängen ist auf Grad 4 unverhältnismäßig. Der Wall hält auch Schüsse und Gase ab.",
+    "ersatz": "Windwall"
+  },
+  {
+    "id": "elementarismus-windherrschaft",
+    "sourceId": "L10",
+    "name": "Windherrschaft",
+    "level": 5,
+    "entscheidung": "behalten",
+    "grund": "Die Windrichtung in 20 m Umkreis vorgeben."
+  },
+  {
+    "id": "elemente-knisterknall",
+    "sourceId": "DN03",
+    "name": "Knisterknall",
+    "level": 0,
+    "entscheidung": "behalten",
+    "grund": "Einzelner, schwacher Donnerangriff ohne Vorbereitung."
+  },
+  {
+    "id": "elementarismus-donnerstoss",
+    "sourceId": "DN01",
+    "name": "Donnerstoß",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Kurzer Kegelangriff für Nahkampfdistanz."
+  },
+  {
+    "id": "elemente-resonanzton",
+    "sourceId": "DN04",
+    "name": "Resonanzton",
+    "level": 1,
+    "entscheidung": "ausgesondert",
+    "grund": "Risse erkennen, die bereits sichtbar sind, hat zu wenig Nutzen für einen eigenen Grad-1-Zauber.",
+    "ersatz": "Donnerschlag"
+  },
+  {
+    "id": "elemente-schallbolzen",
+    "sourceId": "DN05",
+    "name": "Schallbolzen",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Referenz für die Schadensstaffel der neuen Geschosse."
+  },
+  {
+    "id": "elemente-hallabwehr",
+    "sourceId": "DN07",
+    "name": "Hallabwehr",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Unmittelbare Abwehr eines Schalltreffers."
+  },
+  {
+    "id": "elemente-donnerkuppel",
+    "sourceId": "DN06",
+    "name": "Donnerkuppel",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Begrenzte Druckwelle an einem Zielpunkt."
+  },
+  {
+    "id": "elemente-gegenknall",
+    "sourceId": "DN08",
+    "name": "Gegenknall",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Gegenangriff nach einem Nahkampftreffer."
+  },
+  {
+    "id": "elemente-schallbrecher",
+    "sourceId": "DN09",
+    "name": "Schallbrecher",
+    "level": 3,
+    "entscheidung": "ausgesondert",
+    "grund": "Die unklare Hörgrenze konkurriert mit Silentium. Die neue Barriere trennt Sicht und Bewegung eindeutig.",
+    "ersatz": "Sandwand"
+  },
+  {
+    "id": "elemente-resonanzlanze",
+    "sourceId": "DN10",
+    "name": "Resonanzlanze",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Präziser Einzelangriff mit höherer Reichweite als der Schallbolzen."
+  },
+  {
+    "id": "elemente-halllinie",
+    "sourceId": "DN11",
+    "name": "Halllinie",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Gegner in einer geraden Linie treffen."
+  },
+  {
+    "id": "elemente-druckmantel",
+    "sourceId": "DN12",
+    "name": "Druckmantel",
+    "level": 5,
+    "entscheidung": "behalten",
+    "grund": "Ein Vorrat von 18 Punkten fängt wiederholte Treffer ab."
+  },
+  {
+    "id": "elementarismus-donnerkuppel",
+    "sourceId": "DN02",
+    "name": "Große Donnerkuppel",
+    "level": 6,
+    "entscheidung": "behalten",
+    "grund": "Stärkere Flächenform mit eigenen Aktionskosten."
+  },
+  {
+    "id": "elemente-donnerkranz",
+    "sourceId": "DN13",
+    "name": "Donnerkranz",
+    "level": 6,
+    "entscheidung": "behalten",
+    "grund": "Angreifer ringsum mit einem Schallkranz treffen."
+  },
+  {
+    "id": "elemente-grosser-resonanzbruch",
+    "sourceId": "DN14",
+    "name": "Großer Resonanzbruch",
+    "level": 8,
+    "entscheidung": "behalten",
+    "grund": "Sichtbare Druckwelle mit Zeit zum Ausweichen."
+  },
+  {
+    "id": "elemente-kontaktfunke",
+    "sourceId": "BL03",
+    "name": "Kontaktfunke",
+    "level": 0,
+    "entscheidung": "behalten",
+    "grund": "Angriff durch unmittelbare Berührung."
+  },
+  {
+    "id": "elemente-ladungsgriff",
+    "sourceId": "BL04",
+    "name": "Ladungsgriff",
+    "level": 1,
+    "entscheidung": "ausgesondert",
+    "grund": "Das Anziehen von Staub und Papier aus zehn Zentimetern ist keine ganze Aktion auf Grad 1 wert.",
+    "ersatz": "Blitzgriff"
+  },
+  {
+    "id": "elemente-blitzpfeil",
+    "sourceId": "BL05",
+    "name": "Blitzpfeil",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Referenz für Reichweite und Kosten der neuen Geschosse."
+  },
+  {
+    "id": "elemente-blitzbahn",
+    "sourceId": "BL06",
+    "name": "Blitzbahn",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Blitzschaden in einer schmalen Linie."
+  },
+  {
+    "id": "elementarismus-blitzfang",
+    "sourceId": "BL02",
+    "name": "Blitzfang",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Eingehende Elektrizität über Bodenkontakt ableiten."
+  },
+  {
+    "id": "elemente-funkenkreis",
+    "sourceId": "BL07",
+    "name": "Funkenkreis",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Elektrische Entladung um den eigenen Standort."
+  },
+  {
+    "id": "elemente-rueckentladung",
+    "sourceId": "BL08",
+    "name": "Rückentladung",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Nach erlittenem Nahkampftreffer zurückschlagen."
+  },
+  {
+    "id": "elemente-blitzruf",
+    "sourceId": "BL09",
+    "name": "Blitzruf",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Eine vorhandene Gewitterwolke zum Angriff nutzen."
+  },
+  {
+    "id": "elemente-gabelblitz",
+    "sourceId": "BL10",
+    "name": "Gabelblitz",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Zwei verschiedene Ziele mit einer Entladung treffen."
+  },
+  {
+    "id": "elemente-erdungsanker",
+    "sourceId": "BL11",
+    "name": "Erdungsanker",
+    "level": 5,
+    "entscheidung": "behalten",
+    "grund": "Schutzvorrat gegen mehrere Blitztreffer."
+  },
+  {
+    "id": "elemente-blitzlanze",
+    "sourceId": "BL12",
+    "name": "Blitzlanze",
+    "level": 6,
+    "entscheidung": "behalten",
+    "grund": "Einen einzelnen starken Blitz bündeln."
+  },
+  {
+    "id": "elementarismus-blitzbahn",
+    "sourceId": "BL01",
+    "name": "Große Blitzbahn",
+    "level": 7,
+    "entscheidung": "behalten",
+    "grund": "Langer geradliniger Angriff mit eigener Kostenstaffel."
+  },
+  {
+    "id": "elemente-kettenblitz",
+    "sourceId": "BL13",
+    "name": "Kettenblitz",
+    "level": 7,
+    "entscheidung": "behalten",
+    "grund": "Auf bis zu drei verschiedene Ziele überspringen."
+  },
+  {
+    "id": "elemente-gewittersturz",
+    "sourceId": "BL14",
+    "name": "Gewittersturz",
+    "level": 8,
+    "entscheidung": "behalten",
+    "grund": "Die Ladungswolke kündigt die Gefahrenzone an."
+  },
+  {
+    "id": "elementarismus-erdtasten",
+    "sourceId": "E01",
+    "name": "Erdtasten",
+    "level": 0,
+    "entscheidung": "behalten",
+    "grund": "Bewegungen über den gemeinsamen Boden wahrnehmen."
+  },
+  {
+    "id": "elementarismus-kieselstoss",
+    "sourceId": "E02",
+    "name": "Kieselstoß",
+    "level": 0,
+    "entscheidung": "behalten",
+    "grund": "Einzelzielangriff mit einem kleinen vorhandenen Stein."
+  },
+  {
+    "id": "elementarismus-erdgriff",
+    "sourceId": "E03",
+    "name": "Erdgriff",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Ein Wesen am Boden festhalten."
+  },
+  {
+    "id": "elementarismus-lehmform",
+    "sourceId": "E04",
+    "name": "Lehmform",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Kleine Mengen lockeren Materials bearbeiten."
+  },
+  {
+    "id": "elementarismus-erdschirm",
+    "sourceId": "E05",
+    "name": "Erdschirm",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Einzelnen Treffer mit einer Erdplatte abfangen."
+  },
+  {
+    "id": "elementarismus-bodenwelle",
+    "sourceId": "E06",
+    "name": "Bodenwelle",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Kurze Welle durch eine Gruppe am Boden senden."
+  },
+  {
+    "id": "elementarismus-schotterpfad",
+    "sourceId": "E07",
+    "name": "Schotterpfad",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Einen von Geröll bedeckten Weg räumen oder erschweren."
+  },
+  {
+    "id": "elementarismus-steinfaust",
+    "sourceId": "E08",
+    "name": "Steinfaust",
+    "level": 2,
+    "entscheidung": "ausgesondert",
+    "grund": "Ein einzelner 3W6-Stein ohne Folgeeffekt wird durch die zweite Pfeilform abgedeckt.",
+    "ersatz": "Steinpfeil"
+  },
+  {
+    "id": "elemente-splitterfaecher",
+    "sourceId": "E16",
+    "name": "Splitterfächer",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Kleine Splitter im Fächer verschießen."
+  },
+  {
+    "id": "elemente-kieselhaut",
+    "sourceId": "E18",
+    "name": "Kieselhaut",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Kostengünstiger Schutzvorrat für frühe Grade."
+  },
+  {
+    "id": "elementarismus-steinhaut",
+    "sourceId": "E09",
+    "name": "Steinhaut",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Größerer, ausdrücklich begrenzter Schutzvorrat."
+  },
+  {
+    "id": "elementarismus-stein-formen",
+    "sourceId": "E10",
+    "name": "Stein formen",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Bis zu einem Kubikmeter massiven Stein umformen."
+  },
+  {
+    "id": "elemente-felslanze",
+    "sourceId": "E15",
+    "name": "Felslanze",
+    "level": 3,
+    "entscheidung": "ausgesondert",
+    "grund": "Der einzelne Treffer für 4W6 Stich ist bereits die dritte Pfeilform. Die Große Felslanze behält ihre eigene Wirkung gegen Hindernisse.",
+    "ersatz": "Steinpfeil"
+  },
+  {
+    "id": "elemente-steintritt",
+    "sourceId": "E19",
+    "name": "Steintritt",
+    "level": 3,
+    "entscheidung": "ausgesondert",
+    "grund": "Die einzelne, kleine Stufe ist schon mit Stein formen möglich. Erdsäulen können mehrere Wesen anheben.",
+    "ersatz": "Erdsäulen"
+  },
+  {
+    "id": "elementarismus-steinwall",
+    "sourceId": "E12",
+    "name": "Steinwall",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Längere Barriere mit definierten Maßen."
+  },
+  {
+    "id": "elemente-geroellsturz",
+    "sourceId": "E17",
+    "name": "Geröllsturz",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Herabfallende Steine auf eine Zielzone lenken."
+  },
+  {
+    "id": "elemente-felsriegel",
+    "sourceId": "E20",
+    "name": "Felsriegel",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Einzelne Öffnung mit einer Steinplatte verschließen."
+  },
+  {
+    "id": "elementarismus-felslanze",
+    "sourceId": "E11",
+    "name": "Große Felslanze",
+    "level": 5,
+    "entscheidung": "behalten",
+    "grund": "Eignet sich auch für Strukturschaden an Hindernissen."
+  },
+  {
+    "id": "elementarismus-erde-bewegen",
+    "sourceId": "E13",
+    "name": "Erde bewegen",
+    "level": 5,
+    "entscheidung": "behalten",
+    "grund": "Bauarbeiten in lockerem Boden auf bis zu 30 × 30 m."
+  },
+  {
+    "id": "elementarismus-erdbeben",
+    "sourceId": "E14",
+    "name": "Erdbeben",
+    "level": 8,
+    "entscheidung": "behalten",
+    "grund": "Angekündigtes Beben mit Zeit für Gegenmaßnahmen."
+  },
+  {
+    "id": "elementarismus-taunetz",
+    "sourceId": "Z01",
+    "name": "Taunetz",
+    "level": 1,
+    "entscheidung": "ausgesondert",
+    "grund": "Nass hat hier keine eigene Schadens- oder Bewegungsfolge. Der Strahl liefert stattdessen eine definierte Verlangsamung.",
+    "ersatz": "Froststrahl"
+  },
+  {
+    "id": "elementarismus-nebelschleier",
+    "sourceId": "Z02",
+    "name": "Nebelschleier",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Sicht in einem festen Gebiet unterbrechen."
+  },
+  {
+    "id": "elementarismus-dampfstoss",
+    "sourceId": "Z03",
+    "name": "Dampfstoß",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Aus vorhandenem Wasser einen heißen Dampfstoß erzeugen."
+  },
+  {
+    "id": "elementarismus-schlammfessel",
+    "sourceId": "Z04",
+    "name": "Schlammfessel",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Boden und Wasser zur Fessel verbinden."
+  },
+  {
+    "id": "elementarismus-frostsprengung",
+    "sourceId": "Z05",
+    "name": "Frostsprengung",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Über eine wassergefüllte Ritze Gestein aufbrechen."
+  },
+  {
+    "id": "elementarismus-aschennebel",
+    "sourceId": "Z07",
+    "name": "Aschennebel",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Sichtblockade und Hitze in derselben Zone."
+  },
+  {
+    "id": "elementarismus-schlammbrand",
+    "sourceId": "Z08",
+    "name": "Schlammbrand",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Vorhandener Schlamm wird zu einer klar begrenzten Schadenszone."
+  },
+  {
+    "id": "elementarismus-blitzruf",
+    "sourceId": "Z06",
+    "name": "Großer Blitzruf",
+    "level": 5,
+    "entscheidung": "behalten",
+    "grund": "Einen Blitz unter freiem Himmel herabrufen."
+  },
+  {
+    "id": "elementarismus-hagelsturm",
+    "sourceId": "Z09",
+    "name": "Großer Hagelsturm",
+    "level": 6,
+    "entscheidung": "behalten",
+    "grund": "Große Hagelfläche mit eigener Kostenstaffel."
+  },
+  {
+    "id": "elementarismus-auge-des-unwetters",
+    "sourceId": "Z12",
+    "name": "Auge des Unwetters",
+    "level": 6,
+    "entscheidung": "behalten",
+    "grund": "Bei Sturm einen festen Schutzraum schaffen und schwächere Wettermagie abwehren."
+  },
+  {
+    "id": "elementarismus-sturmfront",
+    "sourceId": "Z10",
+    "name": "Große Sturmfront",
+    "level": 7,
+    "entscheidung": "behalten",
+    "grund": "Eine kalte Front über das Gelände ziehen lassen."
+  },
+  {
+    "id": "elementarismus-wetterruf",
+    "sourceId": "Z13",
+    "name": "Wetterruf",
+    "level": 7,
+    "entscheidung": "behalten",
+    "grund": "Ortswetter in einer begrenzten, jahreszeitlich möglichen Stufe verändern."
+  },
+  {
+    "id": "elementarismus-magmabett",
+    "sourceId": "Z11",
+    "name": "Magmabett",
+    "level": 8,
+    "entscheidung": "behalten",
+    "grund": "Angekündigte Bodengefahr mit Ausweichmöglichkeit."
+  },
+  {
+    "id": "elementarismus-sturm-der-vereinten-kraefte",
+    "sourceId": "Z14",
+    "name": "Sturm der vereinten Kräfte",
+    "level": 9,
+    "entscheidung": "behalten",
+    "grund": "Drei zeitlich definierte Schadenspulse am selben Ort erlauben Rückzug."
+  },
+  {
+    "id": "elementarismus-landhebung",
+    "sourceId": "Z15",
+    "name": "Landhebung",
+    "level": 9,
+    "entscheidung": "behalten",
+    "grund": "Auch festen Fels an Land um bis zu drei Meter heben oder senken."
+  },
+  {
+    "id": "elementarismus-bund-der-jahreszeiten",
+    "sourceId": "Z16",
+    "name": "Klimatischer Gleichklang",
+    "level": 9,
+    "entscheidung": "ausgesondert",
+    "grund": "Das Stabilisieren von Wetter und Boden lässt offen, welche Werte sich ändern. Das neue Ritual definiert Sicht, Temperatur und Bewegung.",
+    "ersatz": "Ewiger Winter"
+  },
+  {
+    "id": "elemente-eismesser",
+    "sourceId": "G01-1-1",
+    "name": "Eismesser",
+    "level": 1,
+    "entscheidung": "behalten",
+    "grund": "Stichangriff mit anschließender Kältefläche, auch bei Fehlschuss."
+  },
+  {
+    "id": "elemente-flammenkugel",
+    "sourceId": "G01-2-1",
+    "name": "Flammenkugel",
+    "level": 2,
+    "entscheidung": "behalten",
+    "grund": "Bewegliche Gefahrenquelle mit eigener Folgeaktion."
+  },
+  {
+    "id": "elemente-kleine-meteore",
+    "sourceId": "G01-3-1",
+    "name": "Kleine Meteore",
+    "level": 3,
+    "entscheidung": "behalten",
+    "grund": "Sechs einzeln einsetzbare Geschosse aus einem begrenzten Vorrat."
+  },
+  {
+    "id": "elemente-wasserkugel",
+    "sourceId": "G01-4-1",
+    "name": "Wasserkugel",
+    "level": 4,
+    "entscheidung": "behalten",
+    "grund": "Gegner in einer beweglichen Wasserkugel festsetzen."
+  }
+]

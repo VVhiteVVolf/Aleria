@@ -4,7 +4,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { listSpellCatalogSchools } from '../../AleriaAlmanach/modules/spell-catalog/spell-catalog-schools.js';
 import {
-  createCatalogSpell, getSpellCatalogPageHref, listSpellCatalogEntries, normalizeSpellCatalogReference
+  createCatalogSpell, getSpellCatalogEntry, getSpellCatalogPageHref, listSpellCatalogEntries, normalizeSpellCatalogReference
 } from '../../AleriaAlmanach/modules/spell-catalog/spell-catalog.js';
 import { getSpellManaCost } from '../../AleriaAlmanach/modules/combat/combat-resource-progression.js';
 
@@ -20,10 +20,10 @@ const additions = newBooks.flatMap(id => earlier.get(id));
 test('Alle gelehrten Schulen haben einen eigenen Band und eindeutige Rückverweise', async () => {
   const overview = await readFile(new URL('Magie/index.html', root), 'utf8');
   assert.equal(books.size, 11);
-  assert.equal(books.get('elemente').length, 124);
-  assert.equal(books.get('restitution').length, 19);
-  assert.equal(new Set(current.map(entry => entry.id)).size, 316);
-  assert.ok(overview.includes('11 Schulen · 316 Zauber'));
+  assert.equal(books.get('elemente').length, 174);
+  assert.equal(books.get('restitution').length, 59);
+  assert.equal(new Set(current.map(entry => entry.id)).size, 756);
+  assert.ok(overview.includes('11 Schulen · 756 Zauber'));
   for (const [id, entries] of books) {
     assert.ok(overview.includes('href="' + id + '/index.html"'), id);
     const active = schools.find(school => school.id === id);
@@ -37,7 +37,7 @@ test('Alle gelehrten Schulen haben einen eigenen Band und eindeutige Rückverwei
   const archive = listSpellCatalogEntries({ catalog: 'elemente', revision: 1 });
   assert.equal(archive.length, 72);
   for (const entry of archive) {
-    const currentEntry = books.get('elemente').find(spell => spell.id === entry.id);
+    const currentEntry = getSpellCatalogEntry(entry.id, 2);
     assert.equal(entry.iconPath, currentEntry.iconPath, entry.id);
     assert.notEqual(entry.revision, currentEntry.revision);
   }
@@ -89,8 +89,16 @@ test('Grund- und höhere Formen übernehmen Aktionspaket, Mana, Rettungswurf und
 test('Jedes aktuelle Zauberzeichen ist durch ein eigenes Bild mit Prüfsumme belegt', async () => {
   const sources = new URL('Magie/docs/zauberzeichen-20261215/', root);
   const receipts = (await readdir(sources)).filter(file => file.endsWith('.json'));
+  for (const sheet of ['geschosse', 'naturgewalten', 'wesen', 'macht', 'zauberkunst']) {
+    receipts.push('../meisterzauber-20261221/' + sheet + '.json');
+  }
   receipts.push('../schnellzauber-20261220/schnellzauber.json', '../schnellzauber-20261220/erweiterung.json');
   receipts.push('../grundzauber-20261220/gestalten.json', '../grundzauber-20261220/wirkungen.json');
+  for (const [expansion, count] of [['../zauberausbau-20261221/', 16], ['../divinity-20261221/', 3]]) {
+    const sheets = (await readdir(new URL(expansion, sources))).filter(file => file.endsWith('.json') && file !== 'vorlagen.json');
+    assert.equal(sheets.length, count, expansion);
+    receipts.push(...sheets.map(file => expansion + file));
+  }
   const files = new Set(), hashes = new Set();
   for (const receipt of receipts) {
     const data = JSON.parse(await readFile(new URL(receipt, sources), 'utf8'));
@@ -103,8 +111,8 @@ test('Jedes aktuelle Zauberzeichen ist durch ein eigenes Bild mit Prüfsumme bel
       hashes.add(asset.sha256);
     }
   }
-  assert.equal(files.size, 626 + 32 + 32);
-  assert.equal(new Set(current.map(entry => entry.iconPath)).size, 316);
+  assert.equal(files.size, 626 + 32 + 32 + 80 + 256 + 48);
+  assert.equal(new Set(current.map(entry => entry.iconPath)).size, 756);
   for (const entry of current) assert.ok(files.has(entry.iconPath), entry.id);
   for (const school of ['magie', ...books.keys()]) {
     assert.ok(files.has('Magie/assets/zauberzeichen/schulen/' + school + '-v1.webp'), school);

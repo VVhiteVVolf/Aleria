@@ -3,6 +3,7 @@ import { createSubstanceIntoxication, createSubstanceHangover } from '../charact
 import { normalizeRuntimeCondition } from '../combat/combat-condition-duration.js?v=20260906-character-vitality-v1';
 import { COMBAT_STATUS_PRESETS, STATUS_MODIFIERS, STATUS_ROLL_MODES } from './combat-status-catalog.js?v=20260906-effect-rolls-v1';
 import { getActionLockPrevention } from '../combat/combat-action-lock-recovery.js';
+import { getPhysicalConditionProtection } from '../combat/combat-condition-protection.js';
 import { refreshRuntimeCondition } from '../combat/combat-condition-lifecycle.js';
 
 export const STATUS_DURATIONS = Object.freeze([
@@ -85,7 +86,8 @@ export function getCombatConditionGroups(profile = {}) {
 export function buildCombatStatusChange({ operation, profile, state = {}, condition, conditionId, resetState } = {}) {
   const conditions = (state.temporaryConditions || profile.temporaryConditions || []).map(normalizeRuntimeCondition).filter(item => item.active);
   if (operation === 'add') {
-    const prevention = getActionLockPrevention([...(profile.conditions || []), ...conditions], condition);
+    const prevention = getPhysicalConditionProtection(conditions, state.temporary ?? profile.temporaryHitPoints, condition)
+      || getActionLockPrevention([...(profile.conditions || []), ...conditions], condition);
     if (prevention) throw new Error(prevention);
     const retained = conditions.filter(entry => entry.id !== condition.id
       && !(condition.substance?.phase === 'intoxication' && entry.substance?.kind === condition.substance.kind)

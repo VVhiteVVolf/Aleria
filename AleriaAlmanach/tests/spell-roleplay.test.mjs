@@ -38,7 +38,7 @@ test('Zählvers, Silbenbrücke und Flüstermuschel unterscheiden Teilnehmer, Rei
 
 test('Beispiele sind beim Lernen durchsuchbar und lassen Regeln und Archiv unberührt', () => {
   const rows = getLearningChoices({}, { development: { schoolIds: [] }, spellIds: [], traitIds: [] }, 'spell');
-  for (const [id, search] of [['elemente-ladungsgriff', 'Dielen'], ['toene-botschaft', 'Fallgatter']]) {
+  for (const [id, search] of [['elementarismus-herdhauch', 'Waschkrug'], ['toene-botschaft', 'Fallgatter']]) {
     const entry = getSpellCatalogEntry(id);
     const guide = spellTableGuide(entry);
     assert.ok(guide.example.includes(search));
@@ -52,6 +52,7 @@ test('Beispiele sind beim Lernen durchsuchbar und lassen Regeln und Archiv unber
   for (const entry of listSpellCatalogEntries({ catalog: 'elemente', revision: 1 })) {
     assert.deepEqual(spellTableGuide(entry), {});
   }
+  assert.match(spellTableGuide(getSpellCatalogEntry('elemente-ladungsgriff', 2)).example, /Dielen/);
   assert.match(spellTableGuide(getSpellCatalogEntry('restitution-erwachen', 1)).example, /Ausguck/);
   assert.deepEqual(spellTableGuide(null), {});
 });

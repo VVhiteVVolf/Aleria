@@ -7,7 +7,7 @@ import { CombatResolutionService } from '../modules/combat/combat-resolution-ser
 import { getCombatDamagePreview } from '../modules/combat/combat-action-estimates.js';
 import { isSelfTargetAction } from '../modules/combat/combat-action-targeting.js';
 import { listSpellCatalogSchools } from '../modules/spell-catalog/spell-catalog-schools.js';
-import { listSpellCatalogEntries, createCatalogSpell } from '../modules/spell-catalog/spell-catalog.js';
+import { getSpellCatalogEntry, listSpellCatalogEntries, createCatalogSpell } from '../modules/spell-catalog/spell-catalog.js';
 
 // This is an effect/dice contract test. Eligibility, class grants and real
 // loadouts have separate tests; every catalog entry must reach this engine test.
@@ -63,6 +63,11 @@ async function checkActions(profile, kind, seen) {
         actionSaveAttribute: action.saveAttribute, actionSpellSaveDc: action.spellSaveDc || 15,
         actionHalfDamageOnSave: !!action.halfDamageOnSave, forcedRollMode: action.forcedRollMode || 'normal' };
       const target = isSelfTargetAction(action) ? actor : { ...profile, characterId: 'target', name: 'Ziel', totalDefense: 5 };
+      const ref = action.catalogReference;
+      const entry = ref && getSpellCatalogEntry(ref.id,ref.revision);
+      if (entry?.requiresZeroHp) target.currentHitPoints = 0;
+      if (entry?.targetPolicy === 'undead') target.creatureType = 'undead';
+      if (entry?.maxTargetLevel) target.effectiveLevel = Math.min(20,entry.maxTargetLevel);
       const dice = new ContractDice(mode, actor.actionResolutionMode === 'saving-throw');
       const result = await new CombatResolutionService(dice).resolveAttack({ actor, target });
       const label = `${action.name} / ${mode}`;
@@ -100,10 +105,12 @@ test('all form techniques: hit, miss, critical, costs, support and damage previe
   assert.equal(seen.size, catalog.length);
 });
 
-test('all current spell catalog forms: dice, normal/save/critical outcomes and costs', async () => {
-  const spells = listSpellCatalogSchools().flatMap(({ id: catalog }) => listSpellCatalogEntries({ catalog }))
+test('current and historical spell forms: dice, normal/save/critical outcomes and costs', async t => {
+  const editions = [undefined, 1].flatMap(revision => listSpellCatalogSchools({revision}).flatMap(
+    ({ id: catalog }) => listSpellCatalogEntries({ catalog, revision, includeRetired:true })));
+  const spells = editions
     .flatMap(entry => [entry.level, ...entry.forms.map(form => form.level)].filter((level, index, list) => list.indexOf(level) === index)
-      .map(level => createCatalogSpell(entry.id, { level })));
+      .map(level => createCatalogSpell(entry.id, { revision:entry.revision, level })));
   let checked = 0;
   // One entry per profile also tests each authored/upcast grade without duplicate IDs.
   for (const spell of spells) {
@@ -113,5 +120,6 @@ test('all current spell catalog forms: dice, normal/save/critical outcomes and c
     checked++;
   }
   assert.equal(checked, spells.length);
+  t.diagnostic('Geprüfte Zauberformen einschließlich gespeicherter Fassungen: ' + checked);
   assert.ok(checked >= 953);
 });

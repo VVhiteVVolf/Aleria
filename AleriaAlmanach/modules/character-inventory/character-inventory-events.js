@@ -72,9 +72,32 @@ function refreshCharacterInventoryPresentation(page) {
   if (item) modal.outerHTML = buildCharacterInventoryItemModal(item, { readOnly: page.dataset.ciReadonly === 'true' });
 }
 
+// A sheet can also be hosted in a scene or the group account, outside an inventory page.
+function activateInventorySheetTab(target) {
+  const details = target.closest('.ci-sheet-details');
+  if (!details) return;
+  for (const tab of details.querySelectorAll('[role="tab"]')) {
+    const active = tab === target;
+    tab.tabIndex = active ? 0 : -1;
+    tab.setAttribute('aria-selected', String(active));
+  }
+  for (const panel of details.querySelectorAll('[role="tabpanel"]')) {
+    panel.hidden = panel.id !== target.getAttribute('aria-controls');
+  }
+  target.focus({ preventScroll: true });
+  const sheet = details.closest('.ci-item-sheet');
+  if (sheet && sheet.scrollHeight > sheet.clientHeight) {
+    details.scrollIntoView({ block: 'start', inline: 'nearest', container: 'nearest' });
+  }
+}
+
 document.addEventListener('click', async event => {
   const trigger = event.target?.closest?.('[data-ci-action]');
   if (!trigger) return;
+  if (trigger.dataset.ciAction === 'show-sheet-tab') {
+    activateInventorySheetTab(trigger);
+    return;
+  }
   const page = trigger.closest('.character-inventory-page');
   if (!page) return;
   const action = trigger.dataset.ciAction;
@@ -350,6 +373,18 @@ document.addEventListener('click', async event => {
 // Keep keyboard navigation inside the native detail dialog. In particular,
 // Escape must not also close the surrounding archive or comment editor.
 document.addEventListener('keydown', event => {
+  const tab = event.target?.closest?.('[data-ci-action="show-sheet-tab"]');
+  if (tab && !event.altKey && !event.ctrlKey && !event.metaKey) {
+    const tabs = [...tab.parentElement.querySelectorAll('[role="tab"]')];
+    const index = tabs.indexOf(tab);
+    const next = { ArrowRight: (index + 1) % tabs.length, ArrowLeft: (index + tabs.length - 1) % tabs.length,
+      Home: 0, End: tabs.length - 1 }[event.key];
+    if (Number.isInteger(next)) {
+      event.preventDefault();
+      event.stopPropagation();
+      activateInventorySheetTab(tabs[next]);
+    }
+  }
   if (event.target?.closest?.('.ci-profile-overlay[open]')) event.stopPropagation();
 }, true);
 

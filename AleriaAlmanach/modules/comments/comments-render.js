@@ -1,4 +1,4 @@
-﻿// Rendering and normalization helpers for the Aleria comment system.
+// Rendering and normalization helpers for the Aleria comment system.
 // Loaded before the other comment modules as a classic script.
 const COMMENT_KIND_LABELS = {
   speech: 'Rede',
@@ -380,7 +380,8 @@ function renderCommentBubble(c, idx) {
       const droppedItems = combatResolutions.flatMap(result => window.AleriaSceneItems?.getResolutionEvents?.(result)
         || [result.criticalConsequence?.sceneItemEvent, ...(result.sceneItemEvents || [])]).filter(Boolean)
         .map(event => window.AleriaSceneItems?.renderEvent?.(event) || '').join('');
-      return `${bubble}${inventoryUse}${combatEvaluation}${droppedItems}${skillEvaluation}${challengeStatus}`;
+      const movement = window.AleriaCombat?.renderFieldMove?.(c, c.commentSegments.indexOf(segment)) || '';
+      return `${bubble}${movement}${inventoryUse}${combatEvaluation}${droppedItems}${skillEvaluation}${challengeStatus}`;
     }).join('');
   }
 

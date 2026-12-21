@@ -290,3 +290,24 @@
   .combat-composer-profile { text-align: left; }
   .combat-composer-profile strong { text-align: left; }
 }
+
+.combat-composer-fields label.combat-target-fact {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  padding: .5rem .65rem;
+  background: #fffaedac;
+  border: 1px solid #b88d55;
+  text-transform: none;
+  letter-spacing: normal;
+  font: 600 .94rem/1.35 var(--handbook-text, Georgia, serif);
+  cursor: pointer;
+}
+.combat-composer-fields .combat-target-fact input[type="checkbox"] {
+  flex: 0 0 1.1rem;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin: 0;
+  accent-color: var(--composer-accent);
+}

@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a deep sapphire raincloud with five falling blue raindrops; one glossy black oil drop with a lilac glint splashing in a black puddle; a jagged flying ochre rock with a spiral fossil and a trail of black oil; a pale icy blue pointing hand touching a single snowflake.\nRow 2 left to right: two white wind spirals bursting out from a turquoise compression star; a red core bursting in a ring of sharp golden flames; a dark blue planet with a dripping crown of icicles; two golden thunderbolts chasing each other in a circle on dark violet.\nRow 3 left to right: three small scarlet fireballs connected by a winding blazing trail; a black craggy volcano erupting red-hot rocks high above it; exactly three turquoise crystal teardrops orbiting a small golden heart; two ruby hearts linked by a flowing emerald healing arc.\nRow 4 left to right: a tiny curled sleeping figure sealed inside a single tall ice crystal; a blue wave washing a black stain away from an outstretched ivory palm; a silver chalice overflowing with sparkling emerald blue water; a dark red bull head with two huge upturned ivory horns.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/divinity-20261221/originals/regenzeit-v1.png",
+    "sha256": "1ff3f70650a3c77acad03eacfc9edf685e2b2d3bf4c82fb0893c653fd976c638",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "regen",
+      "motif": "a deep sapphire raincloud with five falling blue raindrops",
+      "file": "Magie/assets/zauberzeichen/divinity/regen-v1.webp",
+      "crop": [
+        19,
+        24,
+        275,
+        275
+      ],
+      "sha256": "66f889c1a5e97f490891db8ad7da911d8902599162cffb395422b7a2ccd333d1"
+    },
+    {
+      "id": "mitternachtsoel",
+      "motif": "one glossy black oil drop with a lilac glint splashing in a black puddle",
+      "file": "Magie/assets/zauberzeichen/divinity/mitternachtsoel-v1.webp",
+      "crop": [
+        333,
+        24,
+        275,
+        275
+      ],
+      "sha256": "f801c8570448638ca33d17916cb442825992aee5bb873451c600d7b928bd9d35"
+    },
+    {
+      "id": "fossilienschlag",
+      "motif": "a jagged flying ochre rock with a spiral fossil and a trail of black oil",
+      "file": "Magie/assets/zauberzeichen/divinity/fossilienschlag-v1.webp",
+      "crop": [
+        646,
+        24,
+        276,
+        275
+      ],
+      "sha256": "8b99428bd0fb5b6d6116c2c7cd1b81a31ac426d0a1dc60d7cb2c7432eba140b9"
+    },
+    {
+      "id": "frostberuehrung",
+      "motif": "a pale icy blue pointing hand touching a single snowflake",
+      "file": "Magie/assets/zauberzeichen/divinity/frostberuehrung-v1.webp",
+      "crop": [
+        960,
+        24,
+        276,
+        275
+      ],
+      "sha256": "a641a410203c8a652eb6f0084e45eaec4ea1329f5d4c5ea328e4f9d89f8515d3"
+    },
+    {
+      "id": "druckspitze",
+      "motif": "two white wind spirals bursting out from a turquoise compression star",
+      "file": "Magie/assets/zauberzeichen/divinity/druckspitze-v1.webp",
+      "crop": [
+        19,
+        338,
+        276,
+        274
+      ],
+      "sha256": "d22b50851297cde1f8e6f934dac6bc47e3155a83270445441a8ab4e4a611a103"
+    },
+    {
+      "id": "spontane-verbrennung",
+      "motif": "a red core bursting in a ring of sharp golden flames",
+      "file": "Magie/assets/zauberzeichen/divinity/spontane-verbrennung-v1.webp",
+      "crop": [
+        333,
+        338,
+        276,
+        274
+      ],
+      "sha256": "d8973cfaea63d707498b2e3ca927316fc2dcf3ab4e7c7360638e917abb3e2182"
+    },
+    {
+      "id": "kaelteeinbruch",
+      "motif": "a dark blue planet with a dripping crown of icicles",
+      "file": "Magie/assets/zauberzeichen/divinity/kaelteeinbruch-v1.webp",
+      "crop": [
+        646,
+        338,
+        276,
+        274
+      ],
+      "sha256": "990a874b0ebab8130e9b58845e7d9bec42f34f897e0853ebcefef80105dc1c0c"
+    },
+    {
+      "id": "geschlossener-stromkreis",
+      "motif": "two golden thunderbolts chasing each other in a circle on dark violet",
+      "file": "Magie/assets/zauberzeichen/divinity/geschlossener-stromkreis-v1.webp",
+      "crop": [
+        960,
+        338,
+        276,
+        274
+      ],
+      "sha256": "de56a115815bdeb65130e60d1816f5b39419bbeeef756b0b1c177a1cfa9f97d6"
+    },
+    {
+      "id": "feuerseuche",
+      "motif": "three small scarlet fireballs connected by a winding blazing trail",
+      "file": "Magie/assets/zauberzeichen/divinity/feuerseuche-v1.webp",
+      "crop": [
+        19,
+        651,
+        275,
+        275
+      ],
+      "sha256": "bab909acae7a6d34d01e105cd6c96bb9a1b0c5fbe190adc9b9dddfed89a35979"
+    },
+    {
+      "id": "pyroklastischer-ausbruch",
+      "motif": "a black craggy volcano erupting red-hot rocks high above it",
+      "file": "Magie/assets/zauberzeichen/divinity/pyroklastischer-ausbruch-v1.webp",
+      "crop": [
+        333,
+        651,
+        275,
+        275
+      ],
+      "sha256": "b922c834d1ae331b35b47514d9c5673555593fc53581babe50db26143966c370"
+    },
+    {
+      "id": "heilende-traenen",
+      "motif": "exactly three turquoise crystal teardrops orbiting a small golden heart",
+      "file": "Magie/assets/zauberzeichen/divinity/heilende-traenen-v1.webp",
+      "crop": [
+        646,
+        651,
+        276,
+        275
+      ],
+      "sha256": "64d3a7f815bdc8dc4fb92356d4fa4f019b36b81f1e4698102d42fb3e69871348"
+    },
+    {
+      "id": "heilritual",
+      "motif": "two ruby hearts linked by a flowing emerald healing arc",
+      "file": "Magie/assets/zauberzeichen/divinity/heilritual-v1.webp",
+      "crop": [
+        960,
+        651,
+        276,
+        275
+      ],
+      "sha256": "579ea773483552432ee04d51b67e98d63e27a72dcb1f08f7280e856c1045ef99"
+    },
+    {
+      "id": "kryostase",
+      "motif": "a tiny curled sleeping figure sealed inside a single tall ice crystal",
+      "file": "Magie/assets/zauberzeichen/divinity/kryostase-v1.webp",
+      "crop": [
+        19,
+        964,
+        276,
+        275
+      ],
+      "sha256": "0560295554c1a00db32e8c1ebd15225eb1ac9189e1ef155fc8981b28b5765160"
+    },
+    {
+      "id": "reinigendes-wasser",
+      "motif": "a blue wave washing a black stain away from an outstretched ivory palm",
+      "file": "Magie/assets/zauberzeichen/divinity/reinigendes-wasser-v1.webp",
+      "crop": [
+        333,
+        964,
+        276,
+        275
+      ],
+      "sha256": "f12427e71c950326f450fec9f34609fb407f51715fd4078d7b99cde94488d345"
+    },
+    {
+      "id": "wasser-des-lebens",
+      "motif": "a silver chalice overflowing with sparkling emerald blue water",
+      "file": "Magie/assets/zauberzeichen/divinity/wasser-des-lebens-v1.webp",
+      "crop": [
+        646,
+        964,
+        276,
+        275
+      ],
+      "sha256": "6b77d2970b8c41d75c1db1326acd593c8e5028429157d2822d5be599d47eb392"
+    },
+    {
+      "id": "stierhoerner",
+      "motif": "a dark red bull head with two huge upturned ivory horns",
+      "file": "Magie/assets/zauberzeichen/divinity/stierhoerner-v1.webp",
+      "crop": [
+        960,
+        964,
+        276,
+        275
+      ],
+      "sha256": "3f644ab0da2167a42e62154a2fd795d048da6be59e15b68f36e45885d9e2b701"
+    }
+  ]
+}

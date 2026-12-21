@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a white hen in profile with bright crimson comb and a raised orange claw; a curved purple tentacle with pale suction cups striking fast; a stern grey stone face crowned in coiling green serpents; four hooked purple spider legs grasping a silver cobweb.\nRow 2 left to right: a pair of spread ivory feather wings with turquoise tips; a small violet horned elemental dissolving into shards over a split silver ring; a white-hot blue and gold flame devouring a broken black chain; a frosted sapphire plate cuirass bearing an ivory snowflake.\nRow 3 left to right: a single carved brown totem post with a bright red top crystal and turquoise bands; a stout little horned emerald rock elemental with fists raised rising out of a magic circle; a crawling orange slug made of living flame with two upward feelers; a purple storm vortex hurling green red and blue comet shards.\nRow 4 left to right: a ghostly violet cloaked silhouette fading inside a coil of pale lavender smoke; a closed eye eclipsed by a white sun with sharp golden rays; a curved ivory dagger dripping toxic lime green venom; a steel sword striking downward with a ricocheting orange spark.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/divinity-20261221/originals/gestaltenmagie-v1.png",
+    "sha256": "6e522b2ac902c06e33972936a623a2822bbf1de2fd7cd36ed69c64dfef3a4166",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "huehnerkralle",
+      "motif": "a white hen in profile with bright crimson comb and a raised orange claw",
+      "file": "Magie/assets/zauberzeichen/divinity/huehnerkralle-v1.webp",
+      "crop": [
+        28,
+        37,
+        276,
+        278
+      ],
+      "sha256": "26624dc02d414f5314b71bcc6e1c9ea89c867da707673d0720a4eacfe97ecb19"
+    },
+    {
+      "id": "tentakelhieb",
+      "motif": "a curved purple tentacle with pale suction cups striking fast",
+      "file": "Magie/assets/zauberzeichen/divinity/tentakelhieb-v1.webp",
+      "crop": [
+        334,
+        37,
+        276,
+        277
+      ],
+      "sha256": "2c075b856b103bd338641f54461c0ee09978276f0dd7530f3d0307571c4107d2"
+    },
+    {
+      "id": "medusenhaupt",
+      "motif": "a stern grey stone face crowned in coiling green serpents",
+      "file": "Magie/assets/zauberzeichen/divinity/medusenhaupt-v1.webp",
+      "crop": [
+        634,
+        37,
+        277,
+        278
+      ],
+      "sha256": "86c0cc4e4dfb7d57792d6352c9842ab0eb674c82af8582fbcae246a6a06e8806"
+    },
+    {
+      "id": "spinnenbeine",
+      "motif": "four hooked purple spider legs grasping a silver cobweb",
+      "file": "Magie/assets/zauberzeichen/divinity/spinnenbeine-v1.webp",
+      "crop": [
+        941,
+        39,
+        277,
+        276
+      ],
+      "sha256": "6f50ba2bfc8fe2e96d3080bf3b0a0737c075110facfcfbb9c8357973578e707b"
+    },
+    {
+      "id": "fluegel-entfalten",
+      "motif": "a pair of spread ivory feather wings with turquoise tips",
+      "file": "Magie/assets/zauberzeichen/divinity/fluegel-entfalten-v1.webp",
+      "crop": [
+        28,
+        334,
+        278,
+        280
+      ],
+      "sha256": "50643f9a51f791f8ef1e2f0b68f5b491bf698806a5336cba75877b50e5fb1f35"
+    },
+    {
+      "id": "beschwoerung-vernichten",
+      "motif": "a small violet horned elemental dissolving into shards over a split silver ring",
+      "file": "Magie/assets/zauberzeichen/divinity/beschwoerung-vernichten-v1.webp",
+      "crop": [
+        333,
+        335,
+        277,
+        279
+      ],
+      "sha256": "da94f7366aff629ce1acf884ee6682e6d07dc831103893620223c6dedac1201b"
+    },
+    {
+      "id": "laeuterndes-feuer",
+      "motif": "a white-hot blue and gold flame devouring a broken black chain",
+      "file": "Magie/assets/zauberzeichen/divinity/laeuterndes-feuer-v1.webp",
+      "crop": [
+        633,
+        334,
+        278,
+        280
+      ],
+      "sha256": "da75b1f16d74ff9b78f8833f6543550d8e107dcbbb1268b5db74080b3afdc40c"
+    },
+    {
+      "id": "frostruestung",
+      "motif": "a frosted sapphire plate cuirass bearing an ivory snowflake",
+      "file": "Magie/assets/zauberzeichen/divinity/frostruestung-v1.webp",
+      "crop": [
+        940,
+        335,
+        278,
+        279
+      ],
+      "sha256": "6a85899dea7b5e5be0597340d22a91ece8120093ac7b201fe011c92a5d757f72"
+    },
+    {
+      "id": "elementartotem",
+      "motif": "a single carved brown totem post with a bright red top crystal and turquoise bands",
+      "file": "Magie/assets/zauberzeichen/divinity/elementartotem-v1.webp",
+      "crop": [
+        28,
+        633,
+        279,
+        282
+      ],
+      "sha256": "9f6cbc8997a97eb0c11da5058b82a5e2a3eb705f6755363a4a49ac2ffe9190fc"
+    },
+    {
+      "id": "inkarnation-beschwoeren",
+      "motif": "a stout little horned emerald rock elemental with fists raised rising out of a magic circle",
+      "file": "Magie/assets/zauberzeichen/divinity/inkarnation-beschwoeren-v1.webp",
+      "crop": [
+        329,
+        634,
+        281,
+        281
+      ],
+      "sha256": "4e560c281537f886e5ec05c4dbfac1deffeecfd9329f26b9bcd0b1a9a9b642be"
+    },
+    {
+      "id": "feuerschnecke-beschwoeren",
+      "motif": "a crawling orange slug made of living flame with two upward feelers",
+      "file": "Magie/assets/zauberzeichen/divinity/feuerschnecke-beschwoeren-v1.webp",
+      "crop": [
+        632,
+        635,
+        280,
+        280
+      ],
+      "sha256": "192e6d7f9fbf3ef47e37699c204d1de3cac2a657426d2edd6d0352553ccba0bc"
+    },
+    {
+      "id": "aethersturm",
+      "motif": "a purple storm vortex hurling green red and blue comet shards",
+      "file": "Magie/assets/zauberzeichen/divinity/aethersturm-v1.webp",
+      "crop": [
+        939,
+        634,
+        278,
+        282
+      ],
+      "sha256": "9a9ede5b252f309ef8378218489942707f3c7b9feb94eabbe8ece76c8a6b8cf9"
+    },
+    {
+      "id": "gesegneter-rauch",
+      "motif": "a ghostly violet cloaked silhouette fading inside a coil of pale lavender smoke",
+      "file": "Magie/assets/zauberzeichen/divinity/gesegneter-rauch-v1.webp",
+      "crop": [
+        27,
+        936,
+        279,
+        280
+      ],
+      "sha256": "1b10d4c88f0d2eb7a5b2a8569567fdd39ef7b5522fc080ccf0d62a17a7d3691d"
+    },
+    {
+      "id": "blendender-glanz",
+      "motif": "a closed eye eclipsed by a white sun with sharp golden rays",
+      "file": "Magie/assets/zauberzeichen/divinity/blendender-glanz-v1.webp",
+      "crop": [
+        332,
+        937,
+        278,
+        280
+      ],
+      "sha256": "9c9218ca40b729d6ccbe30da093054edf6e279ee3e1e991b6c4d853412a1b043"
+    },
+    {
+      "id": "giftueberzug",
+      "motif": "a curved ivory dagger dripping toxic lime green venom",
+      "file": "Magie/assets/zauberzeichen/divinity/giftueberzug-v1.webp",
+      "crop": [
+        633,
+        936,
+        278,
+        282
+      ],
+      "sha256": "2e1f7eb4324d1c3ff7dd756e853f0cc34b1f78d40a40a0be83c306d13c6e795d"
+    },
+    {
+      "id": "funkenschlaege",
+      "motif": "a steel sword striking downward with a ricocheting orange spark",
+      "file": "Magie/assets/zauberzeichen/divinity/funkenschlaege-v1.webp",
+      "crop": [
+        938,
+        937,
+        279,
+        278
+      ],
+      "sha256": "bf3738a3f24979f44ae69c75a413b7e29fcc7801a38fb4f9eeb14b8bef6efdee"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a proud face concealed by a brown hooded commoner mask; a yellow starburst across a blinking blue eye; a plain copper coin reflected as a ruby; a translucent sapphire outline of a vanishing person in sparkles.\nRow 2 left to right: a small illusory red serpent around a purple head; a sphere of pitch blackness swallowing a candle flame; violet radiant outline of a small crouching thief; three pale silhouettes fading inside a violet ring.\nRow 3 left to right: divination eye following a curved pink arrow to a pebble; a pale hand passing through purple tinted masonry; a vivid ribbon of rainbow light twisted in a knot; a dark violet fireball with a pale rim.\nRow 4 left to right: a figure disappearing under a cresting blue wave; an eye in a crystal ball showing a false little sun; a sleeping face and a folded letter under a moon; a translucent lavender wooden key condensing from mist.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/trugbilder-v1.png",
+    "sha256": "917e61f566b7b8323bb500c6518abe12a4c6091d2d5c53740a82b2c22318dac4",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "harmlose-gestalt",
+      "motif": "a proud face concealed by a brown hooded commoner mask",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/harmlose-gestalt-v1.webp",
+      "crop": [
+        14,
+        23,
+        281,
+        283
+      ],
+      "sha256": "cb1ba6d21c64a28059f2fda0445ee6ff9daf90c0e9882fd082f46707fe17ec46"
+    },
+    {
+      "id": "blendblitz",
+      "motif": "a yellow starburst across a blinking blue eye",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/blendblitz-v1.webp",
+      "crop": [
+        328,
+        23,
+        281,
+        283
+      ],
+      "sha256": "b793868d5ca2615308b61c5a4f08239ed32ef1c102ce5351cbd2b5f0d887d787"
+    },
+    {
+      "id": "wert-verschleiern",
+      "motif": "a plain copper coin reflected as a ruby",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wert-verschleiern-v1.webp",
+      "crop": [
+        642,
+        23,
+        281,
+        283
+      ],
+      "sha256": "752a8274d008f7bcf509bce4bd824baf6df65b64118331beeaf044ba86a90865"
+    },
+    {
+      "id": "unsichtbarkeit",
+      "motif": "a translucent sapphire outline of a vanishing person in sparkles",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/unsichtbarkeit-v1.webp",
+      "crop": [
+        955,
+        23,
+        281,
+        283
+      ],
+      "sha256": "3725784d77ba0f6e6ecc90f85653bdc60e0270b335d90079529a252eb6bb6f66"
+    },
+    {
+      "id": "phantasmakraft",
+      "motif": "a small illusory red serpent around a purple head",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/phantasmakraft-v1.webp",
+      "crop": [
+        15,
+        337,
+        281,
+        282
+      ],
+      "sha256": "0a974eb3491b89f2c3c8d3c8069e37c167374628fa91645b6a6817c31e0210e8"
+    },
+    {
+      "id": "dunkelheit",
+      "motif": "a sphere of pitch blackness swallowing a candle flame",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/dunkelheit-v1.webp",
+      "crop": [
+        328,
+        336,
+        281,
+        283
+      ],
+      "sha256": "db93a3488f6a41e31eb3036651006de02eaa7bbc9999c40566d484f81616e661"
+    },
+    {
+      "id": "feenfeuer",
+      "motif": "violet radiant outline of a small crouching thief",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/feenfeuer-v1.webp",
+      "crop": [
+        642,
+        336,
+        281,
+        283
+      ],
+      "sha256": "3ecd4d124bbb335e641a3785db6b0b8f89a1bd59ba22a184a87d0f7e1f84136b"
+    },
+    {
+      "id": "kreis-der-unsichtbarkeit",
+      "motif": "three pale silhouettes fading inside a violet ring",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/kreis-der-unsichtbarkeit-v1.webp",
+      "crop": [
+        955,
+        337,
+        282,
+        282
+      ],
+      "sha256": "23f3f54b0e672a6c7f86ac5a2f410648d4652c038d2363b1d37ef8f6d68c93ba"
+    },
+    {
+      "id": "tarnbild",
+      "motif": "divination eye following a curved pink arrow to a pebble",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/tarnbild-v1.webp",
+      "crop": [
+        15,
+        650,
+        280,
+        283
+      ],
+      "sha256": "9611609ef16825182ceaca427a4d3d3651c3a6ce0713fb7742a3e2d34c62a8e5"
+    },
+    {
+      "id": "trugwand",
+      "motif": "a pale hand passing through purple tinted masonry",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/trugwand-v1.webp",
+      "crop": [
+        328,
+        650,
+        281,
+        283
+      ],
+      "sha256": "24d23ace8db5edfa18fcfbe8cb8f117b495729aec540a92537ad6bd85ee6f8de"
+    },
+    {
+      "id": "schillerndes-muster",
+      "motif": "a vivid ribbon of rainbow light twisted in a knot",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schillerndes-muster-v1.webp",
+      "crop": [
+        642,
+        650,
+        281,
+        283
+      ],
+      "sha256": "e488154362a961d62b5cd7be639328d8a2d1ecbeb7d646d8b3f54f7e18f87652"
+    },
+    {
+      "id": "schattenhervorrufung",
+      "motif": "a dark violet fireball with a pale rim",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schattenhervorrufung-v1.webp",
+      "crop": [
+        955,
+        650,
+        281,
+        283
+      ],
+      "sha256": "ee05550ebd52c923bf407509a8b532cf36775490b2244dd29578611f8715b3fe"
+    },
+    {
+      "id": "wasserflucht",
+      "motif": "a figure disappearing under a cresting blue wave",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/wasserflucht-v1.webp",
+      "crop": [
+        15,
+        963,
+        281,
+        283
+      ],
+      "sha256": "167e453d7f5a668714d381d6e1cb5cd024028177bd84f223fd4fa980206e0368"
+    },
+    {
+      "id": "falsche-vision",
+      "motif": "an eye in a crystal ball showing a false little sun",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/falsche-vision-v1.webp",
+      "crop": [
+        328,
+        964,
+        281,
+        282
+      ],
+      "sha256": "70cda49b62604b2f41b0f116c577bae1dce724b39a9cd69fad384179d42422ad"
+    },
+    {
+      "id": "traumbotschaft",
+      "motif": "a sleeping face and a folded letter under a moon",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/traumbotschaft-v1.webp",
+      "crop": [
+        642,
+        964,
+        281,
+        282
+      ],
+      "sha256": "e1c581cbec4d3d9f7cc8f489372ef04ce307bebde915e241a5036cb756cd2587"
+    },
+    {
+      "id": "schattenschoepfung",
+      "motif": "a translucent lavender wooden key condensing from mist",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/schattenschoepfung-v1.webp",
+      "crop": [
+        955,
+        963,
+        281,
+        283
+      ],
+      "sha256": "0844e5fe88acfa647f0b05bcf6ae43e2cd21a5dcb1079b1b774cd8413c5781c0"
+    }
+  ]
+}

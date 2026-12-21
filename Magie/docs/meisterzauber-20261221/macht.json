@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: heaping golden platter with fruit and roasted bird; golden glowing magic circle repelling a skull at the edge; two hands cupping a floating glowing red heart; blue transparent protective dome blocking a dart.\nRow 2 left to right: single lit purple rune crossed out with diagonal gold slash; faceted vertical wall of rainbow crystal plates; small carved ice blue humanoid clone made of snow; floating gold cuirass with arcane runes.\nRow 3 left to right: three little dancing skeletons holding hands; violet pulse wave radiating from a black skull; coiled linen bandaged mummy rising from swirling sand; screaming ghost with wavy gray hair.\nRow 4 left to right: human eye with dark purple band across pupil; shouting pink face split by jagged sound rays; cluster of three golden flying winged eyeballs; tiny purple maggot eating a glowing page from a spellbook.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/meisterzauber-20261221/originals/macht-v1.png",
+    "sha256": "028c8e645fe708310d012696debf087b4df15da9b9360d86a2b34fec4ad24e7c",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "festmahl",
+      "motif": "heaping golden platter with fruit and roasted bird",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/festmahl-v1.webp",
+      "crop": [
+        28,
+        35,
+        280,
+        279
+      ],
+      "sha256": "56a6d57085c98f2e7c173128099af8163b515392f500ee6501cf49dda7d024c3"
+    },
+    {
+      "id": "schutzkreis",
+      "motif": "golden glowing magic circle repelling a skull at the edge",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/schutzkreis-v1.webp",
+      "crop": [
+        330,
+        34,
+        281,
+        280
+      ],
+      "sha256": "49ca9f7723acf0b254500ee044d42d9b3638de9757816b934dc7d2990955b828"
+    },
+    {
+      "id": "heilende-haende",
+      "motif": "two hands cupping a floating glowing red heart",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/heilende-haende-v1.webp",
+      "crop": [
+        631,
+        34,
+        283,
+        280
+      ],
+      "sha256": "95289902c3812f40afe034830e03ffbd9cd2e23dc2062cb8a68a9720afad177f"
+    },
+    {
+      "id": "magiekuppel",
+      "motif": "blue transparent protective dome blocking a dart",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/magiekuppel-v1.webp",
+      "crop": [
+        937,
+        34,
+        281,
+        280
+      ],
+      "sha256": "7ed31ba3a72ff5d2b52e2b5f6059f6c7fb428ac95583a1709c4a13f652a60d6c"
+    },
+    {
+      "id": "antimagie",
+      "motif": "single lit purple rune crossed out with diagonal gold slash",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/antimagie-v1.webp",
+      "crop": [
+        29,
+        333,
+        279,
+        281
+      ],
+      "sha256": "89eb0e3c947ed502e165a542d1c1aae6f2afb4e01e7e183c9d7812ddb09c2f04"
+    },
+    {
+      "id": "prismenwand",
+      "motif": "faceted vertical wall of rainbow crystal plates",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/prismenwand-v1.webp",
+      "crop": [
+        329,
+        334,
+        281,
+        281
+      ],
+      "sha256": "c2ac6750b324dfdd2884e3cd5be03ec00b993acf47a7b59557f53f00a2fba337"
+    },
+    {
+      "id": "eisbild",
+      "motif": "small carved ice blue humanoid clone made of snow",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/eisbild-v1.webp",
+      "crop": [
+        632,
+        334,
+        283,
+        281
+      ],
+      "sha256": "38c10b0db6d00eaf737e6e963e2d4ab195c9a3db6cdc6d30079ae5f58cd21147"
+    },
+    {
+      "id": "zauberruestung",
+      "motif": "floating gold cuirass with arcane runes",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/zauberruestung-v1.webp",
+      "crop": [
+        938,
+        334,
+        285,
+        280
+      ],
+      "sha256": "94d786dff33748744f0524c6a881aa689a8d39e04a951954b4d08282b585cbd5"
+    },
+    {
+      "id": "totenreigen",
+      "motif": "three little dancing skeletons holding hands",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/totenreigen-v1.webp",
+      "crop": [
+        27,
+        633,
+        279,
+        282
+      ],
+      "sha256": "34e2d09b9be3cbb137dc61c8bfe0c2b0a878f12c8badbdf4a9bb2253a867cbe6"
+    },
+    {
+      "id": "totenwelle",
+      "motif": "violet pulse wave radiating from a black skull",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/totenwelle-v1.webp",
+      "crop": [
+        329,
+        634,
+        280,
+        281
+      ],
+      "sha256": "a3bb0fa9387baef5789f7a92dfdd34b936c85e0d60cb85cf1dd11d138eef3b32"
+    },
+    {
+      "id": "mumienstaub",
+      "motif": "coiled linen bandaged mummy rising from swirling sand",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/mumienstaub-v1.webp",
+      "crop": [
+        630,
+        633,
+        286,
+        282
+      ],
+      "sha256": "1afceffa5e038b6b551874bab80888c19784b91bf92fb94b5a3343e23db36ac9"
+    },
+    {
+      "id": "kreischende-seele",
+      "motif": "screaming ghost with wavy gray hair",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/kreischende-seele-v1.webp",
+      "crop": [
+        939,
+        635,
+        284,
+        280
+      ],
+      "sha256": "8a95dfc4e237adbf594890fa4e49bacbe8ff91c9d29b8f9f01aae2583da5d14c"
+    },
+    {
+      "id": "blinder-blick",
+      "motif": "human eye with dark purple band across pupil",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/blinder-blick-v1.webp",
+      "crop": [
+        26,
+        937,
+        282,
+        285
+      ],
+      "sha256": "ef6c15ed291f71a88a3bc6bac2f5df3af624e8e315bcb7e57d9326d365cbfad7"
+    },
+    {
+      "id": "gedankenschrei",
+      "motif": "shouting pink face split by jagged sound rays",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/gedankenschrei-v1.webp",
+      "crop": [
+        328,
+        936,
+        284,
+        286
+      ],
+      "sha256": "46223e9615ec71c5c4df0fd2c97904d3f294a1f5ff7422d859a0b6527c76d732"
+    },
+    {
+      "id": "augenschwarm",
+      "motif": "cluster of three golden flying winged eyeballs",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/augenschwarm-v1.webp",
+      "crop": [
+        631,
+        935,
+        286,
+        289
+      ],
+      "sha256": "f0ff6a417c854b5f00162ce039bf7961f10e102910270f82341fae2407ba9d23"
+    },
+    {
+      "id": "zauberwurm",
+      "motif": "tiny purple maggot eating a glowing page from a spellbook",
+      "file": "Magie/assets/zauberzeichen/meisterzauber/zauberwurm-v1.webp",
+      "crop": [
+        937,
+        937,
+        285,
+        286
+      ],
+      "sha256": "e5e8106fcb287f5289a07d4763879819bb96599911833c365ecf5c6645930288"
+    }
+  ]
+}

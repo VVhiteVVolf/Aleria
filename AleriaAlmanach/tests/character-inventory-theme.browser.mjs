@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { openVenueBrowserPreview } from './support/venue-browser-preview.mjs';
 
@@ -9,10 +9,12 @@ const source = JSON.parse(await readFile(new URL('../../CharakterDatenbank/gener
 const character = source.characters.find(value => value.name === 'Gais Wyrm');
 assert(character?.inventory, 'Gais inventory fixture is required.');
 const fixture = structuredClone(character);
+// Keep this fixture limited to the three local equipment illustrations and the mount.
+fixture.inventory.items = fixture.inventory.items.filter(item => ['weapon', 'armor', 'companion'].includes(item.category));
 fixture.inventory.name = fixture.name;
 fixture.inventory.characterId = fixture.id;
 
-const preview = await openVenueBrowserPreview('inventory-theme-20261102');
+const preview = await openVenueBrowserPreview('inventory-theme', { localOnly: true });
 const { page } = preview;
 const checks = [], views = [];
 const radarBounds = [];
@@ -89,7 +91,7 @@ try {
   assert.match(await modal.innerText(), /Langschwert/);
   assert.match(await modal.innerText(), /1W8|1d8/i);
   assert.equal(await modal.locator('[data-ci-action="edit-item"]').count(), 0);
-  await modal.locator('.ci-card-diagram > summary').click();
+  await modal.getByRole('tab', { name: 'Eigenschaftsdiagramm' }).click();
   assert.equal(await modal.locator('.ci-card-radar svg').isVisible(), true);
   await decodeInventoryImages(`${scope} dialog[open] img`);
   await preview.capture('item-card-desktop');
@@ -229,11 +231,9 @@ try {
   assert.deepEqual(preview.errors, []);
   const report = { passed: true, fixture: { id: fixture.id, name: fixture.name, inventoryRows: 3, companions: 1 }, checks, views, textures, radarBounds, uiThumbnails, originalArt, externalWritesBlocked: true, errors: preview.errors, output: preview.output };
   await writeFile(resolve(preview.output, 'report.json'), JSON.stringify(report, null, 2) + '\n');
-  const diagnosis = new URL('../../diagnostics/inventory-theme-20261102/', import.meta.url);
-  await mkdir(diagnosis, { recursive: true });
-  await writeFile(new URL('browser-verification.json', diagnosis), JSON.stringify(report, null, 2) + '\n');
-  console.log(JSON.stringify(report));
+  console.log(`PASS: ${checks.length} checks, ${preview.output}`);
 } catch (error) {
+  console.error(preview.output);
   await preview.capture('failure');
   await writeFile(resolve(preview.output, 'failure.json'), JSON.stringify({ message: error.message, checks, views, errors: preview.errors }, null, 2) + '\n');
   throw error;

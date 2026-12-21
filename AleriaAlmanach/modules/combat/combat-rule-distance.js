@@ -7,7 +7,7 @@ export function normalizeCombatDistance(value) {
 }
 
 export function getCombatRuleDistance(source, ruleId, recipient, qualifiedId) {
-  if (source.sourceRole === 'support') {
+  if (source.sourceRole === 'support' && !source.measured) {
     const selection = (qualifiedId && source.ruleSelections?.find(entry => entry.ruleId === qualifiedId))
       || source.ruleSelections?.find(entry => entry.ruleId === ruleId);
     if (selection) return normalizeCombatDistance(selection.distanceMeters);

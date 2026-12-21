@@ -9,21 +9,33 @@ export function getSegmentSkillCombatResolutions(segment = {}) {
     .map(result => result.resolution);
 }
 
-export function getSegmentCombatStateReceipts(segment = {}) {
+// Reaction receipts are stored outside the player's segments. Their actor
+// never becomes a contributor, so a foreign turn grants no resource reset.
+export function fieldMoveReceipts(comment, index) {
+  if (!comment?.serverValidatedMechanics || comment.importedHistoricalMechanics ||
+      comment.combatTransaction?.validatedBy !== 'commitCombatComment') return [];
+  return (comment.battlefieldMoves || []).filter(m => m.index === index)
+    .flatMap(m => [m.disengageReceipt,...(m.opportunities || [])].filter(Boolean));
+}
+
+export function getSegmentCombatStateReceipts(segment = {}, comment, index) {
   const use = segment?.inventoryUse;
   const inventoryReceipt = use ? {
     actorId: use.actorId, actorConditionSnapshot: use.conditionSnapshot,
     actorResourceSnapshot: use.resourceSnapshot, actorHitPointSnapshot: use.hitPointSnapshot,
     actorInventorySnapshot: use.inventorySnapshot, sceneItemEvent: use.sceneItemEvent
   } : null;
-  return getSegmentCombatResolutions(segment).concat(segment?.skillResolution || [], inventoryReceipt || []).filter(Boolean);
+  return fieldMoveReceipts(comment,index).concat(getSegmentCombatResolutions(segment), segment?.skillResolution || [], inventoryReceipt || []).filter(Boolean);
 }
 
 // Stored counters are independent resolutions. Follow-up attacks remain part
 // of their parent's already aggregated damage and must not be counted twice.
 export function getCommentCombatResolutionGroups(comment = {}) {
   const segments = Array.isArray(comment.commentSegments) ? comment.commentSegments : [];
-  const groups = segments.map(segment => [...getSegmentCombatResolutions(segment), ...getSegmentSkillCombatResolutions(segment)]);
+  const groups = segments.flatMap((segment,index) => [
+    ...fieldMoveReceipts(comment,index).filter(r=>r.attack).map(r=>[r]),
+    [...getSegmentCombatResolutions(segment), ...getSegmentSkillCombatResolutions(segment)]
+  ]);
   if (groups.some(group => group.length)) return groups.filter(group => group.length);
   return comment.combatResolution ? [[comment.combatResolution]] : [];
 }

@@ -1,0 +1,103 @@
+/* One point-up, odd-row layout. See field-hex.js for centre and pitch. */
+.bf-board {
+  --zoom:1;
+  --intensity:.6;
+  --unit:calc(max(41px,min(100cqw / var(--cols), (96dvh - 276px) / var(--rows))) * var(--zoom));
+  --shape:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+  width:calc(var(--unit) * var(--cols));
+  height:calc(var(--unit) * var(--rows));
+  margin:auto;
+  position:relative;
+  isolation:isolate;
+  background:#eac48b url('../assets/kampfkarte/draig-boden-v1.webp') center / cover;
+  user-select:none;
+  overflow:hidden;
+}
+.bf-board :is(.bf-custom-map,canvas,.bf-route) { position:absolute; inset:0; width:100%; height:100%; pointer-events:none }
+.bf-custom-map { object-fit:fill }
+.bf-board .bf-cell,.bf-badge {
+  position:absolute;
+  display:grid;
+  place-items:center;
+  width:var(--unit);
+  height:calc(var(--unit) * 1.15470054);
+  transform:translate(-50%,-50%);
+  color:#fff9dd;
+  font:700 calc(.3 * var(--unit))/1 Georgia,serif;
+}
+.bf-board .bf-cell {
+  clip-path:var(--shape);
+  background:none;
+  border:0;
+  border-radius:0;
+  cursor:crosshair;
+  min-height:0;
+  min-width:0;
+  padding:0;
+  margin:0;
+}
+.bf-cell > *, .bf-badge > * { position:absolute; pointer-events:none }
+.bf-cell::before,.bf-cell::after { content:""; position:absolute; inset:0; clip-path:var(--shape) }
+.bf-cell::before {
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 100 115.47' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 0L100 28.868V86.602L50 115.47 0 86.602V28.868Z' fill='none' stroke='%23311b09' stroke-width='2' opacity='.30'/%3E%3C/svg%3E");
+  background-size:100% 100%;
+}
+.bf-cell .bf-altitude { left:12%; bottom:22%; background:#4d351cce; font:600 10px/1.3 var(--handbook-text); padding-inline:2px; border-radius:2px }
+.bf-cell.walk::before { background-color:#23825728 }
+.bf-cell.range::before { background-color:#28648c2e }
+.bf-cell.area::before { background-color:#ffdb496b }
+.bf-cell:is(.aim,:hover,:focus-visible)::after { display:block; padding:0; mask:none; background:#fff5be50; z-index:4;
+  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 100 115.47' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M50 2L98 30V85L50 113 2 85V30Z' fill='none' stroke='%23fff7c0' stroke-width='7'/%3E%3C/svg%3E");
+  background-size:100% 100% }
+.bf-cell.aim::after { background-color:#d685207d }
+.bf-cell:hover:not(.aim,:focus-visible)::after { opacity:.48 }
+.bf-route,.bf-particles { z-index:2 }
+.bf-route polyline { fill:none; stroke:#fff3b3; stroke-width:.07; stroke-dasharray:.18 .11; stroke-linecap:round; stroke-linejoin:round }
+.bf-route .bf-under { stroke:#144b41; stroke-dasharray:none; stroke-width:.13 }
+.bf-badge { z-index:3; pointer-events:none; filter:drop-shadow(0 1px 2px #35180391) }
+.bf-badge.selected::before { content:""; position:absolute; inset:1%; background:radial-gradient(closest-side,#fff5c3,transparent); clip-path:var(--shape) }
+.bf-hex {
+  display:grid;
+  place-items:center;
+  width:100%;
+  aspect-ratio:1;
+  --hex:polygon(50% 0,95% 24%,95% 76%,50% 100%,5% 76%,5% 24%);
+  --party:#255890;
+  clip-path:var(--hex);
+  background:#291815;
+  z-index:3;
+}
+.bf-hex[data-side="1"] { --party:#a12729 }
+.bf-hex[data-side="2"] { --party:#226849 }
+.bf-hex[data-side="3"] { --party:#804986 }
+.bf-hex[data-side="4"] { --party:#915516 }
+.bf-hex[data-side="extra"] { --party:#746453 }
+.bf-hex::before, .bf-hex::after, .bf-hex > span { content:""; clip-path:var(--hex); grid-area:1/1; aspect-ratio:1; width:94%; background:linear-gradient(115deg,#c9944d,#ffedb4 44%,#a76223) }
+.bf-hex::after { width:86%; background:linear-gradient(145deg,#fff3bd33,transparent 55%,#0004),var(--party) }
+.bf-hex > span { width:78%; position:relative; background:#39221c; color:#ffe7aa; display:grid; place-items:center; z-index:1 }
+.bf-hex img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 21%; transform-origin:50% 25%; transform:scale(var(--crop,1)); image-rendering:auto }
+.bf-badge.selected .bf-hex, .bf-badge.target .bf-hex { width:111% }
+.bf-badge.selected .bf-hex { background:#fffbd2 }
+.bf-badge.target .bf-hex { background:#a41e19 }
+.bf-label { top:82%; z-index:4; background:#281919ee; border:1px solid #cfa05b; padding:.15em .22em; line-height:1; font-size:clamp(9px,calc(.197 * var(--unit)),14px); max-width:101%; text-overflow:ellipsis; overflow:hidden; border-radius:3px }
+
+.bf-art { display:inline-block; width:100%; aspect-ratio:1; background:url('../assets/kampfkarte/props-v1.webp') 0 0 / 300% 300% no-repeat }
+.bf-prop { inset:0; display:grid; place-items:center; filter:drop-shadow(0 1px 1.5px #271804b3) }
+.bf-prop .bf-art { width:82%; position:absolute }
+.bf-prop [data-motif=wall] { width:126%; height:104%; transform:rotate(var(--turn)); background-color:#75634c }
+.bf-prop [data-motif=chest],.bf-prop [data-motif=cover] { width:98% }
+.bf-prop [data-motif=target] { width:90% }
+.bf-prop .bf-leaves { width:66%; top:21%; left:4% }
+.bf-badge .bf-loot { width:74%; filter:drop-shadow(0 0 3px #ffe052) }
+.bf-badge:has(.bf-hex) .bf-loot { width:42%; top:0; right:-8%; z-index:5 }
+.bf-pin { z-index:6; width:76%; top:10%; display:grid; place-items:center; filter:drop-shadow(0 0 4px #ffe39d) }
+.bf-pin img { width:100%; height:auto; display:block }
+.bf-badge:has(.bf-hex) .bf-pin { width:50%; top:-7%; right:-10% }
+.bf-sign { display:inline-block; width:1.4em; height:1.4em; background:var(--bf-sign) center / contain no-repeat; vertical-align:-.34em; margin-right:.35em; filter:drop-shadow(0 1px 1px #fff4) }
+.bf-tools .bf-art { width:1.7em; vertical-align:middle; margin-right:.25rem }
+.bf-sidebar .bf-tools button { display:flex; align-items:center; justify-content:center }
+.bf-viewport:has(.bf-custom-map) { background:#211a17 }
+.bf-board:has(.bf-custom-map) { background:none }
+
+.bf-fluid { opacity:var(--intensity) }
+.bf-particles { opacity:min(1,calc(var(--intensity) * 1.4)) }

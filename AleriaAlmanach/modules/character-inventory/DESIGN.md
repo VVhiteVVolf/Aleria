@@ -1,10 +1,29 @@
 # Inventarfenster
 
-Die Leseansicht, die rechte Gegenstandsvorschau sowie Item- und Gefährtenkarten
-verwenden ein gemeinsames dunkles Fantasy-RPG-Design: eckige Fenster, schmale
-doppelte Bronzefassungen, warme Schrift und handgemalte Gegenstandsbilder.
+## Itemkarten im Handbuch
 
-`styles/character-inventory-cards.css` besitzt diese Darstellung. Die ältere
+`buildInventoryCardContent` rendert die gemeinsame Detailansicht für Inventare,
+Szenen und den Gruppenvorrat. `character-inventory-card-model.js` liefert
+`facts` für die Wertetabelle und `effects` für die Wirkungen. Die Preisgrundlage
+ist aufklappbar. Die kompakte Vorschau bezieht weiterhin `rows` mit der
+Qualität des Gegenstands. Ohne Attribute entfällt der Diagrammreiter.
+
+`item-sheet.css` begrenzt die Doppelseite auf das verfügbare Fenster. Beide
+Seiten belegen dieselbe Rasterzeile. Die Höhe für Beschreibung und Sondereffekte
+kommt aus `--notes`. Beschreibung, Werte und Sondereffekte scrollen bei Bedarf
+unabhängig. Auf kleinen Bildschirmen folgen die Seiten untereinander.
+`character-inventory-events.js` verarbeitet den Reiterwechsel im jeweiligen
+Dialog per Klick und Tastatur. Die Auswahl bleibt lokal im DOM.
+
+`node tests/character-inventory-sheet.browser.mjs` prüft die Ansicht mit
+lokalen Daten bei 320 bis 1536 Pixeln Breite, darunter lange Texte, die
+bündigen Kanten, Reiter und Tastaturbedienung. Die Browserläufe schreiben
+eigene Unterordner in `.tmp/inventory-sheet/` im Projektstamm.
+
+## Grundgestaltung und Vorschau
+
+`styles/character-inventory-cards.css` enthält die dunkle Grundgestaltung
+und `inventory-handbook.css` die Handbuchansichten. Die ältere
 Basisdatei `module-page-character-inventory.css` behält die Grundlagen für
 Inventareditor, Dialoge und Ausrüstung. Modell, Inventarbesitz, Aktionskennungen
 und Geldberechnung wurden für den Designwechsel nicht verändert.
@@ -33,5 +52,5 @@ Gruppeninventare, Verbrauch, Ausrüstungseffekte und Szenenübertragungen.
 `tests/character-inventory-theme.browser.mjs` prüft zusätzlich Suche, Kategorien,
 Auswahl, Karten und Diagramme, Gefährtenverknüpfung, unveränderte Lesedaten sowie
 Münztransaktionen und Überziehungsschutz bei mehreren Fensterbreiten. Der Test
-arbeitet lokal und blockiert externe Schreibzugriffe. Belege stehen unter
-`diagnostics/inventory-theme-20261102/`.
+arbeitet lokal und blockiert externe Zugriffe. Neue Belege stehen unter
+`.tmp/inventory-theme/`, historische unter `diagnostics/inventory-theme-20261102/`.

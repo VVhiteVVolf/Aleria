@@ -1,3 +1,5 @@
+import { canAssignGodMode } from '../generated/combat/combat-god-mode.js';
+import { encounterField, saveFieldLayout } from './battlefield-transaction.js';
 import { FieldValue, getFirestore } from 'firebase-admin/firestore';
 import { HttpsError, onCall } from 'firebase-functions/v2/https';
 import { withProtectedRecordRevisions } from './protected-record-revisions.js';
@@ -135,17 +137,21 @@ export const commitCombatEncounter = onCall({
   concurrency: 20,
   enforceAppCheck: false,
   timeoutSeconds: 30
-}, async request => {
+}, request => commitCombatEncounterOperation(request));
+
+export async function commitCombatEncounterOperation(request, {database = getFirestore(), now = Date.now()} = {}) {
   if (!request.auth) fail('unauthenticated', 'Eine Firebase-Anmeldung ist erforderlich.');
   const entryId = clean(request.data?.entryId, 240);
   const text = clean(request.data?.text);
   const metadata = JSON.parse(JSON.stringify(request.data?.metadata || {}));
   const requested = normalizeCombatEncounterEvent(metadata.combatEncounter || {});
-  if (!entryId || !text || !requested.encounterId) fail('invalid-argument', 'Szene, Text und Kampfkennung sind erforderlich.');
+  const layoutOnly = metadata.commentMode === 'battlefield';
+  if (!entryId || !text || !layoutOnly && !requested.encounterId) fail('invalid-argument', 'Szene, Text und Kampfkennung sind erforderlich.');
 
-  const database = getFirestore();
+  const joining = ['start', 'add'].includes(requested.operation);
+  if (!layoutOnly && joining && requested.participants.some(participant => participant.godMode) && !canAssignGodMode(request.auth.token?.aleriaRole))
+    fail('permission-denied','Nur die Spielleitung darf den GOD-Modus vergeben.');
   const commentRef = database.collection('comments').doc();
-  const now = Date.now();
   let profileUpdates = [];
   let committedEvent = requested;
 
@@ -154,6 +160,11 @@ export const commitCombatEncounter = onCall({
     const threadSnapshot = await transaction.get(database.collection('comments').where('entryId', '==', entryId));
     const allHistory = sortSceneHistory(threadSnapshot.docs.map(snapshot => ({ id: snapshot.id, ...snapshot.data() })));
     const history = allHistory.filter(isTrustedSceneContributionComment);
+    if (layoutOnly) {
+      saveFieldLayout({ transaction, commentRef, entryId, auth: request.auth, history, allHistory, metadata, now });
+      committedEvent = null;
+      return;
+    }
     const current = getCurrentEncounter(history, requested.encounterId);
     if (requested.operation === 'start' && [...deriveCombatEncounterState(history).values()].some(encounter => encounter.active)) {
       fail('failed-precondition', 'In dieser Szene läuft bereits ein Kampf. Lade den aktuellen Stand.');
@@ -195,6 +206,7 @@ export const commitCombatEncounter = onCall({
 
     const sceneStates = deriveCombatStateFromComments(history);
     mergedParticipants = prepareEncounterParticipants(requested, current, resolvedProfiles, sceneStates);
+    const battlefield = encounterField(request.auth, history, metadata.battlefield, mergedParticipants.values(), entryId);
     requested.combatType = current?.combatType || requested.combatType;
     requested.participants = requested.operation === 'end'
       ? [...mergedParticipants.values()]
@@ -346,6 +358,7 @@ export const commitCombatEncounter = onCall({
       commentKind: 'combat-encounter-event',
       commentSegments: null,
       combatEncounter: committedEvent,
+      ...(battlefield ? { battlefield } : {}),
       ...(criticalLifecycle.length ? { criticalLifecycle } : {}),
       encounterTransaction: {
         schemaVersion: 1,
@@ -369,7 +382,7 @@ export const commitCombatEncounter = onCall({
   });
 
   return { id: commentRef.id, combatEncounter: committedEvent, profileUpdates };
-});
+}
 
 export const combatEncounterCommitInternals = Object.freeze({
   persistenceDescriptor,

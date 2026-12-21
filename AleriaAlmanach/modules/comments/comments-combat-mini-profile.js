@@ -1,4 +1,4 @@
-﻿import { renderMiniCombatProfile, escapeCombatMarkup as e, safeCombatImage } from './comments-combat-mini-profile-view.js?v=20261218-oekonomie-v1';
+﻿import { renderMiniCombatProfile, escapeCombatMarkup as e, safeCombatImage } from './comments-combat-mini-profile-view.js?v=20261221-kampfleiste-v1';
 import { refreshCommentStatusStrips, renderCommentStatusStrip } from './comments-combat-status-strip.js';
 import { openCombatStatusDialog } from '../combat-status/combat-status-controller.js?v=20260928-equipment-art-v4';
 import { getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
@@ -28,9 +28,13 @@ function renderPortrait(options = {}) {
     <div class="comment-combat-profile-portrait">${String(options.portraitMarkup || '')}</div>
     <button type="button" class="comment-combat-profile-toggle" data-action="toggle-comment-combat-profile" aria-controls="${e(panelId)}" aria-expanded="false" aria-label="Kampfdaten von ${e(displayName)} anzeigen" title="Kampfdaten anzeigen"></button>
     <dialog class="comment-combat-profile-sheet" aria-label="Kampfdaten von ${e(displayName)}">
-      <button type="button" class="comment-combat-profile-close" data-action="close-comment-combat-profile" aria-label="Kampfprofil schließen" title="Kampfprofil schließen">×</button>
-      <button type="button" class="comment-combat-profile-expand" data-action="expand-comment-combat-profile" aria-controls="${e(panelId)}" aria-expanded="false" aria-label="Breitbild öffnen" title="Breitbild öffnen"><span aria-hidden="true">›</span></button>
-      <section class="comment-combat-profile-panel" id="${e(panelId)}" data-comment-combat-profile-panel></section>
+      <section class="comment-combat-profile-panel" id="${e(panelId)}" data-comment-combat-profile-panel>
+        <div class="comment-combat-profile-tools">
+          <button type="button" class="comment-combat-profile-close" data-action="close-comment-combat-profile" aria-label="Kampfprofil schließen" title="Kampfprofil schließen"></button>
+          <button type="button" class="comment-combat-profile-expand" data-action="expand-comment-combat-profile" aria-controls="${e(panelId)}" aria-expanded="false" aria-label="Breitbild öffnen" title="Breitbild öffnen"></button>
+        </div>
+        <div data-comment-combat-profile-body></div>
+      </section>
     </dialog></div>`;
 }
 
@@ -42,7 +46,6 @@ function setProfileWidth(root, wide) {
   expand.setAttribute('aria-expanded', String(wide));
   expand.setAttribute('aria-label', label);
   expand.title = label;
-  expand.firstElementChild.textContent = wide ? '‹' : '›';
 }
 
 function rememberDetails(root, panel) {
@@ -73,7 +76,7 @@ function updateProfile() {
   if (!panel) return;
   const history = globalThis.getCachedCommentsForThread?.(options.threadId) || [];
   const details = rememberDetails(root, panel);
-  panel.innerHTML = profile ? renderMiniCombatProfile(profile, root.dataset.combatDisplayName, {
+  panel.querySelector('[data-comment-combat-profile-body]').innerHTML = profile ? renderMiniCombatProfile(profile, root.dataset.combatDisplayName, {
     wide: root.classList.contains('is-profile-wide'), portrait: root.dataset.combatPortrait,
     encounter: getActiveCombatEncounter(history),
     canManage: !!options.threadId && globalThis.getCurrentCommentThread?.()?.kind === 'session'
@@ -88,7 +91,7 @@ function showProfileSheet(root) {
   else sheet.show();
 }
 
-function openProfile(root, { wide = false } = {}) {
+function openProfile(root, { wide = true } = {}) {
   if (activeRoot && activeRoot !== root) closeProfile();
   activeRoot = root;
   activeThreadId = context(root).threadId;

@@ -35,6 +35,8 @@ function actorIds(comment = {}) {
   const add = value => { if (value) ids.add(String(value)); };
   add(comment.characterId);
   add(comment.combatStatus?.actorId);
+  add(comment.sceneElementInteraction?.actorId);
+  add(comment.herausforderung?.reaction?.actorId);
   const phase = getCombatPhaseEvent(comment);
   if (phase) for (const actorId of phaseActorIds(comment, phase)) add(actorId);
   for (const participant of comment.combatEncounter?.participants || []) add(participant.actorId);
@@ -99,6 +101,8 @@ export function findLaterMechanicalDependency(history = [], commentId) {
   for (const segment of history[index].commentSegments || []) {
     if (segment.inventoryUse?.sceneItemId) sceneIds.add(segment.inventoryUse.sceneItemId);
   }
-  return history.slice(index + 1).find(comment => [...actorIds(comment)].some(id => affected.has(id))
+  return history.slice(index + 1).find(comment => (history[index].battlefield && comment.battlefield)
+    || comment.herausforderungTransaction?.triggerCommentId === commentId
+    || [...actorIds(comment)].some(id => affected.has(id))
     || (comment.commentSegments || []).some(segment => sceneIds.has(segment.inventoryUse?.sceneItemId))) || null;
 }

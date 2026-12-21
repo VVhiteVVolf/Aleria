@@ -48,9 +48,9 @@ test('Schulwahl priorisiert und filtert alle Grade ohne andere Schulen zu sperre
   choose(plan, { developmentSchool: 'toene' });
   const spells = getLearningChoices(profile, plan, 'spell');
   const sorted = filterLearningChoices(spells, {});
-  assert.equal(sorted.length, 316);
-  assert.equal(sorted.findIndex(row => !row.mastered), 38);
-  assert.equal(filterLearningChoices(spells, { school: 'mastered' }).length, 38);
+  assert.equal(sorted.length, 756);
+  assert.equal(sorted.findIndex(row => !row.mastered), 113);
+  assert.equal(filterLearningChoices(spells, { school: 'mastered' }).length, 113);
   assert.equal(filterLearningChoices(spells, { school: 'illusion', grade: '0', search: 'kleine illusion' }).length, 1);
   assert.ok(filterLearningChoices(spells, { search: 'toene' }).length >= 7);
   const foreign = filterLearningChoices(spells, { school: 'elemente', grade: '9' })[0];

@@ -1,0 +1,217 @@
+{
+  "version": 1,
+  "tool": "Built-in image_gen",
+  "style": "Eigene Symbole im Oblivion-Stil",
+  "source": "Magie/assets/schools/image-prompts.json",
+  "prompt": "Create ONE tightly coordinated original fantasy RPG transparent sprite atlas for Aleria, a SINGLE square illustration of an inventory page of magic symbols in a precise mathematical grid. EXACTLY 4 columns × 4 rows = 16 emblems. Canvas aspect ratio 1:1. Each cell is square. No title. No lettering, no captions. Center one full small isolated emblem exactly in the middle of every cell. Each emblem has the SAME outside diameter 78% of the cell and generous transparent air on all four sides. Align centers as if a grid overlays the whole canvas from edge to edge; keep the outermost whitespace half of the inter-icon gap. No visible grid or dividers, no tiles or boxes, no solid background or backdrop, do not overlap, no empty slots.\nUse the supplied pictures ONLY as style references. First reference conveys strong sepia outline and silhouette, second reference sapphire pigment and ivory highlights, third the simple readable swooping glyph, and fourth is our Aleria reference for hand-painted texture and irregular open antique copper arc with a tapered ornamental tip around each colored symbol. Draw NEW distinct emblems, never duplicate the reference motifs. Hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook in the tradition of Oblivion spell UI icons. Each is a single expressive simple pictogram optimized for 48 pixel rendering. No writing or numbers, elaborate scenes, photorealism, shadows on the canvas or neon effects. Genuinely transparent alpha outside and in open spaces; not a checkerboard. One unified square atlas for the 16 missing spells. Each independent emblem has the same open circular copper rim and delicate glints as in the fourth reference. Fifth reference is an existing small icon from the very same Aleria collection, for frame and scale consistency only. All images are style references only. Do not copy any existing game assets.\nRow 1 left to right: a floating blue storm elemental wearing a gold chain; huge brass knuckles crushing a stone; a majestic hulking ancient tusked mammoth; sleeping face menaced by the silhouette of a black beast.\nRow 2 left to right: a humanoid silhouette appearing displaced sideways with a second ghost outline; a glowing translucent tower growing from a cut crystal; dark violet shadow wolf stepping out of inky mist; six partially transparent heads fading into tiny stars.\nRow 3 left to right: a black moon eclipsing a golden sun with fiery corona; a huge monstrous black nightmare crowned with glowing red horns; a golden hammer bouncing off a hardened oak door; crossed swords glistening with three gold stars.\nRow 4 left to right: a knotted wooden staff holding a red glass sphere; a yellow sigil above a limp gloved hand; an enchanted silver chain wrapping around a glowing sapphire; a twisted violet rune splitting an ivory mask.\nCheck exactly 4 columns in EACH of the 4 rows. Uniform spacing, no extra icons.",
+  "styleReferences": [
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Shock.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Dispel.png",
+    "IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Charm.png",
+    "Magie/assets/schools/entzauberung.png",
+    "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp"
+  ],
+  "original": {
+    "file": "Magie/docs/zauberausbau-20261221/originals/artefakte-v1.png",
+    "sha256": "8fbe65df8316794f36364cf34af9da9ced52d1139c5787ed8856a05d1a6dee0a",
+    "width": 1254,
+    "height": 1254
+  },
+  "cols": 4,
+  "rows": 4,
+  "dimension": 168,
+  "files": [
+    {
+      "id": "sturmgebundener-diener",
+      "motif": "a floating blue storm elemental wearing a gold chain",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/sturmgebundener-diener-v1.webp",
+      "crop": [
+        21,
+        25,
+        267,
+        276
+      ],
+      "sha256": "ca4a4ab113242c69d0f2cd14377dfce6864395950b78b3c38401b09044944ed6"
+    },
+    {
+      "id": "zermalmende-hand",
+      "motif": "huge brass knuckles crushing a stone",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/zermalmende-hand-v1.webp",
+      "crop": [
+        335,
+        25,
+        267,
+        276
+      ],
+      "sha256": "e9655f091267c0c8fc7d176e73b67ac899aeddb26505acacea1b7fb2cc87e8ac"
+    },
+    {
+      "id": "urtier-beschwoeren",
+      "motif": "a majestic hulking ancient tusked mammoth",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/urtier-beschwoeren-v1.webp",
+      "crop": [
+        648,
+        25,
+        267,
+        276
+      ],
+      "sha256": "f3f69530e713374c925149a3968202bea5e91aca84b231d95d01360a3b9bf291"
+    },
+    {
+      "id": "albtraum",
+      "motif": "sleeping face menaced by the silhouette of a black beast",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/albtraum-v1.webp",
+      "crop": [
+        962,
+        25,
+        267,
+        276
+      ],
+      "sha256": "7d4225958f850aa9f18a16ad6bf0962a8f515ad47550404c10cc896d8b999837"
+    },
+    {
+      "id": "zerstreuung",
+      "motif": "a humanoid silhouette appearing displaced sideways with a second ghost outline",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/zerstreuung-v1.webp",
+      "crop": [
+        21,
+        339,
+        267,
+        275
+      ],
+      "sha256": "0ef6a308eb8aa33e370680beded3cce8897f8afd2d3083fcc429a4260dd37d50"
+    },
+    {
+      "id": "dauerhaftes-trugbild",
+      "motif": "a glowing translucent tower growing from a cut crystal",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/dauerhaftes-trugbild-v1.webp",
+      "crop": [
+        335,
+        339,
+        267,
+        275
+      ],
+      "sha256": "5bbcd760a3b5cc1ad28b23b0b636ac3f0020625655a1cb3501473e3a3378e7cf"
+    },
+    {
+      "id": "grosse-schattenbeschwoerung",
+      "motif": "dark violet shadow wolf stepping out of inky mist",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/grosse-schattenbeschwoerung-v1.webp",
+      "crop": [
+        648,
+        339,
+        267,
+        275
+      ],
+      "sha256": "7f3e5e2ced246450f5d176f068cfa6ed05abbabc1de6d8e07116f44d1748ac25"
+    },
+    {
+      "id": "massenunsichtbarkeit",
+      "motif": "six partially transparent heads fading into tiny stars",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/massenunsichtbarkeit-v1.webp",
+      "crop": [
+        962,
+        339,
+        266,
+        275
+      ],
+      "sha256": "aac3d414634e3c8f9006a36a96931fc969515dcf6529e99ba20bacbbd07ae280"
+    },
+    {
+      "id": "finsternis",
+      "motif": "a black moon eclipsing a golden sun with fiery corona",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/finsternis-v1.webp",
+      "crop": [
+        21,
+        652,
+        267,
+        276
+      ],
+      "sha256": "673d57c204e3f77d2fb74ee48ed2d2006092b3941b51fea4ed011edfac3eb83e"
+    },
+    {
+      "id": "herr-der-albtraeume",
+      "motif": "a huge monstrous black nightmare crowned with glowing red horns",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/herr-der-albtraeume-v1.webp",
+      "crop": [
+        335,
+        652,
+        267,
+        276
+      ],
+      "sha256": "0d7bc24139c8c5fee6c06dd8f1b5e48d8f224f61542638933db0ee689b2099af"
+    },
+    {
+      "id": "eisenholz",
+      "motif": "a golden hammer bouncing off a hardened oak door",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/eisenholz-v1.webp",
+      "crop": [
+        648,
+        652,
+        267,
+        276
+      ],
+      "sha256": "1b3d0a636d9d7fd89131a3351f2ab71e6b84b20fe2931bff8fb78850d9074635"
+    },
+    {
+      "id": "grosse-waffenweihe",
+      "motif": "crossed swords glistening with three gold stars",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/grosse-waffenweihe-v1.webp",
+      "crop": [
+        962,
+        652,
+        267,
+        276
+      ],
+      "sha256": "b03ee9f2276197b37d20c34a1e55ad41c4a193f99f98e01e9e3ce9e3f8438301"
+    },
+    {
+      "id": "zauberstab-des-speicherns",
+      "motif": "a knotted wooden staff holding a red glass sphere",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/zauberstab-des-speicherns-v1.webp",
+      "crop": [
+        21,
+        966,
+        267,
+        275
+      ],
+      "sha256": "d86f909cc4544f050d35d028074d0d24811453a6c1d2d009aad0c6ce677d2fb7"
+    },
+    {
+      "id": "symbol-der-schwaeche",
+      "motif": "a yellow sigil above a limp gloved hand",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/symbol-der-schwaeche-v1.webp",
+      "crop": [
+        335,
+        966,
+        266,
+        275
+      ],
+      "sha256": "f86c59ef7aa945acacddb2390e476673f35161eca235736eb04c8024a9027139"
+    },
+    {
+      "id": "bindung",
+      "motif": "an enchanted silver chain wrapping around a glowing sapphire",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/bindung-v1.webp",
+      "crop": [
+        648,
+        966,
+        267,
+        275
+      ],
+      "sha256": "b03bf5b172f61a437f15632f810c91791467e1b184b28507e1b1a329e6b91298"
+    },
+    {
+      "id": "symbol-des-wahnsinns",
+      "motif": "a twisted violet rune splitting an ivory mask",
+      "file": "Magie/assets/zauberzeichen/zauberausbau/symbol-des-wahnsinns-v1.webp",
+      "crop": [
+        962,
+        966,
+        267,
+        275
+      ],
+      "sha256": "3abebe4b976f1a0a01188fe6cc8d773fbc9017fc63b9ddc984eafbc88cf728e3"
+    }
+  ]
+}

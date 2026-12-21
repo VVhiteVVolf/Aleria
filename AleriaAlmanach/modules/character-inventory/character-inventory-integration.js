@@ -1,5 +1,5 @@
 import { indexInventoryTemplates, resolveInventoryItem, inventoryCompanionViews, isInventoryCompanion } from './character-inventory-identity.js?v=20260928-equipment-art-v4';
-import { inventoryCardModel } from './character-inventory-card-model.js';
+import { inventoryCardModel } from './character-inventory-card-model.js?v=20261221-item-sheet-v1';
 import { inventoryDocument } from '../inventory-documents/document-item-model.js';
 import { normalizeItemDocumentRef } from '../item-definitions/item-definition-model.js';
 

@@ -1,3 +1,4 @@
+import { withGodMode } from './combat-god-mode.js';
 import { beginCombatContribution } from './combat-contribution-start.js';
 import { getCombatPhaseBoundary, getCombatPhaseClock, getCombatPhaseEvent } from '../combat-phase-counter/combat-phase-model.js';
 import { replayPeriodicConditionDamage } from './combat-condition-periodic.js';
@@ -379,7 +380,7 @@ export function deriveCombatStateFromComments(comments = [], position = {}) {
     replayPeriodicConditionDamage(states, comment);
     const segments = Array.isArray(comment?.commentSegments) ? comment.commentSegments : [];
     const entries = segments.length
-      ? segments.flatMap((segment, index) => getSegmentCombatStateReceipts(segment).map(resolution => ({ index, resolution })))
+      ? segments.flatMap((segment, index) => getSegmentCombatStateReceipts(segment,comment,index).map(resolution => ({ index, resolution })))
       : getStoredResolutions(comment).map(resolution => ({ index: 0, resolution }));
     // Replay the original contribution with its trust flags. All targets of
     // the same action share the clock at the start of their segment.
@@ -426,6 +427,7 @@ export function deriveCombatStateFromComments(comments = [], position = {}) {
 
 export function overlayCombatHitPointState(profile = {}, state = null) {
   if (!state) return profile;
+  profile = withGodMode(profile, state.godModeEncounterId);
   const normalized = normalizeCombatHitPointState(state, profile);
   // Stored posts retain their historical maximum. Live sheets use today's rules,
   // preserving wounds and zero HP instead of reintroducing the pre-migration cap.

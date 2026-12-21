@@ -61,9 +61,9 @@ function spellCard(entry, { archived = false, retired = false } = {}) {
   const damageIcon = dieSides ? icon('d' + dieSides) : '';
   const save = entry.resolutionType === 'saving-throw'
     ? `${saveNames[entry.saveAttribute]} · ${spell.halfDamageOnSave ? 'halber Schaden bei Erfolg' : 'Wirkung bei Misserfolg'}`
-    : entry.resolutionType === 'spell-attack' ? 'Zauberangriff gegen RK' : 'Ohne Angriffswurf';
+    : entry.resolutionType === 'spell-attack' ? 'Zauberangriff gegen RK' : entry.defenseNote || 'Ohne Angriffswurf';
   const { summary, example } = spellTableGuide(entry);
-  const searchText = [entry.name, entry.requirements, entry.effect, entry.role, entry.summary, entry.limits, entry.range, entry.duration, entry.ritual, entry.trigger, entry.manualResolution, ...entry.damage.map(part => part.damageType), ...[summary, example].filter(Boolean)].join(' ');
+  const searchText = [entry.name, entry.requirements, entry.effect, entry.role, entry.summary, entry.limits, entry.range, entry.duration, entry.ritual, entry.trigger, entry.defenseNote, entry.manualResolution, ...entry.damage.map(part => part.damageType), ...[summary, example].filter(Boolean)].join(' ');
   return `<details class="spell-card" id="${entry.id}" data-spell data-section="${entry.section}" data-grade="${entry.level}" data-role="${escape(entry.role)}" data-delivery="${deliveryMode(entry)}" data-concentration="${Boolean(entry.concentration)}" data-search="${escape(searchText)}">
     <summary><span class="spell-icon${entry.iconPath ? '' : ' spell-icon-empty'}" aria-hidden="true">${entry.iconPath ? image(rootAsset(entry.iconPath)) : ''}</span><span class="spell-summary-copy"><span class="spell-overline">${entry.level ? `Grad ${entry.level}` : 'Zaubertrick'} <i>·</i> ${escape(entry.role)}</span><span class="spell-name">${escape(entry.name)}</span><span class="spell-summary-damage">${escape(damageLabel(entry))}</span></span><span class="spell-summary-price">${getSpellManaCost(entry.level)}<small>Mana</small></span><span class="spell-toggle" aria-hidden="true">+</span></summary>
     <div class="spell-card-body">
@@ -80,7 +80,7 @@ function spellCard(entry, { archived = false, retired = false } = {}) {
 
 // A saved character may link to an earlier rule. Render only that card, outside the learning list.
 export function renderEarlierSpell(id, catalog) {
-  const entry = getSpellCatalogEntry(id, 1);
+  const entry = getSpellCatalogEntry(id, catalog === 'elemente' ? 2 : 1);
   if (!entry || entry.catalog !== catalog || getSpellCatalogEntry(id)) return '';
   return spellCard(entry, { retired: true });
 }

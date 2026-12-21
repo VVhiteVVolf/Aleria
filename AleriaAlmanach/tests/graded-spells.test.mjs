@@ -10,6 +10,9 @@ import { createCatalogSpell, listSpellCatalogEntries } from '../modules/spell-ca
 import { resolveCombatProfile } from '../modules/combat/combat-profile-resolver.js';
 import { overlayCombatHitPointState, deriveCombatStateFromComments } from '../modules/combat/combat-state-model.js';
 import { CombatResolutionService } from '../modules/combat/combat-resolution-service.js';
+import { createCriticalConsequence } from '../modules/combat-critical/combat-critical-model.js';
+import { buildCombatStatusChange, createManualCombatCondition } from '../modules/combat-status/combat-status-model.js';
+import { CombatResolutionService as ServerResolver } from '../../firebase/functions/src/generated/combat/combat-resolution-service.js';
 import { SeededCombatDice } from './support/combat-seeded-dice.mjs';
 
 const schools = listSpellCatalogSchools();
@@ -115,18 +118,84 @@ test('Schutzschild stapelt keine RK und lässt einen stärkeren oder gleich hohe
   }
 });
 
-async function attackWard(spellId, state) {
+async function attackWard(spellId, state, { Resolver = CombatResolutionService, onHit, secondarySave } = {}) {
   const { level } = createCatalogSpell(spellId);
   const actor = preparedCaster(spellId, level, null, 'attacker');
   const target = wardCaster(4, state);
+  if (onHit) actor.selectedAction.effects.push({ type: 'apply-condition', target: 'target', on: 'hit', condition: onHit });
+  if (secondarySave) actor.selectedAction.secondarySave = secondarySave;
   const dice = {
     async rollAttack({ checkType }) {
       return checkType === 'saving-throw' ? { natural: 2, total: 3, dice: [2] } : { natural: 15, total: 25, dice: [15] };
     },
-    async rollDamage() { return { dice: [4, 3, 4], total: 11 }; }
+    async rollDamage() { return { dice: [4, 3, 4], total: 11 }; },
+    async rollSavingThrow() { return { natural: 2, total: 3, dice: [2] }; }
   };
-  return new CombatResolutionService(dice).resolveAttack({ actor, target });
+  return new Resolver(dice).resolveAttack({ actor, target });
 }
+
+test('Nur ein aktiver Schutzschild mit eigenen Restpunkten wehrt neue körperliche Zustände ab', async () => {
+  const paralysis = 'verwandlung-paralysis';
+  const ward = await castWard(2);
+  const active = wardState([ward]);
+  const blocked = async state => (await attackWard(paralysis, state)).effectResults.some(r => r.prevented?.includes('Schutzschild'));
+  for (const grade of [1, 2, 3, 4]) assert.ok(await blocked(wardState([await castWard(grade)])));
+  assert.ok(await blocked({ ...active, temporary: 1 }));
+  assert.ok(await blocked(wardState([ward, ownTurn])));
+  assert.equal(await blocked(wardState([ward, ownTurn, ownTurn])), false);
+  for (const temporary of [10, 15]) {
+    const foreign = wardState([await castWard(2, { current: 30, maximum: 50, temporary })]);
+    assert.equal(await blocked(foreign), false);
+  }
+  const replaced = await attackWard('restitution-lebenskraft-festigen', active);
+  assert.equal(await blocked({ ...active, temporary: 25, temporaryConditions: replaced.targetConditionSnapshot.after }), false);
+  assert.equal(await blocked({ ...active, temporaryConditions: active.temporaryConditions.filter(c => !c.physicalConditionShield) }), false);
+});
+
+test('Der letzte Schildpunkt entscheidet nach dem Schaden über Blutung und die Folge eines Rettungswurfs', async () => {
+  const active = wardState([await castWard(3)]);
+  const onHit = { id: 'cut', name: 'Schnitt', presetId: 'bleeding' };
+  const secondarySave = { enabled: true, attributeKey: 'strength', dc: 15,
+    failureCondition: { id: 'trip', name: 'Sturz', presetId: 'prone' } };
+  for (const Resolver of [CombatResolutionService, ServerResolver]) {
+    for (const temporary of [12, 11, 10]) {
+      const hit = await attackWard('schwarze-magie-vampirgriff', { ...active, temporary }, { Resolver, onHit, secondarySave });
+      assert.equal(hit.targetSnapshot.temporaryHitPointsAfter, Math.max(0, temporary - 11));
+      assert.equal(hit.targetSnapshot.hitPointsAfter, Math.min(30, 30 + temporary - 11));
+      assert.equal(hit.effectResults.filter(row => row.prevented?.includes('Schutzschild')).length, temporary > 11 ? 2 : 0);
+      const conditions = hit.targetConditionSnapshot?.after || active.temporaryConditions;
+      assert.equal(conditions.some(c => c.presetId === 'bleeding'), temporary <= 11);
+      assert.equal(conditions.some(c => c.presetId === 'prone'), temporary <= 11);
+      assert.ok(conditions.some(c => c.mechanics?.armorClass === 3));
+    }
+  }
+});
+
+test('Schutzschild heilt keine Zustände und lässt Furcht, Flüche und positive Wirkungen zu', async () => {
+  const manual = presetId => createManualCombatCondition({ presetId, durationAmount: 3 }, { id: 'manual:' + presetId });
+  const state = wardState([await castWard(2, { current: 30, maximum: 50, temporaryConditions: [manual('poisoned')] })]);
+  assert.ok(state.temporaryConditions.some(c => c.presetId === 'poisoned'));
+  const add = presetId => buildCombatStatusChange({ operation: 'add', profile: wardCaster(2, state), state, condition: manual(presetId) });
+  for (const id of ['poisoned', 'blinded', 'burning', 'bleeding', 'festgehalten', 'prone', 'stunned', 'frozen', 'paralyzed']) {
+    assert.throws(() => add(id), /Schutzschild/, id);
+  }
+  for (const id of ['fear', 'bane', 'blessed', 'surprised', 'wet']) {
+    assert.ok(add(id).temporaryConditions.some(c => c.presetId === id), id);
+  }
+});
+
+test('Kritische körperliche Folgen beachten den verbleibenden Schild, geistige Folgen bleiben möglich', async () => {
+  const target = wardCaster(2, wardState([await castWard(2)]));
+  const actor = { characterId: 'attacker' };
+  const resolve = (roll, remaining) => createCriticalConsequence({
+    actorId: actor.characterId, targetId: target.characterId, targetSnapshot: { temporaryHitPointsAfter: remaining }
+  }, { encounter: { criticalEffectsVersion: 1 }, attack: { criticalSuccess: true, hit: true }, roll, id: 'crit', actor, target });
+  for (const roll of [11, 12]) {
+    assert.match(resolve(roll, 1).prevented, /Schutzschild/);
+    assert.ok(resolve(roll, 0).condition);
+  }
+  assert.ok(resolve(13, 1).condition);
+});
 
 test('Vampirgriff heilt nur die halben verlorenen TP. Der Puffer fängt Schaden vor dem Entzug ab', async () => {
   for (const [grade, lost, healed] of [[1, 6, 3], [2, 1, 0], [4, 0, 0]]) {
@@ -156,4 +225,65 @@ test('Paralysis sperrt bei misslungener Rettung auch den Schaden für die Dauer 
   const hit = await attackWard('schwarze-magie-vampirgriff', frozen);
   assert.equal(hit.targetSnapshot.hitPointsAfter, 30);
   assert.equal(wardState([...history, ownTurn]).temporaryConditions.length, 0);
+});
+
+test('Donnerkeil und Blitzgewitter treffen TP und ziehen genau einmal Mana ab', async () => {
+  for (const id of ['elemente-donnerkeil', 'elemente-blitzgewitter']) {
+    const hit = await attackWard(id);
+    const mana = resources => resources.find(row => row.id === 'mana-focus').current;
+    assert.equal(mana(hit.targetResourceSnapshot.before) - mana(hit.targetResourceSnapshot.after), 3, id);
+    assert.equal(hit.targetSnapshot.hitPointsAfter, 19, id);
+  }
+});
+
+test('Lebenskraft festigen belässt normale TP und schützt einen größeren Vorrat', async () => {
+  for (const temporary of [0, 15, 30]) {
+    const result = await attackWard('restitution-lebenskraft-festigen', { current: 30, maximum: 50, temporary });
+    assert.equal(result.targetSnapshot.hitPointsAfter, 30);
+    assert.equal(result.targetSnapshot.temporaryHitPointsAfter, Math.max(25, temporary));
+  }
+});
+
+test('Geteilte Wirkungen und TP-Untergrenzen verwenden nur einen geführten Wurf', async () => {
+  for (const id of ['schwarze-magie-flut-negativer-energie', 'schwarze-magie-verderben', 'restitution-lebenskraft-uebertragen']) {
+    const result = await attackWard(id);
+    assert.equal(result.targetSnapshot.hitPointsAfter, 30, id);
+    assert.deepEqual(result.effectResults.filter(row => row.effect.type === 'narrative').map(row => row.amount), [11], id);
+  }
+});
+
+test('Regen löscht Brennend und verdoppelt Blitzschaden nur für zwei eigene Beiträge', async () => {
+  const rain = await attackWard('elemente-regen', { current: 30, maximum: 50,
+    temporaryConditions: [{ id: 'flamme', presetId: 'burning', name: 'Brennend', active: true }] });
+  const history = [{ characterId: 'attacker', commentSegments: [{ combatResolution: rain }] }];
+  assert.deepEqual(wardState(history).temporaryConditions.map(c => c.presetId), ['wet']);
+  for (const remaining of [2, 1, 0]) {
+    const target = wardState(history);
+    const lightning = await attackWard('elemente-geschlossener-stromkreis', target);
+    const fire = await attackWard('elemente-spontane-verbrennung', target);
+    assert.equal(lightning.targetSnapshot.hitPointsAfter, remaining ? 8 : 19);
+    assert.equal(fire.targetSnapshot.hitPointsAfter, remaining ? 25 : 19);
+    history.push(ownTurn);
+  }
+});
+
+test('Schutzschild hält Hühnerkralle, Blutregen und Tentakelhieb nur mit eigenen Restpunkten ab', async () => {
+  const active = wardState([await castWard(4)]);
+  for (const id of ['verwandlung-huehnerkralle', 'schwarze-magie-blutregen', 'verwandlung-tentakelhieb']) {
+    const blocked = await attackWard(id, active);
+    assert.ok(blocked.effectResults.some(row => row.prevented?.includes('Schutzschild')), id);
+    const exposed = await attackWard(id, { ...active, temporary: 0 });
+    assert.ok(exposed.effectResults.some(row => row.effect.type === 'apply-condition' && row.applied), id);
+  }
+});
+
+test('Frostrüstung reinigt nur die vorgesehenen Zustände und behält den höheren TP-Vorrat', async () => {
+  const presets = ['burning', 'poisoned', 'frozen', 'chilled', 'bleeding', 'fear'];
+  for (const temporary of [0, 15]) {
+    const result = await attackWard('entzauberung-frostruestung', { current: 30, maximum: 50, temporary,
+      temporaryConditions: presets.map(presetId => ({ id: 'alt-' + presetId, presetId, active: true })) });
+    const target = wardState([{ characterId: 'attacker', commentSegments: [{ combatResolution: result }] }]);
+    assert.deepEqual(target.temporaryConditions.filter(c => c.presetId).map(c => c.presetId), ['bleeding', 'fear']);
+    assert.equal(result.targetSnapshot.temporaryHitPointsAfter, Math.max(temporary, 8));
+  }
 });

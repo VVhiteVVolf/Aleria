@@ -1,4 +1,4 @@
-﻿function renderCommentSegmentList() {
+function renderCommentSegmentList() {
   const list = document.getElementById('cf-segment-list');
   if (!list) return;
   if (!_commentSegments.length) _commentSegments = [makeCommentSegment('speech')];
@@ -39,6 +39,21 @@
     threadId: getCurrentCommentThreadId()
   });
   window.AleriaCombat?.mountComposer?.(list, {
+    onFieldChange() {
+      renderCommentSegmentList();
+      updateCommentFormPreview();
+      persistCommentDraft();
+    },
+    onFieldPickup(segment, actorId, sceneItemId, name) {
+      const index = _commentSegments.indexOf(segment);
+      if (index < 0) return;
+      const pickup = makeCommentSegment('interact', 'Hebt ' + name + ' auf.');
+      Object.assign(pickup, { actorId, inventorySource: 'scene', sceneItemId, inventoryOperation: 'pickup', inventoryPaymentResource: '' });
+      _commentSegments.splice(index + 1, 0, pickup);
+      renderCommentSegmentList();
+      updateCommentFormPreview();
+      persistCommentDraft();
+    },
     segments: _commentSegments,
     selectedCharacterId: _selectedCharId || '',
     sceneActors: window.AleriaCommentSceneCast?.getActors?.(false) || [],
@@ -280,6 +295,7 @@ function buildCommentSegmentsForSave() {
         charTitle: actor.title,
         portrait: emote?.img || actor.portrait || null,
         characterId: actor.characterId || '',
+        ...(segment.battlefieldOrder ? { battlefieldOrder: structuredClone(segment.battlefieldOrder) } : {}),
         imageSetId: actor.char?.selectedImageSetId || '',
         ...(actor.sceneActorId ? {
           actorType: 'creature',
