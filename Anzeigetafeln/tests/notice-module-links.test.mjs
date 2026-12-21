@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import test from 'node:test';
+import { fileURLToPath } from 'node:url';
 import vm from 'node:vm';
 import { NOTICE_MODULE_REFERENCES, moduleHref, moduleMentions, normalizeModuleHref } from '../assets/js/links/notice-module-links-model.mjs';
 
@@ -34,35 +36,87 @@ test('all automatic destinations belong to existing canonical modules', () => {
   for (const reference of NOTICE_MODULE_REFERENCES) assert.ok(sources.includes(`"id": "${reference.id}"`), reference.id);
 });
 
+const archive = new URL('../../AleriaAlmanach/', import.meta.url);
+const { buildSync } = createRequire(new URL('package.json', archive))('esbuild');
+const historyScript = buildSync({
+  entryPoints: [fileURLToPath(new URL('modules/archive/archive-history.js', archive))],
+  bundle: true, format: 'iife', platform: 'browser', write: false,
+  define: { 'import.meta.url': JSON.stringify(new URL('/shared/handbook/navigation/reading-controls.mjs', base).href) }
+}).outputFiles[0].text;
+const routing = readFileSync(new URL('modules/comments/comments-routing.js', archive), 'utf8');
+
+// Load the browser entry point with its actual imports, isolated from other test cases.
+function prepareArchive(search, overrides) {
+  const location = new URL('/AleriaAlmanach/AleriaAlmanach.html' + search, base);
+  const history = { state: { existing: true }, replaceState(state) { this.state = state; } };
+  let ready;
+  const window = {
+    location, history, dispatchEvent() {},
+    addEventListener(name, callback, options) {
+      if (name !== 'almanach:app-ready') return;
+      assert.equal(options.once, true);
+      assert.equal(ready, undefined);
+      ready = callback;
+    },
+    AleriaCreatures: overrides.AleriaCreatures
+  };
+  const document = {
+    querySelector: () => null,
+    getElementById: id => id === 'modal-body' ? { addEventListener() {} } : null
+  };
+  const errors = [];
+  vm.runInNewContext([registerSplit, routing, historyScript].join('\n;'), {
+    URL, URLSearchParams, Event, window, location, document, history,
+    currentEntry: null, _activeTab: 'Alle', getActiveArchivePath: () => [],
+    archivePathsEqual: () => true, decodeArchivePathData: () => [],
+    showAppStatus: message => errors.push(message), ...overrides
+  });
+  return async () => {
+    ready();
+    await new Promise(resolve => setImmediate(resolve));
+    assert.deepEqual(errors, []);
+    assert.equal(history.state.existing, true);
+  };
+}
+
 test('archive entry links open only after startup, through existing navigation, without changing other state', async () => {
-  const source = readFileSync(new URL('../../AleriaAlmanach/modules/archive/archive-entry-links.js', import.meta.url), 'utf8');
   for (const [search, expected] of [['?entry=lothaires-arkaneum', ['lothaires-arkaneum']], ['', []]]) {
-    let ready; const opened = [];
-    const context = { window: { location: { search }, addEventListener: (event, callback, options) => {
-      assert.equal(event, 'almanach:app-ready'); assert.equal(options.once, true); ready = callback;
-    } }, URLSearchParams, openArchiveEntryById: id => opened.push(id) };
-    vm.runInNewContext(registerSplit + '\n' + source, context);
+    const opened = [];
+    const start = prepareArchive(search, { openArchiveEntryById: id => opened.push(id) });
     assert.deepEqual(opened, []);
-    await ready();
+    await start();
     assert.deepEqual(opened, expected);
   }
-  const shell = readFileSync(new URL('../../AleriaAlmanach/AleriaAlmanach.html', import.meta.url), 'utf8');
+  const shell = readFileSync(new URL('AleriaAlmanach.html', archive), 'utf8');
   const splitIndex = shell.indexOf('archive-register-split.js');
-  const linksIndex = shell.indexOf('archive-entry-links.js');
-  assert.ok(splitIndex >= 0 && splitIndex < linksIndex && linksIndex < shell.indexOf('src="./app.js'));
+  const historyIndex = shell.indexOf('type="module" src="./modules/archive/archive-history.js');
+  assert.ok(splitIndex >= 0 && splitIndex < historyIndex && historyIndex < shell.indexOf('src="./app.js'));
 });
+
 test('quest links select actual session pages and open only existing saved character or creature sheets', async () => {
-  const source=readFileSync(new URL('../../AleriaAlmanach/modules/archive/archive-entry-links.js',import.meta.url),'utf8');
-  const routing=readFileSync(new URL('../../AleriaAlmanach/modules/comments/comments-routing.js',import.meta.url),'utf8');
-  const entry={id:'inn',pages:[{sessionPage:true,commentThreadKey:'one'},{sessionPage:true,commentThreadKey:'two'}],
-    commentThreadAliases:[{from:'old-inn::session:two',to:'inn::session:two'}]};
-  for(const search of ['?entry=inn&thread=inn%3A%3Asession%3Atwo','?entry=old-inn&thread=old-inn%3A%3Asession%3Atwo','?character=mara','?creature=hanno']){
-    let ready;const calls=[];
-    const context={URLSearchParams,window:{location:{search},addEventListener:(_name,fn)=>{ready=fn;},AleriaCreatures:{reload:async()=>{},getById:id=>({id}),open:id=>calls.push(['creature',id])}},
-      findCurrentSectionByEntryId:()=>({entry}),getValidSections:()=>[{entries:[entry]}],getPages:entry=>entry.pages,
-      openArchiveEntryById:(id,options)=>calls.push(['module',id,options.pageIndex]),
-      loadCharacters:async()=>{},getCharacterById:id=>({id}),openCharProfile:id=>calls.push(['character',id]),showAppStatus:message=>{throw Error(message);}};
-    vm.runInNewContext(registerSplit+'\n'+routing+'\n'+source,context);await ready();
-    assert.deepEqual(calls,[search.includes('thread=')?['module','inn',1]:search.includes('character=')?['character','mara']:['creature','hanno']]);
+  const entry = {
+    id: 'inn', pages: [{ sessionPage: true, commentThreadKey: 'one' }, { sessionPage: true, commentThreadKey: 'two' }],
+    commentThreadAliases: [{ from: 'old-inn::session:two', to: 'inn::session:two' }]
+  };
+  for (const [search, expected] of [
+    ['?entry=inn&thread=inn%3A%3Asession%3Atwo', ['module', 'inn', 1]],
+    ['?entry=old-inn&thread=old-inn%3A%3Asession%3Atwo', ['module', 'inn', 1]],
+    ['?character=mara', ['character', 'mara']],
+    ['?creature=hanno', ['creature', 'hanno']],
+    ['?character=unknown', ['status', 'info']],
+    ['?creature=unknown', ['status', 'info']]
+  ]) {
+    const calls = [];
+    const start = prepareArchive(search, {
+      findCurrentSectionByEntryId: () => ({ entry }), getValidSections: () => [{ entries: [entry] }],
+      getPages: entry => entry.pages, openArchiveEntryById: (id, options) => calls.push(['module', id, options.pageIndex]),
+      loadCharacters: async () => {}, getCharacterById: id => id === 'mara' && { id },
+      openCharProfile: id => calls.push(['character', id]),
+      AleriaCreatures: { reload: async () => {}, getById: id => id === 'hanno' && { id }, open: id => calls.push(['creature', id]) },
+      showAppStatus: (_, type) => calls.push(['status', type])
+    });
+    assert.deepEqual(calls, []);
+    await start();
+    assert.deepEqual(calls, [expected]);
   }
 });
