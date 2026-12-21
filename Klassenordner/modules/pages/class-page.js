@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 function initializeClassDocument(root) {
   const printButton = root.querySelector('[data-action="print-class"]');
   printButton.hidden = false;

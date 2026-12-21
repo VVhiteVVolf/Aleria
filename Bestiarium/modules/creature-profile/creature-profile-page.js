@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { mountEntryPreview } from '../entry-preview/entry-preview-ui.js?v=20260907-luetten-v1';
 import { mountImageGallery } from '../image-gallery/image-gallery-ui.js?v=20260907-luetten-v1';
 

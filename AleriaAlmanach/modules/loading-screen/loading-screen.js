@@ -3,6 +3,8 @@
 
   // Runs before the deferred application scripts. No Firebase access or app state.
   const html = document.documentElement;
+  const returningToArchive = !!window.history?.state?.aleriaArchive
+    && window.performance?.getEntriesByType?.('navigation')[0]?.type === 'back_forward';
   const lifetime = new AbortController();
   const milestones = new Map([
     ['shell', { label: 'Archiv', done: false }],
@@ -67,6 +69,7 @@
     }
     updateSceneMotion();
     if (ready) window.clearTimeout(slowTimer);
+    if (ready && returningToArchive) dismiss();
   }
 
   function restoreContent() {
@@ -83,7 +86,8 @@
     view.root.dataset.state = 'leaving';
     window.clearTimeout(slowTimer);
     lifetime.abort();
-    void sound?.enterAlmanach();
+    if (returningToArchive) sound?.destroy();
+    else void sound?.enterAlmanach();
     window.setTimeout(() => {
       restoreContent();
       view.root.remove();

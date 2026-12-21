@@ -1,11 +1,12 @@
 import { categoryLabel } from './item-register-model.js';
+import { registerDisplayText } from './item-register-text.js';
 import { resolveEquipmentImage } from '../character-equipment/equipment-artwork.js';
 import { formatPrice } from './item-register-money.js';
 import { indexRegisterTemplates, registerTemplateFacets, registerTemplateProvider, searchRegisterTemplates } from './item-register-template-search.js';
 
 const bindings = new WeakMap();
 const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const plain = value => String(value || '').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+const plain = value => registerDisplayText(value).replace(/\s+/g, ' ');
 function image(item) {
   const source = resolveEquipmentImage(item);
   if (!source || !/^(?:https:\/\/|\.?\.?\/|\/)/i.test(source)) return '<span class="ir-template-image ir-template-placeholder" aria-hidden="true">◇</span>';

@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import '../../../AleriaAlmanach/modules/core/aleria-calendar.js';
 import '../../../AleriaAlmanach/modules/world-date/world-date-model.js';
 import '../../../AleriaAlmanach/modules/world-date/world-date-store.js';

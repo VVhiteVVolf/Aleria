@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { EVENTS, EVENT_CHAPTERS } from './events-data.mjs';
 import { parseEventYear, selectEvents } from './events-model.mjs';
 import { renderEventCatalog } from './events-render.mjs';

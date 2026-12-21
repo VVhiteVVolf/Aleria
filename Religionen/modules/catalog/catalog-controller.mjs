@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { readCatalogState, writeCatalogState } from './catalog-model.mjs?v=20260910-religions-v1';
 import { createCatalogView } from './catalog-ui.mjs?v=20260910-religions-v1';
 

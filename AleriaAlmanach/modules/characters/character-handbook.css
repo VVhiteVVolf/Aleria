@@ -1,14 +1,12 @@
 /* Die beiden Bögen verwenden dieselben Kapitelzeichen und Buchbeschläge. */
-@property --folio-frame-image { syntax: "<url>"; inherits: true; initial-value: url(""); }
 @property --folio-combat { syntax: "<url>"; inherits: true; initial-value: url(""); }
 @property --folio-biography { syntax: "<url>"; inherits: true; initial-value: url(""); }
 
 .char-profile-card,
 .creature-profile-card,
 .development-window {
-  --folio-frame-image: url("../../public/assets/archive-handbook/werkzeuge/akte-registerrahmen-v1.svg");
-  --folio-button-frame: var(--folio-frame-image) 16 / 16px / 0 stretch;
-  --folio-button-face: linear-gradient(#fff7df73, #d7a85a40), var(--hb-paper);
+  --folio-button-frame: var(--hb-tab-frame);
+  --folio-button-face: var(--hb-tab-face);
   --folio-profile: url("../../public/assets/archive-handbook/werkzeuge/akte-profil-v1.svg");
   --folio-biography: url("../../public/assets/archive-handbook/werkzeuge/akte-chronik-v1.svg");
   --folio-images: url("../../public/assets/archive-handbook/werkzeuge/akte-masken-v1.svg");

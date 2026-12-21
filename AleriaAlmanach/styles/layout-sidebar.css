@@ -41,33 +41,17 @@
     display: none;
   }
 
-  .almanach-left-sidebar-head {
+  #left-sidebar [data-almanach-history] {
     position: sticky;
     top: 0;
     z-index: 2;
-    display: grid;
-    gap: 0.12rem;
-    padding: 1rem 1.1rem 0.8rem;
-    background: var(--almanach-paper);
-    border-bottom: 1px solid var(--almanach-line);
+    container-type: inline-size;
   }
 
-  .almanach-left-sidebar-head span,
-  .almanach-left-sidebar-head strong {
-    font-family: 'Cinzel', serif;
-    text-transform: uppercase;
-  }
-
-  .almanach-left-sidebar-head span {
-    color: var(--ink-faded);
-    font-size: 0.65rem;
-    letter-spacing: 0.16em;
-  }
-
-  .almanach-left-sidebar-head strong {
-    font-size: 0.78rem;
-    letter-spacing: 0.1em;
-    color: var(--almanach-green);
+  @container (max-width: 9.9rem) {
+    #left-sidebar .aleria-history-home { font-size: 0; gap: 0; }
+    #left-sidebar .aleria-history-home::before { display: block; }
+    #left-sidebar button[data-traverse] { flex-basis: 2.2rem; }
   }
 
   .almanach-left-register-toggle { display: none; }
@@ -157,12 +141,6 @@
       flex-basis: 8rem;
     }
 
-    .almanach-left-sidebar-head {
-      padding-inline: 0.65rem;
-      text-align: center;
-    }
-
-    .almanach-left-sidebar-head span,
     .almanach-left-register-copy small {
       display: none;
     }
@@ -208,8 +186,7 @@
       box-shadow: inset 0 -12px 20px rgba(255,255,255,0.08);
     }
 
-    #left-sidebar::after,
-    .almanach-left-sidebar-head {
+    #left-sidebar::after {
       display: none;
     }
 
@@ -228,6 +205,17 @@
     .almanach-left-register-toggle:focus-visible {
       outline: 2px solid currentColor;
       outline-offset: -3px;
+    }
+
+    #left-sidebar:has([data-almanach-history] > nav) { position: relative; top: auto; }
+    #left-sidebar [data-almanach-history] {
+      position: absolute;
+      inset: .35rem auto auto .4rem;
+      width: 10.2rem;
+    }
+    #left-sidebar [data-almanach-history]:has(> nav) + details > summary {
+      margin-inline: 10.95rem .55rem;
+      padding-inline: .5rem;
     }
 
     .almanach-left-registers {

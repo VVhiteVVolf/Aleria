@@ -1,3 +1,4 @@
+import '../shared/handbook/navigation/page-navigation.mjs';
 import { BESTIARY_ENTRIES } from './modules/catalog/catalog-data.js?v=20261114-urgren';
 import { BESTIARY_TOPICS } from './modules/topic-board/topic-board-data.js?v=20260909-books-v1';
 import { mountCatalog } from './modules/catalog/catalog-ui.js?v=20261114-urgren';

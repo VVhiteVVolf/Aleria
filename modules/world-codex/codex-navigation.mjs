@@ -1,3 +1,4 @@
+import '../../shared/handbook/navigation/page-navigation.mjs';
 import { markTerritoryHeadings } from './codex-territory-headings.mjs?v=20260918a';
 import { mountReadingPanels } from './codex-reading-panels.mjs?v=20261018c';
 

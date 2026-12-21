@@ -1,7 +1,7 @@
 import { getWeaponReferenceArchiveEntryForKind } from './character-archive-weapon-reference-projection.js';
 import { getCharacterArchiveViewId, groupCharacterArchiveViewFamilies } from './character-archive-view-projection.js';
 import { createCharacterArchiveIndex, queryCharacterArchive, resolveArchiveCatalogLink } from './character-archive-query.js?v=20261215-magie-v1';
-import { renderArchiveShell, renderKindNavigation, renderStats, renderEntryDescription, renderEntryMeta, renderEntryReferenceLinks } from './character-archive-view.js?v=20260928-equipment-art-v4';
+import { renderArchiveShell, renderKindNavigation, renderStats, renderEntryDescription, renderEntryMeta, renderEntryReferenceLinks } from './character-archive-view.js?v=20261221-handbuch';
 import { openCombatEntryEditor } from '../combat/ui/combat-entry-editor.js?v=20261215-handbuch-v2';
 import { getSpellCatalogPageHref } from '../spell-catalog/spell-catalog.js';
 import { getCharacterArchiveEntryIconPresentation } from './character-archive-icons.js?v=20260928-equipment-art-v4';
@@ -408,6 +408,7 @@ async function openArchive(options = {}) {
   document.body.classList.add('character-archive-open');
   renderArchive();
   globalThis.activateDialog('character-archive-overlay', { initialFocus: '[data-character-archive-field="search"]' });
+  if (!state.picker) window.dispatchEvent(new CustomEvent('almanach:reader-changed', { detail: { name: 'archive', open: true } }));
   try {
     await Promise.all([ensureCharacterArchiveLoaded(), globalThis.loadSceneActorData?.()]);
   } catch {
@@ -422,12 +423,14 @@ async function openArchive(options = {}) {
 }
 
 function closeArchive() {
+  const wasRegister = state.open && !state.picker;
   closeEntryEditor();
   ++state.openRequest;
   state.open = false;
   state.picker = null;
   globalThis.deactivateDialog('character-archive-overlay');
   document.body.classList.remove('character-archive-open');
+  if (wasRegister) window.dispatchEvent(new CustomEvent('almanach:reader-changed', { detail: { name: 'archive', open: false } }));
 }
 
 function openPicker({ kind, onSelect, onCreate } = {}) {
@@ -576,6 +579,7 @@ document.addEventListener('keydown', event => {
 
 globalThis.AleriaCharacterArchive = Object.freeze({
   open: openArchive,
+  close: closeArchive,
   openPicker,
   getEntries: () => getCharacterArchiveEntries(),
   createProfileItem: createCharacterArchiveProfileItem,

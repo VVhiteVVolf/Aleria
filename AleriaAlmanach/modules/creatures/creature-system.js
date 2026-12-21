@@ -10,6 +10,7 @@ import { createImageLibraryAutosave } from '../image-library/image-library-autos
 import {
   COMBAT_ATTRIBUTE_DEFINITIONS,
   COMBAT_WEAPON_TYPE_OPTIONS,
+  createCombatProfileReadModel,
   getArmorClass,
   getAttributeModifier,
   getEffectiveCombatAttribute,
@@ -50,23 +51,32 @@ import {
 } from './creature-model.js?v=20261013-draig-breeds-v2';
 import {
   CREATURE_LEVEL_GUIDELINES,
-  getBuiltinCreatureTemplates,
+  getBuiltinCreatureTemplate,
+  createBuiltinLibraryRecords,
+  mergeCreatureCatalog,
   isBuiltinCreatureId
-} from './creature-catalog.js?v=20261128-ysgellfor-hunde-v1';
+} from './creature-catalog.js?v=20261221-handbuch';
 import { getBestiaryEncounterCard } from './catalog/bestiary-encounter-cards.js';
 import { getCreatureClassification } from './creature-classification.js?v=20261013-draig-breeds-v2';
-import { renderCreatureGroups } from './creature-library-view.js?v=20261011-creature-groups-v1';
+import { renderCreatureCard, renderCreatureGroups } from './creature-library-view.js?v=20261221-handbuch';
 import { selectChangedSections } from '../characters/character-save-guard.js?v=20260808-character-storage-audit-v1';
 
-const state = {
-  creatures: getBuiltinCreatureTemplates().map(creature => ({ ...creature, _builtin: true })),
-  loaded: false,
-  loading: false,
-  editingId: '',
-  draft: null,
-  activePage: 'overview',
-  session: 0
-};
+function createCreatureState() {
+  // A direct profile lookup must work before the first remote read. Opening
+  // the dashboard alone need not build combat profiles for the whole library.
+  let records;
+  return {
+    get creatures() { return records ??= createBuiltinLibraryRecords(); },
+    set creatures(value) { records = value; },
+    loaded: false,
+    loading: false,
+    editingId: '',
+    draft: null,
+    activePage: 'overview',
+    session: 0
+  };
+}
+const state = createCreatureState();
 
 const mediaEditor = createCreatureImagesEditor({
   getRoot: () => document.getElementById('creature-sheet-root'),
@@ -145,14 +155,6 @@ function renderCreatureSpellLevelOptions(value = 0) {
 const SIZE_OPTIONS = ['Winzig', 'Klein', 'Mittel', 'Groß', 'Riesig', 'Gigantisch'];
 const ATTRIBUTE_OPTIONS = COMBAT_ATTRIBUTE_DEFINITIONS.map(item => `<option value="${item.key}">${item.label}</option>`).join('');
 
-function mergeCreatureCatalog(storedCreatures = []) {
-  const byId = new Map(getBuiltinCreatureTemplates().map(creature => [creature.id, { ...creature, _builtin: true }]));
-  (Array.isArray(storedCreatures) ? storedCreatures : []).map(sanitizeCreature).forEach(creature => {
-    byId.set(creature.id, { ...creature, _builtin: false });
-  });
-  return [...byId.values()].sort((a, b) => a.name.localeCompare(b.name, 'de', { numeric: true }));
-}
-
 function formatLevelGuideline(entry) {
   if (entry.minimum === entry.maximum) return `${entry.label} ${entry.approximate ? 'ca. ' : ''}${entry.minimum}`;
   return `${entry.label} ${entry.minimum}–${entry.maximum}${entry.maximum === 30 ? '+' : ''}`;
@@ -222,7 +224,7 @@ async function materializeBuiltinCreature(id) {
   if (existing && existing._builtin === false) return existing;
   if (materializePromises.has(creatureId)) return materializePromises.get(creatureId);
   const run = (async () => {
-    const template = getBuiltinCreatureTemplates().find(item => item.id === creatureId);
+    const template = getBuiltinCreatureTemplate(creatureId);
     if (!template) return null;
     const backend = await ensureBackend();
     const now = new Date().toISOString();
@@ -309,39 +311,21 @@ function renderLibrary() {
       </div>
     </div>
     <div class="creature-library-groups">
-      ${visible.length ? renderCreatureGroups(visible, { renderCard: renderCreatureCard, escape: escapeHtml, openPaths })
+      ${visible.length ? renderCreatureGroups(visible, { renderCard: renderLibraryCard, escape: escapeHtml, openPaths })
         : `<div class="creature-library-state">${needle ? 'Keine Kreatur passt zur Archivsuche.' : 'Noch keine Kreaturen gespeichert. Lege die erste Vorlage an.'}</div>`}
     </div>`;
 }
 
-function renderCreatureCard(creature) {
-  const profile = sanitizeCharacterCombatProfile(creature.combatProfile, { ensureRequiredSkills: false, ensureSpellSlots: false });
+function renderLibraryCard(creature) {
+  // Catalogue, saved and imported records already pass through sanitizeCreature.
+  const profile = createCombatProfileReadModel(creature.combatProfile);
   const portrait = CREATURE_IMAGE_LIBRARY.normalizeImageUrl(creature.portrait, { allowData: true });
   const hp = getMaximumHitPoints(profile);
   const ac = getArmorClass(profile);
   const instanceLabel = creature.instanceOrdinal > 0
     ? `Instanz ${creature.instanceOrdinal}`
     : (creature.itemOrigin?.ownerCharacterId ? 'Begleiter' : isBuiltinCreatureId(creature.id) ? 'Grundvorlage' : 'Vorlage');
-  return `
-    <article class="creature-card" data-creature-id="${escapeHtml(creature.id)}">
-      <button class="creature-card-open" type="button" data-creature-action="open" data-creature-id="${escapeHtml(creature.id)}">
-        <span class="creature-card-portrait">
-          ${portrait ? `<img src="${escapeHtml(portrait)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : '<span class="creature-card-sigil">☠</span>'}
-          <span class="creature-card-badge">${escapeHtml(instanceLabel)}</span>
-        </span>
-        <span class="creature-card-body">
-          <strong>${escapeHtml(creature.name)}</strong>
-          <small>${escapeHtml([creature.type, creature.species].filter(Boolean).join(' · ') || 'Kreatur')}</small>
-          <span class="creature-card-stats"><b>LP ${profile.hitPoints.current ?? hp}/${hp}</b><b>RK ${ac}</b><b>Stufe ${creature.level}</b></span>
-          <small>${escapeHtml(profile.abilities.filter(ability => ability.active).map(ability => ability.name).slice(0, 3).join(' · '))}</small>
-        </span>
-      </button>
-      ${creature.itemOrigin?.ownerCharacterId ? `<button type="button" class="creature-owner-tag" data-creature-action="open-owner" data-character-id="${escapeHtml(creature.itemOrigin.ownerCharacterId)}">${escapeHtml(creature.itemOrigin.ownerCharacterName || 'Besitzer öffnen')}</button>` : ''}
-      <div class="creature-card-actions">
-        <button type="button" data-creature-action="duplicate" data-creature-id="${escapeHtml(creature.id)}">Duplizieren</button>
-        <button type="button" data-creature-action="export-one" data-creature-id="${escapeHtml(creature.id)}">Export</button>
-      </div>
-    </article>`;
+  return renderCreatureCard(creature, { portrait, hp, ac, instanceLabel, escapeHtml });
 }
 
 function getAttribute(profile, key) {
@@ -1187,7 +1171,8 @@ export function getSceneActors() {
 }
 
 function mount() {
-  renderLibrary();
+  // A fresh load renders its own loading state and then the merged catalogue.
+  if (state.loaded || creatureLoadRequest) renderLibrary();
   return loadCreatures();
 }
 
@@ -1200,7 +1185,7 @@ document.addEventListener('aleria:combat-profile-committed', handleCommittedCrea
 document.addEventListener('aleria:item-register-records', event => {
   if (!event.detail?.creaturesReady) return;
   const next = mergeCreatureCatalog(event.detail.creatures || []);
-  if (JSON.stringify(next) === JSON.stringify(state.creatures)) return;
+  if (state.loaded && JSON.stringify(next) === JSON.stringify(state.creatures)) return;
   state.creatures = next;
   state.loaded = true;
   renderLibrary();

@@ -1,3 +1,4 @@
+import '../../shared/handbook/navigation/page-navigation.mjs';
 import { createGalleryState, normalizeSearch } from './gallery-state.mjs?v=20261006';
 import { galleryElement, renderHouseResults, renderOtherResults, renderStatistics } from './gallery-view.mjs?v=20261006';
 

@@ -1,6 +1,6 @@
 /* Owns the tab strip, overflow controls and the complete area chooser. */
 const AleriaArchiveNavigation = (() => {
-  let unmount = () => {};
+  let mounted = null;
 
   function render(sections, { activeTab = 'Alle' } = {}) {
     const primaryRegisterTabs = new Set(['Alle', 'Charaktere', 'Kreaturen']);
@@ -23,10 +23,16 @@ const AleriaArchiveNavigation = (() => {
       </div>`;
   }
 
-  function mount({ activeTab = 'Alle', focusActiveTab = false } = {}) {
-    unmount();
-    const nav = document.getElementById('gallery-tabs');
-    if (!nav) return;
+  function mount(nav, sections, { activeTab = 'Alle', focusActiveTab = false } = {}) {
+    // The search results change on every keystroke. Keep scroll, focus and
+    // observers intact until the actual tabs or the chooser contents change.
+    const markup = render(sections, { activeTab });
+    if (mounted?.scroller === nav.firstElementChild && mounted?.markup === markup) {
+      if (focusActiveTab) mounted.focusSelection();
+      return;
+    }
+    mounted?.dispose();
+    nav.innerHTML = markup;
     const abort = new AbortController();
     const { signal } = abort;
     const scroller = nav.querySelector('.archive-tab-scroller');
@@ -44,14 +50,12 @@ const AleriaArchiveNavigation = (() => {
       if (restoreFocus) toggle.focus({ preventScroll: true });
     }
 
-    function updateOverflow() {
-      const overflowing = strip.scrollWidth > scroller.clientWidth + 1;
-      scroller.classList.toggle('has-overflow', overflowing);
+    function updateArrows() {
+      const { scrollWidth, clientWidth, scrollLeft } = strip;
       arrows.forEach(button => {
-        button.hidden = !overflowing;
         button.disabled = button.dataset.direction === '-1'
-          ? strip.scrollLeft <= 1
-          : strip.scrollLeft + strip.clientWidth >= strip.scrollWidth - 1;
+          ? scrollLeft <= 1
+          : scrollLeft + clientWidth >= scrollWidth - 1;
       });
     }
 
@@ -80,7 +84,7 @@ const AleriaArchiveNavigation = (() => {
     nav.addEventListener('focusout', event => {
       if (event.relatedTarget && !panel.contains(event.relatedTarget) && event.relatedTarget !== toggle) closeAreas();
     }, { signal });
-    strip.addEventListener('scroll', updateOverflow, { passive: true, signal });
+    strip.addEventListener('scroll', updateArrows, { passive: true, signal });
     compact.addEventListener('change', event => {
       const tree = document.querySelector('.archive-hierarchy-tree');
       if (tree) tree.open = !event.matches;
@@ -88,19 +92,31 @@ const AleriaArchiveNavigation = (() => {
     panel.querySelectorAll('[data-tab]').forEach(button => {
       if (button.dataset.tab === activeTab) button.setAttribute('aria-current', 'page');
     });
-    const observer = new ResizeObserver(updateOverflow);
-    observer.observe(scroller);
-    updateOverflow();
-    const selected = strip.querySelector('[aria-current="page"]');
-    if (selected) {
+    function focusSelection() {
+      strip.querySelector('[aria-current="page"]')?.focus({ preventScroll: true });
+    }
+    function revealSelection() {
+      const selected = strip.querySelector('[aria-current="page"]');
+      if (!selected) return;
       const item = selected.getBoundingClientRect();
       const bounds = strip.getBoundingClientRect();
       if (item.left < bounds.left) strip.scrollLeft += item.left - bounds.left;
       else if (item.right > bounds.right) strip.scrollLeft += item.right - bounds.right;
-      if (focusActiveTab) selected.focus({ preventScroll: true });
     }
-    document.fonts?.ready.then(() => { if (!signal.aborted) updateOverflow(); });
-    unmount = () => { abort.abort(); observer.disconnect(); };
+    // Measure after layout. Observe the outer track, since toggling the arrows
+    // changes the width of the inner strip itself.
+    function measure() {
+      const overflowing = strip.scrollWidth > scroller.clientWidth + 1;
+      scroller.classList.toggle('has-overflow', overflowing);
+      arrows.forEach(button => { button.hidden = !overflowing; });
+      revealSelection();
+      updateArrows();
+    }
+    const observer = new ResizeObserver(measure);
+    observer.observe(scroller);
+    document.fonts?.addEventListener('loadingdone', measure, { signal });
+    mounted = { scroller, markup, focusSelection, dispose() { abort.abort(); observer.disconnect(); } };
+    if (focusActiveTab) focusSelection();
   }
 
   return Object.freeze({ render, mount });

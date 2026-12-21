@@ -5,9 +5,11 @@ const sectionsByHash = new Map([
 ]);
 export const isItemRegisterRoute = hash => sectionsByHash.has(hash);
 
-export function mountRegisterNavigation({ openSection, close }, host = window) {
+export function mountRegisterNavigation({ openSection, close, isEditing = () => false }, host = window) {
   let openedFromRoute = false;
   function navigate() {
+    // History traversal can be cancelled by an open editor. Keep its draft in place.
+    if (isEditing()) return;
     const section = sectionsByHash.get(host.location.hash);
     if (section) {
       openedFromRoute = true;

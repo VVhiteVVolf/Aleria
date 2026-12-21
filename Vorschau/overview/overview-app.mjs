@@ -1,3 +1,4 @@
+import '../../shared/handbook/navigation/page-navigation.mjs';
 import { PREPARATION_GROUPS, PREPARATIONS, filterPreparations } from './preparation-catalog.mjs';
 import { renderOverview, renderPreparationSections } from './overview-render.mjs';
 

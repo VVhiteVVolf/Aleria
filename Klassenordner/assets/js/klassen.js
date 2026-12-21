@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { filterClassEntries, pickRandomClass } from '../../modules/catalog/class-catalog-model.js?v=20260905-1';
 import { readClassCatalog, createClassCatalogView } from '../../modules/catalog/class-catalog-ui.js?v=20260905-1';
 import { appendClassLore } from '../../modules/lore/class-lore-ui.js?v=20261030-brevanor-v1';

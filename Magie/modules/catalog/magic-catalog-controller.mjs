@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { matchesMagicEntry } from './magic-catalog-model.mjs';
 import { createMagicDisclosures } from './magic-disclosures.mjs';
 

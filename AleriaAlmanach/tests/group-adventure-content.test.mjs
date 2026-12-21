@@ -1,11 +1,25 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
+import { runInNewContext } from 'node:vm';
+import { upgradeEntry } from '../modules/group-adventures/group-adventures-classic-api.mjs';
 import { withGroupAdventureContent, GROUP_ADVENTURE_MODULES } from '../modules/group-adventures/group-adventure-content.mjs';
 import { ARIAN_HIERARCHY_KEY } from '../modules/group-adventures/anaraut-content.mjs';
 import { collectGroupRoster, resolveGroupRoster } from '../modules/landing/group-landing-roster.js';
 import { IDWAL_SHIP_CATS } from '../modules/creatures/catalog/idwal-ship-cats.js';
 const source = async id => JSON.parse(await readFile(new URL(`../modules/group-adventures/source/${id}-2026-11-01.json`, import.meta.url), 'utf8')).entry;
+
+test('browser folios match the source modules without embedding the spell and trait catalogues', async () => {
+  const bundle = await readFile(new URL('../modules/group-adventures/group-adventures.global.js', import.meta.url), 'utf8');
+  assert.doesNotMatch(bundle, /modules\/(spell-catalog|character-development)\//);
+  const api = runInNewContext(bundle + '\nAleriaGroupAdventures', { structuredClone });
+  const training = new URL('../modules/gawain-duncan/source/gawain-duncan-online-2026-11-01.json', import.meta.url);
+  const entries = await Promise.all(Object.keys(GROUP_ADVENTURE_MODULES).map(source));
+  entries.push(JSON.parse(await readFile(training, 'utf8')).entry);
+  for (const entry of entries) {
+    assert.deepEqual(structuredClone(api.upgradeEntry(structuredClone(entry))), upgradeEntry(entry), entry.id);
+  }
+});
 
 test('seven known groups receive an idempotent folio without changing existing stories, hierarchy assignments or scene threads', async () => {
   for (const id of Object.keys(GROUP_ADVENTURE_MODULES)) {

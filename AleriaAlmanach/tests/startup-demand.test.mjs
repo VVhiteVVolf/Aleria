@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import vm from 'node:vm';
 import { loadInventoryItemVersions } from '../modules/item-definitions/item-definition-client.js';
+import { resolveArchiveCatalogLink } from '../modules/character-archive/character-archive-query.js';
 
 const read = name => readFileSync(new URL(`../modules/${name}`, import.meta.url), 'utf8');
 const deferred = () => { let resolve, reject; const promise = new Promise((yes, no) => { resolve = yes; reject = no; }); return { promise, resolve, reject }; };
@@ -20,7 +21,7 @@ test('icon catalogue starts on demand, shares requests and can retry a failed fe
   const first = context.loadIconDirectoryCatalog(), simultaneous = context.loadIconDirectoryCatalog();
   assert.equal(first, simultaneous);
   assert.equal(scripts.length, 1);
-  assert.equal(scripts[0].src, 'https://example.test/AleriaAlmanach/modules/icon-directory/icon-directory-data.js?v=20261104-startup-v1');
+  assert.equal(scripts[0].src, 'https://example.test/AleriaAlmanach/modules/icon-directory/icon-directory-data.js?v=20261220-schnellzauber-v2');
   const failed = assert.rejects(first, /nicht geladen/);
   scripts[0].dispatchEvent(new Event('error'));
   await failed;
@@ -232,7 +233,8 @@ test('creature demand joins pending reads, remains cached and mounts fresh hosts
     dispatchChanged() { calls.changed++; }, notify() {}, makeCreatureSceneActor: value => value });
   vm.runInContext(source.slice(start, end).replaceAll('export ', ''), context);
   assert.equal(calls.reads, 0);
-  const first = context.loadCreatures(), second = context.loadCreatures({ force: true });
+  const first = context.mount(), second = context.loadCreatures({ force: true });
+  assert.equal(calls.renders, 1, 'first mount only renders the pending state before data arrives');
   assert.equal(first, second);
   await turn();
   assert.equal(calls.reads, 1);
@@ -326,8 +328,8 @@ function archiveHarness() {
   const archive = deferred(), actors = deferred(), calls = { loads: 0, actors: 0, refresh: 0, renders: 0 };
   const document = new EventTarget();
   document.body = { classList: { add() {}, remove() {} } };
-  const context = vm.createContext({ document, URLSearchParams, queueMicrotask, location: { search: '' },
-    getSpellCatalogSchool: () => null, getSpellCatalogEntry: () => null, createCharacterArchiveProfileItem() {}, archiveCharacterRecord() {},
+  const context = vm.createContext({ document, window: new EventTarget(), CustomEvent, URLSearchParams, queueMicrotask, location: { search: '' },
+    resolveArchiveCatalogLink, createCharacterArchiveProfileItem() {}, archiveCharacterRecord() {},
     ensureCharacterArchiveLoaded() { calls.loads++; return archive.promise; }, loadSceneActorData() { calls.actors++; return actors.promise; },
     activateDialog() {}, deactivateDialog() {} });
   const source = read('character-archive/character-archive-ui.js');
@@ -352,8 +354,11 @@ test('character rule archive stays idle on overview and awaits its own catalogue
 
 test('late archive data does not redraw a closed picker', async () => {
   const h = archiveHarness();
+  const transitions = [];
+  h.context.window.addEventListener('almanach:reader-changed', event => transitions.push(event.detail.open));
   const request = h.context.openArchive();
   h.context.closeArchive();
   h.archive.resolve(); h.actors.resolve(); await request;
   assert.equal(h.calls.renders, 1);
+  assert.deepEqual(transitions, [true, false]);
 });

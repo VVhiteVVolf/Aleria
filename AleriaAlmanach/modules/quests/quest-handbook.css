@@ -1,4 +1,11 @@
 @layer quest {
+/* Keep the fixed journal rail beside the page history even on narrow screens. */
+.quest-body > .aleria-history { margin-inline-start: 110px; }
+@media (max-width: 600px) {
+  .quest-body > .aleria-history { margin-inline-start: 75px; }
+  .quest-body > .aleria-history button[data-traverse] span { display: none; }
+}
+
   /* Illustration, type and navigation belong to the book, never to the quest data. */
   .quest-breadcrumb, .quest-breadcrumb a, .quest-footer, .quest-footer summary { color: var(--handbook-muted); }
   .quest-main { border: 4px solid transparent; border-image: var(--hb-frame); }

@@ -113,7 +113,9 @@ try {
   assert.equal(after.signature, baseline.signature);
   assert.equal(after.writes, 0);
 
-  await followDeepLink({ tab: legacyTab, path: JSON.stringify(dances) });
+  await followDeepLink({ tab: legacyTab, path: JSON.stringify(dances), ansicht: 'klassisch' });
+  assert.equal(await page.locator('body').getAttribute('data-almanach-design'), 'handbook');
+  assert.equal(await page.locator('[data-almanach-design-switch]').count(), 0);
   assert.equal(await tabStrip.locator('[aria-current="page"]').textContent(), 'Völker');
   assert.equal(await heading.textContent(), dances.at(-1));
 

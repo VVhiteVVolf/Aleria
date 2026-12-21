@@ -10,6 +10,7 @@ const BREEDS = [
 ];
 const breedKey = value => ` ${text(value).toLocaleLowerCase('de').replaceAll('ä', 'ae').replaceAll('ö', 'oe').replaceAll('ü', 'ue').replaceAll('æ', 'ae')
   .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim()} `;
+const breedKeys = BREEDS.map(([genus, ids]) => [genus, ids.map(breedKey)]);
 
 export function inferCreatureGenus(creature = {}) {
   const species = text(creature.species).toLocaleLowerCase('de');
@@ -18,7 +19,7 @@ export function inferCreatureGenus(creature = {}) {
   if (/hund|hünd/.test(species)) return 'Hunde';
   if (/katze/.test(species)) return 'Katzen';
   const normalized = breedKey(species);
-  for (const [genus, ids] of BREEDS) if (ids.some(id => normalized.includes(breedKey(id)))) return genus;
+  for (const [genus, keys] of breedKeys) if (keys.some(key => normalized.includes(key))) return genus;
   if (/milan|rabe|eule|pfau|vogel|falke|habicht|adler/.test(species)) return 'Vögel';
   if (/wolf|wölfe|gramnir/.test(species)) return 'Wölfe';
   if (/troll/.test(species)) return 'Trolle';

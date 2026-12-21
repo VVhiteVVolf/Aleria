@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { mountEntryPreview } from '../entry-preview/entry-preview-ui.js?v=20260907-natural-species-v1';
 
 const root = document.querySelector('[data-natural-species]');

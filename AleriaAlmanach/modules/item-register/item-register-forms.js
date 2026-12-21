@@ -1,7 +1,7 @@
 import { REGISTER_CATEGORIES, canManageCharacter } from './item-register-model.js?v=20261006-regional-equipment-v2';
 import { moneyTotal, formatCopper, localizedNumber } from './item-register-money.js?v=20260919-shop-v1';
 import { resalePrice } from './item-register-trade.js?v=20261006-regional-equipment-v2';
-import { escape, field, textarea, select } from './item-register-view.js?v=20261014-aldrimar-brewers-v1';
+import { escape, field, textarea, select } from './item-register-view.js?v=20261221-handbuch';
 import { isItemDefinitionStackable } from '../item-definitions/item-definition-model.js';
 import { resolveItemDefinition } from '../item-definitions/item-definition-resolver.js';
 

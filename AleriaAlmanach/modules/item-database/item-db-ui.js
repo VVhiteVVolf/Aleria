@@ -16,7 +16,7 @@ function itemDbFormatPriceAsCopper(item) {
 
 // Keep the regional deep link working without loading the inventory catalogue
 // and its online subscriptions for every visit to the homepage.
-import('../item-register/item-register-route-entry.js?v=20261218-markt-v1').then(module => module.watchItemRegisterRoute())
+import('../item-register/item-register-route-entry.js?v=20261221-handbuch').then(module => module.watchItemRegisterRoute())
   .catch(error => console.warn('Der Register-Direktlink konnte nicht vorbereitet werden.', error));
 document.addEventListener('click', event => {
   if (!event.target.closest('[data-item-db-action="open"]')) return;

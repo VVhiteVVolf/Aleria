@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { getCalendarStore } from './calendar-store.mjs';
 import { createCalendarEventModel } from './calendar-events-model.mjs';
 import { renderCalendarMonth, escapeCalendarText as e } from './calendar-date-picker.mjs?v=20260919-play-days-v1';

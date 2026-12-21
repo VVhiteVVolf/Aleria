@@ -313,7 +313,7 @@ function renderCharacterRegisterViewToolbar(grid) {
     <div class="char-register-find-row">
       <label class="char-register-find-control">
         <span>Charaktere suchen</span>
-        <input type="search" data-character-register-action="search" value="${escapeCharacterRegisterMarkup(_characterRegisterSearch)}" placeholder="Name, Haus, Rolle, Ort oder Alias …" aria-describedby="char-register-search-scope">
+        <input type="search" data-character-register-action="search" value="${escapeCharacterRegisterMarkup(_characterRegisterSearch)}" placeholder="Name, Haus, Ort …" title="Nach Name, Haus, Rolle, Ort oder Alias suchen" aria-describedby="char-register-search-scope">
       </label>
       ${hasCharacterRegisterSearch() ? '<button class="char-register-search-clear" type="button" data-character-register-action="clear-search">Suche leeren</button>' : ''}
       ${_charOrganizeMode ? `<div class="char-register-group-controls" aria-label="Gruppen ein- oder ausklappen">

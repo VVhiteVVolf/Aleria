@@ -1,4 +1,4 @@
-import { REGIONAL_EQUIPMENT_TERRITORIES, REGIONAL_EQUIPMENT_HOUSES } from './regional-equipment-catalog.js?v=20261006-regional-equipment-v2';
+import { REGIONAL_EQUIPMENT_TERRITORIES, REGIONAL_EQUIPMENT_HOUSES } from './regional-equipment-catalog.js?v=20261221-handbuch';
 export const REGIONAL_EQUIPMENT_SECTION = 'regional';
 export const REGIONAL_EQUIPMENT_LABEL = 'Länder Spezifische Rüstungen und Waffen';
 const territories = new Map(REGIONAL_EQUIPMENT_TERRITORIES.map(node => [node.id, node]));

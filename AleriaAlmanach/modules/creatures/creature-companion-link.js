@@ -1,5 +1,5 @@
 import { inventoryWithCreatureIdentity } from '../item-register/item-register-companions.js';
-import { inferCreatureGenus } from './creature-classification.js?v=20261012-carreg-v1';
+import { inferCreatureGenus } from './creature-classification.js?v=20261013-draig-breeds-v2';
 
 export function isUnassignedCompanionCard(card = {}) {
   return ['Reittier / Gefährte', 'Treuer Begleiter'].includes(card.name)

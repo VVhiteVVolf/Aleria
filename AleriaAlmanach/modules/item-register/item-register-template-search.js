@@ -1,10 +1,10 @@
 import { searchText, categoryLabel } from './item-register-model.js';
+import { registerDisplayText as plain } from './item-register-text.js';
 
 export function registerTemplateProvider(item) {
   return { id: item.listId || item.moduleId || 'standard', label: item.listName || 'Grundsortiment' };
 }
 
-function plain(value) { return String(value || '').replace(/<[^>]*>/g, ' '); }
 function searchableValues(value) { return Array.isArray(value) ? value.join(' ') : String(value || ''); }
 
 // Build once per catalog update; typing never rebuilds the inventory catalog.

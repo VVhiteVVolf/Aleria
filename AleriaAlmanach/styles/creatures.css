@@ -15,17 +15,15 @@ body[data-active-theme="kreaturen"] {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  margin: 1rem 0;
-  padding: 0.8rem 1rem;
-  border: 1px solid rgba(181, 128, 67, 0.28);
-  background: linear-gradient(135deg, #e1c591, #f6e9c9);
+  flex-wrap: wrap;
+  gap: .75rem;
+  margin: .85rem 0;
+  padding: .8rem 1rem;
+  border-block: 1px solid var(--handbook-page-rule);
+  background: #fffaf063;
 }
-
-.creature-library-summary {
-  color: var(--creature-ink);
-  font-size: 0.82rem;
-}
+.creature-library-summary { min-width: min(100%, 16rem); flex: 1; font: 1rem/1.35 var(--handbook-text); }
+.creature-library-actions { flex-wrap: wrap; }
 
 .creature-library-summary strong { color: var(--creature-ink); }
 
@@ -70,23 +68,25 @@ body[data-active-theme="kreaturen"] {
 
 .creature-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(235px, 100%), 1fr));
-  gap: 1rem;
+  container: creatures / inline-size;
+  grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+  gap: .8rem;
 }
-
 .creature-card {
   min-width: 0;
-  overflow: hidden;
-  border: 1px solid rgba(178, 118, 57, 0.48);
-  border-radius: 5px;
-  background:
-    linear-gradient(180deg, #dec493, #fbf1d9);
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28), inset 0 0 0 3px rgba(215, 157, 81, 0.035);
+  display: flex;
+  flex-direction: column;
+  gap: .65rem;
+  padding: .65rem;
+  border: 1px solid var(--handbook-page-rule);
+  background: var(--hb-sheet);
+  box-shadow: 0 2px 6px #60380c0e;
 }
-
 .creature-card-open {
-  display: block;
+  display: grid;
+  gap: .75rem;
   width: 100%;
+  min-width: 0;
   padding: 0;
   border: 0;
   color: inherit;
@@ -94,38 +94,93 @@ body[data-active-theme="kreaturen"] {
   text-align: left;
   cursor: pointer;
 }
-
 .creature-card-portrait {
   position: relative;
   display: grid;
   place-items: center;
-  aspect-ratio: 2 / 3;
+  width: 100%;
+  aspect-ratio: 1;
+  background: var(--hb-cover);
   overflow: hidden;
-  background: radial-gradient(circle, #e7d5b1, #b49a6b);
 }
-
-.creature-card-portrait img { width: 100%; height: 100%; object-fit: contain; transition: transform 240ms ease; }
-.creature-card:hover .creature-card-portrait img { transform: scale(1.035); }
-.creature-card-sigil { color: var(--creature-ink); font-size: 2.8rem; opacity: 0.76; }
-.creature-card-badge {
+.creature-card-portrait img {
   position: absolute;
-  right: 0.55rem;
-  bottom: 0.5rem;
-  padding: 0.2rem 0.42rem;
-  border: 1px solid rgba(224, 172, 95, 0.48);
-  background: #614529;
-  color: #fff3d3;
-  font-size: 0.59rem;
-  letter-spacing: 0.09em;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+}
+.creature-card-portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid transparent;
+  border-image: var(--hb-frame);
+  border-image-width: clamp(14px, 4cqi, 25px);
+  pointer-events: none;
+}
+.creature-card-sigil { color: var(--handbook-brass); font-size: 2.8rem; }
+.creature-card-body {
+  display: grid;
+  min-width: 0;
+  gap: .24rem;
+  font: 1rem/1.32 var(--handbook-text);
+  overflow-wrap: anywhere;
+}
+.creature-card-badge {
+  color: var(--handbook-muted);
+  font-size: .73rem;
+  letter-spacing: .075em;
   text-transform: uppercase;
 }
+.creature-card-body strong { font: 700 1.35rem/1.1 var(--handbook-display); }
+.creature-card-body small { font-size: .94rem; }
+.creature-card-body small:empty { display: none; }
+.creature-card-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .85rem;
+  padding-block: .3rem;
+  color: var(--handbook-wine);
+  font-variant-numeric: tabular-nums;
+}
+.creature-card-actions { margin-top: auto; flex-wrap: wrap; }
+.creature-card-actions button { flex: 1 1 6rem; }
+.creature-card-actions button, .creature-library-actions button {
+  min-height: 2.6rem;
+  max-width: 100%;
+  padding: .5rem 1rem;
+  border: 1px solid transparent;
+  border-image: var(--hb-tab-frame);
+  border-radius: 0;
+  background: var(--hb-tab-face);
+  color: var(--handbook-ink);
+  font: 600 .95rem/1.3 var(--handbook-text);
+  letter-spacing: normal;
+  overflow-wrap: anywhere;
+}
+.creature-library-actions .creature-primary-button { background: var(--hb-tab-dark); color: var(--handbook-light); }
+.creature-card-open:hover strong { color: var(--handbook-wine); }
 
-.creature-card-body { display: grid; gap: 0.3rem; padding: 0.8rem; }
-.creature-card-body strong { color: var(--creature-ink); font: 700 1rem Georgia, serif; }
-.creature-card-body small { min-height: 1.15em; color: var(--creature-ink); }
-.creature-card-stats { display: flex; gap: 0.72rem; padding-top: 0.35rem; color: var(--creature-ink); font-size: 0.68rem; }
-.creature-card-actions { padding: 0 0.72rem 0.72rem; }
-.creature-card-actions button { flex: 1; padding: 0.42rem; }
+/* A group with a single member uses the row for the portrait, description and actions. */
+@container creatures (min-width: 30rem) {
+  .creature-card:only-child .creature-card-open {
+    grid-template-columns: clamp(9rem, 24cqi, 12rem) minmax(0, 1fr);
+    gap: 1.15rem;
+    align-items: center;
+  }
+}
+@container creatures (min-width: 42rem) {
+  .creature-card:only-child {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 10rem;
+    align-items: center;
+    gap: .65rem 1.35rem;
+  }
+  .creature-card:only-child .creature-card-actions { margin: 0; }
+  .creature-card:only-child .creature-owner-tag { grid-column: 1 / -1; order: 1; }
+}
 .creature-library-state { grid-column: 1 / -1; padding: 2.2rem; border: 1px dashed rgba(186, 133, 70, 0.3); color: var(--creature-ink); text-align: center; }
 
 .creature-library-groups { display: grid; gap: 1rem; color: #3d2c1d; }
@@ -488,10 +543,8 @@ body.creature-profile-open { overflow: hidden; }
 .creature-sheet-root :is(button, summary, input, select, textarea):focus-visible,
 .creature-card-open:focus-visible { outline: 3px solid #963e40; outline-offset: 2px; }
 .creature-profile-head { gap: .75rem; }
-.creature-card-stats { flex-wrap: wrap; }
 .creature-sheet-root button { color: #53381f; border: 1px solid #b6965f; background: linear-gradient(#fff6df, #e4cea2); cursor: pointer; }
 .creature-save-status[data-tone="error"], .creature-danger-button { color: #8b252d; }
 .creature-save-status[data-tone="success"] { color: #36562d; }
 .creature-portrait-frame { aspect-ratio: 2 / 3; flex: none; min-height: 0; }
 .creature-portrait-frame img { display: block; object-fit: contain; }
-@media (prefers-reduced-motion: reduce) { .creature-card-portrait img { transition: none; } .creature-card:hover .creature-card-portrait img { transform: none; } }

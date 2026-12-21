@@ -24,7 +24,7 @@ export async function createArchiveRenderHarness({ source, sections = 120, entri
     },
     renderArchiveSectionCards(grid, section, entries) { const visible = context.getSearch() ? entries : entries.slice(0, 24); calls.cardSections.push(section.tab); calls.cards += visible.length;
       grid.innerHTML = visible.map(entry => `<article class="entry-card"><img src="cover.webp"><strong>${entry.title}</strong><small>1 Seite</small></article>`).join(''); return Math.min(visible.length, 10); },
-    AleriaArchiveNavigation: { render: sections => `<nav>${[...new Set(sections.map(section => section.tab))].map(tab => `<button class="gallery-tab-btn" data-tab="${tab}">${tab}</button>`).join('')}</nav>`, mount() {} },
+    AleriaArchiveNavigation: { mount(nav, sections) { nav.innerHTML = `<nav>${[...new Set(sections.map(section => section.tab))].map(tab => `<button class="gallery-tab-btn" data-tab="${tab}">${tab}</button>`).join('')}</nav>`; } },
     AleriaArchiveHierarchyController: { mount() {} },
     buildArchiveHierarchyModel: (sections, tab) => ({ tab, root: { path: [], entries: sections.flatMap(section => section.entries) } }),
     findArchiveHierarchyNode: root => root,

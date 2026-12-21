@@ -6,10 +6,19 @@ import { COMBAT_ATTRIBUTE_DEFINITIONS } from '../modules/combat/combat-profile-m
 import { COMBAT_ACTIVATION_TYPES } from '../modules/combat/combat-action-economy.js';
 import { getCharacterArchiveEntryMeta } from '../modules/character-archive/character-archive-entry-meta.js';
 import { getCharacterArchiveOriginLinks } from '../modules/character-archive/character-archive-origin-presentation.js';
-import { renderEntryMeta, renderEntryReferenceLinks } from '../modules/character-archive/character-archive-view.js';
+import { renderEntryDescription, renderEntryMeta, renderEntryReferenceLinks } from '../modules/character-archive/character-archive-view.js';
 
 const escape = value => String(value).replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
 const entry = origin => ({ kind: 'ancestry', name: origin.label, data: structuredClone(origin) });
+
+test('descriptions show readable item text in both summary and detail, keeping comparisons escaped', () => {
+  const html = '<p>Aal &amp; <strong>Lauch</strong></p><p>Preis &lt; 4 K</p>';
+  assert.equal(renderEntryDescription(html, escape), '<p>Aal &amp; Lauch\n\nPreis &lt; 4 K</p>');
+  const long = renderEntryDescription(html.repeat(20), escape);
+  assert.match(long, /<summary><span>Aal &amp; Lauch/);
+  assert.doesNotMatch(long, /&lt;(?:p|strong)&gt;/);
+  assert.match(renderEntryDescription('<p></p>', escape), /Noch keine Beschreibung/);
+});
 
 test('every cultural archive card exposes its actual attribute bonuses and three explicit skill suggestions', () => {
   for (const origin of CHARACTER_CULTURAL_ORIGINS) {

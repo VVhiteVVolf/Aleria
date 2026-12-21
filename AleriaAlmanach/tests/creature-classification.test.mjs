@@ -1,8 +1,29 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { buildCreatureGroupTree, getCreatureClassification, inferCreatureGenus } from '../modules/creatures/creature-classification.js';
-import { renderCreatureGroups } from '../modules/creatures/creature-library-view.js';
+import { renderCreatureCard, renderCreatureGroups } from '../modules/creatures/creature-library-view.js';
+import { getBuiltinCreatureTemplate, getBuiltinCreatureTemplates } from '../modules/creatures/creature-catalog.js';
+import { createCombatProfileReadModel, getArmorClass, getMaximumHitPoints, sanitizeCharacterCombatProfile } from '../modules/combat/combat-profile-model.js';
 import { sanitizeCreature, createCreatureDuplicate, normalizeCreatureImportPayload, makeCreatureExportPayload } from '../modules/creatures/creature-model.js';
+
+test('individual creature templates and library stats agree with the full catalogue', () => {
+  const creatures = getBuiltinCreatureTemplates();
+  assert.ok(creatures.length);
+  assert.equal(getBuiltinCreatureTemplate('unknown-template'), null);
+  for (const creature of creatures) {
+    const single = getBuiltinCreatureTemplate(creature.id);
+    assert.equal(single?.name, creature.name, creature.id);
+    assert.notEqual(single.combatProfile, creature.combatProfile);
+    const profile = createCombatProfileReadModel(single.combatProfile);
+    const normalized = sanitizeCharacterCombatProfile(creature.combatProfile, { ensureRequiredSkills: false, ensureSpellSlots: false });
+    const markup = renderCreatureCard(single, {
+      portrait: '', escapeHtml: String, instanceLabel: 'Vorlage',
+      hp: getMaximumHitPoints(profile), ac: getArmorClass(profile)
+    });
+    const hp = getMaximumHitPoints(normalized);
+    assert.ok(markup.includes(`LP ${normalized.hitPoints.current ?? hp}/${hp}</b><b>RK ${getArmorClass(normalized)}</b>`), creature.id);
+  }
+});
 
 test('groups horses across breeds, dogs, birds and humans with independent register locations', () => {
   for (const species of ['Drake', 'Rhyfel', 'Ceffyl Hengst', 'Hest-Mischling', 'Tirashan']) assert.equal(inferCreatureGenus({ species }), 'Pferde');

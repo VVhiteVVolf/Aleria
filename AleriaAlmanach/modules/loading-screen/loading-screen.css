@@ -456,7 +456,7 @@ html[data-almanach-loading] [data-almanach-content] { visibility: hidden; }
 @media (max-width: 600px) {
   .almanach-loading__topline { flex-wrap: wrap; justify-content: center; gap: 6px; }
   .almanach-loading__controls { gap: 6px; }
-  .almanach-loading .almanach-loading__pause { padding-inline: 19px; font-size: 13px; }
+  .almanach-loading .almanach-loading__pause { font-size: 13px; }
   .almanach-loading__scene {
     --party-width: 95cqw;
     background-image: url("../../public/assets/archive-handbook/archivfenster-klein-v1.webp");

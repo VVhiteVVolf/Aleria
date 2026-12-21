@@ -14,6 +14,7 @@ function openModal(entry, options = {}) {
   renderPage(currentPage, 0);
   document.body.style.overflow = 'hidden';
   activateDialog('modal-overlay', { initialFocus: '.modal-close' });
+  globalThis.dispatchEvent?.(new CustomEvent('almanach:reader-changed', { detail: { name: 'book', open: true } }));
 }
 
 function consumeCommentAutoScrollRequest(thread) {
@@ -121,12 +122,7 @@ function renderPage(idx, dir) {
 }
 
 function flipPage(dir) {
-  if (!currentEntry) return;
-  const total = getPages(getRenderableEntry(currentEntry)).length;
-  const next = currentPage + dir;
-  if (next < 0 || next >= total) return;
-  currentPage = next;
-  renderPage(currentPage, dir);
+  jumpToPage(currentPage + dir);
 }
 
 function jumpToPage(targetPage) {
@@ -136,6 +132,7 @@ function jumpToPage(targetPage) {
   const dir = targetPage > currentPage ? 1 : -1;
   currentPage = targetPage;
   renderPage(currentPage, dir);
+  globalThis.dispatchEvent?.(new CustomEvent('almanach:reader-changed', { detail: { name: 'book', open: true } }));
 }
 
 function closeModal() {
@@ -153,4 +150,5 @@ function closeModal() {
   if (wasInlineEditing) window.dispatchEvent(new CustomEvent('almanach:inline-module-edit-ended'));
   currentEntry = null;
   currentPage = 0;
+  globalThis.dispatchEvent?.(new CustomEvent('almanach:reader-changed', { detail: { name: 'book', open: false } }));
 }

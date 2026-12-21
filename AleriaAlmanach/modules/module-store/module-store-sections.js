@@ -143,8 +143,9 @@ function getAllSections() {
         if (isModuleEntryHidden(entry.id)) return null;
         const nextEntry = deepClone(resolveModuleRecord(entry.id, { section, entry }).entry);
         const assignedNodeId = _moduleNodeAssignments[entry.id];
-        const movedSection = assignedNodeId && findModuleSectionNodeById(assignedNodeId)
-          ? getModuleSectionFromNode(findModuleSectionNodeById(assignedNodeId), [])
+        const assignedNode = assignedNodeId && findModuleSectionNodeById(assignedNodeId);
+        const movedSection = assignedNode
+          ? getModuleSectionFromNode(assignedNode, [])
           : getModuleSectionMove(entry.id);
         if (movedSection) {
           movedEntries.push({ section: movedSection, entry: nextEntry });
@@ -154,7 +155,16 @@ function getAllSections() {
       }).filter(Boolean)
     }));
 
-  const merged = builtins;
+  // Keep the first matching section and the original order. This index belongs
+  // to a single projection, so moved and edited sections need no cache invalidation.
+  const merged = [];
+  const bySignature = new Map();
+  function append(section) {
+    const signature = makeSectionSignature(section);
+    if (!bySignature.has(signature)) bySignature.set(signature, section);
+    merged.push(section);
+  }
+  builtins.forEach(append);
 
   _customSections.forEach(section => {
     const nodeId = section.nodeId || ensureModuleNodeForSection(section);
@@ -166,20 +176,20 @@ function getAllSections() {
       return true;
     });
     const signature = makeSectionSignature(customSection);
-    const target = merged.find(existing => makeSectionSignature(existing) === signature);
+    const target = bySignature.get(signature);
     if (target) {
       target.entries.push(...customSection.entries);
     } else {
-      merged.push(customSection);
+      append(customSection);
     }
   });
 
   movedEntries.forEach(item => {
     const signature = makeSectionSignature(item.section);
-    let target = merged.find(existing => makeSectionSignature(existing) === signature);
+    let target = bySignature.get(signature);
     if (!target) {
       target = cleanCustomSection({ ...item.section, entries: [] });
-      merged.push(target);
+      append(target);
     }
     target.entries = (target.entries || []).filter(entry => entry?.id !== item.entry.id);
     target.entries.push(item.entry);
@@ -188,9 +198,7 @@ function getAllSections() {
   _moduleSectionNodes.forEach(node => {
     const nodeSection = getModuleSectionFromNode(node, []);
     const signature = makeSectionSignature(nodeSection);
-    if (!merged.some(existing => makeSectionSignature(existing) === signature)) {
-      merged.push(nodeSection);
-    }
+    if (!bySignature.has(signature)) append(nodeSection);
   });
 
   return merged.filter(section => section && Array.isArray(section.entries)).map(section => ({

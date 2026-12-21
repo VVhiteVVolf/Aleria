@@ -6,6 +6,11 @@ Modulnormalisierungen verwenden `AleriaGroupAdventures.upgradeEntry(entry)`.
 Die Fassade komponiert dieses Feature mit dem eigenständigen
 `withGawainDuncanContent` aus `modules/gawain-duncan`.
 
+Der Builder löst Gawains öffentliche Biografie samt geprüften Eigenschaften
+bereits beim Erzeugen der Browserdatei auf. Bei Änderungen an diesen Daten
+ebenfalls `node AleriaAlmanach/scripts/build-group-adventures.mjs` ausführen.
+Mit `--check` lässt sich die Aktualität ohne Schreibzugriff prüfen.
+
 `group-adventure-content.mjs` besitzt die bekannte ID-Liste und den einmaligen
 Versionsmarker. Nach einer ausdrücklich gespeicherten Übernahme gewinnen
 spätere Nutzeränderungen; ein Neuladen setzt weder Folioauswahl noch Lage,

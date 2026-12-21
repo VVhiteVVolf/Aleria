@@ -410,6 +410,7 @@ function selectCharacterTab(tab, { preserveSearch = false } = {}) {
   }
   renderCharSubtabs({ keepGroupDrawer: false });
   renderCharGrid();
+  globalThis.dispatchEvent?.(new CustomEvent('almanach:archive-moved'));
 }
 
 function selectCharacterSubtab(subtab) {
@@ -418,6 +419,7 @@ function selectCharacterSubtab(subtab) {
   _activeCharSubtab = next;
   renderCharSubtabs({ keepGroupDrawer: false });
   renderCharGrid();
+  globalThis.dispatchEvent?.(new CustomEvent('almanach:archive-moved'));
 }
 
 function deleteCharTab(tab) {

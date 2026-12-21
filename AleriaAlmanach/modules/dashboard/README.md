@@ -35,30 +35,38 @@ werden an Wortgrenzen umbrochen. Das Tagesfundstück bevorzugt Einträge mit ech
 Illustrationen; in einem Archiv ohne Bilder bleiben Textfundstücke möglich.
 Die dekorative Kompassrose liegt als SVG in `public/assets/dashboard/compass.svg`.
 
-## Handbuch und klassische Ansicht
+## Handbuch
 
-Die Hauptseite `AleriaAlmanach.html` öffnet im Handbuchstil. Bisherige Links
-mit `?ansicht=handbuch` zeigen dieselbe Gestaltung. Über **Klassische Ansicht**
-im Seitenkopf lässt sich das vorherige Layout wählen. `?ansicht=klassisch`
-speichert die Auswahl in der Adresse und lässt sich als direkter Link öffnen.
-**Handbuch-Ansicht** führt zurück zur Standardansicht. Der Wechsel erhält
-weitere Adressparameter, die Sprungmarke und die laufende Archivansicht.
-`handbook-view.js` setzt das Darstellungsattribut am Almanach.
+`AleriaAlmanach.html` trägt `data-almanach-design="handbook"` direkt am
+`body`. Auch ältere Lesezeichen mit `ansicht=klassisch` oder
+`ansicht=handbuch` öffnen das Handbuch. Die Archivnavigation wertet
+die Angaben zum Reiter, Archivpfad und zur Szene weiterhin aus.
+
+Die Reiterleiste gehört `archive-navigation.js`. Beim Suchen bleibt
+dieselbe Leiste samt Scrollposition erhalten, solange Reiter und
+Bereichsauswahl gleich bleiben. Der äußere Container bestimmt den Platz
+für die Scrollpfeile. Dadurch bleibt die Messung unabhängig von der
+Breite, die die Pfeile selbst beanspruchen.
+
 Die Schrift- und Farbwerte stammen aus `shared/handbook/handbook-foundation.css`.
 `handbook-shell.css` gestaltet Seitenkopf, Register und Suche.
 `handbook-dashboard.css` gestaltet Titelblatt und Übersicht.
 Die Farbgebung verbindet weinrotes Buchleder, Messing und warmes Pergament.
 Die bestehenden Archivcontroller besitzen weiterhin Inhalte, Suche und Aktionen.
 
-Auf breiten Bildschirmen wachsen in der Handbuch-Übersicht die Buchseite und
-beide Seitenleisten. Die Übersichtssuche behält diese Breite. Die Kapitelansichten
-nutzen die normale Buchbreite. In beiden Gestaltungen passen sich die Szenenkacheln
-der verfügbaren Inhaltsbreite an und ergeben auf breiten Ansichten vier oder sechs
-Spalten für bis zu zwölf Szenen.
+Auf Breitbildschirmen wachsen die Handbuchseite und ihre beiden Register in
+der Übersicht, in der Suche und in den Kapiteln gemeinsam. Der Verzeichnisbaum
+in den Kapiteln erhält eine begrenzte Breite, damit zusätzliche Karten daneben
+Platz finden. Die Reiter und die Bereichsauswahl folgen
+der verfügbaren Inhaltsbreite. Suchfeld und Lesetext haben eine eigene
+Zeilenbreite. Die Szenenkacheln passen sich an und ergeben auf breiten Ansichten
+vier oder sechs Spalten für bis zu zwölf Szenen. Geöffnete Spielszene und
+Bearbeitung können die zusätzliche Arbeitsbreite nutzen. Die Seitenbreiten
+und Zeilenlängen verwenden `shared/layout/responsive-widths.css`.
 
 Die ausgelieferten Illustrationen, Kapitelzeichen und OFL-Schriften liegen in
 `public/assets/archive-handbook/`. Generatororiginale, Prompts und Prüfsummen
-liegen unter Bildquellen (nur lokal verfügbar).
+liegen unter [Bildquellen](../../docs/art/almanach-handbuch-20261127/).
 
 ## Prüfung
 

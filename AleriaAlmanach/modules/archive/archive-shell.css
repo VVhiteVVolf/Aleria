@@ -1,24 +1,7 @@
 /* Archive shell only. Shared modal/editor theme tokens remain independent. */
 .archive-toolbar[hidden] { display: none; }
-.almanach-app {
-  --almanach-paper: #f5f0e2;
-  --almanach-background: #e6d8ba;
-  --almanach-ink: #342b22;
-  --almanach-muted: #716451;
-  --almanach-brass: #a58b57;
-  --almanach-line: #d7c9ae;
-  --almanach-green: #435548;
-  --almanach-green-soft: #e5e8dc;
-  background: var(--almanach-background);
-}
-
-  .almanach-header { text-align: center; position: relative; overflow: hidden; background: var(--almanach-paper); border-bottom: 1px solid var(--almanach-line); padding: 1.65rem 1.5rem 1.35rem; color: var(--almanach-ink); }
-  .almanach-header::before { content:''; position:absolute; pointer-events:none; inset: 50% auto auto clamp(1.5rem, 9vw, 11rem); width: 15rem; height: 15rem; transform: translateY(-50%) rotate(-12deg); background: url("../../public/assets/dashboard/compass.svg") center / contain no-repeat; opacity: 0.2; }
-  .header-pre { font-style:italic; font-size: 0.72rem; letter-spacing: 0.18em; color: var(--almanach-muted); opacity: 1; margin-bottom: 0.65rem; }
-  .almanach-header h1 { font-family:'Cinzel',serif; font-weight:700; line-height:1.1; font-size: clamp(1.9rem, 3.6vw, 3.2rem); text-shadow: none; color: var(--almanach-ink); letter-spacing: 0.06em; }
-  .header-tagline { font-family:'Cinzel',serif; font-size:clamp(0.6rem,1.4vw,0.82rem); color:var(--ink-faded); letter-spacing:0.22em; margin-top:0.6rem; text-transform:uppercase; opacity:0.9; }
-  .header-subtitle { font-style:italic; color: var(--almanach-muted); font-size: 0.92rem; opacity: 1; margin-top: 0.55rem; }
-  .header-divider { height:1px; width: min(20rem, 70%); background: linear-gradient(90deg, transparent, var(--almanach-brass), transparent); margin: 1rem auto 0; }
+  .almanach-header { position: relative; overflow: hidden; }
+  .almanach-header h1 { text-shadow: none; }
   .gallery-tabs {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -225,10 +208,6 @@
 .archive-search-icon { position: absolute; left: 1rem; width: 1.1rem; height: 1.1rem; color: var(--almanach-muted); pointer-events: none; }
 .gallery-tab-btn:focus-visible, .archive-search-clear:focus-visible { outline: 2px solid var(--almanach-green); outline-offset: -3px; }
 @media (max-width: 760px) {
-  .almanach-header { padding: 1.2rem 1rem; }
-  .almanach-header::before { left: -6rem; opacity: 0.12; }
-  .header-pre { font-size: 0.65rem; letter-spacing: 0.1em; }
-  .header-subtitle { max-width: 25rem; margin-inline: auto; font-size: 0.8rem; }
   .archive-search-input { padding-left: 2.4rem; font-size: 1rem; }
 }
 @media (prefers-reduced-motion: reduce) {

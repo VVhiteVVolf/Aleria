@@ -103,7 +103,7 @@
     .scene-trade-footer, .scene-trade-tabs, .scene-trade-mobile-nav, .scene-transition-dialog > footer,
     .scene-poll-dialog > footer, .scene-poll-vote-tabs, .scene-inventory-card > footer,
     .character-archive-head-actions, .character-archive-editor > footer, .icon-directory-actions,
-    .ir-header-actions, .ir-form > footer) button,
+    .ir-header-actions, .ir-form > footer) button:not(:where([data-traverse])),
 .module-editor-card .module-editor-mini-btn {
   box-sizing: border-box;
   min-width: 0;

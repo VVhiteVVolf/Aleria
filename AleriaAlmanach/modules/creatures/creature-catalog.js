@@ -16,8 +16,8 @@ import { FREKI_CREATURE_SOURCE } from './catalog/freki.js';
 import { TROETZLI_CREATURE_SOURCE } from './catalog/troetzli.js?v=20261031-troetzli-v1';
 import { GWYNTHOR_BIOGRAPHY_COMPANIONS } from './catalog/gwynthor-biography-companions.js';
 import { PATRICK_BIOGRAPHY_COMPANIONS } from './catalog/patrick-biography-companions.js';
-import { YSGELLFOR_CREATURES } from './catalog/ysgellfor-animals.js';
 import { TIRFELYN_HOF_ANIMALS } from './catalog/tirfelyn-hof-animals.js';
+import { YSGELLFOR_CREATURES } from './catalog/ysgellfor-animals.js';
 import { YSABEL_COMPANIONS } from './catalog/ysabel-companions.js';
 import { BESTIARY_ENCOUNTER_CARDS } from './catalog/bestiary-encounter-cards.js';
 
@@ -570,12 +570,29 @@ const BUILTIN_CREATURE_SOURCES = Object.freeze([
 ]);
 
 const ALL_CREATURE_SOURCES = [...BUILTIN_CREATURE_SOURCES, TROLL_CREATURE_SOURCE, FREKI_CREATURE_SOURCE, TROETZLI_CREATURE_SOURCE, CARREG_CREATURE_SOURCE, GAIS_COMPANION, ZITTERAAL_ZUNDER, ARGENT_CREATURE_SOURCE, SILBERWIND_CREATURE_SOURCE, ...VARULV_COMPANIONS, ...DRAIG_COMPANION_SOURCES, ...DRAIG_HOUSEHOLD_COMPANIONS, ...IDWAL_SHIP_CATS, ...GWYVERN_RHYFEL_COMPANIONS, ...WOLFSHORN_COMPANIONS, ...DRAIG_RIDING_HORSES, ...DRAIG_PALACE_PETS, ...GWYNTHOR_BIOGRAPHY_COMPANIONS, ...PATRICK_BIOGRAPHY_COMPANIONS, ...TIRFELYN_HOF_ANIMALS, ...YSABEL_COMPANIONS, ...BESTIARY_ENCOUNTER_CARDS, ...YSGELLFOR_CREATURES];
-const BUILTIN_CREATURE_IDS = new Set(ALL_CREATURE_SOURCES.map(creature => creature.id));
+const builtinsById = new Map(ALL_CREATURE_SOURCES.map(creature => [creature.id, creature]));
+
+export function getBuiltinCreatureTemplate(id) {
+  const source = builtinsById.get(String(id || ''));
+  return source ? sanitizeCreature(source) : null;
+}
 
 export function getBuiltinCreatureTemplates() {
   return ALL_CREATURE_SOURCES.map(source => sanitizeCreature(source));
 }
 
+export function createBuiltinLibraryRecords() {
+  return getBuiltinCreatureTemplates().map(creature => ({ ...creature, _builtin: true }));
+}
+
+export function mergeCreatureCatalog(storedCreatures = []) {
+  const byId = new Map(createBuiltinLibraryRecords().map(creature => [creature.id, creature]));
+  (Array.isArray(storedCreatures) ? storedCreatures : []).map(sanitizeCreature).forEach(creature => {
+    byId.set(creature.id, { ...creature, _builtin: false });
+  });
+  return [...byId.values()].sort((a, b) => a.name.localeCompare(b.name, 'de', { numeric: true }));
+}
+
 export function isBuiltinCreatureId(id) {
-  return BUILTIN_CREATURE_IDS.has(String(id || ''));
+  return builtinsById.has(String(id || ''));
 }

@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import {
   HORSE_STAT_LABELS,
   calculateFoal,

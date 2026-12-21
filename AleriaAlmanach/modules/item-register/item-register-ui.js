@@ -1,14 +1,14 @@
 import { registerStore } from './item-register-store.js?v=20261020-arkaneum-v1';
 import { REGISTER_SECTIONS, queryRegister, normalizeOffer, toLegacyItem } from './item-register-model.js?v=20261006-regional-equipment-v2';
-import { mountRegisterNavigation } from './item-register-navigation.js?v=20261218-markt-v1';
-import { shell, navigation, overview, results, detail, escape, safeImage } from './item-register-view.js?v=20261014-aldrimar-brewers-v1';
-import { createForm, collectOperation, quote } from './item-register-forms.js?v=20261014-aldrimar-brewers-v1';
+import { mountRegisterNavigation } from './item-register-navigation.js?v=20261221-verlauf-v1';
+import { shell, navigation, overview, results, detail, escape, safeImage } from './item-register-view.js?v=20261221-handbuch';
+import { createForm, collectOperation, quote } from './item-register-forms.js?v=20261221-handbuch';
 import { moneyState, moneyTotal, parsePrice, formatPrice } from './item-register-money.js?v=20260919-shop-v1';
 import { adaptItemImage } from './item-register-images.js?v=20260919-shop-v1';
 import { watchStandardReleases } from './item-register-updates.js?v=20260919-shop-v1';
 import { watchModuleCatalog } from './item-register-module-sync.js?v=20261006-regional-equipment-v2';
-import { regionalEquipmentView } from '../regional-equipment/regional-equipment-view.js?v=20261014-aldrimar-brewers-v1';
-import { regionalQuery, regionalHomeForHouse } from '../regional-equipment/regional-equipment-model.js?v=20261006-regional-equipment-v2';
+import { regionalEquipmentView } from '../regional-equipment/regional-equipment-view.js?v=20261221-handbuch';
+import { regionalQuery, regionalHomeForHouse } from '../regional-equipment/regional-equipment-model.js?v=20261221-handbuch';
 import { openItemBuilder } from '../item-builder/item-builder-controller.js';
 import { resolveEquipmentImage } from '../character-equipment/equipment-artwork.js';
 import { itemDefinitionStore } from '../item-definitions/item-definition-store.js';
@@ -67,6 +67,7 @@ export function openItemRegister(itemId = '') {
   const target = typeof itemId === 'string' && snapshot().items.find(item => item.id === itemId);
   if (target) { reset(target.section); state.category = target.category; state.listId = target.listId || ''; selectItem(target.id); }
   globalThis.activateDialog?.(panel.id, { initialFocus: '[data-ir-field="search"]' });
+  window.dispatchEvent(new CustomEvent('almanach:reader-changed', { detail: { name: 'market', open: true } }));
   activation.ensure();
 }
 export function openItemRegisterSection(section) {
@@ -75,10 +76,12 @@ export function openItemRegisterSection(section) {
   panel.querySelector('.ir-main').scrollTo({ top: 0 });
 }
 export function closeItemRegister() {
+  const wasOpen = state.open;
   if (form) closeForm();
   state.open = false;
   if (panel) { globalThis.deactivateDialog?.(panel.id); panel.hidden = true; }
   registerNavigation?.closed();
+  if (wasOpen) window.dispatchEvent(new CustomEvent('almanach:reader-changed', { detail: { name: 'market', open: false } }));
 }
 function reset(section = state.section) {
   Object.assign(state, { section, category: '', territoryId: '', houseId: '', listId: '', search: '', selectedId: '', limit: 48, equippedOnly: false });
@@ -268,5 +271,5 @@ globalThis.AleriaItemRegister = Object.freeze({ open: openItemRegister, openSect
   ensure: activation.ensure, store: registerStore, moneyState, moneyTotal, buildItem: openItemBuilder, resolveImage: resolveEquipmentImage,
   getItems: () => registerStore.legacyIndex(), getByKey: key => { const item = registerStore.getByKey(key); return item ? toLegacyItem(item) : null; },
   formatPrice: item => formatPrice(item.priceRange || parsePrice(item.price, item.currency)) });
-registerNavigation = mountRegisterNavigation({ openSection: openItemRegisterSection, close: closeItemRegister });
+registerNavigation = mountRegisterNavigation({ openSection: openItemRegisterSection, close: closeItemRegister, isEditing: () => !!form });
 window.dispatchEvent(new CustomEvent('item-db-store-updated', { detail: { reason: 'register-ready' } }));

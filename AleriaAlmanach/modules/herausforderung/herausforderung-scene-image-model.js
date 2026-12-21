@@ -1,4 +1,4 @@
-import '../image-library/image-library-model.js';
+import '../image-library/image-library-model.js?v=20261116-avatar-capacity-v1';
 
 export const CHALLENGE_IMAGE_FORMATS = Object.freeze([
   ['original', 'Originalformat'], ['16:9', 'Querformat · 16:9'], ['3:2', 'Querformat · 3:2'],

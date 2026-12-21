@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { readClergyCaste, writeClergyCaste } from './clergy-state.mjs?v=20260910-clergy-v1';
 
 export function initializeClergyProfile(root, host = window) {

@@ -1,30 +1,3 @@
-.almanach-design-switch {
-  min-height: 2.75rem;
-  width: fit-content;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0.3rem 0.8rem;
-  margin-top: 0.65rem;
-  border: 1px solid var(--almanach-brass);
-  border-radius: 2px;
-  color: var(--almanach-ink);
-  background: var(--almanach-paper);
-  font: 600 0.8rem/1.3 system-ui, sans-serif;
-  text-decoration: none;
-}
-
-.almanach-design-switch:hover { background: var(--almanach-green-soft); }
-.almanach-design-switch:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
-
-@media (min-width: 761px) {
-  .almanach-header > .almanach-design-switch {
-    position: absolute;
-    inset: 0.9rem 1.3rem auto auto;
-    margin: 0;
-  }
-}
-
 .almanach-app[data-almanach-design="handbook"] {
   --almanach-layout-inset: 0px;
   --almanach-layout-limit: var(--aleria-record-width, 105rem);
@@ -41,8 +14,8 @@
 
 [data-almanach-design="handbook"] .almanach-header {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) auto auto;
-  grid-template-areas: "title view account";
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "title account";
   align-items: center;
   gap: 0.6rem 1.45rem;
   padding: 0.95rem clamp(0.8rem, 3vw, 3rem);
@@ -50,11 +23,6 @@
   background: linear-gradient(170deg, #452c2d, #2a1c1c 65%, #221717);
   color: var(--handbook-light);
   text-align: left;
-}
-
-[data-almanach-design="handbook"] .almanach-header::before,
-[data-almanach-design="handbook"] :is(.header-pre, .header-subtitle, .header-divider) {
-  display: none;
 }
 
 [data-almanach-design="handbook"] .almanach-header h1 {
@@ -76,16 +44,6 @@
   width: 3rem;
   height: 3rem;
   background: var(--handbook-signs) 0 0 / 300% 200% no-repeat;
-}
-
-[data-almanach-design="handbook"] .almanach-header .almanach-design-switch {
-  grid-area: view;
-  position: relative;
-  inset: auto;
-  margin: 0;
-  border-color: var(--handbook-rim);
-  background: transparent;
-  color: var(--handbook-light);
 }
 
 [data-almanach-design="handbook"] .almanach-header [data-role="almanach-account"] {
@@ -117,7 +75,7 @@
   font: 600 0.8rem/1.3 var(--handbook-ui);
 }
 
-[data-almanach-design="handbook"] .almanach-header :is(.account-open.account-image-button, .almanach-design-switch):hover {
+[data-almanach-design="handbook"] .almanach-header .account-open.account-image-button:hover {
   background: var(--handbook-cover-hover);
   border-color: var(--handbook-brass);
 }
@@ -156,7 +114,7 @@
 }
 
 [data-almanach-design="handbook"] :is(.almanach-header, .gallery-tabs, #left-sidebar)
-  :is(.account-open, .almanach-design-switch, .gallery-tab-btn, .archive-area-toggle, .archive-tab-scroll, .almanach-left-register):focus-visible {
+  :is(.account-open, .gallery-tab-btn, .archive-area-toggle, .archive-tab-scroll, .almanach-left-register):focus-visible {
   outline: 2px solid var(--handbook-brass);
   outline-offset: -3px;
 }
@@ -183,20 +141,7 @@
   box-shadow: none;
 }
 
-[data-almanach-design="handbook"] .almanach-left-sidebar-head {
-  padding: 0.85rem 0.7rem;
-  background: var(--handbook-cover);
-  border-color: var(--handbook-rim);
-  text-align: left;
-}
-
-[data-almanach-design="handbook"] .almanach-left-sidebar-head span { display: none; }
-[data-almanach-design="handbook"] .almanach-left-sidebar-head strong {
-  color: var(--handbook-brass);
-  font: 700 1.2rem/1.05 var(--handbook-display);
-  letter-spacing: 0.015em;
-  text-transform: none;
-}
+[data-almanach-design="handbook"] #left-sidebar .aleria-history { color: var(--handbook-brass); }
 
 [data-almanach-design="handbook"] .almanach-left-registers { gap: 0.4rem; }
 
@@ -351,14 +296,14 @@
 
 @media (max-width: 760px) {
   [data-almanach-design="handbook"] .almanach-header {
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas: "title title" "account view";
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "title" "account";
     padding: 0.6rem 0.72rem;
     gap: 0.25rem 0.4rem;
   }
   [data-almanach-design="handbook"] .almanach-header h1 { font-size: clamp(1.85rem, 7vw, 2.45rem); }
   [data-almanach-design="handbook"] .almanach-header h1::before { width: 2.25rem; height: 2.25rem; flex-basis: 2.25rem; }
-  [data-almanach-design="handbook"] .almanach-header :is(.account-open.account-image-button, .almanach-design-switch) {
+  [data-almanach-design="handbook"] .almanach-header .account-open.account-image-button {
     padding-inline: 0.48rem;
     font-size: 0.72rem;
   }

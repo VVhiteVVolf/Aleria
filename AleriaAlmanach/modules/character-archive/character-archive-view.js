@@ -1,4 +1,5 @@
 import { groupCharacterArchiveViewFamilies } from './character-archive-view-projection.js';
+import { registerDisplayText } from '../item-register/item-register-text.js';
 import { isExplicitCharacterArchiveVariant } from './character-archive-entry-equivalence.js';
 import { CHARACTER_ARCHIVE_KINDS } from './character-archive-model.js?v=20260928-equipment-art-v4';
 import { matchesCharacterArchiveKind } from './character-archive-attack-groups.js?v=20260928-equipment-art-v4';
@@ -10,7 +11,7 @@ const navigationGroups = [
 ];
 
 export function renderEntryDescription(description, escapeHtml) {
-  const text = String(description || 'Noch keine Beschreibung hinterlegt.');
+  const text = registerDisplayText(description) || 'Noch keine Beschreibung hinterlegt.';
   if (text.length <= 240) return `<p>${escapeHtml(text)}</p>`;
   const excerpt = text.slice(0, 210).replace(/\s+\S*$/, '');
   return `<details class="character-archive-description"><summary><span>${escapeHtml(excerpt)} …</span><em>Beschreibung lesen</em></summary><p>${escapeHtml(text)}</p></details>`;

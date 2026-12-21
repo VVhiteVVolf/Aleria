@@ -109,6 +109,9 @@
   }
 
   function applyEntryShell(entry, docId) {
+    if (document.body?.classList.contains('continent-atlas')) {
+      void import('../../../shared/handbook/navigation/page-navigation.mjs');
+    }
     const targetRoot = getRoot();
     if (!targetRoot) return;
 

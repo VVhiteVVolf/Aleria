@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { mountQuestPage } from './quest-controller.js';
 import { getQuestClient, getQuestCatalog } from './quest-client.js';
 import { questsFromBoard } from './quest-sources.js';

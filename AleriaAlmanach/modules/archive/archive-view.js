@@ -317,6 +317,7 @@ function handleArchiveActionClick(event) {
     expandArchiveHierarchyPath(_activeTab, path);
     if (!AleriaArchiveHierarchyController.update(trigger.closest('[data-archive-hierarchy-tab]'), path)) renderAll();
     restoreArchiveHierarchyFocus(path);
+    globalThis.dispatchEvent?.(new CustomEvent('almanach:archive-moved'));
     return;
   }
   if (action === 'focus-dashboard-search') {
@@ -590,6 +591,8 @@ function switchTab(tab, options = {}) {
     setActiveArchivePath(tab, path);
     expandArchiveHierarchyPath(tab, path);
   }
+  // renderAll passes sections to synchronize the existing view, not to visit a new one.
+  if (!options.sections) globalThis.dispatchEvent?.(new CustomEvent('almanach:archive-moved'));
   const main = document.getElementById('main-content');
   const rendered = main?.dataset.archiveRenderedTab === tab
     || (!!_archiveSearchNeedle && main?.dataset.archiveRenderedSearch === _archiveSearchNeedle);
@@ -662,9 +665,7 @@ function renderAll() {
   const searchSelectionEnd = refocusSearch ? activeEl.selectionEnd : null;
 
   main.innerHTML = '';
-  tabsNav.innerHTML = '';
-
-  tabsNav.innerHTML = AleriaArchiveNavigation.render(sections, { activeTab: _activeTab });
+  AleriaArchiveNavigation.mount(tabsNav, sections, { activeTab: _activeTab, focusActiveTab: refocusArchiveTab });
 
   const toolbar = document.createElement('div');
   toolbar.className = 'archive-toolbar';
@@ -673,7 +674,7 @@ function renderAll() {
     <label class="archive-toolbar-label" for="archive-search-input">Was suchst du in Aleria?</label>
     <div class="archive-search-wrap">
       <svg class="archive-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>
-      <input class="archive-search-input" id="archive-search-input" name="aleria-archive-search-${Date.now()}" type="search" placeholder="Orte, Personen, Gilden und Überlieferungen …" aria-describedby="archive-search-meta" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-form-type="other">
+      <input class="archive-search-input" id="archive-search-input" name="aleria-archive-search-${Date.now()}" type="search" placeholder="Orte, Personen, Gilden …" title="Orte, Personen, Gilden und Überlieferungen suchen" aria-describedby="archive-search-meta" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" data-lpignore="true" data-form-type="other">
       <button class="archive-search-clear" id="archive-search-clear" type="button">Leeren</button>
     </div>
     <div class="archive-search-meta" id="archive-search-meta"></div>`;
@@ -829,7 +830,6 @@ function renderAll() {
     else loadCharacters();
   }
   if (showCreatures) window.AleriaCreatures?.mount?.();
-  AleriaArchiveNavigation.mount({ activeTab: _activeTab, focusActiveTab: refocusArchiveTab });
 }
 
 async function initPage() {

@@ -40,7 +40,7 @@ const ALMANACH_LEFT_REGISTER_ITEMS = [
   { key: 'stammbaeume', label: 'Stammbäume', note: 'Familienregister der Häuser', icon: 'Stammbäume.png', href: '../Stammbäume/register.html' },
   { key: 'sternzeichen', label: 'Sternzeichen', icon: 'Sternzeichen.png', note: 'Astrologie, Himmelszeichen und ihre Schatten', href: '../Astrologie/index.html' },
   { key: 'zauber', label: 'Magie', icon: 'Zauber.png', note: 'Schulen, Druidenkunst und göttliche Bindungen', href: '../Magie/index.html' },
-  { key: 'zeitstrahl', label: 'Zeitstrahl', icon: 'Zeitstrahl.png' }
+  { key: 'zeitstrahl', label: 'Zeitstrahl', icon: 'Zeitstrahl.png', note: 'Die Chronik in zeitlicher Reihenfolge', href: '../Ereignisse/index.html?order=oldest#verzeichnis' }
 ];
 
 function buildAlmanachLeftRegisterContent(item, iconSrc) {

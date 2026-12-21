@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { createRegistryBrowser } from './modules/family-registry/registry-browser-controller.js';
 import { loadPublishedRegistryRecords, loadRegistryListing } from './modules/family-registry/registry-listing-source.js';
 

@@ -1,0 +1,96 @@
+/* Shared, in-flow folio navigation. No overlay on top of reading or editing areas. */
+.aleria-history {
+  --history-ink: #f9e8c1;
+  --history-rim: #ba9658;
+  display: flex;
+  box-sizing: border-box;
+  min-width: 0;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(.35rem, 2vw, 1.5rem);
+  padding: .24rem .35rem;
+  color: var(--history-ink);
+  background: #2c1e19 url("../../../AleriaAlmanach/public/assets/archive-handbook/einband-v1.webp") center / 510px auto;
+  border-block: 1px solid #956f43;
+  font: 600 1rem/1.25 var(--handbook-display, Georgia), serif;
+}
+.aleria-history > :is(button[data-traverse], a.aleria-history-home) {
+  display: inline-flex;
+  position: static;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  width: auto;
+  min-height: 2.45rem;
+  gap: .45rem;
+  margin: 0;
+  padding: .25rem .6rem;
+  border: 1px solid transparent;
+  border-radius: 2px;
+  background: transparent;
+  box-shadow: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: .015em;
+  text-decoration: none;
+  text-shadow: none;
+  text-transform: none;
+  cursor: pointer;
+}
+.aleria-history > button[data-traverse] {
+  flex: 0 1 7.6rem;
+  border-color: #b8935e80;
+  background: #e7ba6e0d;
+  font-size: .94rem;
+}
+.aleria-history > [data-traverse]::before, .aleria-history > a.aleria-history-home::before {
+  content: "";
+  flex: none;
+  width: 1.1rem;
+  height: 1.1rem;
+  background: var(--sign) center / contain no-repeat;
+}
+.aleria-history > [data-traverse="back"] { --sign: url("../../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/back-v1.svg"); }
+.aleria-history > [data-traverse="forward"] { --sign: url("../../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/arrow-v1.svg"); }
+.aleria-history > [data-traverse="forward"]::before { order: 1; }
+.aleria-history > a.aleria-history-home::before {
+  width: 1.5rem;
+  height: 1.5rem;
+  --sign: url("../../../AleriaAlmanach/public/assets/archive-handbook/werkzeuge/book-v1.webp");
+}
+.aleria-history > button[data-traverse]:disabled {
+  opacity: .56;
+  cursor: default;
+  filter: grayscale(.6);
+  border-color: #ad93615c;
+}
+.aleria-history > :is(button[data-traverse]:enabled,a.aleria-history-home):hover {
+  color: #fff4d6;
+  background: #e4bb6a22;
+  border-color: var(--history-rim);
+}
+.aleria-history > :is(a,button):focus-visible {
+  outline: 2px solid #ffdc80;
+  outline-offset: -2px;
+}
+.aleria-history.aleria-history--compact {
+  gap: .22rem;
+  padding: .25rem;
+  background: #2c1e1e;
+  border-top: 0;
+  flex: none;
+}
+.aleria-history.aleria-history--compact > button[data-traverse] { flex: 0 0 2.45rem; }
+.aleria-history--compact:not(:has(a)) { border: 0; background: transparent; padding: 0; }
+.aleria-history--compact > button[data-traverse] span,
+.aleria-history--compact > a.aleria-history-home::before { display: none; }
+.aleria-history--compact > a.aleria-history-home { padding-inline: .05rem; }
+@media (max-width: 420px) {
+  .aleria-history:not(.aleria-history--compact) { gap: .25rem; }
+  .aleria-history > :is(button[data-traverse], a.aleria-history-home) { padding-inline: .3rem; gap: .2rem; }
+  .aleria-history:not(.aleria-history--compact) > button[data-traverse] { flex-basis: 5.8rem; }
+}
+@media (max-width: 355px) {
+  .aleria-history > a.aleria-history-home::before { display: none; }
+}
+@media print { .aleria-history { display: none; } }

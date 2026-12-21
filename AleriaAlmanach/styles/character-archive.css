@@ -144,7 +144,7 @@ body.character-archive-open { overflow: hidden; }
   .character-archive-layout { grid-template-columns: 1fr; }
   .character-archive-sidebar { position: static; max-height: none; overflow: visible; border-right: 0; border-bottom: 1px solid var(--ca-line); padding: .6rem 1rem; }
   .character-archive-navigation > summary { padding: .6rem 0; }
-  .character-archive-kinds { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .4rem; }
+  .character-archive-kinds { grid-template-columns: repeat(auto-fit, minmax(min(100%, 12.5rem), 1fr)); gap: .4rem; }
   .character-archive-kinds > button { grid-column: 1 / -1; }
   .character-archive-ledger-note { display: none; }
   .character-archive-head { padding: 1.3rem 1rem; }

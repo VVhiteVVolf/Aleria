@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { selectFactions } from './faction-model.mjs';
 
 function initFactionCatalog(root) {

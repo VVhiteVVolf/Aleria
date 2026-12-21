@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 import { resolveCombatProfile } from '../../../AleriaAlmanach/modules/combat/combat-profile-resolver.js';
 import { getCombatResourceIconPresentation } from '../../../AleriaAlmanach/modules/combat/combat-resource-icons.js?v=20261218-oekonomie-v1';
 import { sanitizeCreature } from '../../../AleriaAlmanach/modules/creatures/creature-model.js';

@@ -1,3 +1,4 @@
+import '../../../shared/handbook/navigation/page-navigation.mjs';
 const root = document.querySelector('[data-spell-list]');
 
 function initializeSpellList(root) {
