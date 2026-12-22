@@ -47,7 +47,8 @@ try{
  const rhiannon=characters.find(character=>character.name==='Rhiannon Draig');
  await page.evaluate(character=>AleriaCharacterCombatProfile.init(character),rhiannon);
  await page.locator('[data-sheet-page="magic"]').click();
- assert.equal(await page.locator('#cs-page-magic [data-spell-id]').count(),23);
+ assert.deepEqual((await page.locator('#cs-page-magic [data-spell-id]').evaluateAll(cards=>cards.map(c=>c.dataset.spellId))).sort(),
+  rhiannon.combatProfile.magic.spells.map(spell=>spell.id).sort());
  await preview.capture('rhiannon-magic-desktop');
  await page.evaluate(()=>{closeCharProfile();AleriaCreatures.open('companion-ylva-freki');});
  await preview.decodeImages('.creature-dossier figure img');

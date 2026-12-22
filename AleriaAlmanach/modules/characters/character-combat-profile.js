@@ -1,3 +1,4 @@
+import { characterIconThumbnail } from '../combat/character-icon-art.js';
 import { refreshLearningBrowser } from '../character-development/learning-browser.js';
 import { renderAttributeIcon } from '../skill-checks/attribute-icon-registry.js?v=20261015-check-options-v1';
 import { renderCombatSheetHeader, renderCombatSheetPages } from '../combat-sheet/combat-sheet-pages.js?v=20261218-handbuch-v1';
@@ -210,10 +211,16 @@ function getSafeImageSource(source, fallback = '') {
   return String(sanitized || fallback || '').trim();
 }
 
+function entryImageSources(presentation, small) {
+  const fallbackSource = getSafeImageSource(presentation.fallbackSource);
+  const full = getSafeImageSource(presentation.source, fallbackSource);
+  const source = small ? characterIconThumbnail(full) : full;
+  return { source, fallbackSource: source === full ? fallbackSource : full };
+}
+
 function renderEntryIcon(kind, item, className = '') {
   const presentation = getCharacterSheetEntryIconPresentation(kind, item, null, activeCharacter || {});
-  const fallbackSource = getSafeImageSource(presentation.fallbackSource);
-  const source = getSafeImageSource(presentation.source, fallbackSource);
+  const { source, fallbackSource } = entryImageSources(presentation, true);
   return `<span class="cp-entry-icon-frame ${escapeMarkup(className)}" aria-hidden="true"${source ? '' : ' hidden'}><img class="cp-entry-icon" data-combat-entry-icon data-combat-entry-id="${escapeMarkup(item.id || '')}" data-combat-entry-kind="${escapeMarkup(kind)}" data-combat-entry-name="${escapeMarkup(item.name || '')}"${source ? ` src="${escapeMarkup(source)}"` : ' hidden'} data-fallback-src="${escapeMarkup(fallbackSource)}" alt="" loading="lazy" decoding="async"></span>`;
 }
 
@@ -250,8 +257,7 @@ function refreshArchiveLinkedEntryIcons(root = document.getElementById('cp-comba
       activeCharacter || {}
     );
     if (!presentation.linked) return;
-    const fallbackSource = getSafeImageSource(presentation.fallbackSource);
-    const source = getSafeImageSource(presentation.source, fallbackSource);
+    const { source, fallbackSource } = entryImageSources(presentation, image.classList.contains('cp-entry-icon'));
     image.hidden = !source;
     const frame = image.closest('.cp-entry-icon-frame');
     if (frame) {

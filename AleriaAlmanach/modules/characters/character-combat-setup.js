@@ -1,3 +1,4 @@
+import { characterIconThumbnail, getCharacterIconArt } from '../combat/character-icon-art.js';
 import { refreshLearningBrowser } from '../character-development/learning-browser.js';
 import { renderDevelopmentOverview, handleDevelopmentAction } from '../character-development/development-overview.js?v=20261218-ausbildung-v1';
 import { getDevelopmentAttributePreview } from '../character-development/development-attribute-preview.js';
@@ -54,12 +55,13 @@ function attributeBonusText(template) {
     : 'Keine festen Attributsboni';
 }
 
-function templatePreview(title, template, emptyText) {
+function templatePreview(title, template, emptyText, kind = '') {
   if (!template) return `<article class="cp-setup-template-preview is-empty"><span>${escapeHtml(title)}</span><p>${escapeHtml(emptyText)}</p></article>`;
+  const source = characterIconThumbnail(template.icon || getCharacterIconArt(kind, template));
   const skills = template.skillProficiencies || [];
   const proficiencies = template.proficiencies || {};
   return `<article class="cp-setup-template-preview">
-    ${template.icon ? `<img src="${escapeHtml(template.icon)}" alt="" width="40" height="40" loading="lazy">` : ''}
+    ${source ? `<img src="${escapeHtml(source)}" alt="" width="40" height="40" loading="lazy">` : ''}
     <span>${escapeHtml(title)}</span>
     <h4>${escapeHtml(template.label)}${template.subtitle ? ` · ${escapeHtml(template.subtitle)}` : ''}</h4>
     <p>${escapeHtml(template.description)}</p>
@@ -86,7 +88,7 @@ function renderTemplateStep(draft) {
     </div>
     <div class="cp-setup-template-grid">
       ${templatePreview('Volk', ancestry, 'Noch kein Volk gewählt.')}
-      ${templatePreview('Hintergrund', background, 'Noch kein Hintergrund gewählt.')}
+      ${templatePreview('Hintergrund', background, 'Noch kein Hintergrund gewählt.', 'background')}
       ${templatePreview('Klasse', classTemplate, 'Noch keine Klasse gewählt.')}
     </div>
   </section>`;

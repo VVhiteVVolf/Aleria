@@ -1,3 +1,4 @@
+import { getCharacterIconArt } from '../combat/character-icon-art.js';
 import { resolveCombatImageSource } from '../combat/combat-image-sources.js';
 
 // Presentation only. Stable catalogue identity also resolves icons for older
@@ -54,6 +55,44 @@ export function getCombatTechniqueIconMotif(entry = {}) {
 }
 
 export function getCombatTechniqueIconSource(entry = {}) {
+  const individual = getCharacterIconArt('technique', entry);
+  if (individual) return resolveCombatImageSource(individual);
   const motif = getCombatTechniqueIconMotif(entry);
+  return motif ? resolveCombatImageSource(`${ROOT}/${motif}.png`) : '';
+}
+
+// Equipment keeps its inventory art. A weapon *action* uses the same illustrated
+// vocabulary as its techniques, including old profile copies without a type.
+const weaponMotifs = {
+  sword: 'sword-slash', rapier: 'rapier-thrust', dagger: 'dagger-strike', axe: 'axe-cleave',
+  mace: 'hammer-strike', hammer: 'hammer-strike', bow: 'bow-shot', crossbow: 'crossbow-shot',
+  polearm: 'spear-sweep', spear: 'spear-thrust', staff: 'staff-strike', shield: 'shield-bash'
+};
+const weaponNames = [
+  [/schildsto|schildschlag/, 'shield-bash'], [/harpune/, 'harpoon-pull'], [/dreizack/, 'trident-lock'],
+  [/lanze|reiterspie/, 'mounted-charge'], [/armbrust/, 'crossbow-shot'], [/bogen/, 'bow-shot'],
+  [/speer|yari/, 'spear-thrust'], [/hellebarde|glefe|partisane/, 'spear-sweep'],
+  [/flegel|morgenstern/, 'flail-swing'], [/hammer/, 'hammer-strike'], [/stab/, 'staff-strike'],
+  [/rapier|degen/, 'rapier-thrust'], [/dolch|saex|sax|tanto/, 'dagger-strike'],
+  [/schwert|sabel|klinge|shamshir/, 'sword-slash'], [/axt|axte|beil/, 'axe-cleave']
+];
+const actionNames = [
+  [/krallen?/, 'Kampfklauen'], [/faust|nahkampf|waffenlos/, 'Faustschlag'],
+  [/wurfaxt/, 'Wurfbeil'], [/einhandaxte|zwei axte/, 'Doppelhieb der Zwillingsäxte'],
+  [/laute/, 'Lautenschlag'], [/rattenprugel/, 'Grobe Holzkeule'], [/nodachi|wakizashi/, 'Katana'],
+  [/streitkolben/, 'Streitkolben'], [/wurfspeer/, 'Wurfspeer']
+];
+
+export function getWeaponAttackIconSource(entry = {}) {
+  const dedicated = getCharacterIconArt('weapon', entry);
+  if (dedicated) return resolveCombatImageSource(dedicated);
+  const text = normalized(entry.name || entry.label);
+  const alias = actionNames.find(([rule]) => rule.test(text))?.[1]
+    || (entry.weaponType === 'unarmed' || entry.id === 'default-unarmed-melee' ? 'Faustschlag' : '');
+  if (alias) {
+    const source = getCharacterIconArt('weapon', { name: alias }) || getCharacterIconArt('technique', { name: alias });
+    if (source) return resolveCombatImageSource(source);
+  }
+  const motif = weaponNames.find(([rule]) => rule.test(text))?.[1] || weaponMotifs[entry.weaponType];
   return motif ? resolveCombatImageSource(`${ROOT}/${motif}.png`) : '';
 }

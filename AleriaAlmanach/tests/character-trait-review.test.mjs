@@ -8,6 +8,7 @@ import { hasExactReviewedTraitCopies, hasExactReviewedBiographyTraitCards, revie
 import { createTraitReviewExport, projectTraitReviewRecord } from '../modules/character-trait-review/character-trait-review-database.mjs';
 import { mergeCharacterRecordProjections } from '../../CharakterDatenbank/lib/character-record-projections.mjs';
 import { sanitizeCharacterCombatProfile, getMaximumHitPoints } from '../modules/combat/combat-profile-model.js';
+import { planCharacterSpells, reviewedCasters } from '../../firebase/scripts/content/character-spell-plan.mjs';
 import { reconcileClassDamageRevisions } from '../modules/classes/class-damage-revisions.js';
 import { correctExistingSignetAbility } from '../modules/character-trait-review/character-trait-publication-plan.mjs';
 import { PREVIOUS_DEVELOPMENT_TRAITS } from '../modules/character-development/development-trait-revision-source.js';
@@ -24,6 +25,13 @@ const assignment = name => REVIEWED_CHARACTER_TRAITS.find(row => row.name === na
 const before = id => baseline.profiles.find(row => row.id === id).character;
 const after = id => snapshot.characters.find(row => row.id === id);
 const previousTraits = new Map(PREVIOUS_DEVELOPMENT_TRAITS.map(trait => [trait.id, trait]));
+
+// Replay the later, explicitly reviewed spell change when comparing a November
+// trait snapshot. The spell plan checks the entire pre-change magic payload.
+function withReviewedSpells(character) {
+  if (!reviewedCasters.some(row => row.id === character.id)) return character;
+  return planCharacterSpells(character, '2026-12-21T23:57:41.189Z').character;
+}
 
 function projectExactReviewedTraitCopies(copies, expected, name) {
   assert.equal(copies.length, expected.length, `${name}: trait count`);
@@ -67,6 +75,7 @@ test('all 14 frozen review sources retain exact historical or current catalog co
       expected.combatProfile = reconcileClassDamageRevisions(expected.combatProfile);
       expected.combatProfile.revision = Math.max(expected.combatProfile.revision || 0, remote.combatProfile.revision);
     }
+    expected = withReviewedSpells(expected);
     // Projection metadata is not gameplay; every other field must remain exact.
     for (const value of [expected, current]) { delete value.updatedAt; delete value.localRecord; delete value.inventory; }
     const projectedCurrent = projectExactBiographyTraitLeaves({ ...current, combatProfile: { ...current.combatProfile, quirks: currentQuirks } });
@@ -146,9 +155,10 @@ test('only the obsolete Gawain personality ability is removed; personal training
     const row = assignment(name), oldProfile = before(row.id).combatProfile, newProfile = after(row.id).combatProfile;
     const expected = oldProfile.abilities.filter(ability => !(row.removeAbilityIds || []).includes(ability.id));
     assert.deepEqual(newProfile.abilities, expected, name);
+    const baseProfile = confirmed && name === 'Rhiannon Draig' ? reconcileClassDamageRevisions(oldProfile) : oldProfile;
+    const reviewed = withReviewedSpells({ ...before(row.id), combatProfile: baseProfile }).combatProfile;
     for (const key of ['weapons', 'armorItems', 'techniques', 'magic', 'progression', 'attributes']) {
-      const expected = confirmed && name === 'Rhiannon Draig' && key === 'magic' ? reconcileClassDamageRevisions(oldProfile).magic : oldProfile[key];
-      assert.deepEqual(newProfile[key], expected, `${name}: ${key}`);
+      assert.deepEqual(newProfile[key], key === 'magic' ? reviewed.magic : oldProfile[key], `${name}: ${key}`);
     }
   }
   const asgeir = assignment('Asgeir Wolfshorn');

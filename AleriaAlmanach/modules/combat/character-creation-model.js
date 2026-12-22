@@ -1,3 +1,4 @@
+import { getCharacterIconArt } from './character-icon-art.js';
 import {
   COMBAT_ATTRIBUTE_DEFINITIONS,
   getMaximumHitPoints,
@@ -220,7 +221,7 @@ function templateTraits(ancestry, background) {
     name,
     type: 'trait',
     description: ancestry.description,
-    ...(ancestry.icon ? { icon: ancestry.icon } : {}),
+    icon: getCharacterIconArt('quirk', { name }),
     appliesWhen: 'Dauerhafte kulturelle Prägung',
     target: 'self',
     active: true,
@@ -231,6 +232,7 @@ function templateTraits(ancestry, background) {
     name,
     type: 'trait',
     description: background.description,
+    icon: getCharacterIconArt('quirk', { name }),
     appliesWhen: 'Wenn Herkunft, Stand oder Ausbildung relevant sind',
     target: 'self',
     active: true,

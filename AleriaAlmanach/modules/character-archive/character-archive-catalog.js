@@ -1,3 +1,4 @@
+import { getCharacterIconArt } from '../combat/character-icon-art.js';
 import {
   CHARACTER_ANCESTRY_TEMPLATES,
   CHARACTER_BACKGROUND_TEMPLATES,
@@ -9,20 +10,21 @@ import { buildStandardWeaponArchiveEntries, buildBuiltinStarterWeaponArchiveEntr
 import { getArchiveAbilityIconSource } from './character-archive-ability-icons.js';
 import { getClassPageIconSource } from '../classes/class-icon-registry.js?v=20260911-venalys-v1';
 import {
+  CHARACTER_ARCHIVE_ICON_ASSIGNMENT_VERSION,
   mergeCharacterArchiveEntries,
   normalizeCharacterArchiveEntry,
   projectItemRegisterArchiveEntries
 } from './character-archive-model.js?v=20260928-equipment-art-v4';
 import { FIRE_SPELL_ARSENAL } from './fire-spell-arsenal.js?v=20260810-fire-spell-arsenal-v1';
 import { DEVELOPMENT_TRAITS } from '../character-development/development-traits.js';
-import { buildSpellCatalogArchiveEntries } from '../spell-catalog/spell-catalog-archive.js';
+import { buildSpellCatalogArchiveEntries, projectLearnedSpellForArchive } from '../spell-catalog/spell-catalog-archive.js';
 import { ARCHIVE_PAGE_CLASSES, ARCHIVE_PAGE_MOUNTS } from './character-archive-page-data.js?v=20260913-morgorn-names-v1';
 import { classifyCharacterArchiveEntries, createArchiveMountEntry } from './character-archive-classification.js?v=20260928-equipment-art-v4';
 
 const SPELL_ATTACK_LIBRARY_URL = new URL('../../data/spell-attack-library.json', import.meta.url);
 
 function templateEntry(kind, template, description = '') {
-  const icon = kind === 'class' ? getClassPageIconSource(template.id) : String(template.icon || '').trim();
+  const icon = kind === 'class' ? getClassPageIconSource(template.id) : String(template.icon || getCharacterIconArt(kind, template)).trim();
   return normalizeCharacterArchiveEntry({
     id: `builtin--${kind}--${template.id}`,
     kind,
@@ -36,7 +38,8 @@ function templateEntry(kind, template, description = '') {
   });
 }
 
-function namedTrait(name, description, sourceId, sourceName, icon = '') {
+function namedTrait(name, description, sourceId, sourceName) {
+  const icon = getCharacterIconArt('quirk', { name });
   return normalizeCharacterArchiveEntry({
     id: `builtin--trait--${sourceId}--${String(name || '').toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
     kind: 'trait',
@@ -63,7 +66,7 @@ function buildTemplateEntries() {
   const entries = [];
   CHARACTER_ANCESTRY_TEMPLATES.forEach(template => {
     entries.push(templateEntry('ancestry', template));
-    (template.culturalTraits || []).forEach(name => entries.push(namedTrait(name, template.description, template.id, template.label, template.icon)));
+    (template.culturalTraits || []).forEach(name => entries.push(namedTrait(name, template.description, template.id, template.label)));
   });
   CHARACTER_BACKGROUND_TEMPLATES.forEach(template => {
     entries.push(templateEntry('background', template));
@@ -105,6 +108,8 @@ function buildFireSpellArsenalEntries() {
     kind: 'spell',
     name: spell.name,
     description: spell.description,
+    icon: spell.icon,
+    iconAssignmentVersion: CHARACTER_ARCHIVE_ICON_ASSIGNMENT_VERSION,
     data: spell,
     tags: [spell.school, spell.damageType, `Grad ${spell.level}`],
     sources: [{ kind: 'system', id: 'fire-spell-arsenal', name: 'Feuerarsenal · Aleria-Regelvorlagen' }],
@@ -176,7 +181,7 @@ async function loadSpellAttackLibraryEntries() {
     const library = await response.json();
     const entries = [];
     Object.entries(library.byClass || {}).forEach(([classId, group]) => {
-      (group.spells || []).forEach(item => entries.push(entryFromLibrary('spell', item, classId, group.className)));
+      (group.spells || []).forEach(item => entries.push(entryFromLibrary('spell', projectLearnedSpellForArchive(item), classId, group.className)));
       (group.techniques || []).forEach(item => {
         const kind = item.category === 'technique' || item.trainingForm ? 'technique' : 'ability';
         entries.push(entryFromLibrary(kind, item, classId, group.className));

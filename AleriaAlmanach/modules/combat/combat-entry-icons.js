@@ -1,4 +1,6 @@
-import { getCombatTechniqueIconSource } from '../combat-styles/combat-technique-icons.js?v=20261215-combat-icons-v1';
+import { getArchiveTraitIconSource } from '../character-archive/character-archive-trait-icons.js';
+import { characterIconDisplaySource, getCharacterIconArt, isInheritedIcon } from './character-icon-art.js';
+import { getCombatTechniqueIconSource, getWeaponAttackIconSource } from '../combat-styles/combat-technique-icons.js?v=20261215-combat-icons-v1';
 import { resolveCombatImageSource } from './combat-image-sources.js';
 import { getCombatResourceIconPresentation } from './combat-resource-icons.js?v=20261218-oekonomie-v1';
 import { getCharacterAbilityIconSource } from '../character-archive/character-archive-ability-icons.js';
@@ -42,50 +44,36 @@ function matchAsset(searchText, mappings, fallbackPath) {
 }
 
 const SPELL_ICON_MAPPINGS = Object.freeze([
-  [['sonne', 'sun', 'strahlend', 'radiant', 'heilig'], 'Zauber Icons/Oblivion Style/OB-icon-Sundamage.png'],
-  [['feuer', 'fire', 'flamme', 'brand', 'brenn'], 'Zauber Icons/Oblivion Style/OB-icon-Fire.png'],
-  [['frost', 'kalte', 'kalt', 'cold', 'eis'], 'Zauber Icons/Oblivion Style/OB-icon-Frost.png'],
-  [['blitz', 'lightning', 'shock', 'donner', 'thunder', 'sturm'], 'Zauber Icons/Oblivion Style/OB-icon-Shock.png'],
-  [['heil', 'restore', 'regeneration', 'lebenskraft'], 'Zauber Icons/Oblivion Style/OB-icon-Restore.png'],
-  [['schild', 'schutz', 'barriere', 'shield'], 'Zauber Icons/Oblivion Style/OB-icon-Shield.png'],
-  [['absorb', 'entzieh', 'raub'], 'Zauber Icons/Oblivion Style/OB-icon-Absorb.png'],
-  [['unsichtbar', 'invisible', 'invisibility'], 'Zauber Icons/Oblivion Style/OB-icon-Invisibility.png'],
-  [['schatten', 'dunkel', 'darkness'], 'Zauber Icons/Oblivion Style/OB-icon-Darkness.png'],
-  [['licht', 'light'], 'Zauber Icons/Oblivion Style/OB-icon-Light.png'],
-  [['gift', 'poison', 'saure', 'acid'], 'Zauber Icons/Oblivion Style/OB-icon-Poisonweakness.png'],
-  [['lahm', 'paraly', 'stun', 'erstarr'], 'Zauber Icons/Oblivion Style/OB-icon-Paralyze.png'],
-  [['bezauber', 'charm', 'verfuhr'], 'Zauber Icons/Oblivion Style/OB-icon-Charm.png'],
-  [['ruhe', 'calm', 'besanftig'], 'Zauber Icons/Oblivion Style/OB-icon-Calm.png'],
-  [['zorn', 'frenzy', 'raserei', 'rage'], 'Zauber Icons/Oblivion Style/OB-icon-Frenzy.png'],
-  [['beschwor', 'summon', 'rufung'], 'Zauber Icons/Oblivion Style/OB-icon-Summonatronach.png'],
-  [['untot', 'undead', 'seele', 'nekro', 'necrotic'], 'Zauber Icons/Oblivion Style/OB-icon-Soultrap.png'],
-  [['bann', 'dispel', 'aufheb'], 'Zauber Icons/Oblivion Style/OB-icon-Dispel.png'],
-  [['entdeck', 'detect', 'aufspur'], 'Zauber Icons/Oblivion Style/OB-icon-Detectlife.png'],
-  [['telekin', 'fernbeweg'], 'Zauber Icons/Oblivion Style/OB-icon-Telekinesis.png'],
-  [['wasser', 'water'], 'Zauber Icons/Oblivion Style/OB-icon-Waterwalk.png'],
-  [['stark', 'fortify', 'verstark', 'buff', 'aura'], 'Zauber Icons/Oblivion Style/OB-icon-Fortify.png'],
-  [['schwach', 'weakness', 'debuff', 'schwach'], 'Zauber Icons/Oblivion Style/OB-icon-Weakness.png']
+  [['sonne', 'sun', 'strahlend', 'radiant', 'heilig'], 'meisterzauber/sonnenfeuer'],
+  [['feuer', 'fire', 'flamme', 'brand', 'brenn'], 'elemente/f15'],
+  [['frost', 'kalte', 'kalt', 'cold', 'eis'], 'meisterzauber/froststrahl'],
+  [['blitz', 'lightning', 'shock', 'donner', 'thunder', 'sturm'], 'elemente/bl05'],
+  [['heil', 'restore', 'regeneration', 'lebenskraft'], 'restitution/r05'],
+  [['schild', 'schutz', 'barriere', 'shield'], 'grundzauber/schild'],
+  [['absorb', 'entzieh', 'raub'], 'schnellzauber/lebensentzug'],
+  [['unsichtbar', 'invisible', 'invisibility'], 'zauberausbau/unsichtbarkeit'],
+  [['schatten', 'dunkel', 'darkness'], 'zauberausbau/dunkelheit'],
+  [['licht', 'light'], 'verzauberung/vz25'],
+  [['gift', 'poison', 'saure', 'acid'], 'zauberausbau/giftgriff'],
+  [['lahm', 'paraly', 'stun', 'erstarr'], 'zauberausbau/person-festhalten'],
+  [['bezauber', 'charm', 'verfuhr'], 'bezauberung/bz29'],
+  [['ruhe', 'calm', 'besanftig'], 'bezauberung/bz42'],
+  [['zorn', 'frenzy', 'raserei', 'rage'], 'divinity/kampfrausch'],
+  [['beschwor', 'summon', 'rufung'], 'schnellzauber/beschworenes-schwert'],
+  [['untot', 'undead', 'seele', 'nekro', 'necrotic'], 'schnellzauber/seelenfalle'],
+  [['bann', 'dispel', 'aufheb'], 'entzauberung/ez24'],
+  [['entdeck', 'detect', 'aufspur'], 'erkenntnis/er15'],
+  [['telekin', 'fernbeweg'], 'zauberausbau/telekinese'],
+  [['wasser', 'water'], 'zauberausbau/wasser-formen'],
+  [['stark', 'fortify', 'verstark', 'buff', 'aura'], 'zauberausbau/staerke-wiederherstellen'],
+  [['schwach', 'weakness', 'debuff', 'schwach'], 'zauberausbau/symbol-der-schwaeche']
 ]);
 
-const TRAIT_ICON_MAPPINGS = Object.freeze([
-  [['in die jahre', 'gebrech', 'greis', 'alt', 'aged', 'infirm'], 'Traits Icon/Infirm.png'],
-  [['waffenmeister', 'schwertmeister', 'duell', 'duelist'], 'Traits Icon/Duelist.png'],
-  [['marschall', 'stratege', 'strategie', 'taktik'], 'Traits Icon/Strategist.png'],
-  [['mentor', 'inspir', 'ausbilder', 'lehrmeister'], 'Traits Icon/Inspiring_leader.png'],
-  [['drachen', 'dragon', 'meister vieler formen'], 'Traits Icon/Way_of_the_Dragon.png'],
-  [['ritterfurst', 'furst', 'herrscher', 'verwalter'], 'Traits Icon/Administrator.png'],
-  [['ritter', 'kreuzritter', 'crusader'], 'Traits Icon/Crusader.png'],
-  [['mutig', 'tapfer', 'brave'], 'Traits Icon/Brave.png'],
-  [['stark', 'kraftig', 'brawny'], 'Traits Icon/Brawny.png'],
-  [['zahe', 'zah', 'unyielding'], 'Traits Icon/Unyielding_leader.png'],
-  [['geduldig', 'abwartend', 'patient'], 'Traits Icon/Patient.png'],
-  [['zorn', 'wut', 'wroth'], 'Traits Icon/Wroth.png'],
-  [['stur', 'stubborn'], 'Traits Icon/Stubborn.png'],
-  [['gelehrt', 'weise', 'scholar'], 'Traits Icon/Erudite.png'],
-  [['charisma', 'verhandler'], 'Traits Icon/Charismatic_negotiator.png'],
-  [['aggressiv', 'offensiv'], 'Traits Icon/Aggressive_leader.png'],
-  [['defensiv', 'verteidig'], 'Traits Icon/Defensive_leader.png']
-]);
+function spellSuggestion(searchText) {
+  const match = SPELL_ICON_MAPPINGS.find(([keywords]) => keywords.some(keyword => searchText.includes(keyword)));
+  if (match) return new URL(`../../../Magie/assets/zauberzeichen/${match[1]}-v1.webp`, import.meta.url).href;
+  return searchText.trim() ? resolveCombatImageSource(getCharacterIconArt('spell', { id: 'zauberbuch' })) : '';
+}
 
 const CONDITION_ICON_MAPPINGS = Object.freeze([
   [['brenn', 'feuer', 'burning'], 'Zauber Icons/Baldurs Gate/Condition Icons/Burning_Condition_Icon.webp'],
@@ -139,9 +127,12 @@ function getAutomaticEntryIconSource(kind, entry = {}, ownerContext = {}) {
     const techniqueIcon = getCombatTechniqueIconSource(entry);
     if (techniqueIcon) return techniqueIcon;
   }
+  if (kind === 'weapon' || kind === 'attack') return getWeaponAttackIconSource(entry);
+  const art = getCharacterIconArt(kind, entry);
+  if (art) return resolveCombatImageSource(art);
   const searchText = entrySearchText(entry);
   if (kind === 'spell') {
-    return matchAsset(searchText, SPELL_ICON_MAPPINGS, 'Zauber Icons/Oblivion Style/OB-icon-Fortifymagic.png');
+    return spellSuggestion(searchText);
   }
   if (kind === 'condition') {
     if (entry.presetId && getCombatConditionIconId({ presetId: entry.presetId }) !== 'condition') {
@@ -150,21 +141,27 @@ function getAutomaticEntryIconSource(kind, entry = {}, ownerContext = {}) {
     return matchAsset(searchText, CONDITION_ICON_MAPPINGS, 'Zauber Icons/Baldurs Gate/Condition Icons/Dazed_Condition_Icon.webp');
   }
   if (kind === 'ability' && /zauber|magie|arkan|aura|gebet|spell|prayer/.test(searchText)) {
-    return matchAsset(searchText, SPELL_ICON_MAPPINGS, 'Zauber Icons/Oblivion Style/OB-icon-Fortify.png');
+    return resolveCombatImageSource(getCharacterIconArt('spell', { id: 'arkaner-impuls' }));
   }
-  return matchAsset(searchText, TRAIT_ICON_MAPPINGS, kind === 'ability' ? 'Traits Icon/Strategist.png' : 'Traits Icon/Conscientious.png');
+  if (kind === 'technique') return getWeaponAttackIconSource({ ...entry, weaponType: entry.weaponTypes?.[0] });
+  return resolveCombatImageSource(getArchiveTraitIconSource(entry));
 }
 
 export function getCombatEntryIconPresentation(kind, entry = {}, ownerContext = {}) {
-  const customSource = resolveCombatImageSource(entry.icon);
+  // Archive imports can carry the inventory image in both fields.
+  const equipmentImage = (kind === 'weapon' || kind === 'attack') && entry.image && entry.image === entry.icon;
+  const selected = entry.iconOverride || (equipmentImage ? '' : entry.icon);
+  const customSource = resolveCombatImageSource(kind === 'ability' ? characterIconDisplaySource(selected) : selected);
   if (kind === 'spell' && entry.catalogReference) {
     return { source: customSource, fallbackSource: '', custom: Boolean(customSource) };
   }
-  const fallbackSource = getAutomaticEntryIconSource(kind, entry, ownerContext);
+  const inherited = !entry.iconOverride && isInheritedIcon(customSource, kind);
+  const fallbackSource = getAutomaticEntryIconSource(kind, inherited ? { ...entry, icon: '' } : entry, ownerContext);
+  const useArtwork = inherited && Boolean(fallbackSource);
   return {
-    source: customSource || fallbackSource,
+    source: useArtwork ? fallbackSource : customSource || fallbackSource,
     fallbackSource,
-    custom: Boolean(customSource)
+    custom: !useArtwork && Boolean(customSource)
   };
 }
 

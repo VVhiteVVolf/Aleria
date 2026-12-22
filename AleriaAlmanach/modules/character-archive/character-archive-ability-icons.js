@@ -1,3 +1,5 @@
+import { characterIconDisplaySource, getCharacterIconArt, isInheritedIcon } from '../combat/character-icon-art.js';
+
 // Presentation only: personal artwork follows both a stable ability and its
 // documented owner. A shared display name never transfers another person's face.
 const ROOT = '/AleriaAlmanach/public/assets/ability-icons';
@@ -70,7 +72,7 @@ function ownerKeys(item, context) {
 
 export function getCharacterAbilityIconSource(item = {}, ownerContext = {}) {
   const explicit = String(item.iconOverride || item.icon || '').trim();
-  if (explicit) return explicit;
+  if (explicit && (item.iconOverride || !isInheritedIcon(explicit, 'ability'))) return characterIconDisplaySource(explicit);
   const ids = abilityIds(item);
   // Old profile copies replaced the authored ID with a UUID before preserving
   // catalogAbilityId. Recognize only the seven exact published names, only for
@@ -85,13 +87,13 @@ export function getCharacterAbilityIconSource(item = {}, ownerContext = {}) {
   }
   const name = normalized(item.name);
   const common = shared.find(entry => entry.ids.some(id => ids.includes(id)) || entry.names.some(alias => normalized(alias) === name));
-  return common ? assetPath(common.asset) : '';
+  return common ? assetPath(common.asset) : getCharacterIconArt('ability', item);
 }
 
 export function getArchiveAbilityIconSource(entry = {}) {
   const data = entry.data && typeof entry.data === 'object' ? entry.data : {};
   const explicit = String(entry.iconOverride || entry.icon || data.icon || '').trim();
-  if (explicit) return explicit;
+  if (explicit && (entry.iconOverride || !isInheritedIcon(explicit, 'ability'))) return characterIconDisplaySource(explicit);
   return getCharacterAbilityIconSource({ name: entry.name, ...data }, { sources: entry.sources || [] });
 }
 

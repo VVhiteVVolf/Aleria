@@ -1,5 +1,5 @@
 import { escapeCombatHtml as escape, combatTooltipAttributes } from './combat-presentation-markup.js';
-import { getCombatTechniqueIconSource } from '../../combat-styles/combat-technique-icons.js?v=20261215-combat-icons-v1';
+import { characterIconThumbnail } from '../character-icon-art.js';
 import { getCombatEntryIconPresentation } from '../combat-entry-icons.js?v=20261215-combat-icons-v1';
 import { resolveCombatImageSource } from '../combat-image-sources.js';
 import { getCombatConditionIconSource } from '../../combat-status/combat-condition-icons.js';
@@ -35,9 +35,11 @@ export function renderEquipmentIcon(item, kind = item.weaponType) {
 }
 
 function choiceArtwork({ action, entry = action }, actor) {
-  if (action.kind === 'technique') {
-    const motif = getCombatTechniqueIconSource(entry);
-    return { source: resolveCombatImageSource(entry.icon) || motif, fallbackSource: motif };
+  if (action.kind === 'technique') return getCombatEntryIconPresentation('technique', entry, actor);
+  if (action.kind === 'weapon') {
+    const weapon = { ...action.weapon, ...entry };
+    const art = getCombatEntryIconPresentation('weapon', weapon, actor);
+    if (art.source) return art;
   }
   if (['spell', 'prayer', 'song'].includes(action.kind)) {
     return getCombatEntryIconPresentation('spell', entry, actor);
@@ -49,7 +51,9 @@ function choiceArtwork({ action, entry = action }, actor) {
 // The list, card and detail view must agree on both the image and the fallback.
 export function renderCombatChoiceIcon(choice, { actor = {}, detail = false } = {}) {
   const { action, weaponCategory } = choice;
-  const { source, fallbackSource } = choiceArtwork(choice, actor);
+  const artwork = choiceArtwork(choice, actor);
+  const source = detail ? artwork.source : characterIconThumbnail(artwork.source);
+  const fallbackSource = source === artwork.source ? artwork.fallbackSource : artwork.source;
   if (!source) return detail ? '' : renderWeaponCrest(weaponCategory);
   const fallback = fallbackSource && fallbackSource !== source ? fallbackSource : crestUrl(weaponCategory);
   const name = action.kind === 'technique' ? 'combat-arsenal-technique-icon' : 'combat-arsenal-entry-icon';

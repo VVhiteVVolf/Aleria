@@ -1,0 +1,3992 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-21T23:57:41.189Z",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Zauberprofile 2026-12-22/ksJQe8Ai4KbRE9jOAvb7.json",
+  "character": {
+    "id": "ksJQe8Ai4KbRE9jOAvb7",
+    "name": "Freya Skald",
+    "updatedAt": "2026-12-21T23:57:41.189Z",
+    "combatProfile": {
+      "weapons": [
+        {
+          "name": "Nahkampf",
+          "effects": [],
+          "ammunition": null,
+          "weaponType": "unarmed",
+          "damageFormula": "1d4",
+          "attackAttribute": "strength",
+          "notes": "Grundlegender waffenloser Nahkampfangriff.",
+          "id": "default-unarmed-melee",
+          "training": "simple",
+          "damageBonus": 0,
+          "range": "Nahkampf",
+          "versatileDamageFormula": "",
+          "image": "",
+          "activationType": "action",
+          "inventoryItemId": "",
+          "auraBypass": {
+            "allowed": true,
+            "cost": 1,
+            "resourceId": ""
+          },
+          "equipped": false,
+          "damageType": "Wucht",
+          "attackBonus": 0,
+          "proficient": true,
+          "aiInstructions": "",
+          "requirements": "",
+          "weaponProfileId": "",
+          "costs": [
+            {
+              "id": "activation-action",
+              "scope": "comment",
+              "amount": 1,
+              "resourceId": "action",
+              "name": "Aktion"
+            }
+          ],
+          "properties": "Schlicht · simpel · immer verfügbar"
+        },
+        {
+          "inventoryItemId": "",
+          "costs": [
+            {
+              "resourceId": "action",
+              "scope": "comment",
+              "id": "freya-lute-action",
+              "name": "Aktion",
+              "amount": 1
+            }
+          ],
+          "attackBonus": 0,
+          "ammunition": null,
+          "weaponType": "arcane",
+          "effects": [],
+          "weaponProfileId": "",
+          "versatileDamageFormula": "",
+          "requirements": "",
+          "image": "",
+          "training": "simple",
+          "id": "freya-lute",
+          "attackAttribute": "charisma",
+          "equipped": true,
+          "damageBonus": 0,
+          "range": "Nahkampf",
+          "aiInstructions": "",
+          "proficient": true,
+          "properties": "Hauptcaster-Werkzeug · improvisierter Schlag bei Bedarf",
+          "damageFormula": "1d4",
+          "notes": "Freyas Laute, mit der sie ihre Zauber wirkt.",
+          "name": "Laute",
+          "activationType": "action",
+          "damageType": "Wucht",
+          "auraBypass": {
+            "cost": 1,
+            "resourceId": "aura-focus",
+            "allowed": true
+          }
+        },
+        {
+          "proficient": true,
+          "equipped": false,
+          "aiInstructions": "",
+          "image": "",
+          "properties": "Sekundäre Skjoldr-Kampfweise · mit Schild geführt",
+          "attackAttribute": "strength",
+          "costs": [
+            {
+              "scope": "comment",
+              "id": "freya-sword-action",
+              "name": "Aktion",
+              "amount": 1,
+              "resourceId": "action"
+            }
+          ],
+          "attackBonus": 0,
+          "activationType": "action",
+          "name": "Schwert",
+          "auraBypass": {
+            "resourceId": "aura-focus",
+            "cost": 1,
+            "allowed": true
+          },
+          "versatileDamageFormula": "",
+          "damageType": "Hieb",
+          "id": "freya-sword",
+          "weaponProfileId": "",
+          "requirements": "",
+          "notes": "",
+          "damageFormula": "1d8",
+          "range": "Nahkampf",
+          "training": "martial",
+          "inventoryItemId": "",
+          "weaponType": "sword",
+          "ammunition": null,
+          "damageBonus": 0,
+          "effects": []
+        },
+        {
+          "range": "Nahkampf",
+          "damageBonus": 0,
+          "effects": [],
+          "equipped": false,
+          "weaponProfileId": "",
+          "auraBypass": {
+            "cost": 1,
+            "resourceId": "aura-focus",
+            "allowed": true
+          },
+          "damageFormula": "1d4",
+          "damageType": "Wucht",
+          "notes": "Derselbe Schild wie im Rüstungsteil, hier für den offensiven Einsatz erfasst.",
+          "id": "freya-shield-bash",
+          "proficient": true,
+          "requirements": "",
+          "inventoryItemId": "",
+          "properties": "Offensiver Einsatz des Schilds · Rüstungsbonus siehe Rüstungsteil",
+          "aiInstructions": "",
+          "versatileDamageFormula": "",
+          "ammunition": null,
+          "weaponType": "shield",
+          "costs": [
+            {
+              "resourceId": "bonus-action",
+              "amount": 1,
+              "scope": "comment",
+              "name": "Bonusaktion",
+              "id": "freya-shield-bash-bonus-action"
+            }
+          ],
+          "attackBonus": 0,
+          "name": "Schild (Schildstoß)",
+          "training": "martial",
+          "image": "",
+          "attackAttribute": "strength",
+          "activationType": "bonus-action"
+        }
+      ],
+      "classTraining": {
+        "techniqueSelections": [],
+        "curriculumId": "aldrimar-skalde",
+        "schemaVersion": 2,
+        "selections": []
+      },
+      "revision": 1797897461189,
+      "magic": {
+        "notes": "Freya begleitet ihre Verse auf der Laute. Im Gedränge ruft sie Verwundeten ein Heilwort zu, sammelt ihre Gefährten oder verschafft ihnen mit einer Donnerwoge Platz.",
+        "spells": [
+          {
+            "id": "toene-boshafter-spott",
+            "name": "Boshafter Spott",
+            "school": "Töne",
+            "catalogReference": {
+              "id": "toene-boshafter-spott",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/schwarze-magie/sm29-v1.webp",
+            "level": 0,
+            "manaCost": 2,
+            "slotResourceId": "",
+            "slotCost": 0,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "saving-throw",
+            "saveAttribute": "wisdom",
+            "halfDamageOnSave": false,
+            "damageType": "Psychisch",
+            "range": "18 m · ein Wesen, das du siehst oder hörst",
+            "duration": "Bis zum Ende des nächsten Zuges des Ziels",
+            "requirements": "Sprich einen Spottvers gegen das Ziel.",
+            "tags": "Töne; Sprache und Stimme; Spott",
+            "aiInstructions": "Bei misslungener Rettung verbucht der Kampf den Schaden und den Nachteil. Der Nachteil verfällt nach dem ersten Angriffswurf oder am Ende des nächsten eigenen Beitrags des Ziels.",
+            "effects": [
+              {
+                "id": "toene-boshafter-spott-damage-1",
+                "type": "damage",
+                "target": "target",
+                "amount": 0,
+                "formula": "1d6",
+                "damageType": "Psychisch",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "toene-boshafter-spott-apply-condition-1",
+                "type": "apply-condition",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "save-failure",
+                "resourceId": "",
+                "condition": {
+                  "id": "boshafter-spott",
+                  "name": "Boshafter Spott",
+                  "kind": "debuff",
+                  "description": "Nachteil auf den nächsten Angriffswurf bis zum Ende des nächsten eigenen Beitrags.",
+                  "conditionalMechanics": {
+                    "attackRollMode": "disadvantage"
+                  },
+                  "usage": {
+                    "scope": "attack",
+                    "remaining": 1
+                  },
+                  "durationModel": {
+                    "kind": "actor-comments",
+                    "remainingActorComments": 1,
+                    "remainingSceneComments": 0,
+                    "expiresOnRest": "",
+                    "expiresOnDayChange": false,
+                    "encounterId": "",
+                    "concentrationOwnerId": "",
+                    "channelOwnerId": "",
+                    "label": ""
+                  },
+                  "active": true,
+                  "remainingActorComments": 1,
+                  "remainingSceneComments": 0,
+                  "ward": {
+                    "enabled": false,
+                    "charges": 0,
+                    "deflectChance": 100,
+                    "breaksOnCriticalHit": false
+                  }
+                },
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "toene-boshafter-spott-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Bei misslungener Rettung verbucht der Kampf den Schaden und den Nachteil. Der Nachteil verfällt nach dem ersten Angriffswurf oder am Ende des nächsten eigenen Beitrags des Ziels."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "toene-boshafter-spott-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 2,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "1d6",
+            "description": "Misslingt dem Ziel die Weisheitsrettung, erleidet es 1W6 psychischen Schaden. Es hat Nachteil auf seinen nächsten Angriffswurf während der Wirkungsdauer.\nBei erfolgreicher Rettung verpufft der Spott. Der Nachteil betrifft nur einen Angriffswurf.",
+            "prepared": true
+          },
+          {
+            "id": "toene-instrument-beschwoeren",
+            "name": "Instrument beschwören",
+            "school": "Töne",
+            "catalogReference": {
+              "id": "toene-instrument-beschwoeren",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/toene/to38-v1.webp",
+            "level": 0,
+            "manaCost": 2,
+            "slotResourceId": "",
+            "slotCost": 0,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "Selbst · in deine Hände oder vor deine Füße",
+            "duration": "1 Minute je Stufe",
+            "requirements": "Nenne das Instrument und vollende die Beschwörung innerhalb einer Runde.",
+            "tags": "Töne; Musik und Instrumente; Instrument",
+            "aiInstructions": "Wähle etwa Laute, Flöte oder Trommel. Für die Qualität des Vortrags zählt dein eigenes Können. Bei Ablauf verschwindet das Instrument.",
+            "effects": [
+              {
+                "id": "toene-instrument-beschwoeren-procedure",
+                "type": "narrative",
+                "target": "self",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Wähle etwa Laute, Flöte oder Trommel. Für die Qualität des Vortrags zählt dein eigenes Können. Bei Ablauf verschwindet das Instrument.\nEin gewöhnliches Musikinstrument deiner Wahl erscheint. Du entscheidest, ob du es in den Händen hältst oder ob es zu deinen Füßen liegt. Nur du kannst es spielen.\nDu musst es mit beiden Händen tragen können. Der Zauber vermittelt dir keine musikalischen Fertigkeiten."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "toene-instrument-beschwoeren-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 2,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Ein gewöhnliches Musikinstrument deiner Wahl erscheint. Du entscheidest, ob du es in den Händen hältst oder ob es zu deinen Füßen liegt. Nur du kannst es spielen.\nDu musst es mit beiden Händen tragen können. Der Zauber vermittelt dir keine musikalischen Fertigkeiten.",
+            "prepared": true
+          },
+          {
+            "id": "toene-thaumaturgie",
+            "name": "Thaumaturgie",
+            "school": "Töne",
+            "catalogReference": {
+              "id": "toene-thaumaturgie",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/toene/to06-v1.webp",
+            "level": 0,
+            "manaCost": 2,
+            "slotResourceId": "",
+            "slotCost": 0,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "bonus-action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "9 m · je nach Wirkung du selbst oder ein Ort",
+            "duration": "Sofort oder 1 Minute",
+            "requirements": "Sprich die Formel hörbar.",
+            "tags": "Töne; Sprache und Stimme; Kundgebung",
+            "aiInstructions": "Pro Anwendung wählst du einen Effekt. Bis zu drei der einminütigen Wirkungen können gleichzeitig bestehen.",
+            "effects": [
+              {
+                "id": "toene-thaumaturgie-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Pro Anwendung wählst du einen Effekt. Bis zu drei der einminütigen Wirkungen können gleichzeitig bestehen.\nWähle eine Wirkung. Eine Minute lang kannst du deine Stimme bis zur dreifachen Lautstärke verstärken, deine Augen verändern, Flammen beeinflussen oder den Boden leicht beben lassen. Alternativ erzeugst du ein einzelnes Geräusch oder schlägst eine unverschlossene Tür oder ein Fenster auf oder zu.\nDas Beben ist harmlos. Nur die verstärkte Stimme gibt dir Vorteil auf Charismaproben zum Einschüchtern."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "toene-thaumaturgie-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 2,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Wähle eine Wirkung. Eine Minute lang kannst du deine Stimme bis zur dreifachen Lautstärke verstärken, deine Augen verändern, Flammen beeinflussen oder den Boden leicht beben lassen. Alternativ erzeugst du ein einzelnes Geräusch oder schlägst eine unverschlossene Tür oder ein Fenster auf oder zu.\nDas Beben ist harmlos. Nur die verstärkte Stimme gibt dir Vorteil auf Charismaproben zum Einschüchtern.",
+            "prepared": true
+          },
+          {
+            "id": "bezauberung-heldenmut",
+            "name": "Heldenmut",
+            "school": "Bezauberung",
+            "catalogReference": {
+              "id": "bezauberung-heldenmut",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/bezauberung/bz21-v1.webp",
+            "level": 0,
+            "manaCost": 2,
+            "slotResourceId": "",
+            "slotCost": 0,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "Sichtweite · ein Gefährte",
+            "duration": "1 Minute",
+            "requirements": "Wähle einen Gefährten, den du sehen kannst.",
+            "tags": "Bezauberung; Mut und Furcht; Ermutigung",
+            "aiInstructions": "Der Kampf trägt die temporären TP ein. Entferne bei Ablauf nur die verbliebenen Punkte dieses Spruchs. Berücksichtige Mut und Ausdauer bei den jeweiligen Proben.",
+            "effects": [
+              {
+                "id": "bezauberung-heldenmut-temporary-hit-points-1",
+                "type": "temporary-hit-points",
+                "target": "target",
+                "amount": 2,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "bezauberung-heldenmut-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Der Kampf trägt die temporären TP ein. Entferne bei Ablauf nur die verbliebenen Punkte dieses Spruchs. Berücksichtige Mut und Ausdauer bei den jeweiligen Proben.\nDer Gefährte flieht eine Minute lang nicht aus Furcht. Er erhält 2 temporäre TP und einen Bonus von 2 auf Proben gegen körperliche Erschöpfung.\nDer höhere Vorrat an temporären TP gilt. Die zusätzlichen Punkte lassen sich nicht durch wiederholtes Wirken ansammeln."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "bezauberung-heldenmut-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 2,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Der Gefährte flieht eine Minute lang nicht aus Furcht. Er erhält 2 temporäre TP und einen Bonus von 2 auf Proben gegen körperliche Erschöpfung.\nDer höhere Vorrat an temporären TP gilt. Die zusätzlichen Punkte lassen sich nicht durch wiederholtes Wirken ansammeln.",
+            "prepared": true
+          },
+          {
+            "id": "restitution-heilendes-wort",
+            "name": "Heilendes Wort",
+            "school": "Restitution",
+            "catalogReference": {
+              "id": "restitution-heilendes-wort",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/restitution/r05-v1.webp",
+            "level": 1,
+            "manaCost": 3,
+            "slotResourceId": "spell-slot-1",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "bonus-action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "18 m · ein sichtbares Wesen",
+            "duration": "Sofort",
+            "requirements": "Sprich das Heilwort laut aus.",
+            "tags": "Restitution; Heilung und Lebensschutz; Heilung",
+            "aiInstructions": "Die Heilung wird direkt verbucht. Deine Aktion bleibt frei.",
+            "effects": [
+              {
+                "id": "restitution-heilendes-wort-healing-1",
+                "type": "healing",
+                "target": "target",
+                "amount": 0,
+                "formula": "1d4+4",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "restitution-heilendes-wort-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Die Heilung wird direkt verbucht. Deine Aktion bleibt frei.\nEine Wunde schließt sich. Das Ziel erhält 1W4 + 4 TP zurück, auch wenn es bei 0 TP liegt und deinen Ruf nicht hören kann.\nDie Heilung ist auf die fehlenden TP begrenzt. Tote, Untote und Konstrukte kommen als Ziel nicht infrage."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "restitution-heilendes-wort-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 3,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Eine Wunde schließt sich. Das Ziel erhält 1W4 + 4 TP zurück, auch wenn es bei 0 TP liegt und deinen Ruf nicht hören kann.\nDie Heilung ist auf die fehlenden TP begrenzt. Tote, Untote und Konstrukte kommen als Ziel nicht infrage.",
+            "prepared": true
+          },
+          {
+            "id": "bezauberung-befehl",
+            "name": "Befehl",
+            "school": "Bezauberung",
+            "catalogReference": {
+              "id": "bezauberung-befehl",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/bezauberung/bz06-v1.webp",
+            "level": 1,
+            "manaCost": 3,
+            "slotResourceId": "spell-slot-1",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "saving-throw",
+            "saveAttribute": "wisdom",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "18 m · ein sichtbares Wesen",
+            "duration": "Nächster Zug des Ziels",
+            "requirements": "Sprich genau ein Wort in einer Sprache, die das Ziel versteht.",
+            "tags": "Bezauberung; Schlaf und Beherrschung; Zwang",
+            "aiInstructions": "Lege das Wort vor der Rettung fest. Der Befehl verbraucht den nächsten Zug, auch wenn seine Ausführung nur kurz dauert.",
+            "effects": [
+              {
+                "id": "bezauberung-befehl-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Lege das Wort vor der Rettung fest. Der Befehl verbraucht den nächsten Zug, auch wenn seine Ausführung nur kurz dauert.\nBei misslungener Weisheitsrettung befolgt das Ziel den Befehl in seinem nächsten Zug. Auf „Fallenlassen“ lässt es los, auf „Flieh“ läuft es fort, auf „Halt“ bleibt es untätig.\nUntote sind immun. Unverständliche oder unmittelbar selbstschädigende Befehle scheitern. Kann es den Befehl nicht ausführen, endet der Zauber."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "bezauberung-befehl-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 3,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Bei misslungener Weisheitsrettung befolgt das Ziel den Befehl in seinem nächsten Zug. Auf „Fallenlassen“ lässt es los, auf „Flieh“ läuft es fort, auf „Halt“ bleibt es untätig.\nUntote sind immun. Unverständliche oder unmittelbar selbstschädigende Befehle scheitern. Kann es den Befehl nicht ausführen, endet der Zauber.",
+            "prepared": true
+          },
+          {
+            "id": "toene-donnerwoge",
+            "name": "Donnerwoge",
+            "school": "Töne",
+            "catalogReference": {
+              "id": "toene-donnerwoge",
+              "revision": 2
+            },
+            "maximumTargets": 4,
+            "icon": "../Magie/assets/zauberzeichen/zauberausbau/donnerwoge-v1.webp",
+            "level": 1,
+            "manaCost": 3,
+            "slotResourceId": "spell-slot-1",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "saving-throw",
+            "saveAttribute": "constitution",
+            "halfDamageOnSave": true,
+            "damageType": "Donner",
+            "range": "Selbst · Würfel von 4,5 m Kantenlänge",
+            "duration": "Sofort",
+            "requirements": "Du kannst einen lauten Ton erzeugen.",
+            "tags": "Töne; Musik und Instrumente; Fläche",
+            "aiInstructions": "Schub bis zum ersten Hindernis abtragen.",
+            "effects": [
+              {
+                "id": "toene-donnerwoge-damage-1",
+                "type": "damage",
+                "target": "selected",
+                "amount": 0,
+                "formula": "2d8",
+                "damageType": "Donner",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "toene-donnerwoge-procedure",
+                "type": "narrative",
+                "target": "selected",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Schub bis zum ersten Hindernis abtragen."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "toene-donnerwoge-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 3,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "2d8",
+            "description": "Die vier nächsten Wesen im Würfel erleiden 2W8 Donnerschaden und werden 3 m von dir fortgestoßen. Erfolg halbiert den Schaden und verhindert den Schub. Lose Gegenstände fliegen mit.\nDu stehst an einer Außenfläche des Würfels. Der Knall ist 90 m weit zu hören.",
+            "prepared": true
+          },
+          {
+            "id": "restitution-furcht-bannen",
+            "name": "Furcht bannen",
+            "school": "Restitution",
+            "catalogReference": {
+              "id": "restitution-furcht-bannen",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/restitution/r28-v1.webp",
+            "level": 1,
+            "manaCost": 3,
+            "slotResourceId": "spell-slot-1",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "9 m · ein Wesen",
+            "duration": "10 Minuten",
+            "requirements": "Sprich dem Betroffenen Mut zu.",
+            "tags": "Restitution; Heilung und Lebensschutz; Beistand",
+            "aiInstructions": "Notiere die Restdauer jeder ausgesetzten Furcht. Nur noch wirksame Effekte kehren danach zurück.",
+            "effects": [
+              {
+                "id": "restitution-furcht-bannen-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Notiere die Restdauer jeder ausgesetzten Furcht. Nur noch wirksame Effekte kehren danach zurück.\nDas Wesen erhält +4 auf Rettungswürfe gegen Furcht. Bereits bestehende Furcht setzt für die Dauer aus und das Wesen kann wieder frei handeln.\nDie Ursache der Furcht bleibt bestehen. Ihre ursprüngliche Dauer läuft weiter."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "restitution-furcht-bannen-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 3,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Das Wesen erhält +4 auf Rettungswürfe gegen Furcht. Bereits bestehende Furcht setzt für die Dauer aus und das Wesen kann wieder frei handeln.\nDie Ursache der Furcht bleibt bestehen. Ihre ursprüngliche Dauer läuft weiter.",
+            "prepared": true
+          },
+          {
+            "id": "toene-schlachtruf",
+            "name": "Schlachtruf",
+            "school": "Töne",
+            "catalogReference": {
+              "id": "toene-schlachtruf",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/divinity/schlachtruf-v1.webp",
+            "level": 2,
+            "manaCost": 4,
+            "slotResourceId": "spell-slot-2",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "12 m · ein Lebewesen",
+            "duration": "Sofort · temporäre TP für 2 eigene Beiträge",
+            "requirements": "Das Ziel muss deinen Ruf hören können und in Reichweite sein.",
+            "tags": "Töne; Sprache und Stimme; Heilung",
+            "aiInstructions": "Zähle die Helfer beim Ruf. Rechne Heilung und bis zu 8 temporäre TP getrennt ab.",
+            "effects": [
+              {
+                "id": "toene-schlachtruf-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Zähle die Helfer beim Ruf. Rechne Heilung und bis zu 8 temporäre TP getrennt ab.\nDein Ruf gibt dem Ziel 1W6 + 2 TP zurück. Zähle bis zu vier seiner Verbündeten oder verbündeten Elementartotems im Umkreis von 3 m um das Ziel. Für jedes davon erhält es weitere 2 TP und 2 temporäre TP.\nDas Ziel zählt sich nicht selbst. Die Heilung endet am TP-Maximum. Nur der höhere Vorrat temporärer TP gilt. Die vom Ruf verliehenen Punkte verfallen nach zwei eigenen Beiträgen des Ziels."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 2
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "toene-schlachtruf-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 4,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Dein Ruf gibt dem Ziel 1W6 + 2 TP zurück. Zähle bis zu vier seiner Verbündeten oder verbündeten Elementartotems im Umkreis von 3 m um das Ziel. Für jedes davon erhält es weitere 2 TP und 2 temporäre TP.\nDas Ziel zählt sich nicht selbst. Die Heilung endet am TP-Maximum. Nur der höhere Vorrat temporärer TP gilt. Die vom Ruf verliehenen Punkte verfallen nach zwei eigenen Beiträgen des Ziels.",
+            "prepared": true
+          },
+          {
+            "id": "toene-schallstoss",
+            "name": "Schallstoß",
+            "school": "Töne",
+            "catalogReference": {
+              "id": "toene-schallstoss",
+              "revision": 2
+            },
+            "maximumTargets": 4,
+            "icon": "../Magie/assets/zauberzeichen/zauberausbau/schallstoss-v1.webp",
+            "level": 2,
+            "manaCost": 4,
+            "slotResourceId": "spell-slot-2",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "saving-throw",
+            "saveAttribute": "constitution",
+            "halfDamageOnSave": false,
+            "damageType": "Donner",
+            "range": "18 m · 3 m Radius",
+            "duration": "Bis zum Ende des nächsten Beitrags der Ziele",
+            "requirements": "Du brauchst freie Sicht und eine freie Wirkungslinie zum Ziel.",
+            "tags": "Töne; Musik und Instrumente; Fläche",
+            "aiInstructions": "Die Betäubung beim nächsten Beitrag beachten.",
+            "effects": [
+              {
+                "id": "toene-schallstoss-damage-1",
+                "type": "damage",
+                "target": "selected",
+                "amount": 0,
+                "formula": "1d8",
+                "damageType": "Donner",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "toene-schallstoss-procedure",
+                "type": "narrative",
+                "target": "selected",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Die Betäubung beim nächsten Beitrag beachten."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 2
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "toene-schallstoss-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 4,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "1d8",
+            "description": "Bei misslungener Rettung erleiden die vier dem Mittelpunkt nächsten Wesen 1W8 Donnerschaden und verlieren ihre nächste Aktion und bis dahin ihre Reaktion.\nEine erfolgreiche Rettung verhindert beides. Taube Wesen können nicht betäubt werden.",
+            "prepared": true
+          },
+          {
+            "id": "toene-fluesternder-wind",
+            "name": "Flüsternder Wind",
+            "school": "Töne",
+            "catalogReference": {
+              "id": "toene-fluesternder-wind",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/zauberausbau/fluesternder-wind-v1.webp",
+            "level": 2,
+            "manaCost": 4,
+            "slotResourceId": "spell-slot-2",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "Bis 5 km · ein bekannter Ort",
+            "duration": "Bis zur Ankunft",
+            "requirements": "Du kennst den Ort und hast Zugang zur freien Luft.",
+            "tags": "Töne; Sprache und Stimme; Stimme",
+            "aiInstructions": "Ankunftszeit bestimmen und nur Anwesenden den Wortlaut mitteilen.",
+            "effects": [
+              {
+                "id": "toene-fluesternder-wind-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Ankunftszeit bestimmen und nur Anwesenden den Wortlaut mitteilen.\nDu sprichst bis zu 25 Worte in den Wind. Er trägt sie mit 1 km je 10 Minuten zum Zielort und flüstert sie dort einmal für alle in 3 m.\nDer Wind braucht einen offenen Luftweg und wartet auf niemanden. Keine Antwort."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 2
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "toene-fluesternder-wind-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 4,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Du sprichst bis zu 25 Worte in den Wind. Er trägt sie mit 1 km je 10 Minuten zum Zielort und flüstert sie dort einmal für alle in 3 m.\nDer Wind braucht einen offenen Luftweg und wartet auf niemanden. Keine Antwort.",
+            "prepared": true
+          },
+          {
+            "id": "toene-silentium",
+            "name": "Silentium",
+            "school": "Töne",
+            "catalogReference": {
+              "id": "toene-silentium",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/toene/to27-v1.webp",
+            "level": 2,
+            "manaCost": 4,
+            "slotResourceId": "spell-slot-2",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "Selbst · Kugel mit 6 m Radius",
+            "duration": "Bis zu 5 Minuten",
+            "requirements": "Entscheide, ob die Kugel dir folgt oder am Entstehungsort bleibt.",
+            "tags": "Töne; Gehör und Störung; Stille",
+            "aiInstructions": "Zeichne die Grenze ein. Prüfe bei jeder Handlung, ob sie eine Stimme oder hörbaren Schall voraussetzt.",
+            "effects": [
+              {
+                "id": "toene-silentium-procedure",
+                "type": "narrative",
+                "target": "self",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Zeichne die Grenze ein. Prüfe bei jeder Handlung, ob sie eine Stimme oder hörbaren Schall voraussetzt.\nInnerhalb der Kugel hört man nichts. Kein Geräusch durchquert die Grenze. Gesprochene Zauberformeln, Warnrufe und hörbare Befehle sind innerhalb der Kugel unmöglich.\nAuch deine Stimme verstummt. Bei einer ortsfesten Kugel endet die Wirkung, wenn du mehr als 6 m vom Rand entfernt bist."
+              }
+            ],
+            "concentration": true,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 2
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "toene-silentium-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 4,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Innerhalb der Kugel hört man nichts. Kein Geräusch durchquert die Grenze. Gesprochene Zauberformeln, Warnrufe und hörbare Befehle sind innerhalb der Kugel unmöglich.\nAuch deine Stimme verstummt. Bei einer ortsfesten Kugel endet die Wirkung, wenn du mehr als 6 m vom Rand entfernt bist.",
+            "prepared": true
+          },
+          {
+            "id": "bezauberung-sammeln",
+            "name": "Sammeln",
+            "school": "Bezauberung",
+            "catalogReference": {
+              "id": "bezauberung-sammeln",
+              "revision": 2
+            },
+            "maximumTargets": 4,
+            "icon": "../Magie/assets/zauberzeichen/bezauberung/bz23-v1.webp",
+            "level": 3,
+            "manaCost": 6,
+            "slotResourceId": "spell-slot-3",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "18 m · bis zu vier Gefährten in 4,5 m Radius",
+            "duration": "1 Minute · im Kampf zehn eigene Beiträge je Ziel",
+            "requirements": "Rufe deinen Gefährten zu, ihre Stellung zu halten.",
+            "tags": "Bezauberung; Mut und Furcht; Beistand",
+            "aiInstructions": "Der Kampf führt den TP-Vorrat für jeden Gefährten getrennt. Berücksichtige Mut und den Ausdauerbonus für dieselbe Zeit.",
+            "effects": [
+              {
+                "id": "bezauberung-sammeln-temporary-hit-points-1",
+                "type": "temporary-hit-points",
+                "target": "selected",
+                "amount": 6,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "always",
+                "resourceId": "",
+                "condition": {
+                  "id": "sammeln-vorrat",
+                  "name": "Sammeln · temporäre TP",
+                  "durationModel": {
+                    "kind": "actor-comments",
+                    "remainingActorComments": 10,
+                    "remainingSceneComments": 0,
+                    "expiresOnRest": "",
+                    "expiresOnDayChange": false,
+                    "encounterId": "",
+                    "concentrationOwnerId": "",
+                    "channelOwnerId": "",
+                    "label": ""
+                  },
+                  "active": true,
+                  "remainingActorComments": 10,
+                  "remainingSceneComments": 0,
+                  "ward": {
+                    "enabled": false,
+                    "charges": 0,
+                    "deflectChance": 100,
+                    "breaksOnCriticalHit": false
+                  }
+                },
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "bezauberung-sammeln-procedure",
+                "type": "narrative",
+                "target": "selected",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Der Kampf führt den TP-Vorrat für jeden Gefährten getrennt. Berücksichtige Mut und den Ausdauerbonus für dieselbe Zeit.\nJeder gewählte Gefährte gewinnt 6 temporäre TP, flieht nicht aus Furcht und erhält +2 auf körperliche Ausdauerproben.\nDer jeweils höhere temporäre Vorrat gilt. Nach Ablauf verfallen nur noch vorhandene Punkte aus diesem Ruf. Freiwilliger Rückzug bleibt möglich."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 3
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "bezauberung-sammeln-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 6,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Jeder gewählte Gefährte gewinnt 6 temporäre TP, flieht nicht aus Furcht und erhält +2 auf körperliche Ausdauerproben.\nDer jeweils höhere temporäre Vorrat gilt. Nach Ablauf verfallen nur noch vorhandene Punkte aus diesem Ruf. Freiwilliger Rückzug bleibt möglich.",
+            "prepared": true
+          },
+          {
+            "id": "toene-stimme-des-schreckens",
+            "name": "Stimme des Schreckens",
+            "school": "Töne",
+            "catalogReference": {
+              "id": "toene-stimme-des-schreckens",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/zauberausbau/stimme-des-schreckens-v1.webp",
+            "level": 3,
+            "manaCost": 6,
+            "slotResourceId": "spell-slot-3",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "saving-throw",
+            "saveAttribute": "wisdom",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "18 m · ein Zuhörer",
+            "duration": "Bis zu 3 Beiträge des Ziels",
+            "requirements": "Das Ziel kann dich hören.",
+            "tags": "Töne; Sprache und Stimme; Stimme",
+            "aiInstructions": "Fluchtweg nach Gehör bestimmen.",
+            "effects": [
+              {
+                "id": "toene-stimme-des-schreckens-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Fluchtweg nach Gehör bestimmen.\nBei misslungener Rettung flieht das Ziel auf sicherem Weg vor dir. Wo kein Weg offen ist, geht es in Deckung.\nAm Ende jedes Beitrags darf es erneut retten. Erfolg beendet oder verhindert die Flucht."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 3
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "toene-stimme-des-schreckens-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 6,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Bei misslungener Rettung flieht das Ziel auf sicherem Weg vor dir. Wo kein Weg offen ist, geht es in Deckung.\nAm Ende jedes Beitrags darf es erneut retten. Erfolg beendet oder verhindert die Flucht.",
+            "prepared": true
+          },
+          {
+            "id": "bezauberung-kampfrausch",
+            "name": "Kampfrausch",
+            "school": "Bezauberung",
+            "catalogReference": {
+              "id": "bezauberung-kampfrausch",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/divinity/kampfrausch-v1.webp",
+            "level": 3,
+            "manaCost": 6,
+            "slotResourceId": "spell-slot-3",
+            "slotCost": 1,
+            "presentationKind": "song",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "12 m · ein williges Wesen",
+            "duration": "Bis zum Ende des nächsten Beitrags des Ziels",
+            "requirements": "Du brauchst freie Sicht und eine freie Wirkungslinie zum Ziel.",
+            "tags": "Bezauberung; Mut und Furcht; Stärkung",
+            "aiInstructions": "Markiere den ersten Waffentreffer als kritisch und streiche den Vorteil. Ein Fehlschlag verbraucht ihn nicht.",
+            "effects": [
+              {
+                "id": "bezauberung-kampfrausch-remove-condition-1",
+                "type": "remove-condition",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "fear",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "bezauberung-kampfrausch-apply-condition-2",
+                "type": "apply-condition",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "always",
+                "resourceId": "",
+                "condition": {
+                  "blocksVoice": true,
+                  "id": "kampfrausch-silenced",
+                  "name": "Verstummt",
+                  "presetId": "silenced",
+                  "durationModel": {
+                    "kind": "actor-comments",
+                    "remainingActorComments": 1,
+                    "remainingSceneComments": 0,
+                    "expiresOnRest": "",
+                    "expiresOnDayChange": false,
+                    "encounterId": "",
+                    "concentrationOwnerId": "",
+                    "channelOwnerId": "",
+                    "label": ""
+                  },
+                  "description": "Handlungen mit verbindlicher Stimmvoraussetzung sind gesperrt.",
+                  "statusKind": "condition",
+                  "mechanics": {},
+                  "active": true,
+                  "remainingActorComments": 1,
+                  "remainingSceneComments": 0,
+                  "ward": {
+                    "enabled": false,
+                    "charges": 0,
+                    "deflectChance": 100,
+                    "breaksOnCriticalHit": false
+                  }
+                },
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "bezauberung-kampfrausch-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Markiere den ersten Waffentreffer als kritisch und streiche den Vorteil. Ein Fehlschlag verbraucht ihn nicht.\nDas Ziel schüttelt Furcht ab und ist Verstummt. Sein nächster erfolgreicher Waffenangriff während der Dauer ist ein kritischer Treffer. Den Angriffswurf muss es wie gewohnt schaffen.\nEin ohnehin kritischer Treffer wird nicht doppelt verstärkt. Auch nach dem Treffer bleibt das Ziel bis zum Ende der Dauer verstummt und kann keine Zauber mit Sprachvoraussetzung wirken."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 3
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "bezauberung-kampfrausch-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 6,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Das Ziel schüttelt Furcht ab und ist Verstummt. Sein nächster erfolgreicher Waffenangriff während der Dauer ist ein kritischer Treffer. Den Angriffswurf muss es wie gewohnt schaffen.\nEin ohnehin kritischer Treffer wird nicht doppelt verstärkt. Auch nach dem Treffer bleibt das Ziel bis zum Ende der Dauer verstummt und kann keine Zauber mit Sprachvoraussetzung wirken.",
+            "prepared": true
+          }
+        ],
+        "bypassResourceId": "",
+        "spellAttackOverride": null,
+        "castingAttribute": "charisma",
+        "casterTier": "full",
+        "slotResourceIds": [
+          "spell-slot-1",
+          "spell-slot-2",
+          "spell-slot-3",
+          "spell-slot-4",
+          "spell-slot-5",
+          "spell-slot-6",
+          "spell-slot-7",
+          "spell-slot-8",
+          "spell-slot-9",
+          "spell-slot-10"
+        ],
+        "focusEnabled": false,
+        "enabled": true,
+        "focusResourceId": "focus",
+        "manaResourceId": "mana-focus",
+        "spellSaveDcOverride": null
+      },
+      "progression": {
+        "level": 5,
+        "experience": 0,
+        "proficiencyBonusOverride": null,
+        "actionPoolChoices": [],
+        "experienceReward": null,
+        "nextLevelExperience": null,
+        "specialLevels": 0,
+        "resourceRulesVersion": 2
+      },
+      "templateSelections": {
+        "appliedAt": "2026-08-07T02:00:00.000Z",
+        "backgroundId": "musikerin",
+        "ancestryId": "aldrimarer",
+        "schemaVersion": 1,
+        "attributeMethod": "point-buy",
+        "classId": "skalde"
+      },
+      "attributes": [
+        {
+          "key": "strength",
+          "shortLabel": "KRF",
+          "score": 13,
+          "label": "Kraft",
+          "modifierOverride": null
+        },
+        {
+          "modifierOverride": null,
+          "shortLabel": "GES",
+          "label": "Geschick",
+          "score": 13,
+          "key": "dexterity"
+        },
+        {
+          "key": "constitution",
+          "score": 12,
+          "modifierOverride": null,
+          "label": "Konstitution",
+          "shortLabel": "KON"
+        },
+        {
+          "label": "Intelligenz",
+          "modifierOverride": null,
+          "shortLabel": "INT",
+          "key": "intelligence",
+          "score": 10
+        },
+        {
+          "shortLabel": "WEI",
+          "label": "Weisheit",
+          "modifierOverride": null,
+          "score": 13,
+          "key": "wisdom"
+        },
+        {
+          "score": 19,
+          "key": "charisma",
+          "modifierOverride": null,
+          "label": "Charisma",
+          "shortLabel": "CHA"
+        }
+      ],
+      "armorClass": {
+        "overrideMode": "total",
+        "shieldBonus": 0,
+        "dexterityCap": 2,
+        "override": null,
+        "magicModifier": 0,
+        "otherModifier": 0,
+        "dexterityMode": "full",
+        "base": 10
+      },
+      "schemaVersion": 11,
+      "cheats": {
+        "enabled": false,
+        "automaticCritical": false
+      },
+      "conditions": [],
+      "techniques": [
+        {
+          "minimumLevel": 1,
+          "effect": "Ein leichter Einzelangriff. Kein kostenloser Folgeangriff.",
+          "requirements": "Schwert, Axt oder Sax",
+          "trainingForm": "Stand des Schildes",
+          "tags": "Huskarl-Waffenlehre · skalde · Stand des Schildes",
+          "activationType": "bonus-action",
+          "compatibleWeaponIds": [],
+          "attackBonus": 0,
+          "cultureTraining": {
+            "schemaVersion": 1,
+            "cultureIds": [
+              "aldrimar"
+            ],
+            "allowedClassIds": [
+              "skalde"
+            ],
+            "branchId": "skalde-sidearm",
+            "slotBands": [
+              "foundation"
+            ],
+            "requiresShield": false,
+            "requiresTwoHands": false,
+            "requiresDualWield": false,
+            "requiresMounted": false
+          },
+          "range": "Waffenreichweite",
+          "mechanicNotes": [
+            "Entwurf: Waffen-, Schild-, Reit- und Zustandsvoraussetzungen müssen bei der späteren Vergabe verbindlich geprüft werden."
+          ],
+          "category": "technique",
+          "combatStyleId": "huskarl-waffenlehre",
+          "damageFormula": "",
+          "criticalThreshold": 20,
+          "mechanics": {},
+          "name": "Klinge im Takt",
+          "id": "combat-style-huskarl-skalde-wahl-1",
+          "live": true,
+          "weaponTypes": [
+            "sword",
+            "axe",
+            "dagger"
+          ],
+          "status": "confirmed",
+          "targetDefenseModifier": 0,
+          "maximumTargets": 1,
+          "secondarySave": {
+            "enabled": false
+          },
+          "active": true,
+          "combatStyleFormId": "huskarl-schildgrund",
+          "auraBypass": {
+            "allowed": true,
+            "resourceId": "aura-focus",
+            "cost": 1
+          },
+          "followUpAttack": {
+            "enabled": false
+          },
+          "damageType": "",
+          "damageBonus": 0,
+          "triggerRules": [],
+          "costs": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-1-bonus-action-1",
+              "resourceId": "bonus-action",
+              "name": "Bonusaktion",
+              "amount": 1,
+              "scope": "comment"
+            }
+          ],
+          "target": "Ein Gegner",
+          "description": "Ein leichter Einzelangriff. Kein kostenloser Folgeangriff.",
+          "effects": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-1-weapon-damage",
+              "type": "damage",
+              "target": "target",
+              "formula": "",
+              "damageType": "",
+              "inheritWeaponDamageType": true,
+              "magical": false,
+              "on": "hit",
+              "notes": "Verwendet die zur Laufzeit berechnete Schadensformel der Technik."
+            }
+          ],
+          "weaponLabel": "Schwert, Axt oder Sax",
+          "damageModel": {
+            "mode": "weapon-dice",
+            "weaponDiceMultiplier": 1,
+            "bonusFormula": "",
+            "baseDieCap": 4,
+            "lightAttack": true,
+            "weaponBonuses": [],
+            "bonusWeaponDice": 0,
+            "bonusWeaponDieCap": 12,
+            "scalingSteps": []
+          }
+        },
+        {
+          "cultureTraining": {
+            "schemaVersion": 1,
+            "cultureIds": [
+              "aldrimar"
+            ],
+            "allowedClassIds": [
+              "skalde"
+            ],
+            "branchId": "skalde-voice",
+            "slotBands": [
+              "foundation"
+            ],
+            "requiresShield": false,
+            "requiresTwoHands": false,
+            "requiresDualWield": false,
+            "requiresMounted": false
+          },
+          "mechanicNotes": [
+            "Entwurf: Waffen-, Schild-, Reit- und Zustandsvoraussetzungen müssen bei der späteren Vergabe verbindlich geprüft werden."
+          ],
+          "combatStyleFormId": "huskarl-schildgrund",
+          "effect": "Schadenslose Vorbereitung: +1 RK für einen eigenen Beitrag.",
+          "attackBonus": 0,
+          "category": "technique",
+          "damageFormula": "",
+          "combatStyleId": "huskarl-waffenlehre",
+          "mechanics": {},
+          "damageType": "",
+          "activationType": "reaction",
+          "auraBypass": {
+            "allowed": true,
+            "resourceId": "aura-focus",
+            "cost": 1
+          },
+          "triggerRules": [],
+          "tags": "Huskarl-Waffenlehre · skalde · Stand des Schildes",
+          "range": "Waffenreichweite",
+          "effects": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-2-condition",
+              "type": "buff",
+              "target": "self",
+              "on": "always",
+              "condition": {
+                "id": "huskarl-deckung",
+                "name": "Feste Deckung",
+                "description": "+1 RK für einen eigenen Beitrag. Gleichartige Deckung wird erneuert, nicht addiert.",
+                "duration": "1 eigener Beitrag",
+                "durationModel": {
+                  "kind": "actor-comments",
+                  "remainingActorComments": 1
+                },
+                "tags": "Huskarl-Waffenlehre",
+                "armorStance": true,
+                "mechanics": {
+                  "armorClass": 1
+                }
+              },
+              "notes": "+1 RK für einen eigenen Beitrag. Gleichartige Deckung wird erneuert, nicht addiert."
+            }
+          ],
+          "id": "combat-style-huskarl-skalde-wahl-2",
+          "status": "confirmed",
+          "damageBonus": 0,
+          "minimumLevel": 1,
+          "active": true,
+          "followUpAttack": {
+            "enabled": false
+          },
+          "damageModel": {
+            "mode": "fixed",
+            "scalingSteps": []
+          },
+          "weaponLabel": "Stimme · nichtmagische Kampfansage",
+          "trainingForm": "Stand des Schildes",
+          "requirements": "Stimme · nichtmagische Kampfansage Hörbare eigene Stimme. Nichtmagische Selbstvorbereitung; kein Effekt auf fremde Figuren, keine Manakosten.",
+          "description": "Schadenslose Vorbereitung: +1 RK für einen eigenen Beitrag.",
+          "name": "Standvers",
+          "live": true,
+          "criticalThreshold": 20,
+          "maximumTargets": 1,
+          "weaponTypes": [],
+          "targetDefenseModifier": 0,
+          "compatibleWeaponIds": [],
+          "target": "Selbst",
+          "secondarySave": {
+            "enabled": false
+          },
+          "costs": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-2-reaction-1",
+              "resourceId": "reaction",
+              "name": "Reaktion",
+              "amount": 1,
+              "scope": "comment"
+            }
+          ]
+        },
+        {
+          "active": true,
+          "attackBonus": 0,
+          "criticalThreshold": 20,
+          "compatibleWeaponIds": [],
+          "minimumLevel": 2,
+          "trainingForm": "Stand des Schildes",
+          "requirements": "Schwert, Axt oder Sax",
+          "status": "confirmed",
+          "id": "combat-style-huskarl-skalde-wahl-3",
+          "followUpAttack": {
+            "enabled": false
+          },
+          "secondarySave": {
+            "enabled": false
+          },
+          "target": "Ein Gegner",
+          "cultureTraining": {
+            "schemaVersion": 1,
+            "cultureIds": [
+              "aldrimar"
+            ],
+            "allowedClassIds": [
+              "skalde"
+            ],
+            "branchId": "skalde-sidearm",
+            "slotBands": [
+              "foundation"
+            ],
+            "requiresShield": false,
+            "requiresTwoHands": false,
+            "requiresDualWield": false,
+            "requiresMounted": false
+          },
+          "costs": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-3-action-1",
+              "resourceId": "action",
+              "name": "Aktion",
+              "amount": 1,
+              "scope": "comment"
+            }
+          ],
+          "maximumTargets": 1,
+          "live": true,
+          "name": "Schwert zwischen den Takten",
+          "damageBonus": 0,
+          "category": "technique",
+          "effects": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-3-weapon-damage",
+              "type": "damage",
+              "target": "target",
+              "formula": "",
+              "damageType": "",
+              "inheritWeaponDamageType": true,
+              "magical": false,
+              "on": "hit",
+              "notes": "Verwendet die zur Laufzeit berechnete Schadensformel der Technik."
+            }
+          ],
+          "damageType": "",
+          "effect": "Ein gezielter Einzelangriff mit der geführten Waffe.",
+          "weaponLabel": "Schwert, Axt oder Sax",
+          "damageModel": {
+            "mode": "weapon-dice",
+            "weaponDiceMultiplier": 1,
+            "bonusFormula": "",
+            "weaponBonuses": [],
+            "bonusWeaponDice": 0,
+            "bonusWeaponDieCap": 12,
+            "scalingSteps": [
+              {
+                "level": 7,
+                "formula": "1d4"
+              },
+              {
+                "level": 9,
+                "formula": "1d6"
+              },
+              {
+                "level": 13,
+                "formula": "1d8"
+              },
+              {
+                "level": 17,
+                "formula": "1d10"
+              }
+            ]
+          },
+          "auraBypass": {
+            "allowed": true,
+            "resourceId": "aura-focus",
+            "cost": 1
+          },
+          "description": "Ein gezielter Einzelangriff mit der geführten Waffe.",
+          "range": "Waffenreichweite",
+          "activationType": "action",
+          "mechanicNotes": [
+            "Entwurf: Waffen-, Schild-, Reit- und Zustandsvoraussetzungen müssen bei der späteren Vergabe verbindlich geprüft werden."
+          ],
+          "combatStyleFormId": "huskarl-schildgrund",
+          "weaponTypes": [
+            "sword",
+            "axe",
+            "dagger"
+          ],
+          "tags": "Huskarl-Waffenlehre · skalde · Stand des Schildes",
+          "targetDefenseModifier": 0,
+          "mechanics": {},
+          "combatStyleId": "huskarl-waffenlehre",
+          "damageFormula": "",
+          "triggerRules": []
+        },
+        {
+          "active": true,
+          "compatibleWeaponIds": [],
+          "maximumTargets": 1,
+          "tags": "Huskarl-Waffenlehre · skalde · Stand des Schildes",
+          "status": "confirmed",
+          "weaponTypes": [],
+          "target": "Selbst",
+          "costs": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-4-bonus-action-1",
+              "resourceId": "bonus-action",
+              "name": "Bonusaktion",
+              "amount": 1,
+              "scope": "comment"
+            },
+            {
+              "id": "combat-style-huskarl-skalde-wahl-4-reaction-2",
+              "resourceId": "reaction",
+              "name": "Reaktion",
+              "amount": 1,
+              "scope": "comment"
+            }
+          ],
+          "weaponLabel": "Stimme · nichtmagische Kampfansage",
+          "damageModel": {
+            "mode": "fixed",
+            "scalingSteps": []
+          },
+          "description": "Schadenslose Vorbereitung: +1 Angriff für einen eigenen Beitrag.",
+          "triggerRules": [],
+          "criticalThreshold": 20,
+          "secondarySave": {
+            "enabled": false
+          },
+          "followUpAttack": {
+            "enabled": false
+          },
+          "damageBonus": 0,
+          "cultureTraining": {
+            "schemaVersion": 1,
+            "cultureIds": [
+              "aldrimar"
+            ],
+            "allowedClassIds": [
+              "skalde"
+            ],
+            "branchId": "skalde-voice",
+            "slotBands": [
+              "foundation"
+            ],
+            "requiresShield": false,
+            "requiresTwoHands": false,
+            "requiresDualWield": false,
+            "requiresMounted": false
+          },
+          "activationType": "bonus-action",
+          "mechanicNotes": [
+            "Entwurf: Waffen-, Schild-, Reit- und Zustandsvoraussetzungen müssen bei der späteren Vergabe verbindlich geprüft werden."
+          ],
+          "live": true,
+          "name": "Gezählter Atem",
+          "requirements": "Stimme · nichtmagische Kampfansage Hörbare eigene Stimme. Nichtmagische Selbstvorbereitung; kein Effekt auf fremde Figuren, keine Manakosten.",
+          "trainingForm": "Stand des Schildes",
+          "effect": "Schadenslose Vorbereitung: +1 Angriff für einen eigenen Beitrag.",
+          "combatStyleFormId": "huskarl-schildgrund",
+          "damageFormula": "",
+          "minimumLevel": 2,
+          "combatStyleId": "huskarl-waffenlehre",
+          "effects": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-4-aim",
+              "type": "buff",
+              "target": "self",
+              "on": "always",
+              "condition": {
+                "id": "huskarl-zielen",
+                "name": "Gesammelte Ruhe",
+                "description": "+1 Angriff für einen eigenen Beitrag; wiederholtes Vorbereiten erhöht den Bonus nicht.",
+                "duration": "1 eigener Beitrag",
+                "durationModel": {
+                  "kind": "actor-comments",
+                  "remainingActorComments": 1
+                },
+                "tags": "Huskarl-Waffenlehre",
+                "mechanics": {
+                  "attack": 1
+                }
+              },
+              "notes": "+1 Angriff für einen eigenen Beitrag; wiederholtes Vorbereiten erhöht den Bonus nicht."
+            }
+          ],
+          "mechanics": {},
+          "range": "Waffenreichweite",
+          "damageType": "",
+          "id": "combat-style-huskarl-skalde-wahl-4",
+          "auraBypass": {
+            "allowed": true,
+            "resourceId": "aura-focus",
+            "cost": 1
+          },
+          "category": "technique",
+          "targetDefenseModifier": 0,
+          "attackBonus": 0
+        },
+        {
+          "weaponLabel": "Schwert, Axt oder Sax",
+          "damageModel": {
+            "mode": "weapon-dice",
+            "weaponDiceMultiplier": 1,
+            "bonusFormula": "",
+            "weaponBonuses": [
+              {
+                "diceCount": 1,
+                "dieCap": 4
+              }
+            ],
+            "bonusWeaponDice": 0,
+            "bonusWeaponDieCap": 12,
+            "scalingSteps": [
+              {
+                "level": 7,
+                "formula": "1d4"
+              },
+              {
+                "level": 9,
+                "formula": "1d6"
+              },
+              {
+                "level": 13,
+                "formula": "1d8"
+              },
+              {
+                "level": 17,
+                "formula": "1d10"
+              }
+            ]
+          },
+          "description": "Ein sorgfältig vorbereiteter Einzelangriff mit +1 auf den Angriffswurf.",
+          "effect": "Ein sorgfältig vorbereiteter Einzelangriff mit +1 auf den Angriffswurf.",
+          "costs": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-5-action-1",
+              "resourceId": "action",
+              "name": "Aktion",
+              "amount": 1,
+              "scope": "comment"
+            },
+            {
+              "id": "combat-style-huskarl-skalde-wahl-5-bonus-action-2",
+              "resourceId": "bonus-action",
+              "name": "Bonusaktion",
+              "amount": 1,
+              "scope": "comment"
+            }
+          ],
+          "targetDefenseModifier": 0,
+          "effects": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-5-weapon-damage",
+              "type": "damage",
+              "target": "target",
+              "formula": "",
+              "damageType": "",
+              "inheritWeaponDamageType": true,
+              "magical": false,
+              "on": "hit",
+              "notes": "Verwendet die zur Laufzeit berechnete Schadensformel der Technik."
+            }
+          ],
+          "triggerRules": [],
+          "category": "technique",
+          "auraBypass": {
+            "allowed": true,
+            "resourceId": "aura-focus",
+            "cost": 1
+          },
+          "damageBonus": 0,
+          "damageType": "",
+          "secondarySave": {
+            "enabled": false
+          },
+          "id": "combat-style-huskarl-skalde-wahl-5",
+          "mechanics": {},
+          "activationType": "action",
+          "criticalThreshold": 20,
+          "weaponTypes": [
+            "sword",
+            "axe",
+            "dagger"
+          ],
+          "tags": "Huskarl-Waffenlehre · skalde · Stand des Schildes",
+          "cultureTraining": {
+            "schemaVersion": 1,
+            "cultureIds": [
+              "aldrimar"
+            ],
+            "allowedClassIds": [
+              "skalde"
+            ],
+            "branchId": "skalde-sidearm",
+            "slotBands": [
+              "foundation"
+            ],
+            "requiresShield": false,
+            "requiresTwoHands": false,
+            "requiresDualWield": false,
+            "requiresMounted": false
+          },
+          "combatStyleFormId": "huskarl-schildgrund",
+          "range": "Waffenreichweite",
+          "status": "confirmed",
+          "active": true,
+          "attackBonus": 1,
+          "followUpAttack": {
+            "enabled": false
+          },
+          "minimumLevel": 3,
+          "compatibleWeaponIds": [],
+          "mechanicNotes": [
+            "Entwurf: Waffen-, Schild-, Reit- und Zustandsvoraussetzungen müssen bei der späteren Vergabe verbindlich geprüft werden."
+          ],
+          "trainingForm": "Stand des Schildes",
+          "requirements": "Schwert, Axt oder Sax",
+          "live": true,
+          "name": "Antäuschender Refrain",
+          "maximumTargets": 1,
+          "combatStyleId": "huskarl-waffenlehre",
+          "damageFormula": "",
+          "target": "Ein Gegner"
+        },
+        {
+          "damageType": "",
+          "mechanics": {},
+          "auraBypass": {
+            "allowed": true,
+            "resourceId": "aura-focus",
+            "cost": 1
+          },
+          "activationType": "bonus-action",
+          "criticalThreshold": 20,
+          "cultureTraining": {
+            "schemaVersion": 1,
+            "cultureIds": [
+              "aldrimar"
+            ],
+            "allowedClassIds": [
+              "skalde"
+            ],
+            "branchId": "skalde-voice",
+            "slotBands": [
+              "foundation"
+            ],
+            "requiresShield": false,
+            "requiresTwoHands": false,
+            "requiresDualWield": false,
+            "requiresMounted": false
+          },
+          "range": "Waffenreichweite",
+          "effect": "keine freie Bewegung und kein automatisches Lösen aus dem Nahkampf. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+          "name": "Schritt zum nächsten Takt",
+          "damageFormula": "",
+          "targetDefenseModifier": 0,
+          "requirements": "Stimme · nichtmagische Kampfansage Hörbare eigene Stimme. Nichtmagische Selbstvorbereitung; kein Effekt auf fremde Figuren, keine Manakosten.",
+          "trainingForm": "Stand des Schildes",
+          "live": true,
+          "combatStyleId": "huskarl-waffenlehre",
+          "attackBonus": 0,
+          "minimumLevel": 3,
+          "effects": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-6-mobility",
+              "type": "buff",
+              "target": "self",
+              "on": "always",
+              "condition": {
+                "id": "martial-position-guard",
+                "name": "Sicherer Schritt",
+                "description": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+                "duration": "Bis zum Ende des nächsten eigenen Beitrags",
+                "durationModel": {
+                  "kind": "actor-comments",
+                  "remainingActorComments": 1
+                },
+                "tags": "Huskarl-Waffenlehre",
+                "mechanics": {
+                  "movement": 0
+                },
+                "stanceGroup": "martial-position-guard",
+                "active": true,
+                "triggerRules": [
+                  {
+                    "id": "martial-position-guard-once",
+                    "name": "Stellungseffekt",
+                    "phase": "pre-roll",
+                    "recipient": "actor",
+                    "sourceRelation": "enemy",
+                    "activation": "passive",
+                    "frequency": "comment",
+                    "actionKinds": [
+                      "weapon",
+                      "technique"
+                    ],
+                    "weaponAttackOnly": true,
+                    "condition": "always",
+                    "effects": {
+                      "attackModifier": -1
+                    },
+                    "resultEffects": [
+                      {
+                        "id": "martial-position-guard-consume",
+                        "type": "remove-condition",
+                        "target": "target",
+                        "conditionId": "martial-position-guard",
+                        "on": "always"
+                      }
+                    ]
+                  }
+                ]
+              },
+              "notes": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags."
+            }
+          ],
+          "mechanicNotes": [
+            "Entwurf: Waffen-, Schild-, Reit- und Zustandsvoraussetzungen müssen bei der späteren Vergabe verbindlich geprüft werden."
+          ],
+          "triggerRules": [],
+          "secondarySave": {
+            "enabled": false
+          },
+          "id": "combat-style-huskarl-skalde-wahl-6",
+          "maximumTargets": 1,
+          "active": true,
+          "weaponTypes": [],
+          "category": "technique",
+          "status": "confirmed",
+          "costs": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-6-bonus-action-1",
+              "resourceId": "bonus-action",
+              "name": "Bonusaktion",
+              "amount": 1,
+              "scope": "comment"
+            }
+          ],
+          "target": "Selbst",
+          "damageBonus": 0,
+          "followUpAttack": {
+            "enabled": false
+          },
+          "tags": "Huskarl-Waffenlehre · skalde · Stand des Schildes",
+          "weaponLabel": "Stimme · nichtmagische Kampfansage",
+          "damageModel": {
+            "mode": "fixed",
+            "scalingSteps": []
+          },
+          "compatibleWeaponIds": [],
+          "description": "keine freie Bewegung und kein automatisches Lösen aus dem Nahkampf. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+          "combatStyleFormId": "huskarl-schildgrund"
+        },
+        {
+          "name": "Sax an der Fessel",
+          "live": true,
+          "status": "confirmed",
+          "criticalThreshold": 20,
+          "combatStyleId": "huskarl-waffenlehre",
+          "damageFormula": "",
+          "mechanicNotes": [
+            "Entwurf: Waffen-, Schild-, Reit- und Zustandsvoraussetzungen müssen bei der späteren Vergabe verbindlich geprüft werden."
+          ],
+          "followUpAttack": {
+            "enabled": false
+          },
+          "cultureTraining": {
+            "schemaVersion": 1,
+            "cultureIds": [
+              "aldrimar"
+            ],
+            "allowedClassIds": [
+              "skalde"
+            ],
+            "branchId": "skalde-sidearm",
+            "slotBands": [
+              "foundation"
+            ],
+            "requiresShield": false,
+            "requiresTwoHands": false,
+            "requiresDualWield": false,
+            "requiresMounted": false
+          },
+          "active": true,
+          "attackBonus": 0,
+          "compatibleWeaponIds": [],
+          "maximumTargets": 1,
+          "requirements": "Schwert, Axt oder Sax",
+          "trainingForm": "Stand des Schildes",
+          "category": "technique",
+          "id": "combat-style-huskarl-skalde-wahl-7",
+          "minimumLevel": 4,
+          "range": "Waffenreichweite",
+          "target": "Ein Gegner",
+          "triggerRules": [],
+          "damageModel": {
+            "mode": "weapon-dice",
+            "weaponDiceMultiplier": 1,
+            "bonusFormula": "",
+            "weaponBonuses": [
+              {
+                "diceCount": 1,
+                "dieCap": 6
+              }
+            ],
+            "bonusWeaponDice": 0,
+            "bonusWeaponDieCap": 12,
+            "scalingSteps": [
+              {
+                "level": 7,
+                "formula": "1d4"
+              },
+              {
+                "level": 9,
+                "formula": "1d6"
+              },
+              {
+                "level": 13,
+                "formula": "1d8"
+              },
+              {
+                "level": 17,
+                "formula": "1d10"
+              }
+            ]
+          },
+          "weaponLabel": "Schwert, Axt oder Sax",
+          "description": "Der nächste eigene Waffen-/Technikangriff erhält −1 Angriff; auch ein Fehlschlag verbraucht den Malus. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+          "effect": "Der nächste eigene Waffen-/Technikangriff erhält −1 Angriff; auch ein Fehlschlag verbraucht den Malus. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+          "targetDefenseModifier": 0,
+          "tags": "Huskarl-Waffenlehre · skalde · Stand des Schildes",
+          "damageBonus": 0,
+          "effects": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-7-weapon-damage",
+              "type": "damage",
+              "target": "target",
+              "formula": "",
+              "damageType": "",
+              "inheritWeaponDamageType": true,
+              "magical": false,
+              "on": "hit",
+              "notes": "Verwendet die zur Laufzeit berechnete Schadensformel der Technik."
+            }
+          ],
+          "auraBypass": {
+            "allowed": true,
+            "resourceId": "aura-focus",
+            "cost": 1
+          },
+          "damageType": "",
+          "combatStyleFormId": "huskarl-schildgrund",
+          "activationType": "action",
+          "secondarySave": {
+            "enabled": true,
+            "attributeKey": "strength",
+            "dcBase": 8,
+            "dcAttributeKey": "strength",
+            "addProficiency": true,
+            "failureCondition": {
+              "id": "martial-position-penalty",
+              "name": "Gehemmter Schritt",
+              "duration": "Bis zum Ende des nächsten eigenen Beitrags",
+              "description": "Der nächste eigene Waffen-/Technikangriff erhält −1 Angriff; auch ein Fehlschlag verbraucht den Malus. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+              "tags": "Huskarl-Waffenlehre",
+              "mechanics": {
+                "movement": 0
+              },
+              "stanceGroup": "martial-position-penalty",
+              "active": true,
+              "durationModel": {
+                "kind": "actor-comments",
+                "remainingActorComments": 1
+              },
+              "triggerRules": [
+                {
+                  "id": "martial-position-penalty-once",
+                  "name": "Stellungseffekt",
+                  "phase": "pre-roll",
+                  "recipient": "actor",
+                  "sourceRelation": "self",
+                  "activation": "passive",
+                  "frequency": "comment",
+                  "actionKinds": [
+                    "weapon",
+                    "technique"
+                  ],
+                  "weaponAttackOnly": true,
+                  "condition": "always",
+                  "effects": {
+                    "attackModifier": -1
+                  },
+                  "resultEffects": [
+                    {
+                      "id": "martial-position-penalty-consume",
+                      "type": "remove-condition",
+                      "target": "self",
+                      "conditionId": "martial-position-penalty",
+                      "on": "always"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "mechanics": {},
+          "weaponTypes": [
+            "sword",
+            "axe",
+            "dagger"
+          ],
+          "costs": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-7-action-1",
+              "resourceId": "action",
+              "name": "Aktion",
+              "amount": 1,
+              "scope": "comment"
+            },
+            {
+              "id": "combat-style-huskarl-skalde-wahl-7-reaction-2",
+              "resourceId": "reaction",
+              "name": "Reaktion",
+              "amount": 1,
+              "scope": "comment"
+            }
+          ]
+        },
+        {
+          "status": "confirmed",
+          "maximumTargets": 1,
+          "weaponTypes": [],
+          "triggerRules": [],
+          "category": "technique",
+          "compatibleWeaponIds": [],
+          "active": true,
+          "tags": "Huskarl-Waffenlehre · skalde · Stand des Schildes",
+          "damageBonus": 0,
+          "damageFormula": "",
+          "combatStyleId": "huskarl-waffenlehre",
+          "followUpAttack": {
+            "enabled": false
+          },
+          "damageModel": {
+            "mode": "fixed",
+            "scalingSteps": []
+          },
+          "weaponLabel": "Stimme · nichtmagische Kampfansage",
+          "criticalThreshold": 20,
+          "description": "Schadenslose Abwehr: +2 RK für einen eigenen Beitrag; ersetzt schwächere Deckung.",
+          "range": "Waffenreichweite",
+          "mechanicNotes": [
+            "Entwurf: Waffen-, Schild-, Reit- und Zustandsvoraussetzungen müssen bei der späteren Vergabe verbindlich geprüft werden."
+          ],
+          "target": "Selbst",
+          "id": "combat-style-huskarl-skalde-wahl-8",
+          "auraBypass": {
+            "allowed": true,
+            "resourceId": "aura-focus",
+            "cost": 1
+          },
+          "damageType": "",
+          "secondarySave": {
+            "enabled": false
+          },
+          "activationType": "bonus-action",
+          "effect": "Schadenslose Abwehr: +2 RK für einen eigenen Beitrag; ersetzt schwächere Deckung.",
+          "targetDefenseModifier": 0,
+          "combatStyleFormId": "huskarl-schildgrund",
+          "minimumLevel": 4,
+          "attackBonus": 0,
+          "trainingForm": "Stand des Schildes",
+          "requirements": "Stimme · nichtmagische Kampfansage Hörbare eigene Stimme. Nichtmagische Selbstvorbereitung; kein Effekt auf fremde Figuren, keine Manakosten.",
+          "effects": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-8-condition",
+              "type": "buff",
+              "target": "self",
+              "on": "always",
+              "condition": {
+                "id": "huskarl-deckung",
+                "name": "Feste Deckung",
+                "description": "+2 RK für einen eigenen Beitrag. Gleichartige Deckung wird erneuert, nicht addiert.",
+                "duration": "1 eigener Beitrag",
+                "durationModel": {
+                  "kind": "actor-comments",
+                  "remainingActorComments": 1
+                },
+                "tags": "Huskarl-Waffenlehre",
+                "armorStance": true,
+                "mechanics": {
+                  "armorClass": 2
+                }
+              },
+              "notes": "+2 RK für einen eigenen Beitrag. Gleichartige Deckung wird erneuert, nicht addiert."
+            }
+          ],
+          "mechanics": {},
+          "costs": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-8-bonus-action-1",
+              "resourceId": "bonus-action",
+              "name": "Bonusaktion",
+              "amount": 1,
+              "scope": "comment"
+            },
+            {
+              "id": "combat-style-huskarl-skalde-wahl-8-reaction-2",
+              "resourceId": "reaction",
+              "name": "Reaktion",
+              "amount": 1,
+              "scope": "comment"
+            }
+          ],
+          "cultureTraining": {
+            "schemaVersion": 1,
+            "cultureIds": [
+              "aldrimar"
+            ],
+            "allowedClassIds": [
+              "skalde"
+            ],
+            "branchId": "skalde-voice",
+            "slotBands": [
+              "foundation"
+            ],
+            "requiresShield": false,
+            "requiresTwoHands": false,
+            "requiresDualWield": false,
+            "requiresMounted": false
+          },
+          "name": "Vers der Sammlung",
+          "live": true
+        },
+        {
+          "secondarySave": {
+            "enabled": true,
+            "attributeKey": "strength",
+            "dcBase": 8,
+            "dcAttributeKey": "strength",
+            "addProficiency": true,
+            "failureCondition": {
+              "id": "combat-style-huskarl-skalde-wahl-9-failed-save",
+              "name": "Gebundene Waffenführung",
+              "duration": "1 eigener Beitrag",
+              "description": "−1 Angriff für einen eigenen Beitrag nach misslungenem KRF-Rettungswurf; nicht additiv.",
+              "tags": "Huskarl-Waffenlehre",
+              "mechanics": {
+                "attack": -1
+              }
+            }
+          },
+          "category": "technique",
+          "effects": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-9-weapon-damage",
+              "type": "damage",
+              "target": "target",
+              "formula": "",
+              "damageType": "",
+              "inheritWeaponDamageType": true,
+              "magical": false,
+              "on": "hit",
+              "notes": "Verwendet die zur Laufzeit berechnete Schadensformel der Technik."
+            }
+          ],
+          "effect": "Nach Treffer KRF-Rettungswurf: bei Fehlschlag −1 Angriff für einen eigenen Beitrag.",
+          "trainingForm": "Stand des Schildes",
+          "requirements": "Schwert, Axt oder Sax",
+          "minimumLevel": 5,
+          "costs": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-9-action-1",
+              "resourceId": "action",
+              "name": "Aktion",
+              "amount": 1,
+              "scope": "comment"
+            },
+            {
+              "id": "combat-style-huskarl-skalde-wahl-9-reaction-2",
+              "resourceId": "reaction",
+              "name": "Reaktion",
+              "amount": 1,
+              "scope": "comment"
+            }
+          ],
+          "attackBonus": 0,
+          "activationType": "action",
+          "criticalThreshold": 20,
+          "live": true,
+          "mechanics": {},
+          "cultureTraining": {
+            "schemaVersion": 1,
+            "cultureIds": [
+              "aldrimar"
+            ],
+            "allowedClassIds": [
+              "skalde"
+            ],
+            "branchId": "skalde-sidearm",
+            "slotBands": [
+              "foundation"
+            ],
+            "requiresShield": false,
+            "requiresTwoHands": false,
+            "requiresDualWield": false,
+            "requiresMounted": false
+          },
+          "name": "Klinge und Gegenrhythmus",
+          "targetDefenseModifier": 0,
+          "compatibleWeaponIds": [],
+          "status": "confirmed",
+          "damageModel": {
+            "mode": "weapon-dice",
+            "weaponDiceMultiplier": 1,
+            "bonusFormula": "",
+            "weaponBonuses": [],
+            "bonusWeaponDice": 0,
+            "bonusWeaponDieCap": 12,
+            "scalingSteps": [
+              {
+                "level": 7,
+                "formula": "1d4"
+              },
+              {
+                "level": 9,
+                "formula": "1d6"
+              },
+              {
+                "level": 13,
+                "formula": "1d8"
+              },
+              {
+                "level": 17,
+                "formula": "1d10"
+              }
+            ]
+          },
+          "weaponLabel": "Schwert, Axt oder Sax",
+          "description": "Nach Treffer KRF-Rettungswurf: bei Fehlschlag −1 Angriff für einen eigenen Beitrag.",
+          "maximumTargets": 1,
+          "id": "combat-style-huskarl-skalde-wahl-9",
+          "active": true,
+          "range": "Waffenreichweite",
+          "damageBonus": 0,
+          "damageFormula": "",
+          "auraBypass": {
+            "allowed": true,
+            "resourceId": "aura-focus",
+            "cost": 1
+          },
+          "combatStyleId": "huskarl-waffenlehre",
+          "damageType": "",
+          "followUpAttack": {
+            "enabled": false
+          },
+          "combatStyleFormId": "huskarl-schildgrund",
+          "triggerRules": [],
+          "tags": "Huskarl-Waffenlehre · skalde · Stand des Schildes",
+          "mechanicNotes": [
+            "Entwurf: Waffen-, Schild-, Reit- und Zustandsvoraussetzungen müssen bei der späteren Vergabe verbindlich geprüft werden."
+          ],
+          "weaponTypes": [
+            "sword",
+            "axe",
+            "dagger"
+          ],
+          "target": "Ein Gegner"
+        },
+        {
+          "combatStyleId": "huskarl-waffenlehre",
+          "damageFormula": "",
+          "active": true,
+          "range": "Waffenreichweite",
+          "id": "combat-style-huskarl-skalde-wahl-10",
+          "cultureTraining": {
+            "schemaVersion": 1,
+            "cultureIds": [
+              "aldrimar"
+            ],
+            "allowedClassIds": [
+              "skalde"
+            ],
+            "branchId": "skalde-sidearm",
+            "slotBands": [
+              "foundation"
+            ],
+            "requiresShield": false,
+            "requiresTwoHands": false,
+            "requiresDualWield": false,
+            "requiresMounted": false
+          },
+          "auraBypass": {
+            "allowed": true,
+            "resourceId": "aura-focus",
+            "cost": 1
+          },
+          "attackBonus": 0,
+          "maximumTargets": 1,
+          "damageType": "",
+          "mechanicNotes": [
+            "Entwurf: Waffen-, Schild-, Reit- und Zustandsvoraussetzungen müssen bei der späteren Vergabe verbindlich geprüft werden."
+          ],
+          "combatStyleFormId": "huskarl-schildgrund",
+          "status": "confirmed",
+          "tags": "Huskarl-Waffenlehre · skalde · Stand des Schildes",
+          "target": "Ein Gegner",
+          "followUpAttack": {
+            "enabled": false
+          },
+          "targetDefenseModifier": 0,
+          "triggerRules": [],
+          "damageModel": {
+            "mode": "weapon-dice",
+            "weaponDiceMultiplier": 1,
+            "bonusFormula": "",
+            "weaponBonuses": [
+              {
+                "diceCount": 1,
+                "dieCap": 12
+              }
+            ],
+            "bonusWeaponDice": 0,
+            "bonusWeaponDieCap": 12,
+            "scalingSteps": [
+              {
+                "level": 7,
+                "formula": "1d4"
+              },
+              {
+                "level": 9,
+                "formula": "1d6"
+              },
+              {
+                "level": 13,
+                "formula": "1d8"
+              },
+              {
+                "level": 17,
+                "formula": "1d10"
+              }
+            ]
+          },
+          "weaponLabel": "Schwert, Axt oder Sax",
+          "costs": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-10-action-1",
+              "resourceId": "action",
+              "name": "Aktion",
+              "amount": 1,
+              "scope": "comment"
+            },
+            {
+              "id": "combat-style-huskarl-skalde-wahl-10-special-action-2",
+              "resourceId": "special-action",
+              "name": "Besondere Aktion",
+              "amount": 1,
+              "scope": "persistent"
+            }
+          ],
+          "description": "Ein kraftvoller Einzelangriff mit Besonderer Aktion. Keine automatische Entwaffnung oder Rüstungszerstörung.",
+          "category": "technique",
+          "compatibleWeaponIds": [],
+          "effect": "Ein kraftvoller Einzelangriff mit Besonderer Aktion. Keine automatische Entwaffnung oder Rüstungszerstörung.",
+          "damageBonus": 0,
+          "requirements": "Schwert, Axt oder Sax",
+          "trainingForm": "Stand des Schildes",
+          "activationType": "action",
+          "minimumLevel": 5,
+          "effects": [
+            {
+              "id": "combat-style-huskarl-skalde-wahl-10-weapon-damage",
+              "type": "damage",
+              "target": "target",
+              "formula": "",
+              "damageType": "",
+              "inheritWeaponDamageType": true,
+              "magical": false,
+              "on": "hit",
+              "notes": "Verwendet die zur Laufzeit berechnete Schadensformel der Technik."
+            }
+          ],
+          "secondarySave": {
+            "enabled": false
+          },
+          "weaponTypes": [
+            "sword",
+            "axe",
+            "dagger"
+          ],
+          "criticalThreshold": 20,
+          "name": "Betonter Schlusshieb",
+          "mechanics": {},
+          "live": true
+        }
+      ],
+      "skills": [
+        {
+          "notes": "Geübt durch Stufe-1-Vorlage",
+          "bonus": 0,
+          "name": "Athletik",
+          "proficiency": "trained",
+          "id": "default-skill-1",
+          "attributeKey": "strength"
+        },
+        {
+          "proficiency": "none",
+          "attributeKey": "dexterity",
+          "name": "Akrobatik",
+          "id": "default-skill-2",
+          "bonus": 0,
+          "notes": ""
+        },
+        {
+          "name": "Fingerfertigkeit",
+          "bonus": 0,
+          "notes": "",
+          "attributeKey": "dexterity",
+          "proficiency": "none",
+          "id": "default-skill-3"
+        },
+        {
+          "proficiency": "none",
+          "notes": "",
+          "id": "default-skill-4",
+          "bonus": 0,
+          "attributeKey": "dexterity",
+          "name": "Heimlichkeit"
+        },
+        {
+          "name": "Arkane Kunde",
+          "proficiency": "none",
+          "bonus": 0,
+          "id": "default-skill-5",
+          "attributeKey": "intelligence",
+          "notes": ""
+        },
+        {
+          "id": "default-skill-6",
+          "attributeKey": "intelligence",
+          "notes": "Geübt durch Stufe-1-Vorlage",
+          "proficiency": "trained",
+          "bonus": 0,
+          "name": "Geschichte"
+        },
+        {
+          "notes": "",
+          "attributeKey": "intelligence",
+          "bonus": 0,
+          "proficiency": "none",
+          "name": "Nachforschungen",
+          "id": "default-skill-7"
+        },
+        {
+          "name": "Naturkunde",
+          "id": "default-skill-8",
+          "bonus": 0,
+          "notes": "",
+          "attributeKey": "intelligence",
+          "proficiency": "none"
+        },
+        {
+          "proficiency": "none",
+          "id": "default-skill-9",
+          "attributeKey": "intelligence",
+          "notes": "",
+          "name": "Religion",
+          "bonus": 0
+        },
+        {
+          "id": "default-skill-10",
+          "bonus": 0,
+          "name": "Heilkunde",
+          "notes": "",
+          "attributeKey": "wisdom",
+          "proficiency": "none"
+        },
+        {
+          "name": "Mit Tieren umgehen",
+          "attributeKey": "wisdom",
+          "proficiency": "trained",
+          "bonus": 0,
+          "id": "default-skill-11",
+          "notes": "Geübt durch Stufe-1-Vorlage"
+        },
+        {
+          "notes": "Geübt durch Stufe-1-Vorlage",
+          "name": "Motiv erkennen",
+          "proficiency": "trained",
+          "id": "default-skill-12",
+          "attributeKey": "wisdom",
+          "bonus": 0
+        },
+        {
+          "bonus": 0,
+          "name": "Überleben",
+          "notes": "Geübt durch Stufe-1-Vorlage",
+          "id": "default-skill-13",
+          "proficiency": "trained",
+          "attributeKey": "wisdom"
+        },
+        {
+          "notes": "",
+          "bonus": 0,
+          "attributeKey": "wisdom",
+          "name": "Wahrnehmung",
+          "proficiency": "none",
+          "id": "default-skill-14"
+        },
+        {
+          "attributeKey": "charisma",
+          "proficiency": "none",
+          "id": "default-skill-15",
+          "notes": "",
+          "bonus": 0,
+          "name": "Auftreten"
+        },
+        {
+          "bonus": 0,
+          "name": "Einschüchtern",
+          "notes": "",
+          "proficiency": "none",
+          "attributeKey": "charisma",
+          "id": "default-skill-16"
+        },
+        {
+          "notes": "",
+          "proficiency": "none",
+          "id": "default-skill-17",
+          "bonus": 0,
+          "attributeKey": "charisma",
+          "name": "Täuschen"
+        },
+        {
+          "name": "Überreden",
+          "proficiency": "none",
+          "attributeKey": "charisma",
+          "bonus": 0,
+          "id": "default-skill-18",
+          "notes": ""
+        },
+        {
+          "attributeKey": "charisma",
+          "id": "default-skill-19",
+          "bonus": 0,
+          "notes": "",
+          "name": "Flirten",
+          "proficiency": "none"
+        },
+        {
+          "notes": "",
+          "proficiency": "none",
+          "bonus": 0,
+          "id": "default-skill-20",
+          "attributeKey": "constitution",
+          "name": "Körperbeherrschung"
+        }
+      ],
+      "aura": {
+        "latentPresence": {
+          "radius": "",
+          "duration": "",
+          "allyMechanics": {
+            "damage": 0,
+            "armorClass": 0,
+            "spellSaveDc": 0,
+            "attack": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "skill": 0,
+            "savingThrowAdvantageAttributes": [],
+            "maximumHitPoints": 0,
+            "combatStartTemporaryHitPoints": 0,
+            "attackRollMode": "normal",
+            "passivePerception": 0,
+            "savingThrow": 0,
+            "initiative": 0,
+            "spellAttack": 0,
+            "movement": 0,
+            "bonusDamageFormula": ""
+          },
+          "enemyMechanics": {
+            "spellSaveDc": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "passivePerception": 0,
+            "damage": 0,
+            "combatStartTemporaryHitPoints": 0,
+            "movement": 0,
+            "savingThrowAdvantageAttributes": [],
+            "attack": 0,
+            "initiative": 0,
+            "bonusDamageFormula": "",
+            "spellAttack": 0,
+            "savingThrow": 0,
+            "armorClass": 0,
+            "skill": 0,
+            "attackRollMode": "normal",
+            "maximumHitPoints": 0
+          },
+          "description": "",
+          "active": true,
+          "selfMechanics": {
+            "spellSaveDc": 0,
+            "passivePerception": 0,
+            "damage": 0,
+            "attackRollMode": "normal",
+            "skill": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "attack": 0,
+            "armorClass": 0,
+            "savingThrowAdvantageAttributes": [],
+            "maximumHitPoints": 0,
+            "movement": 0,
+            "spellAttack": 0,
+            "savingThrow": 0,
+            "combatStartTemporaryHitPoints": 0,
+            "bonusDamageFormula": "",
+            "initiative": 0
+          },
+          "enabled": true,
+          "name": "Latente Präsenz",
+          "requirements": "",
+          "aiInstructions": "",
+          "trigger": "",
+          "target": "Umgebung, Verbündete und Gegner"
+        },
+        "activeForm": {
+          "trigger": "",
+          "requirements": "",
+          "description": "",
+          "target": "Selbst und gewählte Ziele",
+          "aiInstructions": "",
+          "enabled": false,
+          "allyMechanics": {
+            "damage": 0,
+            "skill": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "initiative": 0,
+            "attackRollMode": "normal",
+            "spellAttack": 0,
+            "attack": 0,
+            "maximumHitPoints": 0,
+            "savingThrow": 0,
+            "combatStartTemporaryHitPoints": 0,
+            "bonusDamageFormula": "",
+            "spellSaveDc": 0,
+            "passivePerception": 0,
+            "savingThrowAdvantageAttributes": [],
+            "armorClass": 0,
+            "movement": 0
+          },
+          "active": false,
+          "enemyMechanics": {
+            "spellSaveDc": 0,
+            "savingThrowAdvantageAttributes": [],
+            "passivePerception": 0,
+            "maximumHitPoints": 0,
+            "bonusDamageFormula": "",
+            "attack": 0,
+            "skill": 0,
+            "damage": 0,
+            "initiative": 0,
+            "attackRollMode": "normal",
+            "combatStartTemporaryHitPoints": 0,
+            "movement": 0,
+            "savingThrow": 0,
+            "spellAttack": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "armorClass": 0
+          },
+          "name": "Aktive Form",
+          "selfMechanics": {
+            "armorClass": 0,
+            "combatStartTemporaryHitPoints": 0,
+            "skill": 0,
+            "savingThrow": 0,
+            "savingThrowAdvantageAttributes": [],
+            "spellAttack": 0,
+            "maximumHitPoints": 0,
+            "bonusDamageFormula": "",
+            "movement": 0,
+            "initiative": 0,
+            "passivePerception": 0,
+            "attack": 0,
+            "damage": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "attackRollMode": "normal",
+            "spellSaveDc": 0
+          },
+          "radius": "",
+          "duration": ""
+        },
+        "domain": "",
+        "name": "Aura",
+        "enabled": false,
+        "notes": "",
+        "focusResourceId": "aura-focus",
+        "focusBypassCost": 1
+      },
+      "abilities": [
+        {
+          "tags": "Skaldin · Schockwelle · Selbstschaden",
+          "combatUsable": true,
+          "resolutionType": "saving-throw",
+          "auraBypass": {
+            "resourceId": "aura-focus",
+            "allowed": false,
+            "cost": 1
+          },
+          "damageType": "Wucht",
+          "range": "9 Meter, kegelförmig vor ihr",
+          "usesMaximum": 1,
+          "target": "Mehrere ausgewählte Gegner vor ihr",
+          "concentration": false,
+          "usesCurrent": 1,
+          "saveAttribute": "constitution",
+          "duration": "Sofort",
+          "inventoryUseTrigger": {
+            "enabled": false,
+            "requireActualRecovery": true,
+            "restoreResources": [],
+            "itemTags": []
+          },
+          "id": "freya-arkaner-schrei",
+          "channelComments": 0,
+          "active": true,
+          "requirements": "Einmal am Tag, bis zur Rast. Verbraucht ihre Besondere Aktion und praktisch ihr gesamtes Mana - danach kann Freya an diesem Tag nicht mehr zaubern, bis sie rastet.",
+          "delivery": "song",
+          "halfDamageOnSave": false,
+          "mechanics": {
+            "armorClass": 0,
+            "spellSaveDc": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "savingThrow": 0,
+            "spellAttack": 0,
+            "savingThrowAdvantageAttributes": [],
+            "passivePerception": 0,
+            "maximumHitPoints": 0,
+            "initiative": 0,
+            "attackRollMode": "normal",
+            "movement": 0,
+            "damage": 0,
+            "attack": 0,
+            "combatStartTemporaryHitPoints": 0,
+            "skill": 0,
+            "bonusDamageFormula": ""
+          },
+          "recoveryDayKey": "",
+          "costs": [
+            {
+              "name": "Besondere Aktion",
+              "resourceId": "special-action",
+              "scope": "persistent",
+              "id": "freya-arkaner-schrei-special-action",
+              "amount": 1
+            },
+            {
+              "scope": "persistent",
+              "resourceId": "mana-focus",
+              "name": "Mana",
+              "amount": 39,
+              "id": "freya-arkaner-schrei-mana"
+            }
+          ],
+          "rollFormula": "3d6",
+          "aiInstructions": "Jeder ausgewählte Gegner würfelt einzeln einen Konstitution-Rettungswurf gegen Freyas Zauber-SG; bei Fehlschlag 3W6 Wucht, bei Erfolg kein Schaden. Freya selbst erleidet danach immer 1W6 Schaden, unabhängig vom Ausgang der gegnerischen Rettungswürfe. Bekannte Einschränkung: Wird diese Handlung technisch einmal pro ausgewähltem Ziel aufgelöst statt einmal für die ganze Gruppe, würfelt der eigene Schaden pro Auflösung erneut - dann nur den ersten Wurf werten, den Rest als DM manuell ignorieren. Der Mana-Kosten-Wert unten entspricht Freyas vollem Manapool auf Stufe 5 (39, nach der überarbeiteten Manapool-Tabelle) und muss bei künftigen Stufenaufstiegen manuell auf ihr dann aktuelles Maximum angehoben werden, damit der Schrei sie weiterhin vollständig erschöpft.",
+          "triggerRules": [],
+          "name": "Arkaner Schrei",
+          "activationType": "special-action",
+          "recovery": "none",
+          "description": "Ein durchdringender, magisch verstärkter Schrei, der als Schockwelle nach vorne rast.",
+          "effects": [
+            {
+              "channelComments": 0,
+              "conditionId": "",
+              "condition": null,
+              "amount": 0,
+              "summon": null,
+              "notes": "",
+              "movementMeters": 0,
+              "on": "hit",
+              "id": "freya-arkaner-schrei-aoe",
+              "formula": "3d6",
+              "type": "damage",
+              "conditionTags": "",
+              "damageType": "Wucht",
+              "magical": false,
+              "nonlethal": false,
+              "target": "selected",
+              "concentration": false,
+              "inheritWeaponDamageType": false,
+              "resourceId": "",
+              "movementKind": "move"
+            },
+            {
+              "condition": null,
+              "magical": false,
+              "inheritWeaponDamageType": false,
+              "type": "damage",
+              "on": "always",
+              "id": "freya-arkaner-schrei-selbstschaden",
+              "conditionTags": "",
+              "damageType": "Wucht",
+              "notes": "",
+              "formula": "1d6",
+              "concentration": false,
+              "resourceId": "",
+              "amount": 0,
+              "summon": null,
+              "conditionId": "",
+              "nonlethal": false,
+              "channelComments": 0,
+              "movementKind": "move",
+              "target": "self",
+              "movementMeters": 0
+            }
+          ]
+        },
+        {
+          "tags": "Erholung · Lange Rast",
+          "activationType": "bonus-action",
+          "description": "Regeneriere 1 eigenen Klassen-Trefferwürfel + 10 % der maximalen TP (aufgerundet), höchstens bis zum TP-Maximum. Kein KON-Bonus. Einmal pro langer Rast.",
+          "delivery": "ability",
+          "target": "Selbst",
+          "usesCurrent": 1,
+          "effects": [
+            {
+              "scaling": "hit-die-and-tenth-maximum",
+              "id": "second-wind-heal",
+              "formula": "1d8",
+              "target": "self",
+              "on": "always",
+              "type": "healing"
+            }
+          ],
+          "auraBypass": {
+            "allowed": false
+          },
+          "name": "Durchschnaufen",
+          "minimumLevel": 1,
+          "usesMaximum": 1,
+          "id": "martial-durchschnaufen",
+          "combatUsable": true,
+          "costs": [
+            {
+              "amount": 1,
+              "resourceId": "bonus-action",
+              "id": "second-wind-bonus",
+              "scope": "comment",
+              "name": "Bonusaktion"
+            }
+          ],
+          "range": "Selbst",
+          "resolutionType": "automatic",
+          "active": true,
+          "recovery": "long-rest"
+        }
+      ],
+      "identity": {
+        "archetype": "Skaldin",
+        "ancestry": "Aldrimarer",
+        "background": "Musikerin"
+      },
+      "quirks": [
+        {
+          "id": "development-trait-frohnatur",
+          "name": "Frohnatur",
+          "description": "Je +1 auf Überzeugen, Auftreten und Motiv erkennen.",
+          "cost": 2,
+          "icon": "/AleriaAlmanach/assets/development-traits/web/frohnatur.webp",
+          "type": "trait",
+          "active": true,
+          "target": "Selbst",
+          "duration": "Dauerhaft",
+          "appliesWhen": "Solange ausgewählt und aktiv",
+          "tags": "Charakterentwicklung",
+          "mechanics": {
+            "skillModifiers": [
+              {
+                "name": "Überzeugen",
+                "bonus": 1
+              },
+              {
+                "name": "Auftreten",
+                "bonus": 1
+              },
+              {
+                "name": "Motiv erkennen",
+                "bonus": 1
+              }
+            ]
+          },
+          "triggerRules": []
+        },
+        {
+          "id": "development-trait-buehnenmensch",
+          "name": "Bühnenmensch",
+          "description": "+2 auf Auftreten; −2 auf Überleben und −1 auf Einschüchtern.",
+          "cost": -1,
+          "icon": "/AleriaAlmanach/assets/development-traits/web/buehnenmensch.webp",
+          "type": "trait",
+          "active": true,
+          "target": "Selbst",
+          "duration": "Dauerhaft",
+          "appliesWhen": "Solange ausgewählt und aktiv",
+          "tags": "Charakterentwicklung",
+          "mechanics": {
+            "skillModifiers": [
+              {
+                "name": "Auftreten",
+                "bonus": 2
+              },
+              {
+                "name": "Überleben",
+                "bonus": -2
+              },
+              {
+                "name": "Einschüchtern",
+                "bonus": -1
+              }
+            ]
+          },
+          "triggerRules": []
+        },
+        {
+          "id": "development-trait-vollbusig",
+          "name": "Vollbusig",
+          "description": "Ausgeprägte Brustform; +1 auf Auftreten.",
+          "cost": 1,
+          "icon": "/AleriaAlmanach/assets/development-traits/web/vollbusig.webp",
+          "type": "trait",
+          "active": true,
+          "target": "Selbst",
+          "duration": "Dauerhaft",
+          "appliesWhen": "Solange ausgewählt und aktiv",
+          "tags": "Charakterentwicklung · Körper",
+          "mechanics": {
+            "skillModifiers": [
+              {
+                "name": "Auftreten",
+                "bonus": 1
+              }
+            ]
+          },
+          "triggerRules": []
+        }
+      ],
+      "armorItems": [
+        {
+          "image": "",
+          "dexterityUnlockLevel": 0,
+          "properties": "Mittlere Rüstung",
+          "id": "freya-padded-armor",
+          "name": "Wattierter Waffenrock",
+          "dexterityMode": "capped",
+          "notes": "",
+          "kind": "armor",
+          "inventoryItemId": "",
+          "baseArmorClass": 14,
+          "armorClassBonus": 0,
+          "equipped": true,
+          "dexterityCap": 2,
+          "armorCategory": "medium"
+        },
+        {
+          "armorClassBonus": 2,
+          "dexterityMode": "full",
+          "inventoryItemId": "",
+          "equipped": true,
+          "name": "Schild",
+          "properties": "Schild der Skjoldr-Zweitausbildung · +2 Rüstungsklasse",
+          "id": "freya-shield",
+          "kind": "shield",
+          "dexterityCap": 2,
+          "image": "",
+          "dexterityUnlockLevel": 0,
+          "baseArmorClass": null,
+          "notes": "Kann auch offensiv als Schildstoß eingesetzt werden (siehe Waffenteil)."
+        }
+      ],
+      "combat": {
+        "passivePerceptionBonus": 0,
+        "mounted": false,
+        "initiativeBonus": 0,
+        "attackBonus": 0,
+        "damageBonus": 0,
+        "canActAtZeroHitPoints": false,
+        "movement": 9
+      },
+      "notes": "",
+      "hitPoints": {
+        "temporary": 0,
+        "hitDie": 8,
+        "averagePerLevelOverride": null,
+        "current": 42,
+        "vitality": {
+          "version": 1,
+          "legacyIncrease": 9,
+          "overrideAnchor": null
+        },
+        "maximumOverride": null
+      },
+      "damageAffinities": [],
+      "savingThrows": [
+        {
+          "expertise": false,
+          "attributeKey": "strength",
+          "bonus": 0,
+          "proficient": false
+        },
+        {
+          "attributeKey": "dexterity",
+          "expertise": false,
+          "proficient": false,
+          "bonus": 0
+        },
+        {
+          "expertise": false,
+          "attributeKey": "constitution",
+          "proficient": false,
+          "bonus": 0
+        },
+        {
+          "bonus": 0,
+          "proficient": false,
+          "attributeKey": "intelligence",
+          "expertise": false
+        },
+        {
+          "attributeKey": "wisdom",
+          "bonus": 0,
+          "expertise": false,
+          "proficient": true
+        },
+        {
+          "expertise": false,
+          "proficient": true,
+          "attributeKey": "charisma",
+          "bonus": 0
+        }
+      ],
+      "resources": [
+        {
+          "recovery": "manual",
+          "category": "",
+          "notes": "",
+          "maximum": 1,
+          "id": "inspiration",
+          "current": 0,
+          "icon": "",
+          "scope": "persistent",
+          "name": "Inspiration"
+        },
+        {
+          "maximum": 39,
+          "category": "magic",
+          "recovery": "day",
+          "id": "mana-focus",
+          "scope": "persistent",
+          "current": 39,
+          "name": "Mana",
+          "icon": "",
+          "notes": ""
+        },
+        {
+          "current": 0,
+          "maximum": 0,
+          "scope": "persistent",
+          "category": "celestial",
+          "notes": "",
+          "icon": "",
+          "name": "Celestiale Punkte",
+          "id": "celestial-points",
+          "recovery": "day"
+        },
+        {
+          "recovery": "day",
+          "id": "infernal-points",
+          "scope": "persistent",
+          "name": "Infernale Punkte",
+          "icon": "",
+          "category": "infernal",
+          "maximum": 0,
+          "notes": "",
+          "current": 0
+        },
+        {
+          "notes": "Wird für jeden neuen Gesamtkommentar aufgefüllt.",
+          "name": "Aktion",
+          "icon": "./public/assets/combat-profile-icons/action.png",
+          "current": 1,
+          "id": "action",
+          "scope": "comment",
+          "recovery": "scene",
+          "maximum": 1,
+          "category": "action"
+        },
+        {
+          "recovery": "scene",
+          "id": "bonus-action",
+          "scope": "comment",
+          "category": "action",
+          "maximum": 1,
+          "icon": "./public/assets/combat-profile-icons/bonus-action.png",
+          "name": "Bonusaktion",
+          "notes": "Wird für jeden neuen Gesamtkommentar aufgefüllt.",
+          "current": 1
+        },
+        {
+          "recovery": "scene",
+          "maximum": 1,
+          "category": "action",
+          "notes": "Wird für jeden neuen Gesamtkommentar aufgefüllt.",
+          "current": 1,
+          "id": "reaction",
+          "icon": "./public/assets/combat-profile-icons/reaction.png",
+          "name": "Reaktion",
+          "scope": "comment"
+        },
+        {
+          "maximum": 2,
+          "scope": "persistent",
+          "name": "Besondere Aktion",
+          "current": 2,
+          "icon": "./public/assets/combat-profile-icons/special-action.png",
+          "recovery": "day",
+          "notes": "",
+          "category": "action",
+          "id": "special-action"
+        },
+        {
+          "icon": "./public/assets/combat-profile-icons/aura-focus.png",
+          "name": "Aura-Fokuspunkt",
+          "notes": "",
+          "maximum": 0,
+          "id": "aura-focus",
+          "current": 0,
+          "category": "action",
+          "scope": "persistent",
+          "paymentRole": "universal-substitute",
+          "recovery": "day"
+        },
+        {
+          "category": "spell-slot",
+          "recovery": "long-rest",
+          "notes": "Wird von Zaubern des I. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "id": "spell-slot-1",
+          "spellLevel": 1,
+          "maximum": 1,
+          "current": 1,
+          "scope": "persistent",
+          "icon": "",
+          "name": "Zauberplatz I"
+        },
+        {
+          "recovery": "long-rest",
+          "scope": "persistent",
+          "id": "spell-slot-2",
+          "icon": "",
+          "name": "Zauberplatz II",
+          "category": "spell-slot",
+          "spellLevel": 2,
+          "maximum": 1,
+          "notes": "Wird von Zaubern des II. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "current": 1
+        },
+        {
+          "spellLevel": 3,
+          "recovery": "long-rest",
+          "scope": "persistent",
+          "category": "spell-slot",
+          "icon": "",
+          "name": "Zauberplatz III",
+          "maximum": 1,
+          "notes": "Wird von Zaubern des III. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "current": 1,
+          "id": "spell-slot-3"
+        },
+        {
+          "recovery": "long-rest",
+          "current": 0,
+          "category": "spell-slot",
+          "maximum": 0,
+          "scope": "persistent",
+          "notes": "Wird von Zaubern des IV. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "icon": "",
+          "name": "Zauberplatz IV",
+          "spellLevel": 4,
+          "id": "spell-slot-4"
+        },
+        {
+          "recovery": "long-rest",
+          "id": "spell-slot-5",
+          "notes": "Wird von Zaubern des V. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "category": "spell-slot",
+          "spellLevel": 5,
+          "current": 0,
+          "icon": "",
+          "name": "Zauberplatz V",
+          "maximum": 0,
+          "scope": "persistent"
+        },
+        {
+          "current": 0,
+          "name": "Zauberplatz VI",
+          "icon": "",
+          "notes": "Wird von Zaubern des VI. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "maximum": 0,
+          "scope": "persistent",
+          "id": "spell-slot-6",
+          "recovery": "long-rest",
+          "spellLevel": 6,
+          "category": "spell-slot"
+        },
+        {
+          "recovery": "long-rest",
+          "scope": "persistent",
+          "category": "spell-slot",
+          "id": "spell-slot-7",
+          "current": 0,
+          "maximum": 0,
+          "spellLevel": 7,
+          "notes": "Wird von Zaubern des VII. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "icon": "",
+          "name": "Zauberplatz VII"
+        },
+        {
+          "id": "spell-slot-8",
+          "spellLevel": 8,
+          "maximum": 0,
+          "notes": "Wird von Zaubern des VIII. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "current": 0,
+          "recovery": "long-rest",
+          "category": "spell-slot",
+          "icon": "",
+          "name": "Zauberplatz VIII",
+          "scope": "persistent"
+        },
+        {
+          "maximum": 0,
+          "scope": "persistent",
+          "icon": "",
+          "name": "Zauberplatz IX",
+          "current": 0,
+          "category": "spell-slot",
+          "id": "spell-slot-9",
+          "notes": "Wird von Zaubern des IX. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "recovery": "long-rest",
+          "spellLevel": 9
+        },
+        {
+          "spellLevel": 10,
+          "scope": "persistent",
+          "name": "Zauberplatz X",
+          "icon": "",
+          "recovery": "long-rest",
+          "category": "spell-slot",
+          "current": 0,
+          "notes": "Wird von Zaubern des X. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "maximum": 0,
+          "id": "spell-slot-10"
+        },
+        {
+          "notes": "",
+          "id": "focus",
+          "recovery": "day",
+          "current": 0,
+          "icon": "",
+          "name": "Fokus",
+          "category": "focus",
+          "maximum": 0,
+          "scope": "persistent"
+        },
+        {
+          "id": "pact-points",
+          "notes": "",
+          "current": 0,
+          "recovery": "day",
+          "icon": "",
+          "name": "Paktpunkte",
+          "category": "pact",
+          "scope": "persistent",
+          "maximum": 0
+        }
+      ],
+      "proficiencies": {
+        "tools": [
+          "Musikinstrument (Laute)"
+        ],
+        "languages": [],
+        "weapons": [
+          "simple",
+          "sword"
+        ],
+        "armor": [
+          "light",
+          "medium"
+        ],
+        "notes": "Sekundär als Skjoldr mit Schwert und Schild ausgebildet."
+      },
+      "defenseBalanceVersion": 1
+    }
+  }
+}

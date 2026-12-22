@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { normalizeCharacterArchiveEntry as entry, mergeCharacterArchiveEntries as merge, createCharacterArchiveProfileItem } from '../modules/character-archive/character-archive-model.js';
+import { normalizeCharacterArchiveEntry as entry, mergeCharacterArchiveEntries as merge, createCharacterArchiveProfileItem, extractCharacterArchiveEntries } from '../modules/character-archive/character-archive-model.js';
+import { createCatalogSpell, detachCatalogSpell } from '../modules/spell-catalog/spell-catalog.js';
 import { loadBuiltinCharacterArchiveEntries } from '../modules/character-archive/character-archive-catalog.js';
 import { createArchiveMountEntry, classifyCharacterArchiveEntries } from '../modules/character-archive/character-archive-classification.js';
 import { ARCHIVE_PAGE_MOUNTS } from '../modules/character-archive/character-archive-page-data.js';
@@ -18,6 +19,30 @@ const fetchBefore = globalThis.fetch;
 globalThis.fetch = async url => ({ ok: true, json: async () => JSON.parse(await readFile(url, 'utf8')) });
 const catalog = await loadBuiltinCharacterArchiveEntries();
 globalThis.fetch = fetchBefore;
+
+test('A learned song and a prepared spell share their illustrated catalogue row, preserving edited variants', () => {
+  const spell = createCatalogSpell('restitution-heilendes-wort');
+  const song = { ...spell, slotResourceId: 'spell-slot-1', presentationKind: 'song', requiresVoice: true };
+  const original = structuredClone(song);
+  const from = (id, value) => extractCharacterArchiveEntries({
+    id, name: id, combatProfile: { magic: { spells: [value] } }
+  }).filter(row => row.kind === 'spell');
+  const builtins = catalog.filter(row => row.data.catalogReference?.id === spell.id);
+  assert.equal(builtins.length, 1);
+  const rows = merge(builtins, from('skald', song), from('bard', spell));
+  assert.equal(rows.length, 1);
+  assert.equal(rows[0].icon, spell.icon);
+  assert.equal(rows[0].data.presentationKind, 'spell');
+  assert(!rows[0].data.requiresVoice);
+  assert.deepEqual(rows[0].sources.filter(s => s.kind === 'character').map(s => s.id).sort(), ['bard', 'skald']);
+  assert.deepEqual(song, original);
+  const edited = { ...detachCatalogSpell(song), description: 'Eigene Strophe' };
+  const variants = merge(rows, from('skald', edited));
+  assert.equal(variants.length, 2);
+  assert.equal(variants.find(row => row.data.catalogOrigin).data.presentationKind, 'song');
+  const missing = { ...song, catalogReference: { id: spell.id, revision: 9876 } };
+  assert.equal(from('skald', missing)[0].data.requiresVoice, true);
+});
 
 test('canonical form and technique identities never collapse different entries with the same label', () => {
   const a = entry({ kind: 'technique', name: 'Gleiche Technik', data: { id: 'combat-style-drachentanz-first', combatStyleFormId: 'first' } });

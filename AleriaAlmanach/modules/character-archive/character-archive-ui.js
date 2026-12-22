@@ -1,3 +1,4 @@
+import { characterIconThumbnail } from '../combat/character-icon-art.js';
 import { getWeaponReferenceArchiveEntryForKind } from './character-archive-weapon-reference-projection.js';
 import { getCharacterArchiveViewId, groupCharacterArchiveViewFamilies } from './character-archive-view-projection.js';
 import { createCharacterArchiveIndex, queryCharacterArchive, resolveArchiveCatalogLink } from './character-archive-query.js?v=20261215-magie-v1';
@@ -71,11 +72,9 @@ function safeImageSource(value) {
 
 function getEntryIcon(entry) {
   const presentation = getCharacterArchiveEntryIconPresentation(entry);
-  const fallbackSource = safeImageSource(presentation.fallbackSource || '');
-  return {
-    source: safeImageSource(presentation.source || fallbackSource),
-    fallbackSource
-  };
+  const full = safeImageSource(presentation.source || presentation.fallbackSource || '');
+  const source = characterIconThumbnail(full);
+  return { source, fallbackSource: source === full ? safeImageSource(presentation.fallbackSource || '') : full };
 }
 
 function getLiveRecords() {

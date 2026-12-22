@@ -1,3 +1,4 @@
+import { getCharacterIconArt, isInheritedIcon } from '../combat/character-icon-art.js';
 import { getClassPageIconSource } from '../classes/class-icon-registry.js?v=20260911-venalys-v1';
 import { getCombatEntryIconPresentation } from '../combat/combat-entry-icons.js?v=20260810-zauberkarten-icons-v1';
 import { normalizeCharacterArchiveEntry } from './character-archive-model.js?v=20260928-equipment-art-v4';
@@ -32,14 +33,17 @@ function normalizeEntryName(value) {
 export function getCharacterArchiveEntryIconPresentation(entry = {}) {
   if (entry.kind === 'spell') {
     const normalized = normalizeCharacterArchiveEntry(entry);
-    return { source: normalized.icon, fallbackSource: '', custom: Boolean(normalized.icon) };
+    const source = normalized.icon || (!normalized.iconAssignmentVersion && getCharacterIconArt('spell', normalized.data)) || '';
+    return { source, fallbackSource: '', custom: Boolean(normalized.icon) };
   }
   const kind = String(entry.kind || '').trim();
   const data = entry.data && typeof entry.data === 'object' ? entry.data : {};
   const explicitSource = String(entry.iconOverride || entry.icon || data.icon || '').trim();
   if (kind === 'trait') {
     const matched = getArchiveTraitIconSource(entry);
-    if (explicitSource) return { source: explicitSource, fallbackSource: matched, custom: true };
+    if (explicitSource && (entry.iconOverride || !matched || !isInheritedIcon(explicitSource, 'quirk'))) {
+      return { source: explicitSource, fallbackSource: matched, custom: true };
+    }
     if (matched) return { source: entry.iconOverride || matched, fallbackSource: matched, custom: Boolean(entry.iconOverride) };
   }
   if (kind === 'ability') {
@@ -47,6 +51,18 @@ export function getCharacterArchiveEntryIconPresentation(entry = {}) {
     if (source) return { source, fallbackSource: source, custom: Boolean(explicitSource) };
   }
 
+  if (kind === 'background') {
+    const source = getCharacterIconArt('background', data);
+    if (source && !entry.iconOverride && (!explicitSource || isInheritedIcon(explicitSource, kind))) {
+      return { source, fallbackSource: source, custom: false };
+    }
+  }
+  if (kind === 'attack') {
+    // The archive stores equipment images on attacks for later inventory use.
+    // Only a deliberate icon assignment should supersede the action artwork.
+    const action = getCombatEntryIconPresentation('weapon', { ...data, name: entry.name || data.name, icon: entry.iconOverride || '' });
+    if (action.source) return action;
+  }
   if (kind === 'class') {
     const classSource = getClassPageIconSource(data.id || data.name || entry.name || entry.id);
     const fallbackSource = classSource || PLACEHOLDER_ICON;
@@ -64,7 +80,7 @@ export function getCharacterArchiveEntryIconPresentation(entry = {}) {
 
   const combatKind = COMBAT_ICON_KIND_BY_ARCHIVE_KIND[kind];
   if (combatKind) {
-    return getCombatEntryIconPresentation(combatKind, { name: entry.name, ...data, icon: explicitSource });
+    return getCombatEntryIconPresentation(combatKind, { name: entry.name, ...data, icon: explicitSource, iconOverride: entry.iconOverride });
   }
 
   return {
@@ -92,7 +108,7 @@ function abilityOwnerMatches(entry, item, owner = {}) {
 
 export function getCharacterSheetEntryIconPresentation(combatKind, item = {}, archiveEntries = null, ownerContext = {}) {
   const fallback = combatKind === 'spell'
-    ? { source: '', fallbackSource: '', custom: false }
+    ? { source: getCharacterIconArt('spell', item), fallbackSource: '', custom: false }
     : getCombatEntryIconPresentation(combatKind, item, ownerContext);
   const archiveKind = ARCHIVE_KIND_BY_COMBAT_ICON_KIND[String(combatKind || '')];
   const name = normalizeEntryName(item.name);
@@ -115,6 +131,12 @@ export function getCharacterSheetEntryIconPresentation(combatKind, item = {}, ar
       && normalizeEntryName(entry.name) === name
       && (combatKind !== 'ability' || abilityOwnerMatches(entry, item, ownerContext)));
     if (legacy.length === 1) archiveEntry = legacy[0];
+  }
+  // A new built-in illustration must not hide a player's own drawing when
+  // the archive finishes loading. An explicit archive override still wins.
+  if (archiveEntry?.builtin && !archiveEntry.iconOverride && ['quirk', 'technique'].includes(combatKind)
+    && fallback.custom && !isInheritedIcon(item.icon, combatKind)) {
+    return { ...fallback, linked: true };
   }
   return archiveEntry
     ? { ...getCharacterArchiveEntryIconPresentation({ ...archiveEntry, data: { ...item, ...archiveEntry.data } }), linked: true }

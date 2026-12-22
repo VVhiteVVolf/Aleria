@@ -1,0 +1,2959 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-21T23:57:41.189Z",
+  "mergeStrategy": "replace-exported-fields",
+  "sourcePath": "Charakter Archiv Exporte/Zauberprofile 2026-12-22/y7MBxDiAaesbWHBtmw5Q.json",
+  "character": {
+    "id": "y7MBxDiAaesbWHBtmw5Q",
+    "name": "Rhiannon Draig",
+    "updatedAt": "2026-12-21T23:57:41.189Z",
+    "combatProfile": {
+      "armorClass": {
+        "dexterityMode": "full",
+        "base": 10,
+        "overrideMode": "total",
+        "override": null,
+        "shieldBonus": 0,
+        "dexterityCap": 2,
+        "magicModifier": 0,
+        "otherModifier": 0
+      },
+      "schemaVersion": 11,
+      "magic": {
+        "castingAttribute": "intelligence",
+        "focusEnabled": false,
+        "bypassResourceId": "",
+        "enabled": true,
+        "manaResourceId": "mana-focus",
+        "focusResourceId": "focus",
+        "spellAttackOverride": null,
+        "slotResourceIds": [
+          "spell-slot-1",
+          "spell-slot-2",
+          "spell-slot-3",
+          "spell-slot-4",
+          "spell-slot-5",
+          "spell-slot-6",
+          "spell-slot-7",
+          "spell-slot-8",
+          "spell-slot-9",
+          "spell-slot-10"
+        ],
+        "notes": "Myrddins Schülerin lenkt Wind, Donner und Blitz. Sie hält Gegner mit Böen auf Abstand und schützt sich mit einem magischen Schild. Bei ihren Studien untersucht und löst sie fremde Zauber.",
+        "casterTier": "full",
+        "spellSaveDcOverride": null,
+        "spells": [
+          {
+            "id": "elementarismus-windfinger",
+            "name": "Windfinger",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elementarismus-windfinger",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/elemente/l01-v1.webp",
+            "level": 0,
+            "manaCost": 2,
+            "slotResourceId": "",
+            "slotCost": 0,
+            "presentationKind": "spell",
+            "activationType": "bonus-action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "9 m; ein kleines Objekt",
+            "duration": "sofort",
+            "requirements": "Geste; vorhandene Luft. Nicht unter Wasser und nicht in luftleeren Räumen.",
+            "tags": "Elemente; Wind; Formung & Nutzen",
+            "aiInstructions": "Kosten werden verbucht. Material, räumliche Wirkung und Dauer werden mit der Spielleitung aufgelöst; keine automatische Änderung fremder Trefferpunkte.",
+            "effects": [
+              {
+                "id": "elementarismus-windfinger-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Kosten werden verbucht. Material, räumliche Wirkung und Dauer werden mit der Spielleitung aufgelöst; keine automatische Änderung fremder Trefferpunkte.\nVersetzt einen ungetragenen Gegenstand bis 1 kg um bis zu 3 m, schlägt eine Buchseite um oder bewegt eine leichte Gardine.\nKein Angriff, kein Entwaffnen und keine unsichtbare Hand für präzise Schlossarbeit. Der Gegenstand braucht einen freien Weg."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elementarismus-windfinger-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 2,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Versetzt einen ungetragenen Gegenstand bis 1 kg um bis zu 3 m, schlägt eine Buchseite um oder bewegt eine leichte Gardine.\nKein Angriff, kein Entwaffnen und keine unsichtbare Hand für präzise Schlossarbeit. Der Gegenstand braucht einen freien Weg.",
+            "prepared": true
+          },
+          {
+            "id": "elementarismus-windfluestern",
+            "name": "Windflüstern",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elementarismus-windfluestern",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/elemente/l02-v1.webp",
+            "level": 0,
+            "manaCost": 2,
+            "slotResourceId": "",
+            "slotCost": 0,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "bonus-action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "24 m; ein sichtbarer Punkt",
+            "duration": "ein Satz",
+            "requirements": "Leise Worte und Geste; zusammenhängender Luftweg. Starker Gegenwind kann die Botschaft unverständlich machen.",
+            "tags": "Elemente; Wind; Formung & Nutzen",
+            "aiInstructions": "Kosten werden verbucht. Material, räumliche Wirkung und Dauer werden mit der Spielleitung aufgelöst; keine automatische Änderung fremder Trefferpunkte.",
+            "effects": [
+              {
+                "id": "elementarismus-windfluestern-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Kosten werden verbucht. Material, räumliche Wirkung und Dauer werden mit der Spielleitung aufgelöst; keine automatische Änderung fremder Trefferpunkte.\nTrägt einen kurzen gesprochenen Satz zu einem sichtbaren Punkt. Dort ist er wie ein Flüstern hörbar, ohne dass du die Stimme erheben musst.\nTrägt eine vorhandene Stimme, erzeugt aber keinen schädigenden Schall. Keine Gedankenübertragung oder geheime Antwort; dichte Türen blockieren, am Ziel kann mitgehört werden."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elementarismus-windfluestern-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 2,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Trägt einen kurzen gesprochenen Satz zu einem sichtbaren Punkt. Dort ist er wie ein Flüstern hörbar, ohne dass du die Stimme erheben musst.\nTrägt eine vorhandene Stimme, erzeugt aber keinen schädigenden Schall. Keine Gedankenübertragung oder geheime Antwort; dichte Türen blockieren, am Ziel kann mitgehört werden.",
+            "prepared": true
+          },
+          {
+            "id": "elemente-knisterknall",
+            "name": "Knisterknall",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elemente-knisterknall",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/elemente/dn03-v1.webp",
+            "level": 0,
+            "manaCost": 2,
+            "slotResourceId": "",
+            "slotCost": 0,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "bonus-action",
+            "resolutionType": "spell-attack",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Donner",
+            "range": "6 m; ein Ziel",
+            "duration": "sofort",
+            "requirements": "Geste und Wort; freie Sicht und Wirkungslinie zum Ziel.",
+            "tags": "Elemente; Donner; Schaden",
+            "aiInstructions": "",
+            "effects": [
+              {
+                "id": "elemente-knisterknall-damage-1",
+                "type": "damage",
+                "target": "target",
+                "amount": 0,
+                "formula": "1d4",
+                "damageType": "Donner",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elemente-knisterknall-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 2,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "1d4",
+            "description": "Ein kleiner gerichteter Knall trifft ein Wesen für 1W4 Donnerschaden.\nBei verfehltem Zauberangriff kein Schaden. Kein zusätzlicher Folgeschaden und keine automatische Entzündung oder zusätzliche Zustandswirkung.",
+            "prepared": true
+          },
+          {
+            "id": "elemente-kontaktfunke",
+            "name": "Kontaktfunke",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elemente-kontaktfunke",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/elemente/bl03-v1.webp",
+            "level": 0,
+            "manaCost": 2,
+            "slotResourceId": "",
+            "slotCost": 0,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "bonus-action",
+            "resolutionType": "spell-attack",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Blitz",
+            "range": "Berührung; ein Ziel",
+            "duration": "sofort",
+            "requirements": "Geste und Wort; freie Sicht und Wirkungslinie zum Ziel.",
+            "tags": "Elemente; Blitz; Schaden",
+            "aiInstructions": "",
+            "effects": [
+              {
+                "id": "elemente-kontaktfunke-damage-1",
+                "type": "damage",
+                "target": "target",
+                "amount": 0,
+                "formula": "1d4",
+                "damageType": "Blitz",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elemente-kontaktfunke-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 2,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "1d4",
+            "description": "Ein kleiner elektrischer Funke springt bei Berührung über und verursacht 1W4 Blitzschaden.\nBei verfehltem Zauberangriff kein Schaden. Kein zusätzlicher Folgeschaden und keine automatische Entzündung oder zusätzliche Zustandswirkung.",
+            "prepared": true
+          },
+          {
+            "id": "verzauberung-licht",
+            "name": "Licht",
+            "school": "Verzauberung",
+            "catalogReference": {
+              "id": "verzauberung-licht",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/verzauberung/vz25-v1.webp",
+            "level": 0,
+            "manaCost": 2,
+            "slotResourceId": "",
+            "slotCost": 0,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "bonus-action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "Berührung · ein Gegenstand bis Größe Groß",
+            "duration": "1 Stunde",
+            "requirements": "Sprich die Formel mit einem Glühwürmchen oder etwas leuchtendem Moos. Der Gegenstand darf von keiner anderen Person getragen werden.",
+            "tags": "Verzauberung; Alltagsmagie; Beleuchtung",
+            "aiInstructions": "Die Lichtquelle bewegt sich mit dem Gegenstand. Du kannst ihn nach dem Wirken weiterreichen.",
+            "effects": [
+              {
+                "id": "verzauberung-licht-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Die Lichtquelle bewegt sich mit dem Gegenstand. Du kannst ihn nach dem Wirken weiterreichen.\nDer Gegenstand leuchtet in einer Farbe deiner Wahl. Er erhellt einen Umkreis von 6 m und spendet für weitere 6 m dämmriges Licht.\nEine lichtundurchlässige Hülle schirmt den Schein ab. Wenn du Licht erneut wirkst, erlischt die frühere Verzauberung."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "verzauberung-licht-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 2,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Der Gegenstand leuchtet in einer Farbe deiner Wahl. Er erhellt einen Umkreis von 6 m und spendet für weitere 6 m dämmriges Licht.\nEine lichtundurchlässige Hülle schirmt den Schein ab. Wenn du Licht erneut wirkst, erlischt die frühere Verzauberung.",
+            "prepared": true
+          },
+          {
+            "id": "erkenntnis-magie-entdecken",
+            "name": "Magie entdecken",
+            "school": "Erkenntnis",
+            "catalogReference": {
+              "id": "erkenntnis-magie-entdecken",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/erkenntnis/er15-v1.webp",
+            "level": 0,
+            "manaCost": 2,
+            "slotResourceId": "",
+            "slotCost": 0,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "bonus-action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "18 m · Kegel in Blickrichtung",
+            "duration": "Bis zu 1 Minute",
+            "requirements": "Eine Geste, eine gesprochene Formel und Konzentration auf den untersuchten Bereich.",
+            "tags": "Erkenntnis; Auren, Sprache und Schrift; Magische Wahrnehmung",
+            "aiInstructions": "Bei einem sichtbaren Träger kannst du ab der dritten Runde mit einer Magiekundeprobe die Schule bestimmen. Prüfe jede Aura einzeln.",
+            "effects": [
+              {
+                "id": "erkenntnis-magie-entdecken-procedure",
+                "type": "narrative",
+                "target": "self",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Bei einem sichtbaren Träger kannst du ab der dritten Runde mit einer Magiekundeprobe die Schule bestimmen. Prüfe jede Aura einzeln.\nIn der ersten Runde spürst du, ob Magie vorhanden ist. In der zweiten erkennst du die Anzahl der Auren und die Stärke der mächtigsten. In der dritten erkennst du Lage und Stärke jeder einzelnen Aura.\nWenn du einen anderen Bereich untersuchst, beginnst du wieder mit der ersten Runde. Starke Auren können schwache überlagern."
+              }
+            ],
+            "concentration": true,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "erkenntnis-magie-entdecken-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 2,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "In der ersten Runde spürst du, ob Magie vorhanden ist. In der zweiten erkennst du die Anzahl der Auren und die Stärke der mächtigsten. In der dritten erkennst du Lage und Stärke jeder einzelnen Aura.\nWenn du einen anderen Bereich untersuchst, beginnst du wieder mit der ersten Runde. Starke Auren können schwache überlagern.",
+            "prepared": true
+          },
+          {
+            "id": "elemente-windpfeil",
+            "name": "Windpfeil",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elemente-windpfeil",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/meisterzauber/windpfeil-v1.webp",
+            "level": 1,
+            "manaCost": 3,
+            "slotResourceId": "spell-slot-1",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "activationType": "action",
+            "resolutionType": "spell-attack",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Wucht",
+            "range": "18 m · ein Ziel",
+            "duration": "Sofort",
+            "requirements": "Du brauchst eine freie Schusslinie zum Ziel.",
+            "tags": "Elemente; Wind; Angriff",
+            "aiInstructions": "Bei einem Einsatz auf die Umgebung das Objekt benennen und den Effekt dort abwickeln.",
+            "effects": [
+              {
+                "id": "elemente-windpfeil-damage-1",
+                "type": "damage",
+                "target": "target",
+                "amount": 0,
+                "formula": "2d6",
+                "damageType": "Wucht",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "elemente-windpfeil-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Bei einem Einsatz auf die Umgebung das Objekt benennen und den Effekt dort abwickeln."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": true,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 4
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elemente-windpfeil-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 3,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "2d6",
+            "description": "Ein Stoß verdichteter Luft trifft bei gelungenem Zauberangriff ein Wesen für 2W6 Wuchtschaden. Du kannst stattdessen losen Rauch in einem 1 m breiten Streifen bis zum Ziel für einen Beitrag vertreiben.\nWähle vor dem Wurf entweder den Angriff oder die Wirkung auf die Umgebung. Ein Fehlschuss bleibt folgenlos.",
+            "prepared": true
+          },
+          {
+            "id": "elementarismus-donnerstoss",
+            "name": "Donnerstoß",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elementarismus-donnerstoss",
+              "revision": 2
+            },
+            "maximumTargets": 20,
+            "icon": "../Magie/assets/zauberzeichen/elemente/dn01-v1.webp",
+            "level": 1,
+            "manaCost": 3,
+            "slotResourceId": "spell-slot-1",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "saving-throw",
+            "saveAttribute": "constitution",
+            "halfDamageOnSave": true,
+            "damageType": "Donner",
+            "range": "Selbst; 3-m-Kegel",
+            "duration": "sofort",
+            "requirements": "Geste und hörbares Wort; Luft. Ein Hindernis beendet die Versetzung.",
+            "tags": "Elemente; Donner; Schaden",
+            "aiInstructions": "",
+            "effects": [
+              {
+                "id": "elementarismus-donnerstoss-damage-1",
+                "type": "damage",
+                "target": "selected",
+                "amount": 0,
+                "formula": "2d6",
+                "damageType": "Donner",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": true,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 3
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elementarismus-donnerstoss-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 3,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "2d6",
+            "description": "Ein konzentrierter Schallstoß erfasst einen 3-m-Kegel vor dir: 2W6 Donnerschaden und bis zu 1,5 m Rückstoß. Es entsteht kein anhaltender Luftstrom.\nKON-RW halbiert und verhindert Rückstoß. Trifft auch Verbündete. Das Geräusch verrät den Einsatz; keine lautlose Variante.",
+            "prepared": true
+          },
+          {
+            "id": "elementarismus-federfall",
+            "name": "Federfall",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elementarismus-federfall",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/elemente/l03-v1.webp",
+            "level": 1,
+            "manaCost": 3,
+            "slotResourceId": "spell-slot-1",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "activationType": "reaction",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "12 m; ein sichtbares fallendes Wesen",
+            "duration": "bis zum nächsten Aufprall, höchstens 1 eigener Beitrag",
+            "requirements": "Freie Geste; Luft. Bei freiwilliger Rettung keine Abwehr; das Ziel darf die Hilfe ablehnen.",
+            "tags": "Elemente; Wind; Schutz",
+            "aiInstructions": "Sturzhöhe und verbleibender Fallschaden werden mit der Spielleitung bestimmt.",
+            "effects": [
+              {
+                "id": "elementarismus-federfall-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Sturzhöhe und verbleibender Fallschaden werden mit der Spielleitung bestimmt.\nFängt dich oder ein fallendes Wesen mit einem Luftpolster. Der nächste Aufprall zählt, als wäre die Fallhöhe um 15 m geringer.\nNur bei beginnendem oder noch andauerndem Sturz; nicht nach dem Aufprall. Keine Seitwärtsbewegung und kein vollständiger Schutz bei beliebiger Fallhöhe."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": true,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 3
+            },
+            "costs": [
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elementarismus-federfall-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 3,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Fängt dich oder ein fallendes Wesen mit einem Luftpolster. Der nächste Aufprall zählt, als wäre die Fallhöhe um 15 m geringer.\nNur bei beginnendem oder noch andauerndem Sturz; nicht nach dem Aufprall. Keine Seitwärtsbewegung und kein vollständiger Schutz bei beliebiger Fallhöhe.",
+            "prepared": true
+          },
+          {
+            "id": "entzauberung-schutzschild",
+            "name": "Schutzschild",
+            "school": "Entzauberung",
+            "catalogReference": {
+              "id": "entzauberung-schutzschild",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/beschwoerung/be22-v1.webp",
+            "level": 1,
+            "manaCost": 3,
+            "slotResourceId": "spell-slot-1",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "Selbst",
+            "duration": "Bis zum Ende deiner nächsten zwei eigenen Züge",
+            "requirements": "Hebe eine freie Hand und ziehe einen Bogen vor dir.",
+            "tags": "Entzauberung; Schutz und Abwehr; Schutz",
+            "aiInstructions": "Verrechne bei einem Treffer zuerst den Schaden. Bleibt ein Schildpunkt übrig, entfällt der körperliche Zustand. Am Ende deines zweiten folgenden Beitrags verfallen nur die übrigen TP dieses Schilds.",
+            "effects": [
+              {
+                "id": "entzauberung-schutzschild-apply-condition-1",
+                "type": "apply-condition",
+                "target": "self",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "always",
+                "resourceId": "",
+                "condition": {
+                  "id": "schutzschild-rk",
+                  "name": "Schutzschild",
+                  "kind": "buff",
+                  "physicalConditionShield": "schutzschild-vorrat",
+                  "description": "Solange der Schild eigene temporäre TP hat, wehrt er neue negative körperliche Zustände ab.",
+                  "mechanics": {
+                    "armorClass": 1
+                  },
+                  "durationModel": {
+                    "kind": "actor-comments",
+                    "remainingActorComments": 2,
+                    "remainingSceneComments": 0,
+                    "expiresOnRest": "",
+                    "expiresOnDayChange": false,
+                    "encounterId": "",
+                    "concentrationOwnerId": "",
+                    "channelOwnerId": "",
+                    "label": ""
+                  },
+                  "active": true,
+                  "remainingActorComments": 2,
+                  "remainingSceneComments": 0,
+                  "ward": {
+                    "enabled": false,
+                    "charges": 0,
+                    "deflectChance": 100,
+                    "breaksOnCriticalHit": false
+                  }
+                },
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "entzauberung-schutzschild-temporary-hit-points-2",
+                "type": "temporary-hit-points",
+                "target": "self",
+                "amount": 5,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "always",
+                "resourceId": "",
+                "condition": {
+                  "id": "schutzschild-vorrat",
+                  "name": "Schutzschild · temporäre TP",
+                  "durationModel": {
+                    "kind": "actor-comments",
+                    "remainingActorComments": 2,
+                    "remainingSceneComments": 0,
+                    "expiresOnRest": "",
+                    "expiresOnDayChange": false,
+                    "encounterId": "",
+                    "concentrationOwnerId": "",
+                    "channelOwnerId": "",
+                    "label": ""
+                  },
+                  "active": true,
+                  "remainingActorComments": 2,
+                  "remainingSceneComments": 0,
+                  "ward": {
+                    "enabled": false,
+                    "charges": 0,
+                    "deflectChance": 100,
+                    "breaksOnCriticalHit": false
+                  }
+                },
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "entzauberung-schutzschild-procedure",
+                "type": "narrative",
+                "target": "self",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Verrechne bei einem Treffer zuerst den Schaden. Bleibt ein Schildpunkt übrig, entfällt der körperliche Zustand. Am Ende deines zweiten folgenden Beitrags verfallen nur die übrigen TP dieses Schilds.\nEin magischer Schild umschließt dich. Pro gewirktem Grad erhältst du +1 RK und 5 temporäre TP. Solange der Schild aktiv ist und du noch mindestens einen seiner temporären TP hast, bist du immun gegen neue negative körperliche Zustände wie Blutung, Vergiftung, Lähmung und Betäubung.\nDie Immunität endet mit dem letzten Schildpunkt. Der RK-Bonus bleibt bis zum Ablauf bestehen. Bereits bestehende Zustände und geistige Einflüsse bleiben unberührt. Erneutes Wirken ersetzt den RK-Bonus. Nur der höhere TP-Vorrat gilt. Fremde temporäre TP gewähren keine Immunität."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": true,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 4
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "entzauberung-schutzschild-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 3,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Ein magischer Schild umschließt dich. Pro gewirktem Grad erhältst du +1 RK und 5 temporäre TP. Solange der Schild aktiv ist und du noch mindestens einen seiner temporären TP hast, bist du immun gegen neue negative körperliche Zustände wie Blutung, Vergiftung, Lähmung und Betäubung.\nDie Immunität endet mit dem letzten Schildpunkt. Der RK-Bonus bleibt bis zum Ablauf bestehen. Bereits bestehende Zustände und geistige Einflüsse bleiben unberührt. Erneutes Wirken ersetzt den RK-Bonus. Nur der höhere TP-Vorrat gilt. Fremde temporäre TP gewähren keine Immunität.",
+            "prepared": true
+          },
+          {
+            "id": "erkenntnis-identifizieren",
+            "name": "Identifizieren",
+            "school": "Erkenntnis",
+            "catalogReference": {
+              "id": "erkenntnis-identifizieren",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/erkenntnis/er17-v1.webp",
+            "level": 1,
+            "manaCost": 3,
+            "slotResourceId": "spell-slot-1",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "Berührung · ein Gegenstand oder Wesen",
+            "duration": "Sofort nach der Untersuchung",
+            "requirements": "Halte eine Perle und eine Eulenfeder bereit. Berühre das Ziel eine Minute lang.",
+            "tags": "Erkenntnis; Auren, Sprache und Schrift; Analyse",
+            "aiInstructions": "Die Spielleitung nennt die festgestellten Eigenschaften und laufenden Zauber nach der vollen Untersuchungszeit.",
+            "effects": [
+              {
+                "id": "erkenntnis-identifizieren-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Die Spielleitung nennt die festgestellten Eigenschaften und laufenden Zauber nach der vollen Untersuchungszeit.\nAn einem Gegenstand erkennst du seine magischen Eigenschaften, die Bedienung, Bindung und verbleibende Ladungen. Du erkennst auch, welche Zauber ihn erschufen oder auf ihm liegen. An einem Wesen erkennst du die gerade wirkenden Zauber.\nEine eigens verborgene Verfluchung kann unentdeckt bleiben. Du erfährst keine Geschichte früherer Besitzer.\nRitual · 1 Minute ununterbrochene Berührung"
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "erkenntnis-identifizieren-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 3,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "An einem Gegenstand erkennst du seine magischen Eigenschaften, die Bedienung, Bindung und verbleibende Ladungen. Du erkennst auch, welche Zauber ihn erschufen oder auf ihm liegen. An einem Wesen erkennst du die gerade wirkenden Zauber.\nEine eigens verborgene Verfluchung kann unentdeckt bleiben. Du erfährst keine Geschichte früherer Besitzer.\nRitual · 1 Minute ununterbrochene Berührung",
+            "prepared": true
+          },
+          {
+            "id": "beschwoerung-magisches-geschoss",
+            "name": "Magisches Geschoss",
+            "school": "Beschwörung",
+            "catalogReference": {
+              "id": "beschwoerung-magisches-geschoss",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/zauberausbau/magisches-geschoss-v1.webp",
+            "level": 1,
+            "manaCost": 3,
+            "slotResourceId": "spell-slot-1",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magisch",
+            "range": "36 m · ein Wesen",
+            "duration": "Sofort",
+            "requirements": "Du brauchst freie Sicht und eine freie Wirkungslinie zum Ziel.",
+            "tags": "Beschwörung; Waffen und Rüstungen; Angriff",
+            "aiInstructions": "Bei Schild den gesamten Schaden abfangen.",
+            "effects": [
+              {
+                "id": "beschwoerung-magisches-geschoss-damage-1",
+                "type": "damage",
+                "target": "target",
+                "amount": 0,
+                "formula": "3d4+3",
+                "damageType": "Magisch",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "beschwoerung-magisches-geschoss-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Bei Schild den gesamten Schaden abfangen."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 1
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "beschwoerung-magisches-geschoss-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 3,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "3d4+3",
+            "description": "Drei magische Geschosse treffen gemeinsam ohne Angriffswurf. Jedes verursacht 1W4 + 1 magischen Schaden.\nDer Zauber Schild fängt alle drei Geschosse ab. Volle Deckung verhindert das Anvisieren.",
+            "prepared": true
+          },
+          {
+            "id": "elemente-blitzpfeil",
+            "name": "Blitzpfeil",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elemente-blitzpfeil",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/elemente/bl05-v1.webp",
+            "level": 2,
+            "manaCost": 4,
+            "slotResourceId": "spell-slot-2",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "spell-attack",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Blitz",
+            "range": "18 m; ein Ziel",
+            "duration": "sofort",
+            "requirements": "Geste und Wort; freie Sicht und Wirkungslinie zum Ziel.",
+            "tags": "Elemente; Blitz; Schaden",
+            "aiInstructions": "",
+            "effects": [
+              {
+                "id": "elemente-blitzpfeil-damage-1",
+                "type": "damage",
+                "target": "target",
+                "amount": 0,
+                "formula": "3d6",
+                "damageType": "Blitz",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": true,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 4
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elemente-blitzpfeil-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 4,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "3d6",
+            "description": "Ein kurzer Blitzpfeil verursacht 3W6 Blitzschaden an einem einzelnen Wesen.\nBei verfehltem Zauberangriff kein Schaden. Kein zusätzlicher Folgeschaden und keine automatische Entzündung oder zusätzliche Zustandswirkung.",
+            "prepared": true
+          },
+          {
+            "id": "elemente-blitzbahn",
+            "name": "Blitzbahn",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elemente-blitzbahn",
+              "revision": 2
+            },
+            "maximumTargets": 20,
+            "icon": "../Magie/assets/zauberzeichen/elemente/bl06-v1.webp",
+            "level": 2,
+            "manaCost": 4,
+            "slotResourceId": "spell-slot-2",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "saving-throw",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": true,
+            "damageType": "Blitz",
+            "range": "Selbst; 9 m lange, 1 m breite Linie",
+            "duration": "sofort",
+            "requirements": "Geste und Wort; freie Sicht und Wirkungslinie zum Ziel.",
+            "tags": "Elemente; Blitz; Schaden",
+            "aiInstructions": "Alle betroffenen Wesen einzeln als Ziele wählen; Kosten fallen einmal an. Positionen und Wirkungslinien mit der Spielleitung prüfen. Die Fläche trifft auch Verbündete.",
+            "effects": [
+              {
+                "id": "elemente-blitzbahn-damage-1",
+                "type": "damage",
+                "target": "selected",
+                "amount": 0,
+                "formula": "3d6",
+                "damageType": "Blitz",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "elemente-blitzbahn-procedure",
+                "type": "narrative",
+                "target": "selected",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Alle betroffenen Wesen einzeln als Ziele wählen; Kosten fallen einmal an. Positionen und Wirkungslinien mit der Spielleitung prüfen. Die Fläche trifft auch Verbündete."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": true,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 6
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elemente-blitzbahn-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 4,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "3d6",
+            "description": "Eine kurze Entladung fährt gerade durch die Luft und verursacht 3W6 Blitzschaden.\nGE-Rettung halbiert. Kein freies Überspringen, keine Verstärkung durch Nässe und keine Verbreitung über Wasserflächen. Ab 8W6 ist die Große Blitzbahn nötig.",
+            "prepared": true
+          },
+          {
+            "id": "elementarismus-sturmstoss",
+            "name": "Sturmstoß",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elementarismus-sturmstoss",
+              "revision": 2
+            },
+            "maximumTargets": 20,
+            "icon": "../Magie/assets/zauberzeichen/elemente/l06-v1.webp",
+            "level": 2,
+            "manaCost": 4,
+            "slotResourceId": "spell-slot-2",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "saving-throw",
+            "saveAttribute": "strength",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "Selbst; 12-m-Linie",
+            "duration": "sofort; Gas kann aus Nachbarbereichen wieder einströmen",
+            "requirements": "Geste und Wort; Luft und freier Abflussweg. Gas verschwindet nicht, sondern wird verlagert.",
+            "tags": "Elemente; Wind; Formung & Nutzen",
+            "aiInstructions": "Rettung wird gewürfelt. Gelände, Bewegung und gegebenenfalls Befreiungsversuche anschließend mit der Spielleitung auflösen.",
+            "effects": [
+              {
+                "id": "elementarismus-sturmstoss-procedure",
+                "type": "narrative",
+                "target": "selected",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Rettung wird gewürfelt. Gelände, Bewegung und gegebenenfalls Befreiungsversuche anschließend mit der Spielleitung auflösen.\nTreibt Luft durch einen 12 × 3 m langen Streifen. Wesen werden bis zu 3 m geschoben; gewöhnlicher Rauch oder dünner Nebel wird aus der Linie verdrängt.\nSTÄ-RW verhindert das Schieben. Kein direkter Schaden. Magische Wolken werden nur bei erfolgreicher Gegenprobe und höchstens gleichem Grad verdrängt."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": true,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 4
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elementarismus-sturmstoss-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 4,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Treibt Luft durch einen 12 × 3 m langen Streifen. Wesen werden bis zu 3 m geschoben; gewöhnlicher Rauch oder dünner Nebel wird aus der Linie verdrängt.\nSTÄ-RW verhindert das Schieben. Kein direkter Schaden. Magische Wolken werden nur bei erfolgreicher Gegenprobe und höchstens gleichem Grad verdrängt.",
+            "prepared": true
+          },
+          {
+            "id": "elementarismus-boeenabwehr",
+            "name": "Böenabwehr",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elementarismus-boeenabwehr",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/elemente/l05-v1.webp",
+            "level": 2,
+            "manaCost": 4,
+            "slotResourceId": "spell-slot-2",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "activationType": "reaction",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "9 m; ein sichtbares Ziel",
+            "duration": "ein auslösender Geschossangriff",
+            "requirements": "Geste und Luft; die Flugbahn muss sichtbar sein. Keine Wirkung durch massive Deckung.",
+            "tags": "Elemente; Wind; Schutz",
+            "aiInstructions": "RK-Bonus gilt ausschließlich für das angekündigte kleine Geschoss. Vor dessen Wurf vereinbaren und nur in diesem Angriff berücksichtigen; kein dauerhafter RK-Buff.",
+            "effects": [
+              {
+                "id": "elementarismus-boeenabwehr-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "RK-Bonus gilt ausschließlich für das angekündigte kleine Geschoss. Vor dessen Wurf vereinbaren und nur in diesem Angriff berücksichtigen; kein dauerhafter RK-Buff.\nEin Seitenwind gewährt einem Ziel +4 RK gegen einen bereits angekündigten Angriff mit Pfeil, Bolzen oder vergleichbarem kleinem Geschoss.\nVor der Trefferentscheidung einsetzen. Keine Umleitung auf ein anderes Wesen; keine Wirkung gegen Flächenzauber, Strahlen oder Belagerungsmunition."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": true,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 4
+            },
+            "costs": [
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elementarismus-boeenabwehr-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 4,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Ein Seitenwind gewährt einem Ziel +4 RK gegen einen bereits angekündigten Angriff mit Pfeil, Bolzen oder vergleichbarem kleinem Geschoss.\nVor der Trefferentscheidung einsetzen. Keine Umleitung auf ein anderes Wesen; keine Wirkung gegen Flächenzauber, Strahlen oder Belagerungsmunition.",
+            "prepared": true
+          },
+          {
+            "id": "beschwoerung-nebelschritt",
+            "name": "Nebelschritt",
+            "school": "Beschwörung",
+            "catalogReference": {
+              "id": "beschwoerung-nebelschritt",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/beschwoerung/be35-v1.webp",
+            "level": 2,
+            "manaCost": 4,
+            "slotResourceId": "spell-slot-2",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "bonus-action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "Selbst · Sichtweite bis 9 m",
+            "duration": "Sofort",
+            "requirements": "Sprich das Wort und sieh den Zielort an.",
+            "tags": "Beschwörung; Bewegung und Reise; Ortswechsel",
+            "aiInstructions": "Setze deine Figur direkt auf das freie Feld. Der Sprung selbst löst keinen Gelegenheitsangriff aus.",
+            "effects": [
+              {
+                "id": "beschwoerung-nebelschritt-procedure",
+                "type": "narrative",
+                "target": "self",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Setze deine Figur direkt auf das freie Feld. Der Sprung selbst löst keinen Gelegenheitsangriff aus.\nDu verschwindest in einem Nebelschleier und erscheinst mit deiner Ausrüstung an einem freien Platz deiner Wahl. So kannst du etwa ein Gitter oder einen Abgrund überwinden.\nDu nimmst keine weiteren Wesen mit. Ein unbekannter Ort jenseits einer undurchsichtigen Tür ist ausgeschlossen."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 2
+            },
+            "costs": [
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "beschwoerung-nebelschritt-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 4,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Du verschwindest in einem Nebelschleier und erscheinst mit deiner Ausrüstung an einem freien Platz deiner Wahl. So kannst du etwa ein Gitter oder einen Abgrund überwinden.\nDu nimmst keine weiteren Wesen mit. Ein unbekannter Ort jenseits einer undurchsichtigen Tür ist ausgeschlossen.",
+            "prepared": true
+          },
+          {
+            "id": "elemente-windwall",
+            "name": "Windwall",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elemente-windwall",
+              "revision": 2
+            },
+            "maximumTargets": 4,
+            "icon": "../Magie/assets/zauberzeichen/meisterzauber/windwall-v1.webp",
+            "level": 3,
+            "manaCost": 6,
+            "slotResourceId": "spell-slot-3",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "activationType": "action",
+            "resolutionType": "saving-throw",
+            "saveAttribute": "strength",
+            "halfDamageOnSave": true,
+            "damageType": "Wucht",
+            "range": "24 m · Wand bis 12 m lang und 4 m hoch",
+            "duration": "Bis 3 eigene Beiträge",
+            "requirements": "Du brauchst freie Sicht und eine freie Wirkungslinie zum Ziel.",
+            "tags": "Elemente; Wind; Abwehr",
+            "aiInstructions": "Verlauf festlegen. Nur beim Aufbau getroffene Wesen wählen. Danach Geschosse am Wall prüfen.",
+            "effects": [
+              {
+                "id": "elemente-windwall-damage-1",
+                "type": "damage",
+                "target": "selected",
+                "amount": 0,
+                "formula": "3d8",
+                "damageType": "Wucht",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "elemente-windwall-procedure",
+                "type": "narrative",
+                "target": "selected",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Verlauf festlegen. Nur beim Aufbau getroffene Wesen wählen. Danach Geschosse am Wall prüfen."
+              }
+            ],
+            "concentration": true,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 3
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elemente-windwall-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 6,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "3d8",
+            "description": "Eine Windwand schießt vom Boden hoch. Bis zu vier Wesen auf der Linie erleiden einmal 3W8 Wuchtschaden, halbiert bei gelungener Stärkerettung. Gewöhnliche Pfeile und Bolzen prallen ab. Gase kommen nicht hindurch.\nSchwere Geschosse, Zauber und große Wesen passieren die Wand. Späteres Durchqueren verursacht keinen Schaden.",
+            "prepared": true
+          },
+          {
+            "id": "elemente-donnerkuppel",
+            "name": "Donnerkuppel",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elemente-donnerkuppel",
+              "revision": 2
+            },
+            "maximumTargets": 20,
+            "icon": "../Magie/assets/zauberzeichen/elemente/dn06-v1.webp",
+            "level": 3,
+            "manaCost": 6,
+            "slotResourceId": "spell-slot-3",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "saving-throw",
+            "saveAttribute": "constitution",
+            "halfDamageOnSave": true,
+            "damageType": "Donner",
+            "range": "18 m; 3 m Radius",
+            "duration": "sofort",
+            "requirements": "Geste und Wort; freie Sicht und Wirkungslinie zum Ziel.",
+            "tags": "Elemente; Donner; Schaden",
+            "aiInstructions": "Alle betroffenen Wesen einzeln als Ziele wählen; Kosten fallen einmal an. Positionen und Wirkungslinien mit der Spielleitung prüfen. Die Fläche trifft auch Verbündete.",
+            "effects": [
+              {
+                "id": "elemente-donnerkuppel-damage-1",
+                "type": "damage",
+                "target": "selected",
+                "amount": 0,
+                "formula": "4d6",
+                "damageType": "Donner",
+                "inheritWeaponDamageType": false,
+                "magical": true,
+                "on": "hit",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": ""
+              },
+              {
+                "id": "elemente-donnerkuppel-procedure",
+                "type": "narrative",
+                "target": "selected",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Alle betroffenen Wesen einzeln als Ziele wählen; Kosten fallen einmal an. Positionen und Wirkungslinien mit der Spielleitung prüfen. Die Fläche trifft auch Verbündete."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": true,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 5
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elemente-donnerkuppel-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 6,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "4d6",
+            "description": "Eine kleine Druckkuppel zerplatzt einmalig für 4W6 Donnerschaden.\nKO-Rettung halbiert. Kein Gebäudeschaden oder Ertauben als Zusatz. Ab 7W6 ist die Große Donnerkuppel nötig.",
+            "prepared": true
+          },
+          {
+            "id": "elementarismus-sturmflug",
+            "name": "Sturmflug",
+            "school": "Elemente",
+            "catalogReference": {
+              "id": "elementarismus-sturmflug",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/elemente/l09-v1.webp",
+            "level": 3,
+            "manaCost": 6,
+            "slotResourceId": "spell-slot-3",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "requiresVoice": true,
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "Berührung beim Wirken; ein Ziel",
+            "duration": "Konzentration, höchstens 3 eigene Beiträge",
+            "requirements": "Geste und Wort; tragfähige Luft. Das Ziel mitsamt Ausrüstung darf höchstens 200 kg wiegen.",
+            "tags": "Elemente; Wind; Formung & Nutzen",
+            "aiInstructions": "Kosten werden verbucht. Material, räumliche Wirkung und Dauer werden mit der Spielleitung aufgelöst; keine automatische Änderung fremder Trefferpunkte. Konzentration und maximale Dauer in eigenen Beiträgen gemeinsam nachhalten; kein zusätzlicher Mana-Unterhalt.",
+            "effects": [
+              {
+                "id": "elementarismus-sturmflug-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Kosten werden verbucht. Material, räumliche Wirkung und Dauer werden mit der Spielleitung aufgelöst; keine automatische Änderung fremder Trefferpunkte. Konzentration und maximale Dauer in eigenen Beiträgen gemeinsam nachhalten; kein zusätzlicher Mana-Unterhalt.\nTrägt dich oder ein freiwilliges Wesen durch die Luft. Das Ziel darf seine gewöhnliche Bewegung durch bis zu 12 m Flug je eigenem Handlungs-Beitrag ersetzen.\nKein zusätzliches Bewegungspaket und kein kostenloser Ausweichwurf. Engstellen, Hindernisse und Gegenwind bleiben relevant."
+              }
+            ],
+            "concentration": true,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": true,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 5
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "elementarismus-sturmflug-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 6,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Trägt dich oder ein freiwilliges Wesen durch die Luft. Das Ziel darf seine gewöhnliche Bewegung durch bis zu 12 m Flug je eigenem Handlungs-Beitrag ersetzen.\nKein zusätzliches Bewegungspaket und kein kostenloser Ausweichwurf. Engstellen, Hindernisse und Gegenwind bleiben relevant.",
+            "prepared": true
+          },
+          {
+            "id": "entzauberung-gegenzauber",
+            "name": "Gegenzauber",
+            "school": "Entzauberung",
+            "catalogReference": {
+              "id": "entzauberung-gegenzauber",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/entzauberung/ez03-v1.webp",
+            "level": 3,
+            "manaCost": 6,
+            "slotResourceId": "spell-slot-3",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "activationType": "reaction",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "18 m · ein sichtbarer Zaubernder",
+            "duration": "Sofort",
+            "requirements": "Erkenne das Wirken und setze deine Geste dagegen.",
+            "tags": "Entzauberung; Bann und Aufhebung; Unterbrechung",
+            "aiInstructions": "Kläre den Gegenzauber vor Angriff, Rettung und Schaden. Nimm bei erfolgreicher Abwehr nur die Wirkung aus der Abfolge.",
+            "effects": [
+              {
+                "id": "entzauberung-gegenzauber-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Kläre den Gegenzauber vor Angriff, Rettung und Schaden. Nimm bei erfolgreicher Abwehr nur die Wirkung aus der Abfolge.\nEin Zauber bis Grad 3 scheitert vor dem Eintritt seiner Wirkung. Ab Grad 4 gelingt die Unterbrechung mit einer Probe auf dein Zauberattribut gegen SG 10 + Wirkungsgrad.\nEin bereits wirksamer Zauber lässt sich so nicht aufheben. Die für den gescheiterten Zauber bezahlten Kosten bleiben verbraucht.\nAuslöser · Ein Wesen in Sicht beginnt einen Zauber zu wirken."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 3
+            },
+            "costs": [
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-bonus-action",
+                "resourceId": "bonus-action",
+                "name": "Bonusaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "entzauberung-gegenzauber-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 6,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Ein Zauber bis Grad 3 scheitert vor dem Eintritt seiner Wirkung. Ab Grad 4 gelingt die Unterbrechung mit einer Probe auf dein Zauberattribut gegen SG 10 + Wirkungsgrad.\nEin bereits wirksamer Zauber lässt sich so nicht aufheben. Die für den gescheiterten Zauber bezahlten Kosten bleiben verbraucht.\nAuslöser · Ein Wesen in Sicht beginnt einen Zauber zu wirken.",
+            "prepared": true
+          },
+          {
+            "id": "entzauberung-magie-aufheben",
+            "name": "Magie aufheben",
+            "school": "Entzauberung",
+            "catalogReference": {
+              "id": "entzauberung-magie-aufheben",
+              "revision": 2
+            },
+            "maximumTargets": 1,
+            "icon": "../Magie/assets/zauberzeichen/entzauberung/ez30-v1.webp",
+            "level": 3,
+            "manaCost": 6,
+            "slotResourceId": "spell-slot-3",
+            "slotCost": 1,
+            "presentationKind": "spell",
+            "activationType": "action",
+            "resolutionType": "automatic",
+            "saveAttribute": "dexterity",
+            "halfDamageOnSave": false,
+            "damageType": "Magie",
+            "range": "36 m · ein Wesen, Gegenstand oder magischer Effekt",
+            "duration": "Sofort",
+            "requirements": "Wähle das von Magie betroffene Ziel.",
+            "tags": "Entzauberung; Bann und Aufhebung; Bann",
+            "aiInstructions": "Erfasse auch hilfreiche Zauber. Entferne ihre laufenden Wirkungen, sobald die Gradprüfung oder die Probe gelingt.",
+            "effects": [
+              {
+                "id": "entzauberung-magie-aufheben-procedure",
+                "type": "narrative",
+                "target": "target",
+                "amount": 0,
+                "formula": "",
+                "damageType": "physisch",
+                "inheritWeaponDamageType": false,
+                "magical": false,
+                "on": "always",
+                "resourceId": "",
+                "condition": null,
+                "conditionId": "",
+                "conditionTags": "",
+                "movementMeters": 0,
+                "movementKind": "move",
+                "summon": null,
+                "concentration": false,
+                "channelComments": 0,
+                "nonlethal": false,
+                "notes": "Erfasse auch hilfreiche Zauber. Entferne ihre laufenden Wirkungen, sobald die Gradprüfung oder die Probe gelingt.\nAuf dem Ziel enden alle anhaltenden Zauber bis Grad 3. Für jeden stärkeren Zauber würfelst du getrennt auf dein Zauberattribut gegen SG 10 + Wirkungsgrad. Bei Erfolg endet auch er.\nDas Aufheben heilt keine abgeschlossenen Schäden. Die innewohnende Kraft eines magischen Gegenstands bleibt bestehen."
+              }
+            ],
+            "concentration": false,
+            "channelComments": 0,
+            "upcast": {
+              "enabled": false,
+              "formulaPerLevel": "",
+              "amountPerLevel": 0,
+              "maximumLevel": 3
+            },
+            "costs": [
+              {
+                "id": "activation-action",
+                "resourceId": "action",
+                "name": "Aktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "activation-reaction",
+                "resourceId": "reaction",
+                "name": "Reaktion",
+                "amount": 1,
+                "scope": "comment"
+              },
+              {
+                "id": "entzauberung-magie-aufheben-mana-cost",
+                "resourceId": "mana-focus",
+                "name": "Mana",
+                "amount": 6,
+                "scope": "persistent"
+              }
+            ],
+            "auraBypass": {
+              "allowed": true,
+              "resourceId": "",
+              "cost": 1
+            },
+            "rollFormula": "",
+            "description": "Auf dem Ziel enden alle anhaltenden Zauber bis Grad 3. Für jeden stärkeren Zauber würfelst du getrennt auf dein Zauberattribut gegen SG 10 + Wirkungsgrad. Bei Erfolg endet auch er.\nDas Aufheben heilt keine abgeschlossenen Schäden. Die innewohnende Kraft eines magischen Gegenstands bleibt bestehen.",
+            "prepared": true
+          }
+        ]
+      },
+      "revision": 1797897461189,
+      "conditions": [],
+      "quirks": [
+        {
+          "id": "development-trait-arkan-geschult",
+          "name": "Arkan geschult",
+          "description": "Vorteil bei Proben auf Arkane Kunde. Gibt keinen zusätzlichen Zauberangriffs- oder Zauber-SG-Bonus.",
+          "cost": 3,
+          "icon": "/AleriaAlmanach/assets/development-traits/web/arkan-geschult.webp",
+          "type": "trait",
+          "active": true,
+          "target": "Selbst",
+          "duration": "Dauerhaft",
+          "appliesWhen": "Solange ausgewählt und aktiv",
+          "tags": "Charakterentwicklung",
+          "mechanics": {},
+          "triggerRules": [
+            {
+              "id": "arkane-schulung",
+              "phase": "pre-roll",
+              "recipient": "actor",
+              "sourceRelation": "self",
+              "activation": "passive",
+              "frequency": "always",
+              "condition": "always",
+              "actionKinds": [
+                "skill"
+              ],
+              "skillIds": [
+                "arcane-kunde"
+              ],
+              "effects": {
+                "rollMode": "advantage"
+              }
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "id": "martial-durchschnaufen",
+          "name": "Durchschnaufen",
+          "active": true,
+          "combatUsable": true,
+          "minimumLevel": 1,
+          "activationType": "bonus-action",
+          "delivery": "ability",
+          "resolutionType": "automatic",
+          "target": "Selbst",
+          "range": "Selbst",
+          "recovery": "long-rest",
+          "usesMaximum": 1,
+          "usesCurrent": 1,
+          "description": "Regeneriere 1 eigenen Klassen-Trefferwürfel + 10 % der maximalen TP (aufgerundet), höchstens bis zum TP-Maximum. Kein KON-Bonus. Einmal pro langer Rast.",
+          "costs": [
+            {
+              "id": "second-wind-bonus",
+              "resourceId": "bonus-action",
+              "name": "Bonusaktion",
+              "amount": 1,
+              "scope": "comment"
+            }
+          ],
+          "auraBypass": {
+            "allowed": false
+          },
+          "tags": "Erholung · Lange Rast",
+          "effects": [
+            {
+              "id": "second-wind-heal",
+              "type": "healing",
+              "target": "self",
+              "on": "always",
+              "formula": "1d8",
+              "scaling": "hit-die-and-tenth-maximum"
+            }
+          ]
+        }
+      ],
+      "techniques": [],
+      "progression": {
+        "actionPoolChoices": [],
+        "proficiencyBonusOverride": null,
+        "experienceReward": null,
+        "resourceRulesVersion": 2,
+        "experience": 0,
+        "nextLevelExperience": null,
+        "specialLevels": 0,
+        "level": 6
+      },
+      "skills": [
+        {
+          "notes": "",
+          "id": "default-skill-1",
+          "bonus": 0,
+          "attributeKey": "strength",
+          "proficiency": "none",
+          "name": "Athletik"
+        },
+        {
+          "attributeKey": "dexterity",
+          "bonus": 0,
+          "notes": "",
+          "name": "Akrobatik",
+          "proficiency": "none",
+          "id": "default-skill-2"
+        },
+        {
+          "proficiency": "none",
+          "attributeKey": "dexterity",
+          "id": "default-skill-3",
+          "name": "Fingerfertigkeit",
+          "notes": "",
+          "bonus": 0
+        },
+        {
+          "name": "Heimlichkeit",
+          "attributeKey": "dexterity",
+          "bonus": 0,
+          "proficiency": "none",
+          "id": "default-skill-4",
+          "notes": ""
+        },
+        {
+          "proficiency": "trained",
+          "bonus": 0,
+          "id": "default-skill-5",
+          "notes": "Geübt durch Stufe-1-Vorlage",
+          "name": "Arkane Kunde",
+          "attributeKey": "intelligence"
+        },
+        {
+          "attributeKey": "intelligence",
+          "notes": "",
+          "proficiency": "none",
+          "name": "Geschichte",
+          "id": "default-skill-6",
+          "bonus": 0
+        },
+        {
+          "proficiency": "trained",
+          "attributeKey": "intelligence",
+          "name": "Nachforschungen",
+          "id": "default-skill-7",
+          "bonus": 0,
+          "notes": "Geübt durch Stufe-1-Vorlage"
+        },
+        {
+          "id": "default-skill-8",
+          "notes": "",
+          "bonus": 0,
+          "attributeKey": "intelligence",
+          "proficiency": "none",
+          "name": "Naturkunde"
+        },
+        {
+          "proficiency": "trained",
+          "id": "default-skill-9",
+          "name": "Religion",
+          "notes": "Geübt durch Stufe-1-Vorlage",
+          "attributeKey": "intelligence",
+          "bonus": 0
+        },
+        {
+          "id": "default-skill-10",
+          "name": "Heilkunde",
+          "attributeKey": "wisdom",
+          "bonus": 0,
+          "proficiency": "none",
+          "notes": ""
+        },
+        {
+          "notes": "",
+          "proficiency": "none",
+          "attributeKey": "wisdom",
+          "bonus": 0,
+          "id": "default-skill-11",
+          "name": "Mit Tieren umgehen"
+        },
+        {
+          "bonus": 0,
+          "notes": "",
+          "id": "default-skill-12",
+          "name": "Motiv erkennen",
+          "attributeKey": "wisdom",
+          "proficiency": "none"
+        },
+        {
+          "name": "Überleben",
+          "proficiency": "none",
+          "bonus": 0,
+          "id": "default-skill-13",
+          "attributeKey": "wisdom",
+          "notes": ""
+        },
+        {
+          "attributeKey": "wisdom",
+          "notes": "",
+          "bonus": 0,
+          "proficiency": "none",
+          "id": "default-skill-14",
+          "name": "Wahrnehmung"
+        },
+        {
+          "bonus": 0,
+          "name": "Auftreten",
+          "notes": "Geübt durch Stufe-1-Vorlage",
+          "attributeKey": "charisma",
+          "id": "default-skill-15",
+          "proficiency": "trained"
+        },
+        {
+          "id": "default-skill-16",
+          "proficiency": "none",
+          "notes": "",
+          "attributeKey": "charisma",
+          "name": "Einschüchtern",
+          "bonus": 0
+        },
+        {
+          "notes": "",
+          "bonus": 0,
+          "name": "Täuschen",
+          "proficiency": "none",
+          "id": "default-skill-17",
+          "attributeKey": "charisma"
+        },
+        {
+          "id": "default-skill-18",
+          "notes": "Geübt durch Stufe-1-Vorlage",
+          "bonus": 0,
+          "proficiency": "trained",
+          "name": "Überreden",
+          "attributeKey": "charisma"
+        },
+        {
+          "id": "default-skill-19",
+          "notes": "",
+          "attributeKey": "charisma",
+          "name": "Flirten",
+          "proficiency": "none",
+          "bonus": 0
+        },
+        {
+          "id": "default-skill-20",
+          "bonus": 0,
+          "notes": "",
+          "proficiency": "none",
+          "name": "Körperbeherrschung",
+          "attributeKey": "constitution"
+        }
+      ],
+      "damageAffinities": [],
+      "cheats": {
+        "enabled": false,
+        "automaticCritical": false
+      },
+      "notes": "",
+      "identity": {
+        "ancestry": "Cenyr",
+        "background": "Gelehrter",
+        "archetype": "Magier"
+      },
+      "combat": {
+        "damageBonus": 0,
+        "mounted": false,
+        "passivePerceptionBonus": 0,
+        "canActAtZeroHitPoints": false,
+        "attackBonus": 0,
+        "initiativeBonus": 0,
+        "movement": 9
+      },
+      "aura": {
+        "domain": "",
+        "notes": "",
+        "latentPresence": {
+          "radius": "",
+          "target": "Umgebung, Verbündete und Gegner",
+          "allyMechanics": {
+            "combatStartTemporaryHitPoints": 0,
+            "attack": 0,
+            "spellSaveDc": 0,
+            "armorClass": 0,
+            "bonusDamageFormula": "",
+            "savingThrowAdvantageAttributes": [],
+            "savingThrowDisadvantageAttributes": [],
+            "maximumHitPoints": 0,
+            "initiative": 0,
+            "spellAttack": 0,
+            "savingThrow": 0,
+            "movement": 0,
+            "skill": 0,
+            "passivePerception": 0,
+            "attackRollMode": "normal",
+            "damage": 0
+          },
+          "duration": "",
+          "active": true,
+          "trigger": "",
+          "description": "",
+          "requirements": "",
+          "selfMechanics": {
+            "damage": 0,
+            "savingThrowAdvantageAttributes": [],
+            "initiative": 0,
+            "armorClass": 0,
+            "spellAttack": 0,
+            "savingThrow": 0,
+            "bonusDamageFormula": "",
+            "combatStartTemporaryHitPoints": 0,
+            "attackRollMode": "normal",
+            "maximumHitPoints": 0,
+            "movement": 0,
+            "skill": 0,
+            "spellSaveDc": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "passivePerception": 0,
+            "attack": 0
+          },
+          "name": "Latente Präsenz",
+          "aiInstructions": "",
+          "enabled": true,
+          "enemyMechanics": {
+            "maximumHitPoints": 0,
+            "spellSaveDc": 0,
+            "savingThrowAdvantageAttributes": [],
+            "attack": 0,
+            "passivePerception": 0,
+            "spellAttack": 0,
+            "savingThrow": 0,
+            "damage": 0,
+            "armorClass": 0,
+            "movement": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "skill": 0,
+            "combatStartTemporaryHitPoints": 0,
+            "bonusDamageFormula": "",
+            "initiative": 0,
+            "attackRollMode": "normal"
+          }
+        },
+        "enabled": false,
+        "focusResourceId": "aura-focus",
+        "focusBypassCost": 1,
+        "name": "Aura",
+        "activeForm": {
+          "target": "Selbst und gewählte Ziele",
+          "radius": "",
+          "selfMechanics": {
+            "damage": 0,
+            "savingThrow": 0,
+            "spellAttack": 0,
+            "movement": 0,
+            "savingThrowAdvantageAttributes": [],
+            "maximumHitPoints": 0,
+            "combatStartTemporaryHitPoints": 0,
+            "skill": 0,
+            "passivePerception": 0,
+            "initiative": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "spellSaveDc": 0,
+            "armorClass": 0,
+            "attackRollMode": "normal",
+            "attack": 0,
+            "bonusDamageFormula": ""
+          },
+          "requirements": "",
+          "aiInstructions": "",
+          "enemyMechanics": {
+            "savingThrowDisadvantageAttributes": [],
+            "skill": 0,
+            "bonusDamageFormula": "",
+            "armorClass": 0,
+            "savingThrow": 0,
+            "movement": 0,
+            "spellAttack": 0,
+            "initiative": 0,
+            "savingThrowAdvantageAttributes": [],
+            "maximumHitPoints": 0,
+            "damage": 0,
+            "spellSaveDc": 0,
+            "attack": 0,
+            "passivePerception": 0,
+            "combatStartTemporaryHitPoints": 0,
+            "attackRollMode": "normal"
+          },
+          "duration": "",
+          "name": "Aktive Form",
+          "active": false,
+          "enabled": false,
+          "description": "",
+          "trigger": "",
+          "allyMechanics": {
+            "savingThrow": 0,
+            "spellAttack": 0,
+            "bonusDamageFormula": "",
+            "skill": 0,
+            "combatStartTemporaryHitPoints": 0,
+            "attack": 0,
+            "attackRollMode": "normal",
+            "movement": 0,
+            "maximumHitPoints": 0,
+            "savingThrowDisadvantageAttributes": [],
+            "initiative": 0,
+            "passivePerception": 0,
+            "damage": 0,
+            "spellSaveDc": 0,
+            "armorClass": 0,
+            "savingThrowAdvantageAttributes": []
+          }
+        }
+      },
+      "templateSelections": {
+        "schemaVersion": 1,
+        "ancestryId": "cenyr",
+        "attributeMethod": "free",
+        "classId": "magier",
+        "backgroundId": "gelehrter",
+        "appliedAt": "2026-08-06T22:54:29.915Z"
+      },
+      "savingThrows": [
+        {
+          "proficient": false,
+          "attributeKey": "strength",
+          "expertise": false,
+          "bonus": 0
+        },
+        {
+          "attributeKey": "dexterity",
+          "expertise": false,
+          "bonus": 0,
+          "proficient": false
+        },
+        {
+          "attributeKey": "constitution",
+          "bonus": 0,
+          "expertise": false,
+          "proficient": false
+        },
+        {
+          "attributeKey": "intelligence",
+          "proficient": true,
+          "expertise": false,
+          "bonus": 0
+        },
+        {
+          "proficient": true,
+          "attributeKey": "wisdom",
+          "expertise": false,
+          "bonus": 0
+        },
+        {
+          "attributeKey": "charisma",
+          "expertise": false,
+          "bonus": 0,
+          "proficient": false
+        }
+      ],
+      "resources": [
+        {
+          "notes": "",
+          "maximum": 1,
+          "category": "",
+          "scope": "persistent",
+          "recovery": "manual",
+          "icon": "",
+          "name": "Inspiration",
+          "id": "inspiration",
+          "current": 0
+        },
+        {
+          "recovery": "day",
+          "notes": "",
+          "maximum": 45,
+          "id": "mana-focus",
+          "scope": "persistent",
+          "name": "Mana",
+          "icon": "",
+          "category": "magic",
+          "current": 45
+        },
+        {
+          "maximum": 0,
+          "recovery": "day",
+          "name": "Fokus",
+          "scope": "persistent",
+          "icon": "",
+          "current": 0,
+          "id": "focus",
+          "category": "focus",
+          "notes": ""
+        },
+        {
+          "notes": "",
+          "recovery": "day",
+          "maximum": 0,
+          "scope": "persistent",
+          "id": "celestial-points",
+          "current": 0,
+          "category": "celestial",
+          "name": "Celestiale Punkte",
+          "icon": ""
+        },
+        {
+          "notes": "",
+          "maximum": 0,
+          "id": "infernal-points",
+          "category": "infernal",
+          "scope": "persistent",
+          "recovery": "day",
+          "name": "Infernale Punkte",
+          "icon": "",
+          "current": 0
+        },
+        {
+          "id": "pact-points",
+          "current": 0,
+          "icon": "",
+          "name": "Paktpunkte",
+          "category": "pact",
+          "notes": "",
+          "recovery": "day",
+          "maximum": 0,
+          "scope": "persistent"
+        },
+        {
+          "maximum": 1,
+          "recovery": "scene",
+          "scope": "comment",
+          "name": "Aktion",
+          "icon": "./public/assets/combat-profile-icons/action.png",
+          "id": "action",
+          "notes": "Wird für jeden neuen Gesamtkommentar aufgefüllt.",
+          "current": 1,
+          "category": "action"
+        },
+        {
+          "scope": "comment",
+          "recovery": "scene",
+          "current": 1,
+          "notes": "Wird für jeden neuen Gesamtkommentar aufgefüllt.",
+          "maximum": 1,
+          "category": "action",
+          "id": "bonus-action",
+          "icon": "./public/assets/combat-profile-icons/bonus-action.png",
+          "name": "Bonusaktion"
+        },
+        {
+          "maximum": 1,
+          "id": "reaction",
+          "icon": "./public/assets/combat-profile-icons/reaction.png",
+          "name": "Reaktion",
+          "category": "action",
+          "scope": "comment",
+          "recovery": "scene",
+          "current": 1,
+          "notes": "Wird für jeden neuen Gesamtkommentar aufgefüllt."
+        },
+        {
+          "name": "Besondere Aktion",
+          "notes": "",
+          "icon": "./public/assets/combat-profile-icons/special-action.png",
+          "current": 2,
+          "category": "action",
+          "recovery": "day",
+          "id": "special-action",
+          "maximum": 2,
+          "scope": "persistent"
+        },
+        {
+          "maximum": 0,
+          "recovery": "day",
+          "name": "Aura-Fokuspunkt",
+          "notes": "",
+          "icon": "./public/assets/combat-profile-icons/aura-focus.png",
+          "id": "aura-focus",
+          "paymentRole": "universal-substitute",
+          "category": "action",
+          "scope": "persistent",
+          "current": 0
+        },
+        {
+          "id": "spell-slot-1",
+          "recovery": "long-rest",
+          "notes": "Wird von Zaubern des I. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "maximum": 1,
+          "name": "Zauberplatz I",
+          "icon": "",
+          "current": 1,
+          "scope": "persistent",
+          "category": "spell-slot",
+          "spellLevel": 1
+        },
+        {
+          "recovery": "long-rest",
+          "current": 1,
+          "scope": "persistent",
+          "spellLevel": 2,
+          "notes": "Wird von Zaubern des II. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "id": "spell-slot-2",
+          "name": "Zauberplatz II",
+          "maximum": 1,
+          "icon": "",
+          "category": "spell-slot"
+        },
+        {
+          "icon": "",
+          "name": "Zauberplatz III",
+          "maximum": 1,
+          "id": "spell-slot-3",
+          "category": "spell-slot",
+          "scope": "persistent",
+          "spellLevel": 3,
+          "current": 1,
+          "recovery": "long-rest",
+          "notes": "Wird von Zaubern des III. Grades verbraucht und durch eine lange Rast aufgefüllt."
+        },
+        {
+          "current": 0,
+          "spellLevel": 4,
+          "id": "spell-slot-4",
+          "icon": "",
+          "name": "Zauberplatz IV",
+          "category": "spell-slot",
+          "notes": "Wird von Zaubern des IV. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "recovery": "long-rest",
+          "maximum": 0,
+          "scope": "persistent"
+        },
+        {
+          "spellLevel": 5,
+          "current": 0,
+          "category": "spell-slot",
+          "notes": "Wird von Zaubern des V. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "name": "Zauberplatz V",
+          "icon": "",
+          "id": "spell-slot-5",
+          "recovery": "long-rest",
+          "scope": "persistent",
+          "maximum": 0
+        },
+        {
+          "spellLevel": 6,
+          "recovery": "long-rest",
+          "notes": "Wird von Zaubern des VI. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "maximum": 0,
+          "name": "Zauberplatz VI",
+          "icon": "",
+          "current": 0,
+          "scope": "persistent",
+          "category": "spell-slot",
+          "id": "spell-slot-6"
+        },
+        {
+          "scope": "persistent",
+          "maximum": 0,
+          "recovery": "long-rest",
+          "id": "spell-slot-7",
+          "notes": "Wird von Zaubern des VII. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "category": "spell-slot",
+          "current": 0,
+          "icon": "",
+          "name": "Zauberplatz VII",
+          "spellLevel": 7
+        },
+        {
+          "category": "spell-slot",
+          "id": "spell-slot-8",
+          "scope": "persistent",
+          "maximum": 0,
+          "current": 0,
+          "notes": "Wird von Zaubern des VIII. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "name": "Zauberplatz VIII",
+          "icon": "",
+          "spellLevel": 8,
+          "recovery": "long-rest"
+        },
+        {
+          "icon": "",
+          "name": "Zauberplatz IX",
+          "maximum": 0,
+          "category": "spell-slot",
+          "spellLevel": 9,
+          "notes": "Wird von Zaubern des IX. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "recovery": "long-rest",
+          "current": 0,
+          "id": "spell-slot-9",
+          "scope": "persistent"
+        },
+        {
+          "maximum": 0,
+          "category": "spell-slot",
+          "name": "Zauberplatz X",
+          "icon": "",
+          "scope": "persistent",
+          "recovery": "long-rest",
+          "current": 0,
+          "spellLevel": 10,
+          "notes": "Wird von Zaubern des X. Grades verbraucht und durch eine lange Rast aufgefüllt.",
+          "id": "spell-slot-10"
+        }
+      ],
+      "proficiencies": {
+        "languages": [],
+        "tools": [
+          "Schreibzeug und Kopierwerkzeug",
+          "Arkane Fokusinstrumente"
+        ],
+        "weapons": [
+          "simple"
+        ],
+        "notes": "",
+        "armor": []
+      },
+      "weapons": [
+        {
+          "auraBypass": {
+            "resourceId": "",
+            "allowed": true,
+            "cost": 1
+          },
+          "weaponType": "unarmed",
+          "training": "simple",
+          "aiInstructions": "",
+          "id": "default-unarmed-melee",
+          "costs": [
+            {
+              "resourceId": "action",
+              "scope": "comment",
+              "id": "activation-action",
+              "name": "Aktion",
+              "amount": 1
+            }
+          ],
+          "name": "Nahkampf",
+          "properties": "Schlicht · simpel · immer verfügbar",
+          "ammunition": null,
+          "damageType": "Wucht",
+          "versatileDamageFormula": "",
+          "image": "",
+          "damageFormula": "1d4",
+          "requirements": "",
+          "attackAttribute": "strength",
+          "range": "Nahkampf",
+          "equipped": false,
+          "activationType": "action",
+          "damageBonus": 0,
+          "inventoryItemId": "",
+          "attackBonus": 0,
+          "notes": "Grundlegender waffenloser Nahkampfangriff.",
+          "effects": [],
+          "weaponProfileId": "",
+          "proficient": true
+        }
+      ],
+      "hitPoints": {
+        "averagePerLevelOverride": null,
+        "current": 25,
+        "hitDie": 6,
+        "vitality": {
+          "overrideAnchor": {
+            "base": 20,
+            "bonus": 5,
+            "vitality": 5
+          },
+          "legacyIncrease": 5,
+          "version": 1
+        },
+        "temporary": 0,
+        "maximumOverride": 35
+      },
+      "attributes": [
+        {
+          "score": 9,
+          "modifierOverride": null,
+          "shortLabel": "KRF",
+          "key": "strength",
+          "label": "Kraft"
+        },
+        {
+          "modifierOverride": null,
+          "key": "dexterity",
+          "label": "Geschick",
+          "shortLabel": "GES",
+          "score": 11
+        },
+        {
+          "label": "Konstitution",
+          "modifierOverride": null,
+          "shortLabel": "KON",
+          "score": 8,
+          "key": "constitution"
+        },
+        {
+          "score": 20,
+          "shortLabel": "INT",
+          "key": "intelligence",
+          "label": "Intelligenz",
+          "modifierOverride": null
+        },
+        {
+          "modifierOverride": null,
+          "shortLabel": "WEI",
+          "score": 15,
+          "key": "wisdom",
+          "label": "Weisheit"
+        },
+        {
+          "label": "Charisma",
+          "shortLabel": "CHA",
+          "score": 18,
+          "modifierOverride": null,
+          "key": "charisma"
+        }
+      ],
+      "classTraining": {
+        "selections": [],
+        "schemaVersion": 2,
+        "curriculumId": "",
+        "techniqueSelections": []
+      },
+      "armorItems": [],
+      "defenseBalanceVersion": 1
+    }
+  }
+}

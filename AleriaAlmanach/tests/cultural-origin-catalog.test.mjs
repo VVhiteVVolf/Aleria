@@ -66,7 +66,13 @@ test('all origin selections supply exactly one bonus package and suggestions wit
     assert.deepEqual(result.profile.weapons, original.weapons);
     assert.equal(result.profile.techniques.length, 0);
     assert.ok(result.profile.skills.every(skill => skill.proficiency === 'none'));
-    assert.ok(result.profile.quirks.filter(quirk => quirk.id.startsWith(`starter-ancestry-${origin.id}-`)).every(quirk => quirk.icon === origin.icon));
+    const traits = result.profile.quirks.filter(quirk => quirk.id.startsWith(`starter-ancestry-${origin.id}-`));
+    assert.deepEqual(traits.map(trait => trait.name), origin.culturalTraits);
+    assert.equal(new Set(traits.map(trait => trait.icon)).size, traits.length);
+    for (const trait of traits) {
+      assert.notEqual(trait.icon, origin.icon);
+      assert.match(trait.icon, /character-icons\/traits\/.+\.webp$/);
+    }
     const reopened = createCharacterCreationDraft(result.profile);
     assert.deepEqual(getCreationFinalAttributes(reopened), final, origin.id);
   }

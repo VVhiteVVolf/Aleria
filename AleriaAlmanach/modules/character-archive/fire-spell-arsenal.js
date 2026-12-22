@@ -3,19 +3,12 @@
 // (combat-profile-model.js) gehalten, damit er unveraendert in profile.magic.spells landet,
 // sobald ihn ein Spieler ueber "+ Zauber" -> Archiv aus dem Charakterbogen uebernimmt.
 // manaCost/slotResourceId werden dort ohnehin aus level neu berechnet, deshalb hier bewusst 0/''.
-// Icons bleiben grossteils leer: getAutomaticEntryIconSource (combat-entry-icons.js) erkennt
-// "Feuer"/damageType automatisch und waehlt OB-icon-Fire.png. Die zwei Sonderfaelle
-// (Beschwoerung, Abwehr) bekommen ein passenderes eigenes Oblivion-Icon.
-
-// Relativ zur AleriaAlmanach.html-Seite (Konvention aus bestehenden Freitext-Icon-Feldern, siehe
-// z.B. Biographie-Fertigkeiten-Icons "../IconOrdner/Traits Icon/..."), NICHT relativ zu einem Modul -
-// entry.icon wird von getCombatEntryIconPresentation() unveraendert als <img src> uebernommen.
-const OBLIVION_ICON_ROOT = '../IconOrdner/Zauber Icons/Oblivion Style';
+import { getCharacterIconArt } from '../combat/character-icon-art.js';
 
 function fireSpell(overrides) {
   return {
     school: 'Zerstörung',
-    icon: '',
+    icon: getCharacterIconArt('spell', overrides),
     manaCost: 0,
     slotResourceId: '',
     slotCost: 1,
@@ -152,7 +145,6 @@ export const FIRE_SPELL_ARSENAL = Object.freeze([
     id: 'flammendiener-beschwoeren',
     name: 'Flammendiener beschwören',
     level: 4,
-    icon: `${OBLIVION_ICON_ROOT}/OB-icon-Summonflameatronach.png`,
     activationType: 'action',
     resolutionType: 'automatic',
     range: 'Nahbereich, 9 m',
@@ -184,7 +176,6 @@ export const FIRE_SPELL_ARSENAL = Object.freeze([
     id: 'flammenschild-der-vergeltung',
     name: 'Flammenschild der Vergeltung',
     level: 5,
-    icon: `${OBLIVION_ICON_ROOT}/OB-icon-Fireshield.png`,
     activationType: 'reaction',
     resolutionType: 'automatic',
     range: 'Selbst',

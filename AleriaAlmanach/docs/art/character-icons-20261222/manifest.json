@@ -1,0 +1,3120 @@
+{
+  "version": 1,
+  "date": "2026-12-22",
+  "generator": "Built-in ImageGen",
+  "output": "AleriaAlmanach/public/assets/character-icons",
+  "format": "WebP mit Alpha",
+  "full": 256,
+  "thumbnail": 96,
+  "styleSources": {
+    "round": "diagnostics/creation-icons-20261106/backgrounds/unique-traits-image-jobs.json",
+    "square": "AleriaAlmanach/docs/art/combat-technique-icons/manifest.json",
+    "spell": "Magie/docs/zauberausbau-20261221/gewalten.json"
+  },
+  "sheets": [
+    {
+      "key": "praegung",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: red-haired strong knight in polished plate with a scarlet mantle raising a golden chalice; an open illuminated book beneath a small golden crown and luminous temple windows; joyful auburn-haired woman bard singing and strumming a lute, golden spotlight; green-hooded elf with a bird perched on a finger.\nRow 2 from left to right: two wrists with bronze arm rings clasp each other in oath; blond northern warrior grimacing against gusts of icy wind; miner inspecting a sparkling violet crystal by lantern light; farmer with a pitchfork and yellow sheaf of wheat.\nRow 3 from left to right: ledger with wooden counting beads and stacked crates; hooded messenger running with a sealed letter; smiling blue-clad townsman greeting a neighbor at a timbered window; sailor hands tying a thick rope knot against blue sea.\nRow 4 from left to right: a silvery trout leaping at a hook over a blue wave; barmaid carrying foaming tankards; bespectacled scholar over an open tome; silver scales of justice above a court scroll.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-5381dab8-aa6a-4d45-999c-16f6738436ae.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/praegung.png",
+      "sourceSha256": "6f07c0f130a4f80b8b82f42ceb467a7f1d07f0b012b4352a1de28031a0b58a99",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Cenyri Kultur",
+          "subject": "red-haired strong knight in polished plate with a scarlet mantle raising a golden chalice",
+          "path": "traits/cenyri-kultur",
+          "index": 0,
+          "full": "4a83c4fbccdce8affdfeedf8f97ce2f5411f5574dc2c45353f7c29a1500b2850",
+          "thumbnail": "b8832e6464b1385f99c4cb49709d51761c28af26061b5d5649dca6469c4f57ee"
+        },
+        {
+          "name": "Höfische und religiöse Prägung",
+          "subject": "an open illuminated book beneath a small golden crown and luminous temple windows",
+          "path": "traits/hoefische-und-religioese-praegung",
+          "index": 1,
+          "full": "6b5e83e61a8bda6684cdc9f01c9888882eb0d5a136cbfc0d41fc7327f60560f8",
+          "thumbnail": "cfeade08227ac5a1a8e22d06364807a5ac5cbf04abb583ae718db016d09854c1"
+        },
+        {
+          "name": "Bühnenerfahrung und Publikumsgespür",
+          "subject": "joyful auburn-haired woman bard singing and strumming a lute, golden spotlight",
+          "path": "traits/buehnenerfahrung-und-publikumsgespuer",
+          "index": 2,
+          "full": "251a4d6402281393421bc6bbccf6aaee31f3c1568aa134287a5b6b4dd92e7a74",
+          "thumbnail": "c2182eade3df3a3ed8d5886bea2f438c5cced32739fcd05c96a9a5b8ae157d94"
+        },
+        {
+          "name": "Albische Naturverbundenheit",
+          "subject": "green-hooded elf with a bird perched on a finger",
+          "path": "traits/albische-naturverbundenheit",
+          "index": 3,
+          "full": "3f8fa32da54c4899e4659abd539f912696d206b3e0689ba7f1f5d277c2b0dc01",
+          "thumbnail": "e36524da5eb90e1af9089b125cd19c6d6b386775273586e3bb6ccbaa7901655b"
+        },
+        {
+          "name": "Aldrimarische Gefolgschaftstreue",
+          "subject": "two wrists with bronze arm rings clasp each other in oath",
+          "path": "traits/aldrimarische-gefolgschaftstreue",
+          "index": 4,
+          "full": "64b8201d22f355bb4be5dd01ff565b76956ae5edcfdf808242317eba541d3e50",
+          "thumbnail": "76c2d8e30c99dc8a503e7712e513cdf00de05f715edd4821a043d0c31d2a2d56"
+        },
+        {
+          "name": "Aldrimarische Widerstandskraft",
+          "subject": "blond northern warrior grimacing against gusts of icy wind",
+          "path": "traits/aldrimarische-widerstandskraft",
+          "index": 5,
+          "full": "0191cc90fe811d945f40b2b79216b3b58be1ec825d699669bd93845af66126dd",
+          "thumbnail": "899017ae9d4db9ae82b1023153107873ed8f2a3597aca2c8039afb03b7599d24"
+        },
+        {
+          "name": "Arbeit unter Tage und prüfender Blick",
+          "subject": "miner inspecting a sparkling violet crystal by lantern light",
+          "path": "traits/arbeit-unter-tage-und-pruefender-blick",
+          "index": 6,
+          "full": "e734f8ee71242465dc8eeb43264084665a1cbee879152aa1bbc5eeed57fab02e",
+          "thumbnail": "b1798a748b81f75c06d7509b6db16625af906f7308d43166d16dbd419e714478"
+        },
+        {
+          "name": "Bäuerliche Zähigkeit und Bodenständigkeit",
+          "subject": "farmer with a pitchfork and yellow sheaf of wheat",
+          "path": "traits/baeuerliche-zaehigkeit-und-bodenstaendigkeit",
+          "index": 7,
+          "full": "7e7dd1cca90504293c2c15ae88b40d615e23c3c0d3b969bf95dcc8c59205fe6e",
+          "thumbnail": "98885afb20c114f9812320077723f371ae6a32b96db5ae69f1959485388d9e7d"
+        },
+        {
+          "name": "Bestandsführung und organisatorische Praxis",
+          "subject": "ledger with wooden counting beads and stacked crates",
+          "path": "traits/bestandsfuehrung-und-organisatorische-praxis",
+          "index": 8,
+          "full": "d91d7ea62b00d58e6f07179e6abf08c74c9a068f48f76d46b2debe6ef6833fae",
+          "thumbnail": "9405fdbcac583774282b0258ff4b601f03b573c836cf1b66c9bed20671c00ea6"
+        },
+        {
+          "name": "Botengänge und Wegekenntnis",
+          "subject": "hooded messenger running with a sealed letter",
+          "path": "traits/botengaenge-und-wegekenntnis",
+          "index": 9,
+          "full": "4f4156c7a4317da70e26410d1c0bca7ba44172b573afc769b4f533d390768dcc",
+          "thumbnail": "79e176366fb7718e83f0555e22dae0e4857e5c500ddbb745549a75886d188bc7"
+        },
+        {
+          "name": "Bürgerlicher Alltag und Nachbarschaftserfahrung",
+          "subject": "smiling blue-clad townsman greeting a neighbor at a timbered window",
+          "path": "traits/buergerlicher-alltag-und-nachbarschaftserfahrung",
+          "index": 10,
+          "full": "832d97c30080ffa99d9030a5df9955dfab7924c4d4d151aa802aa309bedcba44",
+          "thumbnail": "65259222346253b66e025d6a98c9107e9979df55d347b65aecfba8b98c7a6fde"
+        },
+        {
+          "name": "Decksroutine und sichere Hand am Tau",
+          "subject": "sailor hands tying a thick rope knot against blue sea",
+          "path": "traits/decksroutine-und-sichere-hand-am-tau",
+          "index": 11,
+          "full": "812537496cf8067dbb526f555e6af34095b1740d548658f98be7a5089784c26d",
+          "thumbnail": "5d2d57cdf9516bd6ff232bc8fd4ced5a8b6f11f8d88f2dfb12714dc5fde5f28c"
+        },
+        {
+          "name": "Fangpraxis und Gewässerkenntnis",
+          "subject": "a silvery trout leaping at a hook over a blue wave",
+          "path": "traits/fangpraxis-und-gewaesserkenntnis",
+          "index": 12,
+          "full": "76d6c7c4bcb6430a8f6ae229a53afe45bfe0882eadf524fb7abc92b4d36b607d",
+          "thumbnail": "d8aac47a35ce947900bb89382c3f408ac60500d2f33d11195867c084d5228ecb"
+        },
+        {
+          "name": "Gastwirtschaft und Umgang mit Gästen",
+          "subject": "barmaid carrying foaming tankards",
+          "path": "traits/gastwirtschaft-und-umgang-mit-gaesten",
+          "index": 13,
+          "full": "88b01c7d92db2277b276b6bc4979163ba658a201f96a0645b0ca315f22dbc956",
+          "thumbnail": "f828c6879f17b86bfef1639dc420ac3d43bcef0c9da01451000cad3b1ef4448e"
+        },
+        {
+          "name": "Gelehrtes Grundwissen",
+          "subject": "bespectacled scholar over an open tome",
+          "path": "traits/gelehrtes-grundwissen",
+          "index": 14,
+          "full": "65c58f10eacf7cbb812a27fa2f1a87301b71bf253ee27cd43b1830534af51bf9",
+          "thumbnail": "0ae5637b9cd514088b62f810b90dbdf46102b8d8f1fc10c7bee0f47a20914058"
+        },
+        {
+          "name": "Gerichtsroutine und sorgfältige Aufnahme von Aussagen",
+          "subject": "silver scales of justice above a court scroll",
+          "path": "traits/gerichtsroutine-und-sorgfaeltige-aufnahme-von-aussagen",
+          "index": 15,
+          "full": "3d0d7b0f436565eb796e98cae40b97638246b676f730525e54bf881c1dde916c",
+          "thumbnail": "f689b94413aa82b564005d63b3280d8aa6c918ead90ce056f67f8da90bf9227f"
+        }
+      ]
+    },
+    {
+      "key": "berufe",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: chestnut draft horse in harness and wagon wheel; maid holding a polished copper tray and teapot; smuggler in dark hood concealing a pouch behind a crate; woolly white sheep and curved shepherd crook.\nRow 2 from left to right: hunter kneels to inspect a large paw print; coin purse spilling golden coins into a trader's palm; young acolyte holding a lit candle before an arched temple window; healer carefully examining patient's wrist with two fingertips.\nRow 3 from left to right: iron cauldron bubbling with carrot and stirring spoon; green sprig in a stone mortar with pestle; two dignitaries talking across a table in profile; noble knight kneeling with sword held upright in both hands.\nRow 4 from left to right: burly worker carrying a heavy sack on shoulder; a feather quill dipping into an ink pot beside curled scroll; scarred veteran wearing chainmail hood, a coin in his teeth; clever young adult street rogue with cap looking around a brick corner.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-a13dcc68-2a49-4723-a1e4-5399aba834d4.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/berufe.png",
+      "sourceSha256": "d9d3e041c96efa1b5eb9643f6015122ed206a0673d617f3ddee7f6eb54fd04d4",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Gespannführung und Straßenerfahrung",
+          "subject": "chestnut draft horse in harness and wagon wheel",
+          "path": "traits/gespannfuehrung-und-strassenerfahrung",
+          "index": 0,
+          "full": "5a402ddc42f725ac22d3e8404fadaa6489a4fbe77692245432d07b0bc8360abe",
+          "thumbnail": "ddfbe1410797d1662bb185ab6c2313f0e529a83cca64030fdfcb2a26a7cc8d53"
+        },
+        {
+          "name": "Haushaltsroutine und aufmerksamer Dienst",
+          "subject": "maid holding a polished copper tray and teapot",
+          "path": "traits/haushaltsroutine-und-aufmerksamer-dienst",
+          "index": 1,
+          "full": "172df7d8c1b8f5dde605918aa3750143f1c75f686ddfdb152dedf99c7ee1a005",
+          "thumbnail": "0d47cb8329735659230f7d5575ccfbb0c3471e7492d2d30cb063f41b4decaf3c"
+        },
+        {
+          "name": "Heimlicher Warenverkehr",
+          "subject": "smuggler in dark hood concealing a pouch behind a crate",
+          "path": "traits/heimlicher-warenverkehr",
+          "index": 2,
+          "full": "02d97259109afc3390266c7b9727802523dbfdf54bcbec45ca16a4826979b2d7",
+          "thumbnail": "b90abe554f113d0fec93131fd0ebe67eb874d625b95ce23064afb3f9575c2f96"
+        },
+        {
+          "name": "Herdenpflege und wachsamer Weideblick",
+          "subject": "woolly white sheep and curved shepherd crook",
+          "path": "traits/herdenpflege-und-wachsamer-weideblick",
+          "index": 3,
+          "full": "265f6ea96196d7b0156648c48bb9c67bc1ecb032269853a883966b34426b9185",
+          "thumbnail": "ff882e8802c6e6e3777d6f7dd8ca82ece20176775409159966e0c764a55868c4"
+        },
+        {
+          "name": "Jagd- und Fährtengespür",
+          "subject": "hunter kneels to inspect a large paw print",
+          "path": "traits/jagd-und-faehrtengespuer",
+          "index": 4,
+          "full": "3cf72fca17654dc8eefdf26a897546e41a38f7e8167d97bbf49cff8595a972c0",
+          "thumbnail": "f472d5bddc9f1f9284df2ae193965c1e744a5fbe82fc0646400e889005dababe"
+        },
+        {
+          "name": "Kaufmännische Erfahrung",
+          "subject": "coin purse spilling golden coins into a trader's palm",
+          "path": "traits/kaufmaennische-erfahrung",
+          "index": 5,
+          "full": "8d0498faae0339bc8f1e120d1d55c45d1581314de37d7998a651f02bcf791701",
+          "thumbnail": "8725d5e82fa8defc8fa94ae8e2ff3f3ac23bfb631d3dc30686ae0d102726f12b"
+        },
+        {
+          "name": "Kirchliche Erziehung",
+          "subject": "young acolyte holding a lit candle before an arched temple window",
+          "path": "traits/kirchliche-erziehung",
+          "index": 6,
+          "full": "444ae439e7bbe4b180a44f42ee621f6088f9dd02cb402576044989a560b89518",
+          "thumbnail": "dbbe213b55fed0261cfee9d8fe9d50c733b8d891c1f001cc0009a2c1db5cb2ac"
+        },
+        {
+          "name": "Krankenpflege und ruhige Untersuchung",
+          "subject": "healer carefully examining patient's wrist with two fingertips",
+          "path": "traits/krankenpflege-und-ruhige-untersuchung",
+          "index": 7,
+          "full": "91769031acaf5750e51c8b81cb15d23d207a383a46fd5e0168132b2007eb735c",
+          "thumbnail": "205e046a346901056973002e09a61936deb563c0d6c43a42f3f64aa566c31de0"
+        },
+        {
+          "name": "Küchenpraxis und Zutatenkenntnis",
+          "subject": "iron cauldron bubbling with carrot and stirring spoon",
+          "path": "traits/kuechenpraxis-und-zutatenkenntnis",
+          "index": 8,
+          "full": "51b0015a2963ab7da3b12307d90616c6bc5d86ecec654c9c814bffe08f54561c",
+          "thumbnail": "1abad911a73856e04577c67549ded4e7b8d7a2ba41ec15c7052137462367c70e"
+        },
+        {
+          "name": "Pflanzenkenntnis und Kräuterpraxis",
+          "subject": "green sprig in a stone mortar with pestle",
+          "path": "traits/pflanzenkenntnis-und-kraeuterpraxis",
+          "index": 9,
+          "full": "d0100c431b815335e4d061b15751367e0b43e795416aea1e04b8102c9839c48d",
+          "thumbnail": "5221ffa00cbc57b4af5e62469eee4bac6761ada02c9a29c935d17ca197e11a78"
+        },
+        {
+          "name": "Politische Verantwortung und Verhandlungspraxis",
+          "subject": "two dignitaries talking across a table in profile",
+          "path": "traits/politische-verantwortung-und-verhandlungspraxis",
+          "index": 10,
+          "full": "8dde1c8dda58cb726e3a7224b9ffb058162e99d62bf76444de6f1f74bc8a6d5b",
+          "thumbnail": "4aa34f99bbdc85f97647f6e9f1c9100c97fcbdb47830bd9c23e9efce27c27f15"
+        },
+        {
+          "name": "Ritterliche Herkunft und Standespflicht",
+          "subject": "noble knight kneeling with sword held upright in both hands",
+          "path": "traits/ritterliche-herkunft-und-standespflicht",
+          "index": 11,
+          "full": "10cf76c98f24224167016a26b579465b47896381a4692521403dfc52a99d0c19",
+          "thumbnail": "ecf01f9814ee70414e95cd64883d0a62cf93952493b4342d9c8b16b1d8e1fc0d"
+        },
+        {
+          "name": "Routine in körperlicher Alltagsarbeit",
+          "subject": "burly worker carrying a heavy sack on shoulder",
+          "path": "traits/routine-in-koerperlicher-alltagsarbeit",
+          "index": 12,
+          "full": "9c42c4849cdb5e685fa2f1d989161b1bc1b894d3dabe9f7141900abbc18cfa35",
+          "thumbnail": "e660b4214ed86382c6d6ead5241ff009dc9adb5ff2081d03f7d2180b32b53991"
+        },
+        {
+          "name": "Schrift- und Aktenpraxis",
+          "subject": "a feather quill dipping into an ink pot beside curled scroll",
+          "path": "traits/schrift-und-aktenpraxis",
+          "index": 13,
+          "full": "7b0dc43a1ec7aba2e391171a194dd9a63065f196232e705f546b95d1c61cac4f",
+          "thumbnail": "c7f589d66f96a11d7f7b2e3ce5f48ce5dbb426f9d44eeeb32cf622d7d4174cfd"
+        },
+        {
+          "name": "Söldnerhärte",
+          "subject": "scarred veteran wearing chainmail hood, a coin in his teeth",
+          "path": "traits/soeldnerhaerte",
+          "index": 14,
+          "full": "fa2ff86e3be76c6db884ffacce5dae6163fe24985b4dda1387ec636138d914c5",
+          "thumbnail": "09dd83b31aaa962677fd97a2d37de80313e9b0fd44cf3709f5b365572168a04f"
+        },
+        {
+          "name": "Straßenschläue",
+          "subject": "clever young adult street rogue with cap looking around a brick corner",
+          "path": "traits/strassenschlaeue",
+          "index": 15,
+          "full": "a11e809a0a5422140d44a3cb3ce36257d4e13164ad74deeade8eb94c212cf838",
+          "thumbnail": "9b559aff32da2af51c2e020c12811e017f1561e3122eb8e7adacadbe5701681d"
+        }
+      ]
+    },
+    {
+      "key": "herkunft",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: farmer stroking a bay mare in a wheat field; elf huntress nose to nose with a fawn; copper haired elf priest lifting a small sacred flame in a bowl; elf woman with long blue braid next to leaping river fish.\nRow 2 from left to right: elf scout with a pack hiking up mountain path; antlered elf druid cradles a luminous sapling; muscular elf fighter lifting an iron-tipped spear; elf traveler with a rolled map pointing toward pine forest.\nRow 3 from left to right: elf paddler in a canoe on a winding river; elf with long silver hair wearing a golden leaf crown holding a holy book; radiant golden sun streaming through boughs of a white tree; elf herbalist collecting red mushrooms in misty swampland.\nRow 4 from left to right: elf watcher scanning cliffs over the blue sea with gull; helmeted imperial cavalry officer on white horse; gold scale weighing a gold nugget against a coin; red robed guild speaker addressing listeners in front of temple.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-48382e8e-10c4-41f0-aa7e-6610312ce97e.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/herkunft.png",
+      "sourceSha256": "ea83bfd9ec3b3b36570880adb1a8715de6a13862030a7aac585080645463dba1",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Kulturelle Prägung · Aeldrunmar",
+          "subject": "farmer stroking a bay mare in a wheat field",
+          "path": "traits/kulturelle-praegung-aeldrunmar",
+          "index": 0,
+          "full": "49d7fbd77131edc8eef18aa28ec5cc6a4311ae8da8a3dc44692d2dc10c3f2293",
+          "thumbnail": "31003a6f67db82824ae7b6b3851a6a4581a1d452a882d598507b6fbca88e846d"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Aislearneach",
+          "subject": "elf huntress nose to nose with a fawn",
+          "path": "traits/kulturelle-praegung-alben-aus-aislearneach",
+          "index": 1,
+          "full": "726c3ed8b31ca24e56dc7d5d985945e10aeaf7ab987bbc0b99117ca5a7b122dd",
+          "thumbnail": "9312a22873d1838ce93a7eda871409bd59d9ba404173505a1b46bca02166d53f"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Blaithneach",
+          "subject": "copper haired elf priest lifting a small sacred flame in a bowl",
+          "path": "traits/kulturelle-praegung-alben-aus-blaithneach",
+          "index": 2,
+          "full": "8266e3f76b35245e31dac93aebb8481291b7c8e752d09c86dda64a53bda3786e",
+          "thumbnail": "735c95b45099c10b9a2d281d332cfbf42b2481ae5b30a14f63982684da7bb65b"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Ceitheach",
+          "subject": "elf woman with long blue braid next to leaping river fish",
+          "path": "traits/kulturelle-praegung-alben-aus-ceitheach",
+          "index": 3,
+          "full": "a761dba53ec39f253068471710a07a8acad22b192779d1451260472d0afb30f4",
+          "thumbnail": "5db422a38a03440fc58d786028a01e6b1e0578d600e3e78c249803f1a882a360"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Deitheach",
+          "subject": "elf scout with a pack hiking up mountain path",
+          "path": "traits/kulturelle-praegung-alben-aus-deitheach",
+          "index": 4,
+          "full": "982caa6a0141704c4e2baaf461abecf637c3a80ac9b41d366a3a7cc98b3a8547",
+          "thumbnail": "6ac5d9ee2c3f1fac0c64e3bbb910eca5c847c7651b3f481be32bb6364fe04fa3"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus dem Hain der Druiden",
+          "subject": "antlered elf druid cradles a luminous sapling",
+          "path": "traits/kulturelle-praegung-alben-aus-dem-hain-der-druiden",
+          "index": 5,
+          "full": "ed88651e45b51f4de346f0382f6d8948f653ee7e734db62e3bee05c73d12d17f",
+          "thumbnail": "991eaed29461e673d44f6b6332e2300824af7d04cf11457bddac93fbb7a1d908"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Dunfal",
+          "subject": "muscular elf fighter lifting an iron-tipped spear",
+          "path": "traits/kulturelle-praegung-alben-aus-dunfal",
+          "index": 6,
+          "full": "b57e6bef7c49ea2debba13c8286aadd85f3d336e9a8bba1cc441ea9a94d01b65",
+          "thumbnail": "03fd1eff08594967963eb315a588b1219f81dca444e1b63eec4f7cb23211cff9"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Faelaorn",
+          "subject": "elf traveler with a rolled map pointing toward pine forest",
+          "path": "traits/kulturelle-praegung-alben-aus-faelaorn",
+          "index": 7,
+          "full": "133236c96596424b37170e180882ba550f94a37bebfe4bd5fd8e4a81970a5e3a",
+          "thumbnail": "a037e96035cb550eab4be8c6e7043cd4e094520d2da15983454e9c9933e0a2ca"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Iathneach",
+          "subject": "elf paddler in a canoe on a winding river",
+          "path": "traits/kulturelle-praegung-alben-aus-iathneach",
+          "index": 8,
+          "full": "aa6efbec0dee399a22b07332374d45e3b0f5f8442fdb67834e2225bd84ae4961",
+          "thumbnail": "6c32e130728589acd03d1a1c6c5bd81f86e4d5e746ee5af3a899d628cb9d492f"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Leitheach",
+          "subject": "elf with long silver hair wearing a golden leaf crown holding a holy book",
+          "path": "traits/kulturelle-praegung-alben-aus-leitheach",
+          "index": 9,
+          "full": "ae4637f626dbcf7b9a12f35dee95dea6c970d72ab841a4f7e90b17f9f32b2ee6",
+          "thumbnail": "9432d164143daa38b91d7084a85aca4917ebced51d636630fecc0e76a8793898"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Lichthain",
+          "subject": "radiant golden sun streaming through boughs of a white tree",
+          "path": "traits/kulturelle-praegung-alben-aus-lichthain",
+          "index": 10,
+          "full": "163f995fd64cbb8762b5677d66a1c80b7bf71ac9565a42a5af3691e0a143400e",
+          "thumbnail": "fb5cf8b801c7bc82e4ababd8c0681562da88d42689c120c8606e505dee60c434"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Moinneach",
+          "subject": "elf herbalist collecting red mushrooms in misty swampland",
+          "path": "traits/kulturelle-praegung-alben-aus-moinneach",
+          "index": 11,
+          "full": "3c828994e0ba1b1b0819c612e618bcc5d6dc31524ba3d7e9cdb083e771494d48",
+          "thumbnail": "588d1bc0a3ba457322ff623081727057c33820e5d235318793980583f1ee00fa"
+        },
+        {
+          "name": "Kulturelle Prägung · Alben aus Uathneach",
+          "subject": "elf watcher scanning cliffs over the blue sea with gull",
+          "path": "traits/kulturelle-praegung-alben-aus-uathneach",
+          "index": 12,
+          "full": "1e386672759d27d40972bf67c9b86a8ee71732966e22b7582eb1a93ec4f36223",
+          "thumbnail": "ebd5fdc717bc32ff564eafb767d5149e3bc212998ec4c0b42075b19771a7b315"
+        },
+        {
+          "name": "Kulturelle Prägung · Aldinger",
+          "subject": "helmeted imperial cavalry officer on white horse",
+          "path": "traits/kulturelle-praegung-aldinger",
+          "index": 13,
+          "full": "8c5312cd39e807632d1ea5f71580111b16eb28979e04c9182c7f1b5d5f86c154",
+          "thumbnail": "d355f0ca347183afd6edc1f76b6239041575dda3f449a53092676a0cf550c0a1"
+        },
+        {
+          "name": "Kulturelle Prägung · Alwener",
+          "subject": "gold scale weighing a gold nugget against a coin",
+          "path": "traits/kulturelle-praegung-alwener",
+          "index": 14,
+          "full": "d71d2dc6c28034f1077c8d344d27ac5f90eb69b248013fec0f3a593ce53abbd2",
+          "thumbnail": "d9fdd64400df1c48d28d9b71b8f441aae46673f450c61b2d5f63102b76570219"
+        },
+        {
+          "name": "Kulturelle Prägung · Blutstädter",
+          "subject": "red robed guild speaker addressing listeners in front of temple",
+          "path": "traits/kulturelle-praegung-blutstaedter",
+          "index": 15,
+          "full": "6747136a61ec8041dfdecb29022e221f311888976e728cb88bce519a054e6695",
+          "thumbnail": "ab439e77e5d036e8e2b64f16d8b3e7414c3ecf095bcbdbe870cc60175e3acce7"
+        }
+      ]
+    },
+    {
+      "key": "traditionen",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: plumed young court knight raising a decorated goblet at banquet; bearded artisan with a ring of brass keys at an anvil; bearded nordic seafarer steering a longship in a fjord; fur-clad nordic warrior with a round wooden shield before snowy peaks.\nRow 2 from left to right: heavily armored rider carrying a lance on a brown warhorse; smiling harbor merchant bargaining over colored cloth; helmed coastal knight on a ship holding a rope; mountain path leading to a high stone tower overlooking snowy pass.\nRow 3 from left to right: resolute blond woman in thick fur cloak braving a snowstorm; two disciplined soldiers with spears and helmets standing in formation; envoys in different colored sleeves shaking hands over a sealed letter; hooded initiate holding a finger to lips by candlelight.\nRow 4 from left to right: watchman in kettle helm raising a lit lantern at night; lumberjack chopping a pine log with wood chips flying; craftsman hammer striking a hot horseshoe; a gloved hand expertly twirling a bright short sword with a curling motion arc.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-dbd3b9cf-5be8-46ca-8c8d-4573cfb01d5c.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/traditionen.png",
+      "sourceSha256": "941cf92074fd317c612efe923030411639c0d062c770381252ca2faac16c8461",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Kulturelle Prägung · Brevanor",
+          "subject": "plumed young court knight raising a decorated goblet at banquet",
+          "path": "traits/kulturelle-praegung-brevanor",
+          "index": 0,
+          "full": "307d5e238f3085a45b0c2a5c535cca7b0f885158486bb23088e652f51433e74c",
+          "thumbnail": "c713bd2f446572f66ea4a66ce797d48520ba805ac677ed540fb3b8c540e6306b"
+        },
+        {
+          "name": "Kulturelle Prägung · Morgorn",
+          "subject": "bearded artisan with a ring of brass keys at an anvil",
+          "path": "traits/kulturelle-praegung-morgorn",
+          "index": 1,
+          "full": "82906a2fa10f682ed337100ab239796b65781c4643b0cb452424be305a1d1548",
+          "thumbnail": "dbfa2a91bf903ce8286ea85ddc95c3fe63e7907eea7396825b3d4aa2747f0811"
+        },
+        {
+          "name": "Kulturelle Prägung · Nordmänner aus Fjordheim",
+          "subject": "bearded nordic seafarer steering a longship in a fjord",
+          "path": "traits/kulturelle-praegung-nordmaenner-aus-fjordheim",
+          "index": 2,
+          "full": "2136828ca1a43b8253817c27fb3849a7eb057839abbdf48d4597211a070809ec",
+          "thumbnail": "4b7fb910baba47e487832babe03a05379f667b89df7f58219cdeced86afc4df6"
+        },
+        {
+          "name": "Kulturelle Prägung · Nordmänner aus Skjaerheim",
+          "subject": "fur-clad nordic warrior with a round wooden shield before snowy peaks",
+          "path": "traits/kulturelle-praegung-nordmaenner-aus-skjaerheim",
+          "index": 3,
+          "full": "e38808c0529bbd94af93397c3f22e19f3317df9cd13eeb7a1b13fdaaa2f82d2f",
+          "thumbnail": "9f1d65605c1c46d0757420f83cc04c3d254dec0a9a2a995473d6f454b0cce43b"
+        },
+        {
+          "name": "Kulturelle Prägung · Talyndor",
+          "subject": "heavily armored rider carrying a lance on a brown warhorse",
+          "path": "traits/kulturelle-praegung-talyndor",
+          "index": 4,
+          "full": "6ca4eb106a874b0484aa467c3b15160067277f536744a529ac8c82d87de97192",
+          "thumbnail": "9d79a09e7e1bbbd20f64c72c4f15308c4a39e5454cd5207b64668cc653c5f828"
+        },
+        {
+          "name": "Kulturelle Prägung · Venalier",
+          "subject": "smiling harbor merchant bargaining over colored cloth",
+          "path": "traits/kulturelle-praegung-venalier",
+          "index": 5,
+          "full": "84e103f6e0ce751ca9368b25ed1d8644838534f56873cc69b7ec8cce3e30b522",
+          "thumbnail": "47d3ef4691ce770ec56a3c2dada0e2b8946f4cf4ae72ccfff24095142b300b3a"
+        },
+        {
+          "name": "Kulturelle Prägung · Vennyr",
+          "subject": "helmed coastal knight on a ship holding a rope",
+          "path": "traits/kulturelle-praegung-vennyr",
+          "index": 6,
+          "full": "5787236869daddbeb752843c345daabaa54d65b2e7736f8650cda2a0c94bb4cc",
+          "thumbnail": "cab486a1348d581d6e10ff2140a8601766e36aaa5bde9973748e6c27179e3a79"
+        },
+        {
+          "name": "Kulturelle Prägung · Weisenfluh",
+          "subject": "mountain path leading to a high stone tower overlooking snowy pass",
+          "path": "traits/kulturelle-praegung-weisenfluh",
+          "index": 7,
+          "full": "0b27b171a189858fe344d353c32483082a1f26b704222f95db8e85a06806a49e",
+          "thumbnail": "eec6fece9388cf0c18cbfb2064b014f75e3569a3707c4bd1c90d2b1dabe377d2"
+        },
+        {
+          "name": "Nordische Zähigkeit",
+          "subject": "resolute blond woman in thick fur cloak braving a snowstorm",
+          "path": "traits/nordische-zaehigkeit",
+          "index": 8,
+          "full": "bd4ff19d8b776141c6f0a110c85cba7e2475af41c75de4983ceb6333fc673673",
+          "thumbnail": "0e3d450a22b18faac0a046e0b17ee49b4e9af2e27abf03c83194f908149bd9e9"
+        },
+        {
+          "name": "Truppendienst und verlässliche Wachroutine",
+          "subject": "two disciplined soldiers with spears and helmets standing in formation",
+          "path": "traits/truppendienst-und-verlaessliche-wachroutine",
+          "index": 9,
+          "full": "e32bcc23e20a5b000e99280c3d4440d9abfe7a00d02fffa52f5be932ade8ab4d",
+          "thumbnail": "c9d541d82c78732bbc8eee6d4106c4b1ce658d9d27f6ef3c5e9168bc367fa7ce"
+        },
+        {
+          "name": "Vermittlung und Gesandtschaftserfahrung",
+          "subject": "envoys in different colored sleeves shaking hands over a sealed letter",
+          "path": "traits/vermittlung-und-gesandtschaftserfahrung",
+          "index": 10,
+          "full": "15f12ce7fb5b40768117ad38cb785ef1f38f96ad6d4a8bc1f94f852887b96570",
+          "thumbnail": "f25364a68cb27e07c93f15502eab8d9f278b89580a3b82d6db5114808636f23f"
+        },
+        {
+          "name": "Verschwiegene Zirkelbindung",
+          "subject": "hooded initiate holding a finger to lips by candlelight",
+          "path": "traits/verschwiegene-zirkelbindung",
+          "index": 11,
+          "full": "e6b3838d095e57db858dd7d5e78d85d83396eaa348c2a8700fb352babe63c97e",
+          "thumbnail": "a9f43cd94185d385112f4ece8c679bab45bfffd903b74e73ecd163de57944e21"
+        },
+        {
+          "name": "Wachdienst und Aufmerksamkeit für Unruhe",
+          "subject": "watchman in kettle helm raising a lit lantern at night",
+          "path": "traits/wachdienst-und-aufmerksamkeit-fuer-unruhe",
+          "index": 12,
+          "full": "9bc05c12d2bd0a6cbe9216d0098a99991fdf87c0a22b835bcf583ffd3a490d1a",
+          "thumbnail": "6343072570ee3bdadfcad2f4f4de1d17ef8a7975c25e6d7375c0dfa3a519a917"
+        },
+        {
+          "name": "Waldarbeit und Holzkenntnis",
+          "subject": "lumberjack chopping a pine log with wood chips flying",
+          "path": "traits/waldarbeit-und-holzkenntnis",
+          "index": 13,
+          "full": "c0786c864ae53c870abc294c155b60cddb2462db9afc30ad1236f35d2cad965b",
+          "thumbnail": "586a01f9dcb6272728320285411770f875502332172afcc96b0119b5981bbce7"
+        },
+        {
+          "name": "Zünftisches Handwerksgeschick",
+          "subject": "craftsman hammer striking a hot horseshoe",
+          "path": "traits/zuenftisches-handwerksgeschick",
+          "index": 14,
+          "full": "d0350535b58d4c88066ff91f37e5984cb0c115f231f4b6b3e4f9465e99d26734",
+          "thumbnail": "2fee64e895dfcfdfbb4f478adce0089cfcba6a11d5f7a7a25a21bc76a5867b91"
+        },
+        {
+          "name": "Geschickte Waffenführung",
+          "subject": "a gloved hand expertly twirling a bright short sword with a curling motion arc",
+          "path": "traits/geschickte-waffenfuehrung",
+          "index": 15,
+          "full": "48a491719fcaca13251cb127d557bd0c49a47bf09f2b6ad1e532fbbe9e3992b3",
+          "thumbnail": "6ced89f625b71cf65cb8346041a06c0fcbd42c5faf1dbc121d0c4f86f7f1865c"
+        }
+      ]
+    },
+    {
+      "key": "hintergruende",
+      "type": "round",
+      "cols": 4,
+      "rows": 3,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 3 rows, 12 equally sized isolated game icons, canvas aspect ratio 4:3. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: a bearded farmer in straw hat hugging a giant turnip; clever freckled young street urchin in a russet hood eating an apple; grey-haired scholar reading an old scroll through spectacles; woman carpenter using a hand plane on wood.\nRow 2 from left to right: bearded northern guard wearing nasal helm before a round red shield; abbot with white coif holding a large holy book; hooded cultist carrying a violet flame in a little bowl; brown haired woman playing a wooden flute with two notes.\nRow 3 from left to right: a blue-plumed closed knight helm with gold trim; a scarred mercenary in mailed coif carrying a sword over his shoulder; a single ornate golden signet ring with a red stone and bright gleam; a nimble gloved hand spinning a golden coin.\nDouble check 4 icons per row and exactly 3 rows.",
+      "generated": "exec-9774dfee-1e87-4a4e-bf2a-d710590b260b.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/hintergruende.png",
+      "sourceSha256": "2de3d81f4cadefe6144dcebe4bc207743fad8baf633f7d408a412f2144296514",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Bauer",
+          "subject": "a bearded farmer in straw hat hugging a giant turnip",
+          "path": "traits/bauer",
+          "index": 0,
+          "full": "a181ca13c5f90d09e5722d92fc43bafcf7e7bd4a1347de364974df9882a3100c",
+          "thumbnail": "2c632e20b9d862c488d20894700548b5998c9d46f7386af82fb08109231f0c4a"
+        },
+        {
+          "name": "Gassenkind",
+          "subject": "clever freckled young street urchin in a russet hood eating an apple",
+          "path": "traits/gassenkind",
+          "index": 1,
+          "full": "8529611e23235d60ff7bd1d9a2d9f3aa2ceb0cccd82258d39a2d524eeadf7a0f",
+          "thumbnail": "3d68cc1d7a46e011e8440b9148ce4471d57dd5d3228256d2788e9992702a92fb"
+        },
+        {
+          "name": "Gelehrter",
+          "subject": "grey-haired scholar reading an old scroll through spectacles",
+          "path": "traits/gelehrter",
+          "index": 2,
+          "full": "2f6a39ca64fc8c2a74141e77dfe4e5bd3436d120b8d6d556d6c77a4640bb34bb",
+          "thumbnail": "05de42f66046d2d3dc22d625c65606db65eaadd946c1d788db8ff96ac3d7e544"
+        },
+        {
+          "name": "Handwerker",
+          "subject": "woman carpenter using a hand plane on wood",
+          "path": "traits/handwerker",
+          "index": 3,
+          "full": "62955495279d7da3564ec092c344a5cc9b9bec54f65fa2f81536516565e18b49",
+          "thumbnail": "dfd05ccc67ebe13a7dfb2b5166e46fa7fd239bdfc34b6af40b9af30a578862cc"
+        },
+        {
+          "name": "Huskarl",
+          "subject": "bearded northern guard wearing nasal helm before a round red shield",
+          "path": "traits/huskarl",
+          "index": 4,
+          "full": "12053e3660c35ac0b2dd3020c4deeefd7bff54473974a1a0c0f80dadba243272",
+          "thumbnail": "b2966170b6954d709b8b70b50dac46a7a5328d54425ea14fd7d7aafaa9142fda"
+        },
+        {
+          "name": "Klerus",
+          "subject": "abbot with white coif holding a large holy book",
+          "path": "traits/klerus",
+          "index": 5,
+          "full": "b8688bbbf4a8467151a6b39283bbdd4e90fd898ef6a5aebd0f82998a64671015",
+          "thumbnail": "bef6da3ffbacb824c665042f8e3ac73edde0f664f778dfab9cca39d4ce97da0f"
+        },
+        {
+          "name": "Kultist",
+          "subject": "hooded cultist carrying a violet flame in a little bowl",
+          "path": "traits/kultist",
+          "index": 6,
+          "full": "49ebfc24ae0112a764a7d5d4251c5e9003e9e404e37c54d305a0ea83b4fa3748",
+          "thumbnail": "004a4e6baac4fe6c8c12a032517f8a22b4c8477df659d580e5126d1a07754ae5"
+        },
+        {
+          "name": "Musikerin",
+          "subject": "brown haired woman playing a wooden flute with two notes",
+          "path": "traits/musikerin",
+          "index": 7,
+          "full": "9e2305e4591767ceb575eb13c7f186231307b9e28850ea974b6f935063a22368",
+          "thumbnail": "b34231fae739909020df94e9298b6b2e931c65ec847c3ec117e9f9a5b52b1c80"
+        },
+        {
+          "name": "Ritter",
+          "subject": "a blue-plumed closed knight helm with gold trim",
+          "path": "traits/ritter",
+          "index": 8,
+          "full": "0e28934e798769d36414603c235c09727655cad13e5aab99ea3b58711ecf1fa0",
+          "thumbnail": "c0e36c2dedca35340542fc7e39d01dde4c072bc455b25f8d1fe473928025f5a5"
+        },
+        {
+          "name": "Söldner",
+          "subject": "a scarred mercenary in mailed coif carrying a sword over his shoulder",
+          "path": "traits/soeldner",
+          "index": 9,
+          "full": "a0115885cdf33812d368068626071a4bd6ae9ffdbafcb33e030b0d957e25f365",
+          "thumbnail": "bb6f60bc479ce48696ecd5be3b99c744d92f62abb366948bd34d5e049b831fb8"
+        },
+        {
+          "name": "Rittersiegelring",
+          "subject": "a single ornate golden signet ring with a red stone and bright gleam",
+          "index": 10
+        },
+        {
+          "name": "Geschickte Hand",
+          "subject": "a nimble gloved hand spinning a golden coin",
+          "index": 11
+        }
+      ]
+    },
+    {
+      "key": "kampf-1",
+      "type": "square",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Original fantasy RPG ATTACK BUTTON icons, in precisely the supplied sword-slash.png style and layout: simple flat playful 2D comic drawing, bold dark ink outlines, just a few large flat color shapes and at most two tones per material. One bold diagonal dynamic weapon silhouette and one broad motion stroke per square. Deep muted teal, indigo, rust or pine background INSIDE one rounded square thin ivory frame as in the reference. Actual transparent background OUTSIDE rounded squares. Large readable silhouette at 48 pixels. No scenery, embellishments, photorealism, 3D, gradients or glossy rendering. Original martial action icons.\nRow 1 from left to right: horizontal spear braced with two outward blue chevrons; a blade feinting with a curling golden music note; pale breath swirl over a wolf paw print; steel axe head with white pressure lines.\nRow 2 from left to right: two quick boots sidestepping a red arrow; a handaxe biting at an armored wristguard; hooked bearded axe trapping a steel chain; twin axes pinning a blade.\nRow 3 from left to right: short sword ending its arc on golden music note; silver spear tip shattering a small shield; a green branch hiding a raised silver dagger; steel spear falling point down with orange speed lines.\nRow 4 from left to right: two crossed throwing axes with twin blue arcs; a pair of leather wrapped axe grips side by side; two axes turning in opposite directions with golden arcs; three silver spearheads descending together.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-ac03ab77-245e-4848-9e07-c865c22bf893.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/kampf-1.png",
+      "sourceSha256": "11aa390c7f9cfab6794caae11aa04ac121d71cce090172b76d83ccb8e145067a",
+      "references": [
+        {
+          "file": "AleriaAlmanach/public/assets/combat-technique-icons/sword-slash.png",
+          "sha256": "a5d92e1dd038aab53ac8a0cc69af6572a5fa23e706cf35d22e0ed01f4b80a26b"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Abstand mit dem Speer",
+          "subject": "horizontal spear braced with two outward blue chevrons",
+          "path": "attacks/abstand-mit-dem-speer",
+          "index": 0,
+          "full": "e153ea0a2bfe225037c040c47b90e3aac05391e6015b7bd9400e595f2ad1fa78",
+          "thumbnail": "5d7263c285a040341e333c6af9466ad13c3aca0a93980ebe93418caf1e807aa7"
+        },
+        {
+          "name": "Antäuschender Refrain",
+          "subject": "a blade feinting with a curling golden music note",
+          "path": "attacks/antaeuschender-refrain",
+          "index": 1,
+          "full": "5402b4530961c63fc68755e69ee1d0929318c49ec7d5b30ce7f6bcd0dfa51276",
+          "thumbnail": "bc0450abb06cac07373993420890c384363656aca446184e449514ffb211f23c"
+        },
+        {
+          "name": "Atem des Fährtenlesers",
+          "subject": "pale breath swirl over a wolf paw print",
+          "path": "attacks/atem-des-faehrtenlesers",
+          "index": 2,
+          "full": "48b98ee4014e68722ad90889cca2bb0d8461deb099c49fc958e86f3e256f2a3f",
+          "thumbnail": "87ee14f331dd377964254ff5f38c31db486cbb433025c1cd851256067b8fb45b"
+        },
+        {
+          "name": "Atem unter Spannung",
+          "subject": "steel axe head with white pressure lines",
+          "path": "attacks/atem-unter-spannung",
+          "index": 3,
+          "full": "b7de2d42b98989358719515b2162b14ccb2925d3db0f9b3952cfd87e2ce62c6a",
+          "thumbnail": "c95554209ae5943f6536d401e020b3683b207bf09cfd9f0374c4c58c3f253cba"
+        },
+        {
+          "name": "Aus der Angriffslinie",
+          "subject": "two quick boots sidestepping a red arrow",
+          "path": "attacks/aus-der-angriffslinie",
+          "index": 4,
+          "full": "a7aba3da2dd903d298e045a426ef88b7debd761c741d23def621af3e8165e0c4",
+          "thumbnail": "2fd0502f66565b0d1aeeaacb743fc959e343dc5f71d3baa314b6ebe15f06fda8"
+        },
+        {
+          "name": "Axt am Waffenarm",
+          "subject": "a handaxe biting at an armored wristguard",
+          "path": "attacks/axt-am-waffenarm",
+          "index": 5,
+          "full": "fd2aa480850c6afa645674b3d9e177c76af6d6534f587bc4ddd92f34f89c4af7",
+          "thumbnail": "11916edb9b9082093b74a06710a38d215b111abb41ce7b8680a796bd214c8ab9"
+        },
+        {
+          "name": "Axtbart zur Fessel",
+          "subject": "hooked bearded axe trapping a steel chain",
+          "path": "attacks/axtbart-zur-fessel",
+          "index": 6,
+          "full": "d3134026e5b0afc29c315fb4b3d9a7e9b9a4d118f04d11f3c2222423bad354f1",
+          "thumbnail": "2de7e5559c8bd4cb91e7b572d2f7f36312cfb849736f005bc4db02513267b82e"
+        },
+        {
+          "name": "Äxte am Waffenarm",
+          "subject": "twin axes pinning a blade",
+          "path": "attacks/aexte-am-waffenarm",
+          "index": 7,
+          "full": "2ef528b065b971d9f784db129541ef155b9d90f4118bd0e117f5a5f1a6d43bf6",
+          "thumbnail": "09ea9e300657a1bbe8a966254c985575d9aeaafdcd0172e45c0310051ea7bd0f"
+        },
+        {
+          "name": "Betonter Schlusshieb",
+          "subject": "short sword ending its arc on golden music note",
+          "path": "attacks/betonter-schlusshieb",
+          "index": 8,
+          "full": "efb9141f64f0c72a86ada0d36936e9f10b2a536981becfdbd575105b5b7c7007",
+          "thumbnail": "99a3dc2c4cd539d05c092c263b620fa68efbf222f24832d958a7406624abd6f9"
+        },
+        {
+          "name": "Brechender Dorn",
+          "subject": "silver spear tip shattering a small shield",
+          "path": "attacks/brechender-dorn",
+          "index": 9,
+          "full": "23455be59db8945fdc9bcf63fb47abf6c4d44b67f55ff8d14b74e234e8ae2296",
+          "thumbnail": "4531096057c36155dcaab59042e901fa0e4f2071a697f17fe1721cc316279bff"
+        },
+        {
+          "name": "Deckung im Unterholz",
+          "subject": "a green branch hiding a raised silver dagger",
+          "path": "attacks/deckung-im-unterholz",
+          "index": 10,
+          "full": "3be2e356a1ba5b97c9509c6cacbb1188049ce691d3d9fd46ecba50e2f5774178",
+          "thumbnail": "6d7b2fc81d46faeb6da9379433dcd94040550473d2065178272475069e5ef279"
+        },
+        {
+          "name": "Der fallende Dorn",
+          "subject": "steel spear falling point down with orange speed lines",
+          "path": "attacks/der-fallende-dorn",
+          "index": 11,
+          "full": "ace7ecb30a7ddbe9f0adb7c82423669bf368aa2de12bbb1d3ad6f525bc18e95f",
+          "thumbnail": "7473ad1722a39816c12ade40fca87e896c15639d315bb91d83b0f287c0d0030a"
+        },
+        {
+          "name": "Doppelhieb der Zwillingsäxte",
+          "subject": "two crossed throwing axes with twin blue arcs",
+          "path": "attacks/doppelhieb-der-zwillingsaexte",
+          "index": 12,
+          "full": "e69612c2dfd36cd183d6b51828ca9f8dadb0d39837a71e217aaf195f54eeb792",
+          "thumbnail": "ddffc41fd7269f68c281d33d0b3fb8e425fcbb8117c3909802a8b9f0cdb4d60a"
+        },
+        {
+          "name": "Doppelter Axtgriff",
+          "subject": "a pair of leather wrapped axe grips side by side",
+          "path": "attacks/doppelter-axtgriff",
+          "index": 13,
+          "full": "b989cf99604fd37b212634e8b481c353fdd6aace7216b2f50760ac3d4585b0e6",
+          "thumbnail": "07b8bef8c209b3d0bb62ac062ae85e4c37d3ca6c4e9e94bf10c8f153af89162c"
+        },
+        {
+          "name": "Doppelter Kantenwechsel",
+          "subject": "two axes turning in opposite directions with golden arcs",
+          "path": "attacks/doppelter-kantenwechsel",
+          "index": 14,
+          "full": "a495c4fb76e1db83389ea9ab347c533429da872df93cb5d8d6308d97d6194808",
+          "thumbnail": "3d66f7ccb56d016d1f574aaa4b3842b5287b4566bc128250eef4181eed45a5fa"
+        },
+        {
+          "name": "Drei Dornen, ein Sturz",
+          "subject": "three silver spearheads descending together",
+          "path": "attacks/drei-dornen-ein-sturz",
+          "index": 15,
+          "full": "4537919b8c0b398f3433890cb69017d5421c645f052cd25a2b0fc8bf2bd9a7d5",
+          "thumbnail": "1e7da61165fc7e135e9841e3c99b5c5b4ffb60f8699dc20857fca32dcf0535f1"
+        }
+      ]
+    },
+    {
+      "key": "kampf-2",
+      "type": "square",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Original fantasy RPG ATTACK BUTTON icons, in precisely the supplied sword-slash.png style and layout: simple flat playful 2D comic drawing, bold dark ink outlines, just a few large flat color shapes and at most two tones per material. One bold diagonal dynamic weapon silhouette and one broad motion stroke per square. Deep muted teal, indigo, rust or pine background INSIDE one rounded square thin ivory frame as in the reference. Actual transparent background OUTSIDE rounded squares. Large readable silhouette at 48 pixels. No scenery, embellishments, photorealism, 3D, gradients or glossy rendering. Original martial action icons.\nRow 1 from left to right: hunter arrow soaring past an oak leaf; solid leather boots set firmly in a red aura; crossed axe heads with a circular blue arrow; two parallel axes cleaving diagonally down with motion trails.\nRow 2 from left to right: three little puffs of pale air on dark blue; arrowshot over pine tree tops; hooked axe pulling back a wooden shield rim; long axe splits a round shield with sparks.\nRow 3 from left to right: long axe haft blocking an incoming sword; hunting knife next to a hoof print; steel blade and three small golden music notes; two dueling blades with purple and gold sound waves.\nRow 4 from left to right: throwing axe spinning in a complete circle; small iron hatchet with a short red slash; bearded axe dragging a hook with a curved arrow; short hunting spear lunging forward with white motion lines.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-2a527cae-3d59-4fb5-b57f-bb73172f0b0c.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/kampf-2.png",
+      "sourceSha256": "54b391acfb1565c632d59daab52fc17d42a9b9d3112ffd64386b868944b0a5bf",
+      "references": [
+        {
+          "file": "AleriaAlmanach/public/assets/combat-technique-icons/sword-slash.png",
+          "sha256": "a5d92e1dd038aab53ac8a0cc69af6572a5fa23e706cf35d22e0ed01f4b80a26b"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Erster Jagdpfeil",
+          "subject": "hunter arrow soaring past an oak leaf",
+          "path": "attacks/erster-jagdpfeil",
+          "index": 0,
+          "full": "621f6764486539214e7cde56a0fad29cd6f7c8e13a83c229050e7c9284288638",
+          "thumbnail": "0d8107c53c48f941854e243b9609bf8a12f55b5cca8a0e4002f4703a7a65d2ba"
+        },
+        {
+          "name": "Gebändigter Stand",
+          "subject": "solid leather boots set firmly in a red aura",
+          "path": "attacks/gebaendigter-stand",
+          "index": 1,
+          "full": "d457e02544e77a2f6fb3d51eec9aeb3d270c6cd3c61da44edd1dcfaa2bf7fe13",
+          "thumbnail": "b2e3a852e6ededf57be3e4ca48f971a7e40adc688fa2a3f1fd007106437a9485"
+        },
+        {
+          "name": "Gekreuzte Axtwende",
+          "subject": "crossed axe heads with a circular blue arrow",
+          "path": "attacks/gekreuzte-axtwende",
+          "index": 2,
+          "full": "f1104c27a846f3b9fc4746c254d0c4bc68c77fda2b1b65940d0263ea034e62f0",
+          "thumbnail": "d2a44c0006b7ebfa9ad95aa61eb3ec321d78fdc188b6b4abd90ad660d2cb7047"
+        },
+        {
+          "name": "Gerichteter Doppelhieb",
+          "subject": "two parallel axes cleaving diagonally down with motion trails",
+          "path": "attacks/gerichteter-doppelhieb",
+          "index": 3,
+          "full": "bc41b57eb897ab3cef5e706bd19b242451d27dedcac18a01dad19a4d69c53968",
+          "thumbnail": "639433ad261f2f3439325904caefa61f45f30e301482a9a0b75efaa16c47b6ea"
+        },
+        {
+          "name": "Gezählter Atem",
+          "subject": "three little puffs of pale air on dark blue",
+          "path": "attacks/gezaehlter-atem",
+          "index": 4,
+          "full": "e592252dea9eff23d9aa1cb692bf1ebbd2a5a308438603490f20d098c7879157",
+          "thumbnail": "3744c701bb7d7b565699249238622333832b11f099fabfb7802f5baad7b07776"
+        },
+        {
+          "name": "Grenzwächterschuss",
+          "subject": "arrowshot over pine tree tops",
+          "path": "attacks/grenzwaechterschuss",
+          "index": 5,
+          "full": "db691ff07673c4313673c21975e98b4fb9907ebe4d0ad1d32bba4fe7f9acbb8c",
+          "thumbnail": "08aac38028f83cf2460c5e7476be9ec264398faa316af79e378dc6af8f54c0a0"
+        },
+        {
+          "name": "Haken hinter den Schild",
+          "subject": "hooked axe pulling back a wooden shield rim",
+          "path": "attacks/haken-hinter-den-schild",
+          "index": 6,
+          "full": "c81fd463cee2e5bac2cf4e25c596809bf70e20e90875b22d31b5a9861f5a50c1",
+          "thumbnail": "656b5b4d9a97871b950895b6439290dea843b8891d7aaaa748583e0f847363b3"
+        },
+        {
+          "name": "Hieb des Schildbeißers",
+          "subject": "long axe splits a round shield with sparks",
+          "path": "attacks/hieb-des-schildbeissers",
+          "index": 7,
+          "full": "5c6d037c3c599fe779c65d8decd4e68fb89213684f0f86e0a4efa60d99418a76",
+          "thumbnail": "e1a60c3a2d3b7c454acd51efb78669b9d83e2c8b8475ecbb8e22fafb2e9c53cd"
+        },
+        {
+          "name": "Hut am langen Schaft",
+          "subject": "long axe haft blocking an incoming sword",
+          "path": "attacks/hut-am-langen-schaft",
+          "index": 8,
+          "full": "e72f325aa87a70ddc043760d543272982799dbc10b98ea85fe754bb2abdf1a81",
+          "thumbnail": "7e7f5d5583861c807067511d3fcad5f9053cbfb99506c694eb2908c4ace8b5e5"
+        },
+        {
+          "name": "Klinge am Wildwechsel",
+          "subject": "hunting knife next to a hoof print",
+          "path": "attacks/klinge-am-wildwechsel",
+          "index": 9,
+          "full": "0cf2005d711c627a10abc494e714f2c6ae4e42a00bd0a947bf25eee38114d551",
+          "thumbnail": "f196116c2a7e8190c18a8245de14086cff300a2e0b4d9600fed25e10249a699d"
+        },
+        {
+          "name": "Klinge im Takt",
+          "subject": "steel blade and three small golden music notes",
+          "path": "attacks/klinge-im-takt",
+          "index": 10,
+          "full": "f219176ff0f96765a9a530f1a76a67c5930312645582dd08c004a601ccf63248",
+          "thumbnail": "28b868b02929254db03ad2bb43c84df13b348735e1c6e3e48d697814368ac15b"
+        },
+        {
+          "name": "Klinge und Gegenrhythmus",
+          "subject": "two dueling blades with purple and gold sound waves",
+          "path": "attacks/klinge-und-gegenrhythmus",
+          "index": 11,
+          "full": "447a1c8014339c185e264a72e68fd6d9f717e3ca43be9f34fd29f9cbe454cf95",
+          "thumbnail": "1e7d883f1aae79cdb226c5ad83c9d33007fc86ce419951c50f5d95dd2394e17c"
+        },
+        {
+          "name": "Kreiselwurf",
+          "subject": "throwing axe spinning in a complete circle",
+          "path": "attacks/kreiselwurf",
+          "index": 12,
+          "full": "c7e27d9ad05d644603a176bcf2db6f08708683129c7ec07e2c29c2f4f0cb7d4b",
+          "thumbnail": "81872b945b4cfabd1cc80ca9fb0d45e9ad20f3e0993874b553490b607d466a29"
+        },
+        {
+          "name": "Kurzer Axthieb",
+          "subject": "small iron hatchet with a short red slash",
+          "path": "attacks/kurzer-axthieb",
+          "index": 13,
+          "full": "3840ce727bb12a481c909b6117baf8b29cd25f633912a4f14845f9df3718641c",
+          "thumbnail": "a9f2e2df970c031b45413552fde60eed0826c9c7e0d5d230920cb7c14879c91b"
+        },
+        {
+          "name": "Kurzer Bartzug",
+          "subject": "bearded axe dragging a hook with a curved arrow",
+          "path": "attacks/kurzer-bartzug",
+          "index": 14,
+          "full": "948f3f8546590788a42fca381da9ac0c9518e626aeb59ff031318beef6e9d3a3",
+          "thumbnail": "98fece11234845dd6d58c7b9e7da0b8bb019b8624eac46dbc57cc10ccd238d5a"
+        },
+        {
+          "name": "Kurzer Jagdstoß",
+          "subject": "short hunting spear lunging forward with white motion lines",
+          "path": "attacks/kurzer-jagdstoss",
+          "index": 15,
+          "full": "c9ecd000be65e56f83166b2de3c99e4cc4e8989beae2400b4e43217749c6ee84",
+          "thumbnail": "b40bace515436f915b4363c4a90fd33725227695944492e17615e5e7c7838ba5"
+        }
+      ]
+    },
+    {
+      "key": "kampf-3",
+      "type": "square",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Original fantasy RPG ATTACK BUTTON icons, in precisely the supplied sword-slash.png style and layout: simple flat playful 2D comic drawing, bold dark ink outlines, just a few large flat color shapes and at most two tones per material. One bold diagonal dynamic weapon silhouette and one broad motion stroke per square. Deep muted teal, indigo, rust or pine background INSIDE one rounded square thin ivory frame as in the reference. Actual transparent background OUTSIDE rounded squares. Large readable silhouette at 48 pixels. No scenery, embellishments, photorealism, 3D, gradients or glossy rendering. Original martial action icons.\nRow 1 from left to right: slashing seax knife pulled towards left; giant long hafted axe and wide orange downward slash; a single green boot stepping over fallen leaves; spear tip pinning a piece of red cloth to ground.\nRow 2 from left to right: arrowhead striking the center of a close target; reverse grip dagger with backward crescent slash; upright blue axe guarding behind an ivory arc; gentle breath mist over a golden bowstring.\nRow 3 from left to right: short seax blade cutting a knotted rope; broad seax emerging through green leaves; small blade raised vertically in front of leather glove; crossing shafts with bright golden spark.\nRow 4 from left to right: a long spear levering another pole upwards; a wooden shield holding back crimson flames; blue round shield thrust forward with impact rays; silver axe edge sliding along the top of a long wooden haft.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-e9d22889-73d5-4dac-ae78-b7ab9f49e9eb.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/kampf-3.png",
+      "sourceSha256": "04f39b03894717bcfdb5ec9304a53e9b1e2542f5df72ac396d22e288c93d2028",
+      "references": [
+        {
+          "file": "AleriaAlmanach/public/assets/combat-technique-icons/sword-slash.png",
+          "sha256": "a5d92e1dd038aab53ac8a0cc69af6572a5fa23e706cf35d22e0ed01f4b80a26b"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Kurzer Schneidenzug",
+          "subject": "slashing seax knife pulled towards left",
+          "path": "attacks/kurzer-schneidenzug",
+          "index": 0,
+          "full": "b7e1639690875d9068310720fceaa74f865924ff9f63d1ae904c4f7846b1c055",
+          "thumbnail": "ecb307142bf66f1ede868c7fec87f4aa54ed3f800c1b9e4f302fa3753b4e1084"
+        },
+        {
+          "name": "Langer Spalthieb",
+          "subject": "giant long hafted axe and wide orange downward slash",
+          "path": "attacks/langer-spalthieb",
+          "index": 1,
+          "full": "61613a48c3fa347ce17d63ca34f6e0d5f1f26792622623217130fb0d00259050",
+          "thumbnail": "4796a43d45a60612c9147fb5b34c32b1cdc58a313c06c6bda2ab320d0f3ca210"
+        },
+        {
+          "name": "Leiser Standortwechsel",
+          "subject": "a single green boot stepping over fallen leaves",
+          "path": "attacks/leiser-standortwechsel",
+          "index": 2,
+          "full": "eda0d206a04ecb488dc0d10e2f0392b61439333bd6f6a05a44e8ee9caa1a40d3",
+          "thumbnail": "88528bc1abba53d5bcf63200fdf023459ab646572befd1cebad91ae0d42e4001"
+        },
+        {
+          "name": "Niederhaltender Stoß",
+          "subject": "spear tip pinning a piece of red cloth to ground",
+          "path": "attacks/niederhaltender-stoss",
+          "index": 3,
+          "full": "0a7ff07d570491baa7d3c1ff7ba36ce55d848359752e3fc144563eabee09f338",
+          "thumbnail": "831de293663eb71236ec64bb5a53fb9c088dbb7106f5e46885fcc8300b0a5658"
+        },
+        {
+          "name": "Pfeil auf kurze Distanz",
+          "subject": "arrowhead striking the center of a close target",
+          "path": "attacks/pfeil-auf-kurze-distanz",
+          "index": 4,
+          "full": "d3e06c92ed74c03e781b4aeaccb2c8f794cc0405aaab0063392ba1164e9f71c3",
+          "thumbnail": "91cd645a14056d922f7d635197dd79d3101b6989db6e9174f399defcd664e3c0"
+        },
+        {
+          "name": "Rückschnitt",
+          "subject": "reverse grip dagger with backward crescent slash",
+          "path": "attacks/rueckschnitt",
+          "index": 5,
+          "full": "57ae309165ac82e8ec94a4990409943dac6c4b6688d72bd5f9a5eee91db37bd1",
+          "thumbnail": "efb4c4ae46f8ff0b0cca5c881de1d9e74df4edf0d921195a3a5fc414158716b2"
+        },
+        {
+          "name": "Ruhige Axtdeckung",
+          "subject": "upright blue axe guarding behind an ivory arc",
+          "path": "attacks/ruhige-axtdeckung",
+          "index": 6,
+          "full": "f7b93cd6c6f5e5d6056997a27b82a2968d597ebb2c44c8edec29c21bbaa5df5d",
+          "thumbnail": "464c9d6f79f31e639a8bb9e769427a5551257ffb77385732e42f2fe1bb784fd2"
+        },
+        {
+          "name": "Ruhiger Atem",
+          "subject": "gentle breath mist over a golden bowstring",
+          "path": "attacks/ruhiger-atem",
+          "index": 7,
+          "full": "48b4de41f7df365512592b530cd6512cd982b817567d0d8a17f29dd127e4949d",
+          "thumbnail": "2ea19d3f9fee8cd79e18584dd84ae724b262987d3b985e23989a56cadb71ae2d"
+        },
+        {
+          "name": "Sax an der Fessel",
+          "subject": "short seax blade cutting a knotted rope",
+          "path": "attacks/sax-an-der-fessel",
+          "index": 8,
+          "full": "c3ef7b5968f595841903d79fcdd1bc34868f687e69c1e231f485f1afe7892848",
+          "thumbnail": "5f560b3660c964956df87258346df385e09c0a5e67baf0ff4589c3c146489e05"
+        },
+        {
+          "name": "Sax im Unterholz",
+          "subject": "broad seax emerging through green leaves",
+          "path": "attacks/sax-im-unterholz",
+          "index": 9,
+          "full": "139429a2a87cb2ce5e3809b89d0e725a8ba8fa66ec1af50941d43b6b46a5fadd",
+          "thumbnail": "99afa3e718ff112b17677847d40cf73a34a7e22e592228a5c89078065289ee5d"
+        },
+        {
+          "name": "Sax in der Hut",
+          "subject": "small blade raised vertically in front of leather glove",
+          "path": "attacks/sax-in-der-hut",
+          "index": 10,
+          "full": "c620f72aef52b3c0d1410e6cf7c526ba6755f820334b0b3b43938d12b06d0f8f",
+          "thumbnail": "2a29995183b8fcc68c183d7af1f59078dda3fcb47b880b5d5bd751cf2c9b5725"
+        },
+        {
+          "name": "Schaftfang und Stoß",
+          "subject": "crossing shafts with bright golden spark",
+          "path": "attacks/schaftfang-und-stoss",
+          "index": 11,
+          "full": "9d313a1eb8c4120c2e84ef6733a9ffd1b3ea2a243a74b59db63ce2538385cdd7",
+          "thumbnail": "dedcc5026a17bebabbd581e35e35977d57dd01f13ed9eed2c4bca43e33f195d5"
+        },
+        {
+          "name": "Schafthebel",
+          "subject": "a long spear levering another pole upwards",
+          "path": "attacks/schafthebel",
+          "index": 12,
+          "full": "e06ddb8282a056fed64c4d0d8c00107d487901308d6c6d410757006c02da2abb",
+          "thumbnail": "c9c59ebdeb55e0e22dba59bef48baef67500fd1bf5f700c93ea53be27e400902"
+        },
+        {
+          "name": "Schild vor dem Zorn",
+          "subject": "a wooden shield holding back crimson flames",
+          "path": "attacks/schild-vor-dem-zorn",
+          "index": 13,
+          "full": "722f9bc81bc153e8e786e9f3ff16ec8518c9365763684e8852c9a6af577b3103",
+          "thumbnail": "d37aec751c6c79766823b0c57dc05989483267649a16656c11884f6608422950"
+        },
+        {
+          "name": "Schildstoß",
+          "subject": "blue round shield thrust forward with impact rays",
+          "path": "attacks/schildstoss",
+          "index": 14,
+          "full": "1e63627338a464bda9d1dc9fd15336b8508ceba2c36947816ad2ee7686bb7562",
+          "thumbnail": "7637e08bebe47843b6239e9a00f1e08a76d2b9dfe1fd6d781749d8d6f9b8e59f"
+        },
+        {
+          "name": "Schneide über den Schaft",
+          "subject": "silver axe edge sliding along the top of a long wooden haft",
+          "path": "attacks/schneide-ueber-den-schaft",
+          "index": 15,
+          "full": "62d54c41b0f7ebb7cada7cff311226fc0c0a499f68ef7e8f489fb63056cbae89",
+          "thumbnail": "c7d43abc3b747c9b177b4e82ed81f866d3a4db0ba213f3ab1eb1d436316cacc7"
+        }
+      ]
+    },
+    {
+      "key": "kampf-4",
+      "type": "square",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Original fantasy RPG ATTACK BUTTON icons, in precisely the supplied sword-slash.png style and layout: simple flat playful 2D comic drawing, bold dark ink outlines, just a few large flat color shapes and at most two tones per material. One bold diagonal dynamic weapon silhouette and one broad motion stroke per square. Deep muted teal, indigo, rust or pine background INSIDE one rounded square thin ivory frame as in the reference. Actual transparent background OUTSIDE rounded squares. Large readable silhouette at 48 pixels. No scenery, embellishments, photorealism, 3D, gradients or glossy rendering. Original martial action icons.\nRow 1 from left to right: long axe making a sharp bent slash; boot with axe head beside it, lunging forward; running boot and a yellow music note; arrow flies between two shields.\nRow 2 from left to right: arrow streaking between two pine trees in sunlight; a sword separating two orange notes; hunter spear by a forest trail; spear thrusting up from a bent armored knee.\nRow 3 from left to right: spear thrust at a striding armored boot; solid boot behind an upright spear; three gold sound waves over a sturdy shield; spearhead grazing and splitting a feather.\nRow 4 from left to right: great axe swinging a low crescent above ground; war horn with a single golden note and rings; an arrow streaks in from the side past a wooden border post; four small axe heads arranged like a fan of fangs.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-d7091a49-ae9b-4e9a-ab38-8d9411e4bb33.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/kampf-4.png",
+      "sourceSha256": "c399aeafe04074a7ff063cd354b01cc553b6f029a034f5fe26a1cd49484d8609",
+      "references": [
+        {
+          "file": "AleriaAlmanach/public/assets/combat-technique-icons/sword-slash.png",
+          "sha256": "a5d92e1dd038aab53ac8a0cc69af6572a5fa23e706cf35d22e0ed01f4b80a26b"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Schneidender Richtungswechsel",
+          "subject": "long axe making a sharp bent slash",
+          "path": "attacks/schneidender-richtungswechsel",
+          "index": 0,
+          "full": "76a45a3bfb7bbcaa8ba8484d0b5704f1f79ee091671a5f3ea8c15bfa97082acd",
+          "thumbnail": "f8594134f7175fc838c951f0e06952c1bc293fa677163af6c7af807aaeb69a8e"
+        },
+        {
+          "name": "Schritt des Schildbeißers",
+          "subject": "boot with axe head beside it, lunging forward",
+          "path": "attacks/schritt-des-schildbeissers",
+          "index": 1,
+          "full": "e38424eddc0ad2535601159c9e9a4be5713cdd9fd34ce1efb26ef62574898be5",
+          "thumbnail": "d8a6e7b85c9cf786c5e834a3150725ccd9e0812de03e43ee4c1256eb0ef53f31"
+        },
+        {
+          "name": "Schritt zum nächsten Takt",
+          "subject": "running boot and a yellow music note",
+          "path": "attacks/schritt-zum-naechsten-takt",
+          "index": 2,
+          "full": "11c0439089c9b4447b0b57bf1a21814b8aed68eb275db189888aaf56a5d7f085",
+          "thumbnail": "28ec2f9aacec8caa7030c1538f4dad0d97386f64b1b9d39ce68378014e113707"
+        },
+        {
+          "name": "Schuss auf die Öffnung",
+          "subject": "arrow flies between two shields",
+          "path": "attacks/schuss-auf-die-oeffnung",
+          "index": 3,
+          "full": "55ca702b07cbb44768817a31cc4f98948fd7bd19444614d00920ee240458d26a",
+          "thumbnail": "2c1b1fbf862d1219a273b4b553ed3e76ec19f197c8068b95249ecf2934f90614"
+        },
+        {
+          "name": "Schuss durch die Lichtung",
+          "subject": "arrow streaking between two pine trees in sunlight",
+          "path": "attacks/schuss-durch-die-lichtung",
+          "index": 4,
+          "full": "a4b348f3492f0c97f21c4dc3fca4c5e747ba47f42b2eec418a2b1faa184d1933",
+          "thumbnail": "1b0324acf995a2e6dc6b9e74179660ad4cd6afe01dae715b03fccb8fb30a31c3"
+        },
+        {
+          "name": "Schwert zwischen den Takten",
+          "subject": "a sword separating two orange notes",
+          "path": "attacks/schwert-zwischen-den-takten",
+          "index": 5,
+          "full": "f0468d9efb5673b5c2575a8c2373fa94f6c59b2e27eebf7e2966c76421a14deb",
+          "thumbnail": "51cd1ce8d280e486456d1a51ad2824b12913d5a54e43e9aa794c4993d057a913"
+        },
+        {
+          "name": "Speer am Wildpfad",
+          "subject": "hunter spear by a forest trail",
+          "path": "attacks/speer-am-wildpfad",
+          "index": 6,
+          "full": "e9a1a3ab41eaf63684db142036b08a6df67e3720e756062db69d39b4d8fdd7d0",
+          "thumbnail": "3c814a431503d69f3c4d380b53f63a6ebfc01ec88d809f7ec78843f5f9c1acd9"
+        },
+        {
+          "name": "Speer aus dem Knie",
+          "subject": "spear thrusting up from a bent armored knee",
+          "path": "attacks/speer-aus-dem-knie",
+          "index": 7,
+          "full": "3f87e387b9769c5c4d67df788cf72180aa28231df1c8154a1af9cafae2067023",
+          "thumbnail": "825eb1f657fde1a57781bcd4a3a4499609f783a017bfebc0c3481fc94d1f618e"
+        },
+        {
+          "name": "Speer gegen den Schritt",
+          "subject": "spear thrust at a striding armored boot",
+          "path": "attacks/speer-gegen-den-schritt",
+          "index": 8,
+          "full": "420849f64bba7037876fbe125701220ff0c708e6df47f96a6e84889a1cca40d5",
+          "thumbnail": "3e2b24a42834695b8d41c42c919d372a0975794ccc43cc2f31d5e6d106d124b4"
+        },
+        {
+          "name": "Stand hinter dem Speer",
+          "subject": "solid boot behind an upright spear",
+          "path": "attacks/stand-hinter-dem-speer",
+          "index": 9,
+          "full": "c381c93d510332336c9872dc20a2d5e72bda99c239268b850f58caaa9f550c63",
+          "thumbnail": "2aabfcbdc965fff651d6629fffacbfff799e2151706ac7bc44ee219465fd7bf1"
+        },
+        {
+          "name": "Standvers",
+          "subject": "three gold sound waves over a sturdy shield",
+          "path": "attacks/standvers",
+          "index": 10,
+          "full": "235f114450994e0fbccfedd35da731dabb61217b1de84bcd980583da54908015",
+          "thumbnail": "2f5d27191c8ab60c09571fccf6afffc716ad0b246856ec01f5ce8416e5ebf0b2"
+        },
+        {
+          "name": "Streifender Dorn",
+          "subject": "spearhead grazing and splitting a feather",
+          "path": "attacks/streifender-dorn",
+          "index": 11,
+          "full": "2782c306ece96786e18c31f7941e09a6308c2ad2a4d382ed8029659606d52800",
+          "thumbnail": "16bfba30353dea34846f04cf9950dc8e2a5fb1cb4d7a7cd16bf066b39cdd55be"
+        },
+        {
+          "name": "Tiefer Spaltbogen",
+          "subject": "great axe swinging a low crescent above ground",
+          "path": "attacks/tiefer-spaltbogen",
+          "index": 12,
+          "full": "54e780de937a790c651a80af33818b31e4716967229b88a2b3a6373f18b4eb92",
+          "thumbnail": "ca2796040cb39430271991713cb7415c0cb251928f35b4436928c8b92e5543d3"
+        },
+        {
+          "name": "Vers der Sammlung",
+          "subject": "war horn with a single golden note and rings",
+          "path": "attacks/vers-der-sammlung",
+          "index": 13,
+          "full": "9465cc85bd8084cd8ae22bb7b49a554fc466ba023948476cbc0c5594aa6da32f",
+          "thumbnail": "cb287138eb95587a6e43da6bdea8d793dae82df3ebf6a4752ba465e804e830b9"
+        },
+        {
+          "name": "Versetzter Grenzpfeil",
+          "subject": "an arrow streaks in from the side past a wooden border post",
+          "path": "attacks/versetzter-grenzpfeil",
+          "index": 14,
+          "full": "b0b8750eeea891cf50a6f590d3a7143041ac26b4eb6f7922741404aa732d220c",
+          "thumbnail": "e025a0230276f1a1ad9808ca74d6bf07749cfdf3f63890f280871c941cd63e8c"
+        },
+        {
+          "name": "Vier Fänge des Wolfshorns",
+          "subject": "four small axe heads arranged like a fan of fangs",
+          "path": "attacks/vier-faenge-des-wolfshorns",
+          "index": 15,
+          "full": "4a1af75865353258f85b814839f78184d5c19c7d6e1f8b6adf4d7a93ae617947",
+          "thumbnail": "f3c94b945898fd981a4c247ee30b5983829cd334a98064cc5f9f5c314e0b7c73"
+        }
+      ]
+    },
+    {
+      "key": "kampf-5",
+      "type": "square",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Original fantasy RPG ATTACK BUTTON icons, in precisely the supplied sword-slash.png style and layout: simple flat playful 2D comic drawing, bold dark ink outlines, just a few large flat color shapes and at most two tones per material. One bold diagonal dynamic weapon silhouette and one broad motion stroke per square. Deep muted teal, indigo, rust or pine background INSIDE one rounded square thin ivory frame as in the reference. Actual transparent background OUTSIDE rounded squares. Large readable silhouette at 48 pixels. No scenery, embellishments, photorealism, 3D, gradients or glossy rendering. Original martial action icons.\nRow 1 from left to right: fully drawn wooden bow and arrow; wolf fangs gripping a dagger hilt; silver greatsword striking a red dragon scale with sparks; battleaxe shattering stone.\nRow 2 from left to right: arrowhead aimed between crossing branches; fist grasping leather reins holding back a red flame; pair of lunging spear points side by side; clenched fist punching forward with gold impact flash.\nRow 3 from left to right: a swift kicking leather boot; spinning steel throwing star; coiling leather whip crack; three bright silver claws slashing.\nRow 4 from left to right: a stone leaving a leather sling; wooden lute making a broad melee swing; flying razor-edged metal ring; two wooden nunchaku sticks swinging on short chain.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-453d1928-7c26-4577-a40f-792ee082c2fa.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/kampf-5.png",
+      "sourceSha256": "017637dede5d33336e091ac720225980c773cddadaed4b123c9ea6a89e01c609",
+      "references": [
+        {
+          "file": "AleriaAlmanach/public/assets/combat-technique-icons/sword-slash.png",
+          "sha256": "a5d92e1dd038aab53ac8a0cc69af6572a5fa23e706cf35d22e0ed01f4b80a26b"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Voller Jagdauszug",
+          "subject": "fully drawn wooden bow and arrow",
+          "path": "attacks/voller-jagdauszug",
+          "index": 0,
+          "full": "249729f87cf498101dc110e72d978c99f4b9b3e131fd251950c65088a41bca1d",
+          "thumbnail": "add3c91ebc47c706fa2d8ea97eaacdcdca707b787d8107a388713fa4d6f5566a"
+        },
+        {
+          "name": "Wolfsgriff",
+          "subject": "wolf fangs gripping a dagger hilt",
+          "path": "attacks/wolfsgriff",
+          "index": 1,
+          "full": "d019ef6b3b5892532bd6a3cc53bf167067be53768d34acf236e7a7b7b2b5fe60",
+          "thumbnail": "f5710f067f5a831b5152590cb43f2ae92f19f7fc681ee642f02322fa996813a4"
+        },
+        {
+          "name": "Wyrmsbrecher",
+          "subject": "silver greatsword striking a red dragon scale with sparks",
+          "path": "attacks/wyrmsbrecher",
+          "index": 2,
+          "full": "c1ccd9a6b3ea064132a7ddad054735fa8a00ddf64f8e13058dbbc7b970dcc3a6",
+          "thumbnail": "8a8481cd3ea12a1b883f8a10bc3b0beb78ded4c419f0db99afffa6309a38be3b"
+        },
+        {
+          "name": "Zerschmetternder Hieb",
+          "subject": "battleaxe shattering stone",
+          "path": "attacks/zerschmetternder-hieb",
+          "index": 3,
+          "full": "87318d42eb83b619a98f118ce0f8a1f9963e8ebd81e4138d7275798253c75ec9",
+          "thumbnail": "155c8b1682654a14a0d85b396597ab141918ce766b8da9240c3b3d8aaf0b2458"
+        },
+        {
+          "name": "Ziel zwischen den Zweigen",
+          "subject": "arrowhead aimed between crossing branches",
+          "path": "attacks/ziel-zwischen-den-zweigen",
+          "index": 4,
+          "full": "bc31697118a20cd9fe046e73e45cbe5879c867ddc51c2486ce2b520fe018f8e9",
+          "thumbnail": "e3508d8cdf56d6cabfa605325b21e27c982e93515b997c9312ef370671f7051d"
+        },
+        {
+          "name": "Zorn im Zaum",
+          "subject": "fist grasping leather reins holding back a red flame",
+          "path": "attacks/zorn-im-zaum",
+          "index": 5,
+          "full": "0cd69b5cfa02dc10e0b395539487fbd3930cba51ddefd06ba949f51ac9fa2d68",
+          "thumbnail": "50d3889688f332a21432ca41e0ff7c28f45fb09566d4efc9642b7294db5437c6"
+        },
+        {
+          "name": "Zwei Dornen",
+          "subject": "pair of lunging spear points side by side",
+          "path": "attacks/zwei-dornen",
+          "index": 6,
+          "full": "04f819ceab925f17715feb9ad40dfb32f0a911e3e360af2422da2aefaf846c80",
+          "thumbnail": "cfc7e1123c0c772e93cdb1d55e37b1680960f929fa7ee57bb85e021d510ce3de"
+        },
+        {
+          "name": "Faustschlag",
+          "subject": "clenched fist punching forward with gold impact flash",
+          "path": "attacks/faustschlag",
+          "index": 7,
+          "full": "55c8bed74194ad8de437ee9fa53126a61babfef6bec54aeaf99745e31ca8dfbc",
+          "thumbnail": "a761fcaa728c47267fb743b31ad9f5f58c7293c84136215d8cc89a732e6fa54a"
+        },
+        {
+          "name": "Tritt",
+          "subject": "a swift kicking leather boot",
+          "path": "attacks/tritt",
+          "index": 8,
+          "full": "33e56f9bfeadea7511331936c89b71efce21792ac274d8abf63fff1e92afcc84",
+          "thumbnail": "35dbe3a5a4efc11010099448edb9777209a81a03d29cf4bbfacb56551c1504c6"
+        },
+        {
+          "name": "Wurfstern",
+          "subject": "spinning steel throwing star",
+          "path": "attacks/wurfstern",
+          "index": 9,
+          "full": "14845f491adb675977d5fa2ca3d769b07406b5d0b6b75b78ac4aed700d60c2fa",
+          "thumbnail": "89d88379f4b689ff8fbdc674fdc226e93e8ce72372d1301a2c3882a6ce784dd5"
+        },
+        {
+          "name": "Peitsche",
+          "subject": "coiling leather whip crack",
+          "path": "attacks/peitsche",
+          "index": 10,
+          "full": "fb6e3dd3bf7d95af7a6ec96507e9970c5a74b6e3c2d2fe54d13a5a85a7575e84",
+          "thumbnail": "4c63964749d0dd3e51f618acc006a2cc2cfb853de5fbb80ae536ea7e8f6309a0"
+        },
+        {
+          "name": "Kampfklauen",
+          "subject": "three bright silver claws slashing",
+          "path": "attacks/kampfklauen",
+          "index": 11,
+          "full": "29c4fc5174a6e32cff2ee0ab0f98a6008afe129b9b5e82cd3be75204b772bff9",
+          "thumbnail": "f73b46e63200ec8e796f475ae558518cbe8f431908d6a3a893ca21e92a1b5f84"
+        },
+        {
+          "name": "Schleuder",
+          "subject": "a stone leaving a leather sling",
+          "path": "attacks/schleuder",
+          "index": 12,
+          "full": "73b49f058faf8c89718ec96c773d35a1763e71439370f2909265b0be5dbf4247",
+          "thumbnail": "c6b9fc5173804bdb3a9349b22eda7b0080c074fb61fd658a2ab4ea080732b756"
+        },
+        {
+          "name": "Lautenschlag",
+          "subject": "wooden lute making a broad melee swing",
+          "path": "attacks/lautenschlag",
+          "index": 13,
+          "full": "c99532ac31663c5a87bc22a110a790121e6b818f00a07b2de675ba8b26cd2450",
+          "thumbnail": "6be1018d0595e2f47e7b6af65af277f64c0f0353547d9c6ef4ce5d0998b5b255"
+        },
+        {
+          "name": "Chakram",
+          "subject": "flying razor-edged metal ring",
+          "path": "attacks/chakram",
+          "index": 14,
+          "full": "9acc790a8740365183481c9cfbc7e087ba0c7c435992cf02bd1eae04a553b6e1",
+          "thumbnail": "629ad31b5c6527b55e9b597caec45819783f99ba1543e08679d6a1df14d85946"
+        },
+        {
+          "name": "Nunchaku",
+          "subject": "two wooden nunchaku sticks swinging on short chain",
+          "path": "attacks/nunchaku",
+          "index": 15,
+          "full": "49c0db26b7ad207271dbf1b22c980f49c30838ad9fd986dbe5d7a1f59933d278",
+          "thumbnail": "6b8d583ee697762c880fb793939d991ade221643dba98ce7f5eab832530a9edb"
+        }
+      ]
+    },
+    {
+      "key": "feuer",
+      "type": "spell",
+      "cols": 4,
+      "rows": 3,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 3 rows, 12 equally sized isolated game icons, canvas aspect ratio 4:3. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Original fantasy RPG Aleria spell pictograms in the visual tradition of Oblivion spell UI icons. Our fireball reference defines the vivid pigments and our blue blade defines the structure: hand-painted gouache, jewel pigments, bold warm sepia outlines, ivory glints, subtle irregular highlights, a lovingly brushed antique illuminated spellbook. Each independent emblem has the same irregular open antique copper arc with a tapered ornamental tip around each colored symbol, one expressive simple pictogram optimized for 48 pixel rendering. Genuinely transparent alpha outside and in open spaces; no backdrop plaques. No elaborate scenes, photorealism or neon glow.\nRow 1 from left to right: a steel arrow wreathed in a licking red flame; pair of upturned golden hands spreading a fan of orange-red flames; a dark smoldering ember rock with glowing orange cracks streaking sideways; a floating horizontal hoop made of vivid leaping orange flames.\nRow 2 from left to right: a spherical blazing red fireball with a spiral golden core and trailing flame; a solid wall of three red-orange fire columns; a thin straight ivory-hot diagonal beam shooting through a burst of red flames; a small living fire elemental with an ember face and outstretched flame arms.\nRow 3 from left to right: a blazing eruption of red fire in several rising plumes; a crimson kite shield with branching golden fire shooting outward; a sharp violet arcane star with a white center; a little open indigo spellbook with a golden star.\nDouble check 4 icons per row and exactly 3 rows.",
+      "generated": "exec-4fd04c2d-7826-41cc-b352-036f85e9692a.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/feuer.png",
+      "sourceSha256": "940207e018df0bdcd30a2f494a03bc08d3c921745261014acc4b51b0a9874c65",
+      "references": [
+        {
+          "file": "Magie/assets/zauberzeichen/elemente/f15-v1.webp",
+          "sha256": "16efd94a4f2959b29b030ba2da3bcf8342662b2d3d106edb506e516174d90b52"
+        },
+        {
+          "file": "Magie/assets/zauberzeichen/schnellzauber/beschworenes-schwert-v1.webp",
+          "sha256": "3b516721e5ecb2569513ef1f26b91933206bbd3039c3298e96fe295f4fe243a4"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Feuerpfeil",
+          "subject": "a steel arrow wreathed in a licking red flame",
+          "path": "spells/feuerpfeil",
+          "index": 0,
+          "full": "953f6f6683791d051a9f11e45f07288891dee07e11c5a2e9e08a3fcf535c34c5",
+          "thumbnail": "ef9442c9dbc181bc3ad8aeee4bb4ff33949c9525b66691754d5a59d7003f6bbc"
+        },
+        {
+          "name": "Brennende Hände",
+          "subject": "pair of upturned golden hands spreading a fan of orange-red flames",
+          "path": "spells/brennende-haende",
+          "index": 1,
+          "full": "983b4e7cfa0e21cf93a12174434704d55b10cfa75e35a1a26643b492efa7e5fd",
+          "thumbnail": "aacf9a6892d4e36e44da4ad2de1c686eaa403b967ed194a21968ac21c0c102a6"
+        },
+        {
+          "name": "Glutgeschoss",
+          "subject": "a dark smoldering ember rock with glowing orange cracks streaking sideways",
+          "path": "spells/glutgeschoss",
+          "index": 2,
+          "full": "fc3f9ce3702a53a57e35ebc1d893e8e1033e195de6973ac8545bb0bf95d55909",
+          "thumbnail": "7751df4874d705dd409011941feb0d61bb4f3730ec660b9e3e787af1c2f7ef99"
+        },
+        {
+          "name": "Flammenring",
+          "subject": "a floating horizontal hoop made of vivid leaping orange flames",
+          "path": "spells/flammenring",
+          "index": 3,
+          "full": "a868a50dbdb3f9fced1fec2fb8ff00860df92e377742d22670e837c2dd9c19b6",
+          "thumbnail": "9159a0689bbed630df3fff0f962f29ca2b46981ff5ea2ffbb7bcfb3b9b4be7ef"
+        },
+        {
+          "name": "Feuerball",
+          "subject": "a spherical blazing red fireball with a spiral golden core and trailing flame",
+          "path": "spells/feuerball",
+          "index": 4,
+          "full": "f7728492d371ac7d31f97037470e17f6a8e1cf0e97028a2a5de73327c2f70065",
+          "thumbnail": "fc1da5870329968fa21dd48e0fe9f0c0614d6cce4a68ab05126e3a1e9e75d6d6"
+        },
+        {
+          "name": "Feuerwand",
+          "subject": "a solid wall of three red-orange fire columns",
+          "path": "spells/feuerwand",
+          "index": 5,
+          "full": "ad9cfbfc1492026f2d00b47fee4006bdfa2d48c456404b1e8706db5df72dbdc2",
+          "thumbnail": "0c4de86af9aafee611aca0c9e59cbd3e399f26d7a253ce2e45282df26cf99b84"
+        },
+        {
+          "name": "Inferno-Strahl",
+          "subject": "a thin straight ivory-hot diagonal beam shooting through a burst of red flames",
+          "path": "spells/inferno-strahl",
+          "index": 6,
+          "full": "d5f1e52b6a6d1ae5ec67441acf4b13814acac2c1f67cfb55a2cdca41146b2162",
+          "thumbnail": "f73db1337c85de9ce7f21ea7d83acc9b77e9217238724b47593482bb1c7ad1bf"
+        },
+        {
+          "name": "Flammendiener beschwören",
+          "subject": "a small living fire elemental with an ember face and outstretched flame arms",
+          "path": "spells/flammendiener-beschwoeren",
+          "index": 7,
+          "full": "0b42d806ba768584369cda5ad6a8b34cae2a2c875caa95826d8c10fc6025c1cf",
+          "thumbnail": "6ce9a87bb24149ccfe304b756cf9aa8e0d2426e1d61b855a35f4dccfb5b531e8"
+        },
+        {
+          "name": "Feuerbrunst",
+          "subject": "a blazing eruption of red fire in several rising plumes",
+          "path": "spells/feuerbrunst",
+          "index": 8,
+          "full": "c2d1a5f33cedafc0233da9c65e2d24e71a959d1dfefcfe63da03ea9d68f6b33d",
+          "thumbnail": "7940191a8b97d5cd28d44ca2ebffaa28362f4fff38aa3cffeb22e69dbdc07b8c"
+        },
+        {
+          "name": "Flammenschild der Vergeltung",
+          "subject": "a crimson kite shield with branching golden fire shooting outward",
+          "path": "spells/flammenschild-der-vergeltung",
+          "index": 9,
+          "full": "0262d63584b6e5befe8ddad265a8748bbce3fe43a2927a0dc56c5f7fafdde3c5",
+          "thumbnail": "ef12e5277a033cca9f6c81bb822b31d855cd362bd089b779e2b481e5d0e8d78f"
+        },
+        {
+          "name": "Arkaner Impuls",
+          "subject": "a sharp violet arcane star with a white center",
+          "path": "spells/arkaner-impuls",
+          "index": 10,
+          "full": "c46eb7e760d7b8cf5638282f7e6efec29a09e952500d363f3c1a5f08139dc948",
+          "thumbnail": "d28cb9be4279ede147dff1d0ca21dca7f08ff802b6f1e709daa99d61d81eb291"
+        },
+        {
+          "name": "Zauberbuch",
+          "subject": "a little open indigo spellbook with a golden star",
+          "path": "spells/zauberbuch",
+          "index": 11,
+          "full": "d4932bcf6cdb0ef4eeecf2ffb8ea70dd9a8179fb79b3783e4b88e15af17513b7",
+          "thumbnail": "b9b133b890f6640dc4ec0cde39104eae4de37f9bea4fcacef42259e1d3245141"
+        }
+      ]
+    },
+    {
+      "key": "begleiter-1",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: cat with pointed purple wizard hat in tower window; cat watching mouse intently; two facing cats with whiskers and sound waves; barking watchdog showing teeth at wooden gate.\nRow 2 from left to right: big hound nose following a dotted scent trail; saddled horse in profile; galloping chestnut horse with speed lines; elegant grey horse with eyes closed.\nRow 3 from left to right: friendly dog near little kennel; a bay horse in a pine forest; dog watching a raised hand signal across a field; rider embracing horse neck.\nRow 4 from left to right: hound with collar following a hare trail; tabby cat climbing tree trunk; cat's paw stepping quietly over twig; hawk in soaring flight.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-9b73ee2c-4bc7-44d5-8e5a-aae5e0e01250.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/begleiter-1.png",
+      "sourceSha256": "1b5a8d64d733ab8e0fb1f3420d49151b766fff374a837e54c82807ea47bf5001",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Herrin des Magierturms",
+          "subject": "cat with pointed purple wizard hat in tower window",
+          "path": "traits/herrin-des-magierturms",
+          "index": 0,
+          "full": "f63d70e293b040f2bc24d22a040dc7435b90fd96d59c25273e3819268560158c",
+          "thumbnail": "4611cd7109c9a4906d77f40a11f79a85dfb2b3478bac2f1746c62d3f8b239e42"
+        },
+        {
+          "name": "Mäusejägerin",
+          "subject": "cat watching mouse intently",
+          "path": "traits/maeusejaegerin",
+          "index": 1,
+          "full": "8cc45e9f97e1e9e8c2a145ad2c30ed7916313383cceda333d299f9d286d3c27e",
+          "thumbnail": "aa33861c6a62ca34f353ade5f91c95d04739650df19681cd6c20f399cd0d65ba"
+        },
+        {
+          "name": "Katzenhafte Kommunikation",
+          "subject": "two facing cats with whiskers and sound waves",
+          "path": "traits/katzenhafte-kommunikation",
+          "index": 2,
+          "full": "3f13a5509d6cf2dd6240ed25c301c75b2000622c951dc5dc54b12f22215bb474",
+          "thumbnail": "5bfb084e952e51f879c593addd8221ea994fd9e0449340d4ea771cb75b15b108"
+        },
+        {
+          "name": "Wachhund",
+          "subject": "barking watchdog showing teeth at wooden gate",
+          "path": "traits/wachhund",
+          "index": 3,
+          "full": "dd4850c8ea16e21cd2bef46f26e151e709fec6b90a90b8a57ba9f474a9d7de4f",
+          "thumbnail": "70418a85fa2ec3728b1f4b516a56f61c1eda05f258e0e1ce72058d8359f661d4"
+        },
+        {
+          "name": "Spürnase",
+          "subject": "big hound nose following a dotted scent trail",
+          "path": "traits/spuernase",
+          "index": 4,
+          "full": "f6db05b416921aef6ecb102787d56620addbc8fe20ba038ccd2c0ee86063c12d",
+          "thumbnail": "29a45837544c412b2c7d7abe20944460e169b4acb131d506e71a0d4c98691949"
+        },
+        {
+          "name": "Reittier",
+          "subject": "saddled horse in profile",
+          "path": "traits/reittier",
+          "index": 5,
+          "full": "391d55c6f985adb249f33b52588e31199a5df8a2d33d864a595021e7cf34c4be",
+          "thumbnail": "44351c0d64f9b6bb61d5ec1a083f1a73bb602819d56f82fa3cf7347f94c739d0"
+        },
+        {
+          "name": "Ausdauernder Läufer",
+          "subject": "galloping chestnut horse with speed lines",
+          "path": "traits/ausdauernder-laeufer",
+          "index": 6,
+          "full": "77d1d01a2490a8ee2b5d8b5b34276ec2405707a90ebe61f69d39a8a304cfbaf1",
+          "thumbnail": "11a7610bdc7b25e67367157a4c2ccc917133e8b9e0f6ef105c46d3140efd520b"
+        },
+        {
+          "name": "Edle Gelassenheit",
+          "subject": "elegant grey horse with eyes closed",
+          "path": "traits/edle-gelassenheit",
+          "index": 7,
+          "full": "9747e7990839d8a0202343397fe9ed2fe6853d5bb075e0d31107d94b05a79486",
+          "thumbnail": "d68f8a2192963a95f06736ac272515339212634b895b3a461b704372cdfdecfb"
+        },
+        {
+          "name": "Haushund",
+          "subject": "friendly dog near little kennel",
+          "path": "traits/haushund",
+          "index": 8,
+          "full": "2e070793d72a181f46e7f534c0d148fba660e5e69bc84e377ef323b5a93bc95a",
+          "thumbnail": "0c4eee58cb4b4b4702a9f838c081a22e630b15ccb1150fc0a29682dc2ba77ad7"
+        },
+        {
+          "name": "Waldreitpferd",
+          "subject": "a bay horse in a pine forest",
+          "path": "traits/waldreitpferd",
+          "index": 9,
+          "full": "9534c6d90af2b61c1f82dbe279d85b247264e28ef124f898361406852c3fd383",
+          "thumbnail": "04009d8c7ad028dc9dbfbb6a1273f74042c65e75a5738bd6d6fa5e4778e2c824"
+        },
+        {
+          "name": "Auf Distanz geführt",
+          "subject": "dog watching a raised hand signal across a field",
+          "path": "traits/auf-distanz-gefuehrt",
+          "index": 10,
+          "full": "55fa9f1189eebcc4fbcfe61b6572694747618ae1a3bfbe62502ae40703f652a8",
+          "thumbnail": "11d5a1d6aabca8a95a36a401246b759167e346ce958e9f623afa5c1e86566990"
+        },
+        {
+          "name": "Stolze Reiterbindung",
+          "subject": "rider embracing horse neck",
+          "path": "traits/stolze-reiterbindung",
+          "index": 11,
+          "full": "a15f287c48b7247a02b156573d7d0b99c06a4eec6b88583e383a64ea661aac1d",
+          "thumbnail": "7e7af846aa1efe68e180b1dfbb4ddbc6dc006f8e5ddd8cc3e7ce3a1aa0e76fcc"
+        },
+        {
+          "name": "Jagdbegleiterin",
+          "subject": "hound with collar following a hare trail",
+          "path": "traits/jagdbegleiterin",
+          "index": 12,
+          "full": "89866e4c05027a5d9449909e7bcacbf51d319cc00e89885a30b3892cf5e2ba74",
+          "thumbnail": "3762c59c7246b8204f092f4d1040e41c3547ca334e087d3f8152d515ee749394"
+        },
+        {
+          "name": "Kletterin",
+          "subject": "tabby cat climbing tree trunk",
+          "path": "traits/kletterin",
+          "index": 13,
+          "full": "bf056dc849fb07aea04532f67bfac8d533023fe27bd3603fef85c9f119d31c4e",
+          "thumbnail": "c4dad3645e11453d12a004c404449c397842f06aa9b2a74d9a8f16bb9c0a705e"
+        },
+        {
+          "name": "Leiser Schritt",
+          "subject": "cat's paw stepping quietly over twig",
+          "path": "traits/leiser-schritt",
+          "index": 14,
+          "full": "3a826f05c66970d5b496dfea50bbc193c50e2687811907e70d8b86a7c271fb41",
+          "thumbnail": "8cfa496e08eac42c4352b3cee942778f0725fd4cf62354c4696192d954cdd18f"
+        },
+        {
+          "name": "Flug",
+          "subject": "hawk in soaring flight",
+          "path": "traits/flug",
+          "index": 15,
+          "full": "cd4effa1e022c96ff178d44a9fb2f0b385be9bc273bcb75593772afc3a7a66a1",
+          "thumbnail": "88a18e033e665690235d35117475a7f5c0edf4cdd29ac5c6cdeff577ef7e50f8"
+        }
+      ]
+    },
+    {
+      "key": "begleiter-2",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: close-up golden hawk eye and curved beak; horse with pricked ears amid dark leaves; grey wolf sniffing the wind; old grey wolf with a scar over one eye resting in grass.\nRow 2 from left to right: curious black raven looking to the side; rearing stallion throwing its wild mane; elegant mare wearing a blue ribbon and daisies; stocky powerful brown saddled horse.\nRow 3 from left to right: tiny songbird singing on a flowering branch; alert mastiff watching from an open doorway; bridled warhorse wearing steel barding; wise old greying horse nuzzled by a hand.\nRow 4 from left to right: plumed white knight's charger in red caparison; strong horse in a richly tooled leather bridle; vain horse looking into a hand mirror; proud horse with arched neck lifting nose haughtily.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-0074b718-c3e8-4dbf-92c4-e63dba5eab87.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/begleiter-2.png",
+      "sourceSha256": "6b5a25c05a513d12bef7b5788b722c51705851034eebba7f657c5053f414a7b1",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Scharfer Blick",
+          "subject": "close-up golden hawk eye and curved beak",
+          "path": "traits/scharfer-blick",
+          "index": 0,
+          "full": "0d9b53b982f05c2728fe01eae1c47b032522a1a82e61e1ae1ddab7cc07259357",
+          "thumbnail": "36a8f1beea26b3ac7c4182f0d5e386da0456438e2967c85eb6d9878036487cbd"
+        },
+        {
+          "name": "Wachsames Waldpferd",
+          "subject": "horse with pricked ears amid dark leaves",
+          "path": "traits/wachsames-waldpferd",
+          "index": 1,
+          "full": "71891d354a703aa696a267fa00dff170e68afe99c3b52ae294e5ed7f6927da4a",
+          "thumbnail": "be8a67845f83eaf13b84a5158ea8e11308c9d235a8b931c9bc8814828fe4e822"
+        },
+        {
+          "name": "Wölfische Sinne",
+          "subject": "grey wolf sniffing the wind",
+          "path": "traits/woelfische-sinne",
+          "index": 2,
+          "full": "7fe360a612b4c6c0b691b5d054cc036129c8e5cf99b2008f80f7f10127a575bd",
+          "thumbnail": "910437e6207083be47b19146b4463f95ffdd0d3b3726246adeac6f3ec8228209"
+        },
+        {
+          "name": "Gebrechlicher Überlebender",
+          "subject": "old grey wolf with a scar over one eye resting in grass",
+          "path": "traits/gebrechlicher-ueberlebender",
+          "index": 3,
+          "full": "d5920c2541268e67208750b8c8881d85fdef49d6cdd672fad97119e7995f4822",
+          "thumbnail": "881204cbcf15c7b641900e306a16e65014e00a37f5eabe12644520227d3058e3"
+        },
+        {
+          "name": "Aufmerksamer Beobachter",
+          "subject": "curious black raven looking to the side",
+          "path": "traits/aufmerksamer-beobachter",
+          "index": 4,
+          "full": "2fc33e3972dfdc7566153d40c80b7ccd642a64e603520df019064cb7ead8faa7",
+          "thumbnail": "8a9626f58d42b5f2024da5f4d4d205f3ad396fc61f3b09fa04aaf8904265b4bf"
+        },
+        {
+          "name": "Ungestümer Hengst",
+          "subject": "rearing stallion throwing its wild mane",
+          "path": "traits/ungestuemer-hengst",
+          "index": 5,
+          "full": "8d0ed042c4defbe711c2f6a7c0033e054c92ad88034a98ee688c570ee3bb8347",
+          "thumbnail": "35774c8da87c52408240bfc8479428d63aa873e0ee4497384f2eaf8445b72058"
+        },
+        {
+          "name": "Sensible Eleganz",
+          "subject": "elegant mare wearing a blue ribbon and daisies",
+          "path": "traits/sensible-eleganz",
+          "index": 6,
+          "full": "35cb8c1624cea4412cbdf2984e2f8f9b7295d6aaedecfef6722c80d3c428b1c0",
+          "thumbnail": "152f2d04024b7482fd6d884b47f47deaa998e811d848588ec333aabc18493c44"
+        },
+        {
+          "name": "Robustes Reitpferd",
+          "subject": "stocky powerful brown saddled horse",
+          "path": "traits/robustes-reitpferd",
+          "index": 7,
+          "full": "3e2278069b74c8a3e41b3c36d42f118e6ee2a9600542fec8b9322bf52e305fb2",
+          "thumbnail": "f32657e9dd8e50fabf0315c709e5d343cdfa70310493c3d8a5f3c52c32789141"
+        },
+        {
+          "name": "Singvogel",
+          "subject": "tiny songbird singing on a flowering branch",
+          "path": "traits/singvogel",
+          "index": 8,
+          "full": "40c49e23231eb65ea72d720ed711d5f8f6f3bf66bc40e6e417e394371c6edd74",
+          "thumbnail": "5dad4205dfabde94efdd8da6298e2fd1ce952c4604512e2caa45a1829cb4e983"
+        },
+        {
+          "name": "Wachsamer Türhüter",
+          "subject": "alert mastiff watching from an open doorway",
+          "path": "traits/wachsamer-tuerhueter",
+          "index": 9,
+          "full": "66cb216702e63d8bab3c86ac55b0cebd133b51a2fe72008a04e7c2983ade0789",
+          "thumbnail": "4bb95eb1a1e00dced2c19a92f35e9216a7e70109aac395cadad4c79d15757dc9"
+        },
+        {
+          "name": "Militärische Ausbildung",
+          "subject": "bridled warhorse wearing steel barding",
+          "path": "traits/militaerische-ausbildung",
+          "index": 10,
+          "full": "32c8a917a041e4f112b35fa3411d5aa21c7b6905eff8b75d4dab5b941f773710",
+          "thumbnail": "18b097563a6d5b4a2893147e9866dbbd3d4a71ee6e461158274c29b83bd0fa77"
+        },
+        {
+          "name": "Erfahrener alter Begleiter",
+          "subject": "wise old greying horse nuzzled by a hand",
+          "path": "traits/erfahrener-alter-begleiter",
+          "index": 11,
+          "full": "52f206f7c7b4257fedcce0f6483df290c1ab657a391ed6583675e8c0e5c83cf8",
+          "thumbnail": "7dc1d0f0011955685de079c444ad225d3c6cb18b27dd504447e1dde1aefdb930"
+        },
+        {
+          "name": "Ritterpferd",
+          "subject": "plumed white knight's charger in red caparison",
+          "path": "traits/ritterpferd",
+          "index": 12,
+          "full": "bb441f47bb0222f128156454896d56cb360111163ed4df55785f2268f40c69b3",
+          "thumbnail": "a689ab8b975493a0661fb1fc93be07d38acd0125618243bc424ee45d1e5ab497"
+        },
+        {
+          "name": "Kraft und Reitqualität",
+          "subject": "strong horse in a richly tooled leather bridle",
+          "path": "traits/kraft-und-reitqualitaet",
+          "index": 13,
+          "full": "a1507877fd7fbc64666456eee2d3cc5a967b78bb6bab57fada3db0321e221bc4",
+          "thumbnail": "301b9d714f55cbe3ab89030efdd98b736647e1d11f3a6740058af6a69f6010da"
+        },
+        {
+          "name": "Eitler Diva",
+          "subject": "vain horse looking into a hand mirror",
+          "path": "traits/eitler-diva",
+          "index": 14,
+          "full": "c6da4d577996bea37f0f73d5af54bee192d7ac386c4a0770e01c78dc912a5d55",
+          "thumbnail": "f2f2790e57ea6457e71a66c653e4bb35fcbe51d13873c52eb90d9b33cf7b8edb"
+        },
+        {
+          "name": "Rassehochmut",
+          "subject": "proud horse with arched neck lifting nose haughtily",
+          "path": "traits/rassehochmut",
+          "index": 15,
+          "full": "4d50848781edab4614a7a6e120d7349665e8f06fb94cf9db8d35f20315575dbc",
+          "thumbnail": "56c7ba241fee9cb27af1a2c7445bbe37a9c44b8bcb1b3bb20bd7d12399904ce5"
+        }
+      ]
+    },
+    {
+      "key": "begleiter-3",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: horse about to bite a big red apple; black and white sheepdog running beside sheep; tan shepherd dog watching a lamb; blue peacock in a low fluttering jump.\nRow 2 from left to right: blue peacock calling with open beak and sound waves; defiant powerful grey wolf in snow; dog looking up at two fingers giving a signal; thick shaggy winter fur and snowflakes.\nRow 3 from left to right: vigilant owl on branch with large amber eyes; owl gliding before crescent moon; two distinct owls hooting to each other; fluffy cat lounging on plush regal purple cushion.\nRow 4 from left to right: long haired cat glaring down imperiously; cat rubbing cheek against fingertips; stubborn grey wolf looking over shoulder; owl proudly perched on a traveler's clothed shoulder.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-1cab6584-ba54-4aab-b64d-a03673c8c333.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/begleiter-3.png",
+      "sourceSha256": "29dcb63d0733286a2d8f61c4cf47e532d0798c3117acf46ade25173ad5aa4624",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Apfelnarr",
+          "subject": "horse about to bite a big red apple",
+          "path": "traits/apfelnarr",
+          "index": 0,
+          "full": "26aea6bb94c10286debe695e867ce105c2178adaebb25546a20ba6e126ace004",
+          "thumbnail": "bd41c043ea930256d460fb5680b03be4af5ad9bfa4ce1e3bb7afeed9a7296291"
+        },
+        {
+          "name": "Herdenhund",
+          "subject": "black and white sheepdog running beside sheep",
+          "path": "traits/herdenhund",
+          "index": 1,
+          "full": "e065530766ce2ea8ddcf9094b90e63cde4ce8ae6a58a20a9d8f0ea0aee5ecb8a",
+          "thumbnail": "4bb4a7b2ebd16d27c75009894fff04c5e78acb746f5b09cb6745e3b05c07a0bb"
+        },
+        {
+          "name": "Herdenhündin",
+          "subject": "tan shepherd dog watching a lamb",
+          "path": "traits/herdenhuendin",
+          "index": 2,
+          "full": "7548fcc7e82de4edc80f8234f6c68f79f0aeccd9477c38f083fa0f356b0c6208",
+          "thumbnail": "b8f09880be6eff896e35f2e8122749d961fd7b6380c7004e9bb8c977791d74fb"
+        },
+        {
+          "name": "Kurzer Flug",
+          "subject": "blue peacock in a low fluttering jump",
+          "path": "traits/kurzer-flug",
+          "index": 3,
+          "full": "9b02189329337ee969e00df5d4661c957aa629c2636e5f5ab488da3c0308d5c9",
+          "thumbnail": "5539690bb774d45b2bf5bb4297be03c5d2052a40fc046bc17200accbe97bf535"
+        },
+        {
+          "name": "Lauter Ruf",
+          "subject": "blue peacock calling with open beak and sound waves",
+          "path": "traits/lauter-ruf",
+          "index": 4,
+          "full": "2fa26b20711b34785a7ee9e7b464680b2f9f47b12810d4126de3999161a3455b",
+          "thumbnail": "e250483fcd71a0431f37c4f88212ffca980a2b25ef20dd32a2f888e0c4674b54"
+        },
+        {
+          "name": "Zäher Nordwolf",
+          "subject": "defiant powerful grey wolf in snow",
+          "path": "traits/zaeher-nordwolf",
+          "index": 5,
+          "full": "f68b21beaa3fa55174ba88e9e031a19ae92aee6f522c968d388f49dd6052a6fd",
+          "thumbnail": "12afb2280289ba21ea4ca54f6253519ea0bbb0fca3f4fd617526002f15fca52c"
+        },
+        {
+          "name": "Vertraute Handzeichen",
+          "subject": "dog looking up at two fingers giving a signal",
+          "path": "traits/vertraute-handzeichen",
+          "index": 6,
+          "full": "d83b08628f3036e0b55bae57b49fc9fa41658256559441cd2cf2d37fc39bc3db",
+          "thumbnail": "dcf66c41975e73c9823ab544ab03f86e0b2d38b76af209f4872448ea138ecf6a"
+        },
+        {
+          "name": "Wetterfestes Winterfell",
+          "subject": "thick shaggy winter fur and snowflakes",
+          "path": "traits/wetterfestes-winterfell",
+          "index": 7,
+          "full": "5e04e32e0c1d09927b8b4af32a37ab7d52000de54c39df1a81bf4ab8f82b08c3",
+          "thumbnail": "31117fa2fc718c931fdbe9b1fbb82e9b0c9c0ba7121cd00c02e373502a399e3b"
+        },
+        {
+          "name": "Wachsame Gefährtin",
+          "subject": "vigilant owl on branch with large amber eyes",
+          "path": "traits/wachsame-gefaehrtin",
+          "index": 8,
+          "full": "a7bc8dc5cd86a233d1c1797754fce103821e9e52508d2373d8f203999c059ffa",
+          "thumbnail": "24145eb146e890d32f2b7bcb31139cfed0413aef70c2151d648f09c3991cee53"
+        },
+        {
+          "name": "Lautloser Flügelschlag",
+          "subject": "owl gliding before crescent moon",
+          "path": "traits/lautloser-fluegelschlag",
+          "index": 9,
+          "full": "dca677f1ba6f1e4ad23aa06dcb0abbb8ac920f6739f75cd57f62b415af86465a",
+          "thumbnail": "a3860ff8b16c07805725d25aec64d1e5fd91c4416b6c7ed7aa1b3b57a2143661"
+        },
+        {
+          "name": "Eulenhafte Kommunikation",
+          "subject": "two distinct owls hooting to each other",
+          "path": "traits/eulenhafte-kommunikation",
+          "index": 10,
+          "full": "5b7e252227f065e6ccb5319aa76fba201a6bdda27771646407ea3b28c68b28ee",
+          "thumbnail": "da8b166f3730f030aa189f18f4dbfdb7ab2d2fff5b42d037e6a29418a8decf74"
+        },
+        {
+          "name": "Verwöhnte Turmherrin",
+          "subject": "fluffy cat lounging on plush regal purple cushion",
+          "path": "traits/verwoehnte-turmherrin",
+          "index": 11,
+          "full": "9760c9c4acd3e76115baf101201feadc86f32b36adcbfafaa4cfebcc8d536519",
+          "thumbnail": "8610ee0fd6bedce535319c48ba26f474be4e04bc1700663ab5cb34a88af18122"
+        },
+        {
+          "name": "Aristokratische Missbilligung",
+          "subject": "long haired cat glaring down imperiously",
+          "path": "traits/aristokratische-missbilligung",
+          "index": 12,
+          "full": "0acb8326f1b54c5504a06fe1a610f572135b32c22a50f3b1098fdac8a22e20d8",
+          "thumbnail": "87ff1ce1658bac74db1e3ca7d1e70a417e3530e257e60da099a662019461628a"
+        },
+        {
+          "name": "Selektive Zuneigung",
+          "subject": "cat rubbing cheek against fingertips",
+          "path": "traits/selektive-zuneigung",
+          "index": 13,
+          "full": "87ccc7657b45990d8b3080bfc6a43ead3651a371f82a7cca6aa0e6970f3470e4",
+          "thumbnail": "c6ae91acf82d02a3849a73de4e8e68afe8caac19a7ce090a4a49f0aeca38cec2"
+        },
+        {
+          "name": "Wachsamer Eigensinn",
+          "subject": "stubborn grey wolf looking over shoulder",
+          "path": "traits/wachsamer-eigensinn",
+          "index": 14,
+          "full": "3cd53fd963cb07e3fc1324cff51b9fde0e80de48a091c38cc0c309a55bad2ed6",
+          "thumbnail": "182dedc0749f3ae77f8b69f60568b698d422fec44e3e5c40e869b6be9b5a17cb"
+        },
+        {
+          "name": "Schulterthron",
+          "subject": "owl proudly perched on a traveler's clothed shoulder",
+          "path": "traits/schulterthron",
+          "index": 15,
+          "full": "1097622d62389c797867cdc47e8d42693f49e3c03f5b067f89bff4c5fb166855",
+          "thumbnail": "be9822321b740b94fdf9483a5bb4103eb3252bc584549f901286bbfc33012997"
+        }
+      ]
+    },
+    {
+      "key": "begleiter-4",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: judgmental sleepy owl with narrowed eyes; owl with comically fluffed feathers and big eyes; horse with mane blowing free and a broken halter; a horse humming back to a singing little bird.\nRow 2 from left to right: sturdy pony with thick blond forelock against snowy hills; tired old horse rolling eyes; packhorse trudging up a steep slope; scarred horse with bandaged brow looking determined.\nRow 3 from left to right: solemn warhorse wearing armored face plate; quiver full of arrows strapped to horse saddle; horse with pinned back ears glaring at a little dog; green troll fist with a vivid emerald blood drop.\nRow 4 from left to right: startled horse spooking at a fluttering leaf; dark green wet reptile scales and blue water drops; massive brown bear standing upright; three grey wolf heads looming together.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-d5424ec8-52dd-4305-a2b3-5fcd3c8e28c0.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/begleiter-4.png",
+      "sourceSha256": "e4091f9ed7b1b35f8e0c8f377a1461a050fc96c128153bbe943acb4cf5c1111d",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Urteilender Blick",
+          "subject": "judgmental sleepy owl with narrowed eyes",
+          "path": "traits/urteilender-blick",
+          "index": 0,
+          "full": "fea3cbdc29a47675f3f7627662f3ff001d7d09ea36753c4d9a23f3f9d4bfb463",
+          "thumbnail": "9444482fcc295573999477322f7bd049c96f8539af89d54340adb2e54dfeaa3c"
+        },
+        {
+          "name": "Ausdrucksstarkes Gefieder",
+          "subject": "owl with comically fluffed feathers and big eyes",
+          "path": "traits/ausdrucksstarkes-gefieder",
+          "index": 1,
+          "full": "1a633f845fd5f6bc026ac1f2bfd4cfe3758db8d509f01bdf142edc9694a6a4c3",
+          "thumbnail": "2be62ea982ca271af635b7932a84ddd48d2933a72cc0fbd196b3caa0355a2fb7"
+        },
+        {
+          "name": "Freigeist",
+          "subject": "horse with mane blowing free and a broken halter",
+          "path": "traits/freigeist",
+          "index": 2,
+          "full": "61f7215cfdcd94e2a5f874dcfac8b03d2c7033fbaebdf91d550db5f4cfdd88fc",
+          "thumbnail": "6148b645cb68794daa1eab95f7a2a1414beaedde919ca115ce29e21b9533975c"
+        },
+        {
+          "name": "Summen im Duett",
+          "subject": "a horse humming back to a singing little bird",
+          "path": "traits/summen-im-duett",
+          "index": 3,
+          "full": "1c4138c92f553fa4b09e184446410e8a757664a8521d35e63957798f17605329",
+          "thumbnail": "85bb408a491b23c2aac73298bcdce1d1089f6ae487948679cefd24f8c7c87fad"
+        },
+        {
+          "name": "Hest-Erbe",
+          "subject": "sturdy pony with thick blond forelock against snowy hills",
+          "path": "traits/hest-erbe",
+          "index": 4,
+          "full": "061ccc1e0e6184d7469ce97e4dc5997d644661a1984752b8519586e6458fbc63",
+          "thumbnail": "dbaddb5aff8b21563b532ceb1774e339ef0d49a484bcc311244145ce293f8e9a"
+        },
+        {
+          "name": "Resignierter Blick",
+          "subject": "tired old horse rolling eyes",
+          "path": "traits/resignierter-blick",
+          "index": 5,
+          "full": "2b3a8aa326c3aa840f24fa0de8f0cf4aa06f79c339883976b2d99bb271140bd0",
+          "thumbnail": "4640eda01639617a30cb1df933c3ff935ee9f90c42b6253207626b5909e90152"
+        },
+        {
+          "name": "Unermüdlich trotz allem",
+          "subject": "packhorse trudging up a steep slope",
+          "path": "traits/unermuedlich-trotz-allem",
+          "index": 6,
+          "full": "cf01f650345d2a38684f5a51d29f528d1dabc54fccc09773e7490425255b518d",
+          "thumbnail": "025327f6b8bca1039fd0d48c39e4a212c9490d1b6b1b44af04685eeba2d1e28b"
+        },
+        {
+          "name": "Schlimmeres überlebt",
+          "subject": "scarred horse with bandaged brow looking determined",
+          "path": "traits/schlimmeres-ueberlebt",
+          "index": 7,
+          "full": "e7de4e8507d642f15a7441a52b406b713935183444abce6b03211c126f586ede",
+          "thumbnail": "e316f9450c84b3226963686756b7efc4c8c556d87049b21fc6c694a0ccf1085c"
+        },
+        {
+          "name": "Militärische Disziplin",
+          "subject": "solemn warhorse wearing armored face plate",
+          "path": "traits/militaerische-disziplin",
+          "index": 8,
+          "full": "97b510888c22f3da2c2aba958c60771d23c67a9f71fb303c58282fbe077fd900",
+          "thumbnail": "efaa033a2a0fdac0a4942248594c0433bfb01aba03f4e8051e6f0b2186fcd53e"
+        },
+        {
+          "name": "Pfeilträgerin",
+          "subject": "quiver full of arrows strapped to horse saddle",
+          "path": "traits/pfeiltraegerin",
+          "index": 9,
+          "full": "b009e2b05229028b88fe710280b85ab68ce69bf53980dc6cbb5f6fb41e1c52fa",
+          "thumbnail": "d2dae8f76cb7c32e6d1337790d53c16f9cac245732c80f6f918b6d4457314756"
+        },
+        {
+          "name": "Duldet kaum andere Tiere",
+          "subject": "horse with pinned back ears glaring at a little dog",
+          "path": "traits/duldet-kaum-andere-tiere",
+          "index": 10,
+          "full": "859117c662a2dfe30fbf92dfb550e0ef52b160f748ec7961dc227ba6db4a584b",
+          "thumbnail": "9b4c95970ab5c87e7b7ccf6f3809540094d8d3e33f20ad660f2f796751e1cdeb"
+        },
+        {
+          "name": "Trollblut",
+          "subject": "green troll fist with a vivid emerald blood drop",
+          "path": "traits/trollblut",
+          "index": 11,
+          "full": "9eb009e7ee8c3e6bb8ed8ddaa2a60eb0f971ce9765ef093266a8efc9885b186b",
+          "thumbnail": "28968f313981f8483f7c8ffa865bd3631fc2b366a0e38582943be3c76d6a6837"
+        },
+        {
+          "name": "Schreckhafte Abwehr",
+          "subject": "startled horse spooking at a fluttering leaf",
+          "path": "traits/schreckhafte-abwehr",
+          "index": 12,
+          "full": "8c7b872a0168fca506e060c47ed183698030f66b626962eab89d692edbabcb43",
+          "thumbnail": "1e4ce6837eca05c6a622de395ff387e15e1ee18fe1955adde5a6d1a3bbc1abc4"
+        },
+        {
+          "name": "Feuchte Lederhaut",
+          "subject": "dark green wet reptile scales and blue water drops",
+          "path": "traits/feuchte-lederhaut",
+          "index": 13,
+          "full": "4d6569a0a53d62e443d93dfd97e1df1453f97457fe25be8b86226a27e1171a92",
+          "thumbnail": "30851dc09a146e1c1ce57f50a2f027253c8ba9ddbed497d02d3f232bd96a291f"
+        },
+        {
+          "name": "Unnachgiebiger Körper",
+          "subject": "massive brown bear standing upright",
+          "path": "traits/unnachgiebiger-koerper",
+          "index": 14,
+          "full": "6c55d5f1031e3e763f2f1dd830b26fde34bcdae932d879466d9a176a19aa3653",
+          "thumbnail": "125ba0dfbc3fd71bb9769971221fd86d951cf9d0d47cab83b4019069742e4615"
+        },
+        {
+          "name": "Rudeldruck",
+          "subject": "three grey wolf heads looming together",
+          "path": "traits/rudeldruck",
+          "index": 15,
+          "full": "567acdea0309b6dd0cfc3549588b2d0475c5633d024597b2b74a45626e3a4310",
+          "thumbnail": "75a4c7105f5ce434ea8cc98988d258c12279aaa0b0c31f0166e2958f58d38f02"
+        }
+      ]
+    },
+    {
+      "key": "begleiter-5",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: two alert yellow wolf eyes hiding in grass; a violet crystal sending painful rays at a pale vampire; antlers framing a set of hoof prints; grim soldier in an iron helm standing at attention.\nRow 2 from left to right: a greedy gloved hand snatching gold coins; soldier boots braced behind a shield planted on stone; an archer hiding behind a wooden barricade; stern helmed commander shouting with hand cupped by mouth.\nRow 3 from left to right: knight pointing with a rolled royal order and red wax seal; two armored knights one protecting the other behind a kite shield; alert helmeted guard peering over a blue shield; three sturdy red kite shields side by side.\nRow 4 from left to right: row of three spear tips behind a wooden shield; still archer with one eye closed taking careful aim; grey wolf crouched low watching prey; hand throwing a fistful of sand.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-af1dc38c-be96-4952-a1cc-ba1802ba5b1c.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/begleiter-5.png",
+      "sourceSha256": "bb6d71c0d503f7ad3987ac2a61009cb33fdbed00728c102d408b8661b87b3ba9",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Lauerjäger",
+          "subject": "two alert yellow wolf eyes hiding in grass",
+          "path": "traits/lauerjaeger",
+          "index": 0,
+          "full": "709a1cd67780eafd665efc46bf0a7d6f4807050d3aa53e992bd3a6db5d770b82",
+          "thumbnail": "6d63263be3d030642709d42aae4ee06cd8a6d548d7c8de3cdb0aaeeb7765e52d"
+        },
+        {
+          "name": "Tenebriumempfindlich",
+          "subject": "a violet crystal sending painful rays at a pale vampire",
+          "path": "traits/tenebriumempfindlich",
+          "index": 1,
+          "full": "8674dc92e819879e5daa303fa5173c2dd443add923a01c61af906fcf68699b2b",
+          "thumbnail": "722b33269d63280f401b4413361c25c61785c888dfe3176a2eaa09df97bffe05"
+        },
+        {
+          "name": "Jagdinstinkt",
+          "subject": "antlers framing a set of hoof prints",
+          "path": "traits/jagdinstinkt",
+          "index": 2,
+          "full": "ecbe40b62afed4d0c48c2ec4e64b69fc79bbfa7bf7a0e252d4ccce88cc8adecb",
+          "thumbnail": "5a69d8af02c5f992c251efe8174787b95671a32447a4b77e0cf494e2e578fb46"
+        },
+        {
+          "name": "Eiserne Disziplin",
+          "subject": "grim soldier in an iron helm standing at attention",
+          "path": "traits/eiserne-disziplin",
+          "index": 3,
+          "full": "388508e7080b9bf3ce17674e8abd0db6340449f86e6a07c6a7852eb47acef8a7",
+          "thumbnail": "5e8e2d143c6d0ea21673640458845755ad73c72ed62910145001cb735c95fa0b"
+        },
+        {
+          "name": "Beutegier",
+          "subject": "a greedy gloved hand snatching gold coins",
+          "path": "traits/beutegier",
+          "index": 4,
+          "full": "04a31b1340d60c5367ea966b481fbd69f131ade12bfb0e707add2d825bdc9d53",
+          "thumbnail": "f1db1d9df109b2a9c4f478d7ea2d858811ff2f1812e73a0023440ee474bcac0b"
+        },
+        {
+          "name": "Standfest",
+          "subject": "soldier boots braced behind a shield planted on stone",
+          "path": "traits/standfest",
+          "index": 5,
+          "full": "5e0234e11487e330b67c0818d0404d32e20eb2f42b7764a5870a8900996eccee",
+          "thumbnail": "b5fe2e03f2cfe0e0819dfd0507b554c82477f4155a43b267020ac438869fc409"
+        },
+        {
+          "name": "Gedeckte Stellung",
+          "subject": "an archer hiding behind a wooden barricade",
+          "path": "traits/gedeckte-stellung",
+          "index": 6,
+          "full": "640e3715674e31b8f00c410497aa6df2b58d4353891cbcd501ca708c8c86f0f8",
+          "thumbnail": "a7032449bdd4a8be8aa88ce84abdaa303848a237841a6ced4679915da02f0de0"
+        },
+        {
+          "name": "Befehlsruf",
+          "subject": "stern helmed commander shouting with hand cupped by mouth",
+          "path": "traits/befehlsruf",
+          "index": 7,
+          "full": "2938f6b961189f99b1d092e3209e6ae52f14b07023a89daf4cb92f5bd9d07aba",
+          "thumbnail": "8dc78fbb9ac35660605a2543ba407842df3506cd7e1683a1761dc8d8aea7d135"
+        },
+        {
+          "name": "Lehensbefehl",
+          "subject": "knight pointing with a rolled royal order and red wax seal",
+          "path": "traits/lehensbefehl",
+          "index": 8,
+          "full": "b847e9602f6350e1d05cfcc808139a065f630aa9e932cd946b8afeaffc12018f",
+          "thumbnail": "e02624916eb3f66ba8621ea7743ec4a5575729e339c563244d20f8170aeb51ee"
+        },
+        {
+          "name": "Schutzpflicht",
+          "subject": "two armored knights one protecting the other behind a kite shield",
+          "path": "traits/schutzpflicht",
+          "index": 9,
+          "full": "64b59b828896fbc57eee6c70f69a9d027995a37c31298159157fc65666eb0b0f",
+          "thumbnail": "c48bc43bf3699042a357c3e6a9f7290ce183f792c396ebefc13fb2fbb8beadce"
+        },
+        {
+          "name": "Schildwacht",
+          "subject": "alert helmeted guard peering over a blue shield",
+          "path": "traits/schildwacht",
+          "index": 10,
+          "full": "dfe8430eea3e63dca3aa5c1c949b5688a03dfd1ebe534f75c6ec5422b1c731ad",
+          "thumbnail": "a2247877b6714084e02fe21e8891382f75deca8440f7656eeaa7eac64298e492"
+        },
+        {
+          "name": "Schildwall",
+          "subject": "three sturdy red kite shields side by side",
+          "path": "traits/schildwall",
+          "index": 11,
+          "full": "1879f5588c803c35313a6e94567f23fb872c3e2fd3640a288c8e2a2e9bd44307",
+          "thumbnail": "8c5ae4c2e29fa43e3ce63aaf90cbbcef558951cc1caea24ac77dccbec0a5eacb"
+        },
+        {
+          "name": "Speerwall",
+          "subject": "row of three spear tips behind a wooden shield",
+          "path": "traits/speerwall",
+          "index": 12,
+          "full": "fd1d0ae31bad3300fa3c25d7a23700abcf2557c098314f1bb55da380e626054e",
+          "thumbnail": "d08e27915758ce0157de9d26002b9dcb6e6f0f159c52c1f298cea86f687bef00"
+        },
+        {
+          "name": "Ruhiger Schuss",
+          "subject": "still archer with one eye closed taking careful aim",
+          "path": "traits/ruhiger-schuss",
+          "index": 13,
+          "full": "7fea856df4add9e7b209d5f4544255f5c3e5151d8c140270b4d4e7e89a0a497b",
+          "thumbnail": "77a41011420da823a9e5855ea95e9bd53e3604de30520b127f823372186a4fea"
+        },
+        {
+          "name": "Geduckte Wacht",
+          "subject": "grey wolf crouched low watching prey",
+          "path": "traits/geduckte-wacht",
+          "index": 14,
+          "full": "a3fb18b6b946c8bc38578cc46b48bacc0f0a9275e337e640a93b28bcc23de005",
+          "thumbnail": "2a021d7f7a1086a12f8631545c9adbb6ded47d8cdfc7b44a66250569e6afc735"
+        },
+        {
+          "name": "Schmutziger Trick",
+          "subject": "hand throwing a fistful of sand",
+          "path": "traits/schmutziger-trick",
+          "index": 15,
+          "full": "9440c315f43e24e47e9bdcf640f86190ae263ddbdf48606cb4a41496589207e4",
+          "thumbnail": "5416a15164cf59f3db79a57e6a5f46ca3108a2b907c43ee95eda65e77cd73ead"
+        }
+      ]
+    },
+    {
+      "key": "manoever-1",
+      "type": "square",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Original fantasy RPG ATTACK BUTTON icons, in precisely the supplied sword-slash.png style and layout: simple flat playful 2D comic drawing, bold dark ink outlines, just a few large flat color shapes and at most two tones per material. One bold diagonal dynamic weapon silhouette and one broad motion stroke per square. Deep muted teal, indigo, rust or pine background INSIDE one rounded square thin ivory frame as in the reference. Actual transparent background OUTSIDE rounded squares. Large readable silhouette at 48 pixels. No scenery, embellishments, photorealism, 3D, gradients or glossy rendering. Original martial action icons.\nRow 1 from left to right: wolf jaws snapping together with speed strokes; fangs biting down on a length of chain; powerful grey wolf leaping to pounce; heavy spiked wooden club making a wide sweeping arc.\nRow 2 from left to right: huge green troll hand snapping a white bone; wolf running sideways around a curved golden arrow; two boots stepping in opposite directions with blue arrows; flaming arrow streaking diagonally.\nRow 3 from left to right: three daggers thrusting at one target; thick green troll forearm deflecting a sword; webbed claw grabbing upward through blue waves; sharp green aquatic monster jaws biting into leather.\nRow 4 from left to right: a tumbling jagged stone with a motion streak; pair of giant hands gripping a steel breastplate; great fist pounding the ground with cracks; huge brown bear claw sweeping in a wide golden arc.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-e48e2050-d7e8-427e-b8ad-185bfbbbde2d.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/manoever-1.png",
+      "sourceSha256": "cc89fcc17bb2ac9078870e548ba1b113be18ffc782216e396d4f2d7bef3ff226",
+      "references": [
+        {
+          "file": "AleriaAlmanach/public/assets/combat-technique-icons/sword-slash.png",
+          "sha256": "a5d92e1dd038aab53ac8a0cc69af6572a5fa23e706cf35d22e0ed01f4b80a26b"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Schneller Fang",
+          "subject": "wolf jaws snapping together with speed strokes",
+          "path": "attacks/schneller-fang",
+          "index": 0,
+          "full": "50aff7c46736cdbad3c13661768296277bbac0e219780db7a69cf409d3d22981",
+          "thumbnail": "0ffd90553746ab81353b48cfefb073835b6d14f51eb69f20e572789182a28e64"
+        },
+        {
+          "name": "Fesselbiss",
+          "subject": "fangs biting down on a length of chain",
+          "path": "attacks/fesselbiss",
+          "index": 1,
+          "full": "48c719928e5ae398cd42d9ba6575fa7ada0c975117e909a7551b74ce90d04d9b",
+          "thumbnail": "a1a6d544359fb9315b5aba6b8c0c9b5797d9ce908c7f2926430081cd7263a7a6"
+        },
+        {
+          "name": "Wuchtiger Jagdsprung",
+          "subject": "powerful grey wolf leaping to pounce",
+          "path": "attacks/wuchtiger-jagdsprung",
+          "index": 2,
+          "full": "7779fd1f966bac0d54e7f87a5583bfaaf3c0c26533eb193370afdd74cd8e4be5",
+          "thumbnail": "7d965b8978ec76a9e7febb3e0a9e7b0aba161ca453d7f0d9de1f4b1be4314f0b"
+        },
+        {
+          "name": "Zerschmetternder Keulenbogen",
+          "subject": "heavy spiked wooden club making a wide sweeping arc",
+          "path": "attacks/zerschmetternder-keulenbogen",
+          "index": 3,
+          "full": "f0b30cb133785e4571bcacb97c648a9c91469fbc085f1a341c6d1cb4f539230d",
+          "thumbnail": "2bf9347b28bd132ab780a800c079a57d9c6cf6f22c75a8d1a96e9e8f7b95135d"
+        },
+        {
+          "name": "Knochenbrecher",
+          "subject": "huge green troll hand snapping a white bone",
+          "path": "attacks/knochenbrecher",
+          "index": 4,
+          "full": "38757df4e18bc74beb643140a88b63521c4461721e51ea6c440dfd5c9d787b18",
+          "thumbnail": "601b53f4f10c367eeb5e4d2735d9b09d2b86b80ab5522a539327184d65a2917b"
+        },
+        {
+          "name": "Flankenlauf",
+          "subject": "wolf running sideways around a curved golden arrow",
+          "path": "attacks/flankenlauf",
+          "index": 5,
+          "full": "e85e108e94d1857124ea68b43a7e3192f364976af662f010efeffa86dc35a0f3",
+          "thumbnail": "e1af11de5073c308c0ee208946224523958de2acaa94c69c05747d2a6afa4feb"
+        },
+        {
+          "name": "Stellungswechsel",
+          "subject": "two boots stepping in opposite directions with blue arrows",
+          "path": "attacks/stellungswechsel",
+          "index": 6,
+          "full": "f1212aa2f92a59d87e30c2d907f4791c44f760b9736cfa66d461947ef69bd92c",
+          "thumbnail": "f3b8ff149c7c5a6b3e27e9b56c02ad23295d9f303256e9f334cd61247ac4afe5"
+        },
+        {
+          "name": "Brandpfeil",
+          "subject": "flaming arrow streaking diagonally",
+          "path": "attacks/brandpfeil",
+          "index": 7,
+          "full": "bca0262b14b43a9cb0356b948954a7f4844be5c2d06877d7397271c5f68b9772",
+          "thumbnail": "84e35cbb366acc60bd164142f897ba95aebaf8cff0d2b4295392638a3bbf0bc1"
+        },
+        {
+          "name": "Meutenangriff",
+          "subject": "three daggers thrusting at one target",
+          "path": "attacks/meutenangriff",
+          "index": 8,
+          "full": "42fc56bf6d4479debf746e3ac511508be71120d4374f1bc5dd9ac01eb5c5c5dd",
+          "thumbnail": "5b5a14c46bdd4262c4a8b8a13cc3628311463dc202d2fc15b3b51994d2d12da0"
+        },
+        {
+          "name": "Deckung hinter dem Unterarm",
+          "subject": "thick green troll forearm deflecting a sword",
+          "path": "attacks/deckung-hinter-dem-unterarm",
+          "index": 9,
+          "full": "2b9621d913eb72eba9c898068afce68140177f38694fab14bd17a886fe655233",
+          "thumbnail": "990475aad73e61d6bf17cfa11595571fbe9426b02826370516b63388a01d87fb"
+        },
+        {
+          "name": "Tiefengriff",
+          "subject": "webbed claw grabbing upward through blue waves",
+          "path": "attacks/tiefengriff",
+          "index": 10,
+          "full": "ae9173f07cda636673d495424015ecf1ce9544ecdaf7fc47b91d00b9d229439d",
+          "thumbnail": "0f815b74a9bd4fd18e1753c159813c41cd3925a1a09bfde81b3c984896b437e1"
+        },
+        {
+          "name": "Verbeißender Biss",
+          "subject": "sharp green aquatic monster jaws biting into leather",
+          "path": "attacks/verbeissender-biss",
+          "index": 11,
+          "full": "c06de3972db32709824f4685e39fab38c4ff820d4d7bf19e00c0e017fe99bebb",
+          "thumbnail": "2161e0e866abfd44bc7e9a8cbc74af34d7e69329c123c9160b9ac8f92fa8f343"
+        },
+        {
+          "name": "Brockenwurf",
+          "subject": "a tumbling jagged stone with a motion streak",
+          "path": "attacks/brockenwurf",
+          "index": 12,
+          "full": "cc3e44347609176acbcd5ec0c510c8e1f13439c9911c9dd51adf84d4e287fe1c",
+          "thumbnail": "895cc7ddd5960d550153ffdcac01ce6793106eeefe5773962c0a58219fe01b13"
+        },
+        {
+          "name": "Klammergriff",
+          "subject": "pair of giant hands gripping a steel breastplate",
+          "path": "attacks/klammergriff",
+          "index": 13,
+          "full": "35cd5667981a805de3cf9bde4a19c78c2d774daa23546c21524b0e13cbb6ce69",
+          "thumbnail": "07fee1623e673a546188c6d8375880eab561b76b9352e4c4daeb6c413bb0873f"
+        },
+        {
+          "name": "Bodenwucht",
+          "subject": "great fist pounding the ground with cracks",
+          "path": "attacks/bodenwucht",
+          "index": 14,
+          "full": "e6d5345108dce0f4cfd86aa67f168ffe97cbfcc0e38377a2eb18692c9181115e",
+          "thumbnail": "708c21c62f8ca87d5a4c73bbc0bca310a74e71b52607725131575e16738642d5"
+        },
+        {
+          "name": "Brechender Prankenbogen",
+          "subject": "huge brown bear claw sweeping in a wide golden arc",
+          "path": "attacks/brechender-prankenbogen",
+          "index": 15,
+          "full": "15ca5608c9d4b6ef6b040bb2d20e8ed943c1d8f8b7d36da2a847b515587ed681",
+          "thumbnail": "a5db0cc4d7da4585a2b7be0b651aa7970995232d325d013ff8f847e0fb3fdaa0"
+        }
+      ]
+    },
+    {
+      "key": "manoever-2",
+      "type": "square",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Original fantasy RPG ATTACK BUTTON icons, in precisely the supplied sword-slash.png style and layout: simple flat playful 2D comic drawing, bold dark ink outlines, just a few large flat color shapes and at most two tones per material. One bold diagonal dynamic weapon silhouette and one broad motion stroke per square. Deep muted teal, indigo, rust or pine background INSIDE one rounded square thin ivory frame as in the reference. Actual transparent background OUTSIDE rounded squares. Large readable silhouette at 48 pixels. No scenery, embellishments, photorealism, 3D, gradients or glossy rendering. Original martial action icons.\nRow 1 from left to right: roaring brown bear jaws with sound waves; grey wolf leaping down into a gold impact burst; a black wolf bounding through purple shadows; vampire fangs with a crimson droplet.\nRow 2 from left to right: two overlapping spectral purple silhouettes; pale lips with hypnotic violet sound ripples; silver bat diving amid red sound waves; a black open mouth with purple shock waves.\nRow 3 from left to right: hunter's glowing red crosshair over a hoof print; sharp stag antlers rushing forward; upright antlers framing a red hunter's target; a canine jaw biting down with yellow impact marks.\nRow 4 from left to right: iron horseshoe on a kicking horse hoof; hooked eagle beak pecking with sparks; a cat fang and slashing paw; raptor beak and golden talons lunging.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-f79848f0-0cc8-44e1-9484-ee1bed803d5d.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/manoever-2.png",
+      "sourceSha256": "4469788864f0ccec02ff161f78a0c291847fdda2ce452980c638cf7de02fedfc",
+      "references": [
+        {
+          "file": "AleriaAlmanach/public/assets/combat-technique-icons/sword-slash.png",
+          "sha256": "a5d92e1dd038aab53ac8a0cc69af6572a5fa23e706cf35d22e0ed01f4b80a26b"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Ohrenbetäubendes Brüllen",
+          "subject": "roaring brown bear jaws with sound waves",
+          "path": "attacks/ohrenbetaeubendes-bruellen",
+          "index": 0,
+          "full": "36db5c2dc225361d90fd6b32a520705e3b16d761b4980fb04090b544523ad729",
+          "thumbnail": "64671525ee269e00469c3a456955982a789b145a0349f42c9b4f5ca225c8cf31"
+        },
+        {
+          "name": "Niedersprung",
+          "subject": "grey wolf leaping down into a gold impact burst",
+          "path": "attacks/niedersprung",
+          "index": 1,
+          "full": "5904dc0179ffaea0cff9322ef0f0a4a9a2e2d6b20e7272d23b1ac102d8557128",
+          "thumbnail": "12d932227e94c2562b77515f18d3917be6bb69e84e17de804b483af703c01268"
+        },
+        {
+          "name": "Schwarzsprung",
+          "subject": "a black wolf bounding through purple shadows",
+          "path": "attacks/schwarzsprung",
+          "index": 2,
+          "full": "be30e5cf676630826ffda9d91cd43e0e39ba6ee35df2cafe4f6fea09698be70f",
+          "thumbnail": "bca9a4ec8065719bbde5f3694526ecd7e90a65b264c7b352d35234e4e2a4e1c7"
+        },
+        {
+          "name": "Fangzähne",
+          "subject": "vampire fangs with a crimson droplet",
+          "path": "attacks/fangzaehne",
+          "index": 3,
+          "full": "fe93f5352bfc7231d43a6d2a07dc1f15f4fdfbdbdc7e7db459a2fcd44cc35e42",
+          "thumbnail": "63a91faa5d24ce9e4c221a65a2e447a8377ffa765295e6a1ff155696f256401b"
+        },
+        {
+          "name": "Schattenbild",
+          "subject": "two overlapping spectral purple silhouettes",
+          "path": "attacks/schattenbild",
+          "index": 4,
+          "full": "aa8b3a3aa62920c95a3f180f622fa18f6a95ee1268aabdc3e8ef192285ddee9d",
+          "thumbnail": "e4e8a0d8e64bb39d979024850894a232e0e0c2539cccf693a81a12165b6fcb27"
+        },
+        {
+          "name": "Lockstimme",
+          "subject": "pale lips with hypnotic violet sound ripples",
+          "path": "attacks/lockstimme",
+          "index": 5,
+          "full": "6cddcc74ce97680c1da8ee80a1c397fb97749cb986cec60a3ec62c62882cca3c",
+          "thumbnail": "2f91d42277e10c596e76c3282dd9b9699768463dedf2729ad912d1e67c4423b1"
+        },
+        {
+          "name": "Kreischender Stoß",
+          "subject": "silver bat diving amid red sound waves",
+          "path": "attacks/kreischender-stoss",
+          "index": 6,
+          "full": "86a0af8fcf5c52cbe6d6dec53e5c87431d781fc71e33b32522d509251ed74591",
+          "thumbnail": "e70232c552db90ee5ce9aac34b79aece8e7d20f7491b415359cf919d7095daf8"
+        },
+        {
+          "name": "Schrei der Leere",
+          "subject": "a black open mouth with purple shock waves",
+          "path": "attacks/schrei-der-leere",
+          "index": 7,
+          "full": "0047220fe20c970aca7d0092dd8b0f7d23c463015460e9cc51095bc671e067d0",
+          "thumbnail": "06bccd9e150645230f616334da0e187a2a7c6c8034c1770b6dec343775bb5ebf"
+        },
+        {
+          "name": "Beute zeichnen",
+          "subject": "hunter's glowing red crosshair over a hoof print",
+          "path": "attacks/beute-zeichnen",
+          "index": 8,
+          "full": "98fec4fa81e44f257a60459b4340a9dd17c2e7238768a1dc345fd373ca3a0c34",
+          "thumbnail": "e93e1d8fefe7cfd729f00045bbc848faac86052ff86da2ec60dc2fd287e64e63"
+        },
+        {
+          "name": "Geweihstoß",
+          "subject": "sharp stag antlers rushing forward",
+          "path": "attacks/geweihstoss",
+          "index": 9,
+          "full": "ae4b1341f60622f284aa101f22dd805a7de9cafafde6fcfa3024a24844ac7ac1",
+          "thumbnail": "06708c452690d1095b47b558eb7b837a6a8eede09e76674e8d863b562f53c5e8"
+        },
+        {
+          "name": "Jagdzeichen des Häuptlings",
+          "subject": "upright antlers framing a red hunter's target",
+          "path": "attacks/jagdzeichen-des-haeuptlings",
+          "index": 10,
+          "full": "147a00d62a5fb996a1be5722148742997e954c6ee6b3d9d1ecaa04956682ac74",
+          "thumbnail": "7268cd2efdd0d518ccb1e50c9ec47a9b49762b7f32b3990e061e53683220e0ed"
+        },
+        {
+          "name": "Biss",
+          "subject": "a canine jaw biting down with yellow impact marks",
+          "path": "attacks/biss",
+          "index": 11,
+          "full": "cb962bcdf6e5e47d89072f7ffe3d4d005e75e43a18c333aabef5a0de7da57436",
+          "thumbnail": "2f74a9e3f731eb8d282052fe5e8ac3f32acae10672e9f0ee352baf48ea848f62"
+        },
+        {
+          "name": "Hufschlag",
+          "subject": "iron horseshoe on a kicking horse hoof",
+          "path": "attacks/hufschlag",
+          "index": 12,
+          "full": "d4cf60d66ee8baa0e7521d7e1582c2e930e82c4ac2c02b2fc01ca3728bb3a052",
+          "thumbnail": "8db90cc33571127a6e74583cfb537382aa422efd8b9816b8a23a96a183688b9d"
+        },
+        {
+          "name": "Schnabelhieb",
+          "subject": "hooked eagle beak pecking with sparks",
+          "path": "attacks/schnabelhieb",
+          "index": 13,
+          "full": "5cc8c70121dc8caae8f9545d644be411cb043c02936e1208a53d26dbe1483713",
+          "thumbnail": "5f47b7ce9817805f5241c816f4fe967a94975dac0a0ab776fe95132873cc4b83"
+        },
+        {
+          "name": "Krallen und Biss",
+          "subject": "a cat fang and slashing paw",
+          "path": "attacks/krallen-und-biss",
+          "index": 14,
+          "full": "f61c2a8d9bf67d78a3aad2c48bf033bed6526aa31b1b99c1996216b9f415fd2d",
+          "thumbnail": "8aac03354581e136fd46bfddf715e664666bbb89ab3c177dfc3971ff8aa36e18"
+        },
+        {
+          "name": "Krallen und Schnabel",
+          "subject": "raptor beak and golden talons lunging",
+          "path": "attacks/krallen-und-schnabel",
+          "index": 15,
+          "full": "91ed300b069f571eb20f36c484bb1c4fe295d6b606cfa4de8aa38b448df48db2",
+          "thumbnail": "a1c6bb7ba5641de2e144e96af81709854233465de1d6d3775630ce0e4f8a7004"
+        }
+      ]
+    },
+    {
+      "key": "manoever-3",
+      "type": "square",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Original fantasy RPG ATTACK BUTTON icons, in precisely the supplied sword-slash.png style and layout: simple flat playful 2D comic drawing, bold dark ink outlines, just a few large flat color shapes and at most two tones per material. One bold diagonal dynamic weapon silhouette and one broad motion stroke per square. Deep muted teal, indigo, rust or pine background INSIDE one rounded square thin ivory frame as in the reference. Actual transparent background OUTSIDE rounded squares. Large readable silhouette at 48 pixels. No scenery, embellishments, photorealism, 3D, gradients or glossy rendering. Original martial action icons.\nRow 1 from left to right: sword pommel striking with sparks; giant iron bound troll club; heavy brown bear paw smashing down; two jaws attacking together.\nRow 2 from left to right: sharp fangs ripping red fabric; knotted wooden cudgel making a broad swing; wooden tonfa striking sideways; curved bronze khopesh in an orange slash.\nRow 3 from left to right: silver curved blade on a long black pole; curved short kukri blade; long katana with circular guard flashing in a diagonal arc; tiny hand crossbow firing a bolt.\nRow 4 from left to right: flying javelin with wind streaks; flanged steel mace with impact lines; warhammer with pointed beak striking stone; small flying hatchet with a speed trail.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-67c1fa29-ba9b-493a-aad4-1528b2d5f825.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/manoever-3.png",
+      "sourceSha256": "958a54f6992802de86582acde5c5112af6eba23829cd387fb907194178c84121",
+      "references": [
+        {
+          "file": "AleriaAlmanach/public/assets/combat-technique-icons/sword-slash.png",
+          "sha256": "a5d92e1dd038aab53ac8a0cc69af6572a5fa23e706cf35d22e0ed01f4b80a26b"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Knaufstoß",
+          "subject": "sword pommel striking with sparks",
+          "path": "attacks/knaufstoss",
+          "index": 0,
+          "full": "faa7e424f2de5ee014b693fcbe10770e9f5ac63987667f2221c23f251d23ac5b",
+          "thumbnail": "ae3d3e6c266e1d4fe1b95d8f3d1aa390471e7bdd14037dac4febd10017e8be14"
+        },
+        {
+          "name": "Landtroll-Keule",
+          "subject": "giant iron bound troll club",
+          "path": "attacks/landtroll-keule",
+          "index": 1,
+          "full": "b2f9c75fbd9a2052ceac8098571b565570f28f4e91823d3916debaf6f8d14951",
+          "thumbnail": "11ef6d05f0b639bd9e376216a35d63c2315bb5869ca8eb93241dc83e26fdd9a7"
+        },
+        {
+          "name": "Schwere Tatze",
+          "subject": "heavy brown bear paw smashing down",
+          "path": "attacks/schwere-tatze",
+          "index": 2,
+          "full": "fbf7fdec1b327aaa6e676f9a30ec5a48ef43942326235e73c1444108fd387bc1",
+          "thumbnail": "b4b89ffa38f64bfd0b95e120a6287fe4fd34ff7a4754278101e47c522706e4ea"
+        },
+        {
+          "name": "Rudelbiss",
+          "subject": "two jaws attacking together",
+          "path": "attacks/rudelbiss",
+          "index": 3,
+          "full": "2c7239770807860ea13806b8427431d4df6f0272470f40e788f63741ba7fb997",
+          "thumbnail": "5e32eea00e4a17e81f6e8d4140378f10e8c3f3d44a65a5d153d427064f788107"
+        },
+        {
+          "name": "Reißbiss",
+          "subject": "sharp fangs ripping red fabric",
+          "path": "attacks/reissbiss",
+          "index": 4,
+          "full": "b5f9c35502d7618416e1cdfde65bdbd0600edc7c2abfd8c68c2467beb78045cb",
+          "thumbnail": "c633738d7543cd98526465401d6f51abc0cc49770b09e49393ec6574aafd9e70"
+        },
+        {
+          "name": "Grobe Holzkeule",
+          "subject": "knotted wooden cudgel making a broad swing",
+          "path": "attacks/grobe-holzkeule",
+          "index": 5,
+          "full": "f0bcbfda63803c764f7bf66a55b1aa408775ff074d48ac2df43bd8d42fce2290",
+          "thumbnail": "1ed9ef0ffe2d2b4bf38ba0efbdee1f953baaa9681f8096b2610a7ef1765c5683"
+        },
+        {
+          "name": "Tonfa",
+          "subject": "wooden tonfa striking sideways",
+          "path": "attacks/tonfa",
+          "index": 6,
+          "full": "8c540967f048677322f1fcf070bb6b3e52d454995de2c67a1744baaf2b7da007",
+          "thumbnail": "a56190d64c700da7280b43fe9f80b8e47841a4f3a91bef202db8e612cbcb0ef1"
+        },
+        {
+          "name": "Khopesh",
+          "subject": "curved bronze khopesh in an orange slash",
+          "path": "attacks/khopesh",
+          "index": 7,
+          "full": "f9c0f6b9bf736b5c53e023e3792cc8024f614878c00a76e2c1a5c21d12db1968",
+          "thumbnail": "2acbcec91ee553823e36624ce66c0e33213aa08deb8bbbc93555fe8909d54c80"
+        },
+        {
+          "name": "Naginata",
+          "subject": "silver curved blade on a long black pole",
+          "path": "attacks/naginata",
+          "index": 8,
+          "full": "bc1fb23ca8060901beb8b8490372c16fc399f0b8e0a697903cd681b419e6e70f",
+          "thumbnail": "f9c1236e3e7d6c50dae46f2316dcecb62651f3bda3f44fe419b11f71f248f9ae"
+        },
+        {
+          "name": "Kukri",
+          "subject": "curved short kukri blade",
+          "path": "attacks/kukri",
+          "index": 9,
+          "full": "df40b7d728a36d32ba679fdc0b2d9381890ac55423a7b33b51bd46fd6289ccbc",
+          "thumbnail": "2592739fb759e8a77805921d6e47ae30123568172af53e8bb40a59aedc8020bc"
+        },
+        {
+          "name": "Katana",
+          "subject": "long katana with circular guard flashing in a diagonal arc",
+          "path": "attacks/katana",
+          "index": 10,
+          "full": "9fe8a91015be35b25b5ca9e679860447ec217ed0f54f377613be12b6dc94c989",
+          "thumbnail": "bd72e36d13943110e332131e7be4c542d56b4fcc188e225b7c145edeb69483b8"
+        },
+        {
+          "name": "Handarmbrust",
+          "subject": "tiny hand crossbow firing a bolt",
+          "path": "attacks/handarmbrust",
+          "index": 11,
+          "full": "29b36ef454160854de5b231a794c48f9ad219d97fc2e16162b243ea44f903088",
+          "thumbnail": "2b4fef6b35a09ef8248e04953069cd7db4be8c4c34654408631f632f3c268eb6"
+        },
+        {
+          "name": "Wurfspeer",
+          "subject": "flying javelin with wind streaks",
+          "path": "attacks/wurfspeer",
+          "index": 12,
+          "full": "aff593b1c6d9117ed850a5e37416efd402d265676a5d5b237cb55ef2c9907601",
+          "thumbnail": "17817a5918c8ccdffe18e729b497c3831dd51d3b0bab42dc120e98619ff72413"
+        },
+        {
+          "name": "Streitkolben",
+          "subject": "flanged steel mace with impact lines",
+          "path": "attacks/streitkolben",
+          "index": 13,
+          "full": "673edf38d7eaa2b40f032e0ab2712a499c071e34f5c0d0c593373f40f6cb619e",
+          "thumbnail": "006134339b32dfdadbba775be1046b4f629f7539363bb44f9fa9aa49887f6ee5"
+        },
+        {
+          "name": "Rabenschnabel",
+          "subject": "warhammer with pointed beak striking stone",
+          "path": "attacks/rabenschnabel",
+          "index": 14,
+          "full": "f70271d8c86b7dc40821181789194b2d9db8851ddd3ede06e4b12adc16d3536d",
+          "thumbnail": "462db05157d52257d3535ae6847c42ff293e31f6511d97ddd3ba8617a39b353e"
+        },
+        {
+          "name": "Wurfbeil",
+          "subject": "small flying hatchet with a speed trail",
+          "path": "attacks/wurfbeil",
+          "index": 15,
+          "full": "79362f430e4fda1a9ab907199efaa2d39f0faa28c2c37c0163b46cc7973218d3",
+          "thumbnail": "17187e084b9aa11de7e3810e52269ac009fc06e7f893cf316b4cf4e03652d91d"
+        }
+      ]
+    },
+    {
+      "key": "charakterzuege-1",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: mature master at arms holding a sword before crossed axe and spear; white-haired veteran instructing a young squire holding a training sword; elderly knight with grey moustache leaning on a walking cane; marshal in dark steel helm studying a map with a little red flag.\nRow 2 from left to right: martial artist with a wooden staff and three arcs of movement; regal knight wearing a little crown over a great helm and crimson mantle; kind smiling adult sharing loaf of bread with beggar; apprentice in violet robe learning magic from a glowing book.\nRow 3 from left to right: small gold hourglass next to a sunrise; guard turning away a goblet to watch the gates; unimpressed warrior raising an eyebrow with a dry half smile; sharp eyed woman examining a small clue through a lens.\nRow 4 from left to right: confused man scratching chin glancing between two directions; a beautiful blue cut glass perfume bottle and a rose; parent hugging two smiling children; a gentleman combing a neat moustache by a mirror.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-3ae3caaa-85e3-48bc-a6af-60d77934ef5f.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/charakterzuege-1.png",
+      "sourceSha256": "5cf7e0ace4baedc8915557bf5a915995abfc6ff39ed7851eefb85c552fc2c615",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Waffenmeister",
+          "subject": "mature master at arms holding a sword before crossed axe and spear",
+          "path": "traits/waffenmeister",
+          "index": 0,
+          "full": "9c7e48c28e29376ce95313f9ba4df55fcdaf02f9f006b1f90228130a0160978b",
+          "thumbnail": "432be50872ed40980038858cb2f7e3dae086e075caa2097a3a04a23cb652d16a"
+        },
+        {
+          "name": "Mentor vieler Ritter",
+          "subject": "white-haired veteran instructing a young squire holding a training sword",
+          "path": "traits/mentor-vieler-ritter",
+          "index": 1,
+          "full": "ad5af491aeb29ec81c89f308001a2581b0803d0c2b52b6cc752c6e8f410ddbea",
+          "thumbnail": "5e49ee814ed13e6fed92f3dfe714d7e75183e2679642bfa6b93e27d37f119d84"
+        },
+        {
+          "name": "In die Jahre gekommen",
+          "subject": "elderly knight with grey moustache leaning on a walking cane",
+          "path": "traits/in-die-jahre-gekommen",
+          "index": 2,
+          "full": "d83b821287423f266e2da58f41e8f1fc02a5bc5fcec7828bbe2ad4d80e925843",
+          "thumbnail": "247441c5e812d61ba5c84cd1ad1986cfbe7688ef61fffc01b64bd1b292d80abe"
+        },
+        {
+          "name": "Marschall",
+          "subject": "marshal in dark steel helm studying a map with a little red flag",
+          "path": "traits/marschall",
+          "index": 3,
+          "full": "749af762dfb7f04575df7c1b10d1e3ffba0876b1d8eb05b4351ec30172d9851d",
+          "thumbnail": "5b5df0812ddf6d767ff21f5e0607f7255099ef3c1601eebd616dad080c12a012"
+        },
+        {
+          "name": "Meister vieler Formen",
+          "subject": "martial artist with a wooden staff and three arcs of movement",
+          "path": "traits/meister-vieler-formen",
+          "index": 4,
+          "full": "0f534f59280d86e9de57e98058475e64a438d2ff7f866d6cd445fadd31f305ea",
+          "thumbnail": "dbc20ddc0dc153da1b6aa32c69a61e7248084c9fa2635de29feabb0a29e6defd"
+        },
+        {
+          "name": "Ritterfürst",
+          "subject": "regal knight wearing a little crown over a great helm and crimson mantle",
+          "path": "traits/ritterfuerst",
+          "index": 5,
+          "full": "48997e44d32d7552240071f44c3bda43fc362e49b39a2318747e91dcb8cfbe43",
+          "thumbnail": "f15750d8c2e6a39637bea94046c8a16af5462414677a6a02492ba588de9d0023"
+        },
+        {
+          "name": "Gutmensch",
+          "subject": "kind smiling adult sharing loaf of bread with beggar",
+          "path": "traits/gutmensch",
+          "index": 6,
+          "full": "50b381ddbdedc46468e40c4fb114136e5e6ca24f9cd9128482c20c4c69f0298f",
+          "thumbnail": "2181091386e15aa015c0ce769b6aeee0aefd2761a331321cd3ffb6417bd8456c"
+        },
+        {
+          "name": "Arkane Ausbildung",
+          "subject": "apprentice in violet robe learning magic from a glowing book",
+          "path": "traits/arkane-ausbildung",
+          "index": 7,
+          "full": "1abec0818dda7b413c06a671ecfa9c8428c1f6139a5b0eaa9638d1fd3b3442dc",
+          "thumbnail": "c7ccf54935c002b6197404fcd1bf9f95918e2dcd576dff4e44441012d25bcc64"
+        },
+        {
+          "name": "Pünktlich",
+          "subject": "small gold hourglass next to a sunrise",
+          "path": "traits/puenktlich",
+          "index": 8,
+          "full": "cf83a5d5fcb540be9530db742d36c09f732c152f628db39f9888b8336785123f",
+          "thumbnail": "1e56e5e932ff7b6e8554954f25823be00987ee6e2b25066e355764f2d293e491"
+        },
+        {
+          "name": "Pflicht vor Vergnügen",
+          "subject": "guard turning away a goblet to watch the gates",
+          "path": "traits/pflicht-vor-vergnuegen",
+          "index": 9,
+          "full": "151beaf9afc65c027a87a2b0bca82fc6f8a88acf8295f89e0cb73a98a55fd835",
+          "thumbnail": "b8ad19ad7a7ba72ca8daf59a418737885c06818c9619b8d44e6604cf9b543c59"
+        },
+        {
+          "name": "Trockener Humor",
+          "subject": "unimpressed warrior raising an eyebrow with a dry half smile",
+          "index": 10
+        },
+        {
+          "name": "Scharfsinnig",
+          "subject": "sharp eyed woman examining a small clue through a lens",
+          "path": "traits/scharfsinnig",
+          "index": 11,
+          "full": "b64a690169bb57351b92cee1a737ad82f0854c8b9c80e0d4723b6080fe706890",
+          "thumbnail": "f6e04ab088d0914cea27607beff40756057831e09e20f9fd77632362762f9ce4"
+        },
+        {
+          "name": "Zweifel",
+          "subject": "confused man scratching chin glancing between two directions",
+          "path": "traits/zweifel",
+          "index": 12,
+          "full": "ad23dae387852a3d02b8cf423f966c094b2a7f7ff5cd613d427c0c3f1daf767e",
+          "thumbnail": "f937be88262db781ab077a23b5f0306460eb26269dad9ee075517086502576cc"
+        },
+        {
+          "name": "Liebt Düfte",
+          "subject": "a beautiful blue cut glass perfume bottle and a rose",
+          "path": "traits/liebt-duefte",
+          "index": 13,
+          "full": "06598eeb0125f9b824b8c1a3ab72d52d74d9033ad790b56a120722090cc5f510",
+          "thumbnail": "8f2fbae8f8e91977e07988d80624be66258b4e178182b4fb3be0f0d39f48b160"
+        },
+        {
+          "name": "Familienmensch",
+          "subject": "parent hugging two smiling children",
+          "path": "traits/familienmensch",
+          "index": 14,
+          "full": "aae793432f890910f806ba016deca5b3d0e2ca67576edda6d32d35a828ff2858",
+          "thumbnail": "7e59cf311deabfff169b478149f31eb506b425e4d9f8310fec825f19d092b1e2"
+        },
+        {
+          "name": "Gepflegt",
+          "subject": "a gentleman combing a neat moustache by a mirror",
+          "path": "traits/gepflegt",
+          "index": 15,
+          "full": "0caf3d5482a4e8523d61fef58645b7f83dcd477653d565c0910b5410c64b7a21",
+          "thumbnail": "c9bef9d92ab332d9d4a335610f843ec5505cedc21f35ed661023df0f1a2a2995"
+        }
+      ]
+    },
+    {
+      "key": "charakterzuege-2",
+      "type": "round",
+      "cols": 4,
+      "rows": 4,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 4 rows, 16 equally sized isolated game icons, canvas aspect ratio 4:4. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Create original circular fantasy roleplaying TRAIT icons for Aleria. Reference 1 (bandage) defines linework and flat painted materials, reference 2 (boots) defines closed circular frame, warm ochre and contrast, reference 3 (knight) defines figures, faces and silhouettes. Only the artistic style: playful flat 2D medieval comic illustration, thick dark-brown hand-drawn outlines, a few large matte warm-color shapes, no more than two flat values per material, light even paper pigment grain. Single clear readable motif inside an EXACT ROUND closed dark-brown rim, muted sage, sky blue or ochre opaque circular interior. Genuine PNG transparency only outside the circle, completely opaque interiors. Adult humans have ordinary round ears, elves have pointed ears. No heraldry, photorealism, glossy shading, gradients or 3D.\nRow 1 from left to right: frightened man cowering behind a shield; earnest woman palm raised to swear an oath; bronze balance with two even pans and upright sword; serene bearded monk waiting beside a candle.\nRow 2 from left to right: angry red-faced warrior shouting with clenched teeth; knight lifting chin with hand to heart; humble young traveller bowing in simple wool; two cheerful medieval friends laughing together.\nRow 3 from left to right: bashful woman hiding smile behind a fan; energetic squire reaching for a star above a stone staircase; merchant clutching a heap of coins; man crossing arms with a stubborn frown.\nRow 4 from left to right: flushed drunkard tilting a tankard; villain with a crooked smile snapping a twig; narrowing eyes peering through a slightly open door; open hand gifting three gold coins.\nDouble check 4 icons per row and exactly 4 rows.",
+      "generated": "exec-22e71b77-0278-49eb-8981-a82349504717.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/charakterzuege-2.png",
+      "sourceSha256": "e3e3a59ef976e584f008da7272892fabdb4110fe8581c166a15ceaea58291e68",
+      "references": [
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/heilerhaende.webp",
+          "sha256": "db55310760a04a46395c992119f197d8b39a4ae983b7de1483fd757833b5767f"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/standfest.webp",
+          "sha256": "71fedbf9690661e8e84747557fcf097aaa0006ed487e8c1fa7727a4fbb5cc4ab"
+        },
+        {
+          "file": "AleriaAlmanach/assets/development-traits/web/mutig.webp",
+          "sha256": "a6253a0f3083f4b6661854b87058aa6e37f37c49ddbecacce62c9bc2fb558319"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Feige",
+          "subject": "frightened man cowering behind a shield",
+          "path": "traits/feige",
+          "index": 0,
+          "full": "78aba68a04799adcc3200b3cf626ea6657fd9b303675eaf0d753c27be7bbf2ca",
+          "thumbnail": "3e0af4b11abc882655c9aca075e2294384d4868a10e7339860893093aeabe56e"
+        },
+        {
+          "name": "Ehrlich",
+          "subject": "earnest woman palm raised to swear an oath",
+          "path": "traits/ehrlich",
+          "index": 1,
+          "full": "60f30075a01e68bf9a9dbfb94601268e38e0b238e11493f1520841748b484b47",
+          "thumbnail": "abe7c1278821b6a070bc3b9694780cea3b1fa1d1294bfdfd25c6ab07fa0cf55b"
+        },
+        {
+          "name": "Gerecht",
+          "subject": "bronze balance with two even pans and upright sword",
+          "path": "traits/gerecht",
+          "index": 2,
+          "full": "97fb2698bac1599db655928315df1cb19a80abc9727eb21219bdcdf30170a08c",
+          "thumbnail": "c74c0b348e147d1ea4ffc7ca0ba5c64a019617b341c49da7f6e6a92e05a0568b"
+        },
+        {
+          "name": "Geduldig",
+          "subject": "serene bearded monk waiting beside a candle",
+          "path": "traits/geduldig",
+          "index": 3,
+          "full": "58701c38d7eef7148df0e79f44eb22351b5a9d9a4eb3cc6533cdce2566c7be26",
+          "thumbnail": "f9af54ca607557be1585d08c75609124a39b797ae3750dfa1d2e9785c62c8b97"
+        },
+        {
+          "name": "Jähzornig",
+          "subject": "angry red-faced warrior shouting with clenched teeth",
+          "path": "traits/jaehzornig",
+          "index": 4,
+          "full": "82cd6d5020f1f590ec2ca35f98989c964055f777ebbe97a5d08a74f3a9265f65",
+          "thumbnail": "8ae839a7044137ed280c34e2c62936da6ffa28ad9cc59b4ed8f65d6db017284d"
+        },
+        {
+          "name": "Stolz",
+          "subject": "knight lifting chin with hand to heart",
+          "path": "traits/stolz",
+          "index": 5,
+          "full": "df68d95ca919512c947ee18453456c5a3dcad17463d48f5f69f7d734ee497332",
+          "thumbnail": "e18ceea519cdf66f3211ce6f736e57a773c6aa689d7a52f1c49075d5884bf064"
+        },
+        {
+          "name": "Bescheiden",
+          "subject": "humble young traveller bowing in simple wool",
+          "path": "traits/bescheiden",
+          "index": 6,
+          "full": "ba0e3eb0ec00b496e4bfbb7de2264f8d27381bd24d058f1e951c779cc6b639f3",
+          "thumbnail": "d7dd60e7771e164431afc306ab28e5887fe6217ec7a6caccc35737f9f42fd124"
+        },
+        {
+          "name": "Gesellig",
+          "subject": "two cheerful medieval friends laughing together",
+          "path": "traits/gesellig",
+          "index": 7,
+          "full": "c65906df595cbae24a79d857e00e9410be79f41aa375a383ac506d1b1cd11faf",
+          "thumbnail": "3ca82047a8ee7d034ff25b3f762b39c8a6924d5821cf1c1943b8a5365be4e292"
+        },
+        {
+          "name": "Schüchtern",
+          "subject": "bashful woman hiding smile behind a fan",
+          "path": "traits/schuechtern",
+          "index": 8,
+          "full": "2ad9199eb5a9e2bc2a402ece38c227fd0ea4eefbc601255bdb206833b009ff7d",
+          "thumbnail": "ab1c261e87c3623ad03637fbbe42cd31338b5a376060e51e8b0a22aee041b544"
+        },
+        {
+          "name": "Ehrgeizig",
+          "subject": "energetic squire reaching for a star above a stone staircase",
+          "path": "traits/ehrgeizig",
+          "index": 9,
+          "full": "7114f2b4ec97c385d2138b0061272f14856f1c2cf6413d3bbf4335cfb23f5f19",
+          "thumbnail": "33a06f6cc62c73522c708de82294fd1752baa1d248084cf0a72844cadc7930bd"
+        },
+        {
+          "name": "Habgierig",
+          "subject": "merchant clutching a heap of coins",
+          "path": "traits/habgierig",
+          "index": 10,
+          "full": "9bd7041184b07acfcdbac9f29dc9180bb7aca13d3bd4111458db13d8b367e931",
+          "thumbnail": "d8a02709694dcbae61aa3d5d431279f6fa418a530c7217889b7647e8bbebefb3"
+        },
+        {
+          "name": "Stur",
+          "subject": "man crossing arms with a stubborn frown",
+          "path": "traits/stur",
+          "index": 11,
+          "full": "bd880ab40de01e0558bb7948c9d53f11b7244ff72eb791238ce33d6589f44a7b",
+          "thumbnail": "0de71ec410002ac6ec490361dc6dc85dc30d966657ece5c8fb9025be34da7719"
+        },
+        {
+          "name": "Trunkenbold",
+          "subject": "flushed drunkard tilting a tankard",
+          "path": "traits/trunkenbold",
+          "index": 12,
+          "full": "9243281cd86db0da13706ccabd731b64453e73fdd68cd7e37b39b276f920a03b",
+          "thumbnail": "58f7399415f92d45a02331127c6a22078e6bc69be3023fd5d25796eac6a27b41"
+        },
+        {
+          "name": "Grausam",
+          "subject": "villain with a crooked smile snapping a twig",
+          "path": "traits/grausam",
+          "index": 13,
+          "full": "babe6ad1103ece0e5bc08b763b1d20f080faa476badfe9f51a13bc9d9064f255",
+          "thumbnail": "e3982672187ab3e05cb66378d5473a572b5d1d49690a65f998e8c11c86380935"
+        },
+        {
+          "name": "Misstrauisch",
+          "subject": "narrowing eyes peering through a slightly open door",
+          "path": "traits/misstrauisch",
+          "index": 14,
+          "full": "ffb83c14190dbd1d7d20e8f40c1d6300af12d6e08eb64bf6eabbf3e34f08d317",
+          "thumbnail": "6ac1e3b6217d1218715e38827371140c3d535b42f7c95eecd9fdc9e5c46e438f"
+        },
+        {
+          "name": "Großzügig",
+          "subject": "open hand gifting three gold coins",
+          "path": "traits/grosszuegig",
+          "index": 15,
+          "full": "c90b168194ab486fff22798556a31e68da687a9961ab82f6b84462cf7fbfc153",
+          "thumbnail": "2704314b6d9722f08574bafe6410f42301a6cea0275510f2efe929b4c780bb1a"
+        }
+      ]
+    }
+  ],
+  "reused": [
+    {
+      "name": "Gildas Siegelring",
+      "assetId": "family-assets/haus-gafyr/house-signets-3d0ba0b07e90bdb6/original.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/gildas-siegelring.png",
+      "sourceSha256": "3d0ba0b07e90bdb6fb320a7bea873290431f453056bb97643dd413fca07f106c",
+      "path": "traits/gildas-siegelring",
+      "full": "e68e01c92633b5833d4a9b255e5fd6c1c62d24c62c4ba8aa60d07a5cf5226f6d",
+      "thumbnail": "ed52e972d8970d41ccf5db4151228f498e81e37e050a617c53c1915114a7f7f8"
+    }
+  ]
+}

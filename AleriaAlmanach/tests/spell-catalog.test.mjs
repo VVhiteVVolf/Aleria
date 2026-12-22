@@ -89,7 +89,9 @@ test('archive, profile and serialized snapshots preserve references without merg
   assert.deepEqual(profile.magic.spells[1].catalogReference, fireball.data.catalogReference);
   assert.equal(profile.magic.spells[1].id, item.id);
   assert.deepEqual(getCharacterSheetEntryIconPresentation('spell', profile.magic.spells[1], merged).source, fireball.icon);
-  assert.equal(getCharacterSheetEntryIconPresentation('spell', oldFireball, merged).source, '');
+  assert.match(oldFireball.icon, /character-icons\/spells\/feuerball\.webp$/);
+  assert.notEqual(oldFireball.icon, fireball.icon);
+  assert.equal(getCharacterSheetEntryIconPresentation('spell', oldFireball, merged).source, oldFireball.icon);
   const own = detachCatalogSpell({ ...item, rollFormula: '2d6', name: 'Eigener Feuerball' });
   const ownProfile = sanitizeCharacterCombatProfile({ magic: { spells: [own] } });
   assert.equal(ownProfile.magic.spells[0].rollFormula, '2d6');

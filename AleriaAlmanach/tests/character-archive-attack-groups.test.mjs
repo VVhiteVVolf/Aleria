@@ -1,14 +1,13 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFile } from 'node:fs/promises';
-import { fileURLToPath } from 'node:url';
 import { loadBuiltinCharacterArchiveEntries } from '../modules/character-archive/character-archive-catalog.js';
 import { getCharacterArchiveAttackGroups, matchesCharacterArchiveKind, isCharacterArchiveCombatAbility } from '../modules/character-archive/character-archive-attack-groups.js';
 import { getCharacterArchiveWeaponGroups } from '../modules/character-archive/character-archive-weapon-groups.js';
 import { classifyCharacterArchiveEntries, getCharacterArchiveClassGroups } from '../modules/character-archive/character-archive-classification.js';
 import { normalizeCharacterArchiveEntry, mergeCharacterArchiveEntries, extractCharacterArchiveEntries } from '../modules/character-archive/character-archive-model.js';
 import { getCharacterArchiveEntryIconPresentation, getCharacterSheetEntryIconPresentation } from '../modules/character-archive/character-archive-icons.js';
-import { archiveTraitIconFiles, getArchiveTraitIconSource } from '../modules/character-archive/character-archive-trait-icons.js';
+import { getArchiveTraitIconSource } from '../modules/character-archive/character-archive-trait-icons.js';
 import { readArchivePlacement, getArchivePlacementChoices } from '../modules/character-archive/character-archive-placement.js';
 
 const originalFetch = globalThis.fetch;
@@ -196,10 +195,12 @@ test('legacy spell icons reset once; future manual assignments and explicit clea
   assert(!afterReload.data.icon);
 });
 
-test('CK2 suggestions cover actual archived traits and reference existing local files', async () => {
-  const traitNames = new Set(entries.filter(entry => entry.kind === 'trait' && !entry.icon && !entry.data?.icon).map(entry => entry.name));
-  for (const name of traitNames) assert(getArchiveTraitIconSource({ name }), `Missing suggestion: ${name}`);
-  for (const file of archiveTraitIconFiles) await readFile(fileURLToPath(new URL(`../../IconOrdner/Traits Icon/${file}`, import.meta.url)));
+test('archived traits resolve their own local artwork even without explicit assignments', async () => {
+  for (const entry of entries.filter(entry => entry.kind === 'trait')) {
+    const source = getArchiveTraitIconSource(entry);
+    assert.match(source, /(?:character-icons\/traits|development-traits\/web)\/.+\.webp$/, entry.name);
+    await readFile(new URL('../..' + source, import.meta.url));
+  }
   assert.equal(getCharacterArchiveEntryIconPresentation({ kind: 'trait', name: 'Tapfer', iconOverride: 'manual.png' }).source, 'manual.png');
 });
 

@@ -1,82 +1,70 @@
-import { normalizeArchiveSearchText } from './character-archive-model.js?v=20260928-equipment-art-v4';
+import { characterIconKey, getCharacterIconArt } from '../combat/character-icon-art.js';
+import { DEVELOPMENT_TRAITS } from '../character-development/development-traits.js';
 
-// Existing CK2 assets; explicit archive assignments always take precedence.
-const rules = [
-  [/frohnatur/, 'Gregarious'],
-  [/gutmensch/, 'Kind'],
-  [/kunstler|kunstlerin/, 'Poet'],
-  [/busenwunder/, 'Attractive'],
-  [/arkane ausbildung/, 'Mystic'],
-  [/marschall/, 'Strategist'],
-  [/waffenmeister|meister vieler formen/, 'Duelist'],
-  [/mentor/, 'Scholar'],
-  [/in die jahre/, 'Scholar'],
-  [/punktlich|pflicht vor/, 'Conscientious'],
-  [/standfest/, 'Unyielding_leader'],
-  [/zweifel/, 'Cynical'],
-  [/trockener humor/, 'Brooding'],
-  [/scharfsinnig/, 'Shrewd'],
-  [/jagerauge|auge des jagers/, 'Hunter'],
-  [/gewissen|vorbereitung|fleiss|fleiß|handwerk/, 'Diligent'],
-  [/schutzpflicht|beschutzer|gefog|gefolgschaft|treue|loyal/, 'Defensive_leader'],
-  [/mutters|familie/, 'Family_focus'],
-  [/dufte|duft|eitel|gepflegt/, 'Groomed'],
-  [/tapfer|mutig|furchtlos/, 'Brave'],
-  [/feige|furchtsam/, 'Craven'],
-  [/ritter|standespflicht|cenyri kultur/, 'Cavalry_leader'],
-  [/religios|kirchlich|fromm|glaub/, 'Zealous'],
-  [/naturverbunden|wald|jagd/, 'Hunter'],
-  [/widerstand|zahigkeit|soldnerharte/, 'Sturdy'],
-  [/gelehrt|grundwissen|wissbegier|neugier/, 'Scholar'],
-  [/zirkel|verschwiegen|geheimnis/, 'Intrigue_focus'],
-  [/strassenschlau|listig|verschlagen/, 'Shrewd'],
-  [/buhne|publikum|musik|gesang|dicht/, 'Poet'],
-  [/ehrlich|aufrichtig/, 'Honest'],
-  [/gerecht|ehrenhaft/, 'Just'],
-  [/geduldig|besonnen/, 'Patient'],
-  [/zorn|wut|reizbar|jahzorn/, 'Wroth'],
-  [/stolz|hochmut/, 'Proud'],
-  [/bescheiden|demut/, 'Humble'],
-  [/gutig|hilfsbereit|mitgefuhl/, 'Kind'],
-  [/gesellig|kontaktfreud/, 'Gregarious'],
-  [/schuchtern|scheu/, 'Shy'],
-  [/ehrgeiz/, 'Ambitious'],
-  [/gierig|habgier/, 'Greedy'],
-  [/starrsinn|stur|eigensinn/, 'Stubborn'],
-  [/trunk|alkohol|trinkt/, 'Drunkard'],
-  [/grausam|sadist/, 'Cruel'],
-  [/misstrau|paranoi/, 'Paranoid'],
-  [/grosszug|freigebig/, 'Charitable'],
-  // Ordinary background notes are also indexed as descriptive archive traits.
-  // Exact names keep these suggestions scoped; assigned icons retain priority.
-  [/^arbeit unter tage und prufender blick$/, 'Diligent'],
-  [/^bestandsfuhrung und organisatorische praxis$/, 'Administrator'],
-  [/^botengange und wegekenntnis$/, 'Organizer'],
-  [/^burgerlicher alltag und nachbarschaftserfahrung$/, 'Socializer'],
-  [/^decksroutine und sichere hand am tau$/, 'Adventurer'],
-  [/^fangpraxis und gewasserkenntnis$/, 'Hunter'],
-  [/^gastwirtschaft und umgang mit gasten$/, 'Gregarious'],
-  [/^gerichtsroutine und sorgfaltige aufnahme von aussagen$/, 'Just'],
-  [/^gespannfuhrung und strassenerfahrung$/, 'Cavalry_leader'],
-  [/^haushaltsroutine und aufmerksamer dienst$/, 'Administrator'],
-  [/^heimlicher warenverkehr$/, 'Deceitful'],
-  [/^herdenpflege und wachsamer weideblick$/, 'Patient'],
-  [/^kaufmannische erfahrung$/, 'Business_focus'],
-  [/^krankenpflege und ruhige untersuchung$/, 'Court_physician'],
-  [/^kuchenpraxis und zutatenkenntnis$/, 'Diligent'],
-  [/^pflanzenkenntnis und krauterpraxis$/, 'Gardener'],
-  [/^politische verantwortung und verhandlungspraxis$/, 'Grey_eminence'],
-  [/^routine in korperlicher alltagsarbeit$/, 'Sturdy'],
-  [/^schrift und aktenpraxis$/, 'Scholar'],
-  [/^truppendienst und verlassliche wachroutine$/, 'Heavy_infantry_leader'],
-  [/^vermittlung und gesandtschaftserfahrung$/, 'Grey_eminence'],
-  [/^wachdienst und aufmerksamkeit fur unruhe$/, 'Defensive_leader']
+const developmentIcons = new Map(DEVELOPMENT_TRAITS.flatMap(trait => [
+  [trait.id, trait.icon], [trait.id.replace(/^development-trait-/, ''), trait.icon],
+  [characterIconKey(trait.name), trait.icon]
+]));
+
+// Only for older, unlinked descriptions. Exact character and catalog identities
+// take priority. Each destination is a registered Aleria illustration.
+const suggestions = [
+  [/in-die-jahre|gebrech|greis|aged|infirm/, 'In die Jahre gekommen'],
+  [/waffenmeister|schwertmeister|duell|duelist/, 'Waffenmeister'],
+  [/marschall|stratege|strategie|taktik/, 'Marschall'],
+  [/mentor|ausbilder|lehrmeister/, 'Mentor vieler Ritter'],
+  [/meister-vieler-formen/, 'Meister vieler Formen'],
+  [/ritterfuerst|herrscher|verwalter/, 'Ritterfürst'],
+  [/punktlich|puenktlich/, 'Pünktlich'],
+  [/pflicht-vor|gewissenhaft|fleiss/, 'Pflicht vor Vergnügen'],
+  [/zweifel/, 'Zweifel'],
+  [/scharfsinn|jaegerauge|auge-des-jaegers/, 'Scharfsinnig'],
+  [/gefolgschaft|treue|loyal/, 'Aldrimarische Gefolgschaftstreue'],
+  [/mutters|familie/, 'Familienmensch'],
+  [/duefte|duft/, 'Liebt Düfte'],
+  [/eitel|gepflegt/, 'Gepflegt'],
+  [/tapfer|furchtlos|brave/, 'mutig'],
+  [/feig|furchtsam/, 'Feige'],
+  [/ritter|crusader/, 'Ritterliche Herkunft und Standespflicht'],
+  [/religioes|kirchlich|fromm|glaub/, 'Kirchliche Erziehung'],
+  [/naturverbunden|wald|jagd/, 'Jagd- und Fährtengespür'],
+  [/widerstand|zaeh|unyielding/, 'zaeh'],
+  [/stark|kraeftig|brawny/, 'kraftpaket'],
+  [/gelehrt|grundwissen|wissbegier|scholar/, 'Gelehrtes Grundwissen'],
+  [/zirkel|verschwiegen|geheimnis/, 'Verschwiegene Zirkelbindung'],
+  [/strassenschlau|listig|verschlagen/, 'Straßenschläue'],
+  [/buehne|publikum|musik|gesang|kuenstler/, 'Bühnenerfahrung und Publikumsgespür'],
+  [/charisma|verhandler/, 'silberzunge'],
+  [/aggressiv|offensiv/, 'kampfbereit'],
+  [/defensiv|verteidig/, 'standfest'],
+  [/ehrlich|aufrichtig/, 'Ehrlich'],
+  [/gerecht|ehrenhaft/, 'Gerecht'],
+  [/geduldig|besonnen|patient/, 'Geduldig'],
+  [/zorn|wut|reizbar|wroth/, 'Jähzornig'],
+  [/stolz|hochmut/, 'Stolz'],
+  [/bescheiden|demut/, 'Bescheiden'],
+  [/guetig|hilfsbereit|mitgefuehl/, 'Gutmensch'],
+  [/gesellig|kontaktfreud/, 'Gesellig'],
+  [/schuechtern|scheu/, 'Schüchtern'],
+  [/ehrgeiz/, 'Ehrgeizig'],
+  [/gierig|habgier/, 'Habgierig'],
+  [/starrsinn|stur|eigensinn|stubborn/, 'Stur'],
+  [/trunk|alkohol|trinkt/, 'Trunkenbold'],
+  [/grausam|sadist/, 'Grausam'],
+  [/misstrau|paranoi/, 'Misstrauisch'],
+  [/grosszuegig|freigebig/, 'Großzügig']
 ];
 
-export function getArchiveTraitIconSource(entry = {}) {
-  const name = normalizeArchiveSearchText(entry.name || entry.data?.name);
-  const file = rules.find(([pattern]) => pattern.test(name))?.[1];
-  return file ? new URL(`../../../IconOrdner/Traits Icon/${file}.png`, import.meta.url).href : '';
+function namedArtwork(name) {
+  return developmentIcons.get(characterIconKey(name)) || getCharacterIconArt('quirk', { name });
 }
 
-export const archiveTraitIconFiles = Object.freeze([...new Set(rules.map(([, file]) => `${file}.png`))]);
+export function getArchiveTraitIconSource(entry = {}) {
+  const item = entry.data || entry;
+  const name = entry.name || item.name;
+  const exact = developmentIcons.get(item.developmentTraitId || item.id) || namedArtwork(name);
+  if (exact) return exact;
+  const key = characterIconKey(name);
+  const match = suggestions.find(([pattern]) => pattern.test(key));
+  return match ? namedArtwork(match[1]) : '';
+}

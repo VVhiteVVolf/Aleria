@@ -1,5 +1,6 @@
 import { projectCharacterArchiveCompanionAliases } from './character-archive-companion-aliases.js';
 import { normalizeSpellCatalogReference } from '../spell-catalog/spell-catalog.js';
+import { projectLearnedSpellForArchive } from '../spell-catalog/spell-catalog-archive.js';
 import { getDevelopmentTraitId, getDevelopmentTechniqueId } from '../character-development/development-entry-reference.js';
 import { getCharacterClassIds } from '../character-development/character-training-state.js';
 import { getCharacterCreationTemplate } from '../combat/character-creation-templates.js';
@@ -298,7 +299,7 @@ export function extractCharacterArchiveEntries(record = {}, sourceKind = '') {
     });
   });
   (Array.isArray(profile.magic?.spells) ? profile.magic.spells : []).forEach(item => {
-    const entry = entryFromProfileItem('spell', item, source);
+    const entry = entryFromProfileItem('spell', projectLearnedSpellForArchive(item), source);
     if (entry) entries.push(entry);
   });
 

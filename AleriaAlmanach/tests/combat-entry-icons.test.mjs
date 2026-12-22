@@ -15,13 +15,13 @@ function decodedPath(url) {
 }
 
 test('ordnet Duncans Eigenschaften passenden Trait-Icons zu', () => {
-  assert.match(decodedPath(getCombatEntryIconPresentation('quirk', { name: 'Waffenmeister' }).source), /Traits Icon\/Duelist\.png$/);
-  assert.match(decodedPath(getCombatEntryIconPresentation('quirk', { name: 'Mentor vieler Ritter' }).source), /Traits Icon\/Inspiring_leader\.png$/);
-  assert.match(decodedPath(getCombatEntryIconPresentation('quirk', { name: 'In die Jahre gekommen' }).source), /Traits Icon\/Infirm\.png$/);
+  assert.match(getCombatEntryIconPresentation('quirk', { name: 'Waffenmeister' }).source, /character-icons\/traits\/waffenmeister\.webp$/);
+  assert.match(getCombatEntryIconPresentation('quirk', { name: 'Mentor vieler Ritter' }).source, /character-icons\/traits\/mentor-vieler-ritter\.webp$/);
+  assert.match(getCombatEntryIconPresentation('quirk', { name: 'In die Jahre gekommen' }).source, /character-icons\/traits\/in-die-jahre-gekommen\.webp$/);
 });
 
 test('ordnet Zauber, Zustände und Regelwerte ihren Bildbibliotheken zu', () => {
-  assert.match(decodedPath(getCombatEntryIconPresentation('spell', { name: 'Flammenlanze' }).source), /Oblivion Style\/OB-icon-Fire\.png$/);
+  assert.match(decodedPath(getCombatEntryIconPresentation('spell', { name: 'Flammenlanze' }).source), /zauberzeichen\/elemente\/f15-v1\.webp$/);
   assert.match(decodedPath(getCombatEntryIconPresentation('condition', { name: 'Brennend' }).source), /Condition Icons\/Burning_Condition_Icon\.webp$/);
   assert.match(decodedPath(getDamageTypeIconSource('Feuerschaden')), /Schadensarten\/Fire_Damage_Icon\.png$/);
   for (const id of ['action', 'bonus-action', 'reaction', 'special-action', 'aura-focus']) {
@@ -62,5 +62,5 @@ test('respektiert ein explizites Zaubericon und behält einen automatischen Fall
   const presentation = getCombatEntryIconPresentation('spell', { name: 'Frostgriff', icon: '../eigene-icons/frost.png' });
   assert.equal(presentation.source, '../eigene-icons/frost.png');
   assert.equal(presentation.custom, true);
-  assert.match(decodedPath(presentation.fallbackSource), /Oblivion Style\/OB-icon-Frost\.png$/);
+  assert.match(decodedPath(presentation.fallbackSource), /zauberzeichen\/meisterzauber\/froststrahl-v1\.webp$/);
 });
