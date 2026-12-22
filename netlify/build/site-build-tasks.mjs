@@ -898,6 +898,7 @@ export const SITE_BUILD_TASKS = [
       'AleriaAlmanach/modules/weapon-standards/weapon-standard-catalog.js',
       'AleriaAlmanach/modules/weapon-standards/weapon-standard-presentation.js',
       'AleriaAlmanach/modules/character-archive/character-archive-ability-icons.js',
+      'AleriaAlmanach/modules/character-archive/character-archive-trait-icons.js',
       'Kontinente/modules/goldmund/goldmund-context.mjs',
       'AleriaAlmanach/package.json', 'Stammbäume/assets/js/', 'Stammbäume/assets/data/family-sources/',
       'Familien Häuser und Clans/', 'Bestiarium/modules/', ...gwynthorFamilyInputs, ...skellorFamilyInputs, ...bwachFamilyInputs,
