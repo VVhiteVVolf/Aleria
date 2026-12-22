@@ -64,3 +64,14 @@ test('respektiert ein explizites Zaubericon und behält einen automatischen Fall
   assert.equal(presentation.custom, true);
   assert.match(decodedPath(presentation.fallbackSource), /zauberzeichen\/meisterzauber\/froststrahl-v1\.webp$/);
 });
+
+test('behält gewählte Bibliothekssymbole für freie Zauber und ersetzt echte Platzhalter', () => {
+  const icon = '../IconOrdner/Zauber Icons/Oblivion Style/OB-icon-Light.png';
+  const chosen = getCombatEntryIconPresentation('spell', { name: 'Licht', icon });
+  assert.equal(chosen.source, icon);
+  assert.equal(chosen.custom, true);
+  const empty = getCombatEntryIconPresentation('spell', { name: 'Licht', icon: '../IconOrdner/ReiterIcons/Platzhalter.png' });
+  assert.equal(empty.source, chosen.fallbackSource);
+  assert.match(decodedPath(empty.source), /zauberzeichen\/verzauberung\/vz25-v1\.webp$/);
+  assert.equal(empty.custom, false);
+});

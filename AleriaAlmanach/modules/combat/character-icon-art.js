@@ -37,7 +37,9 @@ export function isInheritedIcon(source, kind) {
   if (!source) return false;
   const path = String(source).replace(/%20/gi, ' ');
   if (/\/(?:Platzhalter|placeholder)\.(?:png|webp|svg)(?:[?#]|$)/i.test(path)) return true;
-  if (/(?:^|\/)IconOrdner\/(?:Traits Icon|Zauber Icons\/Oblivion Style)\//i.test(path)) return true;
+  if (/(?:^|\/)IconOrdner\/Traits Icon\//i.test(path)) return true;
+  // The spell picker also offers these illustrations as deliberate choices.
+  if (kind !== 'spell' && /(?:^|\/)IconOrdner\/Zauber Icons\/Oblivion Style\//i.test(path)) return true;
   // Cultural packages used to copy the origin's crest into every single trait.
   return kind === 'quirk' && /\/(?:Stammb(?:ä|%C3%A4)ume\/assets\/images\/(?:regions|houses)|Vorschau\/Blutstadt\/assets\/crests|AleriaAlmanach\/public\/assets\/character-origins)\//i.test(path);
 }
