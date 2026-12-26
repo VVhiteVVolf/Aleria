@@ -902,7 +902,7 @@ export const SITE_BUILD_TASKS = [
       'Kontinente/modules/goldmund/goldmund-context.mjs',
       'AleriaAlmanach/package.json', 'Stammbäume/assets/js/', 'Stammbäume/assets/data/family-sources/',
       'Familien Häuser und Clans/', 'Bestiarium/modules/', ...gwynthorFamilyInputs, ...skellorFamilyInputs, ...bwachFamilyInputs,
-      ...['gwynthor-seven', 'character-development', 'character-health', 'character-trait-review', 'scene-time', 'biography', 'character-equipment', 'characters', 'classes', 'combat', 'combat-critical',
+      ...['gwynthor-seven', 'battlefield', 'character-development', 'character-health', 'character-trait-review', 'scene-time', 'biography', 'character-equipment', 'characters', 'classes', 'combat', 'combat-critical',
         'combat-status', 'combat-styles', 'combat-phase-counter', 'creatures', 'herausforderung', 'image-library',
         'krumme-kanne', 'goettliche-eleganz', 'lachende-nixe', 'gofrann-schmiede', 'letzte-rast', 'scene-items', 'scene-rest', 'scene-regeneration', 'spell-catalog',
         'item-definitions', 'inventory-use', 'skill-checks']
