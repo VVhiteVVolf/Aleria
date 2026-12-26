@@ -79,7 +79,7 @@ test('new armor bases stay differentiated while the existing category and level 
 });
 
 for (const [id, bonus, movement, initiative] of [
-  ['buckler', 0, 9, 0], ['rundschild', 2, 9, 0], ['kite-schild', 3, 9, 0], ['turmschild', 4, 8, -1], ['pavese', 5, 6, -2]
+  ['buckler', 0, 18, 0], ['rundschild', 2, 18, 0], ['kite-schild', 3, 18, 0], ['turmschild', 4, 17, -1], ['pavese', 5, 15, -2]
 ]) test(`${id}: the displayed shield rules survive inventory projection and affect only actual equipped combat`, () => {
   const owner = ownerWith(id), profile = resolveCombatProfile(owner);
   const armor = profile.armorItems.find(item => item.inventoryItemId === 'possession');
@@ -94,10 +94,10 @@ for (const [id, bonus, movement, initiative] of [
   const markup = detail({ ...template(id), section: 'standard', priceRange: { minCopper: 1, maxCopper: 1 } }, { characters: [], owned: [], items: [], standards: [] }, {});
   assert.ok(markup.includes(id === 'buckler' ? 'Nahkampf +1 RK' : `+${bonus} RK`));
   const unequipped = resolveCombatProfile(ownerWith(id, { equipped: false }));
-  assert.deepEqual([unequipped.totalDefense, unequipped.movement, unequipped.initiative], [10, 9, 0]);
+  assert.deepEqual([unequipped.totalDefense, unequipped.movement, unequipped.initiative], [10, 18, 0]);
   const blocked = structuredClone(owner);
   blocked.combatProfile.weapons = [{ ...sword, versatileDamageFormula: '', properties: 'Zweihändig', name: 'Zweihand-Prüfklinge' }];
-  assert.deepEqual([resolveCombatProfile(blocked).totalDefense, resolveCombatProfile(blocked).movement, resolveCombatProfile(blocked).initiative], [10, 9, 0]);
+  assert.deepEqual([resolveCombatProfile(blocked).totalDefense, resolveCombatProfile(blocked).movement, resolveCombatProfile(blocked).initiative], [10, 18, 0]);
 });
 
 function attacker(weapon = {}, techniques = [], actionId = '') {
@@ -213,10 +213,10 @@ test('only the selected new shield contributes, and legacy equipment never acqui
   owner.combatProfile.armorItems.push({ ...pavise, id: 'second-shield' });
   owner.combatProfile.combat = { shieldId: 'second-shield' };
   const profile = resolveCombatProfile(owner);
-  assert.deepEqual([profile.totalDefense, profile.movement, profile.initiative], [15, 6, -2]);
+  assert.deepEqual([profile.totalDefense, profile.movement, profile.initiative], [15, 15, -2]);
   const legacy = ownerWith('pavese');
   delete legacy.combatProfile.armorItems[0].armorRuleVersion;
-  assert.deepEqual([resolveCombatProfile(legacy).movement, resolveCombatProfile(legacy).initiative], [9, 0]);
+  assert.deepEqual([resolveCombatProfile(legacy).movement, resolveCombatProfile(legacy).initiative], [18, 0]);
 });
 
 test('the previously released standard knight sword remains pinned to its original one-handed and versatile damage', () => {
