@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "type": "aleria-spell-attack-library",
-  "generatedAt": "2026-12-22T00:03:26.095Z",
-  "sourceRevision": "8ef80390edf2af43d06bbc36",
+  "generatedAt": "2026-12-26T17:33:20.807Z",
+  "sourceRevision": "d6257c1faf206cbbc0794cda",
   "notes": "Fundus bestätigter öffentlicher Figuren aus ihren aktuellen lokalen Charakterdatensätzen. Jede Kopie trägt sourceCharacter/sourceCharacterId/sourceClassId zur Herkunft. Historische Exporte sind keine aktuelle Regelquelle. Die Bibliothek vergibt keine Fähigkeiten und verändert keine lebenden Figuren. Aktualisieren: node ./AleriaAlmanach/tools/build-spell-attack-library.mjs.",
   "sourceRecords": [
     {
@@ -2418,6 +2418,10 @@
           "compatibleWeaponIds": [],
           "description": "keine freie Bewegung und kein automatisches Lösen aus dem Nahkampf. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
           "combatStyleFormId": "huskarl-schildgrund",
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "combat-style-huskarl-skalde-wahl-6-mobility"
+          },
           "sourceCharacter": "Freya Skald",
           "sourceCharacterId": "ksJQe8Ai4KbRE9jOAvb7",
           "sourceClassId": "skalde"
@@ -2606,6 +2610,9 @@
               "scope": "comment"
             }
           ],
+          "fieldMotion": {
+            "metres": -2
+          },
           "sourceCharacter": "Freya Skald",
           "sourceCharacterId": "ksJQe8Ai4KbRE9jOAvb7",
           "sourceClassId": "skalde"
@@ -5243,6 +5250,10 @@
           "live": true,
           "name": "Schritt des Schildbeißers",
           "triggerRules": [],
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "combat-style-huskarl-skjaldr-wahl-6-mobility"
+          },
           "sourceCharacter": "Fenrir Varulv",
           "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
           "sourceClassId": "skjaldr"
@@ -5431,6 +5442,9 @@
           "id": "combat-style-huskarl-skjaldr-wahl-7",
           "activationType": "action",
           "triggerRules": [],
+          "fieldMotion": {
+            "metres": -2
+          },
           "sourceCharacter": "Fenrir Varulv",
           "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
           "sourceClassId": "skjaldr"
@@ -6132,6 +6146,10 @@
           "live": true,
           "category": "technique",
           "name": "Gerichteter Doppelhieb",
+          "fieldMotion": {
+            "metres": 1,
+            "effectId": "combat-style-huskarl-skjaldr-wahl-12-mobility"
+          },
           "sourceCharacter": "Fenrir Varulv",
           "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
           "sourceClassId": "skjaldr"
@@ -7896,6 +7914,10 @@
               "notes": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags."
             }
           ],
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "combat-style-huskarl-skjaldr-wahl-6-mobility"
+          },
           "sourceCharacter": "Asgeir Wolfshorn",
           "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
           "sourceClassId": "skjaldr"
@@ -8084,6 +8106,9 @@
           "damageFormula": "",
           "combatStyleId": "huskarl-waffenlehre",
           "attackBonus": 0,
+          "fieldMotion": {
+            "metres": -2
+          },
           "sourceCharacter": "Asgeir Wolfshorn",
           "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
           "sourceClassId": "skjaldr"
@@ -8785,6 +8810,10 @@
           "id": "combat-style-huskarl-skjaldr-wahl-12",
           "activationType": "action",
           "criticalThreshold": 20,
+          "fieldMotion": {
+            "metres": 1,
+            "effectId": "combat-style-huskarl-skjaldr-wahl-12-mobility"
+          },
           "sourceCharacter": "Asgeir Wolfshorn",
           "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
           "sourceClassId": "skjaldr"
@@ -12031,6 +12060,10 @@
             }
           ],
           "effect": "keine freie Bewegung und kein automatisches Lösen aus dem Nahkampf. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "combat-style-huskarl-skytte-wahl-6-mobility"
+          },
           "sourceCharacter": "Ylva Wolfshorn",
           "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
           "sourceClassId": "skytte"
@@ -12216,6 +12249,9 @@
             "allowed": true,
             "resourceId": "aura-focus",
             "cost": 1
+          },
+          "fieldMotion": {
+            "metres": -2
           },
           "sourceCharacter": "Ylva Wolfshorn",
           "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
@@ -12922,6 +12958,10 @@
             }
           ],
           "effect": "Ein Einzelangriff. keine freie Bewegung. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+          "fieldMotion": {
+            "metres": 1,
+            "effectId": "combat-style-huskarl-skytte-wahl-12-mobility"
+          },
           "sourceCharacter": "Ylva Wolfshorn",
           "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
           "sourceClassId": "skytte"
@@ -14495,6 +14535,10 @@
             "cost": 1
           },
           "target": "Ein Gegner",
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "teulu-fluegelschritt-move-movement"
+          },
           "sourceCharacter": "Gawain Draig",
           "sourceCharacterId": "q1QtSIug74FzzwUAqWrs",
           "sourceClassId": "teulu"
@@ -17495,6 +17539,10 @@
             "selectedAtLevel": 4,
             "sourceStatus": "confirmed"
           },
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "teulu-fluegelschritt-move-movement"
+          },
           "grantedLevel": 4,
           "live": true,
           "sourceCharacter": "Gethin Draig",
@@ -20380,6 +20428,10 @@
           },
           "compatibleWeaponIds": [],
           "combatStyleFormId": "drachentanz-form-i-jungdrache",
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "teulu-fluegelschritt-move-movement"
+          },
           "sourceCharacter": "Gethin",
           "sourceCharacterId": "6atOllMA637Z2VNAZAxf",
           "sourceClassId": "teulu"
@@ -23212,6 +23264,10 @@
           "mechanics": {},
           "damageType": "",
           "grantedLevel": 4,
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "teulu-fluegelschritt-move-movement"
+          },
           "sourceCharacter": "Kane Draig",
           "sourceCharacterId": "HjDXMMexahez1G0rJrBE",
           "sourceClassId": "teulu"
@@ -26182,6 +26238,10 @@
           "damageFormula": "",
           "active": true,
           "aiInstructions": "Technikschaden; Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "teulu-fluegelschritt-move-movement"
+          },
           "sourceCharacter": "Duncan Gafyr",
           "sourceCharacterId": "tmfBA2zPTc88EMMGkyyA",
           "sourceClassId": "teulu"
@@ -29158,6 +29218,10 @@
             "selectedAtLevel": 9,
             "sourceStatus": "confirmed"
           },
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "abwartender-rueckschritt-move-movement"
+          },
           "grantedLevel": null,
           "live": true,
           "sourceCharacter": "Duncan Gafyr",
@@ -31270,6 +31334,10 @@
             "selectedAtLevel": 9,
             "sourceStatus": "confirmed"
           },
+          "fieldMotion": {
+            "metres": 3,
+            "effectId": "fliegender-aufwind-move-movement"
+          },
           "grantedLevel": null,
           "live": true,
           "sourceCharacter": "Duncan Gafyr",
@@ -31942,6 +32010,10 @@
             "selectedAtLevel": 13,
             "sourceStatus": "confirmed"
           },
+          "fieldMotion": {
+            "metres": 5,
+            "effectId": "fliegender-aurasprung-move-movement"
+          },
           "grantedLevel": null,
           "live": true,
           "sourceCharacter": "Duncan Gafyr",
@@ -32489,6 +32561,10 @@
             "selectedAtLevel": 16,
             "sourceStatus": "confirmed"
           },
+          "fieldMotion": {
+            "metres": 4,
+            "effectId": "fliegender-klingen-move-movement"
+          },
           "grantedLevel": null,
           "live": true,
           "sourceCharacter": "Duncan Gafyr",
@@ -32720,6 +32796,10 @@
             "designNotes": "",
             "selectedAtLevel": 17,
             "sourceStatus": "confirmed"
+          },
+          "fieldMotion": {
+            "metres": 6,
+            "effectId": "fliegender-drachenflug-move-movement"
           },
           "grantedLevel": null,
           "live": true,
@@ -33106,6 +33186,10 @@
             "selectedAtLevel": 19,
             "sourceStatus": "confirmed"
           },
+          "fieldMotion": {
+            "metres": 6,
+            "effectId": "fliegender-aufstieg-move-movement"
+          },
           "grantedLevel": null,
           "live": true,
           "sourceCharacter": "Duncan Gafyr",
@@ -33348,6 +33432,10 @@
             "designNotes": "",
             "selectedAtLevel": 20,
             "sourceStatus": "confirmed"
+          },
+          "fieldMotion": {
+            "metres": 8,
+            "effectId": "fliegender-sternendrache-move-movement"
           },
           "grantedLevel": null,
           "live": true,
@@ -36279,6 +36367,10 @@
             "selectedAtLevel": 10,
             "sourceStatus": "confirmed"
           },
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "ausgeglichen-wechsel-move-movement"
+          },
           "grantedLevel": null,
           "live": true,
           "sourceCharacter": "Duncan Gafyr",
@@ -36966,6 +37058,10 @@
             "selectedAtLevel": 14,
             "sourceStatus": "confirmed"
           },
+          "fieldMotion": {
+            "metres": 3,
+            "effectId": "ausgeglichen-wende-move-movement"
+          },
           "grantedLevel": null,
           "live": true,
           "sourceCharacter": "Duncan Gafyr",
@@ -37363,6 +37459,10 @@
             "designNotes": "",
             "selectedAtLevel": 16,
             "sourceStatus": "confirmed"
+          },
+          "fieldMotion": {
+            "metres": 3,
+            "effectId": "ausgeglichen-uebergang-move-movement"
           },
           "grantedLevel": null,
           "live": true,
@@ -38183,6 +38283,10 @@
           "aiInstructions": "Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
           "activationType": "action",
           "combatStyleFormId": "drachentanz-form-vi-ausgeglichener-drache",
+          "fieldMotion": {
+            "metres": 4,
+            "effectId": "ausgeglichen-vollendet-move-movement"
+          },
           "sourceCharacter": "Duncan Gafyr",
           "sourceCharacterId": "tmfBA2zPTc88EMMGkyyA",
           "sourceClassId": "teulu"
@@ -39377,6 +39481,10 @@
             "scalingSteps": []
           },
           "target": "Ein Gegner",
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "teulu-fluegelschritt-move-movement"
+          },
           "sourceCharacter": "Gildas Gafyr",
           "sourceCharacterId": "gildas-gafyr",
           "sourceClassId": "teulu"
@@ -46523,6 +46631,10 @@
             "selectedAtLevel": 1,
             "sourceStatus": "confirmed"
           },
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "helwyr-laufend-move-movement"
+          },
           "grantedLevel": null,
           "live": true,
           "sourceCharacter": "Guinevere Neidr",
@@ -47386,6 +47498,10 @@
           "damageFormula": "",
           "trainingForm": "Drachentanz · Tanz des Jungdrachens",
           "combatStyleFormId": "drachentanz-form-i-jungdrache",
+          "fieldMotion": {
+            "metres": 1,
+            "effectId": "helwyr-waldwacht-move-movement"
+          },
           "sourceCharacter": "Guinevere Neidr",
           "sourceCharacterId": "person--haus-neidr--guinevere-neidr",
           "sourceClassId": "helwyr"
@@ -50869,6 +50985,10 @@
             "selectedAtLevel": 4,
             "sourceStatus": "confirmed"
           },
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "cantref-grund-schritt-condition"
+          },
           "grantedLevel": null,
           "live": true,
           "sourceCharacter": "Nudd Saethwyr",
@@ -51188,6 +51308,10 @@
             "enabled": false
           },
           "name": "Kuss der Speerspitze",
+          "fieldMotion": {
+            "metres": 1,
+            "effectId": "cantref-kuss-move-movement"
+          },
           "sourceCharacter": "Nudd Saethwyr",
           "sourceCharacterId": "person--haus-saethwyr--nudd-saethwyr",
           "sourceClassId": "cantref"
@@ -51388,6 +51512,9 @@
             "polearm"
           ],
           "mechanics": {},
+          "fieldMotion": {
+            "pull": 2
+          },
           "sourceCharacter": "Nudd Saethwyr",
           "sourceCharacterId": "person--haus-saethwyr--nudd-saethwyr",
           "sourceClassId": "cantref"
@@ -54173,6 +54300,10 @@
           "effect": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
           "compatibleWeaponIds": [],
           "damageType": "",
+          "fieldMotion": {
+            "metres": 1,
+            "effectId": "cantref-kuss-move-movement"
+          },
           "sourceCharacter": "Gais Wyrm",
           "sourceCharacterId": "person--haus-wyrm--gais-wyrm",
           "sourceClassId": "uchelwyr"
@@ -54373,6 +54504,9 @@
             "enabled": false
           },
           "tags": "Drachentanz · Tanz des Jungdrachens · Grundform",
+          "fieldMotion": {
+            "pull": 2
+          },
           "sourceCharacter": "Gais Wyrm",
           "sourceCharacterId": "person--haus-wyrm--gais-wyrm",
           "sourceClassId": "uchelwyr"
@@ -54930,6 +55064,10 @@
             "designNotes": "",
             "selectedAtLevel": 4,
             "sourceStatus": "confirmed"
+          },
+          "fieldMotion": {
+            "metres": 2,
+            "effectId": "uchelwyr-grund-schritt-condition"
           },
           "grantedLevel": null,
           "live": true,
@@ -55963,6 +56101,10 @@
             "designNotes": "",
             "selectedAtLevel": 2,
             "sourceStatus": "confirmed"
+          },
+          "fieldMotion": {
+            "metres": 3,
+            "effectId": "uchelwyr-sattelantritt-move-movement"
           },
           "grantedLevel": null,
           "live": true,
@@ -60512,6 +60654,9 @@
             "scope": "comment"
           }
         ],
+        "fieldMotion": {
+          "metres": -2
+        },
         "sourceCharacter": "Freya Skald",
         "sourceCharacterId": "ksJQe8Ai4KbRE9jOAvb7",
         "sourceClassId": "skalde"
@@ -61598,6 +61743,10 @@
         "live": true,
         "name": "Schritt des Schildbeißers",
         "triggerRules": [],
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "combat-style-huskarl-skjaldr-wahl-6-mobility"
+        },
         "sourceCharacter": "Fenrir Varulv",
         "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
         "sourceClassId": "skjaldr"
@@ -61786,6 +61935,9 @@
         "id": "combat-style-huskarl-skjaldr-wahl-7",
         "activationType": "action",
         "triggerRules": [],
+        "fieldMotion": {
+          "metres": -2
+        },
         "sourceCharacter": "Fenrir Varulv",
         "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
         "sourceClassId": "skjaldr"
@@ -62758,6 +62910,10 @@
             "notes": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags."
           }
         ],
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "combat-style-huskarl-skjaldr-wahl-6-mobility"
+        },
         "sourceCharacter": "Asgeir Wolfshorn",
         "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
         "sourceClassId": "skjaldr"
@@ -62946,6 +63102,9 @@
         "damageFormula": "",
         "combatStyleId": "huskarl-waffenlehre",
         "attackBonus": 0,
+        "fieldMotion": {
+          "metres": -2
+        },
         "sourceCharacter": "Asgeir Wolfshorn",
         "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
         "sourceClassId": "skjaldr"
@@ -63572,6 +63731,10 @@
           }
         ],
         "effect": "keine freie Bewegung und kein automatisches Lösen aus dem Nahkampf. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "combat-style-huskarl-skytte-wahl-6-mobility"
+        },
         "sourceCharacter": "Ylva Wolfshorn",
         "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
         "sourceClassId": "skytte"
@@ -64022,6 +64185,10 @@
           }
         ],
         "effect": "Ein Einzelangriff. keine freie Bewegung. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+        "fieldMotion": {
+          "metres": 1,
+          "effectId": "combat-style-huskarl-skytte-wahl-12-mobility"
+        },
         "sourceCharacter": "Ylva Wolfshorn",
         "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
         "sourceClassId": "skytte"
@@ -65031,6 +65198,10 @@
           "cost": 1
         },
         "target": "Ein Gegner",
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "teulu-fluegelschritt-move-movement"
+        },
         "sourceCharacter": "Gawain Draig",
         "sourceCharacterId": "q1QtSIug74FzzwUAqWrs",
         "sourceClassId": "teulu"
@@ -65939,6 +66110,10 @@
           "selectedAtLevel": 4,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "teulu-fluegelschritt-move-movement"
+        },
         "grantedLevel": 4,
         "live": true,
         "sourceCharacter": "Gethin Draig",
@@ -66851,6 +67026,10 @@
         },
         "compatibleWeaponIds": [],
         "combatStyleFormId": "drachentanz-form-i-jungdrache",
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "teulu-fluegelschritt-move-movement"
+        },
         "sourceCharacter": "Gethin",
         "sourceCharacterId": "6atOllMA637Z2VNAZAxf",
         "sourceClassId": "teulu"
@@ -67761,6 +67940,10 @@
         "mechanics": {},
         "damageType": "",
         "grantedLevel": 4,
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "teulu-fluegelschritt-move-movement"
+        },
         "sourceCharacter": "Kane Draig",
         "sourceCharacterId": "HjDXMMexahez1G0rJrBE",
         "sourceClassId": "teulu"
@@ -68809,6 +68992,10 @@
         "damageFormula": "",
         "active": true,
         "aiInstructions": "Technikschaden; Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "teulu-fluegelschritt-move-movement"
+        },
         "sourceCharacter": "Duncan Gafyr",
         "sourceCharacterId": "tmfBA2zPTc88EMMGkyyA",
         "sourceClassId": "teulu"
@@ -69708,6 +69895,10 @@
           "designNotes": "",
           "selectedAtLevel": 9,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "abwartender-rueckschritt-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -71821,6 +72012,10 @@
           "selectedAtLevel": 9,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "fliegender-aufwind-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -72493,6 +72688,10 @@
           "selectedAtLevel": 13,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 5,
+          "effectId": "fliegender-aurasprung-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -73040,6 +73239,10 @@
           "selectedAtLevel": 16,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 4,
+          "effectId": "fliegender-klingen-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -73271,6 +73474,10 @@
           "designNotes": "",
           "selectedAtLevel": 17,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 6,
+          "effectId": "fliegender-drachenflug-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -73657,6 +73864,10 @@
           "selectedAtLevel": 19,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 6,
+          "effectId": "fliegender-aufstieg-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -73899,6 +74110,10 @@
           "designNotes": "",
           "selectedAtLevel": 20,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 8,
+          "effectId": "fliegender-sternendrache-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -76830,6 +77045,10 @@
           "selectedAtLevel": 10,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "ausgeglichen-wechsel-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -77517,6 +77736,10 @@
           "selectedAtLevel": 14,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "ausgeglichen-wende-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -77914,6 +78137,10 @@
           "designNotes": "",
           "selectedAtLevel": 16,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "ausgeglichen-uebergang-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -78734,6 +78961,10 @@
         "aiInstructions": "Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
         "activationType": "action",
         "combatStyleFormId": "drachentanz-form-vi-ausgeglichener-drache",
+        "fieldMotion": {
+          "metres": 4,
+          "effectId": "ausgeglichen-vollendet-move-movement"
+        },
         "sourceCharacter": "Duncan Gafyr",
         "sourceCharacterId": "tmfBA2zPTc88EMMGkyyA",
         "sourceClassId": "teulu"
@@ -79782,6 +80013,10 @@
           "scalingSteps": []
         },
         "target": "Ein Gegner",
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "teulu-fluegelschritt-move-movement"
+        },
         "sourceCharacter": "Gildas Gafyr",
         "sourceCharacterId": "gildas-gafyr",
         "sourceClassId": "teulu"
@@ -80464,6 +80699,10 @@
         "damageFormula": "",
         "trainingForm": "Drachentanz · Tanz des Jungdrachens",
         "combatStyleFormId": "drachentanz-form-i-jungdrache",
+        "fieldMotion": {
+          "metres": 1,
+          "effectId": "helwyr-waldwacht-move-movement"
+        },
         "sourceCharacter": "Guinevere Neidr",
         "sourceCharacterId": "person--haus-neidr--guinevere-neidr",
         "sourceClassId": "helwyr"
@@ -81043,6 +81282,10 @@
           "designNotes": "",
           "selectedAtLevel": 4,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "uchelwyr-grund-schritt-condition"
         },
         "grantedLevel": null,
         "live": true,
@@ -82077,6 +82320,10 @@
           "selectedAtLevel": 2,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "uchelwyr-sattelantritt-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Gais Wyrm",
@@ -82777,6 +83024,9 @@
             "scope": "comment"
           }
         ],
+        "fieldMotion": {
+          "metres": -2
+        },
         "sourceCharacter": "Freya Skald",
         "sourceCharacterId": "ksJQe8Ai4KbRE9jOAvb7",
         "sourceClassId": "skalde"
@@ -84997,6 +85247,10 @@
         "live": true,
         "name": "Schritt des Schildbeißers",
         "triggerRules": [],
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "combat-style-huskarl-skjaldr-wahl-6-mobility"
+        },
         "sourceCharacter": "Fenrir Varulv",
         "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
         "sourceClassId": "skjaldr"
@@ -85185,6 +85439,9 @@
         "id": "combat-style-huskarl-skjaldr-wahl-7",
         "activationType": "action",
         "triggerRules": [],
+        "fieldMotion": {
+          "metres": -2
+        },
         "sourceCharacter": "Fenrir Varulv",
         "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
         "sourceClassId": "skjaldr"
@@ -85886,6 +86143,10 @@
         "live": true,
         "category": "technique",
         "name": "Gerichteter Doppelhieb",
+        "fieldMotion": {
+          "metres": 1,
+          "effectId": "combat-style-huskarl-skjaldr-wahl-12-mobility"
+        },
         "sourceCharacter": "Fenrir Varulv",
         "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
         "sourceClassId": "skjaldr"
@@ -87530,6 +87791,10 @@
             "notes": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags."
           }
         ],
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "combat-style-huskarl-skjaldr-wahl-6-mobility"
+        },
         "sourceCharacter": "Asgeir Wolfshorn",
         "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
         "sourceClassId": "skjaldr"
@@ -87718,6 +87983,9 @@
         "damageFormula": "",
         "combatStyleId": "huskarl-waffenlehre",
         "attackBonus": 0,
+        "fieldMotion": {
+          "metres": -2
+        },
         "sourceCharacter": "Asgeir Wolfshorn",
         "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
         "sourceClassId": "skjaldr"
@@ -88419,6 +88687,10 @@
         "id": "combat-style-huskarl-skjaldr-wahl-12",
         "activationType": "action",
         "criticalThreshold": 20,
+        "fieldMotion": {
+          "metres": 1,
+          "effectId": "combat-style-huskarl-skjaldr-wahl-12-mobility"
+        },
         "sourceCharacter": "Asgeir Wolfshorn",
         "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
         "sourceClassId": "skjaldr"
@@ -89454,6 +89726,10 @@
           }
         ],
         "effect": "keine freie Bewegung und kein automatisches Lösen aus dem Nahkampf. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "combat-style-huskarl-skytte-wahl-6-mobility"
+        },
         "sourceCharacter": "Ylva Wolfshorn",
         "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
         "sourceClassId": "skytte"
@@ -89904,6 +90180,10 @@
           }
         ],
         "effect": "Ein Einzelangriff. keine freie Bewegung. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+        "fieldMotion": {
+          "metres": 1,
+          "effectId": "combat-style-huskarl-skytte-wahl-12-mobility"
+        },
         "sourceCharacter": "Ylva Wolfshorn",
         "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
         "sourceClassId": "skytte"
@@ -90198,6 +90478,10 @@
           "designNotes": "",
           "selectedAtLevel": 9,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "abwartender-rueckschritt-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -92311,6 +92595,10 @@
           "selectedAtLevel": 9,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "fliegender-aufwind-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -92983,6 +93271,10 @@
           "selectedAtLevel": 13,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 5,
+          "effectId": "fliegender-aurasprung-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -93530,6 +93822,10 @@
           "selectedAtLevel": 16,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 4,
+          "effectId": "fliegender-klingen-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -93761,6 +94057,10 @@
           "designNotes": "",
           "selectedAtLevel": 17,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 6,
+          "effectId": "fliegender-drachenflug-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -94147,6 +94447,10 @@
           "selectedAtLevel": 19,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 6,
+          "effectId": "fliegender-aufstieg-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -94389,6 +94693,10 @@
           "designNotes": "",
           "selectedAtLevel": 20,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 8,
+          "effectId": "fliegender-sternendrache-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -97320,6 +97628,10 @@
           "selectedAtLevel": 10,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "ausgeglichen-wechsel-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -98007,6 +98319,10 @@
           "selectedAtLevel": 14,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "ausgeglichen-wende-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -98404,6 +98720,10 @@
           "designNotes": "",
           "selectedAtLevel": 16,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "ausgeglichen-uebergang-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -99224,6 +99544,10 @@
         "aiInstructions": "Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
         "activationType": "action",
         "combatStyleFormId": "drachentanz-form-vi-ausgeglichener-drache",
+        "fieldMotion": {
+          "metres": 4,
+          "effectId": "ausgeglichen-vollendet-move-movement"
+        },
         "sourceCharacter": "Duncan Gafyr",
         "sourceCharacterId": "tmfBA2zPTc88EMMGkyyA",
         "sourceClassId": "teulu"
@@ -99778,6 +100102,9 @@
             "scope": "comment"
           }
         ],
+        "fieldMotion": {
+          "metres": -2
+        },
         "sourceCharacter": "Freya Skald",
         "sourceCharacterId": "ksJQe8Ai4KbRE9jOAvb7",
         "sourceClassId": "skalde"
@@ -100695,6 +101022,10 @@
           }
         ],
         "effect": "keine freie Bewegung und kein automatisches Lösen aus dem Nahkampf. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "combat-style-huskarl-skytte-wahl-6-mobility"
+        },
         "sourceCharacter": "Ylva Wolfshorn",
         "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
         "sourceClassId": "skytte"
@@ -101145,6 +101476,10 @@
           }
         ],
         "effect": "Ein Einzelangriff. keine freie Bewegung. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+        "fieldMotion": {
+          "metres": 1,
+          "effectId": "combat-style-huskarl-skytte-wahl-12-mobility"
+        },
         "sourceCharacter": "Ylva Wolfshorn",
         "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
         "sourceClassId": "skytte"
@@ -102600,6 +102935,10 @@
         "live": true,
         "name": "Schritt des Schildbeißers",
         "triggerRules": [],
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "combat-style-huskarl-skjaldr-wahl-6-mobility"
+        },
         "sourceCharacter": "Fenrir Varulv",
         "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
         "sourceClassId": "skjaldr"
@@ -102788,6 +103127,9 @@
         "id": "combat-style-huskarl-skjaldr-wahl-7",
         "activationType": "action",
         "triggerRules": [],
+        "fieldMotion": {
+          "metres": -2
+        },
         "sourceCharacter": "Fenrir Varulv",
         "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
         "sourceClassId": "skjaldr"
@@ -103760,6 +104102,10 @@
             "notes": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags."
           }
         ],
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "combat-style-huskarl-skjaldr-wahl-6-mobility"
+        },
         "sourceCharacter": "Asgeir Wolfshorn",
         "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
         "sourceClassId": "skjaldr"
@@ -103948,6 +104294,9 @@
         "damageFormula": "",
         "combatStyleId": "huskarl-waffenlehre",
         "attackBonus": 0,
+        "fieldMotion": {
+          "metres": -2
+        },
         "sourceCharacter": "Asgeir Wolfshorn",
         "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
         "sourceClassId": "skjaldr"
@@ -104364,6 +104713,10 @@
           "designNotes": "",
           "selectedAtLevel": 9,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "abwartender-rueckschritt-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -106477,6 +106830,10 @@
           "selectedAtLevel": 9,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "fliegender-aufwind-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -107149,6 +107506,10 @@
           "selectedAtLevel": 13,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 5,
+          "effectId": "fliegender-aurasprung-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -107696,6 +108057,10 @@
           "selectedAtLevel": 16,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 4,
+          "effectId": "fliegender-klingen-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -107927,6 +108292,10 @@
           "designNotes": "",
           "selectedAtLevel": 17,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 6,
+          "effectId": "fliegender-drachenflug-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -108313,6 +108682,10 @@
           "selectedAtLevel": 19,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 6,
+          "effectId": "fliegender-aufstieg-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -108555,6 +108928,10 @@
           "designNotes": "",
           "selectedAtLevel": 20,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 8,
+          "effectId": "fliegender-sternendrache-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -111486,6 +111863,10 @@
           "selectedAtLevel": 10,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "ausgeglichen-wechsel-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -112173,6 +112554,10 @@
           "selectedAtLevel": 14,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "ausgeglichen-wende-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Duncan Gafyr",
@@ -112570,6 +112955,10 @@
           "designNotes": "",
           "selectedAtLevel": 16,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "ausgeglichen-uebergang-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -113390,6 +113779,10 @@
         "aiInstructions": "Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
         "activationType": "action",
         "combatStyleFormId": "drachentanz-form-vi-ausgeglichener-drache",
+        "fieldMotion": {
+          "metres": 4,
+          "effectId": "ausgeglichen-vollendet-move-movement"
+        },
         "sourceCharacter": "Duncan Gafyr",
         "sourceCharacterId": "tmfBA2zPTc88EMMGkyyA",
         "sourceClassId": "teulu"
@@ -115279,6 +115672,9 @@
           "allowed": true,
           "resourceId": "aura-focus",
           "cost": 1
+        },
+        "fieldMotion": {
+          "metres": -2
         },
         "sourceCharacter": "Ylva Wolfshorn",
         "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
@@ -117257,6 +117653,10 @@
           "selectedAtLevel": 4,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "cantref-grund-schritt-condition"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Nudd Saethwyr",
@@ -117576,6 +117976,10 @@
           "enabled": false
         },
         "name": "Kuss der Speerspitze",
+        "fieldMotion": {
+          "metres": 1,
+          "effectId": "cantref-kuss-move-movement"
+        },
         "sourceCharacter": "Nudd Saethwyr",
         "sourceCharacterId": "person--haus-saethwyr--nudd-saethwyr",
         "sourceClassId": "cantref"
@@ -117776,6 +118180,9 @@
           "polearm"
         ],
         "mechanics": {},
+        "fieldMotion": {
+          "pull": 2
+        },
         "sourceCharacter": "Nudd Saethwyr",
         "sourceCharacterId": "person--haus-saethwyr--nudd-saethwyr",
         "sourceClassId": "cantref"
@@ -118633,6 +119040,10 @@
         "effect": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
         "compatibleWeaponIds": [],
         "damageType": "",
+        "fieldMotion": {
+          "metres": 1,
+          "effectId": "cantref-kuss-move-movement"
+        },
         "sourceCharacter": "Gais Wyrm",
         "sourceCharacterId": "person--haus-wyrm--gais-wyrm",
         "sourceClassId": "uchelwyr"
@@ -118833,6 +119244,9 @@
           "enabled": false
         },
         "tags": "Drachentanz · Tanz des Jungdrachens · Grundform",
+        "fieldMotion": {
+          "pull": 2
+        },
         "sourceCharacter": "Gais Wyrm",
         "sourceCharacterId": "person--haus-wyrm--gais-wyrm",
         "sourceClassId": "uchelwyr"
@@ -119390,6 +119804,10 @@
           "designNotes": "",
           "selectedAtLevel": 4,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "uchelwyr-grund-schritt-condition"
         },
         "grantedLevel": null,
         "live": true,
@@ -120423,6 +120841,10 @@
           "designNotes": "",
           "selectedAtLevel": 2,
           "sourceStatus": "confirmed"
+        },
+        "fieldMotion": {
+          "metres": 3,
+          "effectId": "uchelwyr-sattelantritt-move-movement"
         },
         "grantedLevel": null,
         "live": true,
@@ -122255,6 +122677,10 @@
           "selectedAtLevel": 1,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "helwyr-laufend-move-movement"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Guinevere Neidr",
@@ -123686,6 +124112,10 @@
           "selectedAtLevel": 4,
           "sourceStatus": "confirmed"
         },
+        "fieldMotion": {
+          "metres": 2,
+          "effectId": "cantref-grund-schritt-condition"
+        },
         "grantedLevel": null,
         "live": true,
         "sourceCharacter": "Nudd Saethwyr",
@@ -124005,6 +124435,10 @@
           "enabled": false
         },
         "name": "Kuss der Speerspitze",
+        "fieldMotion": {
+          "metres": 1,
+          "effectId": "cantref-kuss-move-movement"
+        },
         "sourceCharacter": "Nudd Saethwyr",
         "sourceCharacterId": "person--haus-saethwyr--nudd-saethwyr",
         "sourceClassId": "cantref"
@@ -124205,6 +124639,9 @@
           "polearm"
         ],
         "mechanics": {},
+        "fieldMotion": {
+          "pull": 2
+        },
         "sourceCharacter": "Nudd Saethwyr",
         "sourceCharacterId": "person--haus-saethwyr--nudd-saethwyr",
         "sourceClassId": "cantref"
@@ -124996,6 +125433,10 @@
         "effect": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
         "compatibleWeaponIds": [],
         "damageType": "",
+        "fieldMotion": {
+          "metres": 1,
+          "effectId": "cantref-kuss-move-movement"
+        },
         "sourceCharacter": "Gais Wyrm",
         "sourceCharacterId": "person--haus-wyrm--gais-wyrm",
         "sourceClassId": "uchelwyr"
@@ -125196,6 +125637,9 @@
           "enabled": false
         },
         "tags": "Drachentanz · Tanz des Jungdrachens · Grundform",
+        "fieldMotion": {
+          "pull": 2
+        },
         "sourceCharacter": "Gais Wyrm",
         "sourceCharacterId": "person--haus-wyrm--gais-wyrm",
         "sourceClassId": "uchelwyr"
@@ -129853,6 +130297,10 @@
       "compatibleWeaponIds": [],
       "description": "keine freie Bewegung und kein automatisches Lösen aus dem Nahkampf. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
       "combatStyleFormId": "huskarl-schildgrund",
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "combat-style-huskarl-skalde-wahl-6-mobility"
+      },
       "sourceCharacter": "Freya Skald",
       "sourceCharacterId": "ksJQe8Ai4KbRE9jOAvb7",
       "sourceClassId": "skalde"
@@ -130041,6 +130489,9 @@
           "scope": "comment"
         }
       ],
+      "fieldMotion": {
+        "metres": -2
+      },
       "sourceCharacter": "Freya Skald",
       "sourceCharacterId": "ksJQe8Ai4KbRE9jOAvb7",
       "sourceClassId": "skalde"
@@ -132672,6 +133123,10 @@
       "live": true,
       "name": "Schritt des Schildbeißers",
       "triggerRules": [],
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "combat-style-huskarl-skjaldr-wahl-6-mobility"
+      },
       "sourceCharacter": "Fenrir Varulv",
       "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
       "sourceClassId": "skjaldr"
@@ -132860,6 +133315,9 @@
       "id": "combat-style-huskarl-skjaldr-wahl-7",
       "activationType": "action",
       "triggerRules": [],
+      "fieldMotion": {
+        "metres": -2
+      },
       "sourceCharacter": "Fenrir Varulv",
       "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
       "sourceClassId": "skjaldr"
@@ -133561,6 +134019,10 @@
       "live": true,
       "category": "technique",
       "name": "Gerichteter Doppelhieb",
+      "fieldMotion": {
+        "metres": 1,
+        "effectId": "combat-style-huskarl-skjaldr-wahl-12-mobility"
+      },
       "sourceCharacter": "Fenrir Varulv",
       "sourceCharacterId": "FKiXsSWVoV74rTgmpPip",
       "sourceClassId": "skjaldr"
@@ -135325,6 +135787,10 @@
           "notes": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags."
         }
       ],
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "combat-style-huskarl-skjaldr-wahl-6-mobility"
+      },
       "sourceCharacter": "Asgeir Wolfshorn",
       "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
       "sourceClassId": "skjaldr"
@@ -135513,6 +135979,9 @@
       "damageFormula": "",
       "combatStyleId": "huskarl-waffenlehre",
       "attackBonus": 0,
+      "fieldMotion": {
+        "metres": -2
+      },
       "sourceCharacter": "Asgeir Wolfshorn",
       "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
       "sourceClassId": "skjaldr"
@@ -136214,6 +136683,10 @@
       "id": "combat-style-huskarl-skjaldr-wahl-12",
       "activationType": "action",
       "criticalThreshold": 20,
+      "fieldMotion": {
+        "metres": 1,
+        "effectId": "combat-style-huskarl-skjaldr-wahl-12-mobility"
+      },
       "sourceCharacter": "Asgeir Wolfshorn",
       "sourceCharacterId": "oUlhJyX6C4Q69mtLS9u1",
       "sourceClassId": "skjaldr"
@@ -139454,6 +139927,10 @@
         }
       ],
       "effect": "keine freie Bewegung und kein automatisches Lösen aus dem Nahkampf. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "combat-style-huskarl-skytte-wahl-6-mobility"
+      },
       "sourceCharacter": "Ylva Wolfshorn",
       "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
       "sourceClassId": "skytte"
@@ -139639,6 +140116,9 @@
         "allowed": true,
         "resourceId": "aura-focus",
         "cost": 1
+      },
+      "fieldMotion": {
+        "metres": -2
       },
       "sourceCharacter": "Ylva Wolfshorn",
       "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
@@ -140345,6 +140825,10 @@
         }
       ],
       "effect": "Ein Einzelangriff. keine freie Bewegung. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+      "fieldMotion": {
+        "metres": 1,
+        "effectId": "combat-style-huskarl-skytte-wahl-12-mobility"
+      },
       "sourceCharacter": "Ylva Wolfshorn",
       "sourceCharacterId": "bSYZYAEOwiRgy44f6OmO",
       "sourceClassId": "skytte"
@@ -141912,6 +142396,10 @@
         "cost": 1
       },
       "target": "Ein Gegner",
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "teulu-fluegelschritt-move-movement"
+      },
       "sourceCharacter": "Gawain Draig",
       "sourceCharacterId": "q1QtSIug74FzzwUAqWrs",
       "sourceClassId": "teulu"
@@ -144912,6 +145400,10 @@
         "selectedAtLevel": 4,
         "sourceStatus": "confirmed"
       },
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "teulu-fluegelschritt-move-movement"
+      },
       "grantedLevel": 4,
       "live": true,
       "sourceCharacter": "Gethin Draig",
@@ -147797,6 +148289,10 @@
       },
       "compatibleWeaponIds": [],
       "combatStyleFormId": "drachentanz-form-i-jungdrache",
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "teulu-fluegelschritt-move-movement"
+      },
       "sourceCharacter": "Gethin",
       "sourceCharacterId": "6atOllMA637Z2VNAZAxf",
       "sourceClassId": "teulu"
@@ -150629,6 +151125,10 @@
       "mechanics": {},
       "damageType": "",
       "grantedLevel": 4,
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "teulu-fluegelschritt-move-movement"
+      },
       "sourceCharacter": "Kane Draig",
       "sourceCharacterId": "HjDXMMexahez1G0rJrBE",
       "sourceClassId": "teulu"
@@ -153641,6 +154141,10 @@
       "damageFormula": "",
       "active": true,
       "aiInstructions": "Technikschaden; Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "teulu-fluegelschritt-move-movement"
+      },
       "sourceCharacter": "Duncan Gafyr",
       "sourceCharacterId": "tmfBA2zPTc88EMMGkyyA",
       "sourceClassId": "teulu"
@@ -156617,6 +157121,10 @@
         "selectedAtLevel": 9,
         "sourceStatus": "confirmed"
       },
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "abwartender-rueckschritt-move-movement"
+      },
       "grantedLevel": null,
       "live": true,
       "sourceCharacter": "Duncan Gafyr",
@@ -158729,6 +159237,10 @@
         "selectedAtLevel": 9,
         "sourceStatus": "confirmed"
       },
+      "fieldMotion": {
+        "metres": 3,
+        "effectId": "fliegender-aufwind-move-movement"
+      },
       "grantedLevel": null,
       "live": true,
       "sourceCharacter": "Duncan Gafyr",
@@ -159401,6 +159913,10 @@
         "selectedAtLevel": 13,
         "sourceStatus": "confirmed"
       },
+      "fieldMotion": {
+        "metres": 5,
+        "effectId": "fliegender-aurasprung-move-movement"
+      },
       "grantedLevel": null,
       "live": true,
       "sourceCharacter": "Duncan Gafyr",
@@ -159948,6 +160464,10 @@
         "selectedAtLevel": 16,
         "sourceStatus": "confirmed"
       },
+      "fieldMotion": {
+        "metres": 4,
+        "effectId": "fliegender-klingen-move-movement"
+      },
       "grantedLevel": null,
       "live": true,
       "sourceCharacter": "Duncan Gafyr",
@@ -160179,6 +160699,10 @@
         "designNotes": "",
         "selectedAtLevel": 17,
         "sourceStatus": "confirmed"
+      },
+      "fieldMotion": {
+        "metres": 6,
+        "effectId": "fliegender-drachenflug-move-movement"
       },
       "grantedLevel": null,
       "live": true,
@@ -160565,6 +161089,10 @@
         "selectedAtLevel": 19,
         "sourceStatus": "confirmed"
       },
+      "fieldMotion": {
+        "metres": 6,
+        "effectId": "fliegender-aufstieg-move-movement"
+      },
       "grantedLevel": null,
       "live": true,
       "sourceCharacter": "Duncan Gafyr",
@@ -160807,6 +161335,10 @@
         "designNotes": "",
         "selectedAtLevel": 20,
         "sourceStatus": "confirmed"
+      },
+      "fieldMotion": {
+        "metres": 8,
+        "effectId": "fliegender-sternendrache-move-movement"
       },
       "grantedLevel": null,
       "live": true,
@@ -163738,6 +164270,10 @@
         "selectedAtLevel": 10,
         "sourceStatus": "confirmed"
       },
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "ausgeglichen-wechsel-move-movement"
+      },
       "grantedLevel": null,
       "live": true,
       "sourceCharacter": "Duncan Gafyr",
@@ -164425,6 +164961,10 @@
         "selectedAtLevel": 14,
         "sourceStatus": "confirmed"
       },
+      "fieldMotion": {
+        "metres": 3,
+        "effectId": "ausgeglichen-wende-move-movement"
+      },
       "grantedLevel": null,
       "live": true,
       "sourceCharacter": "Duncan Gafyr",
@@ -164822,6 +165362,10 @@
         "designNotes": "",
         "selectedAtLevel": 16,
         "sourceStatus": "confirmed"
+      },
+      "fieldMotion": {
+        "metres": 3,
+        "effectId": "ausgeglichen-uebergang-move-movement"
       },
       "grantedLevel": null,
       "live": true,
@@ -165642,6 +166186,10 @@
       "aiInstructions": "Zusätzliche erzählerische Folgen dürfen die festgelegte Mechanik nicht erweitern. Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
       "activationType": "action",
       "combatStyleFormId": "drachentanz-form-vi-ausgeglichener-drache",
+      "fieldMotion": {
+        "metres": 4,
+        "effectId": "ausgeglichen-vollendet-move-movement"
+      },
       "sourceCharacter": "Duncan Gafyr",
       "sourceCharacterId": "tmfBA2zPTc88EMMGkyyA",
       "sourceClassId": "teulu"
@@ -166836,6 +167384,10 @@
         "scalingSteps": []
       },
       "target": "Ein Gegner",
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "teulu-fluegelschritt-move-movement"
+      },
       "sourceCharacter": "Gildas Gafyr",
       "sourceCharacterId": "gildas-gafyr",
       "sourceClassId": "teulu"
@@ -171776,6 +172328,10 @@
         "selectedAtLevel": 1,
         "sourceStatus": "confirmed"
       },
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "helwyr-laufend-move-movement"
+      },
       "grantedLevel": null,
       "live": true,
       "sourceCharacter": "Guinevere Neidr",
@@ -172639,6 +173195,10 @@
       "damageFormula": "",
       "trainingForm": "Drachentanz · Tanz des Jungdrachens",
       "combatStyleFormId": "drachentanz-form-i-jungdrache",
+      "fieldMotion": {
+        "metres": 1,
+        "effectId": "helwyr-waldwacht-move-movement"
+      },
       "sourceCharacter": "Guinevere Neidr",
       "sourceCharacterId": "person--haus-neidr--guinevere-neidr",
       "sourceClassId": "helwyr"
@@ -176116,6 +176676,10 @@
         "selectedAtLevel": 4,
         "sourceStatus": "confirmed"
       },
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "cantref-grund-schritt-condition"
+      },
       "grantedLevel": null,
       "live": true,
       "sourceCharacter": "Nudd Saethwyr",
@@ -176435,6 +176999,10 @@
         "enabled": false
       },
       "name": "Kuss der Speerspitze",
+      "fieldMotion": {
+        "metres": 1,
+        "effectId": "cantref-kuss-move-movement"
+      },
       "sourceCharacter": "Nudd Saethwyr",
       "sourceCharacterId": "person--haus-saethwyr--nudd-saethwyr",
       "sourceClassId": "cantref"
@@ -176635,6 +177203,9 @@
         "polearm"
       ],
       "mechanics": {},
+      "fieldMotion": {
+        "pull": 2
+      },
       "sourceCharacter": "Nudd Saethwyr",
       "sourceCharacterId": "person--haus-saethwyr--nudd-saethwyr",
       "sourceClassId": "cantref"
@@ -179414,6 +179985,10 @@
       "effect": "Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.",
       "compatibleWeaponIds": [],
       "damageType": "",
+      "fieldMotion": {
+        "metres": 1,
+        "effectId": "cantref-kuss-move-movement"
+      },
       "sourceCharacter": "Gais Wyrm",
       "sourceCharacterId": "person--haus-wyrm--gais-wyrm",
       "sourceClassId": "uchelwyr"
@@ -179614,6 +180189,9 @@
         "enabled": false
       },
       "tags": "Drachentanz · Tanz des Jungdrachens · Grundform",
+      "fieldMotion": {
+        "pull": 2
+      },
       "sourceCharacter": "Gais Wyrm",
       "sourceCharacterId": "person--haus-wyrm--gais-wyrm",
       "sourceClassId": "uchelwyr"
@@ -180171,6 +180749,10 @@
         "designNotes": "",
         "selectedAtLevel": 4,
         "sourceStatus": "confirmed"
+      },
+      "fieldMotion": {
+        "metres": 2,
+        "effectId": "uchelwyr-grund-schritt-condition"
       },
       "grantedLevel": null,
       "live": true,
@@ -181204,6 +181786,10 @@
         "designNotes": "",
         "selectedAtLevel": 2,
         "sourceStatus": "confirmed"
+      },
+      "fieldMotion": {
+        "metres": 3,
+        "effectId": "uchelwyr-sattelantritt-move-movement"
       },
       "grantedLevel": null,
       "live": true,
