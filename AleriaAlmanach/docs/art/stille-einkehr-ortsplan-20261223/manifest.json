@@ -1,0 +1,591 @@
+{
+  "version": 1,
+  "date": "2026-12-23",
+  "map": {
+    "source": "Asketenkloster der Stillen Einkehr Selbst erstellt.png",
+    "author": "Nutzer",
+    "prompt": null,
+    "original": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+    "active": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+    "format": "WebP mit gelieferter Dateiendung .png",
+    "width": 4096,
+    "height": 3072,
+    "sha256": "fd15d69496385191e9f3193aaf7c4be93bc07dff2b97ec54643e01b97d0a8f16",
+    "sourceBytesPreserved": true,
+    "display": {
+      "path": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/display/kloster-2048.webp",
+      "width": 2048,
+      "height": 1536,
+      "sha256": "938fabd1c50473d9abdcdcd62c39cb24f74cb2faec8da69170190a41431bb7c5",
+      "conversion": "Lanczos, WebP Q91"
+    }
+  },
+  "presets": [
+    "anime-scene-portrait",
+    "fantasy-map-pin"
+  ],
+  "conversion": "Szenen nach Stille Einkehr v3, 960 × 1440 WebP Lanczos Q90 Methode 6. Pins nach Tirfelyn-Hof 256 × 256 PNG mit unverändertem Alphaverlauf. Originale bytegleich.",
+  "images": [
+    {
+      "id": "tor",
+      "kind": "scenes",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE original 2:3 portrait story environment, 1024 x 1536, an unoccupied place in the abandoned medieval hillside monastery of the Stille Einkehr. NO PERSON in this picture. Reference 1 (Kyrwyn) is ONLY for restrained linework and matte cel technique, ignore its subject entirely. Images 2 and 3 are the existing views of this exact place. Match their clean anime background design, oak leaf shadows in warm morning light, heavy warm gray irregular stones with broad rounded edges and dark joints, moss, stout hand-hewn timbers. Image 4 is ONLY the overhead ground plan and colors of the roofs, translate into a human eye-level immersive view. No plan, no bird’s eye view.\n\nBildformat 2:3. Tales of Xillia/Frieren Anime Art Style als Grundeinstellung. Handgezeichnet wirkende Anime-Fantasy-Illustration nach der bestätigten Aleria-Referenz kyrwyn-experimental-v3.png vom 9. November 2026. Die feine matte experimentelle Bildsprache bleibt erhalten und nähert sich der ursprünglichen Animezeichnung um etwa 15 % an; dies ist eine gestalterische Orientierung, kein wörtliches Mischungsverhältnis. Die Referenz bestimmt den Zeichenstil, nicht Identität, Kleidung oder Ort.\n\nFeine, sichere, leicht variierende dunkelbraune bis anthrazitfarbene Konturen. Die wichtigsten Gesichts- und Haarlinien sind klar und entschieden, bleiben aber fein. Charaktervolle individuelle Anime-Gesichter mit lebendigen ausdrucksstarken Augen und gut unterscheidbaren Nasen, Brauen, Wangen und Kieferlinien. Natürlich wirkende Anime-Proportionen; das tatsächliche Alter muss erkennbar bleiben. Kinder erscheinen kindlich, reife und ältere Personen erhalten passende Gesichtszüge.\n\nMenschen etwas attraktiver darstellen: harmonische natürliche Gesichtszüge, ein klarer wacher Blick, gute gezeichnete Gesichtsproportionen und eine sympathische persönliche Ausstrahlung. Individuelle Wiedererkennbarkeit, Alter, Körperbau und belegte Merkmale bleiben erhalten. Reife und ältere Menschen wirken ansprechend und charaktervoll in ihrem tatsächlichen Alter. Kinder bleiben eindeutig kindlich und altersgerecht.\n\nMatte harmonische, etwas frischer und klarer wirkende Anime-Farben und natürliche Hauttöne. Ruhiges, sauber geformtes, weich abgestimmtes Anime-Cel-Shading mit wenigen zusammenhängenden Licht- und Schattenflächen. Klar erkennbare Schattenkanten, an ausgewählten Stellen behutsame weichere Übergänge. Dezente Wärme, sparsame Glanzlichter und kaum Oberflächenkörnung. Haut, Stoff, Holz, Stein, Leder und Metall wirken gezeichnet; wenige gezielte Falten, Nähte und Materialdetails genügen. Gebrauchsspuren nur, wenn sie zur konkreten Figur und Ausstattung passen. Keine fotorealistischen Oberflächen, kein Plastikglanz, keine 3D-Renderästhetik und keine grobe Papier- oder Pigmentkörnung.\n\nFür Personenporträts: ruhig und natürlich STEHEND. Fokus deutlich auf GESICHT UND OBERKÖRPER. Vollständige Frisur und Oberkörper bis ungefähr zur Taille oder oberen Hüfte; Gesicht groß und gut lesbar. Keine weit entfernte Ganzkörperdarstellung mit viel Bein- oder Bodenfläche. Individuelle gelassene Haltung und persönliche Mimik. Hände möglichst leer und im Bild untergeordnet.\n\nFür Szenen: der konkrete Szenenauftrag bestimmt Personen, Handlung und räumlichen Ausschnitt. Die gleiche feine Zeichnung, matte Farbgebung und klare ruhige Schattierung verwenden. Keine künstliche Porträtkomposition auf reine Räume oder Stillleben übertragen.\n\nImmer eine passende erkennbare Umgebung, die Ort und Situation unterstützt. Bei Porträts bleibt der Hintergrund ruhiger, etwas weicher und kontrastärmer als die Figur. Wenige sinnvoll gewählte Hintergrundformen und Requisiten; das Bild nicht überladen. Keine zusätzlich erfundenen Gegenstände, Waffen, Tiere oder Effekte. Mittelalterlich passende Ausstattung und Beleuchtung: Tageslicht, Kerzen oder einfache historische Öllampen; keine modernen Geräte oder Leuchten. Keine Schrift, Rahmen oder Wasserzeichen.\n\nMenschen und Alben besitzen anatomisch menschliche, abgerundete Ohren. Keine spitzen oder verlängerten Elfenohren aus Referenzen übernehmen. Ausdrückliche Motiv-, Identitäts-, Alters-, Haar- und Augenvorgaben des jeweiligen Auftrags gelten unverändert.\n\n\nOnly the scene rules apply to this empty landscape or architecture, no characters whatsoever. Focus on the main southeast gateway from the lane as it winds up a grassy slope. A pair of modest, squat SQUARE gate towers with simple low parapets framing one weathered round stone arch, stout double oak gate left slightly ajar, a sliver of the sun-washed inner garden visible through it. The old perimeter wall angles away on either side. Gently asymmetric framing across an oblique approach, tall oak branch shadow at lower left. Abandoned only recently, subtle signs of disuse, no staff, bodies, animals, creatures, lit flames, crosses, inscriptions, religious insignia, text, map, framing, split panels or UI. Crisp simple readable graphic shapes akin to images 2 and 3.",
+      "references": [
+        {
+          "path": "AleriaAlmanach/docs/art/portrait-experiments/2026-11-09/kyrwyn-experimental-v3.png",
+          "sha256": "c15345d708f48cc106422e3bc2d53e67bead2baca8deefe4f25093f9e91b5033"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+          "sha256": "04fda5ec5482a137f58b4b56d108ec139ecafc4452592ef6a619149d3dda583b"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/imkerei-v3.webp",
+          "sha256": "12ee7950e145b99c0f4c069bbbe7d702b1729119a461ac2d792cb3f352e3f8b9"
+        },
+        {
+          "path": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+          "sha256": "fd15d69496385191e9f3193aaf7c4be93bc07dff2b97ec54643e01b97d0a8f16"
+        }
+      ],
+      "transparent": false,
+      "original": {
+        "archiveFile": "scenes/tor-v1.png",
+        "codec_name": "png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "4009644ec5d7a2875faa80c06defebf5b89d8291432617807d4ff6e8dd91d974"
+      },
+      "active": {
+        "path": "AleriaAlmanach/assets/stille-einkehr/scenes/tor-v1.webp",
+        "codec_name": "webp",
+        "width": 960,
+        "height": 1440,
+        "sha256": "dac1db646f35bf87d9f1797640d672e9d394dc9ce7aedbe7b625e8b3e4843708"
+      }
+    },
+    {
+      "id": "steg",
+      "kind": "scenes",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE original 2:3 portrait story environment, 1024 x 1536, an unoccupied place in the abandoned medieval hillside monastery of the Stille Einkehr. NO PERSON in this picture. Reference 1 (Kyrwyn) is ONLY for restrained linework and matte cel technique, ignore its subject entirely. Images 2 and 3 are the existing views of this exact place. Match their clean anime background design, oak leaf shadows in warm morning light, heavy warm gray irregular stones with broad rounded edges and dark joints, moss, stout hand-hewn timbers. Image 4 is ONLY the overhead ground plan and colors of the roofs, translate into a human eye-level immersive view. No plan, no bird’s eye view.\n\nBildformat 2:3. Tales of Xillia/Frieren Anime Art Style als Grundeinstellung. Handgezeichnet wirkende Anime-Fantasy-Illustration nach der bestätigten Aleria-Referenz kyrwyn-experimental-v3.png vom 9. November 2026. Die feine matte experimentelle Bildsprache bleibt erhalten und nähert sich der ursprünglichen Animezeichnung um etwa 15 % an; dies ist eine gestalterische Orientierung, kein wörtliches Mischungsverhältnis. Die Referenz bestimmt den Zeichenstil, nicht Identität, Kleidung oder Ort.\n\nFeine, sichere, leicht variierende dunkelbraune bis anthrazitfarbene Konturen. Die wichtigsten Gesichts- und Haarlinien sind klar und entschieden, bleiben aber fein. Charaktervolle individuelle Anime-Gesichter mit lebendigen ausdrucksstarken Augen und gut unterscheidbaren Nasen, Brauen, Wangen und Kieferlinien. Natürlich wirkende Anime-Proportionen; das tatsächliche Alter muss erkennbar bleiben. Kinder erscheinen kindlich, reife und ältere Personen erhalten passende Gesichtszüge.\n\nMenschen etwas attraktiver darstellen: harmonische natürliche Gesichtszüge, ein klarer wacher Blick, gute gezeichnete Gesichtsproportionen und eine sympathische persönliche Ausstrahlung. Individuelle Wiedererkennbarkeit, Alter, Körperbau und belegte Merkmale bleiben erhalten. Reife und ältere Menschen wirken ansprechend und charaktervoll in ihrem tatsächlichen Alter. Kinder bleiben eindeutig kindlich und altersgerecht.\n\nMatte harmonische, etwas frischer und klarer wirkende Anime-Farben und natürliche Hauttöne. Ruhiges, sauber geformtes, weich abgestimmtes Anime-Cel-Shading mit wenigen zusammenhängenden Licht- und Schattenflächen. Klar erkennbare Schattenkanten, an ausgewählten Stellen behutsame weichere Übergänge. Dezente Wärme, sparsame Glanzlichter und kaum Oberflächenkörnung. Haut, Stoff, Holz, Stein, Leder und Metall wirken gezeichnet; wenige gezielte Falten, Nähte und Materialdetails genügen. Gebrauchsspuren nur, wenn sie zur konkreten Figur und Ausstattung passen. Keine fotorealistischen Oberflächen, kein Plastikglanz, keine 3D-Renderästhetik und keine grobe Papier- oder Pigmentkörnung.\n\nFür Personenporträts: ruhig und natürlich STEHEND. Fokus deutlich auf GESICHT UND OBERKÖRPER. Vollständige Frisur und Oberkörper bis ungefähr zur Taille oder oberen Hüfte; Gesicht groß und gut lesbar. Keine weit entfernte Ganzkörperdarstellung mit viel Bein- oder Bodenfläche. Individuelle gelassene Haltung und persönliche Mimik. Hände möglichst leer und im Bild untergeordnet.\n\nFür Szenen: der konkrete Szenenauftrag bestimmt Personen, Handlung und räumlichen Ausschnitt. Die gleiche feine Zeichnung, matte Farbgebung und klare ruhige Schattierung verwenden. Keine künstliche Porträtkomposition auf reine Räume oder Stillleben übertragen.\n\nImmer eine passende erkennbare Umgebung, die Ort und Situation unterstützt. Bei Porträts bleibt der Hintergrund ruhiger, etwas weicher und kontrastärmer als die Figur. Wenige sinnvoll gewählte Hintergrundformen und Requisiten; das Bild nicht überladen. Keine zusätzlich erfundenen Gegenstände, Waffen, Tiere oder Effekte. Mittelalterlich passende Ausstattung und Beleuchtung: Tageslicht, Kerzen oder einfache historische Öllampen; keine modernen Geräte oder Leuchten. Keine Schrift, Rahmen oder Wasserzeichen.\n\nMenschen und Alben besitzen anatomisch menschliche, abgerundete Ohren. Keine spitzen oder verlängerten Elfenohren aus Referenzen übernehmen. Ausdrückliche Motiv-, Identitäts-, Alters-, Haar- und Augenvorgaben des jeweiligen Auftrags gelten unverändert.\n\n\nOnly the scene rules apply to this empty landscape or architecture, no characters whatsoever. At the far western foot of the rock face, the path ends on a narrow sandy lake beach. Look out over the clear blue-green inland lake. Foreground a short weathered crooked pier of rough planks over wooden posts, a single simple clinker rowboat tethered to one side and two or three little empty boats drawn up on pale sand, a bleached fallen log, a few dark rocks, forested hills in blue-green haze across the water. Fresh leafy oak framing the left edge. The water fills most of the picture. No ocean, no harbor, no distant buildings. Abandoned only recently, subtle signs of disuse, no staff, bodies, animals, creatures, lit flames, crosses, inscriptions, religious insignia, text, map, framing, split panels or UI. Crisp simple readable graphic shapes akin to images 2 and 3.",
+      "references": [
+        {
+          "path": "AleriaAlmanach/docs/art/portrait-experiments/2026-11-09/kyrwyn-experimental-v3.png",
+          "sha256": "c15345d708f48cc106422e3bc2d53e67bead2baca8deefe4f25093f9e91b5033"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+          "sha256": "04fda5ec5482a137f58b4b56d108ec139ecafc4452592ef6a619149d3dda583b"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/imkerei-v3.webp",
+          "sha256": "12ee7950e145b99c0f4c069bbbe7d702b1729119a461ac2d792cb3f352e3f8b9"
+        },
+        {
+          "path": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+          "sha256": "fd15d69496385191e9f3193aaf7c4be93bc07dff2b97ec54643e01b97d0a8f16"
+        }
+      ],
+      "transparent": false,
+      "original": {
+        "archiveFile": "scenes/steg-v1.png",
+        "codec_name": "png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "1cee3e8db6854a0a3ac85d1aa4925da5a18ee9bbf5cbe71800567e59c8a97fe4"
+      },
+      "active": {
+        "path": "AleriaAlmanach/assets/stille-einkehr/scenes/steg-v1.webp",
+        "codec_name": "webp",
+        "width": 960,
+        "height": 1440,
+        "sha256": "e863cba1a8551f6259e7804cf1f0eb134986615c4e4713453d9ca932bd2d4cc3"
+      }
+    },
+    {
+      "id": "garten",
+      "kind": "scenes",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE original 2:3 portrait story environment, 1024 x 1536, an unoccupied place in the abandoned medieval hillside monastery of the Stille Einkehr. NO PERSON in this picture. Reference 1 (Kyrwyn) is ONLY for restrained linework and matte cel technique, ignore its subject entirely. Images 2 and 3 are the existing views of this exact place. Match their clean anime background design, oak leaf shadows in warm morning light, heavy warm gray irregular stones with broad rounded edges and dark joints, moss, stout hand-hewn timbers. Image 4 is ONLY the overhead ground plan and colors of the roofs, translate into a human eye-level immersive view. No plan, no bird’s eye view.\n\nBildformat 2:3. Tales of Xillia/Frieren Anime Art Style als Grundeinstellung. Handgezeichnet wirkende Anime-Fantasy-Illustration nach der bestätigten Aleria-Referenz kyrwyn-experimental-v3.png vom 9. November 2026. Die feine matte experimentelle Bildsprache bleibt erhalten und nähert sich der ursprünglichen Animezeichnung um etwa 15 % an; dies ist eine gestalterische Orientierung, kein wörtliches Mischungsverhältnis. Die Referenz bestimmt den Zeichenstil, nicht Identität, Kleidung oder Ort.\n\nFeine, sichere, leicht variierende dunkelbraune bis anthrazitfarbene Konturen. Die wichtigsten Gesichts- und Haarlinien sind klar und entschieden, bleiben aber fein. Charaktervolle individuelle Anime-Gesichter mit lebendigen ausdrucksstarken Augen und gut unterscheidbaren Nasen, Brauen, Wangen und Kieferlinien. Natürlich wirkende Anime-Proportionen; das tatsächliche Alter muss erkennbar bleiben. Kinder erscheinen kindlich, reife und ältere Personen erhalten passende Gesichtszüge.\n\nMenschen etwas attraktiver darstellen: harmonische natürliche Gesichtszüge, ein klarer wacher Blick, gute gezeichnete Gesichtsproportionen und eine sympathische persönliche Ausstrahlung. Individuelle Wiedererkennbarkeit, Alter, Körperbau und belegte Merkmale bleiben erhalten. Reife und ältere Menschen wirken ansprechend und charaktervoll in ihrem tatsächlichen Alter. Kinder bleiben eindeutig kindlich und altersgerecht.\n\nMatte harmonische, etwas frischer und klarer wirkende Anime-Farben und natürliche Hauttöne. Ruhiges, sauber geformtes, weich abgestimmtes Anime-Cel-Shading mit wenigen zusammenhängenden Licht- und Schattenflächen. Klar erkennbare Schattenkanten, an ausgewählten Stellen behutsame weichere Übergänge. Dezente Wärme, sparsame Glanzlichter und kaum Oberflächenkörnung. Haut, Stoff, Holz, Stein, Leder und Metall wirken gezeichnet; wenige gezielte Falten, Nähte und Materialdetails genügen. Gebrauchsspuren nur, wenn sie zur konkreten Figur und Ausstattung passen. Keine fotorealistischen Oberflächen, kein Plastikglanz, keine 3D-Renderästhetik und keine grobe Papier- oder Pigmentkörnung.\n\nFür Personenporträts: ruhig und natürlich STEHEND. Fokus deutlich auf GESICHT UND OBERKÖRPER. Vollständige Frisur und Oberkörper bis ungefähr zur Taille oder oberen Hüfte; Gesicht groß und gut lesbar. Keine weit entfernte Ganzkörperdarstellung mit viel Bein- oder Bodenfläche. Individuelle gelassene Haltung und persönliche Mimik. Hände möglichst leer und im Bild untergeordnet.\n\nFür Szenen: der konkrete Szenenauftrag bestimmt Personen, Handlung und räumlichen Ausschnitt. Die gleiche feine Zeichnung, matte Farbgebung und klare ruhige Schattierung verwenden. Keine künstliche Porträtkomposition auf reine Räume oder Stillleben übertragen.\n\nImmer eine passende erkennbare Umgebung, die Ort und Situation unterstützt. Bei Porträts bleibt der Hintergrund ruhiger, etwas weicher und kontrastärmer als die Figur. Wenige sinnvoll gewählte Hintergrundformen und Requisiten; das Bild nicht überladen. Keine zusätzlich erfundenen Gegenstände, Waffen, Tiere oder Effekte. Mittelalterlich passende Ausstattung und Beleuchtung: Tageslicht, Kerzen oder einfache historische Öllampen; keine modernen Geräte oder Leuchten. Keine Schrift, Rahmen oder Wasserzeichen.\n\nMenschen und Alben besitzen anatomisch menschliche, abgerundete Ohren. Keine spitzen oder verlängerten Elfenohren aus Referenzen übernehmen. Ausdrückliche Motiv-, Identitäts-, Alters-, Haar- und Augenvorgaben des jeweiligen Auftrags gelten unverändert.\n\n\nOnly the scene rules apply to this empty landscape or architecture, no characters whatsoever. Stand in one of the two little herb gardens just inside the old perimeter wall, looking along a narrow beaten earth footpath between low timber-edged beds overgrown with sage, wild thyme and white, lilac and amber blossoms. A single abandoned hand barrow with one timber wheel lies askew next to an open short rustic wicket. A square corner tower rises over the old wall beyond, oak canopies reach up into a fresh blue sky. A restrained, quiet abundance of color. Abandoned only recently, subtle signs of disuse, no staff, bodies, animals, creatures, lit flames, crosses, inscriptions, religious insignia, text, map, framing, split panels or UI. Crisp simple readable graphic shapes akin to images 2 and 3.",
+      "references": [
+        {
+          "path": "AleriaAlmanach/docs/art/portrait-experiments/2026-11-09/kyrwyn-experimental-v3.png",
+          "sha256": "c15345d708f48cc106422e3bc2d53e67bead2baca8deefe4f25093f9e91b5033"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+          "sha256": "04fda5ec5482a137f58b4b56d108ec139ecafc4452592ef6a619149d3dda583b"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/imkerei-v3.webp",
+          "sha256": "12ee7950e145b99c0f4c069bbbe7d702b1729119a461ac2d792cb3f352e3f8b9"
+        },
+        {
+          "path": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+          "sha256": "fd15d69496385191e9f3193aaf7c4be93bc07dff2b97ec54643e01b97d0a8f16"
+        }
+      ],
+      "transparent": false,
+      "original": {
+        "archiveFile": "scenes/garten-v1.png",
+        "codec_name": "png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "92bdad90ce550ec2348c159362cbb376c24073ab72cd6cac6bca2e66539c5be2"
+      },
+      "active": {
+        "path": "AleriaAlmanach/assets/stille-einkehr/scenes/garten-v1.webp",
+        "codec_name": "webp",
+        "width": 960,
+        "height": 1440,
+        "sha256": "ea72a72e67adf8f6e6994f20f56dfa48c797277cf267aad50dde8c3542598d78"
+      }
+    },
+    {
+      "id": "speicher",
+      "kind": "scenes",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE original 2:3 portrait story environment, 1024 x 1536, an unoccupied place in the abandoned medieval hillside monastery of the Stille Einkehr. NO PERSON in this picture. Reference 1 (Kyrwyn) is ONLY for restrained linework and matte cel technique, ignore its subject entirely. Images 2 and 3 are the existing views of this exact place. Match their clean anime background design, oak leaf shadows in warm morning light, heavy warm gray irregular stones with broad rounded edges and dark joints, moss, stout hand-hewn timbers. Image 4 is ONLY the overhead ground plan and colors of the roofs, translate into a human eye-level immersive view. No plan, no bird’s eye view.\n\nBildformat 2:3. Tales of Xillia/Frieren Anime Art Style als Grundeinstellung. Handgezeichnet wirkende Anime-Fantasy-Illustration nach der bestätigten Aleria-Referenz kyrwyn-experimental-v3.png vom 9. November 2026. Die feine matte experimentelle Bildsprache bleibt erhalten und nähert sich der ursprünglichen Animezeichnung um etwa 15 % an; dies ist eine gestalterische Orientierung, kein wörtliches Mischungsverhältnis. Die Referenz bestimmt den Zeichenstil, nicht Identität, Kleidung oder Ort.\n\nFeine, sichere, leicht variierende dunkelbraune bis anthrazitfarbene Konturen. Die wichtigsten Gesichts- und Haarlinien sind klar und entschieden, bleiben aber fein. Charaktervolle individuelle Anime-Gesichter mit lebendigen ausdrucksstarken Augen und gut unterscheidbaren Nasen, Brauen, Wangen und Kieferlinien. Natürlich wirkende Anime-Proportionen; das tatsächliche Alter muss erkennbar bleiben. Kinder erscheinen kindlich, reife und ältere Personen erhalten passende Gesichtszüge.\n\nMenschen etwas attraktiver darstellen: harmonische natürliche Gesichtszüge, ein klarer wacher Blick, gute gezeichnete Gesichtsproportionen und eine sympathische persönliche Ausstrahlung. Individuelle Wiedererkennbarkeit, Alter, Körperbau und belegte Merkmale bleiben erhalten. Reife und ältere Menschen wirken ansprechend und charaktervoll in ihrem tatsächlichen Alter. Kinder bleiben eindeutig kindlich und altersgerecht.\n\nMatte harmonische, etwas frischer und klarer wirkende Anime-Farben und natürliche Hauttöne. Ruhiges, sauber geformtes, weich abgestimmtes Anime-Cel-Shading mit wenigen zusammenhängenden Licht- und Schattenflächen. Klar erkennbare Schattenkanten, an ausgewählten Stellen behutsame weichere Übergänge. Dezente Wärme, sparsame Glanzlichter und kaum Oberflächenkörnung. Haut, Stoff, Holz, Stein, Leder und Metall wirken gezeichnet; wenige gezielte Falten, Nähte und Materialdetails genügen. Gebrauchsspuren nur, wenn sie zur konkreten Figur und Ausstattung passen. Keine fotorealistischen Oberflächen, kein Plastikglanz, keine 3D-Renderästhetik und keine grobe Papier- oder Pigmentkörnung.\n\nFür Personenporträts: ruhig und natürlich STEHEND. Fokus deutlich auf GESICHT UND OBERKÖRPER. Vollständige Frisur und Oberkörper bis ungefähr zur Taille oder oberen Hüfte; Gesicht groß und gut lesbar. Keine weit entfernte Ganzkörperdarstellung mit viel Bein- oder Bodenfläche. Individuelle gelassene Haltung und persönliche Mimik. Hände möglichst leer und im Bild untergeordnet.\n\nFür Szenen: der konkrete Szenenauftrag bestimmt Personen, Handlung und räumlichen Ausschnitt. Die gleiche feine Zeichnung, matte Farbgebung und klare ruhige Schattierung verwenden. Keine künstliche Porträtkomposition auf reine Räume oder Stillleben übertragen.\n\nImmer eine passende erkennbare Umgebung, die Ort und Situation unterstützt. Bei Porträts bleibt der Hintergrund ruhiger, etwas weicher und kontrastärmer als die Figur. Wenige sinnvoll gewählte Hintergrundformen und Requisiten; das Bild nicht überladen. Keine zusätzlich erfundenen Gegenstände, Waffen, Tiere oder Effekte. Mittelalterlich passende Ausstattung und Beleuchtung: Tageslicht, Kerzen oder einfache historische Öllampen; keine modernen Geräte oder Leuchten. Keine Schrift, Rahmen oder Wasserzeichen.\n\nMenschen und Alben besitzen anatomisch menschliche, abgerundete Ohren. Keine spitzen oder verlängerten Elfenohren aus Referenzen übernehmen. Ausdrückliche Motiv-, Identitäts-, Alters-, Haar- und Augenvorgaben des jeweiligen Auftrags gelten unverändert.\n\n\nOnly the scene rules apply to this empty landscape or architecture, no characters whatsoever. At the inner footpath facing a pair of modest low parallel timber storehouses with warm brown shingle roofs, dark enclosed planked walls, heavy ancient stone footings and a raised threshold with broad flat steps. View down the gap between the long buildings. A small knot of old simple unmarked wooden boxes with one fallen lid left beside a door, tall grass around the feet, one little handcart. Distant desaturated blue slate roof between oak branches. An almost empty, calm, warm yard. Abandoned only recently, subtle signs of disuse, no staff, bodies, animals, creatures, lit flames, crosses, inscriptions, religious insignia, text, map, framing, split panels or UI. Crisp simple readable graphic shapes akin to images 2 and 3.",
+      "references": [
+        {
+          "path": "AleriaAlmanach/docs/art/portrait-experiments/2026-11-09/kyrwyn-experimental-v3.png",
+          "sha256": "c15345d708f48cc106422e3bc2d53e67bead2baca8deefe4f25093f9e91b5033"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+          "sha256": "04fda5ec5482a137f58b4b56d108ec139ecafc4452592ef6a619149d3dda583b"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/imkerei-v3.webp",
+          "sha256": "12ee7950e145b99c0f4c069bbbe7d702b1729119a461ac2d792cb3f352e3f8b9"
+        },
+        {
+          "path": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+          "sha256": "fd15d69496385191e9f3193aaf7c4be93bc07dff2b97ec54643e01b97d0a8f16"
+        }
+      ],
+      "transparent": false,
+      "original": {
+        "archiveFile": "scenes/speicher-v1.png",
+        "codec_name": "png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "920af5e946ccc58dd811173acfce1b878f81da9f20ee6a7f0db6a2254a154c71"
+      },
+      "active": {
+        "path": "AleriaAlmanach/assets/stille-einkehr/scenes/speicher-v1.webp",
+        "codec_name": "webp",
+        "width": 960,
+        "height": 1440,
+        "sha256": "a90ccad339b8c33b99a7fcae2dd0de95c9dbab0ad0df418dccb56e1d9160a302"
+      }
+    },
+    {
+      "id": "holzplatz",
+      "kind": "scenes",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE original 2:3 portrait story environment, 1024 x 1536, an unoccupied place in the abandoned medieval hillside monastery of the Stille Einkehr. NO PERSON in this picture. Reference 1 (Kyrwyn) is ONLY for restrained linework and matte cel technique, ignore its subject entirely. Images 2 and 3 are the existing views of this exact place. Match their clean anime background design, oak leaf shadows in warm morning light, heavy warm gray irregular stones with broad rounded edges and dark joints, moss, stout hand-hewn timbers. Image 4 is ONLY the overhead ground plan and colors of the roofs, translate into a human eye-level immersive view. No plan, no bird’s eye view.\n\nBildformat 2:3. Tales of Xillia/Frieren Anime Art Style als Grundeinstellung. Handgezeichnet wirkende Anime-Fantasy-Illustration nach der bestätigten Aleria-Referenz kyrwyn-experimental-v3.png vom 9. November 2026. Die feine matte experimentelle Bildsprache bleibt erhalten und nähert sich der ursprünglichen Animezeichnung um etwa 15 % an; dies ist eine gestalterische Orientierung, kein wörtliches Mischungsverhältnis. Die Referenz bestimmt den Zeichenstil, nicht Identität, Kleidung oder Ort.\n\nFeine, sichere, leicht variierende dunkelbraune bis anthrazitfarbene Konturen. Die wichtigsten Gesichts- und Haarlinien sind klar und entschieden, bleiben aber fein. Charaktervolle individuelle Anime-Gesichter mit lebendigen ausdrucksstarken Augen und gut unterscheidbaren Nasen, Brauen, Wangen und Kieferlinien. Natürlich wirkende Anime-Proportionen; das tatsächliche Alter muss erkennbar bleiben. Kinder erscheinen kindlich, reife und ältere Personen erhalten passende Gesichtszüge.\n\nMenschen etwas attraktiver darstellen: harmonische natürliche Gesichtszüge, ein klarer wacher Blick, gute gezeichnete Gesichtsproportionen und eine sympathische persönliche Ausstrahlung. Individuelle Wiedererkennbarkeit, Alter, Körperbau und belegte Merkmale bleiben erhalten. Reife und ältere Menschen wirken ansprechend und charaktervoll in ihrem tatsächlichen Alter. Kinder bleiben eindeutig kindlich und altersgerecht.\n\nMatte harmonische, etwas frischer und klarer wirkende Anime-Farben und natürliche Hauttöne. Ruhiges, sauber geformtes, weich abgestimmtes Anime-Cel-Shading mit wenigen zusammenhängenden Licht- und Schattenflächen. Klar erkennbare Schattenkanten, an ausgewählten Stellen behutsame weichere Übergänge. Dezente Wärme, sparsame Glanzlichter und kaum Oberflächenkörnung. Haut, Stoff, Holz, Stein, Leder und Metall wirken gezeichnet; wenige gezielte Falten, Nähte und Materialdetails genügen. Gebrauchsspuren nur, wenn sie zur konkreten Figur und Ausstattung passen. Keine fotorealistischen Oberflächen, kein Plastikglanz, keine 3D-Renderästhetik und keine grobe Papier- oder Pigmentkörnung.\n\nFür Personenporträts: ruhig und natürlich STEHEND. Fokus deutlich auf GESICHT UND OBERKÖRPER. Vollständige Frisur und Oberkörper bis ungefähr zur Taille oder oberen Hüfte; Gesicht groß und gut lesbar. Keine weit entfernte Ganzkörperdarstellung mit viel Bein- oder Bodenfläche. Individuelle gelassene Haltung und persönliche Mimik. Hände möglichst leer und im Bild untergeordnet.\n\nFür Szenen: der konkrete Szenenauftrag bestimmt Personen, Handlung und räumlichen Ausschnitt. Die gleiche feine Zeichnung, matte Farbgebung und klare ruhige Schattierung verwenden. Keine künstliche Porträtkomposition auf reine Räume oder Stillleben übertragen.\n\nImmer eine passende erkennbare Umgebung, die Ort und Situation unterstützt. Bei Porträts bleibt der Hintergrund ruhiger, etwas weicher und kontrastärmer als die Figur. Wenige sinnvoll gewählte Hintergrundformen und Requisiten; das Bild nicht überladen. Keine zusätzlich erfundenen Gegenstände, Waffen, Tiere oder Effekte. Mittelalterlich passende Ausstattung und Beleuchtung: Tageslicht, Kerzen oder einfache historische Öllampen; keine modernen Geräte oder Leuchten. Keine Schrift, Rahmen oder Wasserzeichen.\n\nMenschen und Alben besitzen anatomisch menschliche, abgerundete Ohren. Keine spitzen oder verlängerten Elfenohren aus Referenzen übernehmen. Ausdrückliche Motiv-, Identitäts-, Alters-, Haar- und Augenvorgaben des jeweiligen Auftrags gelten unverändert.\n\n\nOnly the scene rules apply to this empty landscape or architecture, no characters whatsoever. Single view from under an open board canopy looking across the compact woodworking yard on the inside of the southern enclosure. Rough timber and a small stack of split logs near a low open-sided workshop with a blue slate roof, a weathered plank on a pair of trestles with a wooden plane and pale curls of shavings, golden sunlit patch on the packed dirt, the massive ancient perimeter wall behind. This is a woodworker’s shop, not a forge. Draw a diagonal composition with one dark foreground post down the right edge, readable open space. Abandoned only recently, subtle signs of disuse, no staff, bodies, animals, creatures, lit flames, crosses, inscriptions, religious insignia, text, map, framing, split panels or UI. Crisp simple readable graphic shapes akin to images 2 and 3.",
+      "references": [
+        {
+          "path": "AleriaAlmanach/docs/art/portrait-experiments/2026-11-09/kyrwyn-experimental-v3.png",
+          "sha256": "c15345d708f48cc106422e3bc2d53e67bead2baca8deefe4f25093f9e91b5033"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+          "sha256": "04fda5ec5482a137f58b4b56d108ec139ecafc4452592ef6a619149d3dda583b"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/imkerei-v3.webp",
+          "sha256": "12ee7950e145b99c0f4c069bbbe7d702b1729119a461ac2d792cb3f352e3f8b9"
+        },
+        {
+          "path": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+          "sha256": "fd15d69496385191e9f3193aaf7c4be93bc07dff2b97ec54643e01b97d0a8f16"
+        }
+      ],
+      "transparent": false,
+      "original": {
+        "archiveFile": "scenes/holzplatz-v1.png",
+        "codec_name": "png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "964ff66bd587505077203230c100bc6e5bca9fab52cded2a2806953266c2eaeb"
+      },
+      "active": {
+        "path": "AleriaAlmanach/assets/stille-einkehr/scenes/holzplatz-v1.webp",
+        "codec_name": "webp",
+        "width": 960,
+        "height": 1440,
+        "sha256": "4cfba1fe276ac080ff6f2f774d3e0445c8e6c72f0ce97fa9245afd5be63e4ca6"
+      }
+    },
+    {
+      "id": "bienenwiese",
+      "kind": "scenes",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE original 2:3 portrait story environment, 1024 x 1536, an unoccupied place in the abandoned medieval hillside monastery of the Stille Einkehr. NO PERSON in this picture. Reference 1 (Kyrwyn) is ONLY for restrained linework and matte cel technique, ignore its subject entirely. Images 2 and 3 are the existing views of this exact place. Match their clean anime background design, oak leaf shadows in warm morning light, heavy warm gray irregular stones with broad rounded edges and dark joints, moss, stout hand-hewn timbers. Image 4 is ONLY the overhead ground plan and colors of the roofs, translate into a human eye-level immersive view. No plan, no bird’s eye view.\n\nBildformat 2:3. Tales of Xillia/Frieren Anime Art Style als Grundeinstellung. Handgezeichnet wirkende Anime-Fantasy-Illustration nach der bestätigten Aleria-Referenz kyrwyn-experimental-v3.png vom 9. November 2026. Die feine matte experimentelle Bildsprache bleibt erhalten und nähert sich der ursprünglichen Animezeichnung um etwa 15 % an; dies ist eine gestalterische Orientierung, kein wörtliches Mischungsverhältnis. Die Referenz bestimmt den Zeichenstil, nicht Identität, Kleidung oder Ort.\n\nFeine, sichere, leicht variierende dunkelbraune bis anthrazitfarbene Konturen. Die wichtigsten Gesichts- und Haarlinien sind klar und entschieden, bleiben aber fein. Charaktervolle individuelle Anime-Gesichter mit lebendigen ausdrucksstarken Augen und gut unterscheidbaren Nasen, Brauen, Wangen und Kieferlinien. Natürlich wirkende Anime-Proportionen; das tatsächliche Alter muss erkennbar bleiben. Kinder erscheinen kindlich, reife und ältere Personen erhalten passende Gesichtszüge.\n\nMenschen etwas attraktiver darstellen: harmonische natürliche Gesichtszüge, ein klarer wacher Blick, gute gezeichnete Gesichtsproportionen und eine sympathische persönliche Ausstrahlung. Individuelle Wiedererkennbarkeit, Alter, Körperbau und belegte Merkmale bleiben erhalten. Reife und ältere Menschen wirken ansprechend und charaktervoll in ihrem tatsächlichen Alter. Kinder bleiben eindeutig kindlich und altersgerecht.\n\nMatte harmonische, etwas frischer und klarer wirkende Anime-Farben und natürliche Hauttöne. Ruhiges, sauber geformtes, weich abgestimmtes Anime-Cel-Shading mit wenigen zusammenhängenden Licht- und Schattenflächen. Klar erkennbare Schattenkanten, an ausgewählten Stellen behutsame weichere Übergänge. Dezente Wärme, sparsame Glanzlichter und kaum Oberflächenkörnung. Haut, Stoff, Holz, Stein, Leder und Metall wirken gezeichnet; wenige gezielte Falten, Nähte und Materialdetails genügen. Gebrauchsspuren nur, wenn sie zur konkreten Figur und Ausstattung passen. Keine fotorealistischen Oberflächen, kein Plastikglanz, keine 3D-Renderästhetik und keine grobe Papier- oder Pigmentkörnung.\n\nFür Personenporträts: ruhig und natürlich STEHEND. Fokus deutlich auf GESICHT UND OBERKÖRPER. Vollständige Frisur und Oberkörper bis ungefähr zur Taille oder oberen Hüfte; Gesicht groß und gut lesbar. Keine weit entfernte Ganzkörperdarstellung mit viel Bein- oder Bodenfläche. Individuelle gelassene Haltung und persönliche Mimik. Hände möglichst leer und im Bild untergeordnet.\n\nFür Szenen: der konkrete Szenenauftrag bestimmt Personen, Handlung und räumlichen Ausschnitt. Die gleiche feine Zeichnung, matte Farbgebung und klare ruhige Schattierung verwenden. Keine künstliche Porträtkomposition auf reine Räume oder Stillleben übertragen.\n\nImmer eine passende erkennbare Umgebung, die Ort und Situation unterstützt. Bei Porträts bleibt der Hintergrund ruhiger, etwas weicher und kontrastärmer als die Figur. Wenige sinnvoll gewählte Hintergrundformen und Requisiten; das Bild nicht überladen. Keine zusätzlich erfundenen Gegenstände, Waffen, Tiere oder Effekte. Mittelalterlich passende Ausstattung und Beleuchtung: Tageslicht, Kerzen oder einfache historische Öllampen; keine modernen Geräte oder Leuchten. Keine Schrift, Rahmen oder Wasserzeichen.\n\nMenschen und Alben besitzen anatomisch menschliche, abgerundete Ohren. Keine spitzen oder verlängerten Elfenohren aus Referenzen übernehmen. Ausdrückliche Motiv-, Identitäts-, Alters-, Haar- und Augenvorgaben des jeweiligen Auftrags gelten unverändert.\n\n\nOnly the scene rules apply to this empty landscape or architecture, no characters whatsoever. Look slightly DOWN across the southwest wildflower meadow OUTSIDE the wall on top of a wooded escarpment. Several small, squat square wooden beehives with short pyramidal, amber-shingled caps scattered across the grass. Near left a very clear timber hive with one small horizontal flight slit, other hives at staggered intervals across the slope. The weathered pale monastery curtain wall with one low round watchtower behind at far right, deciduous woodland trailing away to a glimpse of a quiet blue lake at far left, small white clover and pink wildflowers. Preserve the small square beehive shapes at southwestern edge in map reference. No shops, no tents. Abandoned only recently, subtle signs of disuse, no staff, bodies, animals, creatures, lit flames, crosses, inscriptions, religious insignia, text, map, framing, split panels or UI. Crisp simple readable graphic shapes akin to images 2 and 3.",
+      "references": [
+        {
+          "path": "AleriaAlmanach/docs/art/portrait-experiments/2026-11-09/kyrwyn-experimental-v3.png",
+          "sha256": "c15345d708f48cc106422e3bc2d53e67bead2baca8deefe4f25093f9e91b5033"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+          "sha256": "04fda5ec5482a137f58b4b56d108ec139ecafc4452592ef6a619149d3dda583b"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/imkerei-v3.webp",
+          "sha256": "12ee7950e145b99c0f4c069bbbe7d702b1729119a461ac2d792cb3f352e3f8b9"
+        },
+        {
+          "path": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+          "sha256": "fd15d69496385191e9f3193aaf7c4be93bc07dff2b97ec54643e01b97d0a8f16"
+        }
+      ],
+      "transparent": false,
+      "original": {
+        "archiveFile": "scenes/bienenwiese-v1.png",
+        "codec_name": "png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "5b8e14c9ce8f05f04595b97f56bb349aab61a4dc7aa468f7b9cc9ce933537749"
+      },
+      "active": {
+        "path": "AleriaAlmanach/assets/stille-einkehr/scenes/bienenwiese-v1.webp",
+        "codec_name": "webp",
+        "width": 960,
+        "height": 1440,
+        "sha256": "609de1fe4bbfc9028daeb0466cc14188c171a6ecd4c238c9899730feb362029c"
+      }
+    },
+    {
+      "id": "kapelle",
+      "kind": "scenes",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE original 2:3 portrait story environment, 1024 x 1536, an unoccupied place in the abandoned medieval hillside monastery of the Stille Einkehr. NO PERSON in this picture. Reference 1 (Kyrwyn) is ONLY for restrained linework and matte cel technique, ignore its subject entirely. Images 2 and 3 are the existing views of this exact place. Match their clean anime background design, oak leaf shadows in warm morning light, heavy warm gray irregular stones with broad rounded edges and dark joints, moss, stout hand-hewn timbers. Image 4 is ONLY the overhead ground plan and colors of the roofs, translate into a human eye-level immersive view. No plan, no bird’s eye view.\n\nBildformat 2:3. Tales of Xillia/Frieren Anime Art Style als Grundeinstellung. Handgezeichnet wirkende Anime-Fantasy-Illustration nach der bestätigten Aleria-Referenz kyrwyn-experimental-v3.png vom 9. November 2026. Die feine matte experimentelle Bildsprache bleibt erhalten und nähert sich der ursprünglichen Animezeichnung um etwa 15 % an; dies ist eine gestalterische Orientierung, kein wörtliches Mischungsverhältnis. Die Referenz bestimmt den Zeichenstil, nicht Identität, Kleidung oder Ort.\n\nFeine, sichere, leicht variierende dunkelbraune bis anthrazitfarbene Konturen. Die wichtigsten Gesichts- und Haarlinien sind klar und entschieden, bleiben aber fein. Charaktervolle individuelle Anime-Gesichter mit lebendigen ausdrucksstarken Augen und gut unterscheidbaren Nasen, Brauen, Wangen und Kieferlinien. Natürlich wirkende Anime-Proportionen; das tatsächliche Alter muss erkennbar bleiben. Kinder erscheinen kindlich, reife und ältere Personen erhalten passende Gesichtszüge.\n\nMenschen etwas attraktiver darstellen: harmonische natürliche Gesichtszüge, ein klarer wacher Blick, gute gezeichnete Gesichtsproportionen und eine sympathische persönliche Ausstrahlung. Individuelle Wiedererkennbarkeit, Alter, Körperbau und belegte Merkmale bleiben erhalten. Reife und ältere Menschen wirken ansprechend und charaktervoll in ihrem tatsächlichen Alter. Kinder bleiben eindeutig kindlich und altersgerecht.\n\nMatte harmonische, etwas frischer und klarer wirkende Anime-Farben und natürliche Hauttöne. Ruhiges, sauber geformtes, weich abgestimmtes Anime-Cel-Shading mit wenigen zusammenhängenden Licht- und Schattenflächen. Klar erkennbare Schattenkanten, an ausgewählten Stellen behutsame weichere Übergänge. Dezente Wärme, sparsame Glanzlichter und kaum Oberflächenkörnung. Haut, Stoff, Holz, Stein, Leder und Metall wirken gezeichnet; wenige gezielte Falten, Nähte und Materialdetails genügen. Gebrauchsspuren nur, wenn sie zur konkreten Figur und Ausstattung passen. Keine fotorealistischen Oberflächen, kein Plastikglanz, keine 3D-Renderästhetik und keine grobe Papier- oder Pigmentkörnung.\n\nFür Personenporträts: ruhig und natürlich STEHEND. Fokus deutlich auf GESICHT UND OBERKÖRPER. Vollständige Frisur und Oberkörper bis ungefähr zur Taille oder oberen Hüfte; Gesicht groß und gut lesbar. Keine weit entfernte Ganzkörperdarstellung mit viel Bein- oder Bodenfläche. Individuelle gelassene Haltung und persönliche Mimik. Hände möglichst leer und im Bild untergeordnet.\n\nFür Szenen: der konkrete Szenenauftrag bestimmt Personen, Handlung und räumlichen Ausschnitt. Die gleiche feine Zeichnung, matte Farbgebung und klare ruhige Schattierung verwenden. Keine künstliche Porträtkomposition auf reine Räume oder Stillleben übertragen.\n\nImmer eine passende erkennbare Umgebung, die Ort und Situation unterstützt. Bei Porträts bleibt der Hintergrund ruhiger, etwas weicher und kontrastärmer als die Figur. Wenige sinnvoll gewählte Hintergrundformen und Requisiten; das Bild nicht überladen. Keine zusätzlich erfundenen Gegenstände, Waffen, Tiere oder Effekte. Mittelalterlich passende Ausstattung und Beleuchtung: Tageslicht, Kerzen oder einfache historische Öllampen; keine modernen Geräte oder Leuchten. Keine Schrift, Rahmen oder Wasserzeichen.\n\nMenschen und Alben besitzen anatomisch menschliche, abgerundete Ohren. Keine spitzen oder verlängerten Elfenohren aus Referenzen übernehmen. Ausdrückliche Motiv-, Identitäts-, Alters-, Haar- und Augenvorgaben des jeweiligen Auftrags gelten unverändert.\n\n\nOnly the scene rules apply to this empty landscape or architecture, no characters whatsoever. Exterior of the most important structure, the distinctive ancient chapel of Sylvanaeth perched above the lake on the NW terrace of the plan. Look diagonally toward the door across an empty flagstone forecourt from the top of the steps. Old low massive warm stone hall with transepts, steep weathered muted teal-green slate roofs with rubbed bronze ridges and a short square entrance tower with a low green pyramidal cap, round amber window, deep rounded entrance arch with worn stone steps and a very subtle relief of an oak twig. Oak crowns, a simple stone bench and a distant glimpse of blue lake beyond a low parapet. Early medieval Celtic austerity, no pointed Gothic cathedral. Abandoned only recently, subtle signs of disuse, no staff, bodies, animals, creatures, lit flames, crosses, inscriptions, religious insignia, text, map, framing, split panels or UI. Crisp simple readable graphic shapes akin to images 2 and 3.",
+      "references": [
+        {
+          "path": "AleriaAlmanach/docs/art/portrait-experiments/2026-11-09/kyrwyn-experimental-v3.png",
+          "sha256": "c15345d708f48cc106422e3bc2d53e67bead2baca8deefe4f25093f9e91b5033"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+          "sha256": "04fda5ec5482a137f58b4b56d108ec139ecafc4452592ef6a619149d3dda583b"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/imkerei-v3.webp",
+          "sha256": "12ee7950e145b99c0f4c069bbbe7d702b1729119a461ac2d792cb3f352e3f8b9"
+        },
+        {
+          "path": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+          "sha256": "fd15d69496385191e9f3193aaf7c4be93bc07dff2b97ec54643e01b97d0a8f16"
+        }
+      ],
+      "transparent": false,
+      "original": {
+        "archiveFile": "scenes/kapelle-v1.png",
+        "codec_name": "png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "b8248ad573371d167b59102864cf45c1ef405c8ea900ffc65f921587b4ed27a2"
+      },
+      "active": {
+        "path": "AleriaAlmanach/assets/stille-einkehr/scenes/kapelle-v1.webp",
+        "codec_name": "webp",
+        "width": 960,
+        "height": 1440,
+        "sha256": "e027171783dd20948baa90dab08d6572928d73d4844fa2da3c23d1be07d226c3"
+      }
+    },
+    {
+      "id": "tor",
+      "kind": "pins",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE new illustrated teardrop-shaped map pin for a small medieval stone open gateway flanked by two squat square stone towers, warm stone, green verge, one shadowy arch, matching the attached approved map-pin references. Rounded broad top, tapering sides, single clear pointed bottom, thick dark brown outline, warm golden parchment interior. Paint the requested little place INSIDE the pin in dark ink and restrained muted watercolor shading, with clear readable miniature shapes. Keep the complete pin visible. True transparent PNG outside the pin; the parchment and scene inside remain opaque without holes. No text, labels, numbers, watermark, outer shadow or halo. Reference images 1–4 show the SAME hand inked series. Copy their precise drop contour and palette, with a large, very readable emblem in the rounded part. Exactly one isolated vertical drop on a transparent square canvas, the motif should fill the bulb with generous clear space at the tip. Use only a few robust lines to ensure the shape is distinguishable as a 42px pin. No figures, letters or crosses.",
+      "references": [
+        {
+          "path": "Karten/assets/icons/welt/b-uerliches-heim.png",
+          "sha256": "f279e942824c8a630cb88e4cd403fd3e436eca1dc1d17e802db655f347aed1b3"
+        },
+        {
+          "path": "Karten/assets/icons/welt/schmiede.png",
+          "sha256": "4d0a53d7258c9e977a5767037b89fe60693ba0bfdfb753f3e139fcb071af1d7d"
+        },
+        {
+          "path": "Karten/assets/icons/welt/weide.png",
+          "sha256": "1a2c497e70d596cc293786140ec2096865ffe0e154516f4576e9f72cf49abfcc"
+        },
+        {
+          "path": "Karten/assets/icons/orte/obstplantage.png",
+          "sha256": "7870043d3342989a2a065f6533231629844d0bd836e49a27b1f6f50e9ce520d3"
+        }
+      ],
+      "transparent": true,
+      "original": {
+        "archiveFile": "pins/tor-v1.png",
+        "codec_name": "png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "3aa418cfdbefcbdbe0808aec522b7216085a3561d1d41353ec13eb096da22d46"
+      },
+      "active": {
+        "path": "Karten/assets/icons/klosterorte/tor-pin-v1.png",
+        "codec_name": "png",
+        "width": 256,
+        "height": 256,
+        "sha256": "d89ec8000cd18adeb1c61a9c3f66fd6290c16d67000c3ce0877b45ed5a9ce55c"
+      }
+    },
+    {
+      "id": "brunnen",
+      "kind": "pins",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE new illustrated teardrop-shaped map pin for a very simple stout gray stone well with a wooden spindle, a rope and a little blue water, two tufts of grass, matching the attached approved map-pin references. Rounded broad top, tapering sides, single clear pointed bottom, thick dark brown outline, warm golden parchment interior. Paint the requested little place INSIDE the pin in dark ink and restrained muted watercolor shading, with clear readable miniature shapes. Keep the complete pin visible. True transparent PNG outside the pin; the parchment and scene inside remain opaque without holes. No text, labels, numbers, watermark, outer shadow or halo. Reference images 1–4 show the SAME hand inked series. Copy their precise drop contour and palette, with a large, very readable emblem in the rounded part. Exactly one isolated vertical drop on a transparent square canvas, the motif should fill the bulb with generous clear space at the tip. Use only a few robust lines to ensure the shape is distinguishable as a 42px pin. No figures, letters or crosses.",
+      "references": [
+        {
+          "path": "Karten/assets/icons/welt/b-uerliches-heim.png",
+          "sha256": "f279e942824c8a630cb88e4cd403fd3e436eca1dc1d17e802db655f347aed1b3"
+        },
+        {
+          "path": "Karten/assets/icons/welt/schmiede.png",
+          "sha256": "4d0a53d7258c9e977a5767037b89fe60693ba0bfdfb753f3e139fcb071af1d7d"
+        },
+        {
+          "path": "Karten/assets/icons/welt/weide.png",
+          "sha256": "1a2c497e70d596cc293786140ec2096865ffe0e154516f4576e9f72cf49abfcc"
+        },
+        {
+          "path": "Karten/assets/icons/orte/obstplantage.png",
+          "sha256": "7870043d3342989a2a065f6533231629844d0bd836e49a27b1f6f50e9ce520d3"
+        }
+      ],
+      "transparent": true,
+      "original": {
+        "archiveFile": "pins/brunnen-v1.png",
+        "codec_name": "png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "449b8065fd688f5a1b2cff1b8575418a70f678317bc1e13d6975e22f1cf3cdcc"
+      },
+      "active": {
+        "path": "Karten/assets/icons/klosterorte/brunnen-pin-v1.png",
+        "codec_name": "png",
+        "width": 256,
+        "height": 256,
+        "sha256": "b94a34dbaad18edab3cf9b1d68d4a04d90b2198d9e1e379b6ccdbbe4127b39aa"
+      }
+    },
+    {
+      "id": "kapelle",
+      "kind": "pins",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE new illustrated teardrop-shaped map pin for a compact ancient stone chapel with a sage green pitched roof, a short square tower attached at one end and a single round amber window, a dark arched door and a tiny oak sapling. No crosses, matching the attached approved map-pin references. Rounded broad top, tapering sides, single clear pointed bottom, thick dark brown outline, warm golden parchment interior. Paint the requested little place INSIDE the pin in dark ink and restrained muted watercolor shading, with clear readable miniature shapes. Keep the complete pin visible. True transparent PNG outside the pin; the parchment and scene inside remain opaque without holes. No text, labels, numbers, watermark, outer shadow or halo. Reference images 1–4 show the SAME hand inked series. Copy their precise drop contour and palette, with a large, very readable emblem in the rounded part. Exactly one isolated vertical drop on a transparent square canvas, the motif should fill the bulb with generous clear space at the tip. Use only a few robust lines to ensure the shape is distinguishable as a 42px pin. No figures, letters or crosses.",
+      "references": [
+        {
+          "path": "Karten/assets/icons/welt/b-uerliches-heim.png",
+          "sha256": "f279e942824c8a630cb88e4cd403fd3e436eca1dc1d17e802db655f347aed1b3"
+        },
+        {
+          "path": "Karten/assets/icons/welt/schmiede.png",
+          "sha256": "4d0a53d7258c9e977a5767037b89fe60693ba0bfdfb753f3e139fcb071af1d7d"
+        },
+        {
+          "path": "Karten/assets/icons/welt/weide.png",
+          "sha256": "1a2c497e70d596cc293786140ec2096865ffe0e154516f4576e9f72cf49abfcc"
+        },
+        {
+          "path": "Karten/assets/icons/orte/obstplantage.png",
+          "sha256": "7870043d3342989a2a065f6533231629844d0bd836e49a27b1f6f50e9ce520d3"
+        }
+      ],
+      "transparent": true,
+      "original": {
+        "archiveFile": "pins/kapelle-v1.png",
+        "codec_name": "png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "f04fee7b6eb66a7b12c3a78ce4147ab06052424b87bffb2d06d7ba62db536a3c"
+      },
+      "active": {
+        "path": "Karten/assets/icons/klosterorte/kapelle-pin-v1.png",
+        "codec_name": "png",
+        "width": 256,
+        "height": 256,
+        "sha256": "5067acc9ca9bcac23a76a8d1a7d4e5f23d903a2e62412e373a62084844893261"
+      }
+    },
+    {
+      "id": "gang",
+      "kind": "pins",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE new illustrated teardrop-shaped map pin for a cloister walk seen as a row of two broad dark round arches in a single wall of old warm gray stone with a blue slate eave above, a tuft of ivy on the left, matching the attached approved map-pin references. Rounded broad top, tapering sides, single clear pointed bottom, thick dark brown outline, warm golden parchment interior. Paint the requested little place INSIDE the pin in dark ink and restrained muted watercolor shading, with clear readable miniature shapes. Keep the complete pin visible. True transparent PNG outside the pin; the parchment and scene inside remain opaque without holes. No text, labels, numbers, watermark, outer shadow or halo. Reference images 1–4 show the SAME hand inked series. Copy their precise drop contour and palette, with a large, very readable emblem in the rounded part. Exactly one isolated vertical drop on a transparent square canvas, the motif should fill the bulb with generous clear space at the tip. Use only a few robust lines to ensure the shape is distinguishable as a 42px pin. No figures, letters or crosses.",
+      "references": [
+        {
+          "path": "Karten/assets/icons/welt/b-uerliches-heim.png",
+          "sha256": "f279e942824c8a630cb88e4cd403fd3e436eca1dc1d17e802db655f347aed1b3"
+        },
+        {
+          "path": "Karten/assets/icons/welt/schmiede.png",
+          "sha256": "4d0a53d7258c9e977a5767037b89fe60693ba0bfdfb753f3e139fcb071af1d7d"
+        },
+        {
+          "path": "Karten/assets/icons/welt/weide.png",
+          "sha256": "1a2c497e70d596cc293786140ec2096865ffe0e154516f4576e9f72cf49abfcc"
+        },
+        {
+          "path": "Karten/assets/icons/orte/obstplantage.png",
+          "sha256": "7870043d3342989a2a065f6533231629844d0bd836e49a27b1f6f50e9ce520d3"
+        }
+      ],
+      "transparent": true,
+      "original": {
+        "archiveFile": "pins/gang-v1.png",
+        "codec_name": "png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "af34f9921edf5b25c2eea3c60413bdb8c365af231367bc31bf5a1c4d4fec8042"
+      },
+      "active": {
+        "path": "Karten/assets/icons/klosterorte/gang-pin-v1.png",
+        "codec_name": "png",
+        "width": 256,
+        "height": 256,
+        "sha256": "3d0c08c7b7b2afbc6a37a779cd422bbc8d6210d7c5a03e9257fb0a27191ff805"
+      }
+    },
+    {
+      "id": "pfad",
+      "kind": "pins",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE new illustrated teardrop-shaped map pin for a narrow winding earthy trail rising up between two olive green oak trees beside a clear short blue stream over gray rocks, matching the attached approved map-pin references. Rounded broad top, tapering sides, single clear pointed bottom, thick dark brown outline, warm golden parchment interior. Paint the requested little place INSIDE the pin in dark ink and restrained muted watercolor shading, with clear readable miniature shapes. Keep the complete pin visible. True transparent PNG outside the pin; the parchment and scene inside remain opaque without holes. No text, labels, numbers, watermark, outer shadow or halo. Reference images 1–4 show the SAME hand inked series. Copy their precise drop contour and palette, with a large, very readable emblem in the rounded part. Exactly one isolated vertical drop on a transparent square canvas, the motif should fill the bulb with generous clear space at the tip. Use only a few robust lines to ensure the shape is distinguishable as a 42px pin. No figures, letters or crosses.",
+      "references": [
+        {
+          "path": "Karten/assets/icons/welt/b-uerliches-heim.png",
+          "sha256": "f279e942824c8a630cb88e4cd403fd3e436eca1dc1d17e802db655f347aed1b3"
+        },
+        {
+          "path": "Karten/assets/icons/welt/schmiede.png",
+          "sha256": "4d0a53d7258c9e977a5767037b89fe60693ba0bfdfb753f3e139fcb071af1d7d"
+        },
+        {
+          "path": "Karten/assets/icons/welt/weide.png",
+          "sha256": "1a2c497e70d596cc293786140ec2096865ffe0e154516f4576e9f72cf49abfcc"
+        },
+        {
+          "path": "Karten/assets/icons/orte/obstplantage.png",
+          "sha256": "7870043d3342989a2a065f6533231629844d0bd836e49a27b1f6f50e9ce520d3"
+        }
+      ],
+      "transparent": true,
+      "original": {
+        "archiveFile": "pins/pfad-v1.png",
+        "codec_name": "png",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "3c785616757aad1404f111bad24f92b7ae74605d2cd834fb9574fb0f10e31bd9"
+      },
+      "active": {
+        "path": "Karten/assets/icons/klosterorte/pfad-pin-v1.png",
+        "codec_name": "png",
+        "width": 256,
+        "height": 256,
+        "sha256": "9738f563574be2ac7836bfb11664ca849bbdb37406cf7848e9184ac7e0d36c47"
+      }
+    },
+    {
+      "id": "becken",
+      "kind": "scenes",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE original 2:3 portrait story environment, 1024 x 1536, an unoccupied place in the abandoned medieval hillside monastery of the Stille Einkehr. NO PERSON in this picture. Reference 1 (Kyrwyn) is ONLY for restrained linework and matte cel technique, ignore its subject entirely. Images 2 and 3 are the existing views of this exact place. Match their clean anime background design, oak leaf shadows in warm morning light, heavy warm gray irregular stones with broad rounded edges and dark joints, moss, stout hand-hewn timbers. Image 4 is ONLY the overhead ground plan and colors of the roofs, translate into a human eye-level immersive view. No plan, no bird’s eye view.\n\nBildformat 2:3. Tales of Xillia/Frieren Anime Art Style als Grundeinstellung. Handgezeichnet wirkende Anime-Fantasy-Illustration nach der bestätigten Aleria-Referenz kyrwyn-experimental-v3.png vom 9. November 2026. Die feine matte experimentelle Bildsprache bleibt erhalten und nähert sich der ursprünglichen Animezeichnung um etwa 15 % an; dies ist eine gestalterische Orientierung, kein wörtliches Mischungsverhältnis. Die Referenz bestimmt den Zeichenstil, nicht Identität, Kleidung oder Ort.\n\nFeine, sichere, leicht variierende dunkelbraune bis anthrazitfarbene Konturen. Die wichtigsten Gesichts- und Haarlinien sind klar und entschieden, bleiben aber fein. Charaktervolle individuelle Anime-Gesichter mit lebendigen ausdrucksstarken Augen und gut unterscheidbaren Nasen, Brauen, Wangen und Kieferlinien. Natürlich wirkende Anime-Proportionen; das tatsächliche Alter muss erkennbar bleiben. Kinder erscheinen kindlich, reife und ältere Personen erhalten passende Gesichtszüge.\n\nMenschen etwas attraktiver darstellen: harmonische natürliche Gesichtszüge, ein klarer wacher Blick, gute gezeichnete Gesichtsproportionen und eine sympathische persönliche Ausstrahlung. Individuelle Wiedererkennbarkeit, Alter, Körperbau und belegte Merkmale bleiben erhalten. Reife und ältere Menschen wirken ansprechend und charaktervoll in ihrem tatsächlichen Alter. Kinder bleiben eindeutig kindlich und altersgerecht.\n\nMatte harmonische, etwas frischer und klarer wirkende Anime-Farben und natürliche Hauttöne. Ruhiges, sauber geformtes, weich abgestimmtes Anime-Cel-Shading mit wenigen zusammenhängenden Licht- und Schattenflächen. Klar erkennbare Schattenkanten, an ausgewählten Stellen behutsame weichere Übergänge. Dezente Wärme, sparsame Glanzlichter und kaum Oberflächenkörnung. Haut, Stoff, Holz, Stein, Leder und Metall wirken gezeichnet; wenige gezielte Falten, Nähte und Materialdetails genügen. Gebrauchsspuren nur, wenn sie zur konkreten Figur und Ausstattung passen. Keine fotorealistischen Oberflächen, kein Plastikglanz, keine 3D-Renderästhetik und keine grobe Papier- oder Pigmentkörnung.\n\nFür Personenporträts: ruhig und natürlich STEHEND. Fokus deutlich auf GESICHT UND OBERKÖRPER. Vollständige Frisur und Oberkörper bis ungefähr zur Taille oder oberen Hüfte; Gesicht groß und gut lesbar. Keine weit entfernte Ganzkörperdarstellung mit viel Bein- oder Bodenfläche. Individuelle gelassene Haltung und persönliche Mimik. Hände möglichst leer und im Bild untergeordnet.\n\nFür Szenen: der konkrete Szenenauftrag bestimmt Personen, Handlung und räumlichen Ausschnitt. Die gleiche feine Zeichnung, matte Farbgebung und klare ruhige Schattierung verwenden. Keine künstliche Porträtkomposition auf reine Räume oder Stillleben übertragen.\n\nImmer eine passende erkennbare Umgebung, die Ort und Situation unterstützt. Bei Porträts bleibt der Hintergrund ruhiger, etwas weicher und kontrastärmer als die Figur. Wenige sinnvoll gewählte Hintergrundformen und Requisiten; das Bild nicht überladen. Keine zusätzlich erfundenen Gegenstände, Waffen, Tiere oder Effekte. Mittelalterlich passende Ausstattung und Beleuchtung: Tageslicht, Kerzen oder einfache historische Öllampen; keine modernen Geräte oder Leuchten. Keine Schrift, Rahmen oder Wasserzeichen.\n\nMenschen und Alben besitzen anatomisch menschliche, abgerundete Ohren. Keine spitzen oder verlängerten Elfenohren aus Referenzen übernehmen. Ausdrückliche Motiv-, Identitäts-, Alters-, Haar- und Augenvorgaben des jeweiligen Auftrags gelten unverändert.\n\n\nOnly the scene rules apply to this empty landscape or architecture, no characters whatsoever. Center the peculiar leaf-shaped WATER BASIN seen in the map at (40% width, 67% height), a shallow elegant ancient stone trough shaped like one long almond-shaped leaf pointed at both ends, with a thin worn carved rim and a few small oak leaves in relief on the OUTSIDE OF THE RIM. Calm blue sky mirrored in clear water and just a few fallen golden leaves inside. Show it obliquely from standing height at a path junction in the grassy inner courtyard, a path going behind to old trees on the left, faint partial view of distant slate blue roof and a timber storehouse on right. Subtle dappled sun. Not an ornamental palace fountain. No jet. Abandoned only recently, subtle signs of disuse, no staff, bodies, animals, creatures, lit flames, crosses, inscriptions, religious insignia, text, map, framing, split panels or UI. Crisp simple readable graphic shapes akin to images 2 and 3.",
+      "references": [
+        {
+          "path": "AleriaAlmanach/docs/art/portrait-experiments/2026-11-09/kyrwyn-experimental-v3.png",
+          "sha256": "c15345d708f48cc106422e3bc2d53e67bead2baca8deefe4f25093f9e91b5033"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+          "sha256": "04fda5ec5482a137f58b4b56d108ec139ecafc4452592ef6a619149d3dda583b"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/imkerei-v3.webp",
+          "sha256": "12ee7950e145b99c0f4c069bbbe7d702b1729119a461ac2d792cb3f352e3f8b9"
+        },
+        {
+          "path": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+          "sha256": "fd15d69496385191e9f3193aaf7c4be93bc07dff2b97ec54643e01b97d0a8f16"
+        }
+      ],
+      "transparent": false,
+      "original": {
+        "archiveFile": "scenes/becken-v1.png",
+        "codec_name": "png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "35940f942f4877a28229e951ab123035c9ba92e2cb77af15b605ba54bdbfb2e5"
+      },
+      "active": {
+        "path": "AleriaAlmanach/assets/stille-einkehr/scenes/becken-v1.webp",
+        "codec_name": "webp",
+        "width": 960,
+        "height": 1440,
+        "sha256": "c1e1a6195396a039174d999e730f57a88905fc086f1d6ba527a18bee4fabfae7"
+      }
+    },
+    {
+      "id": "ziele",
+      "kind": "scenes",
+      "version": 1,
+      "tool": "built-in ImageGen",
+      "prompt": "Create ONE original 2:3 portrait story environment, 1024 x 1536, an unoccupied place in the abandoned medieval hillside monastery of the Stille Einkehr. NO PERSON in this picture. Reference 1 (Kyrwyn) is ONLY for restrained linework and matte cel technique, ignore its subject entirely. Images 2 and 3 are the existing views of this exact place. Match their clean anime background design, oak leaf shadows in warm morning light, heavy warm gray irregular stones with broad rounded edges and dark joints, moss, stout hand-hewn timbers. Image 4 is ONLY the overhead ground plan and colors of the roofs, translate into a human eye-level immersive view. No plan, no bird’s eye view.\n\nBildformat 2:3. Tales of Xillia/Frieren Anime Art Style als Grundeinstellung. Handgezeichnet wirkende Anime-Fantasy-Illustration nach der bestätigten Aleria-Referenz kyrwyn-experimental-v3.png vom 9. November 2026. Die feine matte experimentelle Bildsprache bleibt erhalten und nähert sich der ursprünglichen Animezeichnung um etwa 15 % an; dies ist eine gestalterische Orientierung, kein wörtliches Mischungsverhältnis. Die Referenz bestimmt den Zeichenstil, nicht Identität, Kleidung oder Ort.\n\nFeine, sichere, leicht variierende dunkelbraune bis anthrazitfarbene Konturen. Die wichtigsten Gesichts- und Haarlinien sind klar und entschieden, bleiben aber fein. Charaktervolle individuelle Anime-Gesichter mit lebendigen ausdrucksstarken Augen und gut unterscheidbaren Nasen, Brauen, Wangen und Kieferlinien. Natürlich wirkende Anime-Proportionen; das tatsächliche Alter muss erkennbar bleiben. Kinder erscheinen kindlich, reife und ältere Personen erhalten passende Gesichtszüge.\n\nMenschen etwas attraktiver darstellen: harmonische natürliche Gesichtszüge, ein klarer wacher Blick, gute gezeichnete Gesichtsproportionen und eine sympathische persönliche Ausstrahlung. Individuelle Wiedererkennbarkeit, Alter, Körperbau und belegte Merkmale bleiben erhalten. Reife und ältere Menschen wirken ansprechend und charaktervoll in ihrem tatsächlichen Alter. Kinder bleiben eindeutig kindlich und altersgerecht.\n\nMatte harmonische, etwas frischer und klarer wirkende Anime-Farben und natürliche Hauttöne. Ruhiges, sauber geformtes, weich abgestimmtes Anime-Cel-Shading mit wenigen zusammenhängenden Licht- und Schattenflächen. Klar erkennbare Schattenkanten, an ausgewählten Stellen behutsame weichere Übergänge. Dezente Wärme, sparsame Glanzlichter und kaum Oberflächenkörnung. Haut, Stoff, Holz, Stein, Leder und Metall wirken gezeichnet; wenige gezielte Falten, Nähte und Materialdetails genügen. Gebrauchsspuren nur, wenn sie zur konkreten Figur und Ausstattung passen. Keine fotorealistischen Oberflächen, kein Plastikglanz, keine 3D-Renderästhetik und keine grobe Papier- oder Pigmentkörnung.\n\nFür Personenporträts: ruhig und natürlich STEHEND. Fokus deutlich auf GESICHT UND OBERKÖRPER. Vollständige Frisur und Oberkörper bis ungefähr zur Taille oder oberen Hüfte; Gesicht groß und gut lesbar. Keine weit entfernte Ganzkörperdarstellung mit viel Bein- oder Bodenfläche. Individuelle gelassene Haltung und persönliche Mimik. Hände möglichst leer und im Bild untergeordnet.\n\nFür Szenen: der konkrete Szenenauftrag bestimmt Personen, Handlung und räumlichen Ausschnitt. Die gleiche feine Zeichnung, matte Farbgebung und klare ruhige Schattierung verwenden. Keine künstliche Porträtkomposition auf reine Räume oder Stillleben übertragen.\n\nImmer eine passende erkennbare Umgebung, die Ort und Situation unterstützt. Bei Porträts bleibt der Hintergrund ruhiger, etwas weicher und kontrastärmer als die Figur. Wenige sinnvoll gewählte Hintergrundformen und Requisiten; das Bild nicht überladen. Keine zusätzlich erfundenen Gegenstände, Waffen, Tiere oder Effekte. Mittelalterlich passende Ausstattung und Beleuchtung: Tageslicht, Kerzen oder einfache historische Öllampen; keine modernen Geräte oder Leuchten. Keine Schrift, Rahmen oder Wasserzeichen.\n\nMenschen und Alben besitzen anatomisch menschliche, abgerundete Ohren. Keine spitzen oder verlängerten Elfenohren aus Referenzen übernehmen. Ausdrückliche Motiv-, Identitäts-, Alters-, Haar- und Augenvorgaben des jeweiligen Auftrags gelten unverändert.\n\n\nOnly the scene rules apply to this empty landscape or architecture, no characters whatsoever. Face the simple woodland archery range against the north wall of the compound (center of the map). Six circular, weathered straw archery targets on rough wooden supports stand slightly staggered side by side in front of one long gray-brown stone wall. A few dark broken shafts in straw. Strong perspective, first target on the right, others receding diagonally into the left distance. In the lower foreground a single low worn rope running through a short timber post marks the edge of a dry trampled practice field, two or three flat stepping stones. Broad open ochre-green ground, sun-dappled oak casting shade from the edge. NO bows, no armory, no fighting. Abandoned only recently, subtle signs of disuse, no staff, bodies, animals, creatures, lit flames, crosses, inscriptions, religious insignia, text, map, framing, split panels or UI. Crisp simple readable graphic shapes akin to images 2 and 3.",
+      "references": [
+        {
+          "path": "AleriaAlmanach/docs/art/portrait-experiments/2026-11-09/kyrwyn-experimental-v3.png",
+          "sha256": "c15345d708f48cc106422e3bc2d53e67bead2baca8deefe4f25093f9e91b5033"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/klosteransicht-v3.webp",
+          "sha256": "04fda5ec5482a137f58b4b56d108ec139ecafc4452592ef6a619149d3dda583b"
+        },
+        {
+          "path": "AleriaAlmanach/assets/stille-einkehr/scenes/imkerei-v3.webp",
+          "sha256": "12ee7950e145b99c0f4c069bbbe7d702b1729119a461ac2d792cb3f352e3f8b9"
+        },
+        {
+          "path": "Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+          "sha256": "fd15d69496385191e9f3193aaf7c4be93bc07dff2b97ec54643e01b97d0a8f16"
+        }
+      ],
+      "transparent": false,
+      "original": {
+        "archiveFile": "scenes/ziele-v1.png",
+        "codec_name": "png",
+        "width": 1024,
+        "height": 1536,
+        "sha256": "93df5f965743d98a5881eb9cc227ac4b57dd6e5c55090aaff9701bb044a2d2b4"
+      },
+      "active": {
+        "path": "AleriaAlmanach/assets/stille-einkehr/scenes/ziele-v1.webp",
+        "codec_name": "webp",
+        "width": 960,
+        "height": 1440,
+        "sha256": "c5166d8213b475b7d10da11a21bc63cdb621090138630dece8a34e97ba1d3c15"
+      }
+    }
+  ],
+  "originals": "Generatororiginale sind im lokalen Bildarchiv unter ihrem Dateinamen und SHA-256 gesichert. Die gelieferte Grundkarte ist zugleich das bytegleiche Original."
+}

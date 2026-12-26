@@ -74,6 +74,7 @@ const SOURCE_ARCHIVE_ROOTS = [
   'shared/world-directory/tests/',
   'AleriaAlmanach/docs/art/combat-technique-icons/',
   'AleriaAlmanach/docs/art/character-icons-20261222/',
+  'AleriaAlmanach/docs/art/stille-einkehr-ortsplan-20261223/',
   'AleriaAlmanach/docs/art/weapon-standards/',
   'AleriaAlmanach/docs/art/ability-icons/',
   'AleriaAlmanach/docs/art/character-origins/',
