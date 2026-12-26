@@ -57,7 +57,7 @@ export function getSaveTraits(save = {}) {
     movement: matches(/forced-movement|verschieb|weggedr|zurückgedr/) || failures.some(failure => Number(failure.mechanics?.movement) < 0),
     fear: matches(/furcht|angst|ängst|fear|frightened/),
     grip: failures.some(failure => Number(failure.mechanics?.attack) < 0) || matches(/unsicherer stand|verhakte haltung|gestört.*griff/),
-    position: failures.some(failure => failure.stanceGroup === 'martial-position-penalty')
+    position: !!save.onFailureMove || failures.some(failure => ['martial-position-penalty', 'martial-hobble'].includes(failure.stanceGroup))
   };
 }
 

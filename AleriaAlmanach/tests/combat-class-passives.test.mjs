@@ -313,6 +313,8 @@ test('Helwyr and Barddwyr use a prepared bow shot and a rapier critical in their
   scene.post(await scene.resolve(aim, aim));
   const shooter = technique(scene.state(helwyr), { form: D.lauernder });
   assert.equal(passive(await scene.resolve(shooter, enemy), 'shot-defense').effects.defenseModifier, -1);
+  const retreat = passive(await scene.resolve({ ...shooter, fieldPosition: [] }, enemy), 'retreat');
+  assert.equal(retreat.resultEffects.find(e => e.condition?.id === 'cp-helwyr-retreat').condition.mechanics.movement, 2);
   assert.equal(passive(await scene.resolve(technique(scene.state(helwyr), { form: D.jungdrache }), enemy), 'shot-defense'), undefined);
 
   const bard = technique(participant('bard', 'barddwyr', 20, 'sword', 'rapier'), { form: D.kreischender, criticalThreshold: 18 });

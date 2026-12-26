@@ -1,3 +1,4 @@
+import {sessionAccess} from './field-session.js';
 import { checkFieldBinding, requireFieldDirector } from './scene-element-field.js';
 import { createHash } from 'node:crypto';
 import { FieldValue } from 'firebase-admin/firestore';
@@ -25,7 +26,8 @@ export function sceneElementSignal(id, event, state, revision, challengeId = '')
   const privateTrigger = field && field.mode !== 'pin';
   const publicItem = event.elementType === 'item' && !privateTrigger;
   return { id, elementType: privateTrigger ? 'challenge' : event.elementType, state, revision, challengeId,
-    ...(state === 'armed' && ['inspect','either'].includes(field?.mode) ? { field } : {}),
+    ...(state === 'armed' && (['inspect','either'].includes(field?.mode) || field?.mode==='enter' && field.visible) ?
+      {field:{x:field.x,y:field.y,mode:field.mode==='either'?'either':'inspect'},...(event.elementType==='item'?{marker:'item'}:{})} : {}),
     visible: (privateTrigger ? field.mode === 'either' : publicItem || event.activation.showSignal) && state === 'armed', title: publicItem ? event.title : '',
     ...(publicItem ? { publicDescription: event.publicDescription, sceneImage: event.sceneImage } : {}) };
 }
@@ -46,6 +48,7 @@ export async function commitArmedSceneElement({ database, request, metadata, eve
   const ref = database.collection('scene_elements').doc(id);
   const signalRef = database.collection('comments').doc('signal-' + id);
   await database.runTransaction(async transaction => {
+    await sessionAccess(database,transaction,entryId,request.auth,now,true);
     const snapshot = await transaction.get(ref);
     const previous = snapshot.exists ? snapshot.data() : null;
     if (previous?.event?.activation?.field) requireFieldDirector(request.auth);
@@ -73,7 +76,9 @@ export async function commitArmedSceneElement({ database, request, metadata, eve
     await bindHerausforderungCombatContext(database, transaction, event, entryId, { encounterId: previous?.event?.combatContext?.encounterId || '' });
     await bindHerausforderungTarget(database, transaction, event);
     await prepareHerausforderungRewards(database, transaction, event);
+    if(metadata.requireDirectorApproval===true)requireFieldDirector(request.auth);
     const definition = { entryId, event,
+      approval:previous?.approval===true||metadata.requireDirectorApproval===true,
       state: previous?.state || 'armed', revision: (previous?.revision || 0) + 1,
       baselineCommentIds: event.activation.field ? scene.docs.map(doc => doc.id) : previous?.baselineCommentIds || scene.docs.map(doc => doc.id),
       interactions: event.activation.field ? [] : previous?.interactions || [], createdBy: previous?.createdBy || request.auth.uid,

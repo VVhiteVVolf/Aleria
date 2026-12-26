@@ -1,0 +1,47 @@
+/* Keep this above the ground effects but transparent to all board input. */
+.bf-shot {
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:4;
+  fill:none;
+  stroke-linecap:round;
+  stroke-linejoin:round;
+}
+.bf-shot,.bf-readout[data-shot] {
+  --beam:#91ffdf;
+  --rim:#123c35;
+}
+.bf-dialog :is(.bf-shot,.bf-readout):is([data-shot=blocked],[data-shot=range]) {
+  --beam:#ff9d87;
+  --rim:#701918;
+}
+.bf-dialog :is(.bf-shot,.bf-readout):is([data-shot=cover],[data-shot=long]) {
+  --beam:#ffe297;
+  --rim:#67411b;
+}
+.bf-shot-rim { stroke:var(--rim); stroke-width:.121 }
+.bf-shot-ray { stroke:var(--beam); stroke-width:.054 }
+.bf-shot[data-shot=range] > .bf-shot-ray { stroke-dasharray:.13 .13 }
+.bf-shot-arrow { fill:var(--beam); stroke:var(--rim); stroke-width:.038 }
+.bf-shot-reticle .bf-shot-rim { stroke-width:.081 }
+.bf-shot-reticle .bf-shot-ray { stroke-width:.04; stroke-dasharray:none }
+.bf-shot-stop,.bf-shot-shield { stroke-width:.043; stroke:#fff0c7; fill:var(--rim) }
+.bf-shot-stop path,.bf-shot-shield path+path { stroke-width:.063; fill:none }
+.bf-shot-stop circle { fill:#a12618 }
+.bf-readout[data-shot] {
+  color:var(--beam);
+  font-weight:650;
+  border-inline-start:3px solid var(--beam);
+  padding-inline-start:.55rem;
+  overflow-wrap:anywhere;
+}
+.bf-readout[aria-live] { line-height:1.28; min-height:1.28em }
+@media (max-width:900px) {
+  .bf-readout[aria-live] { min-height:2.56em }
+}
+.bf-dialog .bf-shot-label { font-weight:650; color:#235744; opacity:1 }
+.bf-dialog .bf-shot-label:is([data-shot=blocked],[data-shot=range]) { color:#8c231b }
+.bf-dialog .bf-shot-label:is([data-shot=cover],[data-shot=long]) { color:#754510 }

@@ -14,6 +14,12 @@ Die Zuordnung erfolgt in [character-icon-art.js](../../../modules/combat/charact
 
 Die [Katalogprüfung](../../../tests/character-icon-coverage.test.mjs) kontrolliert Bildpaare, Prüfsummen, Zuweisungen und bekannte Altbestände. Die [Übersicht](uebersicht.png) zeigt die 325 neuen Motive in Reihenfolge der aktiven Felder.
 
+## Basis und Fackel
+
+Der zusätzliche [Originalbogen](originals/basis-fackel-1.png) enthält sechs neue Grundhandlungen, fünf Motive für die Fackelhandlungen und die Handauswahl. Der [Bildbeleg](manifest.json) unter `basis-fackel-1` enthält den vollständigen Prompt, beide Stilreferenzen und die SHA-256-Prüfsummen. [Ansicht der zwölf aktiven Motive](basis-fackel-icons.png)
+
+Die zwölf Felder wurden an den transparenten Zwischenräumen getrennt und mit libwebp über FFmpeg in 256 und 96 Pixeln mit Qualität 93 und 90 aufgenommen. Die [Aktionszuordnung](../../../modules/combat/combat-action-art.js) nutzt die volle Fassung. Die Listenansicht fordert über die vorhandene Thumbnail-Funktion die kleine Fassung an. Der [Browsertest](../../../tests/combat-base-actions.browser.mjs) prüft Maße und Alpharänder aller 24 Dateien und öffnet die Auswahl auf Desktop und Mobilgeräten.
+
 ## Prüfung
 
 Die Übersicht schließt mit dem wiederverwendeten Ring. Im [Charakterbogen von Isobel](isobel-eigenschaften.png) sind die beiden kulturellen Merkmale und der Bühnenhintergrund einzeln zu sehen. „Standfest“ behält das bestehende Motiv.

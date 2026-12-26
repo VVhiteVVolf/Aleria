@@ -1,11 +1,14 @@
+import {personalSight} from './field-fog.js';
+import {groundTargetError,permitsGround} from './field-ground-spells.js';
 import { patternSelection } from './field-patterns.js';
 import { combatTargetLimit } from '../combat/combat-action-targeting.js';
-import { actionGeometry, areaCells, assessAction, placementError } from './field-actions.js';
-import { cellKey, distance, inBounds, objectAt, sameCell, sight, tokenFor } from './field-geometry.js';
+import { actionGeometry, inTemplate,areaCells, areaAimError, assessAction, placementError } from './field-actions.js';
+import { cellKey,sight, distance, inBounds, sameCell, tokenFor } from './field-geometry.js';
 import { hostile } from './field-tactics.js';
 
 // Target ownership is explicit. A radius alone does not grant permission to hit every creature.
 const all = new Set([
+  'elementarismus-flammenwall','elementarismus-magmabett','elementarismus-schlammbrand','elementarismus-eisgleit',
   'beschwoerung-klingenkranz','elementarismus-aschennebel','elementarismus-blitzruf',
   'elementarismus-grosser-brandkreis','elemente-grosser-resonanzbruch','elemente-gewittersturz',
   'elemente-feuerball','elemente-brandgasse','elemente-flammenkrone','elementarismus-brandgasse',
@@ -17,6 +20,7 @@ const all = new Set([
   'elementarismus-hagelsturm','elementarismus-sturmfront'
 ]);
 const nearest = new Set([
+  'celestial-flammensaeule','celestial-sonnenstrahl','infernal-wolke-des-todes','celestial-sturm-der-vergeltung',
   'verzauberung-reaktive-ruestung','elemente-brennende-haende','elemente-blitzbluete','elemente-frostkugel','elemente-sonnenfeuer',
   'elemente-erdstoss','elemente-schneeballschwarm','elemente-sturmkugel','elemente-kaeltekegel',
   'elemente-eisbluete','elemente-entfesselter-frost','elemente-regen','elemente-fossilienschlag',
@@ -24,18 +28,19 @@ const nearest = new Set([
   'toene-stummheit-der-gruppe','toene-unerbittliche-macht','toene-donnerklatschen','bezauberung-harmonie'
 ]);
 const enemies = new Set([
-  'schwarze-magie-totensturm','schwarze-magie-blutregen','toene-wort-der-ordnung','toene-trauerlied',
+  'celestial-strahlenwort','celestial-goettliches-wort',
+  'schwarze-magie-totensturm','toene-wort-der-ordnung','toene-trauerlied',
   'toene-todeszeichen','toene-entsetzensschrei','bezauberung-hysterie','bezauberung-chaos'
 ]);
 
 export function areaPolicy(action, spec = actionGeometry(action)) {
-  if (spec.pattern) return { spec, point:!!spec.pattern.free, automatic:!!spec.pattern.automatic,
-    label:spec.pattern.label, limit:combatTargetLimit(action), origin:'aim' };
+  if (spec.pattern) return { spec, point:!!spec.pattern.free || spec.templateOnly, automatic:!!spec.pattern.automatic,
+    label:spec.pattern.label, limit:combatTargetLimit(action), origin:spec.pattern.directional ? 'actor' : 'aim' };
   if (spec.delivery?.point) return { spec, point:true, automatic:true, limit:1, label:spec.delivery.point, origin:'aim' };
-  if (!spec.magic || spec.shape === 'single' || combatTargetLimit(action) === 1) return null;
   const centered = spec.self && spec.shape === 'circle';
-  const automatic = all.has(spec.id) || nearest.has(spec.id);
-  return { spec, automatic, centered, limit: combatTargetLimit(action),
+  if ((!spec.magic && !centered) || spec.shape === 'single' || (!spec.templateOnly && combatTargetLimit(action) === 1)) return null;
+  const automatic = spec.templateOnly || all.has(spec.id) || nearest.has(spec.id);
+  return { spec, automatic, centered, point:spec.templateOnly, limit: combatTargetLimit(action),
     label: centered ? 'Wirkungsbereich' : spec.shape === 'circle' ? 'Einschlagsort' : 'Richtung',
     origin: spec.shape === 'circle' ? 'aim' : 'actor' };
 }
@@ -43,25 +48,27 @@ export function areaPolicy(action, spec = actionGeometry(action)) {
 function eligible(policy, from, token) {
   if (token.extra) return false;
   if (policy.centered && from.id === token.id &&
-      !['restitution-starke-heilung','verzauberung-reaktive-ruestung'].includes(policy.spec.id)) return false;
+      !['celestial-heilige-aura','restitution-starke-heilung','verzauberung-reaktive-ruestung'].includes(policy.spec.id)) return false;
   if (policy.spec.id === 'bezauberung-sammeln') return token.id !== from.id &&
     !!from.partyId && from.partyId !== 'neutral' && token.partyId === from.partyId;
-  if (enemies.has(policy.spec.id)) return hostile(from,token);
+  if (policy.spec.hostileSweep || enemies.has(policy.spec.id)) return hostile(from,token);
   return true;
 }
 
-function areaTargets(map, from, policy, area, rank, error='') {
+function areaTargets(map, from, policy, area, rank, error='',inside) {
   const keys = new Set(area.map(cellKey));
-  const affected = map.tokens.filter(t => keys.has(cellKey(t)));
-  const possible = affected.filter(t => eligible(policy,from,t)).sort((a,b) => rank(a)-rank(b) || a.y-b.y || a.x-b.x);
+  const affected = map.tokens.filter(t => inside?inside(t):keys.has(cellKey(t)));
+  const possible = affected.filter(t => eligible(policy,from,t) && !groundTargetError(map,policy.spec,from,t)).sort((a,b) => rank(a)-rank(b) || a.y-b.y || a.x-b.x);
   const ids = policy.automatic ? possible.slice(0,policy.limit).map(t=>t.id) : [];
   const bystanders = affected.filter(t=>t.extra);
   if (all.has(policy.spec.id) && possible.length > policy.limit)
     error = 'Zu viele Betroffene für eine einzelne Auswertung. Wähle einen kleineren Bereich oder kläre dies mit der Spielleitung.';
+  if(!error&&!possible.length&&permitsGround(policy.spec))
+    return {area,affected,possible:[from],ids:[from.id],bystanders,error,terrainOnly:true};
   return { area, affected, possible, ids, bystanders, error };
 }
 
-export function projectArea(map, from, policy, aim, additional) {
+export function projectArea(map, from, policy, aim, additional, actor) {
   const { spec, centered } = policy;
   const centre = centered ? from : aim;
   const empty = { area:[], affected:[], possible:[], ids:[], bystanders:[] };
@@ -70,22 +77,23 @@ export function projectArea(map, from, policy, aim, additional) {
     const result = patternSelection(map,from,spec,centre,additional);
     if (!result.area) return {...empty,error:result.error};
     if (policy.point) return { ...empty,area:result.area,possible:[from],ids:[from.id],error:result.error };
-    return areaTargets(map,from,policy,result.area,result.rank,result.error);
+    return areaTargets(map,from,policy,result.area,result.rank,result.error,map.movement==='free'?result.inside:null);
   }
   if (additional?.length) return {...empty,error:'Dieser Zauber erlaubt nur ein Zielfeld.'};
-  if (policy.point) {
-    const error = placementError(map,from,spec,centre);
+  const vision = spec.requiresSight && personalSight(map,from.id,actor);
+  if (policy.point && !spec.templateOnly) {
+    const error = placementError(map,from,spec,centre,vision);
     if (error) return { ...empty,error };
     // These are location spells. The caster anchors payment, never a fictitious creature.
     return { ...empty,area:[centre],possible:[from],ids:[from.id] };
   }
-  if (spec.shape !== 'circle' && sameCell(from,centre)) return { ...empty, error:'Wähle die Richtung außerhalb des eigenen Feldes.' };
-  if (spec.shape === 'circle' && (sight(map,from,centre).blocked || objectAt(map,centre)?.kind === 'wall'))
-    return { ...empty, error:'Der Einschlagsort ist verdeckt.' };
-  if (spec.shape === 'circle' && spec.reach != null && distance(from,centre,map) > spec.reach)
-    return { ...empty, error:'Der Einschlagsort ist zu weit entfernt.' };
+  const error = areaAimError(map,from,spec,centre,vision);
+  if (error) return {...empty,error};
+  const area = areaCells(map,spec,from,centre);
+  if (spec.templateOnly) return {...empty,area,possible:[from],ids:[from.id]};
   const origin = policy.origin === 'aim' ? centre : from;
-  return areaTargets(map,from,policy,areaCells(map,spec,from,centre),t=>distance(origin,t,map));
+  const inside=map.movement==='free'?t=>inTemplate(spec,from,centre,t,map)&&!sight(map,origin,t).blocked:null;
+  return areaTargets(map,from,policy,area,t=>distance(origin,t,map),'',inside);
 }
 
 // An empty target list, a forged subset, and a different ordering must all fail before rolling.
@@ -94,8 +102,8 @@ export function checkAreaSelection(map, actor, order, ids) {
   if (!policy) return;
   const from = tokenFor(map,actor.characterId);
   if (!from || !order?.aim || order.actorId !== from.id || order.revision !== map.revision ||
-      policy.centered && !sameCell(order.aim,from)) throw Error(policy.label + ' auf der aktuellen Kampfkarte festlegen.');
-  const result = projectArea(map,from,policy,order.aim,order.additionalAims);
+      policy.centered && (map.movement==='free'?distance(order.aim,from,map)>1e-7:!sameCell(order.aim,from))) throw Error(policy.label + ' auf der aktuellen Kampfkarte festlegen.');
+  const result = projectArea(map,from,policy,order.aim,order.additionalAims,actor);
   if (result.error) throw Error(result.error);
   if (!ids?.length || ids.length > policy.limit || new Set(ids).size !== ids.length ||
       ids.some(id => !result.possible.some(t=>t.id===id))) throw Error('Prüfe die Ziele in der Wirkungsfläche.');
@@ -106,5 +114,5 @@ export function checkAreaSelection(map, actor, order, ids) {
     if (info.error) throw Error(info.error);
   }
   // Derived only from the verified geometry, never from a submitted combat flag.
-  if (!policy.point && policy.automatic && result.ids.includes(from.id)) return { casterId:from.id, spellId:policy.spec.id };
+  if (!result.terrainOnly && !policy.point && policy.automatic && result.ids.includes(from.id)) return { casterId:from.id, spellId:policy.spec.id };
 }

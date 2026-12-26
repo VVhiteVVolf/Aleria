@@ -74,6 +74,7 @@ export function ensureHerausforderungDialog() {
           <section class="herausforderung-preview"><h3>${icon('insight')} Öffentliche Vorschau</h3><p class="herausforderung-note">Verdeckte Texte erscheinen hier erst nach einem gewürfelten Ergebnis.</p><div data-herausforderung-preview></div></section>
         </aside>
       </div>
+      <label data-director-option hidden><input type="checkbox" data-director-approval> Bei erfüllter Bedingung auf Freigabe der Spielleitung warten</label>
       <footer class="herausforderung-footer"><p class="herausforderung-status" data-herausforderung-status role="status" aria-live="polite"></p><div><button type="button" class="herausforderung-button" data-herausforderung-action="close">Abbrechen</button><button type="button" class="herausforderung-button primary" data-herausforderung-action="submit">${icon('challenge')}<span data-herausforderung-submit-label>Veröffentlichen</span></button></div></footer>
     </div>`;
   document.body.appendChild(overlay);

@@ -36,7 +36,7 @@ export const CANTREF_FOUNDATION_TECHNIQUES = Object.freeze([
     weaponTypes: ['spear', 'polearm'], effects: [movementEffect('cantref-kuss', 1, 'move', 'self', 'Kontrollierter Schritt nach dem Stich.')]
   }),
   foundation({
-    slug: 'cantref-jungdrache-haken-des-jungdrachen', name: 'Haken des Jungdrachens', minimumLevel: 2,
+    slug: 'cantref-jungdrache-haken-des-jungdrachen', name: 'Haken des Jungdrachens', minimumLevel: 2, fieldPull: 2,
     description: 'Schaft und Blatt greifen Waffe, Arm oder Bein des Gegners und reißen dessen Haltung auf.',
     effect: 'Waffenbasis + 1 Waffen-Zusatzwürfel (höchstens W6) + Ausbildungswürfel + Schadensbonus. Nach Treffer KRF-Rettung SG 10 + Waffenattribut + Kompetenz; bei Scheitern einmal −2 auf den nächsten Waffen-/Technikangriff.',
     costs: ['action', 'reaction'], damageModel: controlledDamage(6),
@@ -111,7 +111,7 @@ export const ARTHWYR_FOUNDATION_TECHNIQUES = Object.freeze([
     description: 'Der Arthwyr nimmt einen Treffer auf die starke Linie und antwortet mit Körper und Waffe.', effect: 'Reaktionsangriff mit Technikschaden; bis zum nächsten eigenen Beitrag +1 Rüstungsklasse.', activationType: 'reaction', costs: ['reaction'], effects: [temporaryCondition('arthwyr-schulter', 'Fester Stand', 'Gewicht und Haltung erschweren das Durchbrechen der Deckung.', { armorClass: 1 }, { target: 'self', on: 'always' })], allowedClassIds: ['arthwyr'], classWeaponProfiles: ARTHWYR_WEAPONS, weaponTypes: ['sword', 'axe', 'mace'] }),
   foundation({ slug: 'arthwyr-jungdrache-klaffender-kreis', name: 'Klaffender Kreis', minimumLevel: 4,
     description: 'Ein großer Rundschlag räumt den Raum vor dem Arthwyr frei.', effect: 'Trifft bis zu drei Gegner mit je Technikschaden.', costs: ['action', 'bonus-action', 'reaction'], maximumTargets: 3, target: 'Bis zu drei Gegner', allowedClassIds: ['arthwyr'], classWeaponProfiles: ARTHWYR_WEAPONS, weaponTypes: ['sword', 'axe', 'mace'] }),
-  foundation({ slug: 'arthwyr-jungdrache-sturmpranke', name: 'Sturmpranke', minimumLevel: 5,
+  foundation({ slug: 'arthwyr-jungdrache-sturmpranke', name: 'Sturmpranke', minimumLevel: 5, fieldPush: 3,
     description: 'Ein wuchtiger Antritt endet in einem Schlag, der Gegner aus ihrer Stellung treibt.', effect: 'Verursacht Technikschaden und drängt das Ziel bei misslungenem Stärkerettungswurf 3 Meter zurück.', activationType: 'action', costs: ['action', 'bonus-action', 'reaction'], attackBonus: -1,
     secondarySave: secondarySave('arthwyr-sturmpranke', 'Niedergerungen', 'Die Wucht lässt keine stabile Gegenwehr zu.', { attack: -1, armorClass: -1 }), allowedClassIds: ['arthwyr'], classWeaponProfiles: ARTHWYR_WEAPONS, weaponTypes: ['sword', 'axe', 'mace'] }),
   foundation({ slug: 'arthwyr-jungdrache-sechs-schlaege-des-arth', name: 'Sechs Schläge des Arth', minimumLevel: 6,

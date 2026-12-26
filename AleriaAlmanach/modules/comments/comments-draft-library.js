@@ -67,7 +67,7 @@ const commentDraftLibrary = (() => {
       ...segment,
       actorId: '', challengeReplyToCommentId: '', skillTargetActorKey: '', skillTargetChallengeId: '',
       skillRuleSelections: [], combatTargetId: '', combatTargetIds: [], combatRuleSelections: [],
-      combatPaymentConfirmed: false, combatDistanceMeters: null,
+      combatPaymentConfirmed: false, combatDistanceMeters: null, battlefieldOrder: null,
       ...(segment.inventorySource === 'scene' ? { inventorySource: 'inventory', sceneItemId: '',
         inventoryOperation: 'use', inventoryItemId: '', inventoryPaymentResource: '' } : {}),
       ...(segment.sceneItemDraft ? { sceneItemOperationId: crypto.randomUUID() } : {})

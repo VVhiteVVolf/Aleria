@@ -128,7 +128,14 @@ test('Archivkopien und eigene Fassungen bleiben erhalten. Die Zugehörigkeit fol
 
 test('Bezahlte Einträge lassen sich wiederherstellen, Paktpunkte und verknüpfte Katalogfassung bleiben erhalten', () => {
   const start = { magic: { enabled: true, manaResourceId: 'pact-points' } };
-  const result = previewCharacterLevelUp(start, pointPlan);
+  // A new grade-nine purchase needs the matching school and a full caster at level 17.
+  const purchase = { ...pointPlan, development: { schoolIds: [highSpell.schoolId] } };
+  const early = previewCharacterLevelUp(start, purchase);
+  assert.equal(early.ready, false);
+  assert.ok(early.errors.some(error => error.includes('Grad 9')));
+  assert.equal(early.profile.magic.spells.length, 0);
+  const result = previewCharacterLevelUp(start, { ...purchase, targetLevel: 17, actionPoolChoices: { 10: 'action', 15: 'reaction' } });
+  assert.equal(result.ready, true, result.errors.join(' '));
   const spell = result.profile.magic.spells.pop();
   assert.equal(spell.costs.at(-1).resourceId, 'pact-points');
   result.profile.abilities = [];

@@ -3104,6 +3104,158 @@
           "thumbnail": "2704314b6d9722f08574bafe6410f42301a6cea0275510f2efe929b4c780bb1a"
         }
       ]
+    },
+    {
+      "key": "basis-fackel-1",
+      "type": "square",
+      "cols": 4,
+      "rows": 3,
+      "prompt": "Create ONE perfectly organized production sprite atlas, exactly 4 columns and 3 rows, 12 equally sized isolated game icons, canvas aspect ratio 4:3 landscape. Every cell is a square. Grid extends to all edges of the entire canvas. Center each symbol in its cell with the same full uncut frame occupying 81% of each cell and a transparent margin on all four sides. Equal spacing, the outer margins are HALF the gaps between icons. No visible grid or dividers, no surface, no shadows outside, no cropping or overlap. Actual transparent background, no checkerboard. NO text, no letters, no numbers or labels, no watermark. Style references only, draw all NEW distinct motifs. Reference 1 (sword-slash.png) defines the thin rounded ivory frame, near-black outlines, flat colors and proportions. Reference 2 (aus-der-angriffslinie.webp) defines the simplicity of action poses and clear motion strokes. Original fantasy RPG ATTACK BUTTON icons, in precisely the supplied sword-slash.png style and layout: simple flat playful 2D comic drawing, bold dark ink outlines, just a few large flat color shapes and at most two tones per material. One bold dynamic action silhouette and one broad motion stroke where appropriate per square. Deep muted teal, indigo, rust or pine background INSIDE one rounded square thin ivory frame as in the reference. Actual transparent background OUTSIDE rounded squares. Large readable silhouette at 48 pixels. No scenery, embellishments, photorealism, 3D, gradients or glossy rendering. Original martial action icons. Use the same dark-brown wooden medieval torch with a wrapped pitch head in all torch motifs. Make each torch action distinct.\nRow 1 from left to right: one large upright golden hourglass with pale sand running down, on indigo; a silver medieval helmet ducking low while a red arrow whistles just overhead, cyan dodge arc on deep teal; two hands clasping each other at the wrist diagonally in a supportive rescue grip, one tan sleeve one blue sleeve, on pine green; a silver kite shield with a gold boss, broad ivory hooked arrow clearly sweeping away LEFT behind it, on muted dark red.\nRow 2 from left to right: a single brown running boot pointing right with small ivory wing and strong yellow horizontal speed lines, on deep teal; a dark green raised rogue hood filled by shadow except for two watchful gold eyes behind one large leafy twig, on indigo; flint striking big yellow sparks against the pitch-wrapped head of a wood torch, on rust red; big clear blue water droplet falling onto a small sputtering orange torch flame on deep blue.\nRow 3 from left to right: flaming wooden torch slashing hard diagonally down with a thick yellow swoosh and four-point impact flash at its tip on red; small lit wooden torch flying across upper right above a single broad arcing golden trajectory arrow from bottom left, on indigo; a small burning wooden torch descending toward a big open upturned leather glove about to catch it, on pine green; a single leather gloved fist tightly holding a vertical unlit thick pitch-wrapped wooden torch, on muted teal.\nDouble check 4 icons per row and exactly 3 rows. Keep the entire outside of each icon transparent.",
+      "generated": "exec-6fc0aa71-2d0d-45fd-9aa8-495a9d23b455.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/basis-fackel-1.png",
+      "sourceSha256": "91f26f888e0655264a4c550c9a3a372b0e6f7190976bba0489f1cca35378eaf8",
+      "references": [
+        {
+          "file": "AleriaAlmanach/public/assets/combat-technique-icons/sword-slash.png",
+          "sha256": "a5d92e1dd038aab53ac8a0cc69af6572a5fa23e706cf35d22e0ed01f4b80a26b"
+        },
+        {
+          "file": "AleriaAlmanach/public/assets/character-icons/attacks/aus-der-angriffslinie.webp",
+          "sha256": "a7aba3da2dd903d298e045a426ef88b7debd761c741d23def621af3e8165e0c4"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Abwarten / Zug aussetzen",
+          "subject": "one large upright golden hourglass with pale sand running down, on indigo",
+          "path": "attacks/basis-abwarten",
+          "index": 0,
+          "full": "0f4a251c66e73158080a2b016dd17fb439373e7441942434e4f0bdc9e38c06fd",
+          "thumbnail": "f38af693b59108a17e5b776a0ec240ddbf5137f621ecd1e0a4b44428fd2fde90"
+        },
+        {
+          "name": "Ausweichen",
+          "subject": "a silver medieval helmet ducking low while a red arrow whistles just overhead, cyan dodge arc on deep teal",
+          "path": "attacks/basis-ausweichen",
+          "index": 1,
+          "full": "802e0e50cde1ed585281a4f48f5965efc5ec9856ecf56d5a7594bda6c71832a6",
+          "thumbnail": "7a9799775b4387bbe9199de5ed820d8d0b4fc4c5acdec2dd18afac53436464fb"
+        },
+        {
+          "name": "Helfen",
+          "subject": "two hands clasping each other at the wrist diagonally in a supportive rescue grip, one tan sleeve one blue sleeve, on pine green",
+          "path": "attacks/basis-helfen",
+          "index": 2,
+          "full": "6c1b1c1b5e16965bf4048f8add3f556c8a6f44b009375ffdc352d034ce875f3e",
+          "thumbnail": "e4ca423dbfda4b6506f5961ad60e250d3311eb9e0db32c624f7234656aced9ea"
+        },
+        {
+          "name": "Sicher lösen",
+          "subject": "a silver kite shield with a gold boss, broad ivory hooked arrow clearly sweeping away LEFT behind it, on muted dark red",
+          "path": "attacks/basis-sicher-loesen",
+          "index": 3,
+          "full": "c92c1b6c14048cecb72bfdbdb556eda1bfc64088da209655742a2554e3020664",
+          "thumbnail": "c1cb9486a6025c4a958c847edd75819bf8da0dbf6c130dfb50c5b24a0a52f924"
+        },
+        {
+          "name": "Spurten",
+          "subject": "a single brown running boot pointing right with small ivory wing and strong yellow horizontal speed lines, on deep teal",
+          "path": "attacks/basis-spurten",
+          "index": 4,
+          "full": "5bc2feda2c01935c24177b11194c06b77e0a4f49e9d1438f7c163b90c5e82495",
+          "thumbnail": "c26cd7821e8a80f00907d08b74fd02745715615cf22cc806d3ebcee8158aa8c5"
+        },
+        {
+          "name": "Verstecken",
+          "subject": "a dark green raised rogue hood filled by shadow except for two watchful gold eyes behind one large leafy twig, on indigo",
+          "path": "attacks/basis-verstecken",
+          "index": 5,
+          "full": "9b7c82ff478f8f559094759939db5c3b627e68f3e418967851965bebdba61980",
+          "thumbnail": "739acc3e01c854cdc045e5066c2c004bf84145152b3474bf5b0b8bca8ab05323"
+        },
+        {
+          "name": "Fackel entzünden",
+          "subject": "flint striking big yellow sparks against the pitch-wrapped head of a wood torch, on rust red",
+          "path": "attacks/fackel-entzuenden",
+          "index": 6,
+          "full": "24a968332dda14e37a90f9a7edebc8c24cc5c00bd317f30c9c8adf604f1b7446",
+          "thumbnail": "006ad535477c484e6738a1d646056d4949edf6a649b5a288d86b7c80cd939d6a"
+        },
+        {
+          "name": "Fackel löschen",
+          "subject": "big clear blue water droplet falling onto a small sputtering orange torch flame on deep blue",
+          "path": "attacks/fackel-loeschen",
+          "index": 7,
+          "full": "6b168ce3d03d4131acc817935553026c28606069d43b800ea179ef3a670c8ee9",
+          "thumbnail": "d70a524286eb4836d9b93a520c00e5d58613af117fdbda8d5e2bbeb35a2e11e6"
+        },
+        {
+          "name": "Fackelschlag",
+          "subject": "flaming wooden torch slashing hard diagonally down with a thick yellow swoosh and four-point impact flash at its tip on red",
+          "path": "attacks/fackelschlag",
+          "index": 8,
+          "full": "97c75fc5835380bfa0b929152807aef56db14dd91ff4e4c253de79c67a5553ab",
+          "thumbnail": "3e5494a62ad1d4546e8068489f5ed4f335f099654ae850a94347afc5210a9be8"
+        },
+        {
+          "name": "Fackel werfen",
+          "subject": "small lit wooden torch flying across upper right above a single broad arcing golden trajectory arrow from bottom left, on indigo",
+          "path": "attacks/fackel-werfen",
+          "index": 9,
+          "full": "2de82deea3c45e22c5b2de3d8ea27fa197d14c7de57959e59db07f8f62ce03be",
+          "thumbnail": "af828abcb2723ba4acc8b61cade8bccde13cc13b30b4ac9f532a83baed840cff"
+        },
+        {
+          "name": "Fackel zuwerfen",
+          "subject": "a small burning wooden torch descending toward a big open upturned leather glove about to catch it, on pine green",
+          "path": "attacks/fackel-zuwerfen",
+          "index": 10,
+          "full": "59122344f990785688b05c1b7dac160f310e5d89728a26277aa29574520cf258",
+          "thumbnail": "ea396bfddc59912f59a586454a99b584ef558b53a350fc7d10244e25ac698850"
+        },
+        {
+          "name": "Fackel in der Hand",
+          "subject": "a single leather gloved fist tightly holding a vertical unlit thick pitch-wrapped wooden torch, on muted teal",
+          "path": "attacks/fackel-hand",
+          "index": 11,
+          "full": "46b404bb9c0a38bed042e35d5ff15f571495c111e98d9657fa39d9de4a8a3313",
+          "thumbnail": "9e0ec8838e5e42ef298d707a506b06363148f4c567ce4cf86228f4a28948f46e"
+        }
+      ]
+    },
+    {
+      "key": "basis-stabilisieren",
+      "type": "square",
+      "cols": 1,
+      "rows": 1,
+      "prompt": "Create ONE original single square Aleria fantasy RPG combat action button for Stabilisieren, applying a bandage to stabilize a fallen ally. Reference 1 (sword-slash.png) defines the thin rounded ivory square frame, near-black outlines, flat colors and proportions. Reference 2 (aus-der-angriffslinie.webp) defines the simplicity of action poses and clear motion strokes. Reference 3 (basis-helfen.webp) is the existing related aid action and defines hand, sleeve and palette style. Original new motif, do not repeat the handshake. Close-up of one peach hand in a muted teal cuff firmly pressing a neatly folded ivory linen bandage onto another adventurer's horizontal forearm, clean thick white wrap bands, one loose cloth end. A single bold little warm red heart above the dressing shows saving a life. Deep indigo fill INSIDE the rounded square thin ivory frame. Simple flat playful 2D comic drawing, bold dark ink outlines, just a few large flat color shapes and at most two tones per material. Large readable silhouette at 48 pixels. No injury detail or blood, no text, no cross, no letters, no watermark, no scenery, embellishments, gradients or glossy rendering. One entire uncut rounded square frame occupying about 91 percent with equal actual transparent margin OUTSIDE on all four sides. Transparent background, square canvas.",
+      "generated": "exec-56fdf80a-f533-4e31-9169-dbcd2fc9459d.png",
+      "source": "AleriaAlmanach/docs/art/character-icons-20261222/originals/basis-stabilisieren.png",
+      "sourceSha256": "e9619e3f2e43c0bcc020665cb042bf85afc4fe93684da61a971a63a075261029",
+      "references": [
+        {
+          "file": "AleriaAlmanach/public/assets/combat-technique-icons/sword-slash.png",
+          "sha256": "a5d92e1dd038aab53ac8a0cc69af6572a5fa23e706cf35d22e0ed01f4b80a26b"
+        },
+        {
+          "file": "AleriaAlmanach/public/assets/character-icons/attacks/aus-der-angriffslinie.webp",
+          "sha256": "a7aba3da2dd903d298e045a426ef88b7debd761c741d23def621af3e8165e0c4"
+        },
+        {
+          "file": "AleriaAlmanach/public/assets/character-icons/attacks/basis-helfen.webp",
+          "sha256": "6c1b1c1b5e16965bf4048f8add3f556c8a6f44b009375ffdc352d034ce875f3e"
+        }
+      ],
+      "entries": [
+        {
+          "name": "Stabilisieren",
+          "subject": "Druckverband und Herz",
+          "path": "attacks/basis-stabilisieren",
+          "index": 0,
+          "full": "94c3869f1e45f4da788844d6737f418c57d07d97497727c0bbe6fe66cad8742d",
+          "thumbnail": "8bcef14e26b85c887109f0962c7c4cfb8e34075e476460a77b20b9e3fd12b029"
+        }
+      ]
     }
   ],
   "reused": [

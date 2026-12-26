@@ -257,6 +257,49 @@
   }
 
   const MAPS = [
+    // BEGIN STILLE_EINKEHR_GENERATED
+    {
+      "id": "cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis-asketenkloster-stille-einkehr",
+      "title": "Asketenkloster der Stillen Einkehr",
+      "status": "active",
+      "type": "local",
+      "hierarchy": [
+        {
+          "level": "kingdom",
+          "slug": "cenyr",
+          "title": "Cenyr"
+        },
+        {
+          "level": "county",
+          "slug": "celtigerns-wacht",
+          "title": "Celtigerns Wacht"
+        },
+        {
+          "level": "barony",
+          "slug": "llamrais-ankunft",
+          "title": "Llamreis Ankunft"
+        },
+        {
+          "level": "region",
+          "slug": "gwynthor-bannkreis",
+          "title": "Gwynthors Bannkreis"
+        },
+        {
+          "level": "local",
+          "slug": "asketenkloster-stille-einkehr",
+          "title": "Asketenkloster der Stillen Einkehr"
+        }
+      ],
+      "folder": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr",
+      "config": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/template.config.js",
+      "images": {
+        "normal": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+        "pins": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp"
+      },
+      "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/data.json",
+      "link": "karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis-asketenkloster-stille-einkehr"
+    },
+    // END STILLE_EINKEHR_GENERATED
     // BEGIN CAER_YSGELLFOR_GENERATED
     {
       "id": "caer-ysgellfor",

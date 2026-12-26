@@ -25,9 +25,11 @@
   ]);
   const districtFields = [
     ['Zugehörigkeit', ['Untertan', 'Lehensherr', 'Lehnsherr', 'Haus / Clan', 'Besitzer', 'Eigentümer',
-      'Lehen', 'Unterstellung', 'Zugehörigkeit', 'Verwaltung', 'Befehlshaber']],
+      'Lehensherr der Familie', 'Dienstbindung der Familie', 'Dienst der Familie', 'Übergeordnete Herrschaft',
+      'Haus', 'Nutzendes Haus', 'Oberhaupt', 'Lehen', 'Unterstellung', 'Hofzugehörigkeit', 'Zugehörigkeit',
+      'Grundeigentümer', 'Bewirtschaftung und Eigentum', 'Besitz und Verwaltung', 'Verwaltung', 'Befehlshaber', 'Befehlsgewalt']],
     ['Wirtschaft und Versorgung', ['Gewerbe', 'Betreiber', 'Bewirtschaftung', 'Produktion', 'Erzeugnisse', 'Anbau / Tierbestand',
-      'Rohstoffe', 'Ressourcen', 'Versorgung', 'Versorgung / Abnehmer', 'Handel', 'Abnehmer']],
+      'Anbau', 'Tierbestand', 'Fläche', 'Arbeitskräfte', 'Rohstoffe', 'Ressourcen', 'Versorgung', 'Versorgung / Abnehmer', 'Handel', 'Abnehmer']],
     ['Bewohner', ['Bewohner', 'Bekannte Bewohner', 'Aktuelle Bewohner', 'Bevölkerung', 'Einwohnerzahl',
       'Bekannte Familien', 'Prominente Familien']],
   ];
@@ -112,7 +114,7 @@
     return placeImage(pin, specific || category, []);
   }
 
-  function infoRows(pin, category, label, territory, profile) {
+  function templateRows(pin, category, profile) {
     const authored = (Array.isArray(pin.table) ? pin.table : []).filter(row => text(row?.k));
     const template = root.KartoPinTemplateCatalog?.get(pin.templateId) ? pin.templateId : undefined;
     const preset = root.KartoPinTablePresets.forCategory(category);
@@ -120,12 +122,17 @@
     const authoredKeys = new Set(authored.map(row => fieldKey(row.k)));
     const referenceKeys = new Set(reference.map(row => fieldKey(row.k)));
     const canComplete = authored.every(row => referenceKeys.has(fieldKey(row.k))) || (template && profile.id !== 'place');
-    const rows = [...authored, ...(canComplete ? reference.filter(row => !authoredKeys.has(fieldKey(row.k))) : [])];
+    return [...authored, ...(canComplete ? reference.filter(row => !authoredKeys.has(fieldKey(row.k))) : [])];
+  }
+
+  function infoRows(pin, category, label, territory, profile) {
+    const districtTable = profile.id === 'district' ? territory.districtTable : undefined;
+    const rows = districtTable ?? templateRows(pin, category, profile);
     const under = territory.under;
     const details = [
       { k: 'Name', value: text(pin.title) || 'Unbekannter Ort' },
       { k: 'Typ', value: text(label) },
-      ...(profile.territorialContext ? [{ k: 'Untertan', value: text(under?.name), href: under?.href }] : []),
+      ...(profile.territorialContext && !districtTable ? [{ k: 'Untertan', value: text(under?.name), href: under?.href }] : []),
     ].map(row => {
       const source = rows.find(item => fieldKey(item.k) === fieldKey(row.k));
       return row.k !== 'Untertan' && recorded(source?.v) ? { k: row.k, value: text(source.v) } : {
@@ -134,12 +141,13 @@
       };
     });
     const core = new Set(details.map(row => fieldKey(row.k)));
-    const house = profile.id === 'district' && text(pin.house);
+    const house = profile.id === 'district' && !districtTable && text(pin.house);
     if (house && recorded(house.replace(/^haus\s+/iu, '')) && !rows.some(row => fieldKey(row.k) === 'haus / clan')) {
       details.push({ k: 'Haus / Clan', value: house });
     }
     return [...details, ...rows.filter(row => !core.has(fieldKey(row.k))).map(row => ({
       k: text(row.k), value: recorded(row.v) ? text(row.v) : '',
+      ...(districtTable && row.href ? { href: row.href } : {}),
     }))];
   }
 

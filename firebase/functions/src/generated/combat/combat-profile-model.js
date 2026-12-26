@@ -1,3 +1,4 @@
+import { baseMetres, storedPace, usesCreaturePace } from './combat-pace.js';
 import { normalizeDevelopment } from '../character-development/development-state.js';
 import { projectCombatRuntimeConditions } from './combat-runtime-condition-projection.js';
 import { applyManaVolume } from './combat-mana-volume.js';
@@ -35,7 +36,7 @@ import { materializeInventoryItem } from '../item-definitions/item-definition-re
 import { normalizeItemDefinitionRef } from '../item-definitions/item-definition-model.js';
 import { normalizeEquipmentPreparationCosts } from '../character-equipment/equipment-preparation-costs.js';
 import { getArmorStanceExcess } from './combat-armor-stances.js';
-import { reconcileMartialPositionEffects } from '../combat-styles/martial-position-effects.js';
+import { dodging } from './combat-movement.js';
 import { mergeRollModes } from './combat-roll-mode.js?v=20260906-effect-rolls-v1';
 import { HIT_POINT_VITALITY_VERSION, normalizeHitPointVitality, getStandardHitPointProgression, resolveHitPointProgression, preserveHitPointDeficit } from './combat-hit-point-progression.js?v=20260906-character-vitality-v1';
 import {
@@ -952,7 +953,7 @@ function getLegacyArmor(source) {
 }
 
 export function sanitizeCharacterCombatProfile(value = {}, options = {}) {
-  const source = reconcileMartialPositionEffects(reconcileFrekiTechniques(reconcileClassSpecialManeuvers(reconcileSkjaldrCombatProfile(reconcileClassDamageRevisions(value && typeof value === 'object' ? value : {})))));
+  const source = reconcileFrekiTechniques(reconcileClassSpecialManeuvers(reconcileSkjaldrCombatProfile(reconcileClassDamageRevisions(value && typeof value === 'object' ? value : {}))));
   const sourceAttributes = new Map((Array.isArray(source.attributes) ? source.attributes : [])
     .map(attribute => [getAttributeKey(attribute?.key, ''), attribute]));
   const sourceSaves = new Map((Array.isArray(source.savingThrows) ? source.savingThrows : [])
@@ -1097,7 +1098,7 @@ export function sanitizeCharacterCombatProfile(value = {}, options = {}) {
     combat: {
       ...(normalizeWeaponAttributeOverride(combat.weaponAttributeOverride)
         ? { weaponAttributeOverride: normalizeWeaponAttributeOverride(combat.weaponAttributeOverride) } : {}),
-      movement: normalizeNumber(combat.movement, 9, 0, 999),
+      movement: storedPace(combat.movement),
       initiativeBonus: normalizeNumber(combat.initiativeBonus, 0, -99, 99),
       attackBonus: normalizeNumber(combat.attackBonus ?? source.baseAttackBonus, 0, -99, 99),
       damageBonus: normalizeNumber(combat.damageBonus ?? source.baseDamageBonus, 0, -99, 99),
@@ -1337,9 +1338,9 @@ export function getCombatInitiative(profile = {}) {
     + sumMechanicalModifier(normalized, 'initiative');
 }
 
-export function getCombatMovement(profile = {}) {
+export function getCombatMovement(profile = {}, creature = usesCreaturePace(profile)) {
   const normalized = getCalculationProfile(profile);
-  return resolveHealthWalkingMovement(normalized, normalized.combat.movement + sumMechanicalModifier(normalized, 'movement'));
+  return resolveHealthWalkingMovement(normalized, baseMetres(normalized.combat.movement, creature) + sumMechanicalModifier(normalized, 'movement'));
 }
 
 export function setCharacterHitPointMaximum(profile, maximum, vitalityBonus = getHitPointProgression(profile).vitality) {
@@ -1478,6 +1479,7 @@ export function getSavingThrowRollModes(profile = {}, attributeKey) {
   const normalized = getCalculationProfile(profile);
   const key = getAttributeKey(attributeKey);
   const sources = collectActiveMechanicalSources(normalized);
+  if (key === 'dexterity' && dodging(profile)) sources.push({savingThrowAdvantageAttributes:['dexterity']});
   return sources.flatMap(mechanics => [
     (mechanics.savingThrowAdvantageAttributes || []).includes(key) ? 'advantage' : 'normal',
     (mechanics.savingThrowDisadvantageAttributes || []).includes(key) ? 'disadvantage' : 'normal'
@@ -1630,7 +1632,7 @@ export function resolveCharacterCombatProfile(character = {}, { definitions } = 
     armorClassTotal: totalDefense,
     armorRoutine: getArmorRoutine(profile),
     initiative: getCombatInitiative(profile),
-    movement: getCombatMovement(profile),
+    movement: getCombatMovement(calculation, usesCreaturePace(character)),
     passivePerception: getPassivePerception(calculation),
     weapon: activeWeapon,
     armor: primaryArmor,

@@ -19,6 +19,10 @@ export function replacesRuntimeCondition(condition = {}, incoming = {}) {
 
 export function refreshRuntimeCondition(conditions = [], incoming) {
   if (getActionLockPrevention(conditions, incoming)) return conditions;
+  if (incoming.sourceConditionId === 'base-stable') {
+    conditions = conditions.filter(c => c.presetId !== 'bleeding' && c.periodicDamage?.group !== 'bleeding');
+    incoming = {...incoming, endsOnHealing:true};
+  }
   if (incoming.blockedResource === 'action') incoming = { ...incoming, grantsActionRecovery: true };
   // Recasting one effect by the same caster refreshes it. Manual effects have
   // independent identities and remain explicitly managed by the player.

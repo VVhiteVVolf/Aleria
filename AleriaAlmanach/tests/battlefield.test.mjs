@@ -33,6 +33,24 @@ test('Draig · one metre hexes, actual melee after three metres and a shared bud
   assert.equal(tokenFor(map,'a').x,10);
 });
 
+test('a bubble starts after earlier timers, before its own route, including skipped narration', () => {
+  const map = make();
+  map.lights = [{ x:8, y:6, kind:'torch', seconds:6 }];
+  map.ground.push({ x:9, y:6, kind:'fire', seconds:6 });
+  const turn = beginFieldTurn(map, [
+    { ...order([8]), durationSeconds:4 }, { kind:'action', durationSeconds:2 }, order([9])
+  ], 'a', () => sword);
+  turn.advance(0);
+  let start;
+  turn.advance(2, undefined, () => { start = readField(map); });
+  assert.equal(tokenFor(start,'a').x,8);
+  assert.equal(start.lights.length,0);
+  assert.equal(groundAt(start,{x:9,y:6}), '');
+  assert.equal(tokenFor(map,'a').x,9);
+  assert.deepEqual(turn.movements[1].hazards,[]);
+  assert.equal(turn.spent.get('a'),2);
+});
+
 test('a posted route lists only verified movement and the hazards of its own segment', () => {
   const map = make();
   map.ground.push({x:9, y:6, kind:'fire'});
@@ -43,6 +61,29 @@ test('a posted route lists only verified movement and the hazards of its own seg
   comment.serverValidatedMechanics = true;
   assert.equal(renderFieldMove(comment,0), '');
   assert.match(renderFieldMove(comment,1), /H7 → K7 · Wegkosten 3 m · Feuer/);
+});
+
+test('route preview and submitted steps agree after obstacles, surfaces and elevations change', () => {
+  const map = make(), actor = tokenFor(map,'a');
+  map.metresPerHex = 1.5;
+  map.ground.push({x:8,y:6,kind:'mud'});
+  map.heights.push({x:8,y:6,z:2});
+  const paths = routes(map,actor,9);
+  assert.equal(paths.get('8,6').cost,5);
+  for (const route of paths.values()) {
+    let at = actor, cost = 0;
+    for (const step of route.path) {
+      cost += stepCost(map,at,step,actor.id);
+      at = step;
+    }
+    assert.equal(route.cost,cost);
+  }
+  map.objects.push({x:8,y:6,kind:'wall'});
+  assert.equal(routes(map,actor,9).has('8,6'),false);
+  map.objects.pop();
+  map.ground.pop();
+  map.heights.pop();
+  assert.equal(routes(map,actor,9).get('8,6').cost,1.5);
 });
 
 test('paths price six equal neighbours and difficult terrain, avoid occupied squares and cannot cut a walled corner', () => {

@@ -1,4 +1,5 @@
 import { affinityManaCost, spellManaDiscount } from '../character-development/spell-affinities.js';
+import { withManaDizziness } from './combat-mana-dizziness.js';
 import {
   getAttributeModifier,
   createCombatProfileReadModel,
@@ -96,7 +97,7 @@ export function buildCombatProfileAiSnapshot(character = {}, profile = resolveCh
     dailyResources: profile.resources.filter(resource => resource.recovery === 'day'),
     techniquesAndForms: profile.techniques,
     quirksAndTraits: profile.quirks,
-    conditionsAndEffects: profile.conditions,
+    conditionsAndEffects: withManaDizziness(profile.conditions, profile),
     specialAbilities: profile.abilities,
     magic: {
       ...profile.magic,

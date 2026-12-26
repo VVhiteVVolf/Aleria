@@ -155,6 +155,13 @@
   display: flex;
 }
 
+/* Keep the dialog footer and its close button reachable during a connection notice. */
+body:has(.combat-encounter-overlay.active, .scene-elements-overlay.active) .app-status-toast {
+  inset: max(.65rem, env(safe-area-inset-top)) auto auto .65rem;
+  max-width: min(28rem, calc(100vw - 6rem));
+  box-sizing: border-box;
+}
+
 .scene-time-event-card {
   width: min(760px, 100%);
   max-height: min(92vh, 920px);

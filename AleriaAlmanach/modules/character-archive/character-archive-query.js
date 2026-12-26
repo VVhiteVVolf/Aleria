@@ -1,3 +1,4 @@
+import { getBoundBook, listBoundBookEntries } from '../spell-catalog/gebundene-magie/books.js';
 import { getCharacterArchiveEntrySearchText, getCharacterArchiveKind, normalizeArchiveSearchText } from './character-archive-model.js?v=20260928-equipment-art-v4';
 import { matchesCharacterArchiveKind } from './character-archive-attack-groups.js?v=20260928-equipment-art-v4';
 import { isExplicitCharacterArchiveVariant } from './character-archive-entry-equivalence.js';
@@ -24,9 +25,10 @@ export function createCharacterArchiveIndex(entries = []) {
 export function resolveArchiveCatalogLink(value) {
   const token = String(value ?? '').trim();
   if (!token) return null;
-  const school = getSpellCatalogSchool(token === 'elementarismus' ? 'elemente' : token);
+  const book = getBoundBook(token);
+  const school = book ?? getSpellCatalogSchool(token === 'elementarismus' ? 'elemente' : token);
   if (!school) return getSpellCatalogEntry(token) ? { kind: 'spell', search: token } : null;
-  const entries = listSpellCatalogEntries({ catalog: school.id });
+  const entries = book ? listBoundBookEntries(book) : listSpellCatalogEntries({ catalog: school.id });
   return {
     kind: 'spell', search: school.name,
     catalogEditions: new Map(entries.map(({ id, revision }) => [id, revision]))

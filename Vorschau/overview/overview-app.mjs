@@ -1,5 +1,5 @@
 import '../../shared/handbook/navigation/page-navigation.mjs';
-import { PREPARATION_GROUPS, PREPARATIONS, filterPreparations } from './preparation-catalog.mjs';
+import { PREPARATION_GROUPS, PREPARATIONS, filterPreparations } from './preparation-catalog.mjs?v=20261223-karten';
 import { renderOverview, renderPreparationSections } from './overview-render.mjs';
 
 export function mountPreparationOverview(root) {

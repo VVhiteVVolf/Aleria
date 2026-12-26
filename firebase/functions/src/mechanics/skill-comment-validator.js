@@ -25,6 +25,8 @@ import { ProvidedDiceAdapter } from './provided-dice-adapter.js';
 import { benefitsForTier } from '../generated/herausforderung/herausforderung-rewards.js';
 import { applyHerausforderungRewardToAttempt, herausforderungEffectClaimId } from './herausforderung-rewards.js';
 import { challengeCombatDescriptors, stageHerausforderungCombatBenefits } from './herausforderung-combat-effects.js';
+import { markerReach } from '../generated/battlefield/field-triggers.js';
+import { fieldFromHistory } from '../generated/battlefield/field-state.js';
 import { getChallengeCombatBindingError } from '../generated/herausforderung/herausforderung-combat-context.js';
 import { getActiveCombatEncounter } from '../generated/combat/combat-encounter-model.js';
 import { withResolvedChallengeTarget } from '../generated/herausforderung/herausforderung-target.js';
@@ -214,6 +216,16 @@ export async function validateSkillCommentSegments({
       fail('failed-precondition', 'Die eigene verdeckte Herausforderung kann nicht selbst untersucht werden.');
     }
 
+    if (challenge?.source==='herausforderung') {
+      const source = challengeHistory.find(c=>c.id===challenge.commentId);
+      const field = source?.herausforderung?.activation?.field;
+      const entrant = source?.herausforderungTransaction?.fieldEntrant || source?.herausforderung?.reaction?.actorId;
+      // The reaction to an involuntary entry belongs to the entrant even after a push.
+      if (field && (field.mode!=='enter' || entrant!==actorDescriptor.actorId)) {
+        const error=markerReach(fieldFromHistory(history,encounter),actorDescriptor.actorId,field,encounter);
+        if (error) fail('failed-precondition',error);
+      }
+    }
     const eligibility = challenge && getChallengeCombatBindingError(challenge, encounter, actorDescriptor.actorId);
     if (eligibility) fail('failed-precondition', eligibility);
 

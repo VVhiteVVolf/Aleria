@@ -7,6 +7,7 @@ import { getCombatSupportEquipment } from './combat-support-equipment.js';
 import { getCombatReactionBlock } from './combat-action-permission.js';
 import { getCombatRuleDistance } from './combat-rule-distance.js';
 import { getCombatStoredConditions } from './combat-runtime-condition-projection.js';
+import { withManaDizziness } from './combat-mana-dizziness.js';
 import '../scene-regeneration/scene-regeneration-policy.js';
 
 export const COMBAT_RULE_PHASES = Object.freeze([
@@ -167,7 +168,7 @@ export function sanitizeCombatTriggerRules(value) {
 function entryCollections(profile = {}) {
   return [
     ['quirk', profile.quirks],
-    ['condition', profile.conditions],
+    ['condition', withManaDizziness(profile.conditions, profile)],
     ['ability', profile.abilities],
     ['technique', profile.techniques],
     ['weapon', profile.weapons],

@@ -1,3 +1,4 @@
+import {sessionAccess} from '../scene-elements/field-session.js';
 import { checkFieldBinding, requireFieldDirector } from '../scene-elements/scene-element-field.js';
 import { FieldValue, getFirestore } from 'firebase-admin/firestore';
 import { createHash } from 'node:crypto';
@@ -41,6 +42,7 @@ async function updateHerausforderung({ database, request, metadata, event, entry
   if (!Number.isSafeInteger(expectedRevision) || expectedRevision < 0) fail('invalid-argument', 'Die Bearbeitungsversion fehlt. Bitte die Herausforderung erneut öffnen.');
   const ref = database.collection('comments').doc(commentId);
   await database.runTransaction(async transaction => {
+    await sessionAccess(database,transaction,entryId,request.auth,now,true);
     const snapshot = await transaction.get(ref);
     if (!snapshot.exists) fail('not-found', 'Diese Herausforderung ist nicht mehr verfügbar.');
     const original = snapshot.data();
@@ -101,6 +103,7 @@ export async function commitHerausforderungOperation(request, { database = getFi
   const operationKey = operationId ? 'challenge-' + createHash('sha256').update(request.auth.uid + '\u0000' + operationId).digest('hex') : '';
   const ref = operationKey ? database.collection('comments').doc(operationKey) : database.collection('comments').doc();
   await database.runTransaction(async transaction => {
+    await sessionAccess(database,transaction,entryId,request.auth,now,true);
     if (operationKey) {
       const existing = await transaction.get(ref);
       if (existing.exists) {

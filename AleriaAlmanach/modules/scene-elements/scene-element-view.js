@@ -1,3 +1,4 @@
+import { markerArt } from '../battlefield/field-marker-art.js';
 import { getSceneElementType } from './scene-element-model.js';
 import { sceneElementEscape as escape } from './scene-element-markup.js';
 import { renderChallengeSceneImage } from '../herausforderung/herausforderung-scene-image-ui.js';
@@ -34,7 +35,7 @@ export function collectPublicSceneElements(comments, progress = new Map()) {
     if (comment.serverValidatedMechanics !== true || comment.importedHistoricalMechanics) return [];
     const signal = comment.sceneElementSignal;
     if (signal?.visible && signal.state === 'armed') return [{ id: comment.id, sourceId: signal.id, elementType: signal.elementType,
-      title: signal.title || `${getSceneElementType(signal.elementType).label} untersuchen`, closed: false, comment }];
+      title: signal.field ? 'Auffälligkeit untersuchen' : signal.title || `${getSceneElementType(signal.elementType).label} untersuchen`, closed: false, comment }];
     const event = comment.herausforderung;
     if (!event || !['puzzle', 'danger', 'item'].includes(event.elementType)) return [];
     return [{ id: comment.id, sourceId: comment.id, elementType: event.elementType, title: event.title,
@@ -43,7 +44,12 @@ export function collectPublicSceneElements(comments, progress = new Map()) {
 }
 
 function renderSceneElementButtons(elements, { showTitles = false } = {}) {
-  return elements.map(element => `<button type="button" class="scene-element-rail-button${element.closed ? ' is-complete' : ''}" data-scene-element-action="open" data-scene-element-id="${escape(element.id)}" aria-label="${escape(getSceneElementType(element.elementType).label + ': ' + element.title)}" title="${escape(element.title)}">${renderSceneElementIcon(element.elementType)}${element.closed ? '<em class="scene-element-complete-mark" aria-hidden="true">✓</em>' : ''}<small>${escape(getSceneElementType(element.elementType).label)}</small>${showTitles ? `<span>${escape(element.title)}</span>` : ''}</button>`).join('');
+  return elements.map(element => {
+    const field=element.comment?.sceneElementSignal?.field;
+    const label=field ? 'Untersuchen' : getSceneElementType(element.elementType).label;
+    const icon=field ? markerArt(element.comment.sceneElementSignal.marker==='item'?'inspect':'unknown') : renderSceneElementIcon(element.elementType);
+    return `<button type="button" class="scene-element-rail-button${element.closed ? ' is-complete' : ''}" data-scene-element-action="open" data-scene-element-id="${escape(element.id)}" aria-label="${escape(label + ' · ' + element.title)}" title="${escape(element.title)}">${icon}${element.closed ? '<em class="scene-element-complete-mark" aria-hidden="true">✓</em>' : ''}<small>${escape(label)}</small>${showTitles ? `<span>${escape(element.title)}</span>` : ''}</button>`;
+  }).join('');
 }
 
 export function renderSceneElementSelection(elements) {

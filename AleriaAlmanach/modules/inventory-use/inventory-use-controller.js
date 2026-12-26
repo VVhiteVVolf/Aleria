@@ -1,3 +1,7 @@
+import {useObject} from '../battlefield/field-session-view.js';
+import {fieldFromHistory} from '../battlefield/field-state.js';
+import {canLoot} from '../battlefield/field-fixtures.js';
+import {observerView} from '../battlefield/field-fog.js';
 import { beginCombatContribution } from '../combat/combat-contribution-start.js';
 import { projectSceneCreatureActors } from '../creatures/creature-scene-source.js';
 import { renderInventoryUseComposer, inventoryUseSelection } from './inventory-use-composer.js';
@@ -60,7 +64,15 @@ function mountComposers(context = {}) {
     }
     if (!card || !['consume', 'interact'].includes(String(segment.kind || ''))) return;
     const actor = getActorForSegment(segment, context.selectedCharacterId, actors);
-    card.insertAdjacentHTML('beforeend', renderInventoryUseComposer(segment, actor, deriveSceneItems(globalThis.getCachedCommentsForThread?.(context.threadId) || []), context.edit === true));
+    const history=globalThis.getCachedCommentsForThread?.(context.threadId) || [];
+    const items=deriveSceneItems(history);
+    const field=fieldFromHistory(history);
+    if(field?.enabled&&field.loot.length){
+      const profile=actor&&overlayCombatHitPointState(resolveCombatProfile(actor),deriveCombatStateFromComments(history).get(actor.id));
+      const vision=observerView(field,actor?.id,profile);
+      for(const drop of field.loot)if(!canLoot(field,drop)||!vision.find(drop))items.delete(drop.id);
+    }
+    card.insertAdjacentHTML('beforeend', renderInventoryUseComposer(segment, actor, items, context.edit === true));
   });
 }
 
@@ -183,6 +195,31 @@ document.addEventListener('change', event => {
 document.addEventListener('aleria:item-definitions-changed', () => { if (latestComposerContext) remount(); });
 
 document.addEventListener('click', event => {
+  const nearby=event.target?.closest?.('[data-nearby-loot],[data-nearby-inspect],[data-nearby-fixture]');
+  if (nearby) {
+    const segment=findComposerSegment(nearby);
+    if (!segment || nearby.disabled || segment.storedInventoryUse || latestComposerContext.edit) return;
+    if(nearby.dataset.nearbyFixture){
+      const ctx=latestComposerContext;
+      const actorId=segment.sceneActorId||segment.actorId||ctx.selectedCharacterId;
+      nearby.disabled=true;
+      useObject(ctx.threadId,nearby.dataset.revision,nearby.dataset.nearbyFixture,actorId)
+        .then(result=>{
+          if(globalThis.getCurrentCommentThreadId?.()!==ctx.threadId)return;
+          globalThis.showAppStatus?.(result.text,'success');
+          remount();
+        }).catch(error=>globalThis.showAppStatus?.(error.message,'error'))
+        .finally(()=>{nearby.disabled=false});
+    }else if (nearby.dataset.nearbyInspect) {
+      globalThis.AleriaSceneElements?.openFromField?.(nearby.dataset.nearbyInspect,
+        segment.sceneActorId || segment.actorId || latestComposerContext.selectedCharacterId);
+    } else {
+      Object.assign(segment,{inventorySource:'scene',inventoryItemId:'',sceneItemId:nearby.dataset.nearbyLoot,
+        inventoryOperation:'pickup',inventoryPaymentResource:''});
+      remount();
+    }
+    return;
+  }
   const trigger = event.target?.closest?.('[data-comment-action-icon]');
   if (!trigger) return;
   const segment = findComposerSegment(trigger);

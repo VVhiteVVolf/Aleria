@@ -1,0 +1,115 @@
+/* Self-contained, shared by the workshop and the GM's map dialog. */
+dialog.bf-scale-dialog {
+  --sc-gold: #efc88b; --sc-edge: #514638; --sc-mute: #c0b9ad;
+  padding:0; margin:auto; overflow:hidden; width:min(1400px,96vw); height:min(904px,94dvh);
+  max-width:100vw; max-height:100dvh; color:#f8ecd9; color-scheme:dark;
+  box-sizing:border-box; border:1px solid #937343; border-radius:11px;
+  background:#202226; font:14px/1.35 "Segoe UI",sans-serif; box-shadow:0 12px 80px #000b;
+}
+.bf-scale-dialog[open] { display:grid; grid-template-rows:auto minmax(0,1fr) auto }
+.bf-scale-dialog::backdrop {background:#08090be0}
+.bf-scale-dialog * {box-sizing:border-box}
+.bf-scale-dialog [hidden] {display:none}
+.bf-scale-dialog button {
+  display:flex; align-items:center; justify-content:center; padding:7px 12px; min-height:36px;
+  border:1px solid var(--sc-edge); border-radius:6px; background:#28292c; color:inherit;
+  font:600 13px/1.2 "Segoe UI",sans-serif; cursor:pointer; touch-action:manipulation;
+}
+.bf-scale-dialog button:hover,.bf-scale-dialog button[aria-pressed=true] {border-color:#be9155;color:var(--sc-gold);background:#493827}
+.bf-scale-dialog button:disabled {opacity:.45;cursor:default}
+.bf-scale-dialog button:focus-visible {outline:2px solid #ffd189;outline-offset:1px}
+.bf-scale-dialog small {display:block;color:var(--sc-mute);font:400 12px/1.4 "Segoe UI",sans-serif}
+.sc-heading,.sc-actions {display:flex;align-items:center;padding:11px 18px;gap:10px}
+.sc-heading {justify-content:space-between;border-bottom:1px solid var(--sc-edge);background:linear-gradient(112deg,#482a27,#251d21 62%)}
+.sc-heading small {color:var(--sc-gold);text-transform:uppercase;letter-spacing:.15em;font-size:10px;font-weight:650}
+.sc-heading h2 {margin:2px 0 0;color:#ffedc9;font:700 26px/1 "Handbuch Cormorant",Georgia,serif}
+.sc-heading button {font-size:20px;padding:2px 11px;background:transparent}
+.sc-body {min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 292px}
+.sc-board {position:relative;overflow:hidden;background:radial-gradient(ellipse at center,#594b39,#1d1b1b);cursor:grab;outline:none;touch-action:none;user-select:none;isolation:isolate}
+.sc-board canvas {display:block;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sc-board:active {cursor:grabbing}
+.sc-panel {padding:16px;min-height:0;overflow:auto;overscroll-behavior:contain;border-left:1px solid var(--sc-edge);scrollbar-width:thin}
+.sc-tabs {display:grid;gap:5px}
+.sc-tabs button {text-align:left;gap:10px;justify-content:flex-start;border-color:#393c3f;padding:5px 10px}
+.sc-tabs b {margin-left:auto;font-size:12px;color:var(--sc-gold);font-weight:500;white-space:nowrap}
+.sc-rim,.sc-face {display:block;position:relative;overflow:hidden;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.sc-rim {width:36px;aspect-ratio:.8660254;background:linear-gradient(140deg,#d4ad73,#fff1bc,#a56a32);flex:none}
+.sc-face {position:absolute;inset:5%;background:radial-gradient(#705237,#1c1b19 86%)}
+.sc-face img {position:absolute;display:block;top:0;left:0;max-width:none;max-height:none;width:100%;height:100%;object-fit:cover;pointer-events:none}
+[data-face=gawain] img {object-position:50% 5%}
+[data-face=barbas] img {width:865%;height:970%;top:-5%;left:-4%;object-fit:fill;image-rendering:pixelated}
+[data-face=troll] img {filter:brightness(1.38)}
+[data-face=giant] img,[data-face=troll] img {width:170%;height:220%;left:-35%;object-position:center top}
+[data-face=bear] img {width:175%;height:157%;object-position:0 18%;top:-12%}
+.sc-board .sc-piece,.sc-board .sc-piece[aria-pressed=true] {
+  position:absolute;transform:translate(-50%,-50%);margin:0;padding:0;border:0;border-radius:0;
+  background:none;min-width:32px;min-height:32px;cursor:move;touch-action:none;overflow:visible;
+  filter:drop-shadow(0 1px 3px #000b);color:white;
+}
+.sc-piece .sc-rim {width:var(--diameter);background:#ead3ac}
+.sc-piece[aria-pressed=true] {z-index:2;filter:drop-shadow(0 0 5px #ffae46)}
+.sc-piece[aria-pressed=true] .sc-rim {background:#ffd163}
+.sc-piece[aria-pressed=true] .sc-face {inset:7%}
+.sc-caption {position:absolute;top:calc(50% + var(--diameter)*.57);padding:2px 5px;border-radius:3px;background:#1a110de6;font:600 12px/1.2 "Segoe UI",sans-serif;pointer-events:none}
+.sc-piece[aria-pressed=true] .sc-caption {color:#ffd184}
+.sc-compact .sc-caption {display:none}
+.sc-board [data-size-grip] {position:absolute;z-index:3;transform:translate(-50%,-50%);cursor:ew-resize;touch-action:none;border-radius:50%;min-height:31px;width:31px;padding:0;box-shadow:0 1px 6px #000c;font-size:18px}
+.sc-board [data-size-grip]::before {content:"";position:absolute;right:100%;top:50%;height:2px;width:calc(var(--tail) - 13px);background:#f8c770;box-shadow:0 1px 2px #281907}
+.sc-board [data-size-grip],.sc-actions [data-scale=apply] {background:linear-gradient(#ffdaa1,#d29b4d);border-color:#ffe4a8;color:#281609}
+.sc-zoom,.sc-board :is([data-scale=arrange],[data-scale=pan]) {display:flex;position:absolute;z-index:5;bottom:10px;box-shadow:0 2px 8px #0006}
+.sc-zoom {left:10px;gap:2px}
+.sc-board :is([data-scale=arrange],[data-scale=pan]) {right:10px}
+.bf-scale-dialog .sc-board [hidden] {display:none}
+.sc-zoom button,.sc-board :is([data-scale=arrange],[data-scale=pan]) {background:#19191bec}
+.sc-board.sc-shift {cursor:move}
+.sc-modes {display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-bottom:12px}
+.sc-axis {display:grid;grid-template-columns:1fr auto;align-items:center;margin-top:16px}
+.sc-axis output {color:var(--sc-gold);font-variant-numeric:tabular-nums}
+.sc-axis .sc-adjust {grid-column:1/-1}
+.sc-axis input {width:100%;margin:0}
+.sc-alignment>button {margin:10px 0;width:100%}
+.sc-panel section {margin:0 0 12px;padding:0;background:transparent;border:0}
+.sc-panel section>p:first-child {margin:0}
+.sc-sizing .sc-toggle+label {display:block}
+.sc-adjust,.sc-toggle {display:flex;align-items:center;gap:9px}
+.sc-adjust {margin:6px 0}
+.sc-toggle {margin:12px 0;cursor:pointer;font-size:13px}
+.sc-panel input {accent-color:#e1b06a}
+.sc-toggle input[type=checkbox] {width:32px;height:18px;margin:0}
+.sc-adjust input {min-width:0;flex:1}
+.sc-adjust button {font-size:18px;min-width:37px;padding:4px}
+.sc-readout {padding:13px 0;margin:0 0 14px;border-block:1px solid #48433c}
+.sc-readout strong {display:block;color:var(--sc-gold);font:700 24px/1.2 "Handbuch Cormorant",Georgia,serif}
+.sc-panel p {font:400 13px/1.45 "Segoe UI",sans-serif;margin:12px 0 0;color:#d9cebe}
+.sc-actions {justify-content:flex-end;flex-wrap:wrap;border-top:1px solid var(--sc-edge);background:#1c1e22}
+.sc-actions [role=status] {margin-right:auto;font-size:12px;color:var(--sc-gold);flex:1}
+@media(max-width:740px) and (orientation:portrait){
+  dialog.bf-scale-dialog {width:100vw;height:100dvh;border:0;border-radius:0}
+  .sc-heading,.sc-actions {padding:8px 10px;gap:5px}
+  .sc-heading h2 {font-size:22px}
+  .sc-body {grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) min(39dvh,310px)}
+  .sc-panel {padding:9px 10px;border:0;border-top:1px solid var(--sc-edge)}
+  .sc-tabs {grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+  .sc-tabs button {flex-direction:column;gap:3px;padding:4px 0;font-size:12px}
+  .sc-tabs small {display:none}
+  .sc-tabs b {margin:0;font-size:10px}
+  .sc-tabs .sc-rim {width:28px}
+  .sc-readout {display:flex;align-items:center;justify-content:space-between;padding:6px 0;margin-bottom:6px}
+  .sc-readout strong {font-size:19px}
+  .sc-toggle {margin:7px 0}
+  .sc-modes {margin-bottom:7px}
+  .sc-axis {margin-top:7px}
+  .sc-axis .sc-adjust {margin:2px 0}
+  .sc-alignment>button {margin:5px 0}
+  .sc-zoom button,.sc-board [data-scale=pan] {padding-inline:8px;font-size:12px}
+  .sc-actions button {flex:1;padding:5px;font-size:12px}
+  .sc-actions [role=status]:empty {display:none}
+  .sc-actions [role=status] {flex-basis:100%}
+}
+@media(max-height:520px) and (orientation:landscape){
+  dialog.bf-scale-dialog {height:100dvh;width:100vw;border:0;border-radius:0}
+  .sc-body {grid-template-columns:minmax(0,1fr) min(265px,39vw)}
+  .sc-heading,.sc-actions {padding:4px 10px}
+  .sc-heading small {display:none}
+  .sc-heading h2 {font-size:21px}
+}

@@ -14,7 +14,7 @@ export const BODY_TRAIT_DEFINITIONS = [
  ['breitschultrig','Breitschultrig','Breite Schultern und kräftiger Oberkörper; +1 auf Athletik. Schulterbreite beeinträchtigt nicht automatisch die Feinmotorik.',{skillModifiers:[skill('Athletik',1)]},1],
  ['sehnig','Sehnig','Drahtiger Körper mit kräftigen Sehnen; +1 auf Athletik und Akrobatik.',{skillModifiers:[skill('Athletik',1),skill('Akrobatik',1)]},1],
  ['gelenkig','Gelenkig','Große Beweglichkeit; +2 auf Akrobatik und +1 auf Fingerfertigkeit.',{skillModifiers:[skill('Akrobatik',2),skill('Fingerfertigkeit',1)]},2],
- ['steife-gelenke','Steife Gelenke','Eingeschränkte Gelenkbeweglichkeit erschwert flinke Manöver und rasches Reagieren: −2 auf Akrobatik und −1 Initiative.',{initiative:-1,skillModifiers:[skill('Akrobatik',-2)]},-2],
+ ['steife-gelenke','Steife Gelenke','Die eingeschränkte Beweglichkeit erschwert schnelle Schritte und Sprünge. −2 m Bewegung und −2 auf Akrobatik.', { movement: -2, skillModifiers: [skill('Akrobatik', -2)] },-2],
  ['scharfe-augen','Scharfe Augen','+2 auf Wahrnehmung und zusätzlich +1 passive Wahrnehmung. Die passive Wahrnehmung steigt dadurch insgesamt um 3.',{skillModifiers:[skill('Wahrnehmung',2)],passivePerception:1},2],
  ['schwerhoerig','Schwerhörig','Eingeschränktes Hörvermögen; −2 auf Wahrnehmung. Der gespeicherte Abzug ist ein allgemeiner Probenabzug.',{skillModifiers:[skill('Wahrnehmung',-2)]},-1],
  ['eiserne-lunge','Eiserne Lunge','Kräftige Lunge und große Ausdauer; +1 auf KON-Rettungswürfe und +1 auf Athletik.',{saveAttributeModifiers:[{attributeKey:'constitution',bonus:1}],skillModifiers:[skill('Athletik',1)]},2],

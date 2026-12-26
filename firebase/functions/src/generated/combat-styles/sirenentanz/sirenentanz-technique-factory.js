@@ -88,7 +88,7 @@ export function createSirenentanzTechnique(classId, spec) {
     weapon.ranged ? 'Passende Munition bzw. einsatzbereite Wurfwaffe; Nachladen bleibt erforderlich.' : '',
     spec.requirement || ''].filter(Boolean).join(' · ');
   return reviseMartialPositionEntry({
-    id, name: spec.name, combatStyleId: styleId, combatStyleFormId: form.id,
+    id, name: spec.name, ...(spec.disruptPosition ? { fieldMotion: { pull: 2 } } : {}), combatStyleId: styleId, combatStyleFormId: form.id,
     trainingForm: `${styleName} · ${form.name}`, minimumLevel: spec.level,
     category: spec.noDamage ? 'support' : 'technique', status: 'confirmed', active: false, live: false,
     description: spec.description, effect: spec.effect, activationType: costs[0].resourceId,

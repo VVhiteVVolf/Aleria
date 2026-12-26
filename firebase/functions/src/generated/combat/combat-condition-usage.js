@@ -1,5 +1,6 @@
 // Conditional combat benefits are evaluated at the actual attack, never folded
 // into a figure's permanent modifiers. Snapshots remain owned by combat replay.
+import { dodgesAttack } from './combat-movement.js';
 import { mergeRollModes } from './combat-roll-mode.js';
 
 export function validateConditionUsage(value, mechanics = {}) {
@@ -25,6 +26,7 @@ function conditions(profile) {
 export function getConditionUsageBenefits(actor, target, { attackIndex = 0, enabled = true, startedAction } = {}) {
   const result = { attack: 0, armorClass: 0, rollModes: [], actorIds: [], targetIds: [] };
   if (!enabled) return result;
+  if (dodgesAttack(target, actor)) result.rollModes.push('disadvantage');
   const actorId = String(actor.characterId || actor.id || '');
   for (const [profile, role] of [[actor, 'actor'], [target, 'target']]) {
     const carryIds = new Set(startedAction?.conditionUsage?.actorConditionIds || []);

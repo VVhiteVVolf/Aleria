@@ -5,6 +5,7 @@ import { COMBAT_STATUS_PRESETS, STATUS_MODIFIERS, STATUS_ROLL_MODES } from './co
 import { getActionLockPrevention } from '../combat/combat-action-lock-recovery.js';
 import { getPhysicalConditionProtection } from '../combat/combat-condition-protection.js';
 import { refreshRuntimeCondition } from '../combat/combat-condition-lifecycle.js';
+import { withManaDizziness } from '../combat/combat-mana-dizziness.js';
 
 export const STATUS_DURATIONS = Object.freeze([
   ['actor-comments', 'Eigene Beiträge'], ['scene-comments', 'Szenenbeiträge'],
@@ -58,6 +59,7 @@ export function formatSceneDurationLeft(model) {
 }
 
 export function formatStatusDuration(condition = {}) {
+  if (condition.resourceBound) return condition.duration;
   if (condition.durationModel?.expiresAt === 'actor-start') return 'Bis zum Beginn des nächsten eigenen Beitrags';
   if (condition.usage) return condition.usage.scope === 'attack' ? 'Nächster passender Angriff' : 'Nächste passende Kampfaktion';
   if (condition.berserk) return `Bis Kampfende / ruhiger eigener Post · Rettung ${Number(condition.berserk.survivalCharges) > 0 ? '1/1' : '0/1'}`;
@@ -74,8 +76,9 @@ export function formatStatusDuration(condition = {}) {
 }
 
 export function getCombatConditionGroups(profile = {}) {
-  const temporaryIds = new Set((profile.temporaryConditions || []).map(condition => condition.id));
-  const conditions = [...new Map([...(profile.conditions || []), ...(profile.temporaryConditions || [])]
+  const temporary = withManaDizziness(profile.temporaryConditions, profile);
+  const temporaryIds = new Set(temporary.map(condition => condition.id));
+  const conditions = [...new Map([...(profile.conditions || []), ...temporary]
     .map(condition => [condition.id, condition])).values()].filter(condition => condition.active !== false);
   return {
     temporary: conditions.filter(condition => temporaryIds.has(condition.id)),

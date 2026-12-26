@@ -1,3 +1,5 @@
+import { maneuverDescription } from '../combat-styles/martial-motion-text.js';
+import { getBoundLearning, spellLearningIssue } from './bound-learning.js';
 import { getMagicTraitCategory } from './development-magic-traits.js';
 import { affinityManaCost, spellManaDiscount } from './spell-affinities.js';
 import { getDevelopmentAttackCatalog, getDevelopmentAttackCost, isOwnDevelopmentClass } from './development-purchases.js';
@@ -32,12 +34,14 @@ function attackChoices(profile, plan, { curriculum = plan.purchaseClass } = {}) 
     const prior = offers.get(technique.id);
     const cost = getDevelopmentAttackCost(profile, entry, plan.development);
     if (prior && !chosen && (prior.chosen || prior.cost <= cost)) continue;
+    const text = maneuverDescription(technique);
     offers.set(technique.id, {
       id, kind: 'purchase', name: technique.name, chosen, cost, own, level: minimumLevel,
       icon: technique.icon || getCombatTechniqueIconSource(technique),
       group: entry.formName, meta: `${entry.className} · ${entry.formName} · ab ${minimumLevel}`,
-      description: technique.description || technique.notes,
-      details: [technique.effect, technique.requirements && `Voraussetzungen · ${technique.requirements}`],
+      description: text.description || technique.notes,
+      details: [text.effect, text.mapRule && 'Kampfkarte · ' + text.mapRule, text.maplessRule && 'Ohne Karte · ' + text.maplessRule,
+        technique.requirements && `Voraussetzungen · ${technique.requirements}`].filter(Boolean),
       warning: minimumLevel > plan.targetLevel ? 'Zielstufe zu niedrig. Abwählen oder Stufe erhöhen.' : ''
     });
   }
@@ -48,15 +52,21 @@ function spellChoices(profile, plan) {
   const discount = spellManaDiscount(profile, plan.traitIds);
   const mastered = new Set(plan.development.schoolIds);
   const selected = new Set(plan.spellIds);
-  return getDevelopmentSpellCatalog().flatMap(entry => {
-    const { cost, known } = getDevelopmentLearningStatus(profile, 'spell', entry);
+  const binding = getBoundLearning(profile, plan.development.schoolIds, plan.targetLevel);
+  return getDevelopmentSpellCatalog({ includeBound: Boolean(binding) }).flatMap(entry => {
+    const { cost, known, paid } = getDevelopmentLearningStatus(profile, 'spell', entry);
     if (known) return [];
+    const warning = spellLearningIssue(entry, binding, paid);
+    if (warning && !selected.has(entry.id)) return [];
+    const book = binding?.paths.get(entry.id);
     const saving = discount(entry);
     const mana = affinityManaCost(getSpellManaCost(entry.level), saving);
     return [{
       id: entry.id, kind: 'spell', name: entry.name, icon: entry.icon, cost, chosen: selected.has(entry.id),
-      group: entry.schoolId, mastered: mastered.has(entry.schoolId), level: entry.level, category: entry.role,
-      meta: `${entry.school} · Grad ${entry.level} · ${mana} ${profile.magic?.manaResourceId === 'pact-points' ? 'Paktpunkte' : 'Mana'}${saving ? ' · Affinität' : ''}`,
+      warning, group: book && entry.schoolId === binding?.base.id ? book.id : entry.schoolId,
+      path: book?.id, mastered: binding ? Boolean(book?.patron) : mastered.has(entry.schoolId),
+      level: entry.level, category: entry.role,
+      meta: `${book ? (book.patron ? book.name : 'Basis') + ' · ' : ''}${entry.school} · Grad ${entry.level} · ${mana} ${profile.magic?.manaResourceId === 'pact-points' ? 'Paktpunkte' : 'Mana'}${saving ? ' · Affinität' : ''}`,
       description: entry.summary || entry.role, details: [entry.description, entry.limits, [entry.range, entry.duration,
         entry.concentration && 'Konzentration'].filter(Boolean).join(' · '), entry.requirements, entry.example]
     }];
@@ -108,7 +118,7 @@ export function filterLearningChoices(rows, filters) {
   return rows.filter(row => {
     if (filters.status === 'selected' && !row.chosen) return false;
     if (filters.status === 'available' && row.chosen) return false;
-    if (filters.school === 'mastered' ? !row.mastered : filters.school && filters.school !== row.group) return false;
+    if (filters.school === 'mastered' ? !row.mastered : filters.school && filters.school !== row.path && filters.school !== row.group) return false;
     if (filters.grade && Number(filters.grade) !== row.level) return false;
     if (filters.category && filters.category !== row.category) return false;
     if (filters.group && filters.group !== row.group) return false;
@@ -125,7 +135,7 @@ export function filterLearningChoices(rows, filters) {
 
 export function selectedLearningNames(plan, profile) {
   const selected = new Set([...(plan.spellIds || []), ...(plan.abilityIds || [])]);
-  const names = selected.size ? [...getDevelopmentSpellCatalog(), ...getDevelopmentAbilityCatalog()]
+  const names = selected.size ? [...getDevelopmentSpellCatalog({ includeBound: true }), ...getDevelopmentAbilityCatalog()]
     .filter(entry => selected.has(entry.id)).map(entry => entry.name) : [];
   for (const [id, rank] of Object.entries(plan.skillRanks || {})) {
     const skill = profile.skills?.find(entry => entry.id === id);

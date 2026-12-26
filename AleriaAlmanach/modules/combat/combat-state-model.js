@@ -1,3 +1,4 @@
+import { refreshMovementActions } from './combat-base-actions.js';
 import { withGodMode } from './combat-god-mode.js';
 import { beginCombatContribution } from './combat-contribution-start.js';
 import { getCombatPhaseBoundary, getCombatPhaseClock, getCombatPhaseEvent } from '../combat-phase-counter/combat-phase-model.js';
@@ -11,6 +12,7 @@ import { applyDismountSnapshots } from './combat-support-equipment.js';
 import { getLightAttackDamageModifier } from './combat-technique-damage.js';
 import { applyCombatDamage, normalizeCombatHitPointState } from './combat-hit-point-state.js';
 import { manaAfterVolumeChange } from './combat-mana-volume.js';
+import { withManaDizziness } from './combat-mana-dizziness.js';
 import { resetCommentScopedResources, getActionPaymentCosts } from './combat-action-economy.js?v=20260905-resource-balance-v2';
 import { applyCriticalConsequencesForComment, capCriticalResources } from '../combat-critical/combat-critical-model.js';
 import { sceneItemEvents, applySceneItemEvent, applyDroppedWeaponsToStates } from '../scene-items/scene-items-model.js';
@@ -201,6 +203,10 @@ export function getResolutionTargetChannelingState(resolution = {}) {
 }
 
 function getStoredResolutions(comment = {}) {
+  if (comment.serverValidatedMechanics===true && !comment.importedHistoricalMechanics &&
+      comment.fieldExploration?.validatedBy==='commitSceneElement' && Array.isArray(comment.battlefieldMoves)) {
+    return comment.battlefieldMoves.flatMap(move=>move.exposures||[]);
+  }
   if (Array.isArray(comment.commentSegments)) {
     return comment.commentSegments
       .flatMap(segment => Array.isArray(segment?.combatResolutions)
@@ -516,8 +522,8 @@ export function overlayCombatHitPointState(profile = {}, state = null) {
     specialAbilities: Array.isArray(abilities) ? abilities.map(ability => ({ ...ability })) : [],
     naturalRollPolicy: statEffects.naturalRollPolicy,
     temporaryConditions,
-    conditionsAndEffects: [...getCombatStoredConditions({ conditions: profile.aiSnapshot.conditionsAndEffects || [],
-      temporaryConditions: profile.temporaryConditions || [] }), ...temporaryConditions],
+    conditionsAndEffects: withManaDizziness([...getCombatStoredConditions({ conditions: profile.aiSnapshot.conditionsAndEffects || [],
+      temporaryConditions: profile.temporaryConditions || [] }), ...temporaryConditions], { magic: profile.magic, resources }),
     skills: (profile.aiSnapshot.skills || []).map(skill => {
       const delta = statEffects.skills.find(entry => entry.id === skill.id);
       return { ...skill, total: Number(skill.total || 0) + (delta?.delta || 0),
@@ -533,7 +539,7 @@ export function overlayCombatHitPointState(profile = {}, state = null) {
     concentration: state.concentration || null,
     channeling: state.channeling || null
   } : profile.aiSnapshot;
-  return {
+  return refreshMovementActions(profile, {
     ...profile,
     droppedWeapons: state.droppedWeapons || [],
     ...(state.supportEquipment?.mountId === '' && profile.combat?.mounted
@@ -579,7 +585,7 @@ export function overlayCombatHitPointState(profile = {}, state = null) {
       temporary: normalized.temporary,
       maximumOverride: profile.hitPoints.maximumOverride
     } : profile.hitPoints
-  };
+  });
 }
 
 export function getCombatPersistenceKey(persistence = {}) {

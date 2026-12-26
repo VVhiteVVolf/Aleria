@@ -2,7 +2,7 @@ import { applyCombatDamage, normalizeCombatHitPointState } from './combat-hit-po
 import { applyBerserkSurvival } from './combat-berserk-state.js';
 import { consumeDamageGuard } from './combat-damage-guard.js';
 import { resolveEquipmentDamageProtection } from '../character-equipment/equipment-damage-protection.js';
-import { applyRegenerationFireExposure, applyTenebriumExposure } from './combat-creature-traits.js';
+import { applyRegenerationFireExposure, applyTenebriumExposure, isMagicalCreature } from './combat-creature-traits.js';
 import { normalizeConditionDuration, normalizeRuntimeCondition } from './combat-condition-duration.js?v=20260906-character-vitality-v1';
 import { getCombatStoredConditions } from './combat-runtime-condition-projection.js';
 
@@ -142,6 +142,10 @@ function affinityMatches(affinity, kinds, magical) {
 
 export function resolveDamageResponse(profile = {}, { damageType = 'physisch', magical = false, weaponMaterial = '', conditions } = {}) {
   if (profile.godMode) return { response:'immune', multiplier:0, sources:[{source:'GOD-Modus',response:'immune'}] };
+  // One material weakness replaces the ordinary physical affinity for this
+  // strike. Existing vulnerability cannot double the same blow a second time.
+  if (weaponMaterial === 'tenebrit' && isMagicalCreature(profile))
+    return { response:'vulnerable', multiplier:2, sources:[{source:'Tenebrit',damageType:'tenebrit',response:'vulnerable'}] };
   const conditionSources = conditions == null ? profile.conditions || [] : [...getCombatStoredConditions(profile), ...conditions];
   const traitAffinities = [...(profile.quirks || []), ...conditionSources].filter(q => q.active !== false)
     .flatMap(q => (q.mechanics?.damageAffinities || []).map(a => ({ ...a, source: q.name })));
@@ -175,7 +179,11 @@ export function applyTypedCombatDamage(state = {}, amount = 0, profile = {}, opt
     { reductionBypass: Math.max(0, bypass - (guarded.bypassedReduction || 0)), magical: options.magical === true });
   const bypassed = (guarded.bypassedReduction || 0) + (equipmentProtection.bypassedReduction || 0);
   const protectedAmount = Math.max(0, adjusted - guarded.reduction - equipmentProtection.reduction);
-  const applied = applyBerserkSurvival(applyCombatDamage(state, protectedAmount), guarded.conditions);
+  const loss = applyCombatDamage(state, protectedAmount);
+  const bound = loss.defeated && profile.encounterTags?.includes('tenebrit-gebunden') && options.weaponMaterial !== 'tenebrit';
+  const applied = applyBerserkSurvival(bound
+    ? { ...applyCombatDamage(state, loss.absorbedByTemporary + loss.before.current - 1), protectedByMaterial:true }
+    : loss, guarded.conditions);
   const fireState = applyRegenerationFireExposure(applied.conditions, profile, damageKind(options.damageType), protectedAmount, applied.after.temporary);
   return { ...applied, ...(bypassed ? { bypassedReduction: bypassed } : {}), ...(equipmentProtection.reduction > 0 ? { equipmentProtection } : {}),
     conditions: applyTenebriumExposure(fireState, profile, [damageKind(options.damageType), options.weaponMaterial], protectedAmount),

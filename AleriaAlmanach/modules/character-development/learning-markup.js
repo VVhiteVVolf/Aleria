@@ -1,3 +1,4 @@
+import { getBoundLearning } from './bound-learning.js';
 import { MAGIC_TRAIT_GROUPS } from './development-magic-traits.js';
 import { renderCharacterSkillIcon } from '../characters/character-skill-icons.js';
 import { getDevelopmentAttackCatalog, isOwnDevelopmentClass } from './development-purchases.js';
@@ -29,17 +30,31 @@ export function renderLearningBrowser() {
   </section>`;
 }
 
-function schoolChoices(plan) {
-  const active = new Set(plan.development.schoolIds);
-  return `<fieldset class="learning-schools"><legend>Beherrschte Schulen</legend>
-    <div>${getDevelopmentSchoolCatalog().map(({ id, name, icon }) =>
-      `<label><input type="checkbox" data-development-school="${esc(id)}"${active.has(id) ? ' checked' : ''}><img src="${esc(icon)}" alt=""><span>${esc(name)}</span></label>`
-    ).join('')}</div>
-    <small>Markierte Schulen stehen zuerst. Alle Zauber bleiben wählbar.</small>
+function bindingChoices({ base, domains, domain, highestGrade }) {
+  const choices = domains.map(book => [book.id, book.name + ' · ' + book.domain]);
+  return `<fieldset class="learning-schools learning-binding"><legend>${esc(base.name)}</legend>
+    <div><span class="learning-base"><img src="${esc(base.icon)}" alt="">Basis · ${highestGrade ? 'Bis Grad ' + highestGrade : 'Zaubertricks'}</span>
+    <label>Domäne <select data-development-domain="${base.id}">
+      ${options([['', 'Ohne Domäne'], ...choices], domain?.id || '')}
+    </select></label></div>
+    <small>Wähle deine Gottheit, um ihre Domäne freizuschalten. Die Basis bleibt verfügbar. Gemeinsame Zauber lernst du einmal.</small>
   </fieldset>`;
 }
 
-function fieldFilters(tab, profile, plan, rows) {
+function schoolChoices(plan, binding) {
+  const active = new Set(plan.development.schoolIds);
+  const schools = `<fieldset class="learning-schools"><legend>Beherrschte Schulen</legend>
+    <div>${getDevelopmentSchoolCatalog().map(({ id, name, icon }) =>
+      `<label><input type="checkbox" data-development-school="${esc(id)}"${active.has(id) ? ' checked' : ''}><img src="${esc(icon)}" alt=""><span>${esc(name)}</span></label>`
+    ).join('')}</div>
+    <small>${binding ? 'Hier kannst du zusätzlich erlernte weltliche Schulen angeben.' : 'Markierte Schulen stehen zuerst. Alle gelehrten Schulen bleiben wählbar.'}</small>
+  </fieldset>`;
+  if (!binding) return schools;
+  return bindingChoices(binding) + `<details class="learning-extra-schools">
+    <summary>Weitere gelehrte Schulen (${binding.schools.size})</summary>${schools}</details>`;
+}
+
+function fieldFilters(tab, profile, plan, rows, binding) {
   if (tab === 'attack') {
     const classes = new Map(getDevelopmentAttackCatalog().map(e => [e.curriculumId, e.className]));
     return filterSelect('curriculum', 'Klasse', [['own','Eigene Klasse'], ['', 'Alle Klassen'], ['selected','Gewählte Käufe'], ...classes],
@@ -47,8 +62,14 @@ function fieldFilters(tab, profile, plan, rows) {
       + filterSelect('group', 'Kampfform', [['', 'Alle Formen'], ...[...new Set(rows.map(r => r.group))].sort().map(g => [g,g])]);
   }
   if (tab === 'spell') {
-    return filterSelect('school', 'Schule', [['','Alle Schulen'], ['mastered', 'Meine Schulen'], ...getDevelopmentSchoolCatalog().map(s => [s.id,s.name])])
-      + filterSelect('grade','Grundgrad', [['','Alle Grade'], ...Array.from({ length: 11 }, (_, i) => [String(i), i ? `Grad ${i}` : 'Grad 0 · Trick'])])
+    const paths = binding ? [[binding.base.id, 'Basis']] : [['mastered', 'Meine Schulen']];
+    if (binding?.domain) paths.push([binding.domain.id, 'Domäne · ' + binding.domain.name]);
+    for (const school of getDevelopmentSchoolCatalog()) {
+      if (!binding || binding.schools.has(school.id)) paths.push([school.id, school.name]);
+    }
+    const highestGrade = binding?.highestGrade ?? 10;
+    return filterSelect('school', binding ? 'Verzeichnis' : 'Schule', [['', binding ? 'Alle Zauber' : 'Alle Schulen'], ...paths])
+      + filterSelect('grade','Grundgrad', [['','Alle Grade'], ...Array.from({ length: highestGrade + 1 }, (_, i) => [String(i), i ? `Grad ${i}` : 'Grad 0 · Trick'])])
       + filterSelect('category','Wirkung', [['','Alle Wirkungen'], ...[...new Set(rows.map(r => r.category))].sort().map(c => [c,c])]);
   }
   if (tab === 'ability') return filterSelect('group', 'Art', [
@@ -58,16 +79,17 @@ function fieldFilters(tab, profile, plan, rows) {
 }
 
 export function renderLearningFilters(tab, profile, plan, rows) {
+  const binding = tab === 'spell' && getBoundLearning(profile, plan.development.schoolIds, plan.targetLevel);
   const help = {
     attack: 'Das Angebot richtet sich nach der Zielstufe. Ausrüstung und weitere Voraussetzungen zählen beim Einsatz.',
     spell: 'Der Grundgrad bestimmt den Kaufpreis. Höhere Formen sind enthalten. Mana wird erst beim Wirken verbraucht.',
     ability: 'Talente und passive Fähigkeiten sind auch bei den Traits zu finden. Deine Auswahl zählt nur einmal.',
     skill: 'Ausbildung und Expertise kosten je einen Punkt pro neuem Rang. Die bisherige Grundausbildung bleibt erhalten.'
   };
-  return `${tab === 'spell' ? schoolChoices(plan) : ''}
+  return `${tab === 'spell' ? schoolChoices(plan, binding) : ''}
     <div class="learning-filters">
       <label class="learning-search"><span>Suche</span><input type="search" data-learning-filter="search" maxlength="120" placeholder="Name oder Wirkung …"></label>
-      ${fieldFilters(tab, profile, plan, rows)}
+      ${fieldFilters(tab, profile, plan, rows, binding)}
       ${filterSelect('status','Auswahl',[['','Alle Angebote'],['selected','Ausgewählt'],['available','Nicht ausgewählt']])}
       ${filterSelect('sort','Sortieren',[['','Empfohlen'],['price','Preis aufsteigend'],['name','Name A–Z']])}
       <button type="button" data-learning-reset>Zurücksetzen</button>

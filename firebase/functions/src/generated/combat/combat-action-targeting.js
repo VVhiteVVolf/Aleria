@@ -7,6 +7,7 @@ export function isSelfTargetAction(action = {}) {
 }
 
 export function actionAllowsSelfTarget(action = {}) {
+  if (['base','torch'].includes(action?.kind)) return isSelfTargetAction(action);
   if (isSelfTargetAction(action)) return true;
   const effects = Array.isArray(action?.effects) ? action.effects : [];
   return effects.length > 0 && !effects.some(effect => effect.target !== 'self' && ['damage', 'debuff'].includes(effect.type));

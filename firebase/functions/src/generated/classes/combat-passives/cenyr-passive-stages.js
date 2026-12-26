@@ -26,7 +26,7 @@ export const CENYR_PASSIVE_STAGES = Object.freeze({
     ["Gedeckter Auszug","Eine eigene Bogendeckung kann die Schusslinie ebenfalls vorbereiten."],
     ["Geduldiger Schuss","Ein Langer Ansitz nutzt dieselbe Sicherheit gegen einen vorhandenen Stellungsabzug."],
     ["Deckung des Jägers","Beim jagenden Drachen kann auch eine gedeckte Kurzschwert- oder Dolchtechnik den folgenden Bogenschuss vorbereiten."],
-    ["Geordneter Rückzug","Nach dem ersten Treffer aus vorbereiteter Schusslinie erhält der nächste gegnerische Waffenangriff −1."],
+    ["Geordneter Rückzug","Der erste Treffer aus vorbereiteter Schusslinie gewährt auf der Karte +2 m Bewegung bis zum Ende des nächsten eigenen Beitrags. Ohne Karte erhält der nächste gegnerische Waffenangriff −1."],
     ["Aus der Verfolgungslinie","Der vorbereitete Schuss kann nach Verstummender Spur auch im nächsten eigenen Beitrag erfolgen."],
     ["Der gewählte Schuss","Ein vorbereiteter Schuss des lauernden oder jagenden Drachen behandelt die Zielabwehr höchstens um 1 niedriger."],
   ],

@@ -1,3 +1,5 @@
+import { maneuverDescription } from '../combat-styles/martial-motion-text.js';
+import { baseMetres, paceFromMetres, usesCreaturePace } from '../combat/combat-pace.js';
 import { characterIconThumbnail } from '../combat/character-icon-art.js';
 import { refreshLearningBrowser } from '../character-development/learning-browser.js';
 import { renderAttributeIcon } from '../skill-checks/attribute-icon-registry.js?v=20261015-check-options-v1';
@@ -474,7 +476,7 @@ function renderDerivedStats(profile) {
       <article><span>TP aktuell</span><strong><input type="number" min="0" max="9999" data-combat-path="hitPoints.current" value="${profile.hitPoints.current ?? ''}" placeholder="—"> <i>/</i> <b data-combat-derived="maximum-hit-points">—</b></strong><small>Temporär <input type="number" min="0" max="9999" data-combat-path="hitPoints.temporary" value="${profile.hitPoints.temporary}"></small></article>
       <article><span>Rüstungsklasse</span><strong data-combat-derived="armor-class">10</strong><small data-combat-derived="armor-routine-short">Rüstung + Geschick + Effekte</small></article>
       <article><span>Initiative</span><strong data-combat-derived="initiative">+0</strong><small>Geschick + Modifikatoren</small></article>
-      <article><span>Bewegung</span><strong><input type="number" min="0" max="999" data-combat-path="combat.movement" value="${profile.combat.movement}"> m</strong><small>Pro Runde</small></article>
+      <article><span>Grundbewegung</span><strong><input type="number" min="0" max="${baseMetres(999, usesCreaturePace(activeCharacter || {}))}" data-combat-path="combat.movement" value="${baseMetres(profile.combat.movement, usesCreaturePace(activeCharacter || {}))}"> m</strong><small data-combat-derived="movement"></small></article>
       <article><span>Kompetenz</span><strong data-combat-derived="proficiency">+2</strong><small>Stufe 1–30</small></article>
       <article><span>Passive Wahrnehmung</span><strong data-combat-derived="passive-perception">10</strong><small>10 + Wahrnehmungs-Fertigkeit</small></article>
     </section>`;
@@ -694,7 +696,8 @@ function renderCardProperty(iconSource, label, value, valueRole = '') {
 function renderPresentationDetailCards(collection, title, kicker, kind, addLabel, items, defaultActivation = '') {
   return `<article class="cp-sheet-card cp-sheet-detail-cards cp-sheet-presentation-cards">
     <div class="cp-sheet-section-head"><div><span>${kicker}</span><h4>${title}</h4></div><button type="button" data-combat-action="add-detail-item" data-combat-collection="${collection}" data-combat-entry-kind="${kind}"${defaultActivation ? ` data-combat-default-activation="${defaultActivation}"` : ''}>+ ${addLabel}</button></div>
-    <div class="cp-entry-card-list">${items.map(item => {
+    <div class="cp-entry-card-list">${items.map(source => {
+      const item = kind === 'technique' || kind === 'ability' ? maneuverDescription(source) : source;
       const costs = (item.costs || []).map(cost => `${cost.amount} ${cost.name}`).join(' · ');
       const meta = kind === 'quirk'
         ? ['Eigenschaft', item.appliesWhen, item.target].filter(Boolean).join(' · ')
@@ -719,6 +722,8 @@ function renderPresentationDetailCards(collection, title, kicker, kind, addLabel
         <summary>${renderEntryIcon(kind, item, 'cp-entry-card-icon')}<span class="cp-entry-card-heading"><small>${escapeMarkup(meta || (item.active ? 'Aktiv' : 'Inaktiv'))}</small><strong>${escapeMarkup(item.name || 'Unbenannter Eintrag')}</strong><span>${escapeMarkup(item.description || 'Noch keine Beschreibung.')}</span></span><i class="cp-card-disclosure" aria-hidden="true"></i></summary>
         <div class="cp-entry-card-body">
           <section><h5>Beschreibung</h5><p>${escapeMarkup(item.description || 'Noch keine Beschreibung eingetragen.')}</p></section>
+          ${item.mapRule ? `<p class="cp-entry-mechanics-note"><strong>Kampfkarte</strong> ${escapeMarkup(item.mapRule)}</p>` : ''}
+          ${item.maplessRule ? `<p class="cp-entry-mechanics-note"><strong>Ohne Karte</strong> ${escapeMarkup(item.maplessRule)}</p>` : ''}
           ${!compatible ? `<p class="cp-entry-limitations">Nicht mit ${escapeMarkup(activeWeapon?.name || 'der aktiven Waffe')} verfügbar.</p>` : ''}
           ${damage ? `<p class="cp-entry-mechanics-note"><strong>Schaden${damageRoll ? `: ${escapeMarkup(damageRoll)}` : ''}</strong> · ${escapeMarkup(damage)}</p>` : ''}
           ${propertyRows ? `<section><h5>Eigenschaften</h5><div class="cp-card-property-grid">${propertyRows}</div></section>` : ''}
@@ -1034,6 +1039,7 @@ function updateDraftField(target) {
   const directPath = target.dataset.combatPath;
   if (directPath) {
     if (directPath === 'hitPoints.maximumOverride') setCharacterHitPointMaximum(draftProfile, inputValue(target));
+    else if (directPath === 'combat.movement') draftProfile.combat.movement = paceFromMetres(target.value, usesCreaturePace(activeCharacter || {}));
     else setAtPath(draftProfile, directPath, inputValue(target));
     if (directPath === 'magic.enabled') {
       draftProfile = sanitizeCharacterCombatProfile(draftProfile);
@@ -1103,6 +1109,7 @@ function updateDerivedView() {
     ? `Rüstungsroutine · ${resolved.armorRoutine.unlocked ? 'aktiv' : 'ab Stufe 12'}` : 'Rüstung + Geschick + Effekte');
   setDerived('armor-routine', resolved.armorRoutine
     ? `${resolved.armorRoutine.name} · ${resolved.armorRoutine.unlocked ? 'freigeschaltet' : 'noch nicht freigeschaltet'}. ${resolved.armorRoutine.description}` : 'Die angelegte Rüstung bestimmt den Geschicklichkeitsanteil.');
+  setDerived('movement', `Wirksam ${resolved.movement} m pro Beitrag`);
   setDerived('initiative', displayModifier(resolved.initiative));
   setDerived('passive-perception', resolved.passivePerception);
   setDerived('spell-attack', displayModifier(resolved.spellAttackModifier));

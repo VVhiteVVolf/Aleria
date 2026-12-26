@@ -1,3 +1,4 @@
+import {sessionAccess} from '../scene-elements/field-session.js';
 import { canAssignGodMode } from '../generated/combat/combat-god-mode.js';
 import { encounterField, saveFieldLayout } from './battlefield-transaction.js';
 import { FieldValue, getFirestore } from 'firebase-admin/firestore';
@@ -157,6 +158,7 @@ export async function commitCombatEncounterOperation(request, {database = getFir
 
   await database.runTransaction(async transaction => {
     profileUpdates = [];
+    await sessionAccess(database,transaction,entryId,request.auth,now,true);
     const threadSnapshot = await transaction.get(database.collection('comments').where('entryId', '==', entryId));
     const allHistory = sortSceneHistory(threadSnapshot.docs.map(snapshot => ({ id: snapshot.id, ...snapshot.data() })));
     const history = allHistory.filter(isTrustedSceneContributionComment);

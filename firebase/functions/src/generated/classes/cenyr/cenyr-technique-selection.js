@@ -68,17 +68,25 @@ function getCompatibleWeapons(profile, definition, technique) {
   });
 }
 
-function getAttackCandidates(profile, definition, state, slot, level, excludedTechniqueIds = new Set()) {
+function availableAttacks(definition, state, level) {
   const progression = getCenyrClassProgression(definition.id, level, { classTraining: state });
   const availableForms = new Set(progression.styles.flatMap(style => style.forms)
     .filter(form => form.available)
     .map(form => form.id));
   return progression.attackCatalog
+    .filter(technique => availableForms.has(technique.combatStyleFormId))
+    .filter(technique => isBranchAvailable(definition, state, technique));
+}
+
+function getAttackCandidates(profile, definition, state, slot, level, excludedTechniqueIds = new Set()) {
+  return candidatesForSlot(profile, definition, availableAttacks(definition, state, level), slot, excludedTechniqueIds);
+}
+
+function candidatesForSlot(profile, definition, attacks, slot, excludedTechniqueIds) {
+  return attacks
     .filter(technique => !excludedTechniqueIds.has(technique.id))
     .filter(technique => technique.minimumLevel <= slot.level)
     .filter(technique => technique.cenyrTraining?.slotBands?.includes(slot.band))
-    .filter(technique => availableForms.has(technique.combatStyleFormId))
-    .filter(technique => isBranchAvailable(definition, state, technique))
     .map(technique => {
       const compatibleWeapons = getCompatibleWeapons(profile, definition, technique);
       return {
@@ -105,17 +113,20 @@ export function getCenyrTechniqueChoiceGroups(profile = {}, targetLevelValue = n
   const occupied = occupiedSlotIds(state);
   const chosenTechniqueIds = new Set(state.techniqueSelections.map(selection => selection.techniqueId));
   const requestedSlotIds = new Set(Array.isArray(options.slotIds) ? options.slotIds : []);
-  return getCenyrTechniqueSlots(definition, level)
+  const slots = getCenyrTechniqueSlots(definition, level)
     .filter(slot => !occupied.has(slot.id))
-    .filter(slot => options.allEarned === true || slot.level === level || requestedSlotIds.has(slot.id))
-    .map(slot => ({
-      kind: 'technique',
-      slotId: slot.id,
-      slot,
-      label: `Attackenslot · ${slot.band} · Stufe ${slot.level}`,
-      required: true,
-      options: getAttackCandidates(profile, definition, state, slot, level, chosenTechniqueIds)
-    }));
+    .filter(slot => options.allEarned === true || slot.level === level || requestedSlotIds.has(slot.id));
+  if (!slots.length) return [];
+  const attacks = availableAttacks(definition, state, level);
+  return slots.map(slot => ({
+    kind: 'technique',
+    slotId: slot.id,
+    slot,
+    label: `Attackenslot · ${slot.band} · Stufe ${slot.level}`,
+    required: true,
+    // Preserve independent, editable choices when two slots offer the same attack.
+    options: clone(candidatesForSlot(profile, definition, attacks, slot, chosenTechniqueIds))
+  }));
 }
 
 function materializeTechnique(technique, selection, existing = null, preserveExisting = true) {
@@ -295,22 +306,26 @@ export function reconcileCenyrTrainingForLevel(profile = {}, targetLevelValue = 
   }
 
   if (options.autoFill === true) {
-    // Rebuild the choices after every pick. Candidate lists exclude techniques
-    // selected so far; using one initial snapshot could therefore try to place
-    // the same attack into several differently timed slots.
-    while (true) {
-      const group = getCenyrTechniqueChoiceGroups(next, level, { allEarned: true })
-        .find(choice => choice.options.length > 0);
-      if (!group) break;
-      const candidate = recommendedTechnique(next, definition, group.options, group.slot);
+    // Paths and forms are fixed for this pass. Only the set of occupied slots
+    // and already learned techniques grows. Validate each pick at its own level.
+    const state = next.classTraining;
+    const occupied = occupiedSlotIds(state);
+    const chosen = new Set(state.techniqueSelections.map(selection => selection.techniqueId));
+    const slots = getCenyrTechniqueSlots(definition, level).filter(slot => !occupied.has(slot.id));
+    const attacks = slots.length ? availableAttacks(definition, state, level) : [];
+    for (const slot of slots) {
+      const candidates = candidatesForSlot(next, definition, attacks, slot, chosen);
+      if (!candidates.length) continue;
+      const candidate = recommendedTechnique(next, definition, candidates, slot);
       const selected = selectCenyrTechniqueForSlot(next, {
-        slotId: group.slotId,
+        slotId: slot.id,
         techniqueId: candidate.id,
-        selectedAtLevel: Math.max(group.slot.level, candidate.minimumLevel)
+        selectedAtLevel: Math.max(slot.level, candidate.minimumLevel)
       }, { preserveExisting: options.preserveExisting, targetLevel: level });
       if (!selected.ok) break;
       next = selected.profile;
-      added.push({ slotId: group.slotId, technique: selected.technique });
+      chosen.add(candidate.id);
+      added.push({ slotId: slot.id, technique: selected.technique });
     }
   }
 

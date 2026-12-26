@@ -1,4 +1,7 @@
-@import url('./battlefield-board.css?v=20261221-draig-v1');
+@import url('./battlefield-board.css?v=20261223-schuss-v1');
+@import url('./battlefield-shot.css?v=20261223-schuss-v1');
+@import url('./battlefield-light.css?v=20261222');
+@import url('./battlefield-scale.css');
 
 .bf-controls {
   display:flex;
@@ -164,9 +167,21 @@
 .bf-binding { display:flex; flex-wrap:wrap; gap:.6rem; padding:.75rem; align-items:end; background:var(--hb-sheet,#f3e5c4); border:1px solid #b89576 }
 .bf-binding label { display:grid; gap:.24rem; flex:1 1 16rem }
 .bf-binding select { width:100%; min-width:0; color:#39271e; padding:.5rem; border:1px solid #b89576; font:inherit; background:#fff5da }
+.bf-trap-samples { flex-basis:100% }
+.bf-trap-samples summary { display:flex; align-items:center; gap:.3rem; cursor:pointer }
+.bf-trap-samples small { display:block; margin:.4rem 0 }
 .bf-binding small { flex-basis:100% }
 .bf-dialog .bf-place:not(.bf-cell) { display:flex; align-items:center; gap:.45rem; width:100%; margin-top:.3rem; text-align:left }
+.bf-nearby { display:flex; flex-wrap:wrap; gap:.35rem; margin-top:.5rem }
+.bf-nearby strong { flex-basis:100% }
+.bf-nearby .bf-place { display:flex; gap:.4rem; align-items:center; flex-wrap:wrap; background:var(--hb-tab-face,#ffefd1); color:var(--handbook-ink,#4c2b14); border:1px solid #ad7946; padding:.3rem .5rem; font:inherit; cursor:pointer }
+.bf-nearby .bf-place:disabled { opacity:.65; cursor:default }
+.bf-nearby small { font-size:.8rem }
 .bf-place span { flex:1 }
+.bf-find img, .scene-element-mystery .bf-marker-art { width:30px; height:30px; vertical-align:middle; margin-right:.4rem }
+.bf-trigger-options { display:flex; flex-wrap:wrap; gap:.6rem; align-items:center; width:100% }
+.bf-trigger-options label { display:flex; gap:.35rem; align-items:center }
+.bf-trigger-options select { flex:1; min-width:10rem }
 .bf-place img { width:33px; height:33px }
 
 .bf-movement-note {

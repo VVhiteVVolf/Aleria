@@ -5,6 +5,25 @@ import { getConditionConcentrationOwnerId } from './combat-condition-lifecycle.j
 import { collectApplicableCombatRules, markCombatRuleApplications, mergeCombatRuleEffects } from './combat-trigger-rules.js?v=20260928-equipment-art-v4';
 import { withCurrentCombatPermissionState } from './combat-action-permission.js';
 
+function concentrationSources(ruleSources, profile, actorIsRecipient) {
+  // Traps and challenges have no combatant sources. The affected character's
+  // own passive concentration rules still apply.
+  if (!ruleSources.length) return [{
+    actorId: profile.characterId, actorName: profile.name, profile,
+    sourceRole: 'target', relationToTarget: 'self', distanceToTarget: 0
+  }];
+  return ruleSources.map(source => {
+    // Use the balance after the action's costs, drains and refunds.
+    const current = String(source.actorId) === String(profile.characterId) ? { ...source, profile } : source;
+    if (!actorIsRecipient) return current;
+    return { ...current,
+      sourceRole: source.sourceRole === 'actor' ? 'target' : source.sourceRole === 'target' ? 'actor' : source.sourceRole,
+      relationToActor: source.relationToTarget, relationToTarget: source.relationToActor,
+      distanceToActor: source.distanceToTarget, distanceToTarget: source.distanceToActor
+    };
+  });
+}
+
 // Resolve one affected participant, including the acting figure when a health
 // cost or reflected effect hits them. The caller owns the final state snapshots.
 export async function resolveCombatConcentration({ profile, counterpart, hitPoints, conditions,
@@ -18,11 +37,7 @@ export async function resolveCombatConcentration({ profile, counterpart, hitPoin
     if (typeof dice.rollSavingThrow !== 'function') throw new Error('Für die Konzentrationsprüfung fehlt ein Rettungswurf.');
     const { actionKind, profileActionId, ruleSources, rulePeriods, usedRuleFrequencyKeys, attack } = context;
     const actorIsRecipient = String(profile.characterId) === String(context.actorId);
-    const sources = actorIsRecipient ? ruleSources.map(source => ({ ...source,
-      sourceRole: source.sourceRole === 'actor' ? 'target' : source.sourceRole === 'target' ? 'actor' : source.sourceRole,
-      relationToActor: source.relationToTarget, relationToTarget: source.relationToActor,
-      distanceToActor: source.distanceToTarget, distanceToTarget: source.distanceToActor
-    })) : ruleSources;
+    const sources = concentrationSources(ruleSources, profile, actorIsRecipient);
     const applications = collectApplicableCombatRules({ phase: 'on-concentration-check', actionKind, profileActionId,
       sources, periods: rulePeriods, usedFrequencyKeys: usedRuleFrequencyKeys,
       state: { actorProfile: counterpart, targetProfile: profile, ...attack, damage, concentration: before,

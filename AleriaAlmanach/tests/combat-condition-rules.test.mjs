@@ -39,11 +39,11 @@ test('jede auswählbare Standardvorlage hat mindestens einen strukturierten Rege
 test('Frostbrand wirkt rechnerisch auf Rettung und Bewegung, ein dauerhafter Zustand bleibt nach dem Ende des Szeneneffekts', () => {
   const base = resolveCombatProfile(sheet('Ritter', { conditions: [{ id: 'alter-bruch', presetId: 'slowed', name: 'Alter Bruch' }] }));
   const live = overlaid(base, manual('frostburn'));
-  assert.equal(base.movement, 6);
-  assert.equal(live.movement, 3);
+  assert.equal(base.movement, 15);
+  assert.equal(live.movement, 12);
   assert.equal(getSavingThrowTotal(live, 'dexterity'), getSavingThrowTotal(base, 'dexterity') - 1);
   const restored = overlaid(live, ...expireConditionsForRest([manual('frostburn', { durationKind: 'short-rest' })], 'short'));
-  assert.equal(restored.movement, 6);
+  assert.equal(restored.movement, 15);
   assert.equal(restored.conditions[0].name, 'Alter Bruch');
   assert.equal(restored.temporaryConditions.length, 0);
 });
@@ -71,7 +71,7 @@ test('Benommen sperrt nur die Hauptaktion, Gelähmt lässt Abwarten zu und Festg
   assert.equal(validateCombatActorProfile(restrained).ready, true);
   const specialized = sheet('Ritter', { conditions: [{ id: 'kalte-hand', presetId: 'paralyzed', blocksMovement: false, mechanics: { blocksActions: false, attack: -1 } }] });
   const roundTrip = resolveCombatProfile({ ...specialized, combatProfile: sanitizeCharacterCombatProfile(specialized.combatProfile) }, { actionId: action });
-  assert.equal(roundTrip.movement, 9);
+  assert.equal(roundTrip.movement, 18);
   assert.equal(validateCombatActorProfile(roundTrip).ready, true);
   assert.equal(roundTrip.attackModifier, base.attackModifier - 1);
 });

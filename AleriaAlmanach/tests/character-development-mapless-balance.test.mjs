@@ -1,3 +1,4 @@
+import { PREVIOUS_STRIDE_TRAITS } from '../modules/character-development/development-trait-revision-20261226.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { DEVELOPMENT_TRAITS } from '../modules/character-development/development-traits.js';
@@ -15,20 +16,28 @@ const base = () => sanitizeCharacterCombatProfile({ progression: { level: 1, dev
 const choose = (...slugs) => previewCharacterLevelUp(base(), { targetLevel: 1, traitIds: slugs.map(slug => trait(slug).id) });
 const skill = (profile, name) => getSkillTotal(profile, profile.skills.find(entry => getSkillIdentity(entry.name) === getSkillIdentity(name)));
 
-test('every active trait uses mapless rules; historical movement remains an immutable revision input', () => {
+test('only traits tied to actual travel use metres and old signatures update exactly once', () => {
   assert.equal(PREVIOUS_MAPLESS_DEVELOPMENT_TRAITS.filter(entry => entry.mechanics.movement).length, 27);
-  for (const entry of DEVELOPMENT_TRAITS) {
-    assert.equal(entry.mechanics.movement, undefined, entry.name);
-    assert.doesNotMatch(entry.description, /[+−-]\d+\s*m\s+Bewegung/, entry.name);
+  const steps = DEVELOPMENT_TRAITS.filter(t => t.mechanics.movement);
+  assert.equal(steps.length,11);
+  assert.deepEqual(steps.map(t=>t.id).sort(), PREVIOUS_STRIDE_TRAITS.map(t=>t.id).sort());
+  for (const original of PREVIOUS_STRIDE_TRAITS) {
+    const current = steps.find(t=>t.id===original.id);
+    assert.ok(current.description.includes((current.mechanics.movement>0?'+':'−')+Math.abs(current.mechanics.movement)+' m Bewegung'),current.name);
+    const migrated = normalizeCombatTrait({...original,active:false});
+    assert.equal(migrated.mechanics.movement,current.mechanics.movement,current.name);
+    assert.equal(migrated.active,false);
+    assert.deepEqual(normalizeCombatTrait(migrated),migrated);
+    assert.equal(normalizeCombatTrait({...original,description:'Eigene Regel'}).mechanics.movement,0);
   }
 });
 
-test('Flinke Fuesse improves actual defense and acrobatics with a positive price and reversible selection', () => {
+test('Flinke Fuesse improves movement and acrobatics with a positive price and reversible selection', () => {
   const original = base(), result = choose('flink'), profile = result.profile;
   assert.equal(result.ready, true);
-  assert.equal(getArmorClass(profile), getArmorClass(original) + 1);
-  assert.equal(skill(profile, 'Akrobatik'), skill(original, 'Akrobatik') + 1);
-  assert.equal(getCombatMovement(profile), getCombatMovement(original));
+  assert.equal(getArmorClass(profile), getArmorClass(original));
+  assert.equal(skill(profile, 'Akrobatik'), skill(original, 'Akrobatik') + 2);
+  assert.equal(getCombatMovement(profile), getCombatMovement(original) + 3);
   assert.equal(result.balance.traitCost, 4);
   profile.quirks[0].active = false;
   assert.equal(getArmorClass(profile), getArmorClass(original));
@@ -41,11 +50,13 @@ test('Flinke Fuesse improves actual defense and acrobatics with a positive price
 
 test('movement is interpreted by its cause while credible tradeoffs and purely negative habits remain', () => {
   const original = base(), hasty = choose('hastiger-schritt').profile;
-  assert.equal(getCombatInitiative(hasty), getCombatInitiative(original) + 1);
+  assert.equal(getCombatInitiative(hasty), getCombatInitiative(original));
+  assert.equal(getCombatMovement(hasty),getCombatMovement(original)+2);
   assert.equal(skill(hasty, 'Akrobatik'), skill(original, 'Akrobatik') - 1);
   const planted = choose('standfest').profile;
   assert.equal(getArmorClass(planted), getArmorClass(original) + 1);
-  assert.equal(skill(planted, 'Akrobatik'), skill(original, 'Akrobatik') - 1);
+  assert.equal(skill(planted, 'Akrobatik'), skill(original, 'Akrobatik'));
+  assert.equal(getCombatMovement(planted),getCombatMovement(original)-2);
   assert.deepEqual(trait('schneller-stoffwechsel').mechanics, {});
   assert.equal(getMaximumHitPoints(choose('schneller-stoffwechsel').profile), getMaximumHitPoints(original));
   for (const [slug, name] of [['marotte-rechthaberei', 'Überzeugen'], ['marotte-nestelnde-finger', 'Heimlichkeit']]) {

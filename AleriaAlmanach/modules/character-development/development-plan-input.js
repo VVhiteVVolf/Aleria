@@ -1,3 +1,4 @@
+import { chooseDomain } from './bound-learning.js';
 import { updateDevelopmentSelection } from './development-ui.js';
 import { getDevelopmentAttackCatalog } from './development-purchases.js';
 
@@ -11,7 +12,9 @@ function toggleChoice(values, value, checked) {
 function updateLearningChoice(plan, { dataset, checked, value }) {
   const { developmentSpell, developmentAbility, developmentSchool, developmentSkill,
     developmentPassive, developmentPurchase } = dataset;
-  if (developmentSchool) {
+  if (dataset.developmentDomain) {
+    chooseDomain(plan, dataset.developmentDomain, value);
+  } else if (developmentSchool) {
     plan.development.schoolIds = toggleChoice(plan.development.schoolIds, developmentSchool, checked);
   } else if (developmentSpell) {
     plan.spellIds = toggleChoice(plan.spellIds, developmentSpell, checked);

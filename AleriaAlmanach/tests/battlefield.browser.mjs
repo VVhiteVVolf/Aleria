@@ -38,7 +38,7 @@ async function arm(elementType, mode, x, title) {
     operationId:'author-field-'+elementType,herausforderung:challenge}}},{database:db,now:20+x});
 }
 
-const danger=await arm('danger','enter',8,'Verborgener Draht');
+const danger=await arm('danger','enter',9,'Verborgener Draht');
 const story=await arm('narration','inspect',10,'Das Zeichen im Sand');
 const puzzle=await arm('puzzle','either',12,'Die Runen der Burg');
 const preview=await openVenueBrowserPreview('kampfkarte-checkup',{localOnly:true});

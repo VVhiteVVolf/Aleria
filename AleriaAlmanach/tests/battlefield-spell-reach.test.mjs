@@ -7,7 +7,12 @@ import { factTargets, checkSpellFacts } from '../modules/combat/combat-spell-del
 import { actionGeometry, assessAction, fieldRoll } from '../modules/battlefield/field-actions.js';
 import { checkAreaSelection, areaPolicy, projectArea } from '../modules/battlefield/field-targets.js';
 import { trainingYard } from '../modules/battlefield/field-editor.js';
-import { assignRoster } from '../modules/battlefield/field-state.js';
+import { surfacePreview, finishAction } from '../modules/battlefield/field-surfaces.js';
+import { canLoot, setFixture } from '../modules/battlefield/field-fixtures.js';
+import { groundAt } from '../modules/battlefield/field-geometry.js';
+import { planCell, startPlan, planView } from '../modules/battlefield/field-planner.js';
+import { beginFieldTurn } from '../modules/battlefield/field-turn.js';
+import { assignRoster, readField, fieldFromHistory } from '../modules/battlefield/field-state.js';
 import { SeededCombatDice } from './support/combat-seeded-dice.mjs';
 
 function caster(id, extra=[], choice, armed=true) {
@@ -157,4 +162,181 @@ test('Calibrated firestorm cubes must touch by a side. Three summons require thr
   checkAreaSelection(map,summon,slots,['a']);
   slots.additionalAims[1]={x:11,y:6};
   assert.throws(()=>checkAreaSelection(map,summon,slots,['a']),/freies/);
+});
+async function resolvedHit(map,actor,id,aim,save,ids=[id]) {
+  const target=id==='a'?actor:{characterId:id,name:'Ziel',currentHitPoints:120,totalDefense:12};
+  const dice=new SeededCombatDice(1,4);
+  dice.die=sides=>sides===20?save:4;
+  const spatial=fieldRoll(map,actor,target,{battlefieldOrder:aim},[],ids,new Map());
+  const resolution=await new CombatResolutionService(dice).resolveAttack(spatial,{distanceMeters:spatial.distance});
+  return {resolution,info:spatial.info,action:actor.selectedAction,order:aim};
+}
+
+test('A save protects the victim but leaves the fireball, its light and terrain reaction intact',async()=>{
+  for (const saves of [[20,1],[1,20],[20,20]]) {
+    const map=scene(), actor=caster('elemente-feuerball'), aim=order(12);
+    map.tokens.push({...map.tokens[1],id:'c',x:13});
+    map.ground=[{...aim.aim,kind:'oil',seconds:60}];
+    const ids=['b','c'];
+    checkAreaSelection(map,actor,aim,ids);
+    const hits=await Promise.all(ids.map((id,i)=>resolvedHit(map,actor,id,aim,saves[i],ids)));
+    assert.deepEqual(hits.map(h=>h.resolution.attack.saveSucceeded),saves.map(s=>s===20));
+    assert.deepEqual(hits.map(h=>h.resolution.damage.total),saves.map(s=>s===20?6:12));
+    finishAction(map,hits);
+    assert.equal(groundAt(map,aim.aim),'fire');
+    assert.equal(map.lights.filter(s=>s.kind==='fire').length,1);
+  }
+});
+
+test('Donnerwoge begins at the caster, picks the nearest four and cannot push through a wall',async()=>{
+  const map=scene(), actor=caster('toene-donnerwoge'), aim=order(8);
+  const policy=areaPolicy(actor.selectedAction);
+  map.tokens[1].x=8;
+  map.tokens.push({...map.tokens[1],id:'c',x:9},{...map.tokens[1],id:'d',x:6});
+  assert.match(projectArea(map,map.tokens[0],policy,order(7).aim).error,/Richtung/);
+  const ids=projectArea(map,map.tokens[0],policy,aim.aim).ids;
+  assert.deepEqual(ids,['b','c']);
+  assert.throws(()=>checkAreaSelection(map,actor,aim,['b']),/geändert/);
+  map.tokens.push(...[8,9,10,11].map(x=>({...map.tokens[1],id:'n'+x,x,y:5})));
+  assert.deepEqual(projectArea(map,map.tokens[0],policy,aim.aim).ids,['b','n8','c','n9']);
+  map.tokens.splice(4);
+  map.objects.push({kind:'wall',x:12,y:6});
+  const hits=await Promise.all(ids.map(id=>resolvedHit(map,actor,id,aim,1,ids)));
+  const projected=readField(map);
+  const moves=finishAction(map,hits);
+  assert.deepEqual(moves.map(m=>[m.id,m.to.x,m.cost]),[['c',11,0],['b',10,0]]);
+  projected.fixtures=[{id:'floor',kind:'trap',trigger:'enter',on:false,x:10,y:6}];
+  const entry=finishAction(projected,hits);
+  assert.deepEqual(entry.map(m=>[m.id,m.to.x,!!m.stopped]),[['c',10,true],['b',9,false]]);
+  assert.equal(new Set(projected.tokens.map(t=>t.x)).size,4);
+});
+
+test('Unerbittliche Macht halves damage on success and prevents both fall and displacement',async()=>{
+  for (const save of [20,1]) {
+    const map=scene(),actor=caster('toene-unerbittliche-macht'),aim=order(10);
+    map.cols=32;
+    map.objects=[];
+    const hit=await resolvedHit(map,actor,'b',aim,save);
+    assert.equal(hit.resolution.damage.total,save===20?16:32);
+    assert.equal(hit.resolution.effectResults.some(row=>row.condition?.presetId==='prone'),save===1);
+    const moves=finishAction(map,[hit]);
+    assert.equal(moves[0]?.path.length||0,save===20?0:12);
+  }
+});
+
+test('Simple locks respect the configured SG, trigger, open state and independent trap',async()=>{
+  const actor=caster('verwandlung-einfaches-schloss-oeffnen'), map=scene(), aim=order(10);
+  const lock={...aim.aim,id:'bin',kind:'lock',dc:12,on:false,link:'alarm'};
+  const trap={...aim.aim,id:'alarm',kind:'trap',on:false};
+  const item={...aim.aim,container:lock.id};
+  map.objects.push({...aim.aim,kind:'chest'});
+  map.fixtures=[lock,trap];
+  assert.throws(()=>checkAreaSelection(map,actor,aim,['a']),/SG 10/);
+  lock.dc=10;lock.trigger='manual';
+  assert.throws(()=>checkAreaSelection(map,actor,aim,['a']),/SG 10/);
+  delete lock.trigger;
+  checkAreaSelection(map,actor,aim,['a']);
+  const hit=await resolvedHit(map,actor,'a',aim,1);
+  assert.equal(canLoot(map,item),false);
+  finishAction(map,[hit]);
+  assert.equal(canLoot(map,item),true);
+  assert.equal(trap.on,false);
+  assert.throws(()=>checkAreaSelection(map,actor,aim,['a']),/geschlossen/);
+});
+
+test('Rain and pressure extinguish open fixtures only on commit. Lanterns and lights outside persist',()=>{
+  for (const spell of ['elemente-regen','elemente-druckspitze','schwarze-magie-blutregen']) {
+    const map=scene(),actor=caster(spell),aim=order(11), action=actor.selectedAction;
+    map.fixtures=['torch','fire','lantern','torch'].map((source,i)=>({kind:'light',id:'s'+i,x:i===3?6:10+i,y:6,source,seconds:0}));
+    for (const f of map.fixtures) setFixture(map,f,true);
+    const info=assessAction(map,actor,'b',aim);
+    surfacePreview(map,info,action);
+    finishAction(map,[{info,action,resolution:{actionType:'channeling'}}]);
+    assert.equal(map.lights.length,4);
+    finishAction(map,[{info,action,resolution:{attack:{hit:false,saveSucceeded:true}}}]);
+    assert.deepEqual(map.fixtures.map(o=>o.on),[false,false,true,true]);
+    assert.deepEqual(map.lights.map(s=>s.owner),['stamp:s2','stamp:s3']);
+  }
+});
+
+test('Blood rain provides the actual eligible locations for Griff der Verhungerten',()=>{
+  const map=scene(),rain=caster('schwarze-magie-blutregen'),grip=caster('schwarze-magie-griff-der-verhungerten');
+  const aim=order(12),policy=areaPolicy(grip.selectedAction);
+  const targets=()=>projectArea(map,map.tokens[0],policy,aim.aim).possible.map(t=>t.id);
+  assert.deepEqual(targets(),[]);
+  map.tokens.push({...map.tokens[1],id:'c',x:8});
+  const info=assessAction(map,rain,'b',aim);
+  finishAction(map,[{info,action:rain.selectedAction,resolution:{attack:{hit:false,saveSucceeded:true}}}]);
+  assert.deepEqual(targets(),['b']);
+  assert.throws(()=>checkAreaSelection(map,grip,aim,['c']),/Ziele/);
+});
+
+test('A narrated cone needs a direction. A strip takes two bounded points. Oil persists through reload and recasts',()=>{
+  const map=scene();
+  for(const [id,points] of [['erkenntnis-magie-entdecken',[8]],['elemente-sturmwand',[8,12]],['elemente-mitternachtsoel',[12]]]){
+    const actor=caster(id),state=startPlan(map,{actor,combat:true,targetIds:[]});
+    const frame=()=>planView(map,state,{actor,profileFor:()=>actor});
+    for(const x of points) planCell(state,frame(),order(x).aim);
+    const view=frame();
+    assert.ok(view.area.length>1,id);
+    assert.deepEqual(view.targetIds,['a']);
+    assert.equal(checkAreaSelection(map,actor,view.order,view.targetIds),undefined);
+    assert.throws(()=>checkAreaSelection(map,actor,view.order,['b']),/Ziele/);
+    if(id==='elemente-sturmwand')assert.throws(()=>checkAreaSelection(map,actor,{...order(4),additionalAims:[order(15).aim]},['a']),/lang/);
+    finishAction(map,[{info:view.info[0],action:actor.selectedAction,resolution:{}}]);
+  }
+  const next=readField(map), casterOil=caster('elemente-mitternachtsoel');
+  assert.equal(groundAt(next,order(12).aim),'oil');
+  next.ground.push({x:14,y:8,kind:'oil',seconds:10});
+  const info=assessAction(next,casterOil,'a',order(5));
+  finishAction(next,[{info,action:casterOil.selectedAction,resolution:{}}]);
+  assert.equal(groundAt(next,order(12).aim),'');
+  assert.equal(groundAt(next,{x:14,y:8}),'oil');
+  assert.equal(groundAt(next,order(5).aim),'oil');
+});
+
+test('Scaled spell reach, pairwise target distances and personal sight are checked on the actual map',()=>{
+  const map=scene(),a=caster('toene-klang-formen'), fork=caster('elemente-gabelblitz');
+  assert.equal(actionGeometry(a.selectedAction).reach,22.5);
+  assert.equal(actionGeometry({...a.selectedAction,casterLevel:3}).reach,9);
+  map.tokens.push({...map.tokens[1],id:'c',x:14});
+  const ids=['b','c'];
+  assert.equal(assessAction(map,fork,'c',null,ids).error,undefined);
+  map.tokens[2].x=15;
+  assert.match(assessAction(map,fork,'b',null,ids).error,/3 m voneinander/);
+  assert.equal(assessAction(map,a,'c',null,ids).error,undefined);
+  map.ambient='dark';
+  map.fog='party';
+  map.tokens.push({...map.tokens[0],id:'ally',x:10});
+  const lock=caster('verwandlung-einfaches-schloss-oeffnen');
+  map.fixtures=[{id:'door',x:12,y:6,kind:'lock',dc:10,on:false}];
+  assert.throws(()=>checkAreaSelection(map,lock,order(12),['a']),/sehen/);
+  const visible=caster('toene-ohrwurm');
+  assert.match(assessAction(map,visible,'b').error,/sehen/);
+  map.visions=[{id:'a',seconds:30}];
+  checkAreaSelection(map,lock,order(12),['a']);
+  assert.equal(assessAction(map,visible,'b').error,undefined);
+});
+test('Eisgleit counts three subsequent caster contributions, preserves painted water and ignores extra bubbles',()=>{
+  let map=scene();
+  const actor=caster('elementarismus-eisgleit');
+  const sections=id=>[{characterId:id,text:'I',durationSeconds:600},{characterId:id,text:'II'}];
+  const aim={...order(9),additionalAims:[order(12).aim]};
+  map.ground=[{x:11,y:6,kind:'wet',painted:true,seconds:0}];
+  const cast=beginFieldTurn(map,sections('a'),'a');
+  const info=assessAction(map,actor,'b',aim);
+  finishAction(map,[{info,action:actor.selectedAction,resolution:{}}]);
+  cast.finish();
+  map=readField(map);
+  assert.equal(map.ground[0].thaw.remaining,3);
+  assert.equal(map.ground.length,1);
+  beginFieldTurn(map,sections('b'),'b').finish();
+  beginFieldTurn(map,sections('a'),'a').finish();
+  assert.equal(map.ground[0].thaw.remaining,2);
+  const history=[{id:'m',battlefield:map,serverValidatedMechanics:true},
+    {id:'c',commentSegments:sections('a'),serverValidatedMechanics:true}];
+  const after=fieldFromHistory(history);
+  assert.equal(after.ground[0].thaw.remaining,1);
+  beginFieldTurn(after,sections('a'),'a').finish();
+  assert.deepEqual(after.ground,[{x:11,y:6,kind:'wet',painted:true,seconds:0}]);
 });

@@ -1,3 +1,4 @@
+import { validatedSchoolIds, getBoundLearning, spellLearningIssue } from './bound-learning.js';
 import { COMBAT_PROFILE_ENTRY_LIMIT } from '../combat/combat-profile-model.js';
 import { createCatalogSpell } from '../spell-catalog/spell-catalog.js';
 import { MAX_LEARNING_PURCHASES, normalizeDevelopment } from './development-state.js';
@@ -15,7 +16,7 @@ export function getPlannedDevelopment(profile, settings) {
   // Only settings are editable in a plan. The saved profile owns the ledger.
   const development = normalizeDevelopment({ ...saved, ...settings,
     purchases: saved?.purchases, learningPurchases: saved?.learningPurchases });
-  development.schoolIds = development.schoolIds.filter(id => schoolIds.has(id));
+  development.schoolIds = validatedSchoolIds(profile, development.schoolIds, schoolIds);
   return development;
 }
 
@@ -49,7 +50,8 @@ function addLearningEntries(profile, kind, ids, changes, errors) {
   const spell = kind === 'spell';
   const label = spell ? 'Zauber' : 'Fähigkeit';
   const collection = spell ? profile.magic.spells : profile.abilities;
-  const entries = spell ? getDevelopmentSpellCatalog() : getDevelopmentAbilityCatalog();
+  const binding = spell && getBoundLearning(profile, profile.progression.development.schoolIds);
+  const entries = spell ? getDevelopmentSpellCatalog({ includeBound: true }) : getDevelopmentAbilityCatalog();
   for (const id of new Set(ids)) {
     const entry = entries.find(item => item.id === id);
     if (!entry) {
@@ -58,6 +60,11 @@ function addLearningEntries(profile, kind, ids, changes, errors) {
     }
     const { known, paid, cost } = getDevelopmentLearningStatus(profile, kind, entry);
     if (known) continue;
+    const issue = spell && spellLearningIssue(entry, binding, paid);
+    if (issue) {
+      errors.push('„' + entry.name + '“ · ' + issue);
+      continue;
+    }
     if (collection.length >= COMBAT_PROFILE_ENTRY_LIMIT) {
       errors.push(`${label} „${entry.name}“ hat keinen Platz mehr. Die Liste enthält bereits ${COMBAT_PROFILE_ENTRY_LIMIT} Einträge.`);
       continue;

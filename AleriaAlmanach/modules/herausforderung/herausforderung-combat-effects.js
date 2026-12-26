@@ -108,7 +108,7 @@ export async function applyChallengeCombatBenefits({ actorId, benefits = {}, rec
       applied = applyTypedCombatDamage(context.state, amount, context.profile, { damageType: effect.damageType, magical: effect.magical, conditions: context.state.temporaryConditions });
       Object.assign(context.state, applied.after, { temporaryConditions: applied.conditions });
       const previousConditionIds = new Set((context.profile.temporaryConditions || []).map(condition => condition.id));
-      const profile = { ...context.profile, concentration: context.state.concentration,
+      const profile = { ...context.profile, concentration: context.state.concentration, resources: context.state.resources,
         conditions: [...(context.profile.conditions || []).filter(condition => !previousConditionIds.has(condition.id)), ...context.state.temporaryConditions] };
       const concentration = await resolveCombatConcentration({ profile,
         counterpart: recipients.get(actorId)?.profile || profile, hitPoints: context.state, conditions: context.state.temporaryConditions,

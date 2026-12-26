@@ -36,8 +36,7 @@
 .magic-domain-name strong { font-weight: normal; color: var(--magic-gold); }
 .magic-domain-aspect { margin-top: 10px; font-size: 12px; line-height: 1.75; }
 .magic-domain-note { margin-top: 10px; font-size: 11px; line-height: 1.7; font-style: italic; color: var(--magic-muted); }
-.magic-domain-pending { display: flex; flex-wrap: wrap; gap: 3px 8px; margin-top: 14px; padding-top: 10px; border-top: 1px dotted var(--magic-line); color: var(--magic-muted); font-size: 10px; }
-.magic-domain-pending > span { font-style: italic; }
+.magic-domain-spells { display: block; margin-top: 12px; padding: 10px 0; border-top: 1px dotted var(--magic-line); font-size: 14px; font-weight: bold; }
 .magic-domain:target { border-color: var(--magic-gold); outline: 2px solid #96734233; }
 @media (max-width: 1100px) and (min-width: 801px) {
   .magic-domain-grid { grid-template-columns: 1fr; }

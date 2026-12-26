@@ -103,7 +103,9 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
     return `<option value="${level}"${level === selectedCastLevel ? ' selected' : ''}${disabled ? ' disabled' : ''}>${escapeHtml(getSpellLevelLabel(level))}${level > Number(spellAction.spellLevel) ? ' · höherstufig' : ''}${disabled ? ' · nicht freigeschaltet' : ''}</option>`;
   }).join('') : '';
   const composerLabel = segmentKind === 'spell' ? 'Zauberhandlung' : (segmentKind === 'prayer' ? 'Gebetshandlung' : (segmentKind === 'song' ? 'Gesangshandlung' : 'Kampfhandlung'));
-  const actionFieldLabel = equipmentSwitch ? 'Waffenwechsel' : (segmentKind === 'spell' ? 'Zauber' : (segmentKind === 'prayer' ? 'Gebet' : (segmentKind === 'song' ? 'Gesang' : 'Angriff')));
+  const basic = ['base','torch'].includes(actor.selectedAction?.kind);
+  const automatic = basic && actor.selectedAction?.nonDamaging;
+  const actionFieldLabel = basic ? 'Handlung' : equipmentSwitch ? 'Waffenwechsel' : (segmentKind === 'spell' ? 'Zauber' : (segmentKind === 'prayer' ? 'Gebet' : (segmentKind === 'song' ? 'Gesang' : 'Angriff')));
   const composerIcon = combatHandbookIcon(magic);
   const resourceCards = buildPaymentResourceCards({ actor, paymentOptions, paymentMode, paymentConfirmed, segmentKind });
   const resourceGroups = classifyPaymentResourceCards(resourceCards, actor, magic);
@@ -158,13 +160,14 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
       ${fact}
     </div>
     <div class="combat-action-resolution">
-      ${guaranteed ? '<p class="combat-action-notice"><strong>GOD-Modus</strong> · Garantierter Treffer. Gegner ohne GOD-Modus fallen sofort auf 0 TP.</p>'
+      ${basic ? `<p class="combat-action-notice">${escapeHtml(actor.selectedAction.description)}</p>` : ''}
+      ${automatic ? '' : guaranteed ? '<p class="combat-action-notice"><strong>GOD-Modus</strong> · Garantierter Treffer. Gegner ohne GOD-Modus fallen sofort auf 0 TP.</p>'
         : magic ? renderMagicValueStrip(actor) : renderCombatValueStrip(actor)}
       ${protectedTargets.length && !equipmentSwitch ? '<p class="combat-action-notice">GOD-Modus · Vor Schaden geschützt · ' +
         escapeHtml(protectedTargets.map(t=>t.name).join(', ')) + '</p>' : ''}
       <div class="combat-action-controls">
       ${magic && spellAction ? `<label>Wirkungsgrad<select data-combat-input="castLevel">${castLevelOptions}</select></label>` : ''}
-      ${equipmentSwitch || guaranteed ? '' : renderAutomaticRollMode(rollModes || [...getActiveRollModes(actor), actor.forcedRollMode], { resolutionMode: actor.actionResolutionMode })}
+      ${equipmentSwitch || automatic || guaranteed ? '' : renderAutomaticRollMode(rollModes || [...getActiveRollModes(actor), actor.forcedRollMode], { resolutionMode: actor.actionResolutionMode })}
       ${fieldActive || isSelfTargetAction(actor.selectedAction) ? '' : `<label>Zielabstand (m)<input type="number" min="0" max="9999" step="any" placeholder="Unbekannt" data-combat-input="distanceMeters" value="${escapeHtml(segment.combatDistanceMeters ?? '')}"></label>`}
       ${!magic && !equipmentSwitch ? renderCombatWeaponGrip(actor) : ''}
       </div>
@@ -303,6 +306,8 @@ function getNarrationSourceMeta(narration = {}) {
 
 function renderEffectResult(result = {}) {
   const effect = result.effect || {};
+  if (effect.id === 'torch-ignition' && result.roll)
+    return '<span>Entzündungswurf · ' + escapeHtml(result.roll.total) + ' auf 1W10 · ' + (result.applied ? 'Entzündet' : 'Kein Brand') + '</span>';
   if (result.prevented) return `<span>${escapeHtml(result.prevented)}</span>`;
   if (effect.type === 'narrative') return `<span class="combat-narrative-result"><b>Mit der Spielleitung auflösen${result.roll ? ` · Wurf: ${escapeHtml(result.amount)}` : ''}</b> · ${escapeHtml(effect.notes || 'Wirkung gemeinsam festlegen.')}</span>`;
   const recipient = result.recipient === 'actor' ? 'Selbst · ' : '';
@@ -318,7 +323,10 @@ function renderEffectResult(result = {}) {
   if (['apply-condition', 'buff', 'debuff'].includes(effect.type) && result.condition) return `<span>Zustand erhalten: <b>${escapeHtml(result.condition.name)}</b></span>`;
   if (effect.type === 'remove-condition') return `<span>Zustände entfernt: <b>${escapeHtml((result.removed || []).map(condition => condition.name).join(', ') || 'keiner')}</b></span>`;
   if (['restore-resource', 'spend-resource'].includes(effect.type) && result.applied?.change) return `<span>${escapeHtml(result.applied.change.name || 'Ressource')}: <b>${escapeHtml(result.applied.change.before)} → ${escapeHtml(result.applied.change.after)}</b></span>`;
-  if (effect.type === 'move') return `<span>Bewegungshinweis: <b>${escapeHtml(effect.movementKind || 'move')} ${escapeHtml(effect.movementMeters || 0)} m</b> · erzählerisch absprechen</span>`;
+  if (effect.type === 'move') {
+    const type = { push: 'Rückstoß', pull: 'Heranziehen', teleport: 'Versetzen' }[effect.movementKind] || 'Bewegung';
+    return `<span>${type} · <b>bis zu ${escapeHtml(effect.movementMeters || 0)} m</b></span>`;
+  }
   if (effect.type === 'summon') return `<span>Beschwörung: <b>${escapeHtml(effect.summon?.count || 1)}× ${escapeHtml(effect.summon?.name || 'Kreatur')}</b></span>`;
   if (effect.type === 'interrupt') return '<span><b>Unterbrechung ausgelöst</b></span>';
   return '';

@@ -41,6 +41,24 @@ function createBrowser(root) {
     root.querySelector('[data-learning-page="1"]').disabled = page + 1 >= pages;
   }
 
+  function refreshSpellFilters(target, filters) {
+    const { developmentDomain, developmentSchool } = target.dataset;
+    const expanded = panel.querySelector('.learning-extra-schools')?.open;
+    panel.innerHTML = renderLearningFilters('spell', profile, plan, rows);
+    const schools = panel.querySelector('.learning-extra-schools');
+    if (schools) schools.open = Boolean(expanded);
+    if (!developmentDomain) {
+      for (const field of panel.querySelectorAll('[data-learning-filter]')) {
+        const value = filters[field.dataset.learningFilter];
+        if (value && (!field.options || [...field.options].some(o => o.value === value))) field.value = value;
+      }
+    }
+    if (developmentDomain) panel.querySelector('[data-development-domain]')?.focus({ preventScroll: true });
+    if (developmentSchool) panel.querySelector('[data-development-school="' + developmentSchool + '"]')?.focus({ preventScroll: true });
+    page = 0;
+    showPage(true);
+  }
+
   function loadTab(key, reset = false) {
     tab = key;
     page = 0;
@@ -77,6 +95,10 @@ function createBrowser(root) {
     if (!target) return loadTab(tab);
     const filters = readFilters(panel);
     rows = getLearningChoices(profile, plan, tab, filters);
+    if (tab === 'spell' && panel.querySelector('[data-development-domain]') &&
+        (target.dataset.developmentDomain || target.dataset.developmentSchool || target.dataset.levelUpPath === 'targetLevel')) {
+      return refreshSpellFilters(target, filters);
+    }
     if (target.dataset.levelUpPath === 'purchaseClass') {
       // Only the form list depends on the selected curriculum.
       const options = document.createElement('template');

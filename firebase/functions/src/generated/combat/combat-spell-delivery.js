@@ -1,3 +1,4 @@
+import { weaponReachSource } from './combat-attack-range.js';
 import { getHealthTaskError } from '../character-health/health-trait-policy.js';
 import { createCatalogSpell } from '../spell-catalog/spell-catalog.js';
 
@@ -8,8 +9,26 @@ const listeners = ['zwang','lied-der-zwietracht','ruf-zu-den-waffen','wort-der-o
 const understood = ['bezauberung-befehl','bezauberung-einfluesterung','bezauberung-masseneinfluesterung',
   'bezauberung-magischer-auftrag','toene-maechtiger-befehl'];
 const rules = new Map([
+  ...['celestial-glaubenswaechter','celestial-tempel-der-goetter','infernal-feuerrune','infernal-hoellenhund']
+    .map(id => [id, { mode:'free', point:'Freies Feld' }]),
+  ['celestial-tageslicht', { mode:'location', point:'Lichtquelle' }],
+  ['verzauberung-licht', { mode:'location', point:'Leuchtender Gegenstand' }],
+  ['verzauberung-dauerhafte-flamme', { mode:'location', point:'Leuchtender Gegenstand' }],
+  ['illusion-dunkelheit', { mode:'location', point:'Dunkelheit' }],
+  ['celestial-goettliches-wort', { mode:'voice', hearing:true, fact:'Die ausgewählten Gegner haben höchstens 50 TP.' }],
+  ['infernal-rudelruf', { mode:'voice', hearing:true }],
+  ['infernal-tierhetze', { mode:'sight', fact:'Das Ziel ist ein gewöhnliches Tier.' }],
+  ['infernal-traumfessel', { mode:'sight', fact:'Das Ziel schläft auf natürliche Weise.' }],
+  ['infernal-ketten-der-hoelle', { mode:'sight', fact:'Das Ziel ist ein Dämon, ein Elementar oder ein celestiales Wesen.' }],
+  ['infernal-ebbe', { mode:'sight', fact:'Die gewählten Ziele schwimmen in offenem Wasser.' }],
+  ['infernal-blutzoll', { mode:'sight', fact:'Das Ziel blutet und ich habe den Blutzoll von 5 TP geleistet.' }],
+  ['celestial-hueterin', { mode:'sight', fact:'Tier und vertraute Person sind bei Bewusstsein und maximal 3 m voneinander entfernt.' }],
   ...listeners.map(name=>['toene-'+name,{mode:'voice',hearing:true}]),
   ...understood.map(id=>[id,{mode:'voice',hearing:true,fact:'Alle gewählten Ziele verstehen meine Worte.'}]),
+  ['schwarze-magie-verdorren',{mode:'sight',fact:'Gewählt sind die bis zu acht nächsten Lebenden. Untote und Konstrukte bleiben verschont.'}],
+  ['elementarismus-schlammbrand',{mode:'material',fact:'Die gewählte Fläche besteht aus Schlamm.'}],
+  ['elementarismus-stroemungsgriff',{mode:'material',fact:'Die gewählten Ziele befinden sich im selben Gewässerabschnitt.'}],
+  ['elemente-erdbruch',{mode:'material',fact:'Der Boden besteht aus Erde oder Fels und kann aufbrechen.'}],
   ['schwarze-magie-klage-der-todesfee',{mode:'voice',hearing:true}],
   ['verwandlung-fabrizieren',{mode:'material',point:'Rohmaterial',fact:'Genügend unbelebtes, nichtmagisches Rohmaterial liegt am gewählten Ort bereit.'}],
   ['beschwoerung-elementarschwarm',{mode:'free',point:'Freie Felder'}],
@@ -80,8 +99,7 @@ function weaponSpell(action, actions, choice) {
   if (!equipped) return { ...action, compatible:false, disabledReason:'Zielsicherer Schlag benötigt eine geführte Waffe.' };
   const weapon = equipped.weapon;
   const damageType = choice==='radiant' ? 'Gleißend' : weapon.damageType;
-  const rangeWeapon = { range:weapon.range, weaponType:weapon.weaponType, weaponProfileId:weapon.weaponProfileId,
-    name:weapon.name, attackRange:weapon.attackRange };
+  const rangeWeapon = weaponReachSource(weapon);
   return { ...action, choice:choice==='radiant'?'radiant':'weapon', choiceLabel:weapon.name,
     choices:[{value:'weapon',label:weapon.name + ' · ' + (weapon.damageType || 'Waffenschaden')},{value:'radiant',label:'Gleißend'}],
     range:weapon.range, formula:weapon.damageFormula, resolutionMode:'spell-attack',
@@ -91,7 +109,29 @@ function weaponSpell(action, actions, choice) {
       damageType,magical:true,bonusAttribute:action.weapon.attackAttribute}] };
 }
 
+// These two published spells already describe the displacement. Translate it at cast time so
+// that learning, archiving or comparing a character still uses the original edition verbatim.
+const shockwaves = new Map([
+  ['toene-donnerwoge', {meters:3,note:'Lose Gegenstände und Hörweite beachten. Ohne Karte den Schub am ersten Hindernis beenden.'}],
+  ['toene-unerbittliche-macht', {meters:12,prone:true,note:'Ohne Karte die freie Strecke für jedes Wesen einzeln bestimmen.'}]
+]);
+
+function shockwaveAction(action,rule) {
+  if (action.effects.some(e=>e.type==='move')) return action;
+  const id=action.catalogReference.id;
+  const failed={target:'selected',magical:true,on:'save-failure'};
+  const effects=action.effects.filter(e=>e.type!=='narrative');
+  effects.push({...failed,id:id+'-push',type:'move',movementKind:'push',movementMeters:rule.meters});
+  if (rule.prone) effects.push({...failed,id:id+'-fall',type:'apply-condition',
+    condition:{name:'Liegend',statusKind:'debuff',presetId:'prone',tags:'liegend',blockedResource:'bonus-action',
+      durationModel:{kind:'actor-comments',remainingActorComments:1}}});
+  for (const effect of action.effects) if (effect.type==='narrative') effects.push({...effect,notes:rule.note});
+  return {...action,effects,mechanicNotes:[action.mechanicNotes?.[0],rule.note].filter(Boolean)};
+}
+
 export function resolveSpellDelivery(action, actions, choice) {
+  const wave = action?.catalogReference?.revision===2 && shockwaves.get(action.catalogReference.id);
+  if (wave) return shockwaveAction(action,wave);
   const rule = spellDelivery(action);
   if (rule?.mode === 'shadow') return shadowAction(action,rule,actions,choice);
   if (rule?.mode === 'weapon') return weaponSpell(action,actions,choice);

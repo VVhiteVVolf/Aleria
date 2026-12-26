@@ -35,6 +35,8 @@ import { createHerausforderungAttemptPicker } from './herausforderung-attempt-di
 import { bindChallengeSceneImageEvents, readChallengeSceneImage, setChallengeSceneImage } from './herausforderung-scene-image-ui.js';
 import { createSceneElementAuthoringEditor } from '../scene-elements/scene-element-authoring-ui.js';
 import { SCENE_ELEMENT_TYPES } from '../scene-elements/scene-element-model.js';
+import { pickBinding } from '../battlefield/field-binding.js';
+import { trapDraft } from '../battlefield/field-traps.js';
 import { createSceneElementsController } from '../scene-elements/scene-elements-controller.js';
 import { createSceneElementAiScene } from '../scene-elements/scene-element-ai-guide.js';
 import { collectSceneElementParticipants } from '../scene-elements/scene-element-conditions.js';
@@ -143,6 +145,11 @@ function openDialog(comment = null, { phase, elementType = 'challenge' } = {}) {
   submittedDraft = '';
   const root = ensureHerausforderungDialog();
   ensureElementEditor(root).set(editingComment?.herausforderung || (phase ? { elementType, activation: { enabled: true, phase } } : {}), { prepared: !!preparedElementId });
+  const approval=root.querySelector('[data-director-approval]');
+  if(approval){
+    approval.checked=false;
+    approval.closest('[data-director-option]').hidden=!!editingComment||!globalThis._fbAuth?.getAccess?.()?.canModerate;
+  }
   const registerOperationId = operationId;
   requestItemRegister().then(() => {
     if (activeThreadId && operationId === registerOperationId && !submitting) refreshHerausforderungRewardTemplates(root);
@@ -262,6 +269,7 @@ async function submitEvent() {
       commentMode: 'herausforderung',
       commentKind: 'herausforderung-event',
       herausforderung: event,
+      ...(event.activation.enabled&&ensureHerausforderungDialog().querySelector('[data-director-approval]')?.checked?{requireDirectorApproval:true}:{}),
       operationId,
       ...(preparedElementId ? { sceneElementId: preparedElementId, expectedRevision: editingComment.herausforderungRevision || 0 }
         : editingComment ? { commentId: editingComment.id, expectedRevision: editingComment.herausforderungRevision || 0 } : {}),
@@ -341,6 +349,16 @@ document.addEventListener('click', event => {
   if (!trigger) return;
   const action = trigger.dataset.herausforderungAction;
   if (submitting) return;
+  if (action === 'trap-template' && !editingComment && activeThreadId) {
+    const thread=activeThreadId;
+    pickBinding({mode:'enter'},pos=>{
+      if (thread!==activeThreadId || editingComment) return;
+      const draft=normalizeHerausforderungEvent(trapDraft(trigger.dataset.trap,pos));
+      importDraft(draft,[]);
+      setHerausforderungStatus('Falle platziert. Prüfe Sichtbarkeit, Bereich und Folgen vor dem Speichern.');
+    });
+    return;
+  }
   if (action === 'open') openDialog();
   if (action === 'edit') {
     sceneElements.close();

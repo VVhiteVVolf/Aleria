@@ -26,7 +26,7 @@ export function actionProvidesGuard(action, hit) {
     && (effect.on === 'always' || (hit && effect.on !== 'miss'))
     && (Number(effect.condition?.mechanics?.armorClass) > 0
       || Number(effect.condition?.damageGuard?.reduction) > 0
-      || effect.condition?.stanceGroup === 'martial-position-guard'));
+      || ['martial-position-guard', 'martial-stride'].includes(effect.condition?.stanceGroup)));
 }
 
 export function actionPreparesAttack(action) {

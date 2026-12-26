@@ -64,12 +64,12 @@ export async function prepareSceneElementReaction({ event, evaluation, target, h
 
 export function assertPublicInteraction(history, interaction) {
   if (!interaction) return;
-  validateFieldInteraction(history,interaction);
+  const onMap=validateFieldInteraction(history,interaction);
   const source = history.find(comment => comment.id === interaction.sourceId
     || (comment.sceneElementSignal?.id === interaction.sourceId && (comment.sceneElementSignal.visible || interaction.fromField && comment.sceneElementSignal.field)));
   if (!source || source.serverValidatedMechanics !== true || source.importedHistoricalMechanics || !(source.herausforderung?.elementType === 'item' || source.herausforderung?.elementType === 'puzzle'
     || source.sceneElementSignal?.visible || (interaction.fromField && source.sceneElementSignal?.field))) throw new HttpsError('failed-precondition', 'Diese Interaktionsquelle ist nicht verfügbar.');
-  const participant = collectSceneElementParticipants(history).find(actor => actor.actorId === interaction.actorId);
+  const participant = collectSceneElementParticipants(history).find(actor => actor.actorId === interaction.actorId) || onMap;
   if (!participant) throw new HttpsError('failed-precondition', 'Die interagierende Figur muss bereits in dieser Szene kommentiert haben.');
   return { source, participant };
 }
@@ -103,7 +103,8 @@ export async function evaluateSceneElement(database, entryId, id, { interaction 
       return { id, state: 'expired' };
     }
     const baseline = new Set(definition.baselineCommentIds);
-    const step = fieldEntry(event.activation.field, history, baseline);
+    const step = fieldEntry(event.activation.field, history, baseline,
+      actorId => !getChallengeCombatBindingError(event,encounter,actorId));
     const participants = addFieldEntrant(collectSceneElementParticipants(history), encounter, step);
     const profiles = (await readParticipantProfiles(database, transaction, history, participants))
       .filter(actor => !getChallengeCombatBindingError(event, encounter, actor.actorId));
@@ -118,7 +119,7 @@ export async function evaluateSceneElement(database, entryId, id, { interaction 
     }
     const evaluation = evaluateSceneElementConditions(event.activation, { commentCount, profiles, interactions, elementId: id });
     // Never redirect a triggered trap to a random bystander if the mover's sheet is unavailable.
-    const boundId = event.activation.target.mode === 'fixed' ? event.activation.target.actorId : step?.actorId;
+    const boundId = step?.actorId || (event.activation.target.mode === 'fixed' ? event.activation.target.actorId : undefined);
     const eligible = boundId ? profiles.filter(actor => actor.actorId === boundId) : profiles;
     if (!evaluation.satisfied || !eligible.length) {
       if (relevantInteraction) transaction.update(ref, { interactions });
@@ -128,6 +129,10 @@ export async function evaluateSceneElement(database, entryId, id, { interaction 
     if (!choices.has(selectionKey)) choices.set(selectionKey, selectIndex ? selectIndex(eligible.length) : randomInt(eligible.length));
     const interactingActor = relevantInteraction ? activation.actorId : evaluation.receipts.find(receipt => receipt.type === 'interaction' && receipt.satisfied)?.actorId;
     const target = eligible.find(actor => actor.actorId === interactingActor) || eligible[choices.get(selectionKey)];
+    if(definition.approval){
+      if(!definition.pending)transaction.update(ref,{pending:true,interactions,updatedAt:now});
+      return {id,state:'armed'};
+    }
     const detection = await prepareSceneElementReaction({ event, evaluation, target, history, entryId, revealId: revealRef.id, dice, now });
     const orderKey = nextMechanicalCommentOrderKey(history, null, now);
     if (detection?.update) transaction.update(target.ref, detection.update);

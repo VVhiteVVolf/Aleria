@@ -1,3 +1,5 @@
+import {distance,isFree} from './field-hex.js';
+import {reachMetres} from './field-metric.js';
 import { getCombatAttackRange } from '../combat/combat-attack-range.js';
 import { elevation, hexSteps, unit } from './field-hex.js';
 
@@ -13,11 +15,14 @@ export const number = v => Number(String(v || 0).replace(',', '.'));
 export const metresOf = match => match ? number(match[1]) * (match[2].toLowerCase() === 'km' ? 1000 : 1) : 0;
 
 export function contact(map, a, b, rings = 1) {
+  if(isFree(map))return distance(a,b,map)<=reachMetres(map,a,b,rings)+1e-7;
   return hexSteps(a,b) <= rings && Math.abs(elevation(map,a)-elevation(map,b)) <= unit(map)*rings;
 }
 
 function projectileLimits(weapon, raw) {
-  const pair = raw.match(/(\d+(?:[,.]\d+)?)\s*(?:m\s*)?\/\s*(\d+(?:[,.]\d+)?)\s*(?:m|Meter)\b/i);
+  // Bestiary throws print the two range bands with a dash instead of a slash.
+  const bands = /^wurf\b/i.test(raw) ? raw.replace(/(\d)\s*[–-]\s*(?=\d)/,'$1/') : raw;
+  const pair = bands.match(/(\d+(?:[,.]\d+)?)\s*(?:m\s*)?\/\s*(\d+(?:[,.]\d+)?)\s*(?:m|Meter)\b/i);
   if (pair) return [number(pair[1]), number(pair[2])];
   // A throwing technique can also be attached to a melee-only print of the same family.
   if (/^nahkampf\b/i.test(raw) && !/wurf\b/i.test(raw) && ['spear','axe','dagger'].includes(weapon.weaponType)) return [6,18];
@@ -33,7 +38,8 @@ export function spatialReach(action, raw, shape, magic) {
   const declared = action.attackRange || weapon.attackRange;
   const touch = /berührung|berühren/i.test(raw);
   const own = /^selbst/i.test(raw);
-  const metres = metresOf(raw.match(measure));
+  const increment = magic && raw.match(/\+\s*(\d+(?:[,.]\d+)?)\s*(m)\s+je zwei Stufen/i);
+  const metres = metresOf(raw.match(measure)) + metresOf(increment) * Math.floor((action.casterLevel || 1)/2);
   const physical = !magic && ['weapon','technique','ability','creature'].includes(action.kind);
   const projectile = physical && (getCombatAttackRange({weapon:{...weapon,range:raw,attackRange:declared}}) === 'ranged' ||
     !declared && !!projectileDefaults[weapon.weaponProfileId || weapon.weaponType] && !/^nahkampf/i.test(raw));
@@ -52,6 +58,6 @@ export function spatialReach(action, raw, shape, magic) {
     const [normal,reach] = projectileLimits(weapon,raw);
     return { normal, reach, ranged:true };
   }
-  const ranged = action.resolutionMode === 'spell-attack' && !touch && !/nahkampf/i.test(raw);
+  const ranged = (action.resolutionMode || action.resolutionType) === 'spell-attack' && !touch && !/nahkampf/i.test(raw);
   return { reach:metres || (own ? 0 : null), ranged };
 }

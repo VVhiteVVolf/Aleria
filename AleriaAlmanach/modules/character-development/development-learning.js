@@ -2,6 +2,7 @@ import { spellTableGuide } from '../spell-catalog/spell-table-guide.js';
 // Projection of existing, transferable rules for the two development assistants.
 // Personal archive entries, equipment grants and character-specific features
 // are deliberately outside this catalogue.
+import { boundSchools } from '../spell-catalog/gebundene-magie/schools.js';
 import { listSpellCatalogSchools } from '../spell-catalog/spell-catalog-schools.js';
 import { listSpellCatalogEntries } from '../spell-catalog/spell-catalog.js';
 import { CHARACTER_CLASS_TEMPLATES } from '../combat/character-creation-templates.js';
@@ -21,9 +22,8 @@ function spellSummary(entry) {
   return [entry.role, entry.range].filter(Boolean).join(' · ');
 }
 
-let spells;
-export function getDevelopmentSpellCatalog() {
-  spells ??= schools.flatMap(school => listSpellCatalogEntries({ catalog: school.id }).map(entry => {
+function projectSpells(catalogs) {
+  return catalogs.flatMap(school => listSpellCatalogEntries({ catalog: school.id }).map(entry => {
     const { summary, example } = spellTableGuide(entry);
     return {
       id: entry.id, name: entry.name, schoolId: school.id, school: school.name, section: entry.section,
@@ -33,7 +33,14 @@ export function getDevelopmentSpellCatalog() {
       concentration: entry.concentration, requirements: entry.requirements
     };
   }));
-  return spells;
+}
+
+let spells, extended;
+export function getDevelopmentSpellCatalog({ includeBound = false } = {}) {
+  spells ??= projectSpells(schools);
+  if (!includeBound) return spells;
+  extended ??= [...spells, ...projectSpells(boundSchools)];
+  return extended;
 }
 
 function transferableAbilities() {

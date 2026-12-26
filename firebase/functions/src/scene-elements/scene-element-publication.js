@@ -15,7 +15,8 @@ export function stageSceneElementReveal(database, transaction, {
     ...(detection ? { sceneElementDetection: detection } : {}),
     ...(phaseReveal ? { combatPhaseReveal: phaseReveal } : {}),
     herausforderungTransaction: { schemaVersion: 1, transactionId: revealRef.id, validatedBy: 'commitSceneElement',
-      ...(triggerCommentId ? { triggerCommentId } : {}) },
+      ...(triggerCommentId ? { triggerCommentId } : {}),
+      ...(event.activation?.field?.mode==='enter' && targetActorId ? {fieldEntrant:targetActorId} : {}) },
     serverValidatedMechanics: true, mechanicalAudit: true, createdBy: definition.createdBy,
     orderKey, createdAtClient: now, activityAtClient: now, ts: FieldValue.serverTimestamp() });
   transaction.update(ref, { state: 'revealed', challengeId: revealRef.id, revealedAt: now, interactions,

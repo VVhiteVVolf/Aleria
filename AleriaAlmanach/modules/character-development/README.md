@@ -1,6 +1,10 @@
 # Individuelle Charakterentwicklung
 
-## Balance ohne Karte und geistliche Zustände vom 12. November 2026
+## Bewegung ab 26. Dezember 2026
+
+Elf Eigenschaften, Talente, Marotten und Leiden ändern die Bewegung wieder in Metern. Flinke Füße gibt +3 m und +2 Akrobatik. Standfest gibt +1 RK und −2 m. Die Regeln gelten auch im Bogen außerhalb der Karte. [Aktueller Abgleich aller elf Einträge](../../docs/combat/BEWEGUNG_2026-12-26.md)
+
+## Früherer Stand vom 12. November 2026 zur Balance ohne Karte und zu geistlichen Zuständen
 
 Alle 272 bisherigen Einträge erneut geprüft: 46 überarbeitet, 226 beibehalten.
 Kein aktiver Katalogtrait verwendet mehr Meterboni oder Meterabzüge. Je nach
@@ -211,13 +215,26 @@ ein negativer Rest zeigt „Nicht ausbalanciert“. Alle drei Zustände erlauben
 ### Zauber und Fähigkeiten
 
 Die Schulwahl in `progression.development.schoolIds` hebt passende Einträge
-hervor. Alle elf gelehrten Schulen bleiben zur Auswahl verfügbar. Ein Kauf
+hervor. Ohne göttliche oder infernale Bindung bleiben alle elf gelehrten Schulen zur Auswahl verfügbar. Ein Kauf
 übernimmt die aktuelle Katalogfassung mit ihrer Revisionskennung. Frühere
 Fassungen, persönliche Anpassungen und individuelle gleichnamige Einträge
 bleiben erhalten. Die Figur kann sich auch auf einen späteren Magiezugang
 vorbereiten. Der Erwerb aktiviert keine Magie, erhöht keinen Manavorrat und
 schaltet keinen Wirkungsgrad frei. Für das Wirken gelten die vorhandenen
 Ressourcen- und Klassenregeln, einschließlich Paktpunkten.
+
+Bei aktiver Magie bestimmt die hinterlegte celestiale oder infernale Bindung
+den zusätzlichen Basisband. Ohne solche Bindung erschließen Paktpunkte den
+infernalen Weg. Die Wahl der Gottheit in **Stufen & Ausbildung → Zauber**
+schaltet ihre Domäne ab Stufe 1 frei. Der Basisband bleibt immer zugänglich.
+Für jeden Kauf zählt der Zaubergrad der geplanten regulären Stufe. Ein
+bereits gelernter Basiszauber ist keine Voraussetzung. Die Kennung der
+gewählten Domäne und zusätzliche beherrschte weltliche Schulen stehen
+in `schoolIds`. Die frühere Markierung der Basis entfällt. Die Auswahl
+eröffnet ein Lernangebot. Ein Zauber wird weiterhin einzeln erworben. Der Wechsel der Domäne verwirft vorgemerkte exklusive Angebote
+der alten Domäne, erhält aber erworbene Zauber und Kaufbelege. Der
+[Domänenkatalog](../../../Magie/docs/gebundene-magie-20261222/README.md)
+verweist für gemeinsam genutzte Zauber auf die ursprüngliche Kennung.
 
 Die gemeinsamen Begleiter stammen aus den Klassenvorlagen. Tierbegleiter von
 Serf und Skytte gelten über dieselbe Archivzuordnung als eine Ausbildung.

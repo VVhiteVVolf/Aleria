@@ -1,5 +1,6 @@
 import { canAssignGodMode } from '../combat/combat-god-mode.js';
-import { renderFieldSetup, setupField, showSceneField } from '../battlefield/field-encounter.js';
+import { mayOpenDirectorView } from '../battlefield/field-session-view.js';
+import { fieldSetupChanged, renderFieldSetup, setupField, showSceneField, manageFieldSession } from '../battlefield/field-encounter.js';
 import { deriveCombatEncounterState, getActiveCombatEncounter, normalizeCombatEncounterEvent, buildEncounterExperienceAwards } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
 import { getEncounterValidationError, prepareEncounterParticipants } from '../combat/combat-encounter-lifecycle.js?v=20260928-equipment-art-v4';
 import { buildCombatEncounterSummary } from '../combat/combat-encounter-summary.js';
@@ -95,13 +96,14 @@ function renderDialog({ initial = false } = {}) {
   updatePreview();
 }
 
-function openDialog(operation, trigger) {
+async function openDialog(operation, trigger) {
   if (dialog?.submitting) return;
   const thread = globalThis.getCurrentCommentThread?.();
   const threadId = String(globalThis.getCurrentCommentThreadId?.() || '');
   if (thread?.kind !== 'session' || !threadId || (trigger?.dataset.threadId && trigger.dataset.threadId !== threadId)) {
     globalThis.showAppStatus?.('Öffne zuerst die zugehörige interaktive Szene.', 'error'); return;
   }
+  if(globalThis._fbAuth?.getAccess?.()?.canModerate&&!await mayOpenDirectorView(threadId))return;
   const encounter = getActiveCombatEncounter(globalThis.getCachedCommentsForThread?.(threadId) || []);
   if (trigger?.dataset.encounterId && trigger.dataset.encounterId !== encounter?.encounterId) {
     globalThis.showAppStatus?.('Dieser Kampf ist bereits beendet. Lade den aktuellen Szenenstand.', 'error'); return;
@@ -126,32 +128,46 @@ function closeDialog() {
   dialog = null;
 }
 
+function changedSinceOpening(history, current) {
+  return current?.encounterId !== dialog.encounter?.encounterId ||
+    current?.revision !== dialog.encounter?.revision || fieldSetupChanged(dialog, history);
+}
+
 function markStale() {
   if (!dialog) return;
   dialog.stale = true;
-  setEncounterStatus('Der Kampf wurde inzwischen verändert. Lade den aktuellen Stand und prüfe das Fazit erneut; dein Erzählertext bleibt erhalten.', 'error');
+  const hint = dialog.operation === 'end' ? 'Prüfe das Fazit erneut.' :
+    dialog.battlefield ? 'Beim Aktualisieren wird die Aufstellung durch die aktuelle Karte ersetzt.' : 'Prüfe die Kampfliste erneut.';
+  setEncounterStatus('Kampf oder Karte haben sich geändert. ' + hint + ' Dein Erzählertext bleibt erhalten.', 'error');
   root().querySelector('[data-combat-encounter-action="refresh"]').hidden = false;
   root().querySelector('[data-combat-encounter-action="submit"]').disabled = true;
 }
 
 async function refreshEncounter() {
   if (!dialog || dialog.submitting) return;
+  const pending = dialog;
   try {
-    await globalThis.loadCommentsIntoPage?.(dialog.threadId, true, { page: 'last' });
+    await globalThis.loadCommentsIntoPage?.(pending.threadId, true, { page: 'last' });
   } catch (error) {
-    setEncounterStatus(error?.message || 'Der aktuelle Kampfstand konnte nicht geladen werden.', 'error'); return;
+    if (pending === dialog) setEncounterStatus(error?.message || 'Der aktuelle Kampfstand konnte nicht geladen werden.', 'error');
+    return;
   }
-  if (!dialog) return;
+  if (pending !== dialog || !dialog.stale) return;
   const current = getActiveCombatEncounter(comments());
-  if (!current || current.encounterId !== dialog.encounter?.encounterId) {
+  if (current?.encounterId !== dialog.encounter?.encounterId) {
     setEncounterStatus(current ? 'In dieser Szene läuft inzwischen ein anderer Kampf. Schließe diese Ansicht und öffne den laufenden Kampf.'
       : 'Dieser Kampf wurde bereits beendet. Schließe diese Ansicht.', 'error'); return;
   }
   dialog.encounter = current;
   dialog.drafts.clear();
+  if (['start','add'].includes(dialog.operation)) {
+    dialog.drafts.set(dialog.operation, captureEncounterCandidateDraft(root()));
+  }
+  delete dialog.battlefield;
   dialog.stale = false;
   root().querySelector('[data-combat-encounter-action="refresh"]').hidden = true;
   renderDialog({ initial: true });
+  if (!current) setEncounterStatus('Die Karte ist aktuell. Prüfe die Aufstellung vor dem Start.');
   setEncounterSubmitting(false);
 }
 
@@ -166,8 +182,12 @@ async function materializeSelectedBuiltins(event) {
 
 async function submitEvent() {
   if (!dialog || dialog.submitting || dialog.stale) return;
-  const current = getActiveCombatEncounter(comments());
-  if (dialog.encounter && (current?.encounterId !== dialog.encounter.encounterId || current?.revision !== dialog.encounter.revision)) { markStale(); return; }
+  if (globalThis.getCurrentCommentThreadId?.() !== dialog.threadId) {
+    setEncounterStatus('Die Szene hat gewechselt. Öffne die Kampfliste in der richtigen Szene.', 'error');
+    return;
+  }
+  const history = comments(), current = getActiveCombatEncounter(history);
+  if (changedSinceOpening(history, current)) { markStale(); return; }
   const event = buildEvent();
   const error = getEncounterValidationError(event, current);
   if (error) { setEncounterStatus(error, 'error'); return; }
@@ -176,18 +196,25 @@ async function submitEvent() {
   try {
     await materializeSelectedBuiltins(event);
     const backend = await globalThis.getCommentBackend?.({ timeoutMs: 1200 });
-    if (!backend?.addCombatEncounter) throw new Error('Der Online-Speicher unterstützt die Kampfliste noch nicht.');
+    if (globalThis.getCurrentCommentThreadId?.() !== dialog.threadId) throw new Error('Die Szene hat gewechselt.');
+    if (!backend?.addCombatEncounter || backend._localFallback) throw new Error('Der Online-Speicher unterstützt die Kampfliste noch nicht.');
     const labels = { start: 'Der Kampf beginnt.', add: 'Weitere Kämpfer treten bei.', remove: 'Kämpfer scheiden aus.', end: 'Der Kampf ist beendet.' };
     const threadId = dialog.threadId;
     const result = await backend.addCombatEncounter(threadId, [labels[event.operation], event.body].filter(Boolean).join('\n\n'), '7777', {
       commentMode: 'combat-encounter', commentKind: 'combat-encounter-event', combatEncounter: event,
-      ...(dialog.battlefield ? { battlefield: dialog.battlefield } : {}),
+      ...(['start','add'].includes(event.operation)&&dialog.battlefield ? { battlefield: dialog.battlefield } : {}),
       orderKey: globalThis.getNextCommentOrderKey?.(threadId, null) ?? Date.now()
     });
     if (result?.profileUpdates?.length) document.dispatchEvent(new CustomEvent('aleria:combat-profile-committed', { detail: { updates: result.profileUpdates } }));
     dialog.submitting = false;
     closeDialog();
-    await globalThis.loadCommentsIntoPage?.(threadId, true, { page: 'last' });
+    if (globalThis.getCurrentCommentThreadId?.() !== threadId) return;
+    try {
+      await globalThis.loadCommentsIntoPage?.(threadId, true, { page: 'last' });
+    } catch {
+      globalThis.showAppStatus?.('Kampfliste gespeichert. Öffne die Szene erneut, um den aktuellen Stand zu sehen.', 'info');
+      return;
+    }
     globalThis.showAppStatus?.(event.operation === 'end' ? 'Kampf abgeschlossen und Fazit veröffentlicht.' : 'Die Kampfliste wurde aktualisiert.', 'success');
   } catch (error) {
     console.error('combat encounter submit failed:', error);
@@ -217,6 +244,7 @@ document.addEventListener('click', event => {
   const trigger = event.target?.closest?.('[data-combat-encounter-action]');
   if (!trigger || dialog?.submitting) return;
   const action = trigger.dataset.combatEncounterAction;
+  if (action === 'session-access') return manageFieldSession(trigger.dataset.threadId);
   if (action === 'edit-field' || action === 'view-field') showSceneField(trigger.dataset.threadId, action === 'edit-field');
   if (dialog && ['setup-field', 'draig-field'].includes(action)) {
     try { setupField(root(), dialog, participants, action === 'draig-field', () => { applyFilter(); updatePreview(); }); }
@@ -262,8 +290,8 @@ document.addEventListener('change', event => {
 
 document.addEventListener('aleria:comments-updated', event => {
   if (!dialog || dialog.submitting || event.detail?.threadId !== dialog.threadId) return;
-  const current = getActiveCombatEncounter(event.detail.comments || comments());
-  if (dialog.encounter ? current?.encounterId !== dialog.encounter.encounterId || current?.revision !== dialog.encounter.revision : !!current) markStale();
+  const history = event.detail.comments || comments();
+  if (changedSinceOpening(history, getActiveCombatEncounter(history))) markStale();
 });
 
 globalThis.AleriaCombatEncounter = Object.freeze({ open: openDialog, isComment: comment => !!comment?.combatEncounter,

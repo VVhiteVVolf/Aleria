@@ -32,7 +32,13 @@ export function getSceneElementContributors(comment = {}) {
 
 export function collectSceneElementParticipants(comments = []) {
   const participants = new Map();
-  for (const comment of comments) for (const actor of getSceneElementContributors(comment)) participants.set(actor.actorId, actor);
+  for (const comment of comments) {
+    for (const actor of getSceneElementContributors(comment)) participants.set(actor.actorId, actor);
+    if (!comment.serverValidatedMechanics || comment.importedHistoricalMechanics) continue;
+    const step=comment.fieldExploration;
+    const visitor=step?.validatedBy==='commitSceneElement' ? step.participant : comment.sceneElementInteraction?.fieldParticipant;
+    if (visitor) participants.set(visitor.actorId,visitor);
+  }
   return [...participants.values()].sort((a, b) => a.actorId.localeCompare(b.actorId));
 }
 

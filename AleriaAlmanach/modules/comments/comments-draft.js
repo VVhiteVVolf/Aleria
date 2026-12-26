@@ -15,7 +15,7 @@ function getCommentDraftId() {
 function commentDraftHasContent(draft) {
   return !!(draft.text.trim() || draft.name.trim() || draft.title.trim() || draft.segments.length > 1
     || draft.twinPair?.enabled
-    || draft.segments.some(segment => segment.sceneItemDraft || segment.text.trim() || segment.kind !== 'speech'));
+    || draft.segments.some(segment => segment.battlefieldOrder || segment.sceneItemDraft || segment.text.trim() || segment.kind !== 'speech'));
 }
 
 function getCommentDraftPayload() {

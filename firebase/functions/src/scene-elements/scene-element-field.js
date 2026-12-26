@@ -1,7 +1,7 @@
 import { HttpsError } from 'firebase-functions/v2/https';
 import { fieldFromHistory, isDirector } from '../generated/battlefield/field-state.js';
-import { contact } from '../generated/battlefield/field-reach.js';
-import { inBounds, objectAt, sameCell, tokenFor, sight } from '../generated/battlefield/field-geometry.js';
+import { firstEntry, markerReach } from '../generated/battlefield/field-triggers.js';
+import { inBounds, objectAt } from '../generated/battlefield/field-geometry.js';
 import { getActiveCombatEncounter } from '../generated/combat/combat-encounter-model.js';
 import { sortSceneHistory } from '../mechanics/trusted-scene-history.js';
 
@@ -20,17 +20,19 @@ export function checkFieldBinding(auth,event,scene) {
 
 export function validateFieldInteraction(history,interaction) {
   const signal=history.find(c=>c.sceneElementSignal?.id===interaction.sourceId)?.sceneElementSignal;
-  if (!interaction.fromField && signal?.field?.mode!=='inspect') return;
-  const pos=signal?.field;
-  if (!interaction.fromField || !pos || signal.state!=='armed') throw new HttpsError('failed-precondition','Nur auf der Karte untersuchen.');
+  const event=history.find(c=>c.id===interaction.sourceId)?.herausforderung;
+  const pos=signal?.field || event?.activation?.field;
+  if (!pos && !interaction.fromField) return;
+  if (!pos || signal && (signal.state!=='armed' || !interaction.fromField && pos.mode==='inspect'))
+    throw new HttpsError('failed-precondition','Nur auf der Karte untersuchen.');
   const sorted=sortSceneHistory([...history]);
   const encounter=getActiveCombatEncounter(sorted);
   const map=fieldFromHistory(sorted,encounter);
-  if (!map?.enabled || !inBounds(map,pos)) throw new HttpsError('failed-precondition','Die Karte ist nicht aktiv.');
-  const token=tokenFor(map,interaction.actorId);
-  if (encounter && (encounter.participants.get(interaction.actorId)?.status!=='active' || !token || token.extra ||
-      !contact(map,token,pos) || sight(map,token,pos).blocked))
-    throw new HttpsError('failed-precondition','Die Figur muss auf dem Feld oder im benachbarten Hex stehen und freie Sicht haben. Trage ihre Bewegung vorher ein.');
+  const error=markerReach(map,interaction.actorId,pos,encounter);
+  if (error) throw new HttpsError('failed-precondition',error);
+  if (!interaction.fromField) return;
+  const entrant=addFieldEntrant([],encounter,{actorId:interaction.actorId})[0];
+  return entrant || {actorId:interaction.actorId,kind:'character',recordId:interaction.actorId};
 }
 
 // A pushed combatant may enter a trap before their first written contribution.
@@ -46,12 +48,13 @@ export function addFieldEntrant(participants, encounter, step) {
 
 // Only the path actually walked and validated by commitCombatComment counts. Editing,
 // pre-positioning, old drafts and revisiting a comment never trigger a hidden trap.
-export function fieldEntry(pos,history,baseline) {
+export function fieldEntry(pos,history,baseline,eligible = () => true) {
   if (pos?.mode!=='enter') return null;
   for (const comment of history) {
     if (baseline.has(comment.id) || comment.serverValidatedMechanics!==true || comment.importedHistoricalMechanics ||
-        !comment.battlefield?.enabled || comment.combatTransaction?.validatedBy!=='commitCombatComment') continue;
-    const move=comment.battlefieldMoves?.find(m=>m.path?.some(p=>sameCell(p,pos)));
+        !comment.battlefield?.enabled || (comment.combatTransaction?.validatedBy!=='commitCombatComment' &&
+        comment.fieldExploration?.validatedBy!=='commitSceneElement')) continue;
+    const move=comment.battlefieldMoves?.find(m=>eligible(m.id) && Array.isArray(m.path) && firstEntry(pos,m.path,m.from)>=0);
     if (move) return { actorId:move.id, receiptId:comment.id };
   }
   return null;

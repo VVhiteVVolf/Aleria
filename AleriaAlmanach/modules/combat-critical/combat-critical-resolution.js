@@ -4,7 +4,7 @@ import { createCriticalConsequence } from './combat-critical-model.js';
 
 // The caller owns random selection and the contribution-wide limits. Keeping
 // this traversal shared prevents counter and mixed hit/fumble receipts diverging.
-export function attachCriticalConsequences(resolution, { encounter, actor, target, usedConsequenceKeys, rollFor, id } = {}) {
+export function attachCriticalConsequences(resolution, { encounter, fieldActive = false, actor, target, usedConsequenceKeys, rollFor, id } = {}) {
   if (encounter?.criticalEffectsVersion !== 1) return [];
   const profiles = new Map([[actor.characterId, actor], [target.characterId, target]]);
   for (const role of ['actor', 'target']) {
@@ -32,7 +32,7 @@ export function attachCriticalConsequences(resolution, { encounter, actor, targe
       }
       const suffix = [...path.map(value => `counter-${value}`), ...(index ? [`attack-${index}`] : [])].join(':');
       const consequence = createCriticalConsequence(entry, {
-        encounter, actor: profiles.get(entry.actorId), target: profiles.get(entry.targetId), usedConsequenceKeys, attack,
+        encounter, fieldActive, actor: profiles.get(entry.actorId), target: profiles.get(entry.targetId), usedConsequenceKeys, attack,
         usedWeaponId: index ? entry.followUpAttacks?.[index - 1]?.weaponId : undefined,
         roll: rollFor({ path, index, key }), id: suffix ? `${id}:${suffix}` : id
       });

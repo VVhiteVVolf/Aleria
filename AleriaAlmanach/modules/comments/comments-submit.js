@@ -65,6 +65,15 @@ async function submitComment() {
   const btn   = document.getElementById('cf-submit');
   const threadId = getCurrentCommentThreadId();
   const insertAfterId = _commentInsertAfterId;
+  if (_commentMode !== 'narrator') {
+    const unposted = _commentSegments.findIndex(s => s.battlefieldOrder && !commentSegmentHasContent(s));
+    if (unposted >= 0) {
+      errEl.textContent = 'Blase ' + (unposted + 1) + ' enthält einen Kartenplan. Ergänze einen Text oder lösche den Plan.';
+      errEl.style.display = 'block';
+      document.getElementById(getCommentSegmentTextareaId(_commentSegments[unposted], false))?.focus();
+      return;
+    }
+  }
   if (window.AleriaCommentTwins?.hasIncompletePair(_commentSegments)) {
     errEl.textContent = 'Bitte zwei verschiedene Figuren für den Zwillingsdialog auswählen.';
     errEl.style.display = 'block';

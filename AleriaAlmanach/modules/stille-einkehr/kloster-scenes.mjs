@@ -1,5 +1,15 @@
 import { sceneImage, STILLE_EINKEHR_MAP } from './kloster-location.mjs';
 import { KLOSTER_FAMILY_NAME, KLOSTER_PEOPLE } from './kloster-people.mjs';
+import { KLOSTER_MAP_URL, KLOSTER_PLACES, klosterPinId } from '../../../shared/stille-einkehr/kloster-orte.mjs';
+
+function mapParagraph(id) {
+  const place = KLOSTER_PLACES.find(item => item.scenes.includes(id));
+  const overview = id === 'klosteransicht' || id === 'quellpfad';
+  if (!place && !overview) return '';
+  const suffix = overview ? '' : `&amp;pin=${klosterPinId(place.key)}`;
+  const label = overview ? 'Klosterkarte öffnen' : 'Diesen Ort auf der Klosterkarte zeigen';
+  return `<p><a href="..${KLOSTER_MAP_URL}${suffix}" target="_blank" rel="noopener">${label}</a></p>`;
+}
 
 const rooms = {
   klosteransicht: ['Das verlassene Kloster', [
@@ -77,7 +87,7 @@ export function buildKlosterScene(id) {
     imageTall: true,
     imageFit: 'cover',
     imagePosition: 'center',
-    sessionIntro: paragraphs.map(text => `<p>${text}</p>`).join(''),
+    sessionIntro: paragraphs.map(text => `<p>${text}</p>`).join('') + mapParagraph(id),
     sessionLocation: `Stille Einkehr · ${pageTitle}`,
     sessionStatus: 'active',
     sessionParticipants: [],

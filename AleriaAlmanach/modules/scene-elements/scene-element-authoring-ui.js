@@ -35,7 +35,7 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
   }
 
   function renderActivation() {
-    binding.innerHTML = bindingMarkup(activation.field, published);
+    binding.innerHTML = bindingMarkup(activation.field, published, !prepared && !published && elementType==='danger');
     binding.hidden = !binding.innerHTML;
     const mapped = isFieldTrigger(activation.field) && !published;
     const enabled = activation.enabled || mapped;
@@ -151,6 +151,9 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
     onChange({typeChanged:false,elementType});
   }
   binding.addEventListener('change', event => {
+    if (event.target.matches('[data-bf-radius]')) return updateField({...activation.field,radius:Number(event.target.value)});
+    if (event.target.matches('[data-bf-visible]')) return updateField({...activation.field,visible:event.target.checked});
+    if (!event.target.matches('[data-bf-binding]')) return;
     const mode = event.target.value;
     updateField(mode ? { x:activation.field?.x ?? -1, y:activation.field?.y ?? -1, mode } : null);
   });
@@ -174,7 +177,7 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
       sceneElementId = event.sceneElementId || '';
       prepared = options.prepared === true; revealed = !!event.sceneElementId;
       published = revealed || options.published === true;
-      if (published && activation.field) activation.field.mode = 'pin';
+      if (published && activation.field) activation.field = {x:activation.field.x,y:activation.field.y,mode:'pin'};
       root.querySelectorAll('[data-se-field="elementType"]').forEach(input => { input.disabled = prepared || revealed; });
       refreshType();
     },

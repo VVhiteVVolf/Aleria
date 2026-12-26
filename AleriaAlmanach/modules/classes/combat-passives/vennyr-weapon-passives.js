@@ -56,9 +56,9 @@ export function morwyrPassives(context) {
         })
       ] }));
     }
-    if (profile === 'harpoon' && String(action.sourceId).endsWith('-leinenwurf')) {
-      // Line and free space are checked by the scene for this existing manual
-      // movement. The paid throw and its save are still recorded here.
+    if (profile === 'harpoon' && String(action.catalogTechniqueId || action.sourceId).endsWith('-leinenwurf')) {
+      // A paid, failed save authorizes the longer pull. The field checks the
+      // line of sight and clips that single displacement at obstacles.
       rules.push(passiveRule(context, 'line-length', 16, { resultEffects: [{
         id: 'cp-morwyr-line-length', type: 'narrative', on: 'always',
         notes: 'Leinenmeister: Bei intakter, befestigter Leine und freiem Zugweg bis zu 3 m Heranziehen.'

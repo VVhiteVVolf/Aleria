@@ -1,3 +1,4 @@
+import { MAX_TRIGGER_RADIUS } from '../battlefield/field-triggers.js';
 import { getSkillDefinition, normalizeSkillCheckSettings } from '../skill-checks/skill-check-model.js';
 import { MAX_COMBAT_PHASE } from '../combat-phase-counter/combat-phase-model.js';
 
@@ -28,7 +29,9 @@ export function normalizeSceneElementActivation(value = {}, elementType = 'chall
           : { minimum: number(condition?.minimum, 6, 1, 999) })
     }));
   const field = source.field;
-  return { enabled, ...(fieldModes.includes(field?.mode) ? { field:{ mode:field.mode, x:field.x, y:field.y } } : {}), showSignal: !phase && source.showSignal === true, mode: source.mode === 'all' ? 'all' : 'any', conditions: phase ? [] : conditions,
+  return { enabled, ...(fieldModes.includes(field?.mode) ? { field:{ mode:field.mode, x:field.x, y:field.y,
+      ...(field.mode === 'enter' && field.radius ? {radius:number(field.radius,0,0,MAX_TRIGGER_RADIUS)} : {}),
+      ...(field.mode === 'enter' && field.visible === true ? {visible:true} : {}) } } : {}), showSignal: !phase && source.showSignal === true, mode: source.mode === 'all' ? 'all' : 'any', conditions: phase ? [] : conditions,
     ...(phase ? { phase } : {}),
     saveContext: normalizeSkillCheckSettings({ saveContext: source.saveContext }).saveContext,
     target: { mode: source.target?.mode === 'fixed' ? 'fixed' : 'random', actorId: text(source.target?.actorId) },
@@ -57,6 +60,8 @@ export function validateSceneElementConfiguration(event = {}) {
   const field = activation?.field, mapped = isFieldTrigger(field);
   if (field && (!fieldModes.includes(field.mode) || !Number.isInteger(field.x) || field.x<0 || !Number.isInteger(field.y) || field.y<0))
     error('Wähle ein Hexfeld auf der Karte.');
+  if (field && ((field.radius != null && (field.mode!=='enter' || !Number.isInteger(field.radius) || field.radius<0 || field.radius>MAX_TRIGGER_RADIUS)) ||
+      (field.visible != null && (field.mode!=='enter' || typeof field.visible!=='boolean')))) error('Ungültiger Auslösebereich.');
   if (mapped && activation?.enabled && (activation.phase || activation.conditions?.length !== 1 ||
       activation.conditions[0]?.type !== 'interaction' || activation.conditions[0]?.sourceId))
     error('Für diesen Kartenauslöser muss die Interaktion am eigenen Feld gewählt sein.');

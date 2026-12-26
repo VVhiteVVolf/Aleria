@@ -1,7 +1,12 @@
+import { moveTorchLight, placeSpellLight, spellLight } from './field-light-actions.js';
+import { visibleToken } from './field-concealment.js';
+import { shotPreview } from './field-shot.js';
+import { exploreScene } from './field-exploration-view.js';
 import { opportunityLabel } from './field-reaction-view.js';
 import { areaPolicy } from './field-targets.js';
 import { areaReceipt, selectionError } from './field-area-receipt.js';
 import { describePosition } from './field-tactics.js';
+import { nearbyInteractions } from './field-interactions.js';
 import { fieldPins } from './field-elements.js';
 import { glyph } from './field-art.js';
 import { showSceneField } from './field-encounter.js';
@@ -9,17 +14,25 @@ import { escapeCombatHtml as esc } from '../combat/ui/combat-presentation-markup
 import { isCombatSegment } from '../combat/combat-segment-model.js';
 import { deriveSceneItems } from '../scene-items/scene-items-model.js';
 import { fieldFromHistory, fieldActor, readField } from './field-state.js';
-import { describeRange } from './field-planner.js';
-import { checkItemReach, fieldRoll } from './field-actions.js';
-import { availableMovement, beginFieldTurn } from './field-turn.js';
+import { describeRange, planSnapshot } from './field-planner.js';
+import { actionGeometry, checkItemReach, fieldRoll } from './field-actions.js';
+import { movementBudget, beginFieldTurn } from './field-turn.js';
 import { metres, tokenFor, distance } from './field-geometry.js';
 import { openField } from './field-dialog.js';
 
-export function previewRoll(map, actor, target, segment, sources, states) {
+// A remote spell can address someone known outside the scene. The direct
+// picker otherwise follows the same visibility rules as the board.
+export function fieldTargetChoices(map, actor, characters) {
+  if (!map?.enabled || ((!map.fog||map.fog==='open')&&!map.tokens.some(t => t.concealed)) || actionGeometry(actor?.selectedAction).remote) return characters;
+  const hidden = new Set(map.tokens.filter(t => !visibleToken(t,actor?.characterId,false,map,actor)).map(t => t.id));
+  return characters.filter(person => !hidden.has(String(person.id)));
+}
+
+export function previewRoll(map, actor, target, segment, sources, states, approach) {
   if (!map || !actor || !target?.characterId) return null;
   try {
     const ids = segment.combatTargetIds?.includes(target.characterId) ? segment.combatTargetIds : [target.characterId];
-    return fieldRoll(map, actor, target, segment, sources, ids, states);
+    return fieldRoll(map, actor, target, segment, sources, ids, states, undefined, approach);
   } catch (error) { return { error: error.message }; }
 }
 
@@ -29,7 +42,7 @@ function showMeasurements(card, map, actor, segment, ruleOptions) {
     const id = input.dataset.sourceActorId;
     const source = id ? tokenFor(map, id) : from;
     const option = id && ruleOptions.find(o => o.sourceActorId === id && o.ruleId === input.dataset.ruleId);
-    const recipient = option?.recipient === 'actor' ? from : to;
+    const recipient = option?.recipient === 'actor' ? from : visibleToken(to,from?.id,false,map,actor) ? to : null;
     input.value = source && recipient ? Number(distance(source, recipient, map).toFixed(2)) : '';
     input.disabled = true;
     input.title = 'Auf der Kampfkarte gemessen';
@@ -44,12 +57,12 @@ function movementBar(context, frame, history, encounter) {
   const combat = isCombatSegment(segment);
   const policy = combat && enabled && areaPolicy(actor.selectedAction);
   const targetIds = combat ? segment.combatTargetIds || [] : [];
-  const checks = enabled ? targetIds.map(t => previewRoll(map, actor, { characterId: t, totalDefense: 0 }, segment, [])) : [];
+  const checks = enabled ? targetIds.map(t => previewRoll(map, actor, { characterId: t, totalDefense: 0 }, segment, [], undefined, frame.approach)) : [];
   const order = segment.battlefieldOrder;
   const mistake = error || (policy && order?.aim && selectionError(map, actor, order, targetIds)) || checks.find(check => check?.error)?.error;
-  const summary = mistake || [movement?.disengage && 'Sicher lösen · 1 Aktion', order?.opportunity && 'Reaktion · ' + opportunityLabel(start,order.opportunity), movement?.cost && 'Weg ' + metres(movement.cost), ...(movement?.hazards || []),
-    describePosition(frame.measured?.actor?.fieldPosition || []), ...checks.map(c => c?.info && describeRange(c.info))].filter(Boolean).join(' · ') || (enabled ? 'Bewegung ' +
-      metres(Math.max(0, availableMovement(actor) - spent)) : 'Die Karte oder Figur ist nicht mehr aktiv.');
+  const summary = mistake || [actor.selectedAction?.fieldRule, movement?.disengage && 'Sicher lösen · 1 Aktion', frame.safe && 'Sicher gelöst', frame.dashes && 'Spurten · ' + metres(movementBudget(actor,frame.dashes)) + ' gesamt', order?.opportunity && 'Reaktion · ' + opportunityLabel(start,order.opportunity,actor), movement?.cost && 'Weg ' + metres(movement.cost), ...(movement?.hazards || []),
+    describePosition(frame.measured?.actor?.fieldPosition || []), ...checks.map(c => c?.info && c.info.from !== c.info.target && describeRange(c.info,map,actor))].filter(Boolean).join(' · ') || (enabled ? 'Bewegung ' +
+      metres(Math.max(0, movementBudget(actor,frame.dashes) - spent)) : 'Die Karte oder Figur ist nicht mehr aktiv.');
   const bar = document.createElement('div');
   bar.className = 'bf-controls bf-segment';
   const prompt = policy ? policy.label + (order?.aim ? ' ändern' : policy.centered ? ' prüfen' : ' wählen') : 'Schlachtfeld';
@@ -67,8 +80,8 @@ function movementBar(context, frame, history, encounter) {
       if (policy) { segment.combatTargetIds = []; segment.combatTargetId = ''; delete segment.combatSpellFactFor; }
       context.onFieldChange();
     } else if (e.target.closest('[data-bf-open]')) {
-      openField({ map: start, pins:fieldPins(history,start), participants: encounter.participants.values(), actors: [...globalThis.getAvailableCommentCharacters?.() || [], ...context.sceneActors],
-        actor, combat, targetIds, order, spent, alreadySafe:frame.alreadySafe, profileFor:frame.profileFor, applyLabel: policy ? 'Auswahl übernehmen' : undefined, items: deriveSceneItems(history),
+      openField({onUpdate:()=>context.onFieldChange(), map: start, pins:fieldPins(history,start), participants: encounter.participants.values(), actors: [...globalThis.getAvailableCommentCharacters?.() || [], ...context.sceneActors],
+        actor, combat, targetIds, order, spent, priorTrail:frame.priorTrail, priorDashes:frame.priorDashes, alreadySafe:frame.alreadySafe, profileFor:frame.profileFor, applyLabel: policy ? 'Auswahl übernehmen' : undefined, items: deriveSceneItems(history),
         onPickup: context.onFieldPickup && ((item, name) => context.onFieldPickup(segment, id, item, name)),
         onApply({ order, targetIds: ids }) {
           if (order) segment.battlefieldOrder = order;
@@ -94,7 +107,7 @@ function movementBar(context, frame, history, encounter) {
   }
 }
 
-function mountQuickAccess(context, map, encounter) {
+function mountQuickAccess(context, map, encounter, history, profileFor) {
   const { list, selectedCharacterId, threadId } = context;
   if (list.id !== 'cf-segment-list') return;
   const host = document.querySelector('#cf-actor-heading')?.parentElement;
@@ -109,50 +122,88 @@ function mountQuickAccess(context, map, encounter) {
     const current = context.segments.find(s => fieldActor(s,id) === id && isCombatSegment(s))
       || context.segments.find(s => fieldActor(s,id) === id && !['sceneitem','action','foreignvoice'].includes(s.kind));
     const trigger = current && encounter && list.querySelector('.comment-segment-card[data-segment-id="' + CSS.escape(current.id) + '"] [data-bf-open]');
-    if (trigger) trigger.click();
+    const actor = !encounter && tokenFor(map,id) && profileFor(id);
+    if (actor) exploreScene(context, history, map, actor, current);
+    else if (trigger) trigger.click();
     else showSceneField(threadId,false);
   });
   host.append(quick);
 }
 
+// Only deterministic, reserved light changes feed subsequent bubbles.
+// Roll outcomes, reactions and interrupted movements belong to the transaction.
+function previewLighting(map, frame, { actor, measured, reserved, torchLight }) {
+  const info = measured?.info;
+  const action = actor?.selectedAction;
+  if (!map || !reserved || frame.error || !info || !action || action.imitation || action.channelComments) return;
+  if (!torchLight && !spellLight(info.spec.id)) return;
+  const next = { ...map, lights:map.lights.slice() };
+  try {
+    if (torchLight) moveTorchLight(next, actor.characterId, torchLight);
+    else placeSpellLight(next, info);
+    map.lights = next.lights;
+  } catch (error) { frame.error = error.message; }
+}
+
 export function mountFieldComposer(context, history, encounter, profileFor) {
   const { list, segments, selectedCharacterId } = context;
   if (!list?.querySelectorAll || !context.onFieldChange) return null;
-  list.querySelectorAll('.bf-segment').forEach(bar => bar.remove());
-  const map = fieldFromHistory(history, encounter);
-  mountQuickAccess(context, map, encounter);
-  if ((!map?.enabled || !encounter) && !segments.some(s => s.battlefieldOrder)) return null;
+  list.querySelectorAll('.bf-segment, .bf-nearby').forEach(bar => bar.remove());
+  const current = fieldFromHistory(history, encounter);
+  mountQuickAccess(context, current, encounter, history, profileFor);
+  const interactive = current?.enabled && segments.some(s => s.kind === 'interact' && !s.storedInventoryUse);
+  if (!interactive && (!current?.enabled || !encounter) && !segments.some(s => s.battlefieldOrder)) return null;
+  const items = interactive && deriveSceneItems(history);
+  const map = current?.enabled && encounter ? readField(current) : null;
   const turn = beginFieldTurn(map, segments, selectedCharacterId, profileFor);
-  const frames = new Map(), profiles = new Map();
+  const profiles = new Map();
   function previewProfile(id) {
     if (!profiles.has(id)) profiles.set(id,profileFor(id));
     return profiles.get(id);
   }
-  segments.forEach((segment, i) => {
-    if (['sceneitem', 'action', 'foreignvoice'].includes(segment.kind) && !segment.battlefieldOrder) return;
+  // Advance in the order the combat composer reserves each action. Each dialog
+  // keeps its own snapshots even after the next bubble has advanced the map.
+  function advance(segment, i) {
+    if ((!map || ['sceneitem', 'action', 'foreignvoice', 'twins'].includes(segment.kind)) &&
+        !segment.battlefieldOrder && segment.kind !== 'interact') return;
     const id = fieldActor(segment, selectedCharacterId);
     const card = list.querySelector('.comment-segment-card[data-segment-id="' + CSS.escape(segment.id) + '"]');
-    const start = map?.enabled ? readField(map) : null;
-    const frame = { segment, card, start, alreadySafe:turn.safe.has(id), profileFor:previewProfile, spent: turn.spent.get(id) || 0 };
+    const frame = { segment, card, profileFor:previewProfile };
     try {
-      turn.advance(i);
+      turn.advance(i, undefined, () => {
+        frame.start = map?.enabled ? planSnapshot(map, id, current) : null;
+        frame.alreadySafe = turn.safe.has(id);
+        frame.spent = turn.spent.get(id) || 0;
+        frame.priorTrail = turn.approach(id);
+        frame.priorDashes = turn.dashes.get(id) || 0;
+      });
       if (map?.enabled && segment.sceneItemId) checkItemReach(map, id, segment.sceneItemId);
     } catch (error) { frame.error = error.message; }
-    frame.map = map?.enabled ? readField(map) : null;
+    frame.map = map?.enabled ? planSnapshot(map, id, current) : null;
+    if (items && card && segment.kind === 'interact' && !segment.storedInventoryUse) {
+      card.insertAdjacentHTML('beforeend', nearbyInteractions({
+        history, actorId:id, items, encounter, current, map:frame.map || current,profile:id?previewProfile(id):undefined
+      }));
+    }
+    frame.approach = turn.approach(id);
     frame.movement = turn.movements.find(m => m.index === i);
-    if (isCombatSegment(segment)) frames.set(segment, frame);
-    else {
-      frame.actor = tokenFor(start, id) ? profileFor(id) : null;
+    frame.dashes = turn.dashes.get(id) || 0;
+    frame.safe = turn.safe.has(id) && !frame.movement?.disengage;
+    if (!isCombatSegment(segment)) {
+      frame.actor = tokenFor(frame.start, id) ? previewProfile(id) : null;
       movementBar(context, frame, history, encounter);
+      return;
     }
-  });
-  return {
-    mapFor: segment => frames.get(segment)?.map,
-    decorate(segment, actor, ruleOptions, measured, paymentConfirmed, startSelection) {
-      const frame = frames.get(segment);
-      if (!frame) return;
-      if (frame.map && actor && frame.card) showMeasurements(frame.card, frame.map, actor, segment, ruleOptions);
-      movementBar(context, { ...frame, actor, measured, paymentConfirmed, startSelection }, history, encounter);
-    }
-  };
+    return {
+      map:frame.map, approach:frame.approach,
+      shotsFor:actor => shotPreview(frame.map,actor),
+      decorate(options) {
+        const { actor, ruleOptions } = options;
+        previewLighting(map, frame, options);
+        if (frame.map && actor && card) showMeasurements(card, frame.map, actor, segment, ruleOptions);
+        movementBar(context, { ...frame, ...options }, history, encounter);
+      }
+    };
+  }
+  return { advance };
 }

@@ -1,3 +1,8 @@
+import { failedSaveMovement, measuredTrigger } from '../combat-styles/martial-field-effects.js';
+import { resolveTorch, rollTorchIgnition } from './combat-torch-resolution.js';
+import { checkTorchTarget } from './combat-torch-actions.js';
+import { TORCH } from './combat-torch-inventory.js';
+import { checkBaseTarget } from './combat-base-actions.js';
 import { encounterCombatant, godModeAttack } from './combat-god-mode.js';
 import { getConditionUsageBenefits, consumeConditionUsage } from './combat-condition-usage.js?v=20261015-graded-challenges-v1';
 import { resolveTechniqueSecondarySave } from './combat-technique-secondary-save.js';
@@ -77,7 +82,7 @@ import { getDerwynChannelingFocus } from '../classes/combat-passives/derwyn-pass
 import { getCombatPassiveClassId } from '../classes/combat-passives/class-passive-curriculum.js';
 import { classEquipmentTransitionEffects } from '../classes/combat-passives/vennyr-weapon-passives.js';
 import { attachCreatureEscape, hasOwnHold, prepareCreatureTurnEnd } from './combat-creature-actions.js';
-import { getRegenerationTrait, isActivelyBurning } from './combat-creature-traits.js';
+import { getRegenerationTrait, isActivelyBurning, weaponMetal } from './combat-creature-traits.js';
 
 export const COMBAT_EVALUATION_RULES_VERSION = 'combat-evaluation-19';
 
@@ -145,8 +150,8 @@ function effectApplies(effect, attack, savingThrowMode, halfDamageOnSave = false
   return attack.hit === true;
 }
 
-function triggeredResultEffects(applications) {
-  return applications.flatMap(application => normalizeCombatEffects(application.resultEffects || []).map(effect => ({ ...effect,
+function triggeredResultEffects(applications, onMap = false) {
+  return applications.flatMap(application => normalizeCombatEffects(application.resultEffects || []).map(effect => ({ ...(onMap ? measuredTrigger(application,effect) : effect),
     conditionSource: { name: application.entryName || application.ruleName, actorId: application.sourceActorId } })));
 }
 
@@ -278,7 +283,7 @@ export function getCombatRollContext(actor, target = {}, options = {}) {
       && ['hit', 'save-failure'].includes(effect.on)) }
   } : {};
   const ruleProfileState = { actorProfile: actor, targetProfile: target, distanceMeters, actorPartyId,
-    continuingAction: !!options.startedAction, charge: options.charge === true, reactionBudget, ...primarySaveState };
+    continuingAction: !!options.startedAction, charge: actor.fieldPosition ? actor.fieldCharge === true : options.charge === true, reactionBudget, ...primarySaveState };
   const ruleCache = new WeakMap();
   const supportAuras = buildSupportAuraApplications(ruleSources, actionKind, actor, target);
   const preRollApplications = collectApplicableCombatRules({
@@ -327,10 +332,12 @@ export class CombatResolutionService {
     let resolution = attachCombatTurnStart(resolved, actor, prepared.turnStart);
     if (ending) resolution = { ...resolution, turnEnd: ending.turnEnd };
     else if (actor.selectedAction?.kind === 'wait') resolution = await attachCreatureEscape(resolution, actor, this.dice, options);
-    return options.skipResourceCosts ? resolution : attachCombatEquipmentPreparation(resolution, actor);
+    return options.skipResourceCosts ? resolution : attachCombatEquipmentPreparation(resolveTorch(resolution,actor,target), actor);
   }
 
   async resolvePreparedAttack({ actor, target, description = '', rollMode = 'normal' } = {}, options = {}) {
+    checkBaseTarget(actor, target, options.encounter,options.distanceMeters);
+    checkTorchTarget(actor,target,options);
     actor = encounterCombatant(actor,options.encounter);
     target = encounterCombatant(target,options.encounter);
     if (isSkjaldrBerserkAbility(actor?.profileActionId) && hasActiveBerserk(actor.conditions || [])) {
@@ -373,7 +380,7 @@ export class CombatResolutionService {
 
     const weapon = actor.weapon;
     const weaponMaterial = ['weapon', 'technique'].includes(actor.profileActionKind)
-      && /\btenebrium\b/i.test([weapon?.name, weapon?.properties].join(' ')) ? 'tenebrium' : '';
+      ? weaponMetal(weapon) : '';
     const ammunition = options.skipAmmunition || actor.actionResolutionMode === 'automatic'
       ? { changed: false, before: actor.inventory || { items: [] }, after: actor.inventory || { items: [] }, use: null }
       : consumeCombatAmmunition(actor.inventory || { items: [] }, weapon?.ammunition || null);
@@ -602,6 +609,11 @@ export class CombatResolutionService {
       let recipientResources = appliesToActor ? actorResources : targetResources;
       let recipientConditions = appliesToActor ? actorConditions : targetConditions;
       const recipient = appliesToActor ? 'actor' : 'target';
+      if (actor.profileActionId === TORCH.strike && effect.id === 'torch-burn') {
+        const ignition = await rollTorchIgnition(this.dice,actor,target,options.container);
+        effectResults.push(ignition);
+        if (!ignition.applied) continue;
+      }
       if (isVoluntaryCombatMove(effect)) {
         const profile = withCurrentCombatPermissionState(actor, actorHitPoints,
           actor.characterId === target.characterId ? targetConditions : actorConditions);
@@ -739,6 +751,8 @@ export class CombatResolutionService {
     };
     const timedAction = bindActionDuration(actor.selectedAction, effectiveEffects, options);
     await applyEffectList(timedAction.effects);
+    const displacement = failedSaveMovement(actor,primarySave);
+    if (displacement) await applyEffectList([displacement]);
     // A successful offensive manoeuvre can carry a condition instead of an
     // authored damage effect. Resolve its GOD hit through the same HP ledger.
     if (godModeHit && attack.hit && !effectResults.some(result => result.effect?.type === 'damage' && result.recipient === 'target')) {
@@ -752,7 +766,7 @@ export class CombatResolutionService {
     }
     // Structured consequences from the attack phases share the same result
     // pipeline as late rules and are each applied once.
-    await applyEffectList(triggeredResultEffects(allRuleApplications));
+    await applyEffectList(triggeredResultEffects(allRuleApplications, !!actor.fieldPosition));
     const mountedHits = [];
     if (target.combat?.mounted && (attack.hit || (savingThrowMode && actor.actionHalfDamageOnSave))) {
       mountedHits.push({ index: 0, damage: effectResults.filter(entry => entry.effect.type === 'damage'
@@ -854,7 +868,8 @@ export class CombatResolutionService {
           else targetChannelingSnapshot = snapshot;
         }
         const result = await resolveCombatConcentration({
-          profile: previousSnapshot ? { ...owner, concentration: previousSnapshot.after } : owner,
+          profile: { ...owner, concentration: previousSnapshot ? previousSnapshot.after : owner.concentration,
+            resources: recipient === 'actor' ? actorResources : targetResources },
           counterpart: ownerIsActor ? target : actor, hitPoints,
           conditions: recipient === 'actor' ? actorConditions : targetConditions,
           damage: affected.filter(entry => entry.effect?.type === 'damage').reduce((sum, entry) => sum + Number(entry.applied?.incoming || 0), 0),

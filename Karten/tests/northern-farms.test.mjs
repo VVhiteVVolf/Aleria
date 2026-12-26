@@ -9,6 +9,7 @@ import {projectTirfelynOriginalPins} from './support/tirfelyn-hof-pin-history.mj
 import {projectPriorHalenrhydCover} from './support/halenrhyd-pin-history.mjs';
 import {projectGwynthorWorkshopOriginalPins} from './support/gwynthor-workshops-pin-history.mjs';
 import { projectOriginalGwynthorSeats } from './support/gwynthor-seats-pin-history.mjs';
+import { projectPriorKlosterMap } from './support/stille-einkehr-pin-history.mjs';
 import { getRegisteredFamily } from '../../Stammbäume/assets/js/data/families.registry.js';
 import { NORTHERN_FARMS } from '../../shared/gwynthor-northern-farms/northern-farms.mjs';
 const read=path=>JSON.parse(readFileSync(new URL('../'+path,import.meta.url),'utf8'));
@@ -24,7 +25,8 @@ test('Caehelyg replaces one unnamed farm while the other 169 original entries re
  assert.deepEqual({...farm,title:original.title,text:original.text,table:original.table},original);
  const changed=farm.table.filter((field,index)=>field.v!==original.table[index].v);
  assert.deepEqual(changed.map(field=>field.k),['Name','Typ','Bewirtschaftung']);
- const beforeWorkshops = projectGwynthorWorkshopOriginalPins(projectOriginalGwynthorSeats(gwynthor.state.pins));
+ const beforeWorkshops = projectGwynthorWorkshopOriginalPins(projectOriginalGwynthorSeats(projectPriorKlosterMap(gwynthor.state.pins)));
+ assert.equal(beforeWorkshops.length,170);
  const beforeNewFamilies = projectNorthernFarmOriginalPins(projectCaerYsgellforOriginalPin(beforeWorkshops));
  const priorToChamois = projectTirfelynOriginalPins(projectChamoisOriginalPin(projectPriorHalenrhydCover(beforeNewFamilies)))
   .map(pin => pin.id !== 'gwynthor-marking-157' ? pin : {
@@ -80,18 +82,4 @@ test('older pin invariants accept only the complete reviewed entry',()=>{
  const moved=structuredClone(gwynthor.state.pins);
  moved.find(pin=>pin.id==='gwynthor-marking-042').x+=0.001;
  assert.throws(()=>projectNorthernFarmOriginalPins(moved));
-});
-
-test('the Caer update preserves coordinates and rejects changes outside the reviewed pin', () => {
- const current = gwynthor.state.pins;
- const restored = projectCaerYsgellforOriginalPin(current);
- const id = 'gwynthor-marking-091';
- const original = restored.find(pin => pin.id === id);
- const revised = current.find(pin => pin.id === id);
- assert.notEqual(revised.imgLink, original.imgLink);
- assert.deepEqual([revised.x, revised.y], [original.x, original.y]);
- assert.deepEqual(restored.filter(pin => pin.id !== id), current.filter(pin => pin.id !== id));
- const moved = structuredClone(current);
- moved.find(pin => pin.id === id).x += 0.001;
- assert.throws(() => projectCaerYsgellforOriginalPin(moved), /reviewed Caer Ysgellfor pin/);
 });

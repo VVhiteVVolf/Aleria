@@ -6,6 +6,7 @@ const SOURCE_ARCHIVE_ROOTS = [
   'Magie/docs/zauberzeichen-20261218/',
   'Magie/docs/zauberzeichen-20261220/',
   'Magie/docs/grundzauber-20261220/',
+  'Magie/docs/gebundene-magie-20261222/',
   'Magie/docs/schnellzauber-20261220/',
   'Charakter Archiv Exporte/Ortsabgleich-20261220/',
   'Charakter Archiv Exporte/Zauberprofile 2026-12-22/',

@@ -38,6 +38,12 @@ export const PREPARATIONS = Object.freeze([
     keywords:'Angriffe Kampfsystem Magie Zauberliste Zaubersprüche Spells Skills Traits Marotten Fertigkeiten Würfel Schaden Zustände Kampfaktionen'
   },
   {
+    id:'kartenwerkstatt',name:'Kartenwerkstatt',folder:'Kartenwerkstatt',group:'concepts',
+    kind:'Kampfkarten & Dungeons',image:'./Kartenwerkstatt/stamps/lantern.png',
+    summary:'Eigene Karten mit Stamps, Licht und Schatten gestalten. Beute verteilen, Fallen und Rätsel vormerken und das Projekt als ZIP mitnehmen.',
+    keywords:'Karteneditor Dungeon Battlemap Kampfkarte Stempel Fackeln Container Herausforderungen Abenteuer'
+  },
+  {
     id:'partnerwahl',name:'Partnerwahl',folder:'Partnerwahl',group:'concepts',
     kind:'Beziehungsplanung',image:'./Partnerwahl/assets/icons/planung.webp',
     summary:'Ehen, Vormundschaften, Rittervaterschaften und weitere Beziehungen aus den Stammbaumakten planen.',

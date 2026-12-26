@@ -1,4 +1,5 @@
-import { resolveFieldMovement } from './battlefield-reactions.js';
+import { crossingLength } from '../scene-elements/scene-element-traversal.js';
+import { forcedExposure, resolveFieldMovement } from './battlefield-reactions.js';
 import { nextChannelProgress } from '../generated/combat/combat-action-targeting.js';
 import { areaPolicy, checkAreaSelection } from '../generated/battlefield/field-targets.js';
 import { HttpsError } from 'firebase-functions/v2/https';
@@ -6,6 +7,7 @@ import { FieldValue } from 'firebase-admin/firestore';
 import { getActiveCombatEncounter } from '../generated/combat/combat-encounter-model.js';
 import { deriveSceneItems, sceneItemEvents } from '../generated/scene-items/scene-items-model.js';
 import { configureField, fieldActor, fieldFromHistory, assignRoster, isDirector, applyItemChanges } from '../generated/battlefield/field-state.js';
+import {firstFixture,arrival} from '../generated/battlefield/field-fixtures.js';
 import { beginFieldTurn } from '../generated/battlefield/field-turn.js';
 import { fieldRoll, checkItemReach } from '../generated/battlefield/field-actions.js';
 import { finishAction } from '../generated/battlefield/field-surfaces.js';
@@ -61,21 +63,33 @@ export function fieldMoveDescriptors(metadata, encounter, normalizePersistence) 
   return result;
 }
 
-export function fieldTransaction({ history, encounter, metadata, profileFor, states }) {
+export function fieldTransaction({ history, encounter, metadata, profileFor, states, entries = [], entryFields = [] }) {
   const map = fieldFromHistory(history, encounter);
   const segments = metadata.commentSegments;
   if (!map?.enabled || !encounter) {
     if (segments.some(s => s.battlefieldOrder)) throw new HttpsError('failed-precondition', 'Die Kampfkarte ist nicht mehr aktiv.');
     if (!map?.enabled || !segments.some(s => s.inventoryUse?.source === 'scene')) return null;
   }
-  const turn = beginFieldTurn(map, segments, metadata.characterId, profileFor);
+  // Only a combat entry that this same transaction resolves and pays for
+  // can extend movement. Draft fields on speech or movement alone grant nothing.
+  const paid = new Map(entries.filter(e => e.primary).map(e => [e.index, e]));
+  const turn = beginFieldTurn(map, segments, metadata.characterId, profileFor, (segment, index, id) => {
+    const entry = paid.get(index);
+    if (!entry || entry.submitted.actorId !== id) return '';
+    return segment.combatAction?.profileActionId || entry.submitted.profileActionId;
+  });
   let group = [], exposure;
   return {
     advance: (index, beforeMove) => validate(() => turn.advance(index, beforeMove)),
     stopped:turn.stopped,
     async advanceWithReactions(index, beforeMove, ctx) {
       try {
-        for (const step of turn.orders(index,beforeMove)) await resolveFieldMovement(ctx,step);
+        for (const step of turn.orders(index,beforeMove)) {
+          const length = Math.min(firstFixture(map,step.move.path),crossingLength(entryFields,step.move.from,step.move.path,step.move.id,encounter));
+          if (length < Infinity) step.interrupt(length);
+          await resolveFieldMovement(ctx,step);
+          arrival(map,step.move);
+        }
       } catch (error) {
         if (error instanceof HttpsError) throw error;
         throw new HttpsError('failed-precondition',error.message);
@@ -92,14 +106,20 @@ export function fieldTransaction({ history, encounter, metadata, profileFor, sta
             throw Error('Die Vorbereitung benötigt einen gemeinsamen Zielbereich und genau einen Beitrag.');
           exposure = checkAreaSelection(map, actor, segment.battlefieldOrder, planned || ids);
         }
-        return fieldRoll(map, actor, target, segment, sources, ids, states, exposure);
+        return fieldRoll(map, actor, target, segment, sources, ids, states, exposure, turn.approach(actor.characterId));
       });
     },
-    hit(info, action, resolution, segment, last) {
+    hit(info, action, resolution, segment, last, ctx) {
       group.push({ info, action, resolution, order: segment.battlefieldOrder });
       if (last || resolution.actionType === 'channeling') {
         const index = segments.indexOf(segment);
-        for (const move of finishAction(map, group)) turn.movements.push({ ...move, index });
+        const hiddenStop = (from,path,id)=>crossingLength(entryFields,from,path,id,encounter);
+        for (const move of finishAction(map,group,hiddenStop)) {
+          if (move.stopped) turn.stopped.add(move.id);
+          forcedExposure(ctx,map,move);
+          arrival(map,move);
+          turn.movements.push({...move,index});
+        }
         for (const hit of group) applyItemChanges(map, sceneItemEvents({ combatResolution: hit.resolution }));
         group = [];
       }

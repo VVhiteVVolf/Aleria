@@ -1,3 +1,4 @@
+import { prepareTorchHand } from './combat-torch-inventory.js';
 import { applyCombatResourceCosts } from './combat-state-model.js?v=20260928-equipment-art-v4';
 import { getCombatWeaponLoadout, normalizeCombatLoadout, validateCombatLoadout, usesCharacterWeaponLoadout } from './combat-weapon-loadout.js';
 import { DEFAULT_MELEE_WEAPON, withEquippedCombatWeapon } from './combat-equipment-state.js';
@@ -8,7 +9,7 @@ import { getAutofilledCenyrCombatProfile } from '../classes/cenyr/cenyr-combat-p
 import { reconcileClassDamageRevisions } from '../classes/class-damage-revisions.js';
 import { getEquipmentPreparationCosts, describeEquipmentPreparationCosts } from '../character-equipment/equipment-preparation-costs.js';
 
-export function prepareCombatEquipment(character, requested, { free = false } = {}) {
+export function prepareCombatEquipment(character, requested, { free = false, torchClock } = {}) {
   // A creature's named attacks are validated against its authoritative sheet.
   // They are not the character inventory's left/right hand loadout.
   if (!usesCharacterWeaponLoadout(character)) return { character, preparation: null };
@@ -32,16 +33,19 @@ export function prepareCombatEquipment(character, requested, { free = false } = 
   const left = (profile.weapons || []).find(weapon => weapon.id === loadout.leftWeaponId);
   const pairError = left && !hasPairedCombatTraining(getAutofilledCenyrCombatProfile(reconcileClassDamageRevisions(profile)), right, left)
     ? 'Für den Kampf mit zwei Waffen fehlt eine passende erlernte Zweiwaffentechnik.' : '';
-  const error = validateCombatLoadout(profile, loadout) || pairError || shieldError || mountError;
+  const torch = prepareTorchHand(character.inventory,loadout,left || shieldId || !canCarryCombatShield(right),torchClock);
+  const error = validateCombatLoadout(profile, loadout) || pairError || shieldError || mountError || torch.error;
   if (error) return { character, preparation: { error, costs: [] } };
   const supportChanged = support.shieldId !== shieldId || support.mountId !== mountId;
   const changed = before.rightWeaponId !== loadout.rightWeaponId || before.leftWeaponId !== loadout.leftWeaponId || supportChanged;
-  if (!changed) return { character, preparation: null };
+  if (!changed && !torch.inventory) return { character, preparation: null };
+  const equipped = torch.inventory ? {...character,inventory:torch.inventory} : character;
   const enteringShield = support.shieldId !== shieldId ? (profile.armorItems || []).find(item => item.id === shieldId && item.kind === 'shield') : null;
   return {
-    character: withCombatSupportEquipment(withEquippedCombatWeapon(character, loadout.rightWeaponId, loadout.leftWeaponId), { shieldId, mountId }),
+    character: withCombatSupportEquipment(withEquippedCombatWeapon(equipped, loadout.rightWeaponId, loadout.leftWeaponId), { shieldId, mountId }),
     preparation: {
-      before: { rightWeaponId: before.rightWeaponId, leftWeaponId: before.leftWeaponId, ...support }, after: { ...loadout, shieldId, mountId },
+      ...(torch.inventory ? {torchBefore:character.inventory} : {}),
+      before: { ...torch.before, rightWeaponId: before.rightWeaponId, leftWeaponId: before.leftWeaponId, ...support }, after: { ...loadout, shieldId, mountId },
       free, error: '', costs: free ? [] : getEquipmentPreparationCosts(enteringShield)
     }
   };

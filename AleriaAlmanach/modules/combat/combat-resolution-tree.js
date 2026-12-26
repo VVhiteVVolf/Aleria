@@ -11,11 +11,12 @@ export function getSegmentSkillCombatResolutions(segment = {}) {
 
 // Reaction receipts are stored outside the player's segments. Their actor
 // never becomes a contributor, so a foreign turn grants no resource reset.
-export function fieldMoveReceipts(comment, index) {
+export function fieldMoveReceipts(comment, index, forced) {
   if (!comment?.serverValidatedMechanics || comment.importedHistoricalMechanics ||
       comment.combatTransaction?.validatedBy !== 'commitCombatComment') return [];
-  return (comment.battlefieldMoves || []).filter(m => m.index === index)
-    .flatMap(m => [m.disengageReceipt,...(m.opportunities || [])].filter(Boolean));
+  return (comment.battlefieldMoves || []).filter(m => m.index === index && (forced===undefined||!!m.kind===forced))
+    .flatMap(m => [m.disengageReceipt,...(m.opportunities||[]),...(m.exposures||[])].filter(Boolean)
+      .sort((a,b)=>(a.exposure?.step??a.opportunity?.step??-1)-(b.exposure?.step??b.opportunity?.step??-1)));
 }
 
 export function getSegmentCombatStateReceipts(segment = {}, comment, index) {
@@ -25,7 +26,9 @@ export function getSegmentCombatStateReceipts(segment = {}, comment, index) {
     actorResourceSnapshot: use.resourceSnapshot, actorHitPointSnapshot: use.hitPointSnapshot,
     actorInventorySnapshot: use.inventorySnapshot, sceneItemEvent: use.sceneItemEvent
   } : null;
-  return fieldMoveReceipts(comment,index).concat(getSegmentCombatResolutions(segment), segment?.skillResolution || [], inventoryReceipt || []).filter(Boolean);
+  const steps=fieldMoveReceipts(comment,index,false),actions=getSegmentCombatResolutions(segment);
+  const before=['combat:dash','combat:disengage'].includes(segment?.combatAction?.profileActionId);
+  return (before?actions.concat(steps):steps.concat(actions)).concat(fieldMoveReceipts(comment,index,true),segment?.skillResolution||[],inventoryReceipt||[]).filter(Boolean);
 }
 
 // Stored counters are independent resolutions. Follow-up attacks remain part

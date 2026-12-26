@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Kartenwerkstatt · Alerias Vorbereitungen</title>
+  <link rel="icon" href="stamps/lantern.png">
+  <link rel="stylesheet" href="../../shared/handbook/handbook-foundation.css">
+  <link rel="stylesheet" href="workshop.css">
+  <link rel="stylesheet" href="movement/probe.css">
+  <link rel="stylesheet" href="../../AleriaAlmanach/styles/battlefield-scale.css">
+  <script defer src="../../Stammbäume/vendor/jszip/3.10.1/jszip.min.js"></script>
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main id="atelier" aria-label="Kartenwerkstatt"></main>
+  <dialog id="dialog"></dialog>
+  <input hidden type="file" id="pictures" multiple accept="image/png,image/jpeg,image/webp,image/avif">
+  <input hidden type="file" id="tokens" multiple accept="image/png,image/jpeg,image/webp,image/avif">
+  <input hidden type="file" id="archive" accept=".zip,application/zip">
+  <div role="status" id="toast" hidden></div>
+  <noscript>Diese Werkstatt benötigt JavaScript.</noscript>
+</body>
+</html>

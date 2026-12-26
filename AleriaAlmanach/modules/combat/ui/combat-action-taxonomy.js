@@ -53,6 +53,14 @@ export function getActionWeaponPresentation(actor, action = {}, entry = action) 
 }
 
 export function getActionCategoryPresentation(actor = {}, action = {}, entry = action) {
+  if (action.kind === 'torch') {
+    return {group:'Fackel',groupKey:'kind:torch',classIds:[],classLabel:'',formLabel:'',personal:false,
+      weaponCategory:{id:'universal',label:'Licht und Kampf',icon:'universal',types:[],title:'Handfackel'}};
+  }
+  if (action.kind === 'base' || action.id === 'combat:wait') {
+    return {group:'Basis', groupKey:'kind:base', classIds:[], classLabel:'', formLabel:'', personal:false,
+      weaponCategory:{id:'universal',label:'Grundhandlungen',icon:'universal',types:[],title:'Ohne Waffenvoraussetzung'}};
+  }
   const form = action.kind === 'equipment-switch' ? null : getCombatFormPresentation(entry);
   const personal = action.kind === 'technique' && /persönlich|personal/i.test(entry.trainingForm || '');
   const actorClasses = getArsenalClassIds(actor);

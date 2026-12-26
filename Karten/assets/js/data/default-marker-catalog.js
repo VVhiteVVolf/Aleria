@@ -2031,6 +2031,36 @@ window.KARTO_DEFAULT_MARKER_CATALOG = [
     "name": "Hundezwinger und Auslauf",
     "group": "Kleine Hoforte"
   },
+  {
+    "id": "icon-klosterorte-tor",
+    "url": "assets/icons/klosterorte/tor-pin-v1.png",
+    "name": "Klostertor",
+    "group": "Klosterorte"
+  },
+  {
+    "id": "icon-klosterorte-brunnen",
+    "url": "assets/icons/klosterorte/brunnen-pin-v1.png",
+    "name": "Blattförmiges Steinbecken",
+    "group": "Klosterorte"
+  },
+  {
+    "id": "icon-klosterorte-kapelle",
+    "url": "assets/icons/klosterorte/kapelle-pin-v1.png",
+    "name": "Klosterkapelle",
+    "group": "Klosterorte"
+  },
+  {
+    "id": "icon-klosterorte-gang",
+    "url": "assets/icons/klosterorte/gang-pin-v1.png",
+    "name": "Klostergang",
+    "group": "Klosterorte"
+  },
+  {
+    "id": "icon-klosterorte-pfad",
+    "url": "assets/icons/klosterorte/pfad-pin-v1.png",
+    "name": "Waldweg",
+    "group": "Klosterorte"
+  },
   // BEGIN TIRFELYN_HOF_MARKERS
   {
     "id": "icon-hoforte-herrenhaus",

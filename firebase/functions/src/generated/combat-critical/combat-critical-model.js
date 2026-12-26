@@ -8,7 +8,7 @@ import { getPhysicalConditionProtection } from '../combat/combat-condition-prote
 import { getDismountSnapshot } from '../combat/combat-support-equipment.js';
 import { getStoredCriticalConsequences, getCommentCombatResolutionGroups } from '../combat/combat-resolution-tree.js';
 
-export function createCriticalConsequence(resolution, { encounter, roll, id, actor, target, usedConsequenceKeys, attack: selectedAttack, usedWeaponId } = {}) {
+export function createCriticalConsequence(resolution, { encounter, fieldActive = false, roll, id, actor, target, usedConsequenceKeys, attack: selectedAttack, usedWeaponId } = {}) {
   const criticalAttack = selectedAttack || getCriticalWeaponAttack(resolution);
   if (encounter?.criticalEffectsVersion !== 1 || !criticalAttack) return null;
   const failure = criticalAttack.criticalFailure === true;
@@ -49,7 +49,12 @@ export function createCriticalConsequence(resolution, { encounter, roll, id, act
       recipient: 'actor', sourceRelation: 'self', activation: 'passive', actionKinds: ['weapon', 'technique'],
       condition: 'always', effects: { attackModifier: attack, damageModifier: effect.damage || 0 } }]
   };
-  if (effect.nextAttackPenalty) result.condition = { ...createPositionCondition(false),
+  if (fieldActive && effect.fieldMovement) {
+    result.description = 'Bis zum Ende des nächsten eigenen Beitrags ' + effect.fieldMovement + ' m Bewegung, mindestens 0 m.';
+    result.condition.description = result.description;
+    result.condition.mechanics.movement = effect.fieldMovement;
+    result.condition.triggerRules = [];
+  } else if (effect.nextAttackPenalty) result.condition = { ...createPositionCondition(false),
     id: `critical:${id}`, sourceConditionId: 'martial-position-penalty', sourceActorId: resolution.actorId,
     name: result.name, criticalConsequence: true,
     durationModel: { kind: 'actor-comments', remainingActorComments: 1, encounterId: encounter.encounterId } };

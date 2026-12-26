@@ -46,10 +46,10 @@ function renderCommentSegmentList() {
     },
     onFieldPickup(segment, actorId, sceneItemId, name) {
       const index = _commentSegments.indexOf(segment);
-      if (index < 0) return;
+      if (index < 0 && segment) return;
       const pickup = makeCommentSegment('interact', 'Hebt ' + name + ' auf.');
       Object.assign(pickup, { actorId, inventorySource: 'scene', sceneItemId, inventoryOperation: 'pickup', inventoryPaymentResource: '' });
-      _commentSegments.splice(index + 1, 0, pickup);
+      _commentSegments.splice(index < 0 ? _commentSegments.length : index + 1, 0, pickup);
       renderCommentSegmentList();
       updateCommentFormPreview();
       persistCommentDraft();
@@ -92,6 +92,7 @@ function setCommentSegmentKind(id, kind) {
   if (!getAllowedCommentSegmentKinds(false).includes(kind)) kind = 'action';
   if (!isCommentSegmentKindAllowedForMechanicMode(segment, kind, false)) return;
   segment.kind = normalizeCommentKind(kind);
+  if (['action', 'foreignvoice', 'twins', 'sceneitem'].includes(segment.kind)) delete segment.battlefieldOrder;
   if (segment.kind === 'foreignvoice') {
     Object.assign(segment, AleriaCommentForeignVoice.normalize(segment), { emoteIndex: null, imageSetId: '', actorId: '' });
   }
@@ -120,6 +121,8 @@ function setCommentSegmentKind(id, kind) {
   }
   if (!['consume', 'interact'].includes(segment.kind)) {
     segment.inventoryItemId = '';
+    segment.inventorySource = 'inventory';
+    segment.sceneItemId = '';
     segment.inventoryUseMode = 'auto';
   }
   renderCommentSegmentList();
@@ -140,6 +143,7 @@ function setCommentSegmentActor(id, actorId) {
   const segment = _commentSegments.find(item => item.id === id);
   const actor = window.AleriaCommentSceneCast?.getActor?.(actorId, false);
   if (!segment || !actor || segment.kind === 'foreignvoice' || _commentMode === 'narrator') return;
+  if (segment.battlefieldOrder?.actorId !== actor.id) delete segment.battlefieldOrder;
   segment.actorId = actor.id;
   segment.emoteIndex = null;
   segment.combatActionId = '';

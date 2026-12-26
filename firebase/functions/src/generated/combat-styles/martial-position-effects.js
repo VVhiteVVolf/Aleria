@@ -1,4 +1,5 @@
-// Martial movement effects for play without measured movement. No spell or historical-state migration.
+// Author the measured rule alongside the existing mapless fallback.
+// Persisted rolls and conditions stay in the form in which they were played.
 export const POSITION_GUARD_TEXT = 'Der nächste gegnerische Waffen-/Technikangriff gegen die Figur erhält −1 Angriff; auch ein Fehlschlag verbraucht den Schutz. Verfällt spätestens am Ende des nächsten eigenen Beitrags.';
 export const POSITION_PENALTY_TEXT = 'Der nächste eigene Waffen-/Technikangriff erhält −1 Angriff; auch ein Fehlschlag verbraucht den Malus. Verfällt spätestens am Ende des nächsten eigenen Beitrags.';
 
@@ -16,6 +17,10 @@ export function createPositionCondition(guard, source = {}) {
 
 export function reviseMartialPositionEntry(entry = {}) {
   const descriptions = new Set();
+  const stride = entry.effects?.find(e => e.target === 'self' && (e.type === 'move' && e.movementMeters > 0 || e.condition?.mechanics?.movement > 0));
+  const slow = entry.secondarySave?.failureCondition?.mechanics?.movement;
+  const fieldMotion = entry.fieldMotion || (stride ? { metres: stride.movementMeters || stride.condition.mechanics.movement, effectId: stride.id }
+    : slow < 0 ? { metres: slow } : null);
   function condition(value) {
     if (!Number(value?.mechanics?.movement)) return value;
     const revised = createPositionCondition(Number(value.mechanics.movement) > 0, value);
@@ -44,7 +49,7 @@ export function reviseMartialPositionEntry(entry = {}) {
   // Keep non-movement rules in the description; replace only clauses that advertise meter-based mechanics.
   const clean = value => String(value || '').replace(/[^.;!?]*(?:\d+\s*(?:m\b|Meter)|Bewegungsbudget|freie Eigenbewegung)[^.;!?]*[.;!?]?/gi, '').trim();
   const summary = [...descriptions].join(' ');
-  return { ...entry, ...(effects ? { effects } : {}), ...(triggerRules ? { triggerRules } : {}),
+  return { ...entry, ...(fieldMotion ? { fieldMotion } : {}), ...(effects ? { effects } : {}), ...(triggerRules ? { triggerRules } : {}),
     ...(failureCondition !== entry.secondarySave?.failureCondition ? { secondarySave: { ...entry.secondarySave, failureCondition } } : {}),
     effect: [clean(entry.effect), summary].filter(Boolean).join(' '),
     description: [clean(entry.description), summary].filter(Boolean).join(' '),
@@ -52,6 +57,8 @@ export function reviseMartialPositionEntry(entry = {}) {
     ...(entry.aiInstructions != null ? { aiInstructions: [clean(entry.aiInstructions), summary].filter(Boolean).join(' ') } : {}) };
 }
 
+// Compatibility for the historical mapless balance importer. Normal sheet
+// reads keep explicit movement effects intact for the active encounter.
 export function reconcileMartialPositionEffects(profile = {}) {
   return { ...profile, techniques: profile.techniques?.map(reviseMartialPositionEntry),
     abilities: profile.abilities?.map(reviseMartialPositionEntry), weapons: profile.weapons?.map(reviseMartialPositionEntry) };

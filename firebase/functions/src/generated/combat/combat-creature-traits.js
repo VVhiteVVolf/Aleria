@@ -53,8 +53,23 @@ export function applyRegenerationFireExposure(conditions, profile, damageType, i
   return [...conditions.filter(condition => condition.id !== burn.id), burn];
 }
 
+// A caster is not automatically a magical creature. The tags belong to the
+// target's profile. Older creature cards may express the trait as an affinity.
+const magicalKinds = new Set(['magische-kreatur','magisch','magical-creature','untot','vampir','elementarwesen',
+  'geist','dämon','daemon','tenebrium-empfindlich','tenebrit-gebunden']);
+export function isMagicalCreature(profile) {
+  return profile.encounterTags?.some(tag => magicalKinds.has(tag)) ||
+    profile.damageAffinities?.some(a => a.response === 'vulnerable' && /^tenebri(?:t|um)$/i.test(a.damageType)) || false;
+}
+
+export function weaponMetal(weapon) {
+  const text = [weapon?.name, weapon?.properties].join(' ');
+  if (/\btenebrit\b/i.test(text)) return 'tenebrit';
+  return /\btenebrium\b/i.test(text) ? 'tenebrium' : '';
+}
+
 export function applyTenebriumExposure(conditions, profile, damageKinds, incoming) {
-  if (incoming <= 0 || !damageKinds.includes('tenebrium') || !profile.encounterTags?.includes('tenebrium-empfindlich')) return conditions;
+  if (incoming <= 0 || !damageKinds.some(k => k === 'tenebrium' || k === 'tenebrit') || !profile.encounterTags?.includes('tenebrium-empfindlich')) return conditions;
   const id = 'tenebrium-gehemmt';
   return [...conditions.filter(condition => condition.id !== id), { id, name: 'Durch Tenebrium gehemmt', active: true,
     source: 'Tenebrium', description: '−3 m Bewegung. Magische Kampfhandlungen sind gesperrt.', blocksMagic: true,

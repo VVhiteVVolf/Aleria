@@ -1,8 +1,13 @@
+import {relocate} from '../generated/battlefield/field-geometry.js';
+import {exposures} from '../generated/battlefield/field-hazards.js';
+import {hazardReceipt} from './battlefield-exposure.js';
 import { randomInt } from 'node:crypto';
 import { sceneItemEvents } from '../generated/scene-items/scene-items-model.js';
 import { applyItemChanges, fieldFromHistory } from '../generated/battlefield/field-state.js';
 import { acceptsOpportunity, exitThreats, opportunityProfile, disengageReceipt } from '../generated/battlefield/field-opportunity.js';
 import { fieldRoll } from '../generated/battlefield/field-actions.js';
+import { revealAlongPath } from '../generated/battlefield/field-concealment.js';
+import { updateSustainedLight } from '../generated/battlefield/field-light-actions.js';
 import { availableMovement } from '../generated/battlefield/field-turn.js';
 import { tokenFor } from '../generated/battlefield/field-geometry.js';
 import { getDefaultActivationCosts, getPersistentCombatResources } from '../generated/combat/combat-action-economy.js';
@@ -85,13 +90,33 @@ async function strike(ctx, step, exit) {
   });
   result.actorPersistence = ctx.encounter.participants.get(exit.id).persistence;
   result.targetPersistence = ctx.encounter.participants.get(move.id).persistence;
-  result.opportunity = { from:exit.from, to:exit.to };
+  result.opportunity = { from:exit.from, to:exit.to,step:exit.step };
   ctx.validateResult(result,attacker,target,'reaction/'+key);
+  delete projected.info.from.concealed;
+  updateSustainedLight(map,result);
   applyCombatResolutionState(ctx.states,result,ctx.sceneItems);
   applyItemChanges(map,sceneItemEvents({combatResolution:result}));
   stageImpact(ctx,attacker,result,false);
   stageImpact(ctx,target,result,true);
   (move.opportunities ||= []).push(compactCombatResolutionForStorage(result));
+}
+
+function applyExposure(ctx,move,contact){
+  const target=ctx.profileFor(move.id);
+  const receipt=hazardReceipt(target,contact,ctx.descriptors.get(move.id).persistence);
+  (ctx.exposed??=new Set()).add(contact.key);
+  applyCombatResolutionState(ctx.states,receipt);
+  stageImpact(ctx,target,receipt,true);
+  (move.exposures??=[]).push(receipt);
+  return !!availableMovement(ctx.profileFor(move.id));
+}
+
+// Forced movement pays no movement points and never spends a defender's reaction.
+export function forcedExposure(ctx,map,move){
+  if(!ctx||!map.exposure)return;
+  for(const event of exposures(map,move,ctx.profileFor(move.id),ctx.exposed)){
+    if(!applyExposure(ctx,move,event))break;
+  }
 }
 
 export async function resolveFieldMovement(ctx, step) {
@@ -100,17 +125,23 @@ export async function resolveFieldMovement(ctx, step) {
     move.disengageReceipt = disengageReceipt(ctx.profileFor(move.id));
     applyCombatResolutionState(ctx.states,move.disengageReceipt);
   }
-  if (safe) return;
-  const exits = exitThreats(map,{...token,...move.from},move.path,id =>
+  const charged=ctx.exposed??=new Set();
+  const hazards=exposures(map,move,step.actor,charged);
+  const exits = safe?[]:exitThreats(map,{...token,...move.from},move.path,id =>
     ctx.reactors.has(id) && acceptsOpportunity(tokenFor(map,id),move.id) ? ctx.profileFor(id) : null);
-  for (const exit of exits) {
-    if (!exit.ready) continue;
-    Object.assign(token,exit.from);
+  const events=[...exits.filter(e=>e.ready),...hazards].sort((a,b)=>a.step-b.step);
+  for (const exit of events) {
+    if(exit.damageType){
+      if(!applyExposure(ctx,move,exit)){step.interrupt(exit.step+1);return}
+      continue;
+    }
+    relocate(token,exit.from);
+    revealAlongPath(map,move.id,move.path.slice(0,exit.step));
     await strike(ctx,step,exit);
     if (!availableMovement(ctx.profileFor(move.id))) {
       step.interrupt(exit.step);
       return;
     }
   }
-  Object.assign(token,move.to);
+  relocate(token,move.to);
 }

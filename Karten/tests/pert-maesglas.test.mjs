@@ -85,6 +85,7 @@ test('every unrelated pin and map setting remains byte-equivalent in its JSON mo
   const profilesById = new Map(priorProfiles.pins.map(item => [item.id, item]));
   const reviewedLocalities = read('fleischsammler-localities.source.json');
   const beforeWorkshops = projectGwynthorWorkshopOriginalPins(projectOriginalGwynthorSeats(pins));
+  assert.equal(beforeWorkshops.length, 170);
   const priorToChamois = projectChamoisOriginalPin(projectCaerYsgellforOriginalPin(beforeWorkshops));
   const historicalPins = projectStilleEinkehrOriginalPins(projectTirfelynOriginalPinImages(projectHalenrhydOriginalPins(projectNorthernFarmOriginalPins(priorToChamois)))).map(item => {
     const prior = profilesById.get(item.id);

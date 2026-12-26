@@ -459,7 +459,7 @@ function renderCommentBubble(c, idx) {
     }) || portraitMarkup);
     const actions = !c._hideActions && partIdx === parts.length - 1 ? renderCommentEntryActions(c) : '';
     const statusStrip = !isSecretAction && !hasAnonymousPresentation && c.id && partIdx === parts.length - 1
-      ? window.AleriaCommentCombatMiniProfile?.renderStatusStrip?.(combatActorId) || '' : '';
+      ? window.AleriaCommentCombatMiniProfile?.renderStatusStrip?.(combatActorId, combatProfileCharacterId) || '' : '';
     const translationId = c._twinLane ? `${commentId}-${idx}-${c._twinLane}` : commentId;
     const textMarkup = commentKind === 'animal'
       ? buildAnimalCommentTextMarkup(part.text, translationId, partIdx)

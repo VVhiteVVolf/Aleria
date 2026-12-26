@@ -6,6 +6,8 @@ import { actionGeometry } from './field-actions.js';
 import { contact } from './field-reach.js';
 import { canThreaten, hostile } from './field-tactics.js';
 import { tokenFor, point } from './field-geometry.js';
+import { lightField } from './field-light.js';
+import { seesInDark } from './field-vision.js';
 
 export function acceptsOpportunity(foe, moverId) {
   return foe?.opportunity === 'first' || foe?.opportunity === 'target:' + moverId;
@@ -36,6 +38,7 @@ export function opportunityProfile(profile) {
 export function exitThreats(map, token, path, profileFor) {
   if (!path.length || !profileFor) return [];
   const exits = [];
+  const field = token.concealed ? lightField(map) : null;
   for (const foe of map.tokens) {
     if (!hostile(token,foe) || !foe.active) continue;
     const profile = profileFor(foe.id);
@@ -43,8 +46,11 @@ export function exitThreats(map, token, path, profileFor) {
     if (!reach) continue;
     const { rings } = reach;
     let before = token;
+    let hidden=!!token.concealed;
     for (const [step,next] of path.entries()) {
-      if (!contact(map,foe,next,rings) && canThreaten(map,foe,before,profile,rings)) {
+      if (hidden && field.at(before)!=='dark') hidden=false;
+      if (!contact(map,foe,next,rings) && canThreaten(map,foe,before,profile,rings) &&
+          (!hidden || seesInDark(map,profile,before,field))) {
         exits.push({ id:foe.id, name:foe.name, from:point(before), to:point(next), rings, step,
           ready:acceptsOpportunity(foe,token.id) });
         break;

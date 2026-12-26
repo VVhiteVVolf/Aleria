@@ -15,7 +15,7 @@ const aliases = {
   restrained: ['Festgesetzt', 'Gefesselt', 'Gefangen', 'Fesseln'],
   held: ['Festgehalten', 'Gehalten', 'Ergriffen', 'Gepackt', 'Grappled', 'Tiefengriff'],
   paralyzed: ['Gelähmt', 'Lähmung', 'Paralysiert', 'Paralysed'],
-  stunned: ['Betäubt', 'Betäubung', 'Gestunned', 'Stun'], dazed: ['Benommen', 'Benommenheit', 'Desorientiert'],
+  stunned: ['Betäubt', 'Betäubung', 'Gestunned', 'Stun'], dazed: ['Benommen', 'Benommenheit', 'Desorientiert', 'Manaschwindel'],
   sleeping: ['Schlafend', 'Schlaf', 'Eingeschlafen'], unconscious: ['Bewusstlos', 'Kampfunfähig', 'Ohnmächtig', 'incapacitated'],
   fear: ['Verängstigt', 'Furcht', 'Angst', 'Erschrocken', 'Frightened'],
   exhausted: ['Erschöpft', 'Erschöpfung', 'Ermüdet', 'Fatigue'],

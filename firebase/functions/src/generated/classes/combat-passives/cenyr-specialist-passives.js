@@ -55,6 +55,12 @@ export function helwyrPassives(context) {
     return rules;
   }
   if (phase === 'pre-hit-damage' && state.hit && prepared) {
+    if (context.actor.fieldPosition) return [passiveRule(context, 'retreat', 16, { resultEffects: [
+      removeTrainingCondition(prepared), trainingCondition('cp-helwyr-retreat', 'Geordneter Rückzug', 'self', {
+        stanceGroup: 'cp-helwyr-retreat', mechanics: { movement: 2 },
+        description: '+2 m Bewegung bis zum Ende deines nächsten Beitrags. Gelegenheitsangriffe bleiben möglich.'
+      })
+    ] })];
     return [passiveRule(context, 'retreat', 16, { resultEffects: [
       removeTrainingCondition(prepared), trainingCondition('martial-position-guard', 'Gedeckter Rückzug des Helwyr', 'self', {
         stanceGroup: 'martial-position-guard', triggerRules: [{

@@ -1,3 +1,4 @@
+import { markerArt } from '../battlefield/field-marker-art.js';
 import { getSceneElementType } from './scene-element-model.js';
 import { isPublicSceneElementComment } from './scene-element-visibility.js';
 import { collectSceneElementParticipants } from './scene-element-conditions.js';
@@ -94,9 +95,11 @@ export function createSceneElementsController({ renderChallenge }) {
   globalThis.addEventListener('storage', event => {
     if (event.key === SCENE_ELEMENT_RAIL_PREFERENCE || event.key === null) setRailExpanded(getSceneElementRailExpanded(), { persist: false });
   });
-  function interactionControls(sourceId, fromField = false) {
+  function interactionControls(sourceId, fromField, selectedId) {
     const actors = globalThis.getAvailableCommentCharacters?.() || [];
     const participants = collectSceneElementParticipants(history);
+    if (fromField && selectedId && !participants.some(p=>p.actorId===selectedId))
+      participants.push({actorId:selectedId});
     return `<section class="scene-element-interaction"><h3>Bewusst interagieren</h3><p>Untersuchen, berühren oder benutzen kann eine vorbereitete Reaktion auslösen.</p><label>Handelnde Figur<select data-scene-element-actor><option value="">Figur wählen …</option>${participants.map(actor => `<option value="${escape(actor.actorId)}">${escape(actors.find(candidate => candidate.id === actor.actorId)?.name || actor.actorId)}</option>`).join('')}</select></label>
       <button type="button" class="herausforderung-button primary" data-scene-element-action="interact" data-scene-element-source="${escape(sourceId)}" ${fromField ? 'data-field-source' : ''}${participants.length ? '' : ' disabled'}>Jetzt interagieren</button>${participants.length ? '' : '<p>Die handelnde Figur muss zuerst in dieser Szene kommentieren.</p>'}</section>`;
   }
@@ -104,9 +107,9 @@ export function createSceneElementsController({ renderChallenge }) {
     if (element.elementType === 'narration') status('');
     else status(element.closed ? 'Die gespeicherte Auswertung bleibt erhalten.' : 'Wähle einen Lösungsweg oder eine bewusste Interaktion.');
   }
-  function open(id, fromField = false) {
+  function open(id, fromField = false, actorId = '') {
     const comment = fromField && history.find(c => c.id === id && c.serverValidatedMechanics);
-    const signal = comment?.sceneElementSignal;
+    const signal = (comment || history.find(c=>c.id===id))?.sceneElementSignal;
     const element = elements().find(candidate => candidate.id === id) || (comment &&
       (comment.herausforderung?.activation?.field || signal?.field && signal.state === 'armed') ? {
         id, sourceId:signal?.id || id, comment, elementType:comment.herausforderung?.elementType || 'challenge',
@@ -116,12 +119,14 @@ export function createSceneElementsController({ renderChallenge }) {
     activeId = id; dialogView = 'element';
     const root = ensureDialog();
     root.querySelector('#scene-elements-title').textContent = element.title;
-    root.querySelector('[data-scene-element-subtitle]').textContent = getSceneElementType(element.elementType).label;
+    root.querySelector('[data-scene-element-subtitle]').textContent = signal?.field ? 'Unbekannter Hinweis' : getSceneElementType(element.elementType).label;
     const card = element.comment.herausforderung ? renderChallenge(element.comment)
       : element.elementType === 'item' ? renderSceneElementSignal(element.comment)
-        : '<p class="scene-element-mystery">Etwas an diesem Ort erregt eure Aufmerksamkeit. Eine bewusste Untersuchung kann weitere Vorgänge auslösen.</p>';
+        : '<p class="scene-element-mystery">' + markerArt('inspect') + 'Etwas an diesem Ort erregt eure Aufmerksamkeit. Eine bewusste Untersuchung kann weitere Vorgänge auslösen.</p>';
     root.querySelector('[data-scene-element-content]').innerHTML = `<div data-scene-element-card>${card}</div>`
-      + ((!element.comment.herausforderung || ['item', 'puzzle'].includes(element.elementType)) && !element.closed ? interactionControls(element.sourceId, fromField && !!signal?.field) : '');
+      + ((!element.comment.herausforderung || ['item', 'puzzle'].includes(element.elementType)) && !element.closed ? interactionControls(element.sourceId, fromField && !!(signal?.field || element.comment.herausforderung?.activation?.field), actorId) : '');
+    const actor=root.querySelector('[data-scene-element-actor]');
+    if (actorId && actor) actor.value=actorId;
     describeInteraction(element);
     globalThis.activateDialog?.('scene-elements-overlay', { initialFocus: '[data-scene-element-action="close"]' });
   }
@@ -234,7 +239,7 @@ export function createSceneElementsController({ renderChallenge }) {
   });
 
   const api = Object.freeze({
-    close, manage, openFromField: id => open(id,true), renderSignal: renderSceneElementSignal, filterTimeline: comments => comments.filter(isPublicSceneElementComment),
+    close, manage, openFromField: (id,actorId) => open(id,true,actorId), renderSignal: renderSceneElementSignal, filterTimeline: comments => comments.filter(isPublicSceneElementComment),
     sync(comments, context) {
       if (threadId !== context.threadId) { generation++; busy = false; pendingInteraction = null; close(); }
       threadId = context.threadId; history = comments;

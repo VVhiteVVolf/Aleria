@@ -1,3 +1,5 @@
+import { boundSchools } from './gebundene-magie/schools.js';
+import { boundEdition } from './gebundene-magie/editions.js';
 import { ELEMENTARISMUS_V1 } from './elementarismus-v1.js';
 import { ELEMENTE_V2 } from './elemente-v2/index.js';
 import { RESTITUTION_V1 } from './restitution-v1/index.js';
@@ -41,7 +43,10 @@ const catalogs = new Map([
   learnedSchool('elemente', ELEMENTARISMUS_V1, ELEMENTE_V2),
   learnedSchool('restitution', RESTITUTION_V1),
   ...scholarlyEditions.map(({ school, spells }) =>
-    learnedSchool(school.id, spells.map(spell => prepareScholarlySpell(school, spell))))
+    learnedSchool(school.id, spells.map(spell => prepareScholarlySpell(school, spell)))),
+  ...boundSchools.map(school => [school.id, {
+    current: 2, editions: new Map([[2, illustrated(boundEdition(school), school.id)]])
+  }])
 ]);
 const editions = new Map([...catalogs.values()].flatMap(catalog => [...catalog.editions.values()].flat())
   .map(spell => [`${spell.id}@${spell.revision}`, spell]));

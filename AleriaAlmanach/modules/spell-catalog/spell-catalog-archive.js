@@ -13,7 +13,7 @@ export function projectLearnedSpellForArchive(spell) {
 }
 
 export function buildSpellCatalogArchiveEntries() {
-  return listSpellCatalogSchools().flatMap(school => listSpellCatalogEntries({ catalog: school.id })).map(entry => {
+  return listSpellCatalogSchools({ includeBound: true }).flatMap(school => listSpellCatalogEntries({ catalog: school.id })).map(entry => {
     const data = createCatalogSpell(entry.id, { revision: entry.revision });
     return {
       id: `catalog--${entry.id}--v${entry.revision}`, kind: 'spell', name: entry.name,

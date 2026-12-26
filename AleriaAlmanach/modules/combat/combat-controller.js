@@ -2,9 +2,10 @@ import { checkSpellFacts, factTargets } from './combat-spell-delivery.js';
 import { disengageReceipt } from '../battlefield/field-opportunity.js';
 import { areaPolicy, checkAreaSelection } from '../battlefield/field-targets.js';
 import { renderFieldMove } from '../battlefield/field-board.js';
-import { mountFieldComposer, previewRoll } from '../battlefield/field-composer.js';
+import { fieldTargetChoices, mountFieldComposer, previewRoll } from '../battlefield/field-composer.js';
 import { fieldFromHistory, fieldActor } from '../battlefield/field-state.js';
-import { beginFieldTurn } from '../battlefield/field-turn.js';
+import { beginFieldTurn, draftFieldAction } from '../battlefield/field-turn.js';
+import { BASE_ACTION } from './combat-base-actions.js';
 import { fieldRoll, checkItemReach } from '../battlefield/field-actions.js';
 import { finishAction } from '../battlefield/field-surfaces.js';
 import { getCommentActorIds } from './combat-condition-duration.js';
@@ -17,6 +18,8 @@ import { beginCombatContribution, conditionsAtContributionStart } from './combat
 import { getLatestCombatPhase, getCombatPhaseClock } from '../combat-phase-counter/combat-phase-model.js';
 import { applySkillRuntimeSnapshots } from '../skill-checks/skill-runtime-state.js';
 import { collectChallengeGrantKeys } from '../herausforderung/herausforderung-combat-preview.js?v=20261015-graded-challenges-v1';
+import { TORCH, torchClock } from './combat-torch-inventory.js';
+import { previewTorchInventory } from './combat-torch-resolution.js';
 import { prepareCombatEquipment, reserveCombatEquipment } from './combat-equipment-preparation.js?v=20260928-equipment-art-v4';
 import { beginCriticalContribution } from '../combat-critical/combat-critical-lifecycle.js';
 import { applyPeriodicConditionDamage } from './combat-condition-periodic.js';
@@ -57,7 +60,7 @@ import {
   overlayCombatHitPointState
 } from './combat-state-model.js?v=20261014-herausforderung-combat-v1';
 import {
-  getReservedEquipmentSwitchWeaponId,
+  DEFAULT_MELEE_WEAPON, getReservedEquipmentSwitchWeaponId,
   withEquippedCombatWeapon
 } from './combat-equipment-state.js?v=20260905-combat-weapon-slots-v1';
 import {
@@ -94,6 +97,7 @@ import { createCombatProfileCache } from './combat-profile-cache.js';
 import { getCombatPreviewActorIds, createCombatTargetSummary } from './combat-composer-roster.js?v=20260928-equipment-art-v4';
 import { combatTargetLimit, actionAllowsSelfTarget, getCombatTargetSelection, isSelfTargetAction } from './combat-action-targeting.js';
 import { getSceneCombatDocumentation } from '../combat-status/combat-scene-documentation.js';
+import { getCombatConditionGroups } from '../combat-status/combat-status-model.js';
 import { projectCombatEquipmentFromInventory } from '../character-equipment/character-equipment-sync.js';
 import { projectSceneCreatureActors, resolveSceneCreatureSource } from '../creatures/creature-scene-source.js';
 import { loadInventoryItemVersions } from '../item-definitions/item-definition-client.js';
@@ -115,7 +119,7 @@ function getProfileOptionCacheKey(options = {}) {
     options.paymentMode || 'standard',
     options.weaponGrip || 'one-handed',
     options.castLevel || 0, options.spellChoice || '',
-    options.hostileOpponentCount ?? '',
+    options.hostileOpponentCount ?? '', options.torchClock?.scene, options.torchClock?.seconds, options.fieldActive,
     options.includeAiSnapshot !== false
   ].join('|');
 }
@@ -319,11 +323,11 @@ function resolveActorProfile(character, options = {}) {
   // ab jetzt als aktiv gilt - muss vor der Profilauflösung angewendet werden, weil aktiveWeapon
   // und Technik-Kompatibilität bereits innerhalb von profileResolver.resolve entschieden werden.
   const { actorId, state, character: equippedCharacter } = sceneProfileInput(character, options);
-  const prepared = prepareCombatEquipment(equippedCharacter, options.loadout, { free: options.freeEquipment });
+  const prepared = prepareCombatEquipment(equippedCharacter, options.loadout, { free: options.freeEquipment,torchClock:options.torchClock });
   const effectiveCharacter = prepared.character;
   const profile = resolveCachedCombatProfile(effectiveCharacter, {
     actionId: options.actionId,
-    segmentKind: options.segmentKind,
+    torchClock:options.torchClock, fieldActive:options.fieldActive, segmentKind: options.segmentKind,
     paymentMode: options.paymentMode,
     weaponGrip: options.weaponGrip,
     castLevel: options.castLevel, spellChoice:options.spellChoice,
@@ -339,6 +343,7 @@ function resolveActorProfile(character, options = {}) {
   effectiveResources = recoverDailyCombatResources(effectiveResources, options.recoveryDayKey);
   const effectiveState = state || firstInContribution || options.recoveryDayKey
     ? { ...(state || {}), resources: effectiveResources,
+      ...(prepared.preparation?.torchBefore ? {inventory:effectiveCharacter.inventory} : {}),
       ...(prepared.preparation?.after ? { supportEquipment: prepared.preparation.after } : {}),
       ...(expiresAtStart && state?.temporaryConditions ? { temporaryConditions: conditionsAtContributionStart(state.temporaryConditions) } : {}) }
     : null;
@@ -407,7 +412,7 @@ function previewConsumedItem(segment, characters, fallbackActorId, workingStates
     const applied = applySceneItemInteraction({ entry, actor,
       sourceActor: characters.find(source => source.id === entry.sourceActorId),
       operation: (segment.kind || segment.commentKind) === 'consume' ? 'consume' : entry.operation === 'drop' ? 'pickup' : segment.inventoryOperation || 'use',
-      paymentResource: segment.inventoryPaymentResource, usageId: segment.inventoryUse?.usageId || `preview:${segment.id}` });
+      torchClock:options.torchClock, paymentResource: segment.inventoryPaymentResource, usageId: segment.inventoryUse?.usageId || `preview:${segment.id}` });
     workingStates.set(actorId, previewSubstanceItem(segment, character, { ...state, inventory: applied.inventory, resources: applied.resources },
       { item: entry.item, quantity: applied.inventoryUse.quantity, seconds: options.sceneClockSeconds, sceneId: options.sceneId }));
     applySceneItemEvent(sceneItems, applied.inventoryUse.sceneItemEvent);
@@ -423,6 +428,12 @@ function previewConsumedItem(segment, characters, fallbackActorId, workingStates
 }
 
 function reserveDisengage(segment, characters, fallback, context) {
+  // The explicit action pays through its ordinary combat receipt. Only the
+  // independent map shortcut needs a separate reservation.
+  if (draftFieldAction(segment) === BASE_ACTION.disengage) {
+    context.disengaged.add(fieldActor(segment,fallback));
+    return;
+  }
   const order = segment.battlefieldOrder;
   if (!order?.disengage || !order.path?.length) return;
   const actorId = fieldActor(segment,fallback);
@@ -449,7 +460,10 @@ function mountComposers(context = {}, paidSegment = null) {
     const character = getSceneContextActor(context, actorId);
     return character && resolveActorProfile(character, { actorId, storedStates: getStoredCombatStates(context.threadId), includeAiSnapshot: false });
   });
-  if (!segments.some(isCombatSegment)) return;
+  if (!segments.some(isCombatSegment)) {
+    if (battlefield) segments.forEach(battlefield.advance);
+    return;
+  }
   const activeEncounterPartyMap = getCombatEncounterPartyMap(encounter);
   const characters = applyEncounterParties(mergeCombatActors(getCharacters(), context.sceneActors || []), activeEncounterPartyMap);
   const storedStates = getStoredCombatStates(context.threadId || '');
@@ -458,6 +472,7 @@ function mountComposers(context = {}, paidSegment = null) {
   const phaseClock = getCombatPhaseClock(getLatestCombatPhase(cachedComments));
   const conditionClock = getSceneConditionClock(cachedComments);
   const actorsWithPosts = getActorsWithCombatPosts(cachedComments);
+  const torchTime = torchClock(cachedComments,context.threadId,segments);
   const previewRulePeriods = withClassPassivePeriods(
     { comment: `draft:${context.threadId || ''}`, scene: context.threadId || '', day: recoveryDayKey }, cachedComments,
     { characterId: context.selectedCharacterId, commentSegments: segments });
@@ -480,8 +495,9 @@ function mountComposers(context = {}, paidSegment = null) {
         storedStates,commentResourceResetActors:composerResourceResets,recoveryDayKey,phaseClock});
       previewConsumedItem(segment, characters, context.selectedCharacterId, composerStates, storedStates,
       { sceneItems: composerSceneItems, resourceResetActors: composerResourceResets, recoveryDayKey,
-        sceneClockSeconds: sceneClockBeforeSegment(conditionClock, segments, segmentIndex), sceneId: context.threadId }); }
+        torchClock:torchTime(segmentIndex), sceneClockSeconds: sceneClockBeforeSegment(conditionClock, segments, segmentIndex), sceneId: context.threadId }); }
     catch { /* Invalid consumption is rejected explicitly during submission. */ }
+    const fieldFrame = battlefield?.advance(segment, segmentIndex);
     if (!isCombatSegment(segment)) return;
     segment.combatRollMode = 'normal';
     const actorId = String(segment.actorId || context.selectedCharacterId || '');
@@ -489,9 +505,11 @@ function mountComposers(context = {}, paidSegment = null) {
     const runtime = { beforeStates: storedStates, afterStates: composerStates };
     const encounterError = actorCharacter
       ? getEncounterActionValidationError({ actorId, encounterId: encounter?.encounterId || '' }, encounter, runtime) : '';
+    const fieldMap = fieldFrame?.map;
     const actor = actorCharacter ? resolveActorProfile(actorCharacter, {
+      fieldActive:!!fieldMap,
       actionId: segment.combatActionId,
-      loadout: segment.combatLoadout,
+      loadout: segment.combatLoadout, torchClock:torchTime(segmentIndex),
       freeEquipment: !actorsWithPosts.has(actorId),
       actorId,
       storedStates,
@@ -511,6 +529,7 @@ function mountComposers(context = {}, paidSegment = null) {
     if (actor?.equipmentPreparation && !actor.equipmentPreparation.error) {
       const previous = composerStates.get(actorId) || storedStates.get(actorId) || {};
       composerStates.set(actorId, { ...previous, resources: actor.resources,
+        ...(actor.equipmentPreparation.torchBefore ? {inventory:actor.inventory} : {}),
         equippedWeaponId: actor.equipmentPreparation.after.rightWeaponId, offHandWeaponId: actor.equipmentPreparation.after.leftWeaponId,
         supportEquipment: { shieldId: actor.equipmentPreparation.after.shieldId, mountId: actor.equipmentPreparation.after.mountId } });
     }
@@ -541,7 +560,8 @@ function mountComposers(context = {}, paidSegment = null) {
       segment.combatPaymentConfirmed = false;
       paymentConfirmed = false;
     }
-    if (actor && actorReady && paymentConfirmed && payment?.sufficient) {
+    const reserved = actor && actorReady && paymentConfirmed && payment?.sufficient;
+    if (reserved) {
       const previous = composerStates.get(actorId) || storedStates.get(actorId) || {};
       const equippedWeaponId = getReservedEquipmentSwitchWeaponId(actor, paymentConfirmed);
       composerStates.set(actorId, {
@@ -551,7 +571,6 @@ function mountComposers(context = {}, paidSegment = null) {
         ...(equippedWeaponId ? { equippedWeaponId } : {})
       });
     }
-    const fieldMap = battlefield?.mapFor(segment);
     synchronizeSegmentTargets(segment, actor, fieldMap);
     const previewProfiles = new Map(targetProfiles);
     for (const character of targetCharacters) {
@@ -560,24 +579,29 @@ function mountComposers(context = {}, paidSegment = null) {
       }));
     }
     if (actor) previewProfiles.set(actorId, actor);
-    const targets = prioritizeCombatTargets(targetCharacters
+    const torchLight = reserved && actor.selectedAction?.kind === 'torch'
+      ? previewTorchInventory(actor,previewProfiles.get(segment.combatTargetId),segment,composerStates) : null;
+    const shots=fieldFrame?.shotsFor(actor);
+    const choices = fieldTargetChoices(fieldMap, actor, targetCharacters);
+    const targets = prioritizeCombatTargets(choices
       .filter(character => isSelfTargetAction(actor?.selectedAction)
         ? String(character.id || '') === actorId
         : actionAllowsSelfTarget(actor?.selectedAction) || String(character.id || '') !== actorId)
       .map(character => {
         const target = previewProfiles.get(String(character.id || ''));
-        if (target?.previewPending) return target;
+        const shotLabel=shots?.target(String(character.id))?.label;
+        if (target?.previewPending) return shotLabel ? {...target,shotLabel} : target;
         const sources = actor && target ? buildCombatRuleSources({ characters, actorCharacter, targetCharacter: character, segment,
           stateContext: { storedStates, workingStates: composerStates, recoveryDayKey }, profileOverrides: previewProfiles }) : [];
-        const projected = previewRoll(fieldMap, actor, target, segment, sources, composerStates);
-        return target ? { ...target, hitChance: projected?.error ? null : estimateCombatHitChance(projected?.actor || actor, projected?.target || target, {
+        const projected = previewRoll(fieldMap, actor, target, segment, sources, composerStates, fieldFrame?.approach);
+        return target ? { ...target, shotLabel, hitChance: projected?.error ? null : estimateCombatHitChance(projected?.actor || actor, projected?.target || target, {
           encounter, relationship: actorCharacter ? getCombatRelationship(actorCharacter, character) : 'enemy',
           distanceMeters: projected ? projected.distance : segment.combatDistanceMeters, ruleSources: projected?.sources || sources,
           rulePeriods: previewRulePeriods, usedRuleFrequencyKeys: previewFrequencyKeys
         }) } : null;
       })
       .filter(Boolean), activeEncounterPartyMap);
-    const targetCharacter = characters.find(character => String(character.id || '') === String(segment.combatTargetId || '')) || null;
+    const targetCharacter = choices.find(character => String(character.id || '') === String(segment.combatTargetId || '')) || null;
     const ruleOptions = buildCombatRuleOptions({
       characters,
       actorCharacter,
@@ -592,7 +616,7 @@ function mountComposers(context = {}, paidSegment = null) {
     const previewTarget = targetCharacter ? previewProfiles.get(String(targetCharacter.id)) : {};
     const previewRules = actorCharacter && targetCharacter ? buildCombatRuleSources({ characters, actorCharacter, targetCharacter, segment,
       stateContext: { storedStates, workingStates: composerStates, recoveryDayKey }, profileOverrides: previewProfiles }) : undefined;
-    const measured = previewRoll(fieldMap, actor, previewTarget, segment, previewRules, composerStates);
+    const measured = previewRoll(fieldMap, actor, previewTarget, segment, previewRules, composerStates, fieldFrame?.approach);
     const rollPreview = actor ? getCombatRollContext(measured?.actor || actor, measured?.target || previewTarget, {
       relationship: targetCharacter ? getCombatRelationship(actorCharacter, targetCharacter) : 'enemy',
       distanceMeters: measured ? measured.distance : segment.combatDistanceMeters, ruleSources: measured?.sources || previewRules,
@@ -616,8 +640,8 @@ function mountComposers(context = {}, paidSegment = null) {
       auraPaymentAvailable,
       manaSubstitutePaymentAvailable
     });
-    battlefield?.decorate(segment, actor, ruleOptions, measured, paymentConfirmed,
-      paidSegment === segment && actorReady && paymentConfirmed);
+    fieldFrame?.decorate({ actor, ruleOptions, measured, paymentConfirmed, reserved, torchLight,
+      startSelection:paidSegment === segment && actorReady && paymentConfirmed });
   });
 }
 
@@ -649,8 +673,17 @@ function updateEquipmentSelection(segmentId, field, value, composer) {
   if (field === 'shield') { shieldId = shieldId === value ? '' : String(value); leftWeaponId = ''; }
   if (field === 'mount') mountId = mountId === value ? '' : String(value);
   if (leftWeaponId || !canCarryCombatShield(weapons.find(weapon => weapon.id === rightWeaponId))) shieldId = '';
-  segment.combatLoadout = field === 'cancel' ? null : { rightWeaponId, leftWeaponId, shieldId, mountId };
-  segment.combatActionId = '';
+  const torch = view?.querySelector('[data-combat-loadout="torch"]');
+  let choice = torch?.value || '';
+  if (field === 'torch' && choice) {
+    shieldId = leftWeaponId = '';
+    if (!canCarryCombatShield(weapons.find(w=>w.id === rightWeaponId))) rightWeaponId = DEFAULT_MELEE_WEAPON.id;
+  } else if (shieldId || leftWeaponId || !canCarryCombatShield(weapons.find(w=>w.id === rightWeaponId))) choice = '';
+  const colon = choice.indexOf(':');
+  segment.combatLoadout = field === 'cancel' ? null : {rightWeaponId,leftWeaponId,shieldId,mountId,
+    ...(torch ? {torchId:choice.slice(colon+1),torchHand:choice.slice(0,colon)} : {})};
+  segment.combatActionId = field === 'torch' && choice ? TORCH.light : '';
+  clearFieldAim(segment);
   segment.combatWeaponGrip = 'one-handed';
   segment.combatPaymentConfirmed = false;
   globalThis.persistCommentDraft?.();
@@ -680,6 +713,7 @@ function updateSegmentSetting(segmentId, field, value) {
   if (field === 'actionId') {
     delete segment.combatSpellChoice;
     segment.combatActionId = String(value || '');
+    if (segment.combatActionId === BASE_ACTION.disengage && segment.battlefieldOrder) delete segment.battlefieldOrder.disengage;
     clearFieldAim(segment);
     segment.combatTargetIds = segment.combatTargetId ? [segment.combatTargetId] : [];
     segment.combatWeaponGrip = 'one-handed';
@@ -816,6 +850,7 @@ async function resolveCombatTarget(segment, characters, index, total, fallbackAc
   const actor = resolveActorProfile(actorCharacter, {
     actionId: segment.combatActionId,
     loadout: resolutionOptions.primary === false ? null : segment.combatLoadout,
+    torchClock:stateContext.torchClock,
     freeEquipment: !stateContext.actorsWithPosts?.has(actorId),
     actorId,
     storedStates: stateContext.storedStates,
@@ -823,6 +858,7 @@ async function resolveCombatTarget(segment, characters, index, total, fallbackAc
     commentResourceResetActors: stateContext.commentResourceResetActors,
     phaseClock: stateContext.phaseClock,
     resetCommentResources: true,
+    fieldActive: !!stateContext.fieldTurn?.map?.enabled,
     segmentKind: getEffectiveCombatSegmentKind(segment),
     paymentMode: segment.combatPaymentMode,
     weaponGrip: segment.combatWeaponGrip,
@@ -855,7 +891,7 @@ async function resolveCombatTarget(segment, characters, index, total, fallbackAc
   });
   const ruleSources = buildCombatRuleSources({ characters, actorCharacter, targetCharacter, segment, stateContext });
   checkSpellFacts(actor.selectedAction,segment.combatSpellFactFor,target,actor,segment.combatTargetIds);
-  const spatial = stateContext.fieldTurn && fieldRoll(stateContext.fieldTurn.map, actor, target, segment, ruleSources, segment.combatTargetIds, stateContext.workingStates, resolutionOptions.exposure);
+  const spatial = stateContext.fieldTurn && fieldRoll(stateContext.fieldTurn.map, actor, target, segment, ruleSources, segment.combatTargetIds, stateContext.workingStates, resolutionOptions.exposure, stateContext.fieldTurn.approach(actorId));
   const stage = document.getElementById('combat-dice-stage');
   setCombatResolutionStatus(
     total > 1 ? `Kampfauswertung ${index + 1} von ${total} …` : 'Angriffswurf …',
@@ -1056,21 +1092,24 @@ async function handleSubmission(submission = {}) {
   const escapePreviews = await getCommentCreatureEscapePreviews(composer?.list);
   const segments = withCreatureContribution(sourceSegments, submission.characterId, profileFor, escapePreviews, phaseClock);
   const combatSegments = segments.filter(isCombatSegment);
-  const map = encounter && fieldFromHistory(cachedComments, encounter);
   const hasOrder = segments.some(s => s.battlefieldOrder);
+  const usesSceneItem = segments.some(s => s.sceneItemId || s.inventoryUse?.source === 'scene');
+  const map = (encounter || usesSceneItem) && fieldFromHistory(cachedComments, encounter);
+  if (hasOrder && (!encounter || !map?.enabled)) throw new Error('Die Kampfkarte ist nicht mehr aktiv. Entferne den Bewegungsplan.');
   if (!combatSegments.length) {
-    if (hasOrder || map?.enabled && segments.some(s => s.sceneItemId)) {
+    if (hasOrder || map?.enabled && usesSceneItem) {
       const field = beginFieldTurn(map, segments, submission.characterId, profileFor);
       segments.forEach((s, i) => {
         field.advance(i);
-        if (map?.enabled && s.sceneItemId) checkItemReach(map, fieldActor(s, submission.characterId), s.sceneItemId);
+        const itemId = s.sceneItemId || s.inventoryUse?.sceneItemId;
+        if (itemId) checkItemReach(map, fieldActor(s, submission.characterId), itemId);
       });
     }
     return { handled: false, published: false };
   }
-  if (hasOrder && !map?.enabled) throw new Error('Die Kampfkarte ist nicht mehr aktiv. Entferne den Bewegungsplan.');
   const encounterId = encounter?.encounterId || '';
   const conditionClock = getSceneConditionClock(cachedComments);
+  const torchTime = torchClock(cachedComments,submission.threadId || submission.entryId,segments);
   const stateContext = {
     encounter,
     sceneId: submission.threadId || submission.entryId,
@@ -1093,7 +1132,7 @@ async function handleSubmission(submission = {}) {
     stateContext.rulePeriods
   );
   stateContext.workingStates = new Map(stateContext.storedStates);
-  if (map?.enabled) {
+  if (map?.enabled && encounter) {
     stateContext.fieldHits = [];
     stateContext.fieldTurn = beginFieldTurn(map, segments, submission.characterId, actorId => {
       const character = characters.find(c => String(c.id) === actorId);
@@ -1135,12 +1174,14 @@ async function handleSubmission(submission = {}) {
     };
     for (const [segmentIndex, segment] of segments.entries()) {
       stateContext.sceneClockSeconds = sceneClockBeforeSegment(conditionClock, segments, segmentIndex);
+      stateContext.torchClock = torchTime(segmentIndex);
       stateContext.fieldTurn?.advance(segmentIndex);
       if (stateContext.fieldTurn) reserveDisengage(segment,characters,submission.characterId,stateContext);
-      if (stateContext.fieldTurn && segment.sceneItemId) checkItemReach(map, fieldActor(segment, submission.characterId), segment.sceneItemId);
+      const itemId = segment.sceneItemId || segment.inventoryUse?.sceneItemId;
+      if (map?.enabled && itemId) checkItemReach(map, fieldActor(segment, submission.characterId), itemId);
       previewConsumedItem(segment, characters, submission.characterId, stateContext.workingStates, stateContext.storedStates,
         { sceneItems: stateContext.sceneItems, resourceResetActors: stateContext.commentResourceResetActors, recoveryDayKey: stateContext.recoveryDayKey,
-          phaseClock: stateContext.phaseClock,
+          phaseClock: stateContext.phaseClock, torchClock:stateContext.torchClock,
           sceneClockSeconds: stateContext.sceneClockSeconds, sceneId: stateContext.sceneId });
       if (String(segment.mechanicMode) === 'skill') {
         if (!globalThis.AleriaSkillChecks?.resolveDraftSegment) throw Error('Die Fertigkeitsauswertung ist noch nicht geladen.');
@@ -1273,6 +1314,13 @@ for (const name of [...profileInputEvents, 'aleria:comments-updated', 'aleria:in
 });
 
 globalThis.AleriaCombat = Object.freeze({
+  getSceneConditions(characterId, { actorId, storedStates, recoveryDayKey }) {
+    const state = storedStates.get(actorId);
+    const character = getCharacterById(characterId);
+    if (!character?.combatProfile?.magic?.enabled) return state?.temporaryConditions || [];
+    const profile = resolveActorProfile(character, { actorId, storedStates, recoveryDayKey, includeAiSnapshot: false });
+    return getCombatConditionGroups(profile).temporary;
+  },
   getProfile(characterId, options = {}) {
     const character = getCharacterById(characterId);
     if (!character) return null;

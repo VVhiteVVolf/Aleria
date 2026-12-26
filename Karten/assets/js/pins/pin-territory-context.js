@@ -1,3 +1,4 @@
+import { gwynthorPinRelations } from './gwynthor-pin-relations.mjs';
 import { geographicKey } from '../../../../shared/world-directory/geographic-key.mjs';
 import { territoryHref } from '../../../../Kontinente/modules/territory-page/territory-reference.mjs';
 import { buildCenyrPlayRegionSections } from '../../../../AleriaAlmanach/modules/cenyr-play-regions/region-sections.mjs?v=20261210-bannkreis-heraldik';
@@ -310,13 +311,20 @@ export function resolve(pin, {
   const hierarchy = territoryScope(map, place, chain, placeRegistry, cenyrPlaces?.definitions, territoryRegistry);
   const authorityDomains = [place?.domain, cenyrPlaces?.find?.(dominion?.seat)?.domain].filter(Boolean);
   const under = authorityFor(authority, chain, authorityDomains, map, hierarchy, territoryRegistry);
+  const district = gwynthorPinRelations(map, pin, chain);
   return {
     hierarchy: navigationFor(hierarchy, place, map, territoryRegistry, maps),
     under,
-    affiliations: relationRows(pin, chain, under, hierarchy, territoryRegistry),
+    affiliations: district?.affiliations ?? relationRows(pin, chain, under, hierarchy, territoryRegistry),
     ...(place ? { placeId: place.id, placeType: place.placeType } : {}),
     ...placeMaps(place, hierarchy, maps, map),
-    ...districtArtFor(pin, place, hierarchy, territoryRegistry)
+    ...districtArtFor(pin, place, hierarchy, territoryRegistry),
+    ...(district && {
+      districtTable: district.table,
+      bannkreisBanner: localArt(district.banner),
+      bannkreisName: district.name,
+      regionalBannerName: hierarchyOf(map).at(-2)?.title
+    })
   };
 }
 

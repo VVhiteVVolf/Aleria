@@ -7,7 +7,9 @@ export function resolveCombatWeaponGrip(action, profile = {}, requestedGrip = ''
   const loadout = getCombatWeaponLoadout(profile);
   const supportsVersatileGrip = ['weapon', 'technique'].includes(action?.kind)
     && !loadout.dualWield && Boolean(action?.weapon?.versatileDamageFormula?.trim());
-  const weaponGripBlockedReason = supportsVersatileGrip && hasEquippedCombatShield(profile)
+  const weaponGripBlockedReason = supportsVersatileGrip && profile.torchHand
+    ? 'Zweihändige Führung benötigt eine freie zweite Hand. Lege zuerst die Fackel ab.'
+    : supportsVersatileGrip && hasEquippedCombatShield(profile)
     ? 'Zweihändige Führung benötigt eine freie zweite Hand. Lege zuerst den Schild ab.' : getHealthTaskError(profile, { hands: 2 });
   const weaponGrip = supportsVersatileGrip && (action.requiresTwoHands || String(requestedGrip).trim().toLowerCase() === 'two-handed')
     ? 'two-handed' : 'one-handed';

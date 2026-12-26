@@ -1,3 +1,4 @@
+import { PREVIOUS_STRIDE_TRAITS } from './development-trait-revision-20261226.js';
 import { DEVELOPMENT_TRAITS } from './development-traits.js';
 import { PREVIOUS_DEVELOPMENT_TRAITS } from './development-trait-revision-source.js';
 import { PREVIOUS_MAPLESS_DEVELOPMENT_TRAITS } from './development-trait-revision-20261112.js';
@@ -5,7 +6,7 @@ import { getDevelopmentTraitId } from './development-entry-reference.js';
 
 const current = new Map(DEVELOPMENT_TRAITS.map(entry => [entry.id, entry]));
 const previous = new Map();
-for (const entry of [...PREVIOUS_DEVELOPMENT_TRAITS, ...PREVIOUS_MAPLESS_DEVELOPMENT_TRAITS]) {
+for (const entry of [...PREVIOUS_DEVELOPMENT_TRAITS, ...PREVIOUS_MAPLESS_DEVELOPMENT_TRAITS, ...PREVIOUS_STRIDE_TRAITS]) {
   previous.set(entry.id, [...previous.get(entry.id) || [], entry]);
 }
 const fields = ['name', 'type', 'description', 'appliesWhen', 'trigger', 'target', 'duration', 'stacking',

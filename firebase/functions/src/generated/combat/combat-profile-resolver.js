@@ -1,3 +1,8 @@
+import { compatibleManeuver, motionFor } from '../combat-styles/martial-motion-catalog.js';
+import { measuredManeuver } from '../combat-styles/martial-field-effects.js';
+import { isSelfTargetAction } from './combat-action-targeting.js';
+import { weaponReachSource } from './combat-attack-range.js';
+import {innateNightVision} from './combat-vision.js';
 import { resolveSpellDelivery } from './combat-spell-delivery.js';
 import { affinityManaCost, spellManaDiscount } from '../character-development/spell-affinities.js';
 import { createCatalogSpell } from '../spell-catalog/spell-catalog.js';
@@ -28,7 +33,11 @@ import { getAutofilledCenyrCombatProfile } from '../classes/cenyr/cenyr-combat-p
 import { getActiveCombatWeapon } from './combat-equipment-state.js?v=20260905-combat-weapon-slots-v1';
 import { getCombatWeaponLoadout, getCombatTechniqueWeapon, usesCharacterWeaponLoadout, hasEquippedCombatShield } from './combat-weapon-loadout.js';
 import { COMBAT_WAIT_ACTION } from './combat-wait-action.js';
+import { combatBaseActions } from './combat-base-actions.js';
 import { empowerAuraAttack } from './combat-aura-attack.js';
+import { heldTorch } from './combat-torch-inventory.js';
+import { TORCH_WEAPON, torchActions } from './combat-torch-actions.js';
+import { canCarryCombatShield } from './combat-support-equipment.js';
 import { resolveCombatWeaponGrip } from './combat-weapon-grip.js';
 import { getHuskarlTechniqueUnavailableReason, getHuskarlTechniqueRequirements } from '../classes/aldrimar/aldrimar-combat-rules.js';
 import { getVennyrTechniqueUnavailableReason } from '../classes/vennyr/vennyr-technique-weapon-rules.js';
@@ -114,6 +123,7 @@ function buildCombatProfileActions(character, profile, options = {}) {
     }; });
   const techniqueActions = (profile.techniques || [])
     .filter(technique => technique.active && technique.name)
+    .map(compatibleManeuver)
     .map(technique => {
       const weaponCompatible = !!activeWeapon && isTechniqueCompatibleWithWeapon(technique, activeWeapon);
       const levelCompatible = getEffectiveCombatLevel(calculation) >= Number(technique.minimumLevel || 1);
@@ -154,6 +164,8 @@ function buildCombatProfileActions(character, profile, options = {}) {
       return {
         id: `technique:${technique.id}`,
         sourceId: technique.id,
+        ...(technique.catalogTechniqueId ? { catalogTechniqueId: technique.catalogTechniqueId } : {}),
+        ...motionFor(technique, pathAction.movementBonus),
         kind: 'technique',
         combatStyleId: technique.combatStyleId,
         combatStyleFormId: technique.combatStyleFormId,
@@ -224,13 +236,17 @@ function buildCombatProfileActions(character, profile, options = {}) {
     });
   const abilityActions = (profile.abilities || [])
     .filter(ability => ability.active && ability.combatUsable && ability.name && (ability.rollFormula || ability.effects?.length))
+    .map(compatibleManeuver)
     .map(ability => {
       const delivery = ability.delivery || 'ability';
       const isSpell = delivery === 'spell' || delivery === 'prayer' || delivery === 'song';
       const segmentKinds = isSpell ? [delivery] : ['combataction'];
+      const inheritsReach = /^Waffenreichweite$/i.test(ability.range);
+      const needsWeapon = delivery === 'weapon' || inheritsReach;
       return {
         id: `ability:${ability.id}`,
         sourceId: ability.id,
+        ...motionFor(ability),
         kind: delivery,
         kindLabel: delivery === 'song' ? 'Gesang' : (delivery === 'prayer' ? 'Gebet' : (isSpell ? 'Magische Fähigkeit' : 'Fähigkeit')),
         name: ability.name,
@@ -242,11 +258,13 @@ function buildCombatProfileActions(character, profile, options = {}) {
         ...(ability.requiresOwnHold ? { requiresOwnHold: true } : {}),
         weapon: {
           ...(delivery === 'weapon' ? (activeWeapon || {}) : {}),
+          ...(inheritsReach && activeWeapon ? {rangeWeapon:weaponReachSource(activeWeapon)} : {}),
           id: ability.id,
           name: ability.name,
           damageFormula: ability.rollFormula,
           damageType: ability.damageType || (isSpell ? 'Magie' : activeWeapon?.damageType || 'physisch'),
-          range: /^Waffenreichweite$/i.test(ability.range) ? activeWeapon?.range || 'Nahkampf' : ability.range || activeWeapon?.range || '',
+          range: inheritsReach ? activeWeapon?.range || 'Nahkampf'
+            : ability.range || (isSelfTargetAction(ability) ? 'Selbst' : activeWeapon?.range || ''),
           properties: ability.tags,
           notes: [ability.description, ability.requirements].filter(Boolean).join('\n')
         },
@@ -266,8 +284,8 @@ function buildCombatProfileActions(character, profile, options = {}) {
         concentration: !!ability.concentration,
         channelComments: Number(ability.channelComments || 0),
         segmentKinds,
-        compatible: delivery !== 'weapon' || !!activeWeapon,
-        disabledReason: delivery === 'weapon' && !activeWeapon ? 'Benötigt eine aktive Waffe.' : '',
+        compatible: !needsWeapon || !!activeWeapon,
+        disabledReason: needsWeapon && !activeWeapon ? 'Benötigt eine aktive Waffe.' : '',
         default: false
       };
     });
@@ -330,6 +348,7 @@ function buildCombatProfileActions(character, profile, options = {}) {
       tags: spell.tags,
       channelComments: Number(spell.channelComments || 0),
       upcast: spell.upcast || null,
+      casterLevel: getEffectiveCombatLevel(calculation),
       spellLevel: spell.level,
       spellLevelLabel: getSpellLevelLabel(spell.level),
       isCantrip: cantrip,
@@ -371,13 +390,18 @@ function buildCombatProfileActions(character, profile, options = {}) {
       disabledReason: weapon.id === activeWeapon?.id ? 'Bereits aktiv ausgerüstet.' : '',
       default: false
     }));
-  return [...weaponActions, ...techniqueActions, ...abilityActions, ...spellActions, ...equipmentSwitchActions, COMBAT_WAIT_ACTION].map(action => {
+  const trained = [...weaponActions, ...techniqueActions, ...abilityActions, ...spellActions, ...equipmentSwitchActions].map(action => {
     const martial = ['weapon', 'technique'].includes(action.kind);
-    const needsBothHands = martial && (loadout.dualWield || hasEquippedCombatShield(profile) || action.requiresTwoHands
+    if (profile.torchHand && (martial || action.kind === 'equipment-switch')
+        && (action.requiresTwoHands || !canCarryCombatShield(action.weapon || {}) || loadout.dualWield))
+      return {...action,compatible:false,disabledReason:'Lege die Fackel für diese beidhändige Handlung ab.'};
+    const needsBothHands = martial && (profile.torchHand && action.weapon?.weaponType !== 'unarmed' || loadout.dualWield || hasEquippedCombatShield(profile) || action.requiresTwoHands
       || action.weapon?.weaponType === 'bow' || /zweih[aä]nd|two.hand/i.test(action.weapon?.properties || ''));
     const error = getHealthTaskError(profile, { hands: needsBothHands ? 2 : 1, requiresVoice: action.requiresVoice === true });
     return error ? { ...action, compatible: false, disabledReason: error } : action;
   });
+  return trained.concat(combatBaseActions(profile),
+    character.inventory?.items?.length ? torchActions(character.inventory, profile, getWeaponAttackModifier(calculation,TORCH_WEAPON), options.fieldActive) : []);
 }
 
 function resolveCombatPersistence(character = {}) {
@@ -464,9 +488,12 @@ function applySpellCastLevel(action, profile, requestedLevel) {
 export function resolveCombatProfile(character = {}, options = {}) {
   const effectiveCharacter = withAutofilledCenyrProfile(character);
   const resolved = resolveCharacterCombatProfile(effectiveCharacter, { definitions: options.definitions });
-  const profile = { ...resolved, resources: capCriticalResources(resolved.resources, resolved.conditions) };
+  const torch = heldTorch(effectiveCharacter.inventory,options.torchClock);
+  const profile = { ...resolved, resources: capCriticalResources(resolved.resources, resolved.conditions),
+    ...(torch ? {torchHand:torch.hand,torchClock:options.torchClock || {scene:'',seconds:0}} : {}) };
   const segmentKind = String(options.segmentKind || '');
-  const allActions = buildCombatProfileActions(effectiveCharacter, profile, options);
+  const actionsForProfile = buildCombatProfileActions(effectiveCharacter, profile, options);
+  const allActions = options.fieldActive ? actionsForProfile.map(measuredManeuver) : actionsForProfile;
   const runtimeAction = getRuntimeCreatureAction(options.actionId, profile);
   if (runtimeAction) allActions.push(runtimeAction);
   const actions = segmentKind ? allActions.filter(action => action.segmentKinds.includes(segmentKind)) : allActions;
@@ -479,6 +506,7 @@ export function resolveCombatProfile(character = {}, options = {}) {
   const empowered = empowerAuraAttack(selectedAction, selectedAction?.weapon || profile.weapon, options.paymentMode, profile);
   return {
     ...profile,
+    ...(innateNightVision(effectiveCharacter)||innateNightVision(effectiveCharacter.combatProfile)?{nightVision:true}:{}),
     ...(effectiveCharacter.entityType === 'creature' || effectiveCharacter.sourceCreatureId ? {
       creatureType: String(effectiveCharacter.type || ''), creatureSpecies: String(effectiveCharacter.species || ''),
       creatureGenus: String(effectiveCharacter.classification?.genus || '')
@@ -522,7 +550,7 @@ export function resolveCombatProfile(character = {}, options = {}) {
  */
 export function resolveCombatTargetProfile(character = {}) {
   const effectiveCharacter = withAutofilledCenyrProfile(character);
-  const creature = effectiveCharacter.entityType === 'creature';
+  const creature = effectiveCharacter.entityType === 'creature' || !!effectiveCharacter.sourceCreatureId;
   let profile;
   if (hasStoredCombatProfile(effectiveCharacter.combatProfile) || effectiveCharacter.inventory?.items?.some(item => item.definitionRef)) {
     profile = resolveCharacterCombatProfile(effectiveCharacter);
@@ -535,6 +563,7 @@ export function resolveCombatTargetProfile(character = {}) {
   }
   return {
     ...profile,
+    ...(innateNightVision(effectiveCharacter)||innateNightVision(effectiveCharacter.combatProfile)?{nightVision:true}:{}),
     resources: capCriticalResources(profile.resources, profile.conditions),
     characterId: String(effectiveCharacter.id || ''),
     name: String(effectiveCharacter.name || 'Unbekannt'),

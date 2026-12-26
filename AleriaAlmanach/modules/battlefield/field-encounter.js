@@ -1,3 +1,4 @@
+import {mayOpenDirectorView,sessionDialog} from './field-session-view.js';
 import { fieldPins } from './field-elements.js';
 import { escapeCombatHtml as esc } from '../combat/ui/combat-presentation-markup.js';
 import { getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
@@ -17,6 +18,7 @@ export function fieldButtons(history, encounter, threadId) {
   if (!map?.enabled && !mayEdit()) return '';
   return `<div class="bf-controls">
     ${map?.enabled ? button('view-field', 'Schlachtfeld', threadId) : ''}
+    ${mayEdit()?button('session-access','Spielleitung',threadId):''}
     ${mayEdit() ? button('edit-field', map ? 'Karte bearbeiten' : 'Karte einrichten', threadId) : ''}</div>`;
 }
 
@@ -38,11 +40,15 @@ function watchScene(threadId, update) {
   return () => document.removeEventListener('aleria:comments-updated', receive);
 }
 
-export function showSceneField(threadId, edit) {
+export function manageFieldSession(threadId){
+  if(mayEdit()&&threadId===globalThis.getCurrentCommentThreadId?.())sessionDialog(threadId,fieldFromHistory(historyFor(threadId)));
+}
+export async function showSceneField(threadId, edit) {
   if (threadId !== globalThis.getCurrentCommentThreadId?.() || edit && !mayEdit()) return;
   const history = historyFor(threadId), encounter = getActiveCombatEncounter(history);
-  const map = fieldFromHistory(history, encounter) || createField();
-  if (!edit && !map.enabled) return;
+  const map = fieldFromHistory(history, encounter) || (edit ? {...createField(),movement:'free'} : null);
+  if (!edit && !map?.enabled) return;
+  if(edit&&!await mayOpenDirectorView(threadId,map))return;
   openField({ ...sceneView(history, encounter, map), edit,
     watch: edit ? null : update => watchScene(threadId, update),
     applyLabel: 'Karte speichern',
@@ -58,13 +64,19 @@ export function showSceneField(threadId, edit) {
   });
 }
 
+export function fieldSetupChanged(draft, history) {
+  if (!draft.battlefield || !['start','add'].includes(draft.operation)) return false;
+  return draft.battlefield.revision !== (fieldFromHistory(history)?.revision || '');
+}
+
 export function renderFieldSetup(host, draft) {
-  host.hidden = draft.operation !== 'start' || !mayEdit();
+  host.hidden = !['start','add'].includes(draft.operation) || !mayEdit();
   if (host.hidden) return;
   const map = draft.battlefield || fieldFromHistory(historyFor(draft.threadId));
   host.innerHTML = `<span>${map?.enabled ? esc(map.name) : 'Ohne Kampfkarte'}</span>
     ${button('setup-field', map ? 'Karte bearbeiten' : 'Karte hinzufügen')}
-    ${button('draig-field', 'Übungsplatz · Draig')}`;
+    ${draft.operation==='start'?button('draig-field','Übungsplatz · Draig'):''}
+    <small>Erkundete Positionen bleiben. Neue Kämpfer kommen erst beim Bestätigen hinzu.</small>`;
 }
 
 const trainingNames = ['Gawain Draig', 'Gildas Gafyr'];
@@ -84,11 +96,13 @@ function draigRoster(root, candidates) {
 }
 
 export function setupField(root, draft, participants, draig, refresh) {
-  if (!mayEdit() || draft.operation !== 'start') return;
+  if (!mayEdit() || !['start','add'].includes(draft.operation) || draig&&draft.operation!=='start') return;
   const history = historyFor(draft.threadId);
-  const current = draft.battlefield || fieldFromHistory(history);
-  const map = draig ? trainingYard(current?.revision) : readField(current || createField());
+  const saved=fieldFromHistory(history,draft.encounter);
+  const current = draft.battlefield || saved;
+  const map = draig ? {...trainingYard(current?.revision),movement:'free'} : readField(current || {...createField(),movement:'free'});
   const selected = participants();
+  if(draft.operation==='add')selected.unshift(...draft.encounter.participants.values());
   if (draig) {
     for (const name of [...trainingNames].reverse()) {
       const candidate = draft.candidates.find(c => c.name === name);
@@ -100,7 +114,8 @@ export function setupField(root, draft, participants, draig, refresh) {
     }
   }
   assignRoster(map, selected);
-  openField({ map, edit: true, participants: selected, actors: actors(), items: deriveSceneItems(history), applyLabel: 'Zur Ankündigung',
+  const newIds=new Set(selected.map(p=>p.actorId).filter(id=>!saved?.tokens.some(t=>t.id===id)));
+  openField({ map, edit: true, newIds,participants: selected, actors: actors(), items: deriveSceneItems(history), applyLabel: 'Zur Ankündigung',
     onApply(battlefield) {
       draft.battlefield = battlefield;
       if (draig) draigRoster(root, draft.candidates);

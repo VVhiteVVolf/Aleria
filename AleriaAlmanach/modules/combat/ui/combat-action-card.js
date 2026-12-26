@@ -1,3 +1,4 @@
+import { withoutPositionFallback } from '../../combat-styles/martial-field-effects.js';
 import { getSpellLevelLabel } from '../combat-spell-slots.js?v=20260803-character-creation-v1';
 import { withCombatActionWeaponAvailability } from '../combat-weapon-availability.js';
 import { getCombatDamagePreview, getExplicitAttackSequencePreview, getPreparedCounterPreview } from '../combat-action-estimates.js?v=20260928-equipment-art-v4';
@@ -78,7 +79,8 @@ export function getActionGroups(actor = {}) {
     groups.get(presentation.groupKey).push({ action, ...presentation });
   });
   groups.forEach(actions => actions.sort((a, b) => compareArsenalChoices(actor, a, b)));
-  const rank = choices => ({ weapon: 0, technique: choices[0].personal ? 1 : 2, ability: 3, spell: 4, prayer: 4, song: 4, 'equipment-switch': 5 })[choices[0].action.kind] ?? 6;
+  const rank = choices => choices[0].groupKey === 'kind:base' ? 0.5 : choices[0].groupKey === 'kind:torch' ? 0.75
+    : ({ weapon: 0, technique: choices[0].personal ? 1 : 2, ability: 3, spell: 4, prayer: 4, song: 4, 'equipment-switch': 5 })[choices[0].action.kind] ?? 6;
   const classes = getArsenalClassIds(actor);
   const classRank = choices => Math.min(...choices[0].classIds.map(id => { const index = classes.indexOf(id); return index < 0 ? classes.length : index; }), classes.length);
   return new Map([...groups].sort(([, a], [, b]) => rank(a) - rank(b)
@@ -108,9 +110,11 @@ export function renderActionMetadata(actor = {}) {
 }
 
 export function renderActionDetails(actor = {}, { open = false } = {}) {
-  const { entry } = getActionPresentation(actor);
+  const { entry: source } = getActionPresentation(actor);
   const action = withCombatActionWeaponAvailability(actor, actor.selectedAction || {});
-  const sourceNotes = [entry.description, entry.effect, entry.requirements].filter(Boolean);
+  const entry = action.fieldRule ? { ...source, description: withoutPositionFallback(source.description),
+    effect: withoutPositionFallback(source.effect) } : source;
+  const sourceNotes = [entry.description, entry.effect, entry.requirements, action.fieldRule].filter(Boolean);
   const weaponNotes = String(action.weapon?.notes || entry.notes || '').split('\n')
     .filter(note => note && !sourceNotes.some(value => String(value).split('\n').includes(note))).join('\n');
   const fields = [

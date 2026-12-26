@@ -108,6 +108,8 @@ export function createDrachentanzTechnique(spec) {
   return reviseMartialPositionEntry({
     id,
     name: spec.name,
+    ...(spec.fieldPull ? { fieldMotion: { pull: spec.fieldPull } } : {}),
+    ...(spec.fieldPush ? { fieldMotion: { push: spec.fieldPush } } : {}),
     trainingForm: `Drachentanz · ${formName}`,
     combatStyleId: 'drachentanz',
     combatStyleFormId: spec.formId,

@@ -17,9 +17,10 @@ function targetVitals(target) {
 }
 
 export function optionLabel(target = {}) {
-  if (target.previewPending) return target.name;
+  const name=target.shotLabel ? target.name+' · '+target.shotLabel : target.name;
+  if (target.previewPending) return name;
   const chance = formatCombatChance(target.hitChance);
-  return `${target.name}${chance ? ` · ${chance}` : ''} · ${targetVitals(target)}`;
+  return `${name}${chance ? ` · ${chance}` : ''} · ${targetVitals(target)}`;
 }
 
 export function renderTargetOptions(targets = [], selectedIds = new Set()) {

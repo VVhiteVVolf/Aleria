@@ -1,3 +1,4 @@
+import { torchItems, withTorchState } from '../combat/combat-torch-inventory.js';
 import { choosePickupResource } from './scene-items-model.js';
 import { applyCombatResourceCosts } from '../combat/combat-state-model.js?v=20260928-equipment-art-v4';
 import { inferInventoryUseMode, normalizeInventoryUse, getInventoryItemQuantity, applyInventoryUseToInventory } from '../inventory-use/inventory-use-model.js';
@@ -6,7 +7,7 @@ import { appendPickedUpEquipment, removeTransferredSceneEquipment } from './scen
 
 const clone = value => JSON.parse(JSON.stringify(value || {}));
 
-export function applySceneItemInteraction({ entry, actor, sourceActor, operation = 'use', paymentResource = '', usageId, definitions, recoveryDayKey = '' }) {
+export function applySceneItemInteraction({ entry, actor, sourceActor, operation = 'use', paymentResource = '', usageId, definitions, recoveryDayKey = '', torchClock }) {
   if (!entry?.available) throw new Error('Dieser Szenengegenstand ist nicht mehr verfügbar.');
   entry = { ...entry, item: materializeInventoryItem(entry.item, definitions) };
   if (!['pickup', 'use', 'consume'].includes(operation)) throw new Error('Unbekannte Gegenstandsaktion.');
@@ -47,7 +48,10 @@ export function applySceneItemInteraction({ entry, actor, sourceActor, operation
     const item = { ...clone(entry.item), id: itemId, instanceId: entry.item.instanceId || itemId,
       quantity: '1', equipped: false, ownerCharacterId: actor.characterId, ownerCharacterName: actor.name };
     if (item.combatDefinition) item.equipmentLink = { kind: item.combatDefinition.kind, combatEntryId: itemId };
-    const picked = appendPickedUpEquipment(actor, item, definitions);
+    // Pickup puts an item in the pack. Extinguish it without resetting spent fuel.
+    const torch = entry.torchPoint && torchItems({items:[item]},torchClock)[0];
+    const stowed = torch ? withTorchState(item,'',torch.seconds) : item;
+    const picked = appendPickedUpEquipment(actor, stowed, definitions);
     inventory.items.push(picked.item);
     combatProfile = picked.combatProfile;
   }
@@ -55,7 +59,7 @@ export function applySceneItemInteraction({ entry, actor, sourceActor, operation
   const event = { operation, sceneItemId: entry.sceneItemId, actorId: actor.characterId, sourceActorId: entry.sourceActorId || '',
     ...(used?.inventory.items[0]?.itemState ? { itemState: used.inventory.items[0].itemState } : {}),
     item: storeInventoryItem(clone(entry.item)), text: operation === 'pickup'
-      ? `${actor.name} hebt ${entry.item.name} auf.${sameOwner ? ' Die Waffe liegt wieder sicher in der Hand.' : ' Der Gegenstand ist nun in seinem Besitz.'}`
+      ? `${actor.name} hebt ${entry.item.name} auf.${entry.torchPoint ? ' Die Fackel ist gelöscht und verstaut.' : sameOwner ? ' Die Waffe liegt wieder sicher in der Hand.' : ' Der Gegenstand ist nun in seinem Besitz.'}`
       : `${actor.name} ${operation === 'consume' ? 'verbraucht' : 'benutzt'} ${entry.item.name}.` };
   const inventoryUse = normalizeInventoryUse({ usageId, actorId: actor.characterId, actorName: actor.name,
     actorPersistence: actor.persistence, item: entry.item, quantity: 1, mode: operation === 'consume' ? 'consume' : 'use',

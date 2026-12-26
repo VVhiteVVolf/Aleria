@@ -69,6 +69,7 @@
       label, placeTone, authorityTone, standalonePoi, transition } = data;
     const inheritedBanner = !hasBannkreisBanner && pin.banner;
     const under = territory.under;
+    const inheritedRegion = inheritedBanner && !under?.image && territory.regionalBannerName;
     const hierarchy = territory.hierarchy.filter(part => part.name !== title);
     const houseLink = /Stammbaum\.html|Familien(?:%20| )H/i.test(pin.crestLink || '') ? pin.crestLink : '';
     const linkedHouse = pin.coRulers?.length || houseLink;
@@ -99,10 +100,10 @@
           href: separateHouse ? territory.placeMapHref : crestHref, action: crestLabel,
           detail: linkedHouse && !territory.districtCrest ? 'Hausakte' : '', className: 'sv-crest' }, esc, media)}
         ${renderEmblem({ role: 'Bannkreisbanner', src: ownBanner, href: bannerHref,
-          action: bannerLabel, className: 'sv-banner' }, esc, media)}
-        ${renderEmblem({ role: under?.image || !inheritedBanner ? 'Regionsbanner' : 'Hinterlegtes Banner',
+          action: bannerLabel, detail: !hasBannkreisBanner && territory.bannkreisName, className: 'sv-banner' }, esc, media)}
+        ${renderEmblem({ role: under?.image || inheritedRegion || !inheritedBanner ? 'Regionsbanner' : 'Hinterlegtes Banner',
           src: under?.image || inheritedBanner, href: under?.regionHref || under?.href || (!hasBannkreisBanner && pin.bannerLink),
-          detail: under?.regionHref && under.regionHref !== under.href ? under.regionName : under?.name, className: 'sv-authority' }, esc, media)}
+          detail: inheritedRegion || (under?.regionHref && under.regionHref !== under.href ? under.regionName : under?.name), className: 'sv-authority' }, esc, media)}
       </section>` : ''}
       ${!standalonePoi ? renderAffiliations(profile.territorialContext ? territory.affiliations : [], rows, under, houseRecord, esc) : ''}
       ${!interior ? renderCoRulers(pin.coRulers, esc, media) : ''}

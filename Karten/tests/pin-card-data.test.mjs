@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { access, readFile } from 'node:fs/promises';
+import { resolve as resolveTerritory } from '../assets/js/pins/pin-territory-context.js';
 import test from 'node:test';
 import { runInNewContext } from 'node:vm';
 
@@ -33,6 +34,92 @@ test('real registry entries separate district and local cards from the existing 
   for (const id of ['cenyr-celtigerns-wacht-llamrais-ankunft-wyrm-llysfaen-stadtkarte', 'caer-ysgellfor']) {
     assert.equal(profiles.forMap(maps.byId(id)).id, 'place');
   }
+});
+
+const gwynthor = maps.byId('cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis');
+const { state: district } = JSON.parse(await readFile(new URL(gwynthor.dataPath, root), 'utf8'));
+const dominions = new Map(district.dominions.map(entry => [entry.id, entry]));
+const runtime = {
+  dominionForPin: pin => dominions.get(pin.dominionId),
+  dominionChain(node) {
+    const chain = [];
+    for (let current = node; current; current = dominions.get(current.parentId)) chain.unshift(current);
+    return chain;
+  },
+};
+
+function districtCard(pin) {
+  const territory = resolveTerritory(pin, { map: gwynthor, maps, runtime });
+  const category = district.cats.find(item => item.id === pin.cat);
+  return { ...card.resolve(pin, category, territory, district.cats, gwynthor), territory };
+}
+
+test('every public Gwynthor POI inherits the district banner and has unambiguous relationships', async () => {
+  const before = structuredClone(district);
+  const banners = new Set();
+  for (const pin of district.pins.filter(item => !item.secret)) {
+    const model = districtCard(pin);
+    banners.add(model.territory.bannkreisBanner);
+    assert.ok(!pin.table.some(item => item.k === 'Untertan'), pin.title);
+    assert.equal(row(model, 'Untertan'), undefined, pin.title);
+    assert.ok(model.rows.every(item => item.value), pin.title);
+    const lords = model.rows.filter(item => item.k.startsWith('Lehensherr'));
+    assert.ok(lords.length <= 1, pin.title);
+    if (pin.dominionId) assert.equal(lords.length, 1, pin.title);
+    if (!pin.dominionId && !pin.table.some(item => item.k === 'Lehnsherr der Familie')) {
+      assert.equal(lords.length, 0, pin.title);
+    }
+  }
+  assert.equal(banners.size, 1);
+  const [banner] = banners;
+  assert.match(banner, /\/Gwynthor-Bannkreis-Banner-v1\.webp$/);
+  await access(new URL('..' + banner, root));
+  assert.deepEqual(district, before);
+});
+
+test('the holding, its occupants and their service do not imply the same liege', () => {
+  const find = id => districtCard(district.pins.find(pin => pin.id === id || pin.id === 'gwynthor-marking-' + id));
+  const farm = find('058');
+  assert.equal(row(farm, 'Besitzer').value, 'Familie Gwerfil');
+  assert.equal(row(farm, 'Haus / Clan'), undefined);
+  assert.equal(row(farm, 'Dienstbindung der Familie').value, 'Haus Gafyr');
+  assert.equal(row(farm, 'Lehensherr').value, 'Ritterherr Cadfael Tlawd · Haus Tlawd');
+  assert.equal(row(find('071'), 'Lehensherr').value, row(farm, 'Lehensherr').value);
+  const castle = find('muosoo81765w');
+  assert.equal(row(castle, 'Oberhaupt').value, 'Ritterherr Cadfael Tlawd');
+  assert.match(row(castle, 'Lehensherr').value, /^Ritterfürst Duncan Gafyr/);
+  assert.match(row(find('003'), 'Lehensherr').value, /^Ritterherr Derfel Awenydd/);
+  assert.match(row(find('169'), 'Lehensherr').value, /^Ritterfürst Mailgwin Wyrm/);
+  assert.equal(row(find('169'), 'Dienstbindung der Familie').value, 'Haus Draig');
+  assert.match(row(find('141'), 'Lehensherr').value, /^Graf Galahad Draig/);
+  assert.equal(row(find('063'), 'Dienstbindung der Familie').value, 'Haus Wyrm');
+  assert.match(row(find('128'), 'Lehen').value, /In Aussicht/);
+  for (const id of ['gwynthor-anwesen-craig', 'gwynthor-anwesen-corn']) {
+    assert.equal(row(find(id), 'Dienst der Familie').value, 'Ritterdienst');
+    assert.match(row(find(id), 'Lehensherr der Familie').value, /^Ritterfürst Duncan Gafyr/);
+  }
+  const changed = { ...district.pins.find(pin => pin.id === 'gwynthor-marking-058'), dominionId: 'cw-haus-awenydd' };
+  assert.match(row(districtCard(changed), 'Lehensherr').value, /^Ritterherr Derfel Awenydd/);
+  assert.equal(row(districtCard({ ...changed, dominionId: '' }), 'Lehensherr'), undefined);
+});
+
+test('the seven named lieges match the rank, head and link in their house records', async () => {
+  const houses = new URL('../Familien Häuser und Clans/', root);
+  const window = {};
+  runInNewContext(await readFile(new URL('haeuser.registry.js', houses), 'utf8'), { window });
+  const seen = new Set();
+  for (const pin of district.pins) {
+    const lord = districtCard(pin).rows.find(item => item.k.startsWith('Lehensherr'));
+    if (!lord || seen.has(lord.href)) continue;
+    const id = new URL(lord.href, root).searchParams.get('haus');
+    assert.equal(lord.href, '/Familien Häuser und Clans/' + window.HaeuserRegistry.linkFor(id));
+    const data = window.HaeuserRegistry.byId(id).data.split('?')[0];
+    const { HOUSE_BIOGRAPHY } = await import(new URL(data.replace('haus.data.js', 'haus.biography.mjs'), houses));
+    const { Rang, Oberhaupt } = Object.fromEntries(HOUSE_BIOGRAPHY.stats);
+    assert.ok(lord.value.startsWith(Rang + ' ' + Oberhaupt), lord.value);
+    seen.add(lord.href);
+  }
+  assert.equal(seen.size, 7);
 });
 
 test('district cards prioritize allegiance and economy while local cards prioritize people and the business', () => {

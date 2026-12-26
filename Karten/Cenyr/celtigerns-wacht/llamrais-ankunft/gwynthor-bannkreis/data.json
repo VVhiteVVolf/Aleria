@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "dataPath": "Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/data.json",
-  "revision": 45,
-  "updatedAt": "2026-12-20T15:03:45.221Z",
+  "revision": 47,
+  "updatedAt": "2026-12-23T08:07:06.633Z",
   "state": {
     "pins": [
       {
@@ -5150,8 +5150,8 @@
         "title": "Asketenkloster der Stillen Einkehr",
         "cat": "location-heiligtum",
         "kind": "place",
-        "img": "",
-        "imgLink": "",
+        "img": "/Karten/Cenyr/celtigerns-wacht/llamrais-ankunft/gwynthor-bannkreis/asketenkloster-stille-einkehr/Kartenbilder/Kloster.webp",
+        "imgLink": "/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis-asketenkloster-stille-einkehr",
         "crest": "/Stammbäume/assets/images/regions/gwynthor.png",
         "crestLink": "",
         "banner": "/Stammbäume/assets/images/regions/llamreis-ankunft.png",
@@ -5209,7 +5209,7 @@
             "v": "Soll auf Resten eines älteren albischen Heiligtums stehen; weitere Nutzung offen"
           }
         ],
-        "text": "Ein kleines, verlassenes Asketenkloster in den bewaldeten Hügeln am See nördlich von Caer Ysgellfor, auch als Heiligtum der Stillen Einkehr bekannt. Nach dem Tod des letzten Meisters und dem Weggang seiner Schüler kam das gemeinschaftliche Leben zum Erliegen. Der zeitweilige Hüter soll seit einer Weile nicht mehr gesehen worden sein.\n\nNach älteren Erzählungen wurde die Anlage auf den Resten eines albischen Tempels errichtet, der dem Schutz des Ahnenbaums auf der Seeinsel gedient haben soll. Auch von Besuchen der Druidin Tlachtga wird berichtet. Wie viel davon noch zutrifft, ist ungewiss. Die weitere Nutzung der Anlage ist offen.",
+        "text": "Ein kleines, verlassenes Asketenkloster in den bewaldeten Hügeln am See nördlich von Caer Ysgellfor, auch als Heiligtum der Stillen Einkehr bekannt. Nach dem Tod des letzten Meisters und dem Weggang seiner Schüler kam das gemeinschaftliche Leben zum Erliegen. Der zeitweilige Hüter soll seit einer Weile nicht mehr gesehen worden sein.\n\nNach älteren Erzählungen wurde die Anlage auf den Resten eines albischen Tempels errichtet, der dem Schutz des Ahnenbaums auf der Seeinsel gedient haben soll. Auch von Besuchen der Druidin Tlachtga wird berichtet. Wie viel davon noch zutrifft, ist ungewiss. Die weitere Nutzung der Anlage ist offen.\n\n[URL=/Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis-asketenkloster-stille-einkehr]Ortskarte der Stillen Einkehr öffnen[/URL]",
         "secret": false,
         "templateId": "institution"
       },
@@ -11714,8 +11714,8 @@
             "v": "Stadtanwesen und Hauptwohnsitz"
           },
           {
-            "k": "Untertan",
-            "v": "Haus Gafyr im Ritterdienst"
+            "k": "Dienst der Familie",
+            "v": "Ritterdienst"
           },
           {
             "k": "Besitzer",
@@ -11783,8 +11783,8 @@
             "v": "Stadtanwesen und Hauptwohnsitz"
           },
           {
-            "k": "Untertan",
-            "v": "Haus Gafyr im Ritterdienst"
+            "k": "Dienst der Familie",
+            "v": "Ritterdienst"
           },
           {
             "k": "Besitzer",

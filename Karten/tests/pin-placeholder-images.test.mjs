@@ -7,6 +7,8 @@ import { projectHalenrhydOriginalPins } from './support/halenrhyd-pin-history.mj
 import { projectNorthernFarmOriginalPins } from './support/northern-farms-pin-history.mjs';
 import { projectChamoisOriginalPin } from './support/chamois-estate-pin-history.mjs';
 import { projectTirfelynOriginalPinImages } from './support/tirfelyn-hof-pin-history.mjs';
+import { KLOSTER_PARENT_PIN } from '../modules/stille-einkehr/kloster-map.mjs';
+import { KLOSTER_MAP_ID } from '../../shared/stille-einkehr/kloster-orte.mjs';
 import { YSGELLFOR_PARENT_PIN } from '../modules/caer-ysgellfor/ysgellfor-map.mjs';
 import vm from 'node:vm';
 
@@ -203,6 +205,10 @@ test('every imported Gwynthor pin uses its reviewed location motif or its regist
   assert.equal(imported.length, 158);
   // The original inventory classified these as estates. The reviewed public types are houses.
   const reviewedHomes = new Set(['gwynthor-marking-086', 'gwynthor-marking-118']);
+  const localMaps = new Map([
+    [YSGELLFOR_PARENT_PIN, sceneMap],
+    [KLOSTER_PARENT_PIN, KartoMapRegistry.byId(KLOSTER_MAP_ID)]
+  ]);
   for (const pin of imported) {
     const marking = inventory.markings.find(item => item.id === pin.id);
     const motifPin = pin.id === pert.pinId ? pert.originalPin : pin;
@@ -214,8 +220,8 @@ test('every imported Gwynthor pin uses its reviewed location motif or its regist
       assert.equal(KartoCategoryCatalog.definition(category)?.id, 'location-wohnhaus', pin.id);
       assert.equal(pin.templateId, 'gebaeude', pin.id);
     }
-    const expected = pin.id === YSGELLFOR_PARENT_PIN
-      ? `/Karten/${sceneMap.images.normal}`
+    const expected = localMaps.has(pin.id)
+      ? `/Karten/${localMaps.get(pin.id).images.normal}`
       : KartoCategoryCatalog.placeholder({ id: isReviewedHome ? 'location-wohnhaus' : marking.categoryId });
     assert.equal(placeholders.resolve(motifPin, category).src, expected, pin.id);
   }

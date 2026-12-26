@@ -1,3 +1,4 @@
+import { boundSchools } from './gebundene-magie/schools.js';
 import { scholarlyEditions } from './scholarly-editions.js';
 import { cantripSections } from './schnellzauber-v2/sections.js';
 
@@ -27,10 +28,10 @@ const currentSchools = schools.map(school => ({
   ...school, sections: cantripSections[school.id] ?? school.sections
 }));
 
-export function listSpellCatalogSchools({ revision } = {}) {
-  return structuredClone(revision === 1 ? schools : currentSchools);
+export function listSpellCatalogSchools({ revision, includeBound = false } = {}) {
+  return structuredClone(revision === 1 ? schools : includeBound ? [...currentSchools, ...boundSchools] : currentSchools);
 }
 export function getSpellCatalogSchool(id = 'elemente', revision) {
-  const school = (revision === 1 ? schools : currentSchools).find(entry => entry.id === id);
+  const school = (revision === 1 ? schools : [...currentSchools, ...boundSchools]).find(entry => entry.id === id);
   return school ? structuredClone(school) : null;
 }

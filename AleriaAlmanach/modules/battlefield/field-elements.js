@@ -1,7 +1,6 @@
-import { renderSceneElementIcon } from '../scene-elements/scene-element-icon-view.js';
+import { markerArt } from './field-marker-art.js';
 import { escapeCombatHtml as esc } from '../combat/ui/combat-presentation-markup.js';
-import { inBounds, sameCell, objectAt } from './field-geometry.js';
-import { coordinate } from './field-board.js';
+import { inBounds, sameCell, objectAt, positionLabel } from './field-geometry.js';
 
 export function fieldPins(history,map) {
   const result=[];
@@ -10,17 +9,20 @@ export function fieldPins(history,map) {
     const event=c.herausforderung, signal=c.sceneElementSignal;
     const field=event?.activation?.field || (signal?.state==='armed' && signal.field);
     if (!field || !inBounds(map,field)) continue;
-    const title=event?.title || 'Untersuchen';
-    const icon=renderSceneElementIcon(event?.elementType || 'challenge');
-    result.push({...field, id:c.id, title, icon});
+    if (!event && field.mode==='enter' && !field.visible) continue;
+    const kind = event?.elementType || signal?.marker;
+    const unknown = !['item','narration'].includes(kind);
+    const title = unknown ? 'Untersuchen' : event?.title || 'Gegenstand untersuchen';
+    const icon = markerArt(unknown ? 'unknown' : kind==='item' ? 'inspect' : 'scroll');
+    result.push({...field, id:c.id, title, icon, revealed:!!event});
   }
   return result;
 }
 
-export function markerList(pins) {
+export function markerList(pins,map) {
   if (!pins.length) return '';
-  return '<h4>Szenenelemente</h4>' + pins.map(p =>
-    `<button type="button" class="bf-place" data-bf-pin="${esc(p.id)}">${p.icon}<span>${esc(p.title)}</span>${coordinate(p)}</button>`
+  return '<h4>Untersuchen</h4>' + pins.map(p =>
+    `<button type="button" class="bf-place" data-bf-pin="${esc(p.id)}">${p.icon}<span>${esc(p.title)}</span>${positionLabel(map,p)}</button>`
   ).join('');
 }
 
