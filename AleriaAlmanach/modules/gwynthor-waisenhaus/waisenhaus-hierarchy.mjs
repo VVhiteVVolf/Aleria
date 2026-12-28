@@ -2,6 +2,7 @@ import { HYFRYD_FAMILY_ID, HYFRYD_PEOPLE } from '../../../Stammbäume/assets/js/
 import { buildTradingPostHierarchy, office } from '../guild-trading-post/trading-post-hierarchy.mjs';
 import { RHOSLYN_DRAIG_HAUS_EMBLEM } from '../gwynthor-geography/gwynthor-city-sidebar-icons.mjs';
 import { WAISENHAUS_CHILDREN, WAISENHAUS_FREE_PLACES } from './waisenhaus-children.mjs';
+import { childCharacterId } from './waisenhaus-characters.mjs';
 import { WAISENHAUS_GOVERNANCE_PEOPLE } from './waisenhaus-history.mjs';
 import { WAISENHAUS_LOCAL_CONTACTS } from './waisenhaus-local-contacts.mjs';
 
@@ -27,7 +28,10 @@ function person(id, { name, subtitle, text, portrait, href }, linkLabel = 'Akte 
 
 function resident({ id, name, age, naming, hair, eyes, text }) {
   return {
-    ...office(`waise-${id}`, name, `${age} Jahre`, text, `${art}/portraits/${id}-v2.webp`),
+    ...person(`waise-${id}`, {
+      name, subtitle: `${age} Jahre`, text, portrait: `${art}/portraits/${id}-v2.webp`,
+      href: `./AleriaAlmanach.html?character=${encodeURIComponent(childCharacterId(id))}`
+    }, 'Figurenakte öffnen'),
     details: [
       { label: 'Alter', value: `${age} Jahre` },
       { label: 'Namensform', value: naming },

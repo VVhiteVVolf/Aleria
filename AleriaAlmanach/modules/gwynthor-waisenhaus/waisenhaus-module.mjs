@@ -1,6 +1,8 @@
 import { escapeHtml } from '../../DokumentenWerkstatt/js/document-schema.js';
 import { RHOSLYN_DRAIG_HAUS_EMBLEM } from '../gwynthor-geography/gwynthor-city-sidebar-icons.mjs';
 import { GWYNTHOR_CITY_PATH } from '../gwynthor-geography/gwynthor-section-layout.mjs';
+import { WAISENHAUS_CHILDREN } from './waisenhaus-children.mjs';
+import { childCharacterId } from './waisenhaus-characters.mjs';
 import { buildWaisenhausHierarchy } from './waisenhaus-hierarchy.mjs';
 import { WAISENHAUS_HISTORY, WAISENHAUS_OVERVIEW } from './waisenhaus-history.mjs';
 import { buildWaisenhausScenes } from './waisenhaus-scenes.mjs';
@@ -74,7 +76,7 @@ export function createWaisenhausModule() {
     multipage: true,
     appendCommentsPage: false,
     enablePageComments: true,
-    sessionCast: [],
+    sessionCast: WAISENHAUS_CHILDREN.map(child => childCharacterId(child.id)),
     pages: pages.map(page => ({ schemaVersion: 1, ...page }))
   };
 }

@@ -56,12 +56,11 @@ function handleCommentSegmentActionClick(event) {
     setEditCommentSegmentSide(segmentId, trigger.dataset.side || 'left');
     return;
   }
-  if (action === 'set-comment-segment-emote') {
-    setCommentSegmentEmote(segmentId, trigger.dataset.emoteIndex || '');
-    return;
-  }
-  if (action === 'set-edit-comment-segment-emote') {
-    setEditCommentSegmentEmote(segmentId, trigger.dataset.emoteIndex || '');
+  if (action === 'set-comment-segment-emote' || action === 'set-edit-comment-segment-emote') {
+    const select = action === 'set-comment-segment-emote' ? setCommentSegmentEmote : setEditCommentSegmentEmote;
+    const selected = select(segmentId, trigger.dataset.emoteIndex || '');
+    // null selects the standard portrait. An ignored action returns undefined.
+    if (selected !== undefined) syncCommentAvatarPalette(trigger, selected);
     return;
   }
   if (action === 'set-comment-segment-image-set') {

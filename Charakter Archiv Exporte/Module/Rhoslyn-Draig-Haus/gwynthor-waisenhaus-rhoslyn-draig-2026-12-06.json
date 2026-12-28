@@ -35,7 +35,18 @@
       "multipage": true,
       "appendCommentsPage": false,
       "enablePageComments": true,
-      "sessionCast": [],
+      "sessionCast": [
+        "person--gwynthor-waisenhaus--helygwen",
+        "person--gwynthor-waisenhaus--brenan",
+        "person--gwynthor-waisenhaus--liv",
+        "person--gwynthor-waisenhaus--konrad",
+        "person--gwynthor-waisenhaus--rhewena",
+        "person--gwynthor-waisenhaus--maelric",
+        "person--gwynthor-waisenhaus--leif",
+        "person--gwynthor-waisenhaus--sairwen",
+        "person--gwynthor-waisenhaus--irma",
+        "person--gwynthor-waisenhaus--cyror"
+      ],
       "pages": [
         {
           "schemaVersion": 1,
@@ -354,7 +365,7 @@
                         "id": "waise-helygwen",
                         "title": "Helygwen",
                         "subtitle": "6 Jahre",
-                        "text": "<p>Helygwen kam aus einer Familie am Westhafen. Sie braucht morgens etwas Zeit, bis sie sich an den Tisch setzt, und kennt inzwischen jede Stimme im Haus. Wenn jemand aus einem Geschichtenbuch liest, merkt sie sich die Sätze und erzählt sie später mit eigenen Enden.</p>",
+                        "text": "<p>Helygwen kam aus einer Familie am Westhafen. Sie braucht morgens etwas Zeit, bis sie sich an den Tisch setzt, und kennt inzwischen jede Stimme im Haus. Wenn jemand aus einem Geschichtenbuch liest, merkt sie sich die Sätze und erzählt sie später mit eigenen Enden.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-waisenhaus--helygwen\">Figurenakte öffnen</a></p>",
                         "portrait": "./assets/gwynthor-waisenhaus/portraits/helygwen-v2.webp",
                         "details": [
                           {
@@ -379,7 +390,7 @@
                         "id": "waise-brenan",
                         "title": "Brenan",
                         "subtitle": "7 Jahre",
-                        "text": "<p>Brenan brachte vom Kai ein Stück Schwemmholz mit, aus dem er ein kleines Boot schnitzen möchte. In der Lehrstube verliert er beim ersten Fehler schnell die Geduld. Mit Rechensteinen vor sich bleibt er so lange sitzen, bis er seinen Fehler selbst entdeckt.</p>",
+                        "text": "<p>Brenan brachte vom Kai ein Stück Schwemmholz mit, aus dem er ein kleines Boot schnitzen möchte. In der Lehrstube verliert er beim ersten Fehler schnell die Geduld. Mit Rechensteinen vor sich bleibt er so lange sitzen, bis er seinen Fehler selbst entdeckt.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-waisenhaus--brenan\">Figurenakte öffnen</a></p>",
                         "portrait": "./assets/gwynthor-waisenhaus/portraits/brenan-v2.webp",
                         "details": [
                           {
@@ -404,7 +415,7 @@
                         "id": "waise-liv",
                         "title": "Liv",
                         "subtitle": "8 Jahre",
-                        "text": "<p>Liv kennt Lieder aus Aldrimar und singt beim Zusammenlegen der Wäsche. Sie liebt laute Reime und kann sich schlecht merken, welcher Ruhetag gerade gilt. Bei Neuankömmlingen findet sie schnell heraus, wer einfach einen Sitzplatz neben sich braucht.</p>",
+                        "text": "<p>Liv kennt Lieder aus Aldrimar und singt beim Zusammenlegen der Wäsche. Sie liebt laute Reime und kann sich schlecht merken, welcher Ruhetag gerade gilt. Bei Neuankömmlingen findet sie schnell heraus, wer einfach einen Sitzplatz neben sich braucht.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-waisenhaus--liv\">Figurenakte öffnen</a></p>",
                         "portrait": "./assets/gwynthor-waisenhaus/portraits/liv-v2.webp",
                         "details": [
                           {
@@ -429,7 +440,7 @@
                         "id": "waise-konrad",
                         "title": "Konrad",
                         "subtitle": "9 Jahre",
-                        "text": "<p>Konrad hörte zu Hause Aldingisch und lernt, seine cenyrischen Antworten auch aufzuschreiben. Auf Tafeln zeichnet er Wege vom Hof zum Hafen. Er bemerkt jede neue Tür und möchte später einmal wissen, wer die Pläne für die Brücken zeichnet.</p>",
+                        "text": "<p>Konrad hörte zu Hause Aldingisch und lernt, seine cenyrischen Antworten auch aufzuschreiben. Auf Tafeln zeichnet er Wege vom Hof zum Hafen. Er bemerkt jede neue Tür und möchte später einmal wissen, wer die Pläne für die Brücken zeichnet.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-waisenhaus--konrad\">Figurenakte öffnen</a></p>",
                         "portrait": "./assets/gwynthor-waisenhaus/portraits/konrad-v2.webp",
                         "details": [
                           {
@@ -454,7 +465,7 @@
                         "id": "waise-rhewena",
                         "title": "Rhewena",
                         "subtitle": "10 Jahre",
-                        "text": "<p>Rhewena kann zwei Wollstoffe mit geschlossenen Augen auseinanderhalten. Sie mag kräftige Farben und zieht eine missratene Naht lieber noch einmal auf, als sie unter dem Saum zu verstecken. Beim Vorlesen stockt sie und übt deshalb lieber zu zweit.</p>",
+                        "text": "<p>Rhewena kann zwei Wollstoffe mit geschlossenen Augen auseinanderhalten. Sie mag kräftige Farben und zieht eine missratene Naht lieber noch einmal auf, als sie unter dem Saum zu verstecken. Beim Vorlesen stockt sie und übt deshalb lieber zu zweit.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-waisenhaus--rhewena\">Figurenakte öffnen</a></p>",
                         "portrait": "./assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
                         "details": [
                           {
@@ -484,7 +495,7 @@
                         "id": "waise-maelric",
                         "title": "Maelric",
                         "subtitle": "11 Jahre",
-                        "text": "<p>Maelric fragt nach dem Grund für jede Regel und vergisst seine eigene Frage, wenn eine Antwort ihn überrascht. Er rechnet gern Vorräte um und führt eine kleine Liste der Bücher, die gerade verliehen sind. Er träumt von einer Arbeit als Buchbinder.</p>",
+                        "text": "<p>Maelric fragt nach dem Grund für jede Regel und vergisst seine eigene Frage, wenn eine Antwort ihn überrascht. Er rechnet gern Vorräte um und führt eine kleine Liste der Bücher, die gerade verliehen sind. Er träumt von einer Arbeit als Buchbinder.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-waisenhaus--maelric\">Figurenakte öffnen</a></p>",
                         "portrait": "./assets/gwynthor-waisenhaus/portraits/maelric-v2.webp",
                         "details": [
                           {
@@ -509,7 +520,7 @@
                         "id": "waise-leif",
                         "title": "Leif",
                         "subtitle": "12 Jahre",
-                        "text": "<p>Leif stammt aus einem aldrimarischen Haushalt am Hafen. Er kennt Tampen und Knoten, mag den festen Boden unter den Füßen und lässt sich zeigen, wie man ein Seil splisst. An der Rechentafel ist er schnell und muss sich daran erinnern, seine Schritte zu erklären.</p>",
+                        "text": "<p>Leif stammt aus einem aldrimarischen Haushalt am Hafen. Er kennt Tampen und Knoten, mag den festen Boden unter den Füßen und lässt sich zeigen, wie man ein Seil splisst. An der Rechentafel ist er schnell und muss sich daran erinnern, seine Schritte zu erklären.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-waisenhaus--leif\">Figurenakte öffnen</a></p>",
                         "portrait": "./assets/gwynthor-waisenhaus/portraits/leif-v2.webp",
                         "details": [
                           {
@@ -534,7 +545,7 @@
                         "id": "waise-sairwen",
                         "title": "Sairwen",
                         "subtitle": "13 Jahre",
-                        "text": "<p>Sairwen hält in Gesprächen gern erst einmal den Mund und erinnert sich später an den entscheidenden Satz. In der Lehrstube schreibt sie sauber und interessiert sich für die Abschriften der Hausordnung. Sie möchte einmal einen Lehrbrief selbst lesen können, bevor sie ihn annimmt.</p>",
+                        "text": "<p>Sairwen hält in Gesprächen gern erst einmal den Mund und erinnert sich später an den entscheidenden Satz. In der Lehrstube schreibt sie sauber und interessiert sich für die Abschriften der Hausordnung. Sie möchte einmal einen Lehrbrief selbst lesen können, bevor sie ihn annimmt.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-waisenhaus--sairwen\">Figurenakte öffnen</a></p>",
                         "portrait": "./assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
                         "details": [
                           {
@@ -559,7 +570,7 @@
                         "id": "waise-irma",
                         "title": "Irma",
                         "subtitle": "14 Jahre",
-                        "text": "<p>Irma erinnert sich an die Stoffballen am Stand ihrer Familie aus Aldingen und erkennt Ausbesserungen auf den ersten Blick. Als Nächstes will sie eine unauffällige Kante säumen lernen. Sie hilft Jüngeren auf Nachfrage und kann freundlich und bestimmt sagen, wenn sie ihre Ruhe braucht.</p>",
+                        "text": "<p>Irma erinnert sich an die Stoffballen am Stand ihrer Familie aus Aldingen und erkennt Ausbesserungen auf den ersten Blick. Als Nächstes will sie eine unauffällige Kante säumen lernen. Sie hilft Jüngeren auf Nachfrage und kann freundlich und bestimmt sagen, wenn sie ihre Ruhe braucht.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-waisenhaus--irma\">Figurenakte öffnen</a></p>",
                         "portrait": "./assets/gwynthor-waisenhaus/portraits/irma-v2.webp",
                         "details": [
                           {
@@ -584,7 +595,7 @@
                         "id": "waise-cyror",
                         "title": "Cyror",
                         "subtitle": "15 Jahre",
-                        "text": "<p>Cyror hat ausgediente Hocker schon öfter neu verkeilt und sammelt jetzt Fragen für den Besuch in einer richtigen Werkstatt. Er verrät selten, wenn ihn etwas verunsichert. In der Schreibstube möchte er üben, bei einem Meister nach Aufgabe, Lehrzeit und Unterkunft zu fragen.</p>",
+                        "text": "<p>Cyror hat ausgediente Hocker schon öfter neu verkeilt und sammelt jetzt Fragen für den Besuch in einer richtigen Werkstatt. Er verrät selten, wenn ihn etwas verunsichert. In der Schreibstube möchte er üben, bei einem Meister nach Aufgabe, Lehrzeit und Unterkunft zu fragen.</p><p><a href=\"./AleriaAlmanach.html?character=person--gwynthor-waisenhaus--cyror\">Figurenakte öffnen</a></p>",
                         "portrait": "./assets/gwynthor-waisenhaus/portraits/cyror-v2.webp",
                         "details": [
                           {

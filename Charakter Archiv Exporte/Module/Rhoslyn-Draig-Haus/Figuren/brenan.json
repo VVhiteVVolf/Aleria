@@ -1,0 +1,170 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-28T00:00:00.000Z",
+  "assignedTab": "Gwynthor",
+  "sourcePath": "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/brenan.json",
+  "preserveWorldPersonIdentity": true,
+  "character": {
+    "id": "person--gwynthor-waisenhaus--brenan",
+    "name": "Brenan",
+    "age": 7,
+    "birth": "1733",
+    "gender": "male",
+    "identity": {
+      "worldPersonId": "person--gwynthor-waisenhaus--brenan"
+    },
+    "genealogy": {
+      "worldPersonId": "person--gwynthor-waisenhaus--brenan",
+      "sex": "male",
+      "birth": "1733",
+      "status": "alive",
+      "sources": []
+    },
+    "role": "Waisenkind",
+    "title": "Waisenkind im Rhoslyn-Draig-Haus",
+    "fraktion": "Rhoslyn-Draig-Haus",
+    "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z",
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/brenan-v2.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-12-28T00:00:00.000Z",
+        "updatedAt": "2026-12-28T00:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/brenan-v2.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetsOverride": true,
+    "bio": "Brenan brachte vom Kai ein Stück Schwemmholz mit, aus dem er ein kleines Boot schnitzen möchte. In der Lehrstube verliert er beim ersten Fehler schnell die Geduld. Mit Rechensteinen vor sich bleibt er so lange sitzen, bis er seinen Fehler selbst entdeckt.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Brenan",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Brenan"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "7 Jahre"
+        },
+        {
+          "label": "Namensform",
+          "value": "Rheunwaith"
+        },
+        {
+          "label": "Haare",
+          "value": "Kupferorange"
+        },
+        {
+          "label": "Augen",
+          "value": "Bernstein"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Rhoslyn-Draig-Haus"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/brenan-v2.webp",
+        "biographyTitle": "Brenan",
+        "biographyText": "<p>Brenan brachte vom Kai ein Stück Schwemmholz mit, aus dem er ein kleines Boot schnitzen möchte. In der Lehrstube verliert er beim ersten Fehler schnell die Geduld. Mit Rechensteinen vor sich bleibt er so lange sitzen, bis er seinen Fehler selbst entdeckt.</p>",
+        "documentsTitle": "Wohnort",
+        "documents": [
+          {
+            "title": "Rhoslyn-Draig-Haus",
+            "text": "Waisenhaus am Gwynthorer Hafenrand",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+          }
+        ]
+      }
+    }
+  }
+}

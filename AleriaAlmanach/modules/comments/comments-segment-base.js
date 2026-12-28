@@ -461,6 +461,20 @@ function renderCommentAvatarPalette(char, emoteIndex, { action, segmentId, label
   return `<div class="comment-segment-avatar-row" aria-label="${escapeHtml(label)}">${avatars}</div>`;
 }
 
+// Keep focus and scroll position when switching expressions in a long palette.
+function syncCommentAvatarPalette(trigger, emoteIndex) {
+  const row = trigger.closest('.comment-segment-avatar-row');
+  if (!row) return;
+  const index = Number.isInteger(emoteIndex) ? String(emoteIndex) : '';
+  const selected = row.querySelector(`[data-emote-index="${index}"]`);
+  const previous = row.querySelector('[data-emote-index][aria-pressed="true"]');
+  if (!selected || previous === selected) return;
+  previous?.classList.remove('active');
+  previous?.setAttribute('aria-pressed', 'false');
+  selected.classList.add('active');
+  selected.setAttribute('aria-pressed', 'true');
+}
+
 function getCommentSegmentTextareaId(segment, edit = false) {
   return `${edit ? 'ec' : 'cf'}-segment-text-${String(segment?.id || '').replace(/[^a-zA-Z0-9_-]/g, '')}`;
 }

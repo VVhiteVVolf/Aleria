@@ -1150,6 +1150,7 @@
 }
 
 .hierarchy-node-dialog-profile {
+  container: hierarchy-profile / inline-size;
   min-width: 0;
   overflow-wrap: anywhere;
   hyphens: auto;
@@ -1190,7 +1191,8 @@
   color: var(--hierarchy-muted);
 }
 
-@media (max-width: 480px) {
+/* The profile beside the biography can be narrow even on a wide screen. */
+@container hierarchy-profile (max-width: 13rem) {
   .hierarchy-node-info :is(th, td) {
     display: block;
     width: auto;

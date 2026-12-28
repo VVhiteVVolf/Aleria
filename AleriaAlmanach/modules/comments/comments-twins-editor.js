@@ -223,13 +223,7 @@ globalThis.AleriaCommentTwins = (() => {
     const writer = picker.closest('.comment-twin-write-lane').querySelector('.comment-twin-writer');
     writer.firstElementChild.outerHTML = renderWriterPortrait(next, next.charName);
     if (changeSet) renderAvatarPalette(picker, segment, next, set);
-    else {
-      const previous = picker.querySelector('[data-emote-index][aria-pressed="true"]');
-      previous?.classList.remove('active');
-      previous?.setAttribute('aria-pressed', 'false');
-      field.classList.add('active');
-      field.setAttribute('aria-pressed', 'true');
-    }
+    else syncCommentAvatarPalette(field, next.emoteIndex);
     syncLaneChange(edit);
   }
 

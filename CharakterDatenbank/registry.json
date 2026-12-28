@@ -945,6 +945,7 @@
     "Charakter Archiv Exporte/Gestuet Caerthwyn/sath-caerthwyn.json",
     "Charakter Archiv Exporte/Gestuet Caerthwyn/taran.json",
     "Charakter Archiv Exporte/Glynmor/h0VXEDCGuIvxRxCFGyIa.json",
+    "Charakter Archiv Exporte/Glynmor/ilar-glynmor-avatars-20261228.json",
     "Charakter Archiv Exporte/Glynmor/person--glynmor--person-0040586f.json",
     "Charakter Archiv Exporte/Glynmor/person--glynmor--person-0b1973c0.json",
     "Charakter Archiv Exporte/Glynmor/person--glynmor--person-2a5e7890.json",
@@ -1006,6 +1007,7 @@
     "Charakter Archiv Exporte/Gwynthor Sieben/rhosyn-awenydd.json",
     "Charakter Archiv Exporte/Gwynthor Sieben/rianna-wyrm.json",
     "Charakter Archiv Exporte/Gwynthor Sieben/saerwyn-gwyllach.json",
+    "Charakter Archiv Exporte/Gwynthor Stadtwache/edric-brynfael.json",
     "Charakter Archiv Exporte/Gwynthor Unterwelt/belessa-dorn.json",
     "Charakter Archiv Exporte/Gwynthor Unterwelt/cadwren-brithog.json",
     "Charakter Archiv Exporte/Gwynthor Unterwelt/caerlan-ruadh.json",
@@ -1152,6 +1154,16 @@
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d32c2160.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d5f1d52b.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d9df75d6.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/brenan.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/cyror.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/helygwen.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/irma.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/konrad.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/leif.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/liv.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/maelric.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/rhewena.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/sairwen.json",
     "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/alun.json",
     "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/bryn.json",
     "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/cadfan.json",
@@ -1497,8 +1509,8 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-21T23:57:41.189Z",
-  "count": 1002,
+  "sourceExportedAt": "2026-12-28T19:07:23.302Z",
+  "count": 1013,
   "records": [
     {
       "recordId": "character--kCmUm4WvMZDYetqrSWQ0",
@@ -27239,6 +27251,7 @@
       "worldPersonId": "person--glynmor--person-f1b4fd4f",
       "firestoreDocumentId": "person--glynmor--person-f1b4fd4f",
       "firestoreDocumentIds": [
+        "person--glynmor--person-f1b4fd4f",
         "person--glynmor--person-f1b4fd4f"
       ],
       "primary": {
@@ -27248,9 +27261,9 @@
       },
       "familyStatus": "linked",
       "path": "records/familien/glynmor/ilar-glynmor--person--glynmor--person-f1b4fd4f/character.json",
-      "contentHash": "921afb27fa3410997ca8378e3dcf373ff4619626175bd0b1075e19609382c0f9",
+      "contentHash": "de569faf9e1b74f060d324a15c7c2d498cf9818bf8b925655011b3af2a316be1",
       "directory": {
-        "sourceHash": "921afb27fa3410997ca8378e3dcf373ff4619626175bd0b1075e19609382c0f9",
+        "sourceHash": "de569faf9e1b74f060d324a15c7c2d498cf9818bf8b925655011b3af2a316be1",
         "fields": {
           "name": "Ilar Glynmor",
           "title": "Stadtwache",
@@ -27282,6 +27295,7 @@
           },
           "localRecord": {
             "firestoreDocumentIds": [
+              "person--glynmor--person-f1b4fd4f",
               "person--glynmor--person-f1b4fd4f"
             ]
           }
@@ -60314,6 +60328,598 @@
           }
         }
       }
+    },
+    {
+      "recordId": "character--person--gwynthor-stadtwache--edric-brynfael",
+      "name": "Edric Brynfael",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+      "firestoreDocumentId": "person--gwynthor-stadtwache--edric-brynfael",
+      "firestoreDocumentIds": [
+        "person--gwynthor-stadtwache--edric-brynfael"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/edric-brynfael--person--gwynthor-stadtwache--edric-brynfael/character.json",
+      "contentHash": "77e6dc4e6f488a41949e49519439203953ed0c76883aaccde18c6daefd35238c",
+      "directory": {
+        "sourceHash": "77e6dc4e6f488a41949e49519439203953ed0c76883aaccde18c6daefd35238c",
+        "fields": {
+          "name": "Edric Brynfael",
+          "title": "Leutnant der Cochllamwyr",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+          "aliases": [],
+          "fraktion": "Cochllamwyr",
+          "role": "Leutnant der Cochllamwyr",
+          "status": "active",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor",
+          "archived": false,
+          "createdAt": "2026-12-28T19:06:10.333Z",
+          "updatedAt": "2026-12-28T19:07:23.302Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+            "houseId": "",
+            "houseName": "",
+            "birth": "",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-stadtwache--edric-brynfael"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--helygwen",
+      "name": "Helygwen",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-waisenhaus--helygwen",
+      "firestoreDocumentId": "person--gwynthor-waisenhaus--helygwen",
+      "firestoreDocumentIds": [
+        "person--gwynthor-waisenhaus--helygwen"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/helygwen--person--gwynthor-waisenhaus--helygwen/character.json",
+      "contentHash": "66fa3b1ea514eeea994a7249958e51ddfedc7d25785e57ada456adadf2d4eb11",
+      "directory": {
+        "sourceHash": "66fa3b1ea514eeea994a7249958e51ddfedc7d25785e57ada456adadf2d4eb11",
+        "fields": {
+          "name": "Helygwen",
+          "title": "Waisenkind im Rhoslyn-Draig-Haus",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/helygwen-v2.webp",
+          "aliases": [],
+          "fraktion": "Rhoslyn-Draig-Haus",
+          "role": "Waisenkind",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+          "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+          "birth": "1734",
+          "archived": false,
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-waisenhaus--helygwen"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-waisenhaus--helygwen",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1734",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-waisenhaus--helygwen"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--brenan",
+      "name": "Brenan",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-waisenhaus--brenan",
+      "firestoreDocumentId": "person--gwynthor-waisenhaus--brenan",
+      "firestoreDocumentIds": [
+        "person--gwynthor-waisenhaus--brenan"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/brenan--person--gwynthor-waisenhaus--brenan/character.json",
+      "contentHash": "59aeb5fccff449001af7a066d40a47e182af460b47d245e74b9e6a16daa502f9",
+      "directory": {
+        "sourceHash": "59aeb5fccff449001af7a066d40a47e182af460b47d245e74b9e6a16daa502f9",
+        "fields": {
+          "name": "Brenan",
+          "title": "Waisenkind im Rhoslyn-Draig-Haus",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/brenan-v2.webp",
+          "aliases": [],
+          "fraktion": "Rhoslyn-Draig-Haus",
+          "role": "Waisenkind",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+          "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+          "birth": "1733",
+          "archived": false,
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-waisenhaus--brenan"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-waisenhaus--brenan",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1733",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-waisenhaus--brenan"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--liv",
+      "name": "Liv",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-waisenhaus--liv",
+      "firestoreDocumentId": "person--gwynthor-waisenhaus--liv",
+      "firestoreDocumentIds": [
+        "person--gwynthor-waisenhaus--liv"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/liv--person--gwynthor-waisenhaus--liv/character.json",
+      "contentHash": "b546889d7f90940d21b0a4cc0ce194300ac5810bad2b1c7b22dc5977d071300a",
+      "directory": {
+        "sourceHash": "b546889d7f90940d21b0a4cc0ce194300ac5810bad2b1c7b22dc5977d071300a",
+        "fields": {
+          "name": "Liv",
+          "title": "Waisenkind im Rhoslyn-Draig-Haus",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/liv-v2.webp",
+          "aliases": [],
+          "fraktion": "Rhoslyn-Draig-Haus",
+          "role": "Waisenkind",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+          "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+          "birth": "1732",
+          "archived": false,
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-waisenhaus--liv"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-waisenhaus--liv",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1732",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-waisenhaus--liv"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--konrad",
+      "name": "Konrad",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-waisenhaus--konrad",
+      "firestoreDocumentId": "person--gwynthor-waisenhaus--konrad",
+      "firestoreDocumentIds": [
+        "person--gwynthor-waisenhaus--konrad"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/konrad--person--gwynthor-waisenhaus--konrad/character.json",
+      "contentHash": "5cf8257100bdd0955661ec63cdf5f630d4ff0a4602786305f5ac1d61010cb21f",
+      "directory": {
+        "sourceHash": "5cf8257100bdd0955661ec63cdf5f630d4ff0a4602786305f5ac1d61010cb21f",
+        "fields": {
+          "name": "Konrad",
+          "title": "Waisenkind im Rhoslyn-Draig-Haus",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/konrad-v2.webp",
+          "aliases": [],
+          "fraktion": "Rhoslyn-Draig-Haus",
+          "role": "Waisenkind",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+          "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+          "birth": "1731",
+          "archived": false,
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-waisenhaus--konrad"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-waisenhaus--konrad",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1731",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-waisenhaus--konrad"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--rhewena",
+      "name": "Rhewena",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-waisenhaus--rhewena",
+      "firestoreDocumentId": "person--gwynthor-waisenhaus--rhewena",
+      "firestoreDocumentIds": [
+        "person--gwynthor-waisenhaus--rhewena"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/rhewena--person--gwynthor-waisenhaus--rhewena/character.json",
+      "contentHash": "d7624382617490af0a4b2934b481ae7fec17858e8ba08f27151e2ba020557853",
+      "directory": {
+        "sourceHash": "d7624382617490af0a4b2934b481ae7fec17858e8ba08f27151e2ba020557853",
+        "fields": {
+          "name": "Rhewena",
+          "title": "Waisenkind im Rhoslyn-Draig-Haus",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+          "aliases": [],
+          "fraktion": "Rhoslyn-Draig-Haus",
+          "role": "Waisenkind",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+          "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+          "birth": "1730",
+          "archived": false,
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-waisenhaus--rhewena"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-waisenhaus--rhewena",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1730",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-waisenhaus--rhewena"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--maelric",
+      "name": "Maelric",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-waisenhaus--maelric",
+      "firestoreDocumentId": "person--gwynthor-waisenhaus--maelric",
+      "firestoreDocumentIds": [
+        "person--gwynthor-waisenhaus--maelric"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/maelric--person--gwynthor-waisenhaus--maelric/character.json",
+      "contentHash": "da91a0cd56dfbc51a7f5825376b527125acfe60b8b4ec7cd9b1e79bf12985389",
+      "directory": {
+        "sourceHash": "da91a0cd56dfbc51a7f5825376b527125acfe60b8b4ec7cd9b1e79bf12985389",
+        "fields": {
+          "name": "Maelric",
+          "title": "Waisenkind im Rhoslyn-Draig-Haus",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/maelric-v2.webp",
+          "aliases": [],
+          "fraktion": "Rhoslyn-Draig-Haus",
+          "role": "Waisenkind",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+          "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+          "birth": "1729",
+          "archived": false,
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-waisenhaus--maelric"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-waisenhaus--maelric",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1729",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-waisenhaus--maelric"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--leif",
+      "name": "Leif",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-waisenhaus--leif",
+      "firestoreDocumentId": "person--gwynthor-waisenhaus--leif",
+      "firestoreDocumentIds": [
+        "person--gwynthor-waisenhaus--leif"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/leif--person--gwynthor-waisenhaus--leif/character.json",
+      "contentHash": "bbe8f8b4b9185b154400ca4c1594aecbbe4ded7023118dfe4bb15529ecba3c74",
+      "directory": {
+        "sourceHash": "bbe8f8b4b9185b154400ca4c1594aecbbe4ded7023118dfe4bb15529ecba3c74",
+        "fields": {
+          "name": "Leif",
+          "title": "Waisenkind im Rhoslyn-Draig-Haus",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/leif-v2.webp",
+          "aliases": [],
+          "fraktion": "Rhoslyn-Draig-Haus",
+          "role": "Waisenkind",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+          "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+          "birth": "1728",
+          "archived": false,
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-waisenhaus--leif"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-waisenhaus--leif",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1728",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-waisenhaus--leif"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--sairwen",
+      "name": "Sairwen",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-waisenhaus--sairwen",
+      "firestoreDocumentId": "person--gwynthor-waisenhaus--sairwen",
+      "firestoreDocumentIds": [
+        "person--gwynthor-waisenhaus--sairwen"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/sairwen--person--gwynthor-waisenhaus--sairwen/character.json",
+      "contentHash": "e8f80be86a4bcd2e36c33d0b62744e9a86dd402aa1a5a1f122a4b507fc066c60",
+      "directory": {
+        "sourceHash": "e8f80be86a4bcd2e36c33d0b62744e9a86dd402aa1a5a1f122a4b507fc066c60",
+        "fields": {
+          "name": "Sairwen",
+          "title": "Waisenkind im Rhoslyn-Draig-Haus",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+          "aliases": [],
+          "fraktion": "Rhoslyn-Draig-Haus",
+          "role": "Waisenkind",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+          "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+          "birth": "1727",
+          "archived": false,
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-waisenhaus--sairwen"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-waisenhaus--sairwen",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1727",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-waisenhaus--sairwen"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--irma",
+      "name": "Irma",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-waisenhaus--irma",
+      "firestoreDocumentId": "person--gwynthor-waisenhaus--irma",
+      "firestoreDocumentIds": [
+        "person--gwynthor-waisenhaus--irma"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/irma--person--gwynthor-waisenhaus--irma/character.json",
+      "contentHash": "2536d811c54870cb508254bec40d1a6a794f18995f0f29354bb0548b03cfde6b",
+      "directory": {
+        "sourceHash": "2536d811c54870cb508254bec40d1a6a794f18995f0f29354bb0548b03cfde6b",
+        "fields": {
+          "name": "Irma",
+          "title": "Waisenkind im Rhoslyn-Draig-Haus",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/irma-v2.webp",
+          "aliases": [],
+          "fraktion": "Rhoslyn-Draig-Haus",
+          "role": "Waisenkind",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+          "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+          "birth": "1726",
+          "archived": false,
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-waisenhaus--irma"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-waisenhaus--irma",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1726",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-waisenhaus--irma"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--cyror",
+      "name": "Cyror",
+      "aliases": [],
+      "worldPersonId": "person--gwynthor-waisenhaus--cyror",
+      "firestoreDocumentId": "person--gwynthor-waisenhaus--cyror",
+      "firestoreDocumentIds": [
+        "person--gwynthor-waisenhaus--cyror"
+      ],
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyStatus": "pending",
+      "path": "records/orte/gwynthor/cyror--person--gwynthor-waisenhaus--cyror/character.json",
+      "contentHash": "1fd683706877578cdcabb5012d731b1480d92044871da7e4a574b7dcf6d2c657",
+      "directory": {
+        "sourceHash": "1fd683706877578cdcabb5012d731b1480d92044871da7e4a574b7dcf6d2c657",
+        "fields": {
+          "name": "Cyror",
+          "title": "Waisenkind im Rhoslyn-Draig-Haus",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/cyror-v2.webp",
+          "aliases": [],
+          "fraktion": "Rhoslyn-Draig-Haus",
+          "role": "Waisenkind",
+          "status": "active",
+          "relevance": "minor",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+          "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+          "birth": "1725",
+          "archived": false,
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z",
+          "identity": {
+            "worldPersonId": "person--gwynthor-waisenhaus--cyror"
+          },
+          "genealogy": {
+            "worldPersonId": "person--gwynthor-waisenhaus--cyror",
+            "houseId": "",
+            "houseName": "",
+            "birth": "1725",
+            "death": "",
+            "sources": []
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--gwynthor-waisenhaus--cyror"
+            ]
+          }
+        }
+      }
     }
   ],
   "directoryVersion": 1,
@@ -60841,7 +61447,18 @@
         "caer-ysgellfor-gwenys",
         "person--haus-cefnlas--brenan-cefnlas",
         "person--haus-cefnlas--cyrwyn-cefnlas",
-        "person--haus-maenglas--dyror-maenglas"
+        "person--haus-maenglas--dyror-maenglas",
+        "person--gwynthor-stadtwache--edric-brynfael",
+        "person--gwynthor-waisenhaus--helygwen",
+        "person--gwynthor-waisenhaus--brenan",
+        "person--gwynthor-waisenhaus--liv",
+        "person--gwynthor-waisenhaus--konrad",
+        "person--gwynthor-waisenhaus--rhewena",
+        "person--gwynthor-waisenhaus--maelric",
+        "person--gwynthor-waisenhaus--leif",
+        "person--gwynthor-waisenhaus--sairwen",
+        "person--gwynthor-waisenhaus--irma",
+        "person--gwynthor-waisenhaus--cyror"
       ],
       "Dun Athar": [
         "2bCru7S3YGrzjFnYpnN9",

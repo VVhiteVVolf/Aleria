@@ -1,0 +1,413 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--gwynthor-waisenhaus--rhewena",
+  "slug": "rhewena",
+  "identity": {
+    "name": "Rhewena",
+    "aliases": [],
+    "worldPersonId": "person--gwynthor-waisenhaus--rhewena"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--gwynthor-waisenhaus--rhewena",
+      "documentIds": [
+        "person--gwynthor-waisenhaus--rhewena"
+      ],
+      "documents": [
+        {
+          "documentId": "person--gwynthor-waisenhaus--rhewena",
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/rhewena.json",
+    "sourceExportedAt": "2026-12-28T00:00:00.000Z",
+    "sourceUpdatedAt": "2026-12-28T00:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--gwynthor-waisenhaus--rhewena"
+    ],
+    "contentHash": "d7624382617490af0a4b2934b481ae7fec17858e8ba08f27151e2ba020557853"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gwynthor-waisenhaus"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "person--gwynthor-waisenhaus--rhewena",
+        "name": "Rhewena",
+        "age": 10,
+        "birth": "1730",
+        "gender": "female",
+        "identity": {
+          "worldPersonId": "person--gwynthor-waisenhaus--rhewena"
+        },
+        "genealogy": {
+          "worldPersonId": "person--gwynthor-waisenhaus--rhewena",
+          "sex": "female",
+          "birth": "1730",
+          "status": "alive",
+          "sources": []
+        },
+        "role": "Waisenkind",
+        "title": "Waisenkind im Rhoslyn-Draig-Haus",
+        "fraktion": "Rhoslyn-Draig-Haus",
+        "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "createdAt": "2026-12-28T00:00:00.000Z",
+        "updatedAt": "2026-12-28T00:00:00.000Z",
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-12-28T00:00:00.000Z",
+            "updatedAt": "2026-12-28T00:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "emotesOverride": true,
+        "imageSetsOverride": true,
+        "bio": "Rhewena kann zwei Wollstoffe mit geschlossenen Augen auseinanderhalten. Sie mag kräftige Farben und zieht eine missratene Naht lieber noch einmal auf, als sie unter dem Saum zu verstecken. Beim Vorlesen stockt sie und übt deshalb lieber zu zweit.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Rhewena",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Rhewena"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "10 Jahre"
+            },
+            {
+              "label": "Namensform",
+              "value": "Rheunwaith"
+            },
+            {
+              "label": "Haare",
+              "value": "Kastanienbraun"
+            },
+            {
+              "label": "Augen",
+              "value": "Olivgrün"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Rhoslyn-Draig-Haus"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+            "biographyTitle": "Rhewena",
+            "biographyText": "<p>Rhewena kann zwei Wollstoffe mit geschlossenen Augen auseinanderhalten. Sie mag kräftige Farben und zieht eine missratene Naht lieber noch einmal auf, als sie unter dem Saum zu verstecken. Beim Vorlesen stockt sie und übt deshalb lieber zu zweit.</p>",
+            "documentsTitle": "Wohnort",
+            "documents": [
+              {
+                "title": "Rhoslyn-Draig-Haus",
+                "text": "Waisenhaus am Gwynthorer Hafenrand",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "person--gwynthor-waisenhaus--rhewena",
+    "name": "Rhewena",
+    "age": 10,
+    "birth": "1730",
+    "gender": "female",
+    "identity": {
+      "worldPersonId": "person--gwynthor-waisenhaus--rhewena"
+    },
+    "genealogy": {
+      "worldPersonId": "person--gwynthor-waisenhaus--rhewena",
+      "sex": "female",
+      "birth": "1730",
+      "status": "alive",
+      "sources": [],
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "role": "Waisenkind",
+    "title": "Waisenkind im Rhoslyn-Draig-Haus",
+    "fraktion": "Rhoslyn-Draig-Haus",
+    "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z",
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-12-28T00:00:00.000Z",
+        "updatedAt": "2026-12-28T00:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetsOverride": true,
+    "bio": "Rhewena kann zwei Wollstoffe mit geschlossenen Augen auseinanderhalten. Sie mag kräftige Farben und zieht eine missratene Naht lieber noch einmal auf, als sie unter dem Saum zu verstecken. Beim Vorlesen stockt sie und übt deshalb lieber zu zweit.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Rhewena",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Rhewena"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "10 Jahre"
+        },
+        {
+          "label": "Namensform",
+          "value": "Rheunwaith"
+        },
+        {
+          "label": "Haare",
+          "value": "Kastanienbraun"
+        },
+        {
+          "label": "Augen",
+          "value": "Olivgrün"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Rhoslyn-Draig-Haus"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+        "biographyTitle": "Rhewena",
+        "biographyText": "<p>Rhewena kann zwei Wollstoffe mit geschlossenen Augen auseinanderhalten. Sie mag kräftige Farben und zieht eine missratene Naht lieber noch einmal auf, als sie unter dem Saum zu verstecken. Beim Vorlesen stockt sie und übt deshalb lieber zu zweit.</p>",
+        "documentsTitle": "Wohnort",
+        "documents": [
+          {
+            "title": "Rhoslyn-Draig-Haus",
+            "text": "Waisenhaus am Gwynthorer Hafenrand",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

@@ -164,6 +164,18 @@ async function reviewNarratorEditLayout(page, caseReport, layout) {
   caseReport.layoutOnly=true;
 }
 
+async function checkMainAvatarSelection(card) {
+  const choices = card.locator('button[data-emote-index]');
+  for (const index of ['', '0']) {
+    const choice = card.locator(`button[data-emote-index="${index}"]`);
+    await choice.click();
+    assert.equal(await choice.getAttribute('aria-pressed'), 'true');
+    assert.equal(await choices.evaluateAll(buttons => buttons.filter(b => b.classList.contains('active')).length), 1);
+    assert.equal(await card.locator('[data-emote-index][aria-pressed="true"]').count(), 1);
+    assert.match(await choice.getAttribute('class'), /\bactive\b/);
+  }
+}
+
 try {
   for (const [layout, viewport] of [['desktop', { width: 1440, height: 1000 }], ['mobile', { width: 390, height: 844 }]]) {
     const context = await browser.newContext({ viewport, reducedMotion: 'reduce' });
@@ -211,7 +223,7 @@ try {
     assert.equal(await page.evaluate(() => _selectedCharId), 'foreign-voice-test-main');
     await main.locator('[data-action="set-comment-segment-kind"][data-kind="speech"]').click();
     await main.locator('textarea').fill('Mara fragt: Wo finde ich die Mühle?');
-    await main.locator('[data-action="set-comment-segment-emote"][data-emote-index="0"]').click();
+    await checkMainAvatarSelection(main);
     const originalMain = await page.evaluate(() => buildCommentSegmentsForSave()[0]);
 
     const voices = [
@@ -301,6 +313,7 @@ try {
     await feed.getByRole('button', { name: 'Bearbeiten', exact: true }).click();
     await page.waitForFunction(() => document.getElementById('edit-step-form').classList.contains('visible'));
     assert.equal(await page.evaluate(() => _editSelectedCharId), 'foreign-voice-test-main');
+    await checkMainAvatarSelection(page.locator('#ec-segment-list .comment-segment-card').first());
     assert.deepEqual(await page.evaluate(() => buildEditCommentSegmentsForSave().slice(1).map(segment => [segment.foreignVoiceAvatarId, segment.foreignVoiceName])), voices.map(voice => [voice.id, voice.name]));
     // Exercise the edit fallback through real input/type events before reopening
     // the unchanged stored post for the actual rename-and-save sequence.

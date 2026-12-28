@@ -157,6 +157,7 @@ function setEditCommentSegmentEmote(id, value) {
   const segment = _editCommentSegments.find(item => item.id === id);
   if (!applyCommentSegmentEmoteSelection(segment, value, true)) return;
   updateEditFormPreview();
+  return segment.emoteIndex;
 }
 
 function setEditCommentSegmentImageSet(id, setId) {

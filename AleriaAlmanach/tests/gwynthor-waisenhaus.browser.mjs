@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { HYFRYD_FAMILY_ID, HYFRYD_PEOPLE } from '../../Stammbäume/assets/js/data/hyfryd-people.js';
+import { WAISENHAUS_CHILDREN } from '../modules/gwynthor-waisenhaus/waisenhaus-children.mjs';
+import { childCharacterId } from '../modules/gwynthor-waisenhaus/waisenhaus-characters.mjs';
 import { createWaisenhausModule, WAISENHAUS_SECTION } from '../modules/gwynthor-waisenhaus/waisenhaus-module.mjs';
 import { WAISENHAUS_HISTORY } from '../modules/gwynthor-waisenhaus/waisenhaus-history.mjs';
 import { openVenueBrowserPreview } from './support/venue-browser-preview.mjs';
@@ -15,12 +17,15 @@ assert.deepEqual(importPackage.module.entry, entry);
 assert.equal(entry.symbol, './assets/gwynthor-waisenhaus/hauszeichen-v1.png');
 assert.notEqual(entry.symbol, entry.previewImage);
 
-const preview = await openVenueBrowserPreview('gwynthor-waisenhaus-20261206', { localOnly: true });
+const cast = WAISENHAUS_CHILDREN.map(child => childCharacterId(child.id));
+const exampleId = layout => layout === 'desktop' ? cast[0] : cast.at(-1);
+const preview = await openVenueBrowserPreview('gwynthor-waisenhaus', { localOnly: true });
 const { page } = preview;
 const modal = page.locator('#modal-overlay');
 const cityCard = page.locator(`.archive-browser-content .entry-card-open[data-entry-id="${entry.id}"]`);
 const cityTree = page.locator('.archive-hierarchy-tree');
 const checks = [];
+const profileChecks = [];
 const hierarchyWidths = [];
 const blockedToolbarImageOrigins = new Set();
 
@@ -82,21 +87,58 @@ async function checkHierarchy(source, layout) {
       assert.equal(await beds.getByRole('button').count(), 10);
       assert.equal(residents.length, 10);
       await preview.capture(`${layout}-freie-schlafplaetze`);
-      await checkPersonDialog(residents[0].title, layout, 'waisenkind-erstes');
-      await checkPersonDialog(residents.at(-1).title, layout, 'waisenkind-letztes');
+      for (const child of WAISENHAUS_CHILDREN) {
+        await checkPersonDialog(child.name, layout, `waisenkind-${child.id}`, { child });
+      }
     }
   }
   await tabs.first().click();
-  await checkPersonDialog(HYFRYD_PEOPLE.grelod.name, layout, 'leitung', HYFRYD_PEOPLE.grelod.id);
-  await checkPersonDialog(HYFRYD_PEOPLE.iorwerth.name, layout, 'iorwerth', HYFRYD_PEOPLE.iorwerth.id);
+  await checkPersonDialog(HYFRYD_PEOPLE.grelod.name, layout, 'leitung', { familyPersonId: HYFRYD_PEOPLE.grelod.id });
+  await checkPersonDialog(HYFRYD_PEOPLE.iorwerth.name, layout, 'iorwerth', { familyPersonId: HYFRYD_PEOPLE.iorwerth.id });
 }
 
-async function checkPersonDialog(name, layout, screenshot, familyPersonId) {
+async function checkChildProfile(link, child, layout) {
+  const [profile] = await Promise.all([
+    page.context().waitForEvent('page'),
+    link.click({ modifiers: ['ControlOrMeta'] })
+  ]);
+  try {
+    profile.on('pageerror', error => preview.errors.push(error.message));
+    await profile.setViewportSize(page.viewportSize());
+    await profile.locator('[data-loading-screen]:is([data-state="ready"], [data-state="slow"])').waitFor();
+    const enter = profile.locator('[data-loading-action="enter"]');
+    await (await enter.isEnabled() ? enter : profile.locator('[data-loading-action="continue"]')).click();
+    await profile.locator('#char-profile-overlay').waitFor({ state: 'visible' });
+    assert.equal(await profile.evaluate(() => _editingChar), childCharacterId(child.id));
+    assert.equal(await profile.locator('#cp-name').inputValue(), child.name);
+    const portrait = await profile.locator('#cp-portrait-img').evaluate(async image => {
+      await image.decode();
+      return new URL(image.src).pathname;
+    });
+    assert.equal(portrait, `/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/${child.id}-v2.webp`);
+    const dismiss = profile.locator('#app-status-toast [data-action="dismiss-app-status"]');
+    if (await dismiss.isVisible()) await dismiss.click();
+    await profile.screenshot({ path: resolve(preview.output, `${layout}-figurenakte-${child.id}.png`) });
+  } finally {
+    await profile.close();
+  }
+}
+
+async function checkPersonDialog(name, layout, screenshot, { familyPersonId, child }) {
   await modal.getByRole('button', { name: `Details zu ${name}`, exact: true }).click();
   const dialog = modal.locator('.hierarchy-node-dialog');
   await dialog.waitFor({ state: 'visible' });
   assert.equal(await dialog.locator('.hierarchy-node-dialog-title').textContent(), name);
   await preview.decodeImages('#modal-overlay .hierarchy-node-dialog img');
+  if (child) {
+    const link = dialog.getByRole('link', { name: 'Figurenakte öffnen', exact: true });
+    const id = childCharacterId(child.id);
+    assert.equal(await link.getAttribute('href'), `./AleriaAlmanach.html?character=${id}`);
+    await link.scrollIntoViewIfNeeded();
+    const openProfile = id === exampleId(layout);
+    if (openProfile) await checkChildProfile(link, child, layout);
+    profileChecks.push({ layout, id, openProfile });
+  }
   if (familyPersonId) {
     const url = new URL(await dialog.getByRole('link', { name: 'Im Stammbaum ansehen' }).getAttribute('href'), page.url());
     assert.equal(url.searchParams.get('family'), HYFRYD_FAMILY_ID);
@@ -114,18 +156,35 @@ async function checkPersonDialog(name, layout, screenshot, familyPersonId) {
   await dialog.waitFor({ state: 'hidden' });
 }
 
-async function checkScene(source) {
-  await modal.locator('.session-stage-title').getByText(source.pageTitle, { exact: true }).waitFor();
-  assert.equal(await page.evaluate(() => getCurrentCommentThreadId()), `${entry.id}::session:${source.commentThreadKey}`);
+async function showSessionPanel(id) {
+  const toggle = modal.locator(`[data-action="toggle-session-panel"][aria-controls="${id}"]`);
+  if (await toggle.isVisible() && await toggle.getAttribute('aria-expanded') === 'false') await toggle.click();
+}
+
+async function checkScene(source, layout) {
   await modal.locator('.comments-scroll').getByText(source.sessionEmptyTitle, { exact: true }).waitFor();
+  await showSessionPanel('session-stage');
+  assert.equal(await modal.locator('.session-stage-title').textContent(), source.pageTitle);
+  assert.equal(await page.evaluate(() => getCurrentCommentThreadId()), `${entry.id}::session:${source.commentThreadKey}`);
+  assert.deepEqual(await page.evaluate(() => getCurrentCommentCastIds()), cast);
   const intro = modal.locator('.session-stage-copy');
   if (!await intro.isVisible()) await modal.locator('.session-intro-toggle').click();
   assert.ok(await intro.isVisible());
   assert.equal(await modal.locator('.session-art-col > img').getAttribute('src'), source.image);
   await preview.decodeImages('#modal-overlay .session-art-col > img');
+  await showSessionPanel('session-tools');
   await modal.locator('[data-action="open-comment-form"]').click();
   const composer = page.locator('#comment-form-overlay');
   await composer.waitFor({ state: 'visible' });
+  await page.waitForFunction(() => isCommentFormActorsReady());
+  const prioritized = await page.evaluate(count => getCommentCharactersInCastOrder().slice(0, count).map(actor => actor.id), cast.length);
+  assert.deepEqual(prioritized, cast);
+  if (source.commentThreadKey === 'waisenhaus-lehrstube') {
+    const selected = exampleId(layout);
+    await composer.locator(`#cf-char-picker [data-id="${selected}"]`).click();
+    assert.equal(await page.evaluate(() => _selectedCharId), selected);
+    await preview.capture(`${layout}-figurenwahl`);
+  }
   await composer.locator('[data-action="close-comment-form"]').click();
   await composer.waitFor({ state: 'hidden' });
   const blockedOrigins = await modal.locator('.session-footer img').evaluateAll(images => images
@@ -142,12 +201,16 @@ try {
     const placement = getValidSections().filter(section => section.entries.some(entry => entry.id === id));
     const imported = normalizeModuleImportPayload(importPackage);
     assertValidModulePayload(imported);
-    return { paths: placement.map(getSectionPathParts), importedPath: getSectionPathParts(imported.section),
-      entryId: imported.entry.id, threads: imported.entry.pages.map(page => page.commentThreadKey) };
+    const scenes = getSceneTransitionEndpoints().filter(endpoint => endpoint.entryId === id).map(endpoint => endpoint.threadId);
+    return { paths: placement.map(getSectionPathParts), importedPath: getSectionPathParts(imported.section), scenes,
+      entryId: imported.entry.id, cast: imported.entry.sessionCast, threads: imported.entry.pages.map(page => page.commentThreadKey) };
   }, { id: entry.id, importPackage });
   assert.deepEqual(runtime.paths, [WAISENHAUS_SECTION.path]);
   assert.deepEqual(runtime.importedPath, WAISENHAUS_SECTION.path);
   assert.equal(runtime.entryId, entry.id);
+  assert.deepEqual(runtime.cast, cast);
+  assert.deepEqual(runtime.scenes.sort(), entry.pages.filter(page => page.sessionPage)
+    .map(page => `${entry.id}::session:${page.commentThreadKey}`).sort());
   assert.deepEqual(runtime.threads, entry.pages.map(page => page.commentThreadKey));
 
   for (const [layout, viewport] of [
@@ -161,7 +224,7 @@ try {
     for (const [index, source] of entry.pages.entries()) {
       await modal.locator(`[data-modal-action="jump-page"][data-page-index="${index}"]`).click();
       if (source.hierarchyPage) await checkHierarchy(source, layout);
-      if (source.sessionPage) await checkScene(source);
+      if (source.sessionPage) await checkScene(source, layout);
       if (index === 0) {
         for (const [, value] of source.stats) await modal.getByText(value, { exact: true }).first().waitFor();
         await preview.decodeImages('#modal-overlay .modal-img-col img');
@@ -181,7 +244,7 @@ try {
   }
   assert.deepEqual(preview.errors, []);
   await writeFile(resolve(preview.output, 'report.json'), JSON.stringify({
-    passed: true, runtime, checks, hierarchyWidths, blockedToolbarImageOrigins: [...blockedToolbarImageOrigins].sort()
+    passed: true, runtime, checks, profileChecks, hierarchyWidths, blockedToolbarImageOrigins: [...blockedToolbarImageOrigins].sort()
   }, null, 2) + '\n');
   console.log(JSON.stringify({ passed: true, output: preview.output, checks: checks.length }));
 } finally {

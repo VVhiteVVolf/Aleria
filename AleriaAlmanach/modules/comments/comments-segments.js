@@ -186,6 +186,7 @@ function setCommentSegmentEmote(id, value) {
   if (!applyCommentSegmentEmoteSelection(segment, value, false)) return;
   updateCommentFormPreview();
   persistCommentDraft();
+  return segment.emoteIndex;
 }
 
 function setCommentSegmentImageSet(id, setId) {

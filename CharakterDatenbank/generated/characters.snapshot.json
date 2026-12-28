@@ -945,6 +945,7 @@
     "Charakter Archiv Exporte/Gestuet Caerthwyn/sath-caerthwyn.json",
     "Charakter Archiv Exporte/Gestuet Caerthwyn/taran.json",
     "Charakter Archiv Exporte/Glynmor/h0VXEDCGuIvxRxCFGyIa.json",
+    "Charakter Archiv Exporte/Glynmor/ilar-glynmor-avatars-20261228.json",
     "Charakter Archiv Exporte/Glynmor/person--glynmor--person-0040586f.json",
     "Charakter Archiv Exporte/Glynmor/person--glynmor--person-0b1973c0.json",
     "Charakter Archiv Exporte/Glynmor/person--glynmor--person-2a5e7890.json",
@@ -1006,6 +1007,7 @@
     "Charakter Archiv Exporte/Gwynthor Sieben/rhosyn-awenydd.json",
     "Charakter Archiv Exporte/Gwynthor Sieben/rianna-wyrm.json",
     "Charakter Archiv Exporte/Gwynthor Sieben/saerwyn-gwyllach.json",
+    "Charakter Archiv Exporte/Gwynthor Stadtwache/edric-brynfael.json",
     "Charakter Archiv Exporte/Gwynthor Unterwelt/belessa-dorn.json",
     "Charakter Archiv Exporte/Gwynthor Unterwelt/cadwren-brithog.json",
     "Charakter Archiv Exporte/Gwynthor Unterwelt/caerlan-ruadh.json",
@@ -1152,6 +1154,16 @@
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d32c2160.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d5f1d52b.json",
     "Charakter Archiv Exporte/Melog Honigtoertchen/person-d9df75d6.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/brenan.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/cyror.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/helygwen.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/irma.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/konrad.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/leif.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/liv.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/maelric.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/rhewena.json",
+    "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/sairwen.json",
     "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/alun.json",
     "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/bryn.json",
     "Charakter Archiv Exporte/Module/Zum Roten Drachen/Figuren/cadfan.json",
@@ -1497,7 +1509,7 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-21T23:57:41.189Z",
+  "sourceExportedAt": "2026-12-28T19:07:23.302Z",
   "characters": [
     {
       "id": "kCmUm4WvMZDYetqrSWQ0",
@@ -275441,12 +275453,185 @@
       "aliases": [],
       "archived": false,
       "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
-      "emotes": [],
-      "emotesOverride": false,
-      "imageSetSchemaVersion": 0,
-      "imageSets": [],
-      "activeImageSetId": "",
-      "imageSetsOverride": false,
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-01.png",
+          "label": "Redend"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-02.png",
+          "label": "Amüsiert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-03.png",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-04.png",
+          "label": "Misstrauisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-05.png",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-06.png",
+          "label": "Missbilligend"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-07.png",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-08.png",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-09.png",
+          "label": "Ahnungslos"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-01.png",
+              "label": "Redend"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-02.png",
+              "label": "Amüsiert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-03.png",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-04.png",
+              "label": "Misstrauisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-05.png",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-06.png",
+              "label": "Missbilligend"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-07.png",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-08.png",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-09.png",
+              "label": "Ahnungslos"
+            }
+          ],
+          "createdAt": "2026-12-28T18:55:17.000Z",
+          "updatedAt": "2026-12-28T18:55:17.000Z"
+        },
+        {
+          "id": "set-10",
+          "name": "Erklären, Nachfragen und Befragen",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-01.png",
+              "label": "Erläutern"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-02.png",
+              "label": "Präzisieren"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-03.png",
+              "label": "Nachhaken"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-04.png",
+              "label": "Rückfrage"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-05.png",
+              "label": "Schrittweise"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-06.png",
+              "label": "Folgen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-07.png",
+              "label": "Verstanden?"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-08.png",
+              "label": "Widerspruch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-09.png",
+              "label": "Fazit"
+            }
+          ],
+          "createdAt": "2026-12-28T18:55:17.000Z",
+          "updatedAt": "2026-12-28T18:55:17.000Z"
+        },
+        {
+          "id": "set-15",
+          "name": "Angst und Wachsamkeit",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-01.png",
+              "label": "Aufgeschreckt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-02.png",
+              "label": "Zurückweichen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-03.png",
+              "label": "Aufhorchen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-04.png",
+              "label": "Zurückblicken"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-05.png",
+              "label": "Schutz suchen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-06.png",
+              "label": "Mut fassen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-07.png",
+              "label": "Panik bändigen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-08.png",
+              "label": "Gefahr abschätzen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-09.png",
+              "label": "Entwarnung"
+            }
+          ],
+          "createdAt": "2026-12-28T18:55:17.000Z",
+          "updatedAt": "2026-12-28T18:55:17.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
       "biography": {
         "schema": "aleria.biography-module",
         "schemaVersion": 1,
@@ -275613,8 +275798,9 @@
         "recordId": "character--person--glynmor--person-f1b4fd4f",
         "path": "records/familien/glynmor/ilar-glynmor--person--glynmor--person-f1b4fd4f/character.json",
         "schemaVersion": 1,
-        "contentHash": "921afb27fa3410997ca8378e3dcf373ff4619626175bd0b1075e19609382c0f9",
+        "contentHash": "de569faf9e1b74f060d324a15c7c2d498cf9818bf8b925655011b3af2a316be1",
         "firestoreDocumentIds": [
+          "person--glynmor--person-f1b4fd4f",
           "person--glynmor--person-f1b4fd4f"
         ],
         "classification": {
@@ -393054,6 +393240,2372 @@
         },
         "authoredFeature": "clogwyn-almanach-20261220"
       }
+    },
+    {
+      "id": "person--gwynthor-stadtwache--edric-brynfael",
+      "name": "Edric Brynfael",
+      "identity": {
+        "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+        "sex": "male",
+        "status": "alive",
+        "birth": "",
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "sources": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "title": "Leutnant der Cochllamwyr",
+      "role": "Leutnant der Cochllamwyr",
+      "race": "Mensch",
+      "currentLocation": "Gwynthor",
+      "fraktion": "Cochllamwyr",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "bio": "Edric Brynfael ist Leutnant der Cochllamwyr, der Stadtwache von Gwynthor. Er teilt die Wachen für den Tordienst ein und meldet besondere Vorkommnisse seinem Hauptmann.\n\nWenn zwei Reisende dieselbe Geschichte verschieden erzählen, lässt Edric sich von beiden den Weg durch die Stadt beschreiben. Oft genügt die Frage, an welchem Brunnen sie abgebogen sind. Dabei hebt er eine Braue und wartet, bis einer von ihnen die Stille bricht.",
+      "status": "active",
+      "archived": false,
+      "createdAt": "2026-12-28T19:06:10.333Z",
+      "updatedAt": "2026-12-28T19:07:23.302Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-01.png",
+              "label": "Redend"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-02.png",
+              "label": "Amüsiert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-03.png",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-04.png",
+              "label": "Misstrauisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-05.png",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-06.png",
+              "label": "Missbilligend"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-07.png",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-08.png",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-09.png",
+              "label": "Ahnungslos"
+            }
+          ],
+          "createdAt": "2026-12-28T19:06:10.333Z",
+          "updatedAt": "2026-12-28T19:06:10.333Z"
+        },
+        {
+          "id": "set-09",
+          "name": "Autorität, Führung und Befehlsgewalt",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-01.png",
+              "label": "Anweisung"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-02.png",
+              "label": "Ermahnung"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-03.png",
+              "label": "Unnachgiebig"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-04.png",
+              "label": "Überblick"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-05.png",
+              "label": "Ordnungsruf"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-06.png",
+              "label": "Entscheidung"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-07.png",
+              "label": "Verantwortung"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-08.png",
+              "label": "Musternd"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-09.png",
+              "label": "Stille Drohung"
+            }
+          ],
+          "createdAt": "2026-12-28T19:06:10.333Z",
+          "updatedAt": "2026-12-28T19:07:23.302Z"
+        },
+        {
+          "id": "set-10",
+          "name": "Erklären, Nachfragen und Befragen",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-01.png",
+              "label": "Erläutern"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-02.png",
+              "label": "Präzisieren"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-03.png",
+              "label": "Nachhaken"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-04.png",
+              "label": "Rückfrage"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-05.png",
+              "label": "Schrittweise"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-06.png",
+              "label": "Folgen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-07.png",
+              "label": "Verstanden?"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-08.png",
+              "label": "Widerspruch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-09.png",
+              "label": "Fazit"
+            }
+          ],
+          "createdAt": "2026-12-28T19:06:10.333Z",
+          "updatedAt": "2026-12-28T19:07:23.302Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-01.png",
+          "label": "Redend"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-02.png",
+          "label": "Amüsiert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-03.png",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-04.png",
+          "label": "Misstrauisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-05.png",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-06.png",
+          "label": "Missbilligend"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-07.png",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-08.png",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-09.png",
+          "label": "Ahnungslos"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Edric Brynfael",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Edric Brynfael"
+          },
+          {
+            "label": "Rang",
+            "value": "Leutnant"
+          },
+          {
+            "label": "Einheit",
+            "value": "Cochllamwyr"
+          },
+          {
+            "label": "Dienstort",
+            "value": "Gwynthor"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+          "portraitFit": "cover",
+          "biographyTitle": "Im Dienst der Stadtwache",
+          "biographyText": "<p>Edric Brynfael ist Leutnant der Cochllamwyr, der Stadtwache von Gwynthor. Er teilt die Wachen für den Tordienst ein und meldet besondere Vorkommnisse seinem Hauptmann.</p><p>Wenn zwei Reisende dieselbe Geschichte verschieden erzählen, lässt Edric sich von beiden den Weg durch die Stadt beschreiben. Oft genügt die Frage, an welchem Brunnen sie abgebogen sind. Dabei hebt er eine Braue und wartet, bis einer von ihnen die Stille bricht.</p>"
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-stadtwache--edric-brynfael",
+        "path": "records/orte/gwynthor/edric-brynfael--person--gwynthor-stadtwache--edric-brynfael/character.json",
+        "schemaVersion": 1,
+        "contentHash": "77e6dc4e6f488a41949e49519439203953ed0c76883aaccde18c6daefd35238c",
+        "firestoreDocumentIds": [
+          "person--gwynthor-stadtwache--edric-brynfael"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-stadtwache"
+      }
+    },
+    {
+      "id": "person--gwynthor-waisenhaus--helygwen",
+      "name": "Helygwen",
+      "age": 6,
+      "birth": "1734",
+      "gender": "female",
+      "identity": {
+        "worldPersonId": "person--gwynthor-waisenhaus--helygwen"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-waisenhaus--helygwen",
+        "sex": "female",
+        "birth": "1734",
+        "status": "alive",
+        "sources": [],
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "role": "Waisenkind",
+      "title": "Waisenkind im Rhoslyn-Draig-Haus",
+      "fraktion": "Rhoslyn-Draig-Haus",
+      "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/helygwen-v2.webp",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-01.webp",
+              "label": "Neutral"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-02.webp",
+              "label": "Freundlich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-03.webp",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-04.webp",
+              "label": "Skeptisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-05.webp",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-06.webp",
+              "label": "Genervt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-07.webp",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-08.webp",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-09.webp",
+              "label": "Unsicher"
+            }
+          ],
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/helygwen-v2.webp",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-01.webp",
+          "label": "Neutral"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-02.webp",
+          "label": "Freundlich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-03.webp",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-04.webp",
+          "label": "Skeptisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-05.webp",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-06.webp",
+          "label": "Genervt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-07.webp",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-08.webp",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/helygwen/set-01-09.webp",
+          "label": "Unsicher"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "bio": "Helygwen kam aus einer Familie am Westhafen. Sie braucht morgens etwas Zeit, bis sie sich an den Tisch setzt, und kennt inzwischen jede Stimme im Haus. Wenn jemand aus einem Geschichtenbuch liest, merkt sie sich die Sätze und erzählt sie später mit eigenen Enden.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Helygwen",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Helygwen"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "6 Jahre"
+          },
+          {
+            "label": "Namensform",
+            "value": "Rheunwaith"
+          },
+          {
+            "label": "Haare",
+            "value": "Dunkelrot"
+          },
+          {
+            "label": "Augen",
+            "value": "Graugrün"
+          },
+          {
+            "label": "Wohnort",
+            "value": "Rhoslyn-Draig-Haus"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/helygwen-v2.webp",
+          "biographyTitle": "Helygwen",
+          "biographyText": "<p>Helygwen kam aus einer Familie am Westhafen. Sie braucht morgens etwas Zeit, bis sie sich an den Tisch setzt, und kennt inzwischen jede Stimme im Haus. Wenn jemand aus einem Geschichtenbuch liest, merkt sie sich die Sätze und erzählt sie später mit eigenen Enden.</p>",
+          "documentsTitle": "Wohnort",
+          "documents": [
+            {
+              "title": "Rhoslyn-Draig-Haus",
+              "text": "Waisenhaus am Gwynthorer Hafenrand",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-waisenhaus--helygwen",
+        "path": "records/orte/gwynthor/helygwen--person--gwynthor-waisenhaus--helygwen/character.json",
+        "schemaVersion": 1,
+        "contentHash": "66fa3b1ea514eeea994a7249958e51ddfedc7d25785e57ada456adadf2d4eb11",
+        "firestoreDocumentIds": [
+          "person--gwynthor-waisenhaus--helygwen"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-waisenhaus"
+      }
+    },
+    {
+      "id": "person--gwynthor-waisenhaus--brenan",
+      "name": "Brenan",
+      "age": 7,
+      "birth": "1733",
+      "gender": "male",
+      "identity": {
+        "worldPersonId": "person--gwynthor-waisenhaus--brenan"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-waisenhaus--brenan",
+        "sex": "male",
+        "birth": "1733",
+        "status": "alive",
+        "sources": [],
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "role": "Waisenkind",
+      "title": "Waisenkind im Rhoslyn-Draig-Haus",
+      "fraktion": "Rhoslyn-Draig-Haus",
+      "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/brenan-v2.webp",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-01.webp",
+              "label": "Neutral"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-02.webp",
+              "label": "Freundlich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-03.webp",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-04.webp",
+              "label": "Skeptisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-05.webp",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-06.webp",
+              "label": "Genervt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-07.webp",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-08.webp",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-09.webp",
+              "label": "Unsicher"
+            }
+          ],
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/brenan-v2.webp",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-01.webp",
+          "label": "Neutral"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-02.webp",
+          "label": "Freundlich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-03.webp",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-04.webp",
+          "label": "Skeptisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-05.webp",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-06.webp",
+          "label": "Genervt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-07.webp",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-08.webp",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/brenan/set-01-09.webp",
+          "label": "Unsicher"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "bio": "Brenan brachte vom Kai ein Stück Schwemmholz mit, aus dem er ein kleines Boot schnitzen möchte. In der Lehrstube verliert er beim ersten Fehler schnell die Geduld. Mit Rechensteinen vor sich bleibt er so lange sitzen, bis er seinen Fehler selbst entdeckt.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Brenan",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Brenan"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "7 Jahre"
+          },
+          {
+            "label": "Namensform",
+            "value": "Rheunwaith"
+          },
+          {
+            "label": "Haare",
+            "value": "Kupferorange"
+          },
+          {
+            "label": "Augen",
+            "value": "Bernstein"
+          },
+          {
+            "label": "Wohnort",
+            "value": "Rhoslyn-Draig-Haus"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/brenan-v2.webp",
+          "biographyTitle": "Brenan",
+          "biographyText": "<p>Brenan brachte vom Kai ein Stück Schwemmholz mit, aus dem er ein kleines Boot schnitzen möchte. In der Lehrstube verliert er beim ersten Fehler schnell die Geduld. Mit Rechensteinen vor sich bleibt er so lange sitzen, bis er seinen Fehler selbst entdeckt.</p>",
+          "documentsTitle": "Wohnort",
+          "documents": [
+            {
+              "title": "Rhoslyn-Draig-Haus",
+              "text": "Waisenhaus am Gwynthorer Hafenrand",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-waisenhaus--brenan",
+        "path": "records/orte/gwynthor/brenan--person--gwynthor-waisenhaus--brenan/character.json",
+        "schemaVersion": 1,
+        "contentHash": "59aeb5fccff449001af7a066d40a47e182af460b47d245e74b9e6a16daa502f9",
+        "firestoreDocumentIds": [
+          "person--gwynthor-waisenhaus--brenan"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-waisenhaus"
+      }
+    },
+    {
+      "id": "person--gwynthor-waisenhaus--liv",
+      "name": "Liv",
+      "age": 8,
+      "birth": "1732",
+      "gender": "female",
+      "identity": {
+        "worldPersonId": "person--gwynthor-waisenhaus--liv"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-waisenhaus--liv",
+        "sex": "female",
+        "birth": "1732",
+        "status": "alive",
+        "sources": [],
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "role": "Waisenkind",
+      "title": "Waisenkind im Rhoslyn-Draig-Haus",
+      "fraktion": "Rhoslyn-Draig-Haus",
+      "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/liv-v2.webp",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-01.webp",
+              "label": "Neutral"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-02.webp",
+              "label": "Freundlich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-03.webp",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-04.webp",
+              "label": "Skeptisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-05.webp",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-06.webp",
+              "label": "Genervt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-07.webp",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-08.webp",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-09.webp",
+              "label": "Unsicher"
+            }
+          ],
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/liv-v2.webp",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-01.webp",
+          "label": "Neutral"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-02.webp",
+          "label": "Freundlich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-03.webp",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-04.webp",
+          "label": "Skeptisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-05.webp",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-06.webp",
+          "label": "Genervt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-07.webp",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-08.webp",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/liv/set-01-09.webp",
+          "label": "Unsicher"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "bio": "Liv kennt Lieder aus Aldrimar und singt beim Zusammenlegen der Wäsche. Sie liebt laute Reime und kann sich schlecht merken, welcher Ruhetag gerade gilt. Bei Neuankömmlingen findet sie schnell heraus, wer einfach einen Sitzplatz neben sich braucht.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Liv",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Liv"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "8 Jahre"
+          },
+          {
+            "label": "Namensform",
+            "value": "Nordisch"
+          },
+          {
+            "label": "Haare",
+            "value": "Flachsblond"
+          },
+          {
+            "label": "Augen",
+            "value": "Blau"
+          },
+          {
+            "label": "Wohnort",
+            "value": "Rhoslyn-Draig-Haus"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/liv-v2.webp",
+          "biographyTitle": "Liv",
+          "biographyText": "<p>Liv kennt Lieder aus Aldrimar und singt beim Zusammenlegen der Wäsche. Sie liebt laute Reime und kann sich schlecht merken, welcher Ruhetag gerade gilt. Bei Neuankömmlingen findet sie schnell heraus, wer einfach einen Sitzplatz neben sich braucht.</p>",
+          "documentsTitle": "Wohnort",
+          "documents": [
+            {
+              "title": "Rhoslyn-Draig-Haus",
+              "text": "Waisenhaus am Gwynthorer Hafenrand",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-waisenhaus--liv",
+        "path": "records/orte/gwynthor/liv--person--gwynthor-waisenhaus--liv/character.json",
+        "schemaVersion": 1,
+        "contentHash": "b546889d7f90940d21b0a4cc0ce194300ac5810bad2b1c7b22dc5977d071300a",
+        "firestoreDocumentIds": [
+          "person--gwynthor-waisenhaus--liv"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-waisenhaus"
+      }
+    },
+    {
+      "id": "person--gwynthor-waisenhaus--konrad",
+      "name": "Konrad",
+      "age": 9,
+      "birth": "1731",
+      "gender": "male",
+      "identity": {
+        "worldPersonId": "person--gwynthor-waisenhaus--konrad"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-waisenhaus--konrad",
+        "sex": "male",
+        "birth": "1731",
+        "status": "alive",
+        "sources": [],
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "role": "Waisenkind",
+      "title": "Waisenkind im Rhoslyn-Draig-Haus",
+      "fraktion": "Rhoslyn-Draig-Haus",
+      "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/konrad-v2.webp",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-01.webp",
+              "label": "Neutral"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-02.webp",
+              "label": "Freundlich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-03.webp",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-04.webp",
+              "label": "Skeptisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-05.webp",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-06.webp",
+              "label": "Genervt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-07.webp",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-08.webp",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-09.webp",
+              "label": "Unsicher"
+            }
+          ],
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/konrad-v2.webp",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-01.webp",
+          "label": "Neutral"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-02.webp",
+          "label": "Freundlich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-03.webp",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-04.webp",
+          "label": "Skeptisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-05.webp",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-06.webp",
+          "label": "Genervt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-07.webp",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-08.webp",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/konrad/set-01-09.webp",
+          "label": "Unsicher"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "bio": "Konrad hörte zu Hause Aldingisch und lernt, seine cenyrischen Antworten auch aufzuschreiben. Auf Tafeln zeichnet er Wege vom Hof zum Hafen. Er bemerkt jede neue Tür und möchte später einmal wissen, wer die Pläne für die Brücken zeichnet.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Konrad",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Konrad"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "9 Jahre"
+          },
+          {
+            "label": "Namensform",
+            "value": "Lothir · Aldingen"
+          },
+          {
+            "label": "Haare",
+            "value": "Schwarz"
+          },
+          {
+            "label": "Augen",
+            "value": "Dunkelbraun"
+          },
+          {
+            "label": "Wohnort",
+            "value": "Rhoslyn-Draig-Haus"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/konrad-v2.webp",
+          "biographyTitle": "Konrad",
+          "biographyText": "<p>Konrad hörte zu Hause Aldingisch und lernt, seine cenyrischen Antworten auch aufzuschreiben. Auf Tafeln zeichnet er Wege vom Hof zum Hafen. Er bemerkt jede neue Tür und möchte später einmal wissen, wer die Pläne für die Brücken zeichnet.</p>",
+          "documentsTitle": "Wohnort",
+          "documents": [
+            {
+              "title": "Rhoslyn-Draig-Haus",
+              "text": "Waisenhaus am Gwynthorer Hafenrand",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-waisenhaus--konrad",
+        "path": "records/orte/gwynthor/konrad--person--gwynthor-waisenhaus--konrad/character.json",
+        "schemaVersion": 1,
+        "contentHash": "5cf8257100bdd0955661ec63cdf5f630d4ff0a4602786305f5ac1d61010cb21f",
+        "firestoreDocumentIds": [
+          "person--gwynthor-waisenhaus--konrad"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-waisenhaus"
+      }
+    },
+    {
+      "id": "person--gwynthor-waisenhaus--rhewena",
+      "name": "Rhewena",
+      "age": 10,
+      "birth": "1730",
+      "gender": "female",
+      "identity": {
+        "worldPersonId": "person--gwynthor-waisenhaus--rhewena"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-waisenhaus--rhewena",
+        "sex": "female",
+        "birth": "1730",
+        "status": "alive",
+        "sources": [],
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "role": "Waisenkind",
+      "title": "Waisenkind im Rhoslyn-Draig-Haus",
+      "fraktion": "Rhoslyn-Draig-Haus",
+      "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-01.webp",
+              "label": "Neutral"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-02.webp",
+              "label": "Freundlich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-03.webp",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-04.webp",
+              "label": "Skeptisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-05.webp",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-06.webp",
+              "label": "Genervt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-07.webp",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-08.webp",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-09.webp",
+              "label": "Unsicher"
+            }
+          ],
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-01.webp",
+          "label": "Neutral"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-02.webp",
+          "label": "Freundlich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-03.webp",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-04.webp",
+          "label": "Skeptisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-05.webp",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-06.webp",
+          "label": "Genervt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-07.webp",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-08.webp",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/rhewena/set-01-09.webp",
+          "label": "Unsicher"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "bio": "Rhewena kann zwei Wollstoffe mit geschlossenen Augen auseinanderhalten. Sie mag kräftige Farben und zieht eine missratene Naht lieber noch einmal auf, als sie unter dem Saum zu verstecken. Beim Vorlesen stockt sie und übt deshalb lieber zu zweit.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Rhewena",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Rhewena"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "10 Jahre"
+          },
+          {
+            "label": "Namensform",
+            "value": "Rheunwaith"
+          },
+          {
+            "label": "Haare",
+            "value": "Kastanienbraun"
+          },
+          {
+            "label": "Augen",
+            "value": "Olivgrün"
+          },
+          {
+            "label": "Wohnort",
+            "value": "Rhoslyn-Draig-Haus"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/rhewena-v2.webp",
+          "biographyTitle": "Rhewena",
+          "biographyText": "<p>Rhewena kann zwei Wollstoffe mit geschlossenen Augen auseinanderhalten. Sie mag kräftige Farben und zieht eine missratene Naht lieber noch einmal auf, als sie unter dem Saum zu verstecken. Beim Vorlesen stockt sie und übt deshalb lieber zu zweit.</p>",
+          "documentsTitle": "Wohnort",
+          "documents": [
+            {
+              "title": "Rhoslyn-Draig-Haus",
+              "text": "Waisenhaus am Gwynthorer Hafenrand",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-waisenhaus--rhewena",
+        "path": "records/orte/gwynthor/rhewena--person--gwynthor-waisenhaus--rhewena/character.json",
+        "schemaVersion": 1,
+        "contentHash": "d7624382617490af0a4b2934b481ae7fec17858e8ba08f27151e2ba020557853",
+        "firestoreDocumentIds": [
+          "person--gwynthor-waisenhaus--rhewena"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-waisenhaus"
+      }
+    },
+    {
+      "id": "person--gwynthor-waisenhaus--maelric",
+      "name": "Maelric",
+      "age": 11,
+      "birth": "1729",
+      "gender": "male",
+      "identity": {
+        "worldPersonId": "person--gwynthor-waisenhaus--maelric"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-waisenhaus--maelric",
+        "sex": "male",
+        "birth": "1729",
+        "status": "alive",
+        "sources": [],
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "role": "Waisenkind",
+      "title": "Waisenkind im Rhoslyn-Draig-Haus",
+      "fraktion": "Rhoslyn-Draig-Haus",
+      "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/maelric-v2.webp",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-01.webp",
+              "label": "Neutral"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-02.webp",
+              "label": "Freundlich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-03.webp",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-04.webp",
+              "label": "Skeptisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-05.webp",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-06.webp",
+              "label": "Genervt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-07.webp",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-08.webp",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-09.webp",
+              "label": "Unsicher"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-01.webp",
+              "label": "Fehler bemerkt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-02.webp",
+              "label": "Das war ich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-03.webp",
+              "label": "Beschämt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-04.webp",
+              "label": "Es tut mir leid"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-05.webp",
+              "label": "Zuhören"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-06.webp",
+              "label": "Keine Ausrede"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-07.webp",
+              "label": "Dafür stehe ich ein"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-08.webp",
+              "label": "Wiedergutmachen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-09.webp",
+              "label": "Versprochen"
+            }
+          ],
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/maelric-v2.webp",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-01.webp",
+          "label": "Neutral"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-02.webp",
+          "label": "Freundlich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-03.webp",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-04.webp",
+          "label": "Skeptisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-05.webp",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-06.webp",
+          "label": "Genervt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-07.webp",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-08.webp",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/set-01-09.webp",
+          "label": "Unsicher"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-01.webp",
+          "label": "Fehler bemerkt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-02.webp",
+          "label": "Das war ich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-03.webp",
+          "label": "Beschämt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-04.webp",
+          "label": "Es tut mir leid"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-05.webp",
+          "label": "Zuhören"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-06.webp",
+          "label": "Keine Ausrede"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-07.webp",
+          "label": "Dafür stehe ich ein"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-08.webp",
+          "label": "Wiedergutmachen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/maelric/verantwortung-09.webp",
+          "label": "Versprochen"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "bio": "Maelric fragt nach dem Grund für jede Regel und vergisst seine eigene Frage, wenn eine Antwort ihn überrascht. Er rechnet gern Vorräte um und führt eine kleine Liste der Bücher, die gerade verliehen sind. Er träumt von einer Arbeit als Buchbinder.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Maelric",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Maelric"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "11 Jahre"
+          },
+          {
+            "label": "Namensform",
+            "value": "Rheunwaith"
+          },
+          {
+            "label": "Haare",
+            "value": "Rotbraun"
+          },
+          {
+            "label": "Augen",
+            "value": "Schieferblau"
+          },
+          {
+            "label": "Wohnort",
+            "value": "Rhoslyn-Draig-Haus"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/maelric-v2.webp",
+          "biographyTitle": "Maelric",
+          "biographyText": "<p>Maelric fragt nach dem Grund für jede Regel und vergisst seine eigene Frage, wenn eine Antwort ihn überrascht. Er rechnet gern Vorräte um und führt eine kleine Liste der Bücher, die gerade verliehen sind. Er träumt von einer Arbeit als Buchbinder.</p>",
+          "documentsTitle": "Wohnort",
+          "documents": [
+            {
+              "title": "Rhoslyn-Draig-Haus",
+              "text": "Waisenhaus am Gwynthorer Hafenrand",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-waisenhaus--maelric",
+        "path": "records/orte/gwynthor/maelric--person--gwynthor-waisenhaus--maelric/character.json",
+        "schemaVersion": 1,
+        "contentHash": "da91a0cd56dfbc51a7f5825376b527125acfe60b8b4ec7cd9b1e79bf12985389",
+        "firestoreDocumentIds": [
+          "person--gwynthor-waisenhaus--maelric"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-waisenhaus"
+      }
+    },
+    {
+      "id": "person--gwynthor-waisenhaus--leif",
+      "name": "Leif",
+      "age": 12,
+      "birth": "1728",
+      "gender": "male",
+      "identity": {
+        "worldPersonId": "person--gwynthor-waisenhaus--leif"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-waisenhaus--leif",
+        "sex": "male",
+        "birth": "1728",
+        "status": "alive",
+        "sources": [],
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "role": "Waisenkind",
+      "title": "Waisenkind im Rhoslyn-Draig-Haus",
+      "fraktion": "Rhoslyn-Draig-Haus",
+      "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/leif-v2.webp",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-01.webp",
+              "label": "Neutral"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-02.webp",
+              "label": "Freundlich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-03.webp",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-04.webp",
+              "label": "Skeptisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-05.webp",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-06.webp",
+              "label": "Genervt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-07.webp",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-08.webp",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-09.webp",
+              "label": "Unsicher"
+            }
+          ],
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/leif-v2.webp",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-01.webp",
+          "label": "Neutral"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-02.webp",
+          "label": "Freundlich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-03.webp",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-04.webp",
+          "label": "Skeptisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-05.webp",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-06.webp",
+          "label": "Genervt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-07.webp",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-08.webp",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/leif/set-01-09.webp",
+          "label": "Unsicher"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "bio": "Leif stammt aus einem aldrimarischen Haushalt am Hafen. Er kennt Tampen und Knoten, mag den festen Boden unter den Füßen und lässt sich zeigen, wie man ein Seil splisst. An der Rechentafel ist er schnell und muss sich daran erinnern, seine Schritte zu erklären.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Leif",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Leif"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "12 Jahre"
+          },
+          {
+            "label": "Namensform",
+            "value": "Nordisch"
+          },
+          {
+            "label": "Haare",
+            "value": "Sandblond"
+          },
+          {
+            "label": "Augen",
+            "value": "Grau"
+          },
+          {
+            "label": "Wohnort",
+            "value": "Rhoslyn-Draig-Haus"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/leif-v2.webp",
+          "biographyTitle": "Leif",
+          "biographyText": "<p>Leif stammt aus einem aldrimarischen Haushalt am Hafen. Er kennt Tampen und Knoten, mag den festen Boden unter den Füßen und lässt sich zeigen, wie man ein Seil splisst. An der Rechentafel ist er schnell und muss sich daran erinnern, seine Schritte zu erklären.</p>",
+          "documentsTitle": "Wohnort",
+          "documents": [
+            {
+              "title": "Rhoslyn-Draig-Haus",
+              "text": "Waisenhaus am Gwynthorer Hafenrand",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-waisenhaus--leif",
+        "path": "records/orte/gwynthor/leif--person--gwynthor-waisenhaus--leif/character.json",
+        "schemaVersion": 1,
+        "contentHash": "bbe8f8b4b9185b154400ca4c1594aecbbe4ded7023118dfe4bb15529ecba3c74",
+        "firestoreDocumentIds": [
+          "person--gwynthor-waisenhaus--leif"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-waisenhaus"
+      }
+    },
+    {
+      "id": "person--gwynthor-waisenhaus--sairwen",
+      "name": "Sairwen",
+      "age": 13,
+      "birth": "1727",
+      "gender": "female",
+      "identity": {
+        "worldPersonId": "person--gwynthor-waisenhaus--sairwen"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-waisenhaus--sairwen",
+        "sex": "female",
+        "birth": "1727",
+        "status": "alive",
+        "sources": [],
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "role": "Waisenkind",
+      "title": "Waisenkind im Rhoslyn-Draig-Haus",
+      "fraktion": "Rhoslyn-Draig-Haus",
+      "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-01.webp",
+              "label": "Neutral"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-02.webp",
+              "label": "Freundlich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-03.webp",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-04.webp",
+              "label": "Skeptisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-05.webp",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-06.webp",
+              "label": "Genervt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-07.webp",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-08.webp",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-09.webp",
+              "label": "Unsicher"
+            }
+          ],
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-01.webp",
+          "label": "Neutral"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-02.webp",
+          "label": "Freundlich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-03.webp",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-04.webp",
+          "label": "Skeptisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-05.webp",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-06.webp",
+          "label": "Genervt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-07.webp",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-08.webp",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-09.webp",
+          "label": "Unsicher"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "bio": "Sairwen hält in Gesprächen gern erst einmal den Mund und erinnert sich später an den entscheidenden Satz. In der Lehrstube schreibt sie sauber und interessiert sich für die Abschriften der Hausordnung. Sie möchte einmal einen Lehrbrief selbst lesen können, bevor sie ihn annimmt.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Sairwen",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Sairwen"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "13 Jahre"
+          },
+          {
+            "label": "Namensform",
+            "value": "Rheunwaith"
+          },
+          {
+            "label": "Haare",
+            "value": "Leuchtend kupferorange"
+          },
+          {
+            "label": "Augen",
+            "value": "Haselbraun"
+          },
+          {
+            "label": "Wohnort",
+            "value": "Rhoslyn-Draig-Haus"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+          "biographyTitle": "Sairwen",
+          "biographyText": "<p>Sairwen hält in Gesprächen gern erst einmal den Mund und erinnert sich später an den entscheidenden Satz. In der Lehrstube schreibt sie sauber und interessiert sich für die Abschriften der Hausordnung. Sie möchte einmal einen Lehrbrief selbst lesen können, bevor sie ihn annimmt.</p>",
+          "documentsTitle": "Wohnort",
+          "documents": [
+            {
+              "title": "Rhoslyn-Draig-Haus",
+              "text": "Waisenhaus am Gwynthorer Hafenrand",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-waisenhaus--sairwen",
+        "path": "records/orte/gwynthor/sairwen--person--gwynthor-waisenhaus--sairwen/character.json",
+        "schemaVersion": 1,
+        "contentHash": "e8f80be86a4bcd2e36c33d0b62744e9a86dd402aa1a5a1f122a4b507fc066c60",
+        "firestoreDocumentIds": [
+          "person--gwynthor-waisenhaus--sairwen"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-waisenhaus"
+      }
+    },
+    {
+      "id": "person--gwynthor-waisenhaus--irma",
+      "name": "Irma",
+      "age": 14,
+      "birth": "1726",
+      "gender": "female",
+      "identity": {
+        "worldPersonId": "person--gwynthor-waisenhaus--irma"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-waisenhaus--irma",
+        "sex": "female",
+        "birth": "1726",
+        "status": "alive",
+        "sources": [],
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "role": "Waisenkind",
+      "title": "Waisenkind im Rhoslyn-Draig-Haus",
+      "fraktion": "Rhoslyn-Draig-Haus",
+      "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/irma-v2.webp",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-01.webp",
+              "label": "Neutral"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-02.webp",
+              "label": "Freundlich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-03.webp",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-04.webp",
+              "label": "Skeptisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-05.webp",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-06.webp",
+              "label": "Genervt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-07.webp",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-08.webp",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-09.webp",
+              "label": "Unsicher"
+            }
+          ],
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/irma-v2.webp",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-01.webp",
+          "label": "Neutral"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-02.webp",
+          "label": "Freundlich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-03.webp",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-04.webp",
+          "label": "Skeptisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-05.webp",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-06.webp",
+          "label": "Genervt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-07.webp",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-08.webp",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/irma/set-01-09.webp",
+          "label": "Unsicher"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "bio": "Irma erinnert sich an die Stoffballen am Stand ihrer Familie aus Aldingen und erkennt Ausbesserungen auf den ersten Blick. Als Nächstes will sie eine unauffällige Kante säumen lernen. Sie hilft Jüngeren auf Nachfrage und kann freundlich und bestimmt sagen, wenn sie ihre Ruhe braucht.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Irma",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Irma"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "14 Jahre"
+          },
+          {
+            "label": "Namensform",
+            "value": "Lothir · Aldingen"
+          },
+          {
+            "label": "Haare",
+            "value": "Tiefschwarz"
+          },
+          {
+            "label": "Augen",
+            "value": "Kühlgrau"
+          },
+          {
+            "label": "Wohnort",
+            "value": "Rhoslyn-Draig-Haus"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/irma-v2.webp",
+          "biographyTitle": "Irma",
+          "biographyText": "<p>Irma erinnert sich an die Stoffballen am Stand ihrer Familie aus Aldingen und erkennt Ausbesserungen auf den ersten Blick. Als Nächstes will sie eine unauffällige Kante säumen lernen. Sie hilft Jüngeren auf Nachfrage und kann freundlich und bestimmt sagen, wenn sie ihre Ruhe braucht.</p>",
+          "documentsTitle": "Wohnort",
+          "documents": [
+            {
+              "title": "Rhoslyn-Draig-Haus",
+              "text": "Waisenhaus am Gwynthorer Hafenrand",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-waisenhaus--irma",
+        "path": "records/orte/gwynthor/irma--person--gwynthor-waisenhaus--irma/character.json",
+        "schemaVersion": 1,
+        "contentHash": "2536d811c54870cb508254bec40d1a6a794f18995f0f29354bb0548b03cfde6b",
+        "firestoreDocumentIds": [
+          "person--gwynthor-waisenhaus--irma"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-waisenhaus"
+      }
+    },
+    {
+      "id": "person--gwynthor-waisenhaus--cyror",
+      "name": "Cyror",
+      "age": 15,
+      "birth": "1725",
+      "gender": "male",
+      "identity": {
+        "worldPersonId": "person--gwynthor-waisenhaus--cyror"
+      },
+      "genealogy": {
+        "worldPersonId": "person--gwynthor-waisenhaus--cyror",
+        "sex": "male",
+        "birth": "1725",
+        "status": "alive",
+        "sources": [],
+        "death": "",
+        "houseId": "",
+        "houseName": "",
+        "familyRole": "",
+        "portraitPlaceholder": "",
+        "tags": [],
+        "relationships": {
+          "parents": [],
+          "partners": [],
+          "children": []
+        }
+      },
+      "role": "Waisenkind",
+      "title": "Waisenkind im Rhoslyn-Draig-Haus",
+      "fraktion": "Rhoslyn-Draig-Haus",
+      "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+      "archived": false,
+      "status": "active",
+      "relevance": "minor",
+      "createdAt": "2026-12-28T00:00:00.000Z",
+      "updatedAt": "2026-12-28T00:00:00.000Z",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/cyror-v2.webp",
+          "emotes": [
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-01.webp",
+              "label": "Neutral"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-02.webp",
+              "label": "Freundlich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-03.webp",
+              "label": "Nachdenklich"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-04.webp",
+              "label": "Skeptisch"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-05.webp",
+              "label": "Überrascht"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-06.webp",
+              "label": "Genervt"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-07.webp",
+              "label": "Entschlossen"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-08.webp",
+              "label": "Verärgert"
+            },
+            {
+              "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-09.webp",
+              "label": "Unsicher"
+            }
+          ],
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/cyror-v2.webp",
+      "emotes": [
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-01.webp",
+          "label": "Neutral"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-02.webp",
+          "label": "Freundlich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-03.webp",
+          "label": "Nachdenklich"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-04.webp",
+          "label": "Skeptisch"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-05.webp",
+          "label": "Überrascht"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-06.webp",
+          "label": "Genervt"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-07.webp",
+          "label": "Entschlossen"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-08.webp",
+          "label": "Verärgert"
+        },
+        {
+          "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/cyror/set-01-09.webp",
+          "label": "Unsicher"
+        }
+      ],
+      "emotesOverride": true,
+      "imageSetsOverride": true,
+      "bio": "Cyror hat ausgediente Hocker schon öfter neu verkeilt und sammelt jetzt Fragen für den Besuch in einer richtigen Werkstatt. Er verrät selten, wenn ihn etwas verunsichert. In der Schreibstube möchte er üben, bei einem Meister nach Aufgabe, Lehrzeit und Unterkunft zu fragen.",
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Cyror",
+        "stats": [
+          {
+            "label": "Name",
+            "value": "Cyror"
+          },
+          {
+            "label": "Alter 1740",
+            "value": "15 Jahre"
+          },
+          {
+            "label": "Namensform",
+            "value": "Rheunwaith"
+          },
+          {
+            "label": "Haare",
+            "value": "Dunkelbraun"
+          },
+          {
+            "label": "Augen",
+            "value": "Bernsteinbraun"
+          },
+          {
+            "label": "Wohnort",
+            "value": "Rhoslyn-Draig-Haus"
+          }
+        ],
+        "biography": {
+          "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/cyror-v2.webp",
+          "biographyTitle": "Cyror",
+          "biographyText": "<p>Cyror hat ausgediente Hocker schon öfter neu verkeilt und sammelt jetzt Fragen für den Besuch in einer richtigen Werkstatt. Er verrät selten, wenn ihn etwas verunsichert. In der Schreibstube möchte er üben, bei einem Meister nach Aufgabe, Lehrzeit und Unterkunft zu fragen.</p>",
+          "documentsTitle": "Wohnort",
+          "documents": [
+            {
+              "title": "Rhoslyn-Draig-Haus",
+              "text": "Waisenhaus am Gwynthorer Hafenrand",
+              "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+            }
+          ]
+        }
+      },
+      "aliases": [],
+      "localRecord": {
+        "recordId": "character--person--gwynthor-waisenhaus--cyror",
+        "path": "records/orte/gwynthor/cyror--person--gwynthor-waisenhaus--cyror/character.json",
+        "schemaVersion": 1,
+        "contentHash": "1fd683706877578cdcabb5012d731b1480d92044871da7e4a574b7dcf6d2c657",
+        "firestoreDocumentIds": [
+          "person--gwynthor-waisenhaus--cyror"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "place",
+            "id": "gwynthor",
+            "label": "Gwynthor",
+            "source": "archive-tab"
+          },
+          "familyStatus": "pending",
+          "families": [],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-waisenhaus"
+      }
     }
   ],
   "charTabs": {
@@ -393580,7 +396132,18 @@
         "caer-ysgellfor-gwenys",
         "person--haus-cefnlas--brenan-cefnlas",
         "person--haus-cefnlas--cyrwyn-cefnlas",
-        "person--haus-maenglas--dyror-maenglas"
+        "person--haus-maenglas--dyror-maenglas",
+        "person--gwynthor-stadtwache--edric-brynfael",
+        "person--gwynthor-waisenhaus--helygwen",
+        "person--gwynthor-waisenhaus--brenan",
+        "person--gwynthor-waisenhaus--liv",
+        "person--gwynthor-waisenhaus--konrad",
+        "person--gwynthor-waisenhaus--rhewena",
+        "person--gwynthor-waisenhaus--maelric",
+        "person--gwynthor-waisenhaus--leif",
+        "person--gwynthor-waisenhaus--sairwen",
+        "person--gwynthor-waisenhaus--irma",
+        "person--gwynthor-waisenhaus--cyror"
       ],
       "Dun Athar": [
         "2bCru7S3YGrzjFnYpnN9",

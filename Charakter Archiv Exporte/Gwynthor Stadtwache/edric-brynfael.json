@@ -1,0 +1,254 @@
+{
+  "type": "aleria-character",
+  "version": 3,
+  "mergeStrategy": "replace-exported-fields",
+  "exportedAt": "2026-12-28T19:07:23.302Z",
+  "assignedTab": "Gwynthor",
+  "sourcePath": "Charakter Archiv Exporte/Gwynthor Stadtwache/edric-brynfael.json",
+  "sourceNote": "Neue Figur der Gwynthorer Stadtwache. Dienstgrad und orangefarbenes Haar nach Vorgabe. Der Familienname Brynfael und die Art der Befragung sind neu ausgearbeitet. Die Aufgaben folgen dem militärischen Dienstweg in Celtigerns Wacht.",
+  "character": {
+    "id": "person--gwynthor-stadtwache--edric-brynfael",
+    "name": "Edric Brynfael",
+    "identity": {
+      "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael"
+    },
+    "genealogy": {
+      "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+      "sex": "male",
+      "status": "alive",
+      "birth": "",
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "sources": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "title": "Leutnant der Cochllamwyr",
+    "role": "Leutnant der Cochllamwyr",
+    "race": "Mensch",
+    "currentLocation": "Gwynthor",
+    "fraktion": "Cochllamwyr",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "bio": "Edric Brynfael ist Leutnant der Cochllamwyr, der Stadtwache von Gwynthor. Er teilt die Wachen für den Tordienst ein und meldet besondere Vorkommnisse seinem Hauptmann.\n\nWenn zwei Reisende dieselbe Geschichte verschieden erzählen, lässt Edric sich von beiden den Weg durch die Stadt beschreiben. Oft genügt die Frage, an welchem Brunnen sie abgebogen sind. Dabei hebt er eine Braue und wartet, bis einer von ihnen die Stille bricht.",
+    "status": "active",
+    "archived": false,
+    "createdAt": "2026-12-28T19:06:10.333Z",
+    "updatedAt": "2026-12-28T19:07:23.302Z",
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-01.png",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-02.png",
+            "label": "Amüsiert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-03.png",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-04.png",
+            "label": "Misstrauisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-05.png",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-06.png",
+            "label": "Missbilligend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-07.png",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-08.png",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-09.png",
+            "label": "Ahnungslos"
+          }
+        ],
+        "createdAt": "2026-12-28T19:06:10.333Z",
+        "updatedAt": "2026-12-28T19:06:10.333Z"
+      },
+      {
+        "id": "set-09",
+        "name": "Autorität, Führung und Befehlsgewalt",
+        "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-01.png",
+            "label": "Anweisung"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-02.png",
+            "label": "Ermahnung"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-03.png",
+            "label": "Unnachgiebig"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-04.png",
+            "label": "Überblick"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-05.png",
+            "label": "Ordnungsruf"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-06.png",
+            "label": "Entscheidung"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-07.png",
+            "label": "Verantwortung"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-08.png",
+            "label": "Musternd"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-09-09.png",
+            "label": "Stille Drohung"
+          }
+        ],
+        "createdAt": "2026-12-28T19:06:10.333Z",
+        "updatedAt": "2026-12-28T19:07:23.302Z"
+      },
+      {
+        "id": "set-10",
+        "name": "Erklären, Nachfragen und Befragen",
+        "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-01.png",
+            "label": "Erläutern"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-02.png",
+            "label": "Präzisieren"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-03.png",
+            "label": "Nachhaken"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-04.png",
+            "label": "Rückfrage"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-05.png",
+            "label": "Schrittweise"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-06.png",
+            "label": "Folgen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-07.png",
+            "label": "Verstanden?"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-08.png",
+            "label": "Widerspruch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-10-09.png",
+            "label": "Fazit"
+          }
+        ],
+        "createdAt": "2026-12-28T19:06:10.333Z",
+        "updatedAt": "2026-12-28T19:07:23.302Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-01.png",
+        "label": "Redend"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-02.png",
+        "label": "Amüsiert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-03.png",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-04.png",
+        "label": "Misstrauisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-05.png",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-06.png",
+        "label": "Missbilligend"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-07.png",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-08.png",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-stadtwache/avatars/edric-brynfael/edric-brynfael-set-01-09.png",
+        "label": "Ahnungslos"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetsOverride": true,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Edric Brynfael",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Edric Brynfael"
+        },
+        {
+          "label": "Rang",
+          "value": "Leutnant"
+        },
+        {
+          "label": "Einheit",
+          "value": "Cochllamwyr"
+        },
+        {
+          "label": "Dienstort",
+          "value": "Gwynthor"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+        "portraitFit": "cover",
+        "biographyTitle": "Im Dienst der Stadtwache",
+        "biographyText": "<p>Edric Brynfael ist Leutnant der Cochllamwyr, der Stadtwache von Gwynthor. Er teilt die Wachen für den Tordienst ein und meldet besondere Vorkommnisse seinem Hauptmann.</p><p>Wenn zwei Reisende dieselbe Geschichte verschieden erzählen, lässt Edric sich von beiden den Weg durch die Stadt beschreiben. Oft genügt die Frage, an welchem Brunnen sie abgebogen sind. Dabei hebt er eine Braue und wartet, bis einer von ihnen die Stille bricht.</p>"
+      }
+    }
+  }
+}

@@ -2,17 +2,17 @@
   "schema": "aleria.character-sync-report",
   "schemaVersion": 1,
   "sourceArchive": "Charakter Archiv Exporte/aleria-charakterarchiv-2026-09-04-01-59-49.json",
-  "sourceExportedAt": "2026-12-21T23:57:41.189Z",
+  "sourceExportedAt": "2026-12-28T19:07:23.302Z",
   "summary": {
-    "sourceDocuments": 1745,
-    "total": 1002,
+    "sourceDocuments": 1757,
+    "total": 1013,
     "mergedSameNameGroups": 45,
     "familyLinked": 836,
     "familyAmbiguous": 0,
-    "familyPending": 166,
+    "familyPending": 177,
     "primaryFamily": 834,
     "primaryGroup": 55,
-    "primaryPlace": 79,
+    "primaryPlace": 90,
     "primaryUnassigned": 34,
     "duplicateWorldPeople": 0
   },
@@ -1966,6 +1966,138 @@
     {
       "recordId": "character--caer-ysgellfor-gwaedan-o-cenyr",
       "name": "Gwaedan O'Cenyr",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-stadtwache--edric-brynfael",
+      "name": "Edric Brynfael",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--helygwen",
+      "name": "Helygwen",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--brenan",
+      "name": "Brenan",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--liv",
+      "name": "Liv",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--konrad",
+      "name": "Konrad",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--rhewena",
+      "name": "Rhewena",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--maelric",
+      "name": "Maelric",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--leif",
+      "name": "Leif",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--sairwen",
+      "name": "Sairwen",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--irma",
+      "name": "Irma",
+      "status": "pending",
+      "primary": {
+        "kind": "place",
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      },
+      "familyAlternatives": []
+    },
+    {
+      "recordId": "character--person--gwynthor-waisenhaus--cyror",
+      "name": "Cyror",
       "status": "pending",
       "primary": {
         "kind": "place",

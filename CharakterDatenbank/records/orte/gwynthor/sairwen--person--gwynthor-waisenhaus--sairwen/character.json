@@ -1,0 +1,413 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--gwynthor-waisenhaus--sairwen",
+  "slug": "sairwen",
+  "identity": {
+    "name": "Sairwen",
+    "aliases": [],
+    "worldPersonId": "person--gwynthor-waisenhaus--sairwen"
+  },
+  "classification": {
+    "primary": {
+      "kind": "place",
+      "id": "gwynthor",
+      "label": "Gwynthor",
+      "source": "archive-tab"
+    },
+    "familyStatus": "pending",
+    "families": [],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--gwynthor-waisenhaus--sairwen",
+      "documentIds": [
+        "person--gwynthor-waisenhaus--sairwen"
+      ],
+      "documents": [
+        {
+          "documentId": "person--gwynthor-waisenhaus--sairwen",
+          "createdAt": "2026-12-28T00:00:00.000Z",
+          "updatedAt": "2026-12-28T00:00:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Module/Rhoslyn-Draig-Haus/Figuren/sairwen.json",
+    "sourceExportedAt": "2026-12-28T00:00:00.000Z",
+    "sourceUpdatedAt": "2026-12-28T00:00:00.000Z",
+    "sourceDocumentIds": [
+      "person--gwynthor-waisenhaus--sairwen"
+    ],
+    "contentHash": "e8f80be86a4bcd2e36c33d0b62744e9a86dd402aa1a5a1f122a4b507fc066c60"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gwynthor-waisenhaus"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "id": "person--gwynthor-waisenhaus--sairwen",
+        "name": "Sairwen",
+        "age": 13,
+        "birth": "1727",
+        "gender": "female",
+        "identity": {
+          "worldPersonId": "person--gwynthor-waisenhaus--sairwen"
+        },
+        "genealogy": {
+          "worldPersonId": "person--gwynthor-waisenhaus--sairwen",
+          "sex": "female",
+          "birth": "1727",
+          "status": "alive",
+          "sources": []
+        },
+        "role": "Waisenkind",
+        "title": "Waisenkind im Rhoslyn-Draig-Haus",
+        "fraktion": "Rhoslyn-Draig-Haus",
+        "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+        "archived": false,
+        "status": "active",
+        "relevance": "minor",
+        "createdAt": "2026-12-28T00:00:00.000Z",
+        "updatedAt": "2026-12-28T00:00:00.000Z",
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-01.webp",
+                "label": "Neutral"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-02.webp",
+                "label": "Freundlich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-03.webp",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-04.webp",
+                "label": "Skeptisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-05.webp",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-06.webp",
+                "label": "Genervt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-07.webp",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-08.webp",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-09.webp",
+                "label": "Unsicher"
+              }
+            ],
+            "createdAt": "2026-12-28T00:00:00.000Z",
+            "updatedAt": "2026-12-28T00:00:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "emotesOverride": true,
+        "imageSetsOverride": true,
+        "bio": "Sairwen hält in Gesprächen gern erst einmal den Mund und erinnert sich später an den entscheidenden Satz. In der Lehrstube schreibt sie sauber und interessiert sich für die Abschriften der Hausordnung. Sie möchte einmal einen Lehrbrief selbst lesen können, bevor sie ihn annimmt.",
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Sairwen",
+          "stats": [
+            {
+              "label": "Name",
+              "value": "Sairwen"
+            },
+            {
+              "label": "Alter 1740",
+              "value": "13 Jahre"
+            },
+            {
+              "label": "Namensform",
+              "value": "Rheunwaith"
+            },
+            {
+              "label": "Haare",
+              "value": "Leuchtend kupferorange"
+            },
+            {
+              "label": "Augen",
+              "value": "Haselbraun"
+            },
+            {
+              "label": "Wohnort",
+              "value": "Rhoslyn-Draig-Haus"
+            }
+          ],
+          "biography": {
+            "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+            "biographyTitle": "Sairwen",
+            "biographyText": "<p>Sairwen hält in Gesprächen gern erst einmal den Mund und erinnert sich später an den entscheidenden Satz. In der Lehrstube schreibt sie sauber und interessiert sich für die Abschriften der Hausordnung. Sie möchte einmal einen Lehrbrief selbst lesen können, bevor sie ihn annimmt.</p>",
+            "documentsTitle": "Wohnort",
+            "documents": [
+              {
+                "title": "Rhoslyn-Draig-Haus",
+                "text": "Waisenhaus am Gwynthorer Hafenrand",
+                "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "character": {
+    "id": "person--gwynthor-waisenhaus--sairwen",
+    "name": "Sairwen",
+    "age": 13,
+    "birth": "1727",
+    "gender": "female",
+    "identity": {
+      "worldPersonId": "person--gwynthor-waisenhaus--sairwen"
+    },
+    "genealogy": {
+      "worldPersonId": "person--gwynthor-waisenhaus--sairwen",
+      "sex": "female",
+      "birth": "1727",
+      "status": "alive",
+      "sources": [],
+      "death": "",
+      "houseId": "",
+      "houseName": "",
+      "familyRole": "",
+      "portraitPlaceholder": "",
+      "tags": [],
+      "relationships": {
+        "parents": [],
+        "partners": [],
+        "children": []
+      }
+    },
+    "role": "Waisenkind",
+    "title": "Waisenkind im Rhoslyn-Draig-Haus",
+    "fraktion": "Rhoslyn-Draig-Haus",
+    "currentLocation": "Rhoslyn-Draig-Haus · Hafenrand · Gwynthor-Stadt",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Bannkreis Gwynthor > Gwynthor-Stadt",
+    "archived": false,
+    "status": "active",
+    "relevance": "minor",
+    "createdAt": "2026-12-28T00:00:00.000Z",
+    "updatedAt": "2026-12-28T00:00:00.000Z",
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-01.webp",
+            "label": "Neutral"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-02.webp",
+            "label": "Freundlich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-03.webp",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-04.webp",
+            "label": "Skeptisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-05.webp",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-06.webp",
+            "label": "Genervt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-07.webp",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-08.webp",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-09.webp",
+            "label": "Unsicher"
+          }
+        ],
+        "createdAt": "2026-12-28T00:00:00.000Z",
+        "updatedAt": "2026-12-28T00:00:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-01.webp",
+        "label": "Neutral"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-02.webp",
+        "label": "Freundlich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-03.webp",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-04.webp",
+        "label": "Skeptisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-05.webp",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-06.webp",
+        "label": "Genervt"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-07.webp",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-08.webp",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/gwynthor-waisenhaus/avatars/sairwen/set-01-09.webp",
+        "label": "Unsicher"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetsOverride": true,
+    "bio": "Sairwen hält in Gesprächen gern erst einmal den Mund und erinnert sich später an den entscheidenden Satz. In der Lehrstube schreibt sie sauber und interessiert sich für die Abschriften der Hausordnung. Sie möchte einmal einen Lehrbrief selbst lesen können, bevor sie ihn annimmt.",
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Sairwen",
+      "stats": [
+        {
+          "label": "Name",
+          "value": "Sairwen"
+        },
+        {
+          "label": "Alter 1740",
+          "value": "13 Jahre"
+        },
+        {
+          "label": "Namensform",
+          "value": "Rheunwaith"
+        },
+        {
+          "label": "Haare",
+          "value": "Leuchtend kupferorange"
+        },
+        {
+          "label": "Augen",
+          "value": "Haselbraun"
+        },
+        {
+          "label": "Wohnort",
+          "value": "Rhoslyn-Draig-Haus"
+        }
+      ],
+      "biography": {
+        "portrait": "/AleriaAlmanach/assets/gwynthor-waisenhaus/portraits/sairwen-v2.webp",
+        "biographyTitle": "Sairwen",
+        "biographyText": "<p>Sairwen hält in Gesprächen gern erst einmal den Mund und erinnert sich später an den entscheidenden Satz. In der Lehrstube schreibt sie sauber und interessiert sich für die Abschriften der Hausordnung. Sie möchte einmal einen Lehrbrief selbst lesen können, bevor sie ihn annimmt.</p>",
+        "documentsTitle": "Wohnort",
+        "documents": [
+          {
+            "title": "Rhoslyn-Draig-Haus",
+            "text": "Waisenhaus am Gwynthorer Hafenrand",
+            "link": "/AleriaAlmanach/AleriaAlmanach.html?entry=gwynthor-waisenhaus-rhoslyn-draig"
+          }
+        ]
+      }
+    },
+    "aliases": []
+  }
+}

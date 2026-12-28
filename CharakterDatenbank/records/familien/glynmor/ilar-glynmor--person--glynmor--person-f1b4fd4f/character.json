@@ -59,6 +59,7 @@
       "collection": "characters",
       "documentId": "person--glynmor--person-f1b4fd4f",
       "documentIds": [
+        "person--glynmor--person-f1b4fd4f",
         "person--glynmor--person-f1b4fd4f"
       ],
       "documents": [
@@ -66,6 +67,11 @@
           "documentId": "person--glynmor--person-f1b4fd4f",
           "createdAt": "",
           "updatedAt": ""
+        },
+        {
+          "documentId": "person--glynmor--person-f1b4fd4f",
+          "createdAt": "",
+          "updatedAt": "2026-12-28T18:55:17.000Z"
         }
       ]
     },
@@ -81,13 +87,13 @@
   },
   "sync": {
     "strategy": "online-wins-runtime-local-wins-identity",
-    "sourceArchive": "Charakter Archiv Exporte/Glynmor/person--glynmor--person-f1b4fd4f.json",
-    "sourceExportedAt": "2026-11-22T15:23:31.739Z",
-    "sourceUpdatedAt": "",
+    "sourceArchive": "Charakter Archiv Exporte/Glynmor/ilar-glynmor-avatars-20261228.json",
+    "sourceExportedAt": "2026-12-28T18:55:17.000Z",
     "sourceDocumentIds": [
+      "person--glynmor--person-f1b4fd4f",
       "person--glynmor--person-f1b4fd4f"
     ],
-    "contentHash": "921afb27fa3410997ca8378e3dcf373ff4619626175bd0b1075e19609382c0f9"
+    "contentHash": "de569faf9e1b74f060d324a15c7c2d498cf9818bf8b925655011b3af2a316be1"
   },
   "local": {
     "notes": "",
@@ -280,6 +286,191 @@
         },
         "id": "person--glynmor--person-f1b4fd4f",
         "age": 31
+      },
+      {
+        "id": "person--glynmor--person-f1b4fd4f",
+        "name": "Ilar Glynmor",
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-01.png",
+                "label": "Redend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-02.png",
+                "label": "Amüsiert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-03.png",
+                "label": "Nachdenklich"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-04.png",
+                "label": "Misstrauisch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-05.png",
+                "label": "Überrascht"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-06.png",
+                "label": "Missbilligend"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-07.png",
+                "label": "Entschlossen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-08.png",
+                "label": "Verärgert"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-09.png",
+                "label": "Ahnungslos"
+              }
+            ],
+            "createdAt": "2026-12-28T18:55:17.000Z",
+            "updatedAt": "2026-12-28T18:55:17.000Z"
+          },
+          {
+            "id": "set-10",
+            "name": "Erklären, Nachfragen und Befragen",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-01.png",
+                "label": "Erläutern"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-02.png",
+                "label": "Präzisieren"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-03.png",
+                "label": "Nachhaken"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-04.png",
+                "label": "Rückfrage"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-05.png",
+                "label": "Schrittweise"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-06.png",
+                "label": "Folgen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-07.png",
+                "label": "Verstanden?"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-08.png",
+                "label": "Widerspruch"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-09.png",
+                "label": "Fazit"
+              }
+            ],
+            "createdAt": "2026-12-28T18:55:17.000Z",
+            "updatedAt": "2026-12-28T18:55:17.000Z"
+          },
+          {
+            "id": "set-15",
+            "name": "Angst und Wachsamkeit",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+            "emotes": [
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-01.png",
+                "label": "Aufgeschreckt"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-02.png",
+                "label": "Zurückweichen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-03.png",
+                "label": "Aufhorchen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-04.png",
+                "label": "Zurückblicken"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-05.png",
+                "label": "Schutz suchen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-06.png",
+                "label": "Mut fassen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-07.png",
+                "label": "Panik bändigen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-08.png",
+                "label": "Gefahr abschätzen"
+              },
+              {
+                "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-09.png",
+                "label": "Entwarnung"
+              }
+            ],
+            "createdAt": "2026-12-28T18:55:17.000Z",
+            "updatedAt": "2026-12-28T18:55:17.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-01.png",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-02.png",
+            "label": "Amüsiert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-03.png",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-04.png",
+            "label": "Misstrauisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-05.png",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-06.png",
+            "label": "Missbilligend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-07.png",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-08.png",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-09.png",
+            "label": "Ahnungslos"
+          }
+        ],
+        "emotesOverride": true,
+        "imageSetsOverride": true,
+        "updatedAt": "2026-12-28T18:55:17.000Z"
       }
     ]
   },
@@ -297,12 +488,185 @@
     "aliases": [],
     "archived": false,
     "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
-    "emotes": [],
-    "emotesOverride": false,
-    "imageSetSchemaVersion": 0,
-    "imageSets": [],
-    "activeImageSetId": "",
-    "imageSetsOverride": false,
+    "emotes": [
+      {
+        "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-01.png",
+        "label": "Redend"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-02.png",
+        "label": "Amüsiert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-03.png",
+        "label": "Nachdenklich"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-04.png",
+        "label": "Misstrauisch"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-05.png",
+        "label": "Überrascht"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-06.png",
+        "label": "Missbilligend"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-07.png",
+        "label": "Entschlossen"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-08.png",
+        "label": "Verärgert"
+      },
+      {
+        "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-09.png",
+        "label": "Ahnungslos"
+      }
+    ],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-01.png",
+            "label": "Redend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-02.png",
+            "label": "Amüsiert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-03.png",
+            "label": "Nachdenklich"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-04.png",
+            "label": "Misstrauisch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-05.png",
+            "label": "Überrascht"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-06.png",
+            "label": "Missbilligend"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-07.png",
+            "label": "Entschlossen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-08.png",
+            "label": "Verärgert"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-01-09.png",
+            "label": "Ahnungslos"
+          }
+        ],
+        "createdAt": "2026-12-28T18:55:17.000Z",
+        "updatedAt": "2026-12-28T18:55:17.000Z"
+      },
+      {
+        "id": "set-10",
+        "name": "Erklären, Nachfragen und Befragen",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-01.png",
+            "label": "Erläutern"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-02.png",
+            "label": "Präzisieren"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-03.png",
+            "label": "Nachhaken"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-04.png",
+            "label": "Rückfrage"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-05.png",
+            "label": "Schrittweise"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-06.png",
+            "label": "Folgen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-07.png",
+            "label": "Verstanden?"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-08.png",
+            "label": "Widerspruch"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-10-09.png",
+            "label": "Fazit"
+          }
+        ],
+        "createdAt": "2026-12-28T18:55:17.000Z",
+        "updatedAt": "2026-12-28T18:55:17.000Z"
+      },
+      {
+        "id": "set-15",
+        "name": "Angst und Wachsamkeit",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+        "emotes": [
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-01.png",
+            "label": "Aufgeschreckt"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-02.png",
+            "label": "Zurückweichen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-03.png",
+            "label": "Aufhorchen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-04.png",
+            "label": "Zurückblicken"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-05.png",
+            "label": "Schutz suchen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-06.png",
+            "label": "Mut fassen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-07.png",
+            "label": "Panik bändigen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-08.png",
+            "label": "Gefahr abschätzen"
+          },
+          {
+            "img": "/AleriaAlmanach/assets/glynmor/avatars/ilar-glynmor/ilar-glynmor-set-15-09.png",
+            "label": "Entwarnung"
+          }
+        ],
+        "createdAt": "2026-12-28T18:55:17.000Z",
+        "updatedAt": "2026-12-28T18:55:17.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
     "biography": {
       "schema": "aleria.biography-module",
       "schemaVersion": 1,
