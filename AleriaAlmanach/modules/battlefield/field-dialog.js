@@ -485,7 +485,7 @@ export function openField(options) {
         state.tool = state.policy ? (state.policy.centered ? 'target' : 'aim') : state.ranged ? 'target' : 'walk';
       }
       if (action?.startsWith('zoom-')) {
-        zoom = Math.max(.5, Math.min(2.5, zoom + (action === 'zoom-in' ? .25 : -.25)));
+        zoom = Math.max(minZoom, Math.min(2.5, zoom + (action === 'zoom-in' ? .25 : -.25)));
         board.style.setProperty('--zoom', zoom);
         return;
       }
@@ -526,6 +526,13 @@ export function openField(options) {
   document.body.append(root);
   root.showModal();
   const viewport = board.parentElement;
+  // Open illustrated scene plans with both entrances visible. The normal
+  // token-focused zoom is unchanged during a player's movement or attack.
+  if (options.fitPlan && viewport.clientWidth && viewport.clientHeight) {
+    zoom = Math.min(1, viewport.clientWidth / board.offsetWidth, viewport.clientHeight / board.offsetHeight);
+    board.style.setProperty('--zoom', zoom);
+  }
+  const minZoom = Math.min(.5, zoom);
   function centreViewport() {
     const focus = state.policy && view.aim || tokenFor(view.map, state.selected);
     const pos = shotFocus(view,board,viewport) || (focus && centre(focus,view.map));

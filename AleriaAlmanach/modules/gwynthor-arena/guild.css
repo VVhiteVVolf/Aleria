@@ -1,0 +1,127 @@
+/* Freigestellte Rüstungen und Kaderbüsten brauchen den ganzen Bildausschnitt. */
+.profile-page:has(img[src*="/gwynthor-arena/gilde/"]) {
+  & .profile-card > img {
+    height: clamp(16rem, 42dvh, 30rem);
+    aspect-ratio: auto;
+    object-fit: contain;
+    object-position: center;
+    background: radial-gradient(ellipse at center, #fff5d5a1, #a7753d26);
+    padding: .55rem;
+    filter: none;
+  }
+
+  &:has(img[src*="/gilde/kader-"]) {
+    & .profile-card > img { height: clamp(9rem, 20cqi, 14rem); }
+    @container module-content (min-width: 860px) {
+      & .module-card-layout-row:has(img[src*="/gilde/portraits/"]) .profile-card > img {
+        height: auto;
+        max-height: min(60dvh, 32rem);
+        aspect-ratio: 2 / 3;
+      }
+    }
+    & .profile-card > img[src*="/gilde/portraits/"] {
+      height: auto;
+      max-height: min(60dvh, 32rem);
+      aspect-ratio: 2 / 3;
+      padding: 0;
+      background: transparent;
+    }
+    & .profile-card-banner { text-wrap: balance; }
+  }
+}
+
+.hierarchy-node-portrait img[src*="/gwynthor-arena/gilde/"] {
+  object-fit: contain;
+  object-position: center;
+}
+
+.hierarchy-node-portrait img[src*="/gilde/portraits/"] {
+  object-fit: cover;
+  object-position: center 12%;
+}
+
+/* Auch große Ränge brechen innerhalb der Galerie um. */
+.hierarchy-page:has([data-hierarchy-tree-id="kader-gwynthor"]) {
+  & :is(.hierarchy-chart-panels, .hierarchy-tree-panel, .hierarchy-chart, .hierarchy-chart-level, .hierarchy-level-nodes) {
+    min-width: 0;
+    width: 100%;
+  }
+  & .hierarchy-level-nodes {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, calc(7.5rem * var(--hierarchy-chart-scale))), 1fr));
+  }
+  & .hierarchy-chart { gap: .75rem; }
+  & .hierarchy-group-start { margin-top: 0; padding-top: .75rem; }
+}
+
+.hierarchy-node-dialog:has(img[src*="/gilde/portraits/"]) {
+  width: min(45rem, calc(100vw - 1.25rem));
+  & .hierarchy-node-dialog-body.has-portrait {
+    grid-template-columns: minmax(0, 55%) minmax(0, 1fr);
+    align-items: center;
+  }
+  & .hierarchy-node-dialog-portrait img {
+    max-height: 68dvh;
+    aspect-ratio: 2 / 3;
+    object-fit: contain;
+  }
+  & .hierarchy-node-dialog-body .hierarchy-node-dialog-copy { contain: none; align-self: center; }
+  @media (max-width: 560px) {
+    & .hierarchy-node-dialog-body.has-portrait { grid-template-columns: minmax(0, 1fr); }
+    & .hierarchy-node-dialog-profile { width: min(100%, 38dvh); justify-self: center; }
+  }
+}
+
+/* Für die Stadtvereine steht in der Statusspalte die Duell-Differenz. */
+.tleague-table:has(img[src*="/gwynthor-arena/gilde/"]) {
+  & .tleague-status {
+    font-size: inherit;
+    background: none;
+    border: 0;
+    box-shadow: none;
+    &::after { content: none; }
+  }
+  & td:nth-child(8) { font-weight: 700; }
+}
+
+@container module-content (max-width: 740px) {
+  .tleague-table-wrap .tleague-table:has(img[src*="/gwynthor-arena/gilde/"]) {
+    min-width: 0;
+    & :is(th, td) {
+      padding: .45rem .15rem;
+      width: auto;
+      position: static;
+      letter-spacing: 0;
+    }
+    & :is(th, td):is(:nth-child(4), :nth-child(5), :nth-child(9)) { display: none; }
+    & td:nth-child(6) { white-space: nowrap; }
+    & .knight { overflow-wrap: anywhere; }
+    @container module-content (max-width: 440px) {
+      & :is(th, td):nth-child(6) { display: none; }
+    }
+  }
+}
+
+.hierarchy-node-dialog-body.has-portrait:has(img[src*="/gilde/kader-"]) .hierarchy-node-dialog-copy {
+  contain: none;
+}
+
+/* Die Mannschaftsliste im Rangdialog nutzt die Breite für Namen und Waffen. */
+.hierarchy-node-dialog-body.has-portrait:has(.hierarchy-node-info):has(img[src*="/gilde/kader-"]) {
+  grid-template-columns: minmax(0, 1fr);
+
+  & .hierarchy-node-dialog-profile {
+    display: grid;
+    grid-template-columns: minmax(5rem, 27%) minmax(0, 1fr);
+    gap: .75rem;
+  }
+
+  & .hierarchy-node-dialog-copy { contain: none; }
+  & .hierarchy-node-info { table-layout: auto; }
+}
+
+@media (max-width: 520px) {
+  .hierarchy-node-dialog-body.has-portrait:has(.hierarchy-node-info):has(img[src*="/gilde/kader-"]) .hierarchy-node-dialog-profile {
+    grid-template-columns: minmax(0, 1fr);
+    & .hierarchy-node-dialog-portrait { width: 7rem; justify-self: center; }
+  }
+}

@@ -210,15 +210,14 @@ function getTournamentRounds(tournament) {
   return labels.map((label, roundIndex) => {
     const matches = [];
     const scoreRow = data.scores[roundIndex] || [];
+    const pending = index => ({ pending: true, name: 'Noch offen', title: `Sieger aus ${labels[roundIndex - 1]} ${index + 1}` });
     for (let i = 0; i < pool.length; i += 2) {
-      const left = pool[i] || sanitizeTournamentParticipant({}, i);
-      const right = pool[i + 1] || sanitizeTournamentParticipant({}, i + 1);
-      const scores = scoreRow[i / 2] || [null, null];
-      const leftScore = scores[0];
-      const rightScore = scores[1];
-      const leftWins = leftScore != null && rightScore != null ? Number(leftScore) >= Number(rightScore) : true;
-      const winner = leftWins ? left : right;
-      matches.push({ left, right, leftScore, rightScore, winner });
+      const left = pool[i], right = pool[i + 1];
+      // Scores in later rounds only apply once both entrants are known.
+      const [leftScore, rightScore] = left && right ? scoreRow[i / 2] : [null, null];
+      const decided = leftScore != null && rightScore != null && leftScore !== rightScore;
+      const winner = decided ? (leftScore > rightScore ? left : right) : null;
+      matches.push({ left: left || pending(i), right: right || pending(i + 1), leftScore, rightScore, winner });
     }
     pool = matches.map(match => match.winner);
     return { label, matches };
@@ -231,7 +230,7 @@ function buildTournamentFighter(person, score) {
   const marks = String(person.marks || '').trim();
   return `
     <div class="tournament-fighter">
-      ${avatar ? `<img class="tournament-avatar" src="${avatar}" alt="${escapeHtml(person.name)}" loading="lazy" decoding="async">` : `<div class="tournament-avatar placeholder">${getInitialChar(person.name)}</div>`}
+      ${avatar ? `<img class="tournament-avatar" src="${avatar}" alt="${escapeHtml(person.name)}" loading="lazy" decoding="async">` : `<div class="tournament-avatar placeholder">${person.pending ? '?' : escapeHtml(getInitialChar(person.name))}</div>`}
       <div class="tournament-fighter-main">
         <div class="tournament-name">${escapeHtml(person.name || 'Unbenannt')}</div>
         <div class="tournament-title">${escapeHtml(person.title || person.house || '')}</div>
@@ -264,6 +263,7 @@ function buildTournamentPage(page, entry, pageIndex, total) {
   const nav = buildNav(page, pageIndex, total);
   const data = sanitizeTournamentData(page.tournament || {});
   const rounds = getTournamentRounds(data);
+  const currentRound = rounds.find(round => round.matches.some(match => !match.winner)) || rounds.at(-1);
   const heraldAvatar = sanitizeImageSrc(data.heraldAvatar || '');
   const bottomImage = sanitizeImageSrc(data.bottomImage || page.image || '');
   const infoRows = [
@@ -278,7 +278,7 @@ function buildTournamentPage(page, entry, pageIndex, total) {
     ${nav}
     <div class="tournament-page">
       <div class="tournament-main">
-        <div class="tournament-round-title">✦ ${escapeHtml(rounds[0]?.label || 'Turnier')} ✦</div>
+        <div class="tournament-round-title">✦ ${escapeHtml(currentRound?.label || 'Turnier')} ✦</div>
         <div class="tournament-bracket" style="--round-count:${rounds.length};">
           ${rounds.map((round, roundIndex) => `
             <div class="tournament-round" style="--round-index:${roundIndex};">
@@ -360,6 +360,7 @@ function buildTournamentLeagueNoteList(items = [], className = '') {
 function buildTournamentLeaguePage(page, entry, pageIndex, total) {
   const nav = buildNav(page, pageIndex, total);
   const data = sanitizeTournamentLeagueData(page.tournamentLeague || {});
+  const rules = sanitizeContentHtml(page.description || '').trim();
   const crest = sanitizeImageSrc(entry.symbol || page.image || data.featuredCrest || '');
   const standings = data.standings.map(row => `
     <tr>
@@ -379,19 +380,20 @@ function buildTournamentLeaguePage(page, entry, pageIndex, total) {
       <div class="tleague-fighters">
         <div class="tleague-fighter">
           ${buildTournamentLeagueImage(match.leftPortrait, 'tleague-fighter-portrait', getInitialChar(match.leftName), match.leftName)}
-          ${buildTournamentLeagueImage(match.leftCrest, 'tleague-fighter-crest', '◆', match.leftHouse)}
+          ${match.leftCrest && match.leftCrest === match.leftPortrait ? '' : buildTournamentLeagueImage(match.leftCrest, 'tleague-fighter-crest', '◆', match.leftHouse)}
           <strong>${escapeHtml(match.leftName)}</strong>
           <span>${escapeHtml(match.leftHouse)}</span>
         </div>
         <div class="tleague-versus">${escapeHtml(data.matchupVersusLabel || 'VS.')}</div>
         <div class="tleague-fighter">
           ${buildTournamentLeagueImage(match.rightPortrait, 'tleague-fighter-portrait', getInitialChar(match.rightName), match.rightName)}
-          ${buildTournamentLeagueImage(match.rightCrest, 'tleague-fighter-crest', '◆', match.rightHouse)}
+          ${match.rightCrest && match.rightCrest === match.rightPortrait ? '' : buildTournamentLeagueImage(match.rightCrest, 'tleague-fighter-crest', '◆', match.rightHouse)}
           <strong>${escapeHtml(match.rightName)}</strong>
           <span>${escapeHtml(match.rightHouse)}</span>
         </div>
       </div>
       ${match.type ? `<div class="tleague-match-type">${escapeHtml(match.type)}</div>` : ''}
+      ${match.lineup ? `<details class="tleague-lineup"><summary>Aufstellung ansehen</summary><div>${escapeHtml(match.lineup)}</div></details>` : ''}
     </article>`).join('');
   const locationImage = sanitizeImageSrc(data.locationImage || '');
   const sym = entry.symbol ? `<img class="modal-symbol" src="${sanitizeImageSrc(entry.symbol)}" alt="" loading="lazy" decoding="async">` : '';
@@ -413,11 +415,14 @@ function buildTournamentLeaguePage(page, entry, pageIndex, total) {
         <div class="tleague-round-block">
           <strong>${escapeHtml(data.round)}</strong>
           <span>${escapeHtml(data.nextDate)}</span>
-          ${data.rulesLabel ? `<button type="button">${escapeHtml(data.rulesLabel)}</button>` : ''}
         </div>
       </header>
       <div class="tleague-body">
         <main class="tleague-main">
+          ${data.rulesLabel && rules ? `<details class="tleague-rules">
+            <summary>${escapeHtml(data.rulesLabel)}</summary>
+            <div>${rules}</div>
+          </details>` : ''}
           <section class="tleague-table-section">
             <h3>${escapeHtml(data.tableTitle)}</h3>
             <div class="tleague-table-wrap">

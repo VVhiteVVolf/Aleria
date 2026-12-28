@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-28",
+  "active": {
+    "id": "arena-v2",
+    "destination": "AleriaAlmanach/assets/kampfkarte/gwynthor-arena-v2.webp",
+    "width": 1536,
+    "height": 1024,
+    "conversion": "ffmpeg -c:v libwebp -quality 95 -compression_level 6",
+    "threadId": "gwynthor-kampfarena::session:gwynthor-arena-kampfflaeche",
+    "sha256": "59229065f19c27d9bea875d78454a296e75d3f3b0bc23ebb11467848580e4138"
+  }
+}

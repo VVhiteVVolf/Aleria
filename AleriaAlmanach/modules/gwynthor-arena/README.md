@@ -1,38 +1,40 @@
-# Kampfarena von Gwynthor
+# Kampfarena und Kämpfergilde von Gwynthor
 
-Lokaler Entwurf vom 17. Oktober 2026. Auf ausdrücklichen Nutzerwunsch **noch nicht pushen oder deployen**.
+Die dreizehn Reiter gehören zu einem einzigen Archiveintrag unter `gwynthor-kampfarena`.
 
-Vier Inhaltsseiten verwenden die vorhandenen Story- und Sitzungsvorlagen:
+## Aufbau und Quellen
 
-1. Kurze Einordnung: städtisches Eigentum / Haus Draig, Überlassung an die Kämpfergilde und wechselnde Nutzung.
-2. Sandfläche und Tore als interaktive Szene; die wichtigsten Gildenregeln und Kampfkennfarben stehen im Szenenkopf.
-3. Tribünen als eigene interaktive Szene, einschließlich gedecktem Ehrenplatz.
-4. Kämpferräume als interaktive Szene: Umkleiden, Ausrüstungsausgabe, Vorbereitung und erste Versorgung.
+`arena-module.mjs` setzt die Übersicht, die drei Szenen aus `arena-scenes.mjs` und die neun Gildenseiten aus `guild-pages.mjs` zusammen. Die bisherigen Szenen behalten ihre Position und ihre Kommentarschlüssel. Einleitungen lassen sich einklappen, ohne den Kommentarbereich neu zu laden. Vorhandene gespeicherte Modulakten haben weiter Vorrang vor den eingebauten Daten.
 
-Die gemeinsame Kommentarseite wird automatisch angehängt. Alle Seiten haben stabile, sprechende Kommentarschlüssel. Die Einleitungen lassen sich über „Einleitung einklappen“ in der gemeinsamen Sitzungsvorlage schließen und wieder anzeigen; Titel und Szenenwerkzeuge bleiben dabei sichtbar. Das native Aufklappelement verändert weder Kommentare noch den laufenden Kommentarfaden und benötigt keinen zusätzlichen globalen Zustand.
+Die beiden unveränderten HTML-Tabellen unter `sources/` beschreiben die Kämpfergilde und den Hochbund des Herion. Alle Vereine behalten ihre Rüstung und ihren Wappenrock. Die Heimkämpfer betreten die Arena rechts, die Gäste links. Der Schlüssel `gwynthor-gilde-farben` bleibt beim Reiter „Kämpfer“ für bestehende Kommentare erhalten. Die Verwaltung ist als Ämterfolge angelegt, die Stelleninhaber sind offen.
 
-Auf Mobilgeräten sind die Werkzeugleisten in einem eigenen, per Tastatur erreichbaren Scrollbereich auf höchstens 40 % der Szeneninhaltshöhe begrenzt. Dadurch verdrängen umgebrochene Leisten den Kommentarbereich nicht; die Kommentare gewinnen auch dort beim Einklappen der Einleitung Platz.
+Die Hauschronik des [Hauses Draig](../../../Familien%20Häuser%20und%20Clans/Estryll/Cenyr/Celtigerns_Wacht/Haus_Draig/haus.content.mjs) und Celtigerns Porträt liefern die Motive des Vereinszeichens. Name, Kader, Rivalen und Spielplan sind lokale Ausgestaltung. Rhonwens Schilde greifen die verschleierte Frau aus dem [Herrschaftsbanner](../../../Stammbäume/assets/images/regions/rhonwens-traenen.png) auf. Der [Bildbeleg der Vereine](../../docs/art/gwynthor-kaempfergilde-20261228/generation-receipts.json) dokumentiert die aktiven WebP-Dateien. Die Originale, Referenzen und Prompts bleiben im lokalen Bildarchiv.
 
-Es gibt keine neuen Personen, Betreiberbiografie, Waren, Preise oder eigene Kampfmechanik. Gildenregeln beschreiben ausschließlich Gildenwettkämpfe und ändern keine bestehenden Kämpfe oder Ressourcen. Die allgemeine Vorlage kennt Schlachtpatrone und Schlachtmatronen; für Gwynthor bleibt nach der aktuellen Nutzervorgabe die örtliche Gilde als Institution zuständig, ohne eine solche Figur anzulegen.
+## Kader und Wettbewerb
 
-## Quellen und Ausgestaltung
+- `guild-roster.mjs` enthält die Rufnamen der 18 Drachen nach Rang und die zwölf freien Plätze. `guild-hierarchy.mjs` liest dieselben Mitglieder für die Rangübersicht und die Waffendetails.
+- `guild-rivals.mjs` enthält die drei weiteren Vereine und deren Aufstellungen. Die vier Vereine teilen sich das Ligaregister. Sie erhalten keine weiteren Archivkarten.
+- `guild-league.mjs` erzeugt sechs Spieltage und zwölf Begegnungen. Fünf Kämpfer treten pro Verein in Einzelduellen an. Drei weitere reisen als Ersatz mit, je einer pro Rang. Die Vorschläge rotieren innerhalb des Rangs. Sie legen keine Kampfakte oder Spielstände an.
+- `guild-gallery.mjs` zeigt alle vier Vereine. Nur Nerys hat ein freigeschaltetes Porträt. `guild-identity.js` ordnet allen übrigen Kämpfern und freien Plätzen die jeweilige Vereins- und Rangsilhouette zu.
+- `guild-season.mjs` führt die Einzelduelle der ersten vier Spieltage. Der Builder berechnet Endstände und Tabelle nach Punkten, Differenz und Duellsiegen. Der Stand vom 9. Lichtkehr 1740 vor den Abendkämpfen ist eine feste Simulation. Die Chronik in `guild-competitions.mjs` bei Änderungen der Ergebnisse mitprüfen.
+- Der aktuelle Pokal läuft parallel mit neun Meistern der Vorsaison. Die Qualifikation ist im Heroldsbericht festgehalten. Der Turnierbaum ab dem Viertelfinale übernimmt Sieger erst bei entschiedenen Duellen. Die vorläufigen Vereinszeichen der acht anderen Hauptstädte stammen aus `guild-cenyr-clubs.mjs`. Die Siegerliga auf dem Kontinent ist ein eigener Wettbewerb.
 
-Die beiden unveränderten HTML-Tabellen aus dem Nutzerauftrag liegen unter `sources/`. Der Hochbund ist bereits als `hochbund-des-herion` im Fraktionsregister vorhanden und wird dorthin verlinkt. Für die Kämpfergilde selbst besteht noch kein eigener Registereintrag; es wird kein unzutreffendes Linkziel erfunden.
+## Kampfkarte
 
-Aus dem Kontext übernommen: Gildenaufsicht durch den Hochbund des Herion, Sport statt Tötung, unverzauberte Arenarüstung, gemeinsamer Waffenpool, Magieverbot mit erlaubter Aura, Ende bei Kapitulation, Schutz der Schiedsrichter, Wettverbot für aktive Kämpfer und die fünf Kennfarben. Die weiteren Liga-, Rang- und Terminregeln bleiben im Originalkontext erhalten. Sie werden nicht ungefragt als neue Spielmechanik implementiert.
+In **Die Arena · Sand und Tore** öffnet **Kampfkarte ansehen** das leere Feld als schreibfreie Vorschau. Die Spielleitung kann über **Karte einrichten** oder in einer Kampfankündigung einen Entwurf anlegen. Erst die Bestätigung übernimmt ihn in die Szene. Vorhandene und deaktivierte Felder behalten Vorrang.
 
-Ovales offenes Rund, steinerne Ränge mit hölzernen Überdachungen, zwei gegenüberliegende Kämpfertore und die Raumausstattung sind szenische Ausgestaltung dieses Entwurfs. Exakte Lage im Stadtgebiet, Baualter, Sitzplatzzahl, Turnierkalender und Personal sind noch offen.
+Der [Bildbeleg der Arena](../../docs/art/gwynthor-arena-20261228/generation-receipts.json) dokumentiert die [aktive zweite Fassung](../../assets/kampfkarte/gwynthor-arena-v2.webp). Der anfängliche Spielmaßstab beträgt zwei Meter pro Feldabstand. Der gesamte Ausschnitt misst etwa 79 × 52,67 m, die freie Sandfläche etwa 67 × 34 m. Die Bewegungsgrenzen folgen der Mauer und der Loge. Bei Änderungen des Bildausschnitts die Geometrie und die Tore in `arena-map.js` prüfen.
 
-## Dateien und Prüfung
+## Bauen und prüfen
 
-- `arena-scenes.mjs`: die drei bespielbaren Orte.
-- `arena-module.mjs`: Einordnung, Modulidentität und Seitenaufbau.
-- `arena-data.js`: generierte lokale Einbindung im Almanach.
-- `../../assets/gwynthor-arena/`: vier Szenenbilder und Bildprotokolle.
-- `../../../Charakter Archiv Exporte/Module/Kampfarena Gwynthor/`: importierbares Paket.
+Der Arena-Builder erzeugt `arena-data.js` und das [Importpaket](../../../Charakter%20Archiv%20Exporte/Module/Kampfarena%20Gwynthor/kampfarena-gwynthor-2026-10-17.json) aus derselben Quelle. Das Vereinszeichen im Stadtregister ist in `../gwynthor-geography/gwynthor-city-sidebar-icons.mjs` hinterlegt.
 
 ```powershell
 node AleriaAlmanach/scripts/build-gwynthor-arena.mjs
 node AleriaAlmanach/scripts/build-gwynthor-arena.mjs --check
+node AleriaAlmanach/scripts/build-gwynthor-geography.mjs --check
+node --test AleriaAlmanach/tests/gwynthor-arena-field.test.mjs AleriaAlmanach/tests/gwynthor-guild-roster.test.mjs AleriaAlmanach/tests/gwynthor-guild-competitions.test.mjs
 node AleriaAlmanach/tests/gwynthor-arena.browser.mjs
+node AleriaAlmanach/tests/gwynthor-guild.browser.mjs
+npm --prefix AleriaAlmanach run check:templates
 ```

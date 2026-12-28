@@ -179,7 +179,7 @@ var AleriaGwynthorGeography = (() => {
     "llethwyn-drei-saiten": `${assets}gwynthor-handwerksfamilien/llethwyn-instruments/branding/schild.webp`,
     "modul-1781474092957": `${assets}krumme-kanne/references/kanne-schild.png`,
     "gwynthorer-theater": `${assets}gwynthor-theater/schild.png`,
-    "gwynthor-kampfarena": icon("gwynthor-kampfarena"),
+    "gwynthor-kampfarena": `${assets}gwynthor-arena/gilde/gildenwappen.webp`,
     "gwynthor-kathedrale-der-neun": icon("gwynthor-kathedrale-der-neun"),
     "gwynthor-badehaus-fontani": icon("gwynthor-badehaus-fontani"),
     "gwynthor-zum-kleinen-durst": icon("gwynthor-zum-kleinen-durst"),

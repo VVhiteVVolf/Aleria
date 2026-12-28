@@ -186,10 +186,7 @@ function sanitizeTournamentData(data = {}) {
     const source = Array.isArray(data.scores?.[roundIndex]) ? data.scores[roundIndex] : [];
     return Array.from({ length: matchCount }, (_, matchIndex) => {
       const pair = Array.isArray(source[matchIndex]) ? source[matchIndex] : [];
-      return [
-        Number.isFinite(Number(pair[0])) ? Number(pair[0]) : null,
-        Number.isFinite(Number(pair[1])) ? Number(pair[1]) : null
-      ];
+      return [getTournamentScoreValue(pair[0]), getTournamentScoreValue(pair[1])];
     });
   });
 
@@ -256,10 +253,11 @@ function sanitizeTournamentLeagueMatchups(items = []) {
       rightName: String(item?.rightName || '').trim(),
       rightHouse: String(item?.rightHouse || '').trim(),
       rightPortrait: String(item?.rightPortrait || '').trim(),
-      rightCrest: String(item?.rightCrest || '').trim()
+      rightCrest: String(item?.rightCrest || '').trim(),
+      lineup: typeof item?.lineup === 'string' ? item.lineup.trim() : ''
     }))
-    .filter(item => item.leftName || item.rightName || item.type || item.leftPortrait || item.rightPortrait)
-    .slice(0, 8);
+    .filter(item => item.leftName || item.rightName || item.type || item.leftPortrait || item.rightPortrait || item.lineup)
+    .slice(0, 12);
 }
 
 function sanitizeTournamentLeagueNotes(items = []) {
@@ -1976,10 +1974,7 @@ function parseTournamentScoresTextarea(text, bracketSize) {
     const chunks = raw.split(',').map(part => part.trim()).filter(Boolean);
     return Array.from({ length: matchCount }, (_, matchIndex) => {
       const nums = String(chunks[matchIndex] || '').split('-').map(part => part.trim());
-      return [
-        Number.isFinite(Number(nums[0])) && nums[0] !== '' ? Number(nums[0]) : null,
-        Number.isFinite(Number(nums[1])) && nums[1] !== '' ? Number(nums[1]) : null
-      ];
+      return [getTournamentScoreValue(nums[0]), getTournamentScoreValue(nums[1])];
     });
   });
 }
@@ -2022,13 +2017,30 @@ function parseTournamentLeagueStandingsTextarea(text) {
 
 function formatTournamentLeagueMatchupsTextarea(items = []) {
   return sanitizeTournamentLeagueMatchups(items)
-    .map(item => [item.label, item.time, item.type, item.leftName, item.leftHouse, item.leftPortrait, item.leftCrest, item.rightName, item.rightHouse, item.rightPortrait, item.rightCrest].join(' | '))
+    .map(item => {
+      const fields = [item.label, item.time, item.type, item.leftName, item.leftHouse, item.leftPortrait,
+        item.leftCrest, item.rightName, item.rightHouse, item.rightPortrait, item.rightCrest];
+      // The legacy editor uses one line per match and pipes between columns.
+      if (item.lineup) fields.push(JSON.stringify(item.lineup).replaceAll('|', '\\u007c'));
+      return fields.join(' | ');
+    })
     .join('\n');
+}
+
+function parseTournamentLeagueLineup(value) {
+  const text = value.trim();
+  if (!text.startsWith('"')) return text;
+  try {
+    return JSON.parse(text);
+  } catch {
+    // Keep partially typed text while the legacy editor updates its preview.
+    return text;
+  }
 }
 
 function parseTournamentLeagueMatchupsTextarea(text) {
   return sanitizeTournamentLeagueMatchups(String(text || '').split(/\r?\n/)
-    .map(line => line.split('|').map(part => part.trim()))
+    .map(line => line.split('|').map((part, index) => index < 11 ? part.trim() : part))
     .filter(parts => parts.some(Boolean))
     .map(parts => ({
       label: parts[0] || '',
@@ -2041,7 +2053,8 @@ function parseTournamentLeagueMatchupsTextarea(text) {
       rightName: parts[7] || '',
       rightHouse: parts[8] || '',
       rightPortrait: parts[9] || '',
-      rightCrest: parts[10] || ''
+      rightCrest: parts[10] || '',
+      lineup: parseTournamentLeagueLineup(parts.slice(11).join('|'))
     })));
 }
 
@@ -2072,7 +2085,7 @@ function parseSimpleLines(text) {
 }
 
 function getTournamentScoreValue(value) {
-  if (value === '' || value == null) return null;
+  if (typeof value !== 'number' && (typeof value !== 'string' || !value.trim())) return null;
   const number = Number(value);
   return Number.isFinite(number) ? number : null;
 }

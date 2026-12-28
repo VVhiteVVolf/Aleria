@@ -33,7 +33,8 @@ const TOURNAMENT_LEAGUE_MATCHUP_FIELDS = [
   ['rightName', 'Rechts: Name', 'text'],
   ['rightHouse', 'Rechts: Haus', 'text'],
   ['rightPortrait', 'Rechts: Portrait-URL', 'url'],
-  ['rightCrest', 'Rechts: Wappen-URL', 'url']
+  ['rightCrest', 'Rechts: Wappen-URL', 'url'],
+  ['lineup', 'Vorgeschlagene Aufstellung (optional)', 'textarea']
 ];
 
 const TOURNAMENT_LEAGUE_NOTE_FIELDS = [

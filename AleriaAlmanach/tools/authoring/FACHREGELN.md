@@ -318,3 +318,7 @@ Für neue Standardköpfe gelten die [Waffen-, Rüstungs- und Schildstandards](..
   und die zuständigen Prüfungen auf aktiven Kampf und Datenversion
   erhalten. Prüfe Schreibumfang und Wiederholung anhand des zuständigen
   Features.
+
+## Kämpfergilden
+
+Alle Vereine behalten bei Heimkämpfen, auf Reisen und in Rangduellen ihre eigenen Wappenröcke und Rüstungen. Heimrecht, Gastrolle, Herausforderung, Titelverteidigung und Kampfgericht legen keine Farben fest. Die Ausrüstung der Kämpfer richtet sich nach dem Rang.

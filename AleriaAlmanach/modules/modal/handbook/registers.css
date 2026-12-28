@@ -106,10 +106,52 @@
     background: var(--module-wash);
     border-color: var(--module-line);
   }
-  & .tleague-matchup-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
+  & :is(.tleague-rules, .tleague-lineup) {
+    margin-bottom: .85rem;
+    & summary {
+      cursor: pointer;
+      width: fit-content;
+      color: var(--handbook-wine);
+      font: 700 1rem/1.35 var(--handbook-display);
+    }
+    & p { margin: .55rem 0; line-height: 1.5; }
+  }
+  & .tleague-lineup {
+    margin: .65rem auto 0;
+    border-top: 1px solid var(--module-line);
+    padding-top: .5rem;
+    & summary { margin-inline: auto; font-size: .88rem; }
+    & div { white-space: pre-line; line-height: 1.4; padding: .7rem .3rem; text-align: center; }
+  }
+  & .tleague-matchup-grid:has(.tleague-lineup) {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    align-items: start;
+  }
+  & .tleague-table { min-width: 43rem; table-layout: auto; }
+  & .tleague-table th { overflow-wrap: normal; letter-spacing: .025em; }
+  & .tleague-matchup-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+  & .tleague-fighters { grid-template-columns: minmax(0, 1fr) max-content minmax(0, 1fr); align-items: start; }
+  & .tleague-versus { white-space: nowrap; align-self: center; }
+  & .tleague-fighter-crest { top: .25rem; bottom: auto; left: .25rem; background: var(--module-paper-raised); }
+  & .tleague-fighter-portrait { object-fit: contain; display: block; }
+  & .tournament-score { grid-column: -2; }
+  & .tournament-bracket { min-height: min(100% - 3rem, 32rem); }
+  & .tournament-fighter { min-height: 3.8rem; }
+  & .tournament-fighter-main { padding-inline-start: .65rem; }
+  & :is(.tournament-name, .tournament-title) { white-space: normal; font-size: .85rem; }
+  & .tournament-side-title { hyphens: auto; }
   & .tleague-fighter :is(strong, span) { white-space: normal; overflow-wrap: anywhere; }
   & .tleague-table th { background: var(--hb-cover); color: var(--handbook-light); }
 }
+@container module-content (max-width: 520px) {
+  .tournament-main .tournament-bracket {
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+    gap: 1.2rem;
+  }
+  .tournament-match::after { display: none; }
+}
+
 /* Keep rank and name in view while comparing the remaining columns. */
 @container module-content (max-width: 980px) {
   .tleague-table-wrap .tleague-table {

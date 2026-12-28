@@ -1,5 +1,5 @@
 @import url('../../shared/handbook/handbook-ornaments.css');
-@import url('./combat-encounter-report.css?v=20261220-kampfbericht-v1');
+@import url('./combat-encounter-report.css?v=20261228-kampfkarte-v2');
 @import url('./combat-encounter-summary.css?v=20261220-kampfbericht-v1');
 
 .combat-encounter-card{width:min(980px,94vw);max-height:92vh;display:flex;flex-direction:column;background: var(--hb-paper);color: var(--handbook-ink);border: 5px solid transparent; border-image: var(--hb-frame); box-sizing: border-box; border-radius: 0}

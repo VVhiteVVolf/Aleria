@@ -3350,7 +3350,7 @@
     },
     {
       "id": "gwynthor-kampfarena",
-      "title": "Kampfarena von Gwynthor"
+      "title": "Kampfarena und Kämpfergilde von Gwynthor"
     },
     {
       "id": "gwynthor-kathedrale-der-neun",
@@ -7355,27 +7355,52 @@
     },
     {
       "id": "gwynthor-kampfarena",
-      "title": "Kampfarena von Gwynthor",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor",
       "moduleId": "gwynthor-kampfarena"
     },
     {
       "id": "gwynthor-kampfarena::page:gwynthor-arena-einordnung",
-      "title": "Kampfarena von Gwynthor · Die Kampfarena von Gwynthor",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor · Die Kampfarena von Gwynthor",
       "moduleId": "gwynthor-kampfarena"
     },
     {
       "id": "gwynthor-kampfarena::session:gwynthor-arena-kampfflaeche",
-      "title": "Kampfarena von Gwynthor · Die Arena · Sand und Tore",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor · Die Arena · Sand und Tore",
       "moduleId": "gwynthor-kampfarena"
     },
     {
       "id": "gwynthor-kampfarena::session:gwynthor-arena-tribuenen",
-      "title": "Kampfarena von Gwynthor · Die Tribünen · Über dem Rund",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor · Die Tribünen · Über dem Rund",
       "moduleId": "gwynthor-kampfarena"
     },
     {
       "id": "gwynthor-kampfarena::session:gwynthor-arena-kaempferraeume",
-      "title": "Kampfarena von Gwynthor · Die Kämpferräume · Vor dem Aufruf",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor · Die Kämpferräume · Vor dem Aufruf",
+      "moduleId": "gwynthor-kampfarena"
+    },
+    {
+      "id": "gwynthor-kampfarena::page:gwynthor-gilde-verein",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor · Celtigerns Drachen",
+      "moduleId": "gwynthor-kampfarena"
+    },
+    {
+      "id": "gwynthor-kampfarena::page:gwynthor-gilde-verwaltung",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor · Arenaverwaltung",
+      "moduleId": "gwynthor-kampfarena"
+    },
+    {
+      "id": "gwynthor-kampfarena::page:gwynthor-gilde-raenge",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor · Ränge der Kämpfergilde",
+      "moduleId": "gwynthor-kampfarena"
+    },
+    {
+      "id": "gwynthor-kampfarena::page:gwynthor-gilde-kader",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor · Stadtkader",
+      "moduleId": "gwynthor-kampfarena"
+    },
+    {
+      "id": "gwynthor-kampfarena::page:gwynthor-gilde-farben",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor · Kämpfer",
       "moduleId": "gwynthor-kampfarena"
     },
     {

@@ -3,7 +3,8 @@ import { fieldPins } from './field-elements.js';
 import { escapeCombatHtml as esc } from '../combat/ui/combat-presentation-markup.js';
 import { getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
 import { deriveSceneItems } from '../scene-items/scene-items-model.js';
-import { createField, fieldFromHistory, assignRoster, readField } from './field-state.js';
+import { createSceneField, hasScenePlan, isScenePlan } from './field-scene-templates.js';
+import { fieldFromHistory, assignRoster, readField } from './field-state.js';
 import { trainingYard } from './field-editor.js';
 import { openField } from './field-dialog.js';
 
@@ -15,9 +16,10 @@ const button = (op, text, id = '') => `<button type="button" data-combat-encount
 export function fieldButtons(history, encounter, threadId) {
   if (!String(threadId).includes('::session:')) return '';
   const map = fieldFromHistory(history, encounter);
-  if (!map?.enabled && !mayEdit()) return '';
+  const preview = !map && hasScenePlan(threadId);
+  if (!preview && !map?.enabled && !mayEdit()) return '';
   return `<div class="bf-controls">
-    ${map?.enabled ? button('view-field', 'Schlachtfeld', threadId) : ''}
+    ${preview || map?.enabled ? button('view-field', preview ? 'Kampfkarte ansehen' : 'Schlachtfeld', threadId) : ''}
     ${mayEdit()?button('session-access','Spielleitung',threadId):''}
     ${mayEdit() ? button('edit-field', map ? 'Karte bearbeiten' : 'Karte einrichten', threadId) : ''}</div>`;
 }
@@ -46,10 +48,15 @@ export function manageFieldSession(threadId){
 export async function showSceneField(threadId, edit) {
   if (threadId !== globalThis.getCurrentCommentThreadId?.() || edit && !mayEdit()) return;
   const history = historyFor(threadId), encounter = getActiveCombatEncounter(history);
-  const map = fieldFromHistory(history, encounter) || (edit ? {...createField(),movement:'free'} : null);
+  const map = fieldFromHistory(history, encounter) || (edit ? createSceneField(threadId) : null);
+  if (!edit && !map && hasScenePlan(threadId)) {
+    // A standalone preview has no session, inventory, subscription or save callback.
+    openField({ map: createSceneField(threadId), fitPlan: true });
+    return;
+  }
   if (!edit && !map?.enabled) return;
   if(edit&&!await mayOpenDirectorView(threadId,map))return;
-  openField({ ...sceneView(history, encounter, map), edit,
+  openField({ ...sceneView(history, encounter, map), edit, fitPlan: isScenePlan(threadId, map),
     watch: edit ? null : update => watchScene(threadId, update),
     applyLabel: 'Karte speichern',
     async onApply(battlefield) {
@@ -100,7 +107,7 @@ export function setupField(root, draft, participants, draig, refresh) {
   const history = historyFor(draft.threadId);
   const saved=fieldFromHistory(history,draft.encounter);
   const current = draft.battlefield || saved;
-  const map = draig ? {...trainingYard(current?.revision),movement:'free'} : readField(current || {...createField(),movement:'free'});
+  const map = draig ? {...trainingYard(current?.revision),movement:'free'} : readField(current || createSceneField(draft.threadId));
   const selected = participants();
   if(draft.operation==='add')selected.unshift(...draft.encounter.participants.values());
   if (draig) {
@@ -115,7 +122,7 @@ export function setupField(root, draft, participants, draig, refresh) {
   }
   assignRoster(map, selected);
   const newIds=new Set(selected.map(p=>p.actorId).filter(id=>!saved?.tokens.some(t=>t.id===id)));
-  openField({ map, edit: true, newIds,participants: selected, actors: actors(), items: deriveSceneItems(history), applyLabel: 'Zur Ankündigung',
+  openField({ map, edit: true, fitPlan: isScenePlan(draft.threadId, map), newIds, participants: selected, actors: actors(), items: deriveSceneItems(history), applyLabel: 'Zur Ankündigung',
     onApply(battlefield) {
       draft.battlefield = battlefield;
       if (draig) draigRoster(root, draft.candidates);

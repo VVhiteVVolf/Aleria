@@ -216,12 +216,14 @@
 }
 @media (max-width: 660px) {
   .combat-encounter-event { width: 100%; }
-  .combat-encounter-active-panel { padding: .3rem .6rem; gap: .32rem; flex-wrap: nowrap; }
+  .combat-encounter-active-panel { padding: .3rem .6rem; gap: .32rem; }
   .combat-encounter-active-panel small { font-size: .72rem; letter-spacing: .04em; }
   .combat-encounter-active-panel strong { font-size: 1rem; }
   .combat-encounter-active-panel summary { gap: .35rem; }
   .combat-encounter-active-panel .combat-encounter-actions { flex: none; gap: .3rem; }
-  .combat-encounter-active-panel button { width: 2.45rem; height: 2.45rem; padding: 0; background: var(--hb-key-light); border: 0; }
-  .combat-encounter-active-panel button span { display: none; }
+  .combat-encounter-active-panel .combat-encounter-actions button { width: 2.45rem; height: 2.45rem; padding: 0; background: var(--hb-key-light); border: 0; }
+  .combat-encounter-active-panel .combat-encounter-actions button span { display: none; }
+  .combat-encounter-active-panel .bf-controls { max-width: 100%; gap: .3rem; }
+  .combat-encounter-active-panel .bf-controls button { min-height: 2.45rem; max-width: 100%; white-space: normal; }
   .combat-encounter-active-panel details[open] p { max-height: 3em; }
 }

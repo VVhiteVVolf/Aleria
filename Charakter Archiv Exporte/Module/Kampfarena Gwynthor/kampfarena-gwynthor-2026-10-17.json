@@ -19,9 +19,9 @@
     },
     "entry": {
       "id": "gwynthor-kampfarena",
-      "title": "Kampfarena von Gwynthor",
-      "subtitle": "Sand, Ränge und große Auftritte · Ein Schauplatz der Stadt",
-      "type": "Arena · Schauplatz",
+      "title": "Kampfarena und Kämpfergilde von Gwynthor",
+      "subtitle": "Celtigerns Drachen · Stadtverein in Celtigerns Wacht",
+      "type": "Arena · Kämpfergilde",
       "category": "Gwynthor · Schauplätze",
       "image": "./assets/gwynthor-arena/scenes/aussenansicht.png",
       "previewImage": "./assets/gwynthor-arena/scenes/aussenansicht.png",
@@ -59,7 +59,7 @@
               "Übungen und Gildenwettkämpfe · Turniere · große Schauspiele"
             ]
           ],
-          "description": "<p>Die Kampfarena gehört der <strong>Stadt Gwynthor und dem Haus Draig</strong>. Sie ist der örtlichen Kämpfergilde zur Nutzung überlassen: Hier wird geübt, hier treten Heimkämpfer gegen Gäste an, und hier verfolgt die Stadt den sportlichen Wettstreit.</p><p>Die Draigs nutzen das Rund zuweilen für eigene Turniere. Auch besonders große Theateraufführungen finden hier Raum, wenn eine gewöhnliche Bühne nicht ausreicht. Sandfläche, Tribünen und die Räume unter den Rängen bilden zusammen einen Schauplatz, dessen Leben mit dem jeweiligen Anlass wechselt.</p><p>Die Kämpfergilde steht unter der Aufsicht des <a href=\"../Fraktionen/index.html#fraktion-hochbund-des-herion\">Hochbundes des Herion</a>. Ihre Wettkämpfe folgen einer verbindlichen Ordnung für fairen Kampf, Aufgabe und Versorgung der Verletzten.</p>"
+          "description": "<p>Die Kampfarena gehört der <strong>Stadt Gwynthor und dem Haus Draig</strong>. Sie ist der örtlichen Kämpfergilde zur Nutzung überlassen. Hier trainieren <strong>Celtigerns Drachen</strong> und empfangen die anderen Vereine aus Celtigerns Wacht.</p><p>Die Draigs nutzen das Rund zuweilen für eigene Turniere. Auch besonders große Theateraufführungen finden hier Raum, wenn eine gewöhnliche Bühne nicht ausreicht. Sandfläche, Tribünen und die Räume unter den Rängen bilden zusammen einen Schauplatz, dessen Leben mit dem jeweiligen Anlass wechselt.</p><p>Die Kämpfergilde steht unter der Aufsicht des <a href=\"../Fraktionen/index.html#fraktion-hochbund-des-herion\">Hochbundes des Herion</a>. Ihre Wettkämpfe folgen einer verbindlichen Ordnung für fairen Kampf, Aufgabe und Versorgung der Verletzten.</p>"
         },
         {
           "schemaVersion": 1,
@@ -71,7 +71,7 @@
           "imageFit": "cover",
           "imagePosition": "center",
           "sessionPage": true,
-          "sessionIntro": "<p>Hinter dem geöffneten Gittertor liegt der helle Sand. Auf der gegenüberliegenden Seite wartet der zweite Einlass; darüber steigen die steinernen Zuschauerränge zum offenen Himmel auf. Schritte, ein Ruf und das Anschlagen einer Waffe tragen weit durch das Rund. Am Rand bleibt Raum für Schiedsleute und die Versorgung verletzter Kämpfer.</p><p>Meist gehört die Fläche den Übungen und Wettkämpfen der örtlichen Kämpfergilde. Für Turniere des Hauses Draig wird sie dem jeweiligen Anlass entsprechend hergerichtet; bei besonders großen Theateraufführungen nehmen zeitweilige Spielpodeste und Kulissen den Platz der Kämpfer ein.</p><p><strong>Bei Gildenkämpfen:</strong> Tötung und Magie sind verboten, Auraeinsatz ist erlaubt. Eine Kapitulation beendet den Kampf sofort; Schiedsrichter sind unantastbar. Gekämpft wird mit unverzauberter Arenarüstung, die im Kampf angelegt bleibt, und Waffen aus dem gemeinsamen Waffenpool. Eigene Waffen sind ausgeschlossen. Aktive Kämpfer dürfen nicht wetten.</p><p><strong>Die Farben der Gilde:</strong> Blau kennzeichnet Heimkämpfer, Rot die Gäste, Gelb den Aufsteiger und Schwarz seinen Verteidiger. Schiedsrichter tragen Weiß.</p>",
+          "sessionIntro": "<p>Hinter dem geöffneten Gittertor liegt der helle Sand. Auf der gegenüberliegenden Seite wartet der zweite Einlass; darüber steigen die steinernen Zuschauerränge zum offenen Himmel auf. Schritte, ein Ruf und das Anschlagen einer Waffe tragen weit durch das Rund. Am Rand bleibt Raum für Schiedsleute und die Versorgung verletzter Kämpfer.</p><p>Meist gehört die Fläche den Übungen und Wettkämpfen der örtlichen Kämpfergilde. Für Turniere des Hauses Draig wird sie dem jeweiligen Anlass entsprechend hergerichtet; bei besonders großen Theateraufführungen nehmen zeitweilige Spielpodeste und Kulissen den Platz der Kämpfer ein.</p><p><strong>Bei Gildenkämpfen:</strong> Tötung und Magie sind verboten, Auraeinsatz ist erlaubt. Eine Kapitulation beendet den Kampf sofort; Schiedsrichter sind unantastbar. Gekämpft wird mit unverzauberter Arenarüstung, die im Kampf angelegt bleibt, und Waffen aus dem gemeinsamen Waffenpool. Eigene Waffen sind ausgeschlossen. Aktive Kämpfer dürfen nicht wetten.</p><p><strong>Einzug</strong> · Gwynthors Kämpfer betreten den Sand durch das rechte Tor, die Gäste durch das linke. An den Wappenröcken erkennt das Publikum die Vereine. Auch auf fremdem Sand tragen die Drachen das Zeichen Celtigerns.</p>",
           "sessionHint": "Die Szene im Rund beginnt.",
           "sessionEmptyTitle": "Der Sand ist noch unberührt",
           "sessionEmptyText": "Die Tore stehen bereit. Was heute in die Arena tritt, entscheidet die Szene.",
@@ -111,7 +111,7 @@
           "imageFit": "cover",
           "imagePosition": "center",
           "sessionPage": true,
-          "sessionIntro": "<p>Unter den Rängen liegen die Umkleiden und Vorbereitungsräume der Kämpfer. An langen Bänken werden Riemen nachgezogen und Arenarüstungen geprüft. Getrennte Ablagen halten die ausgegebene Ausrüstung bereit; aus dem Durchgang zum Sand fällt ein schmaler Streifen Tageslicht.</p><p>Ein Wasserbecken, saubere Tücher und eine freie Liege bieten Platz für die erste Versorgung. Hinter einer Tür warten die Gäste auf ihren Aufruf, hinter einer anderen die Kämpfer Gwynthors. Vor dem Gang durch das Gitter bleibt Zeit für ein letztes Wort. Bei einer Theateraufführung dienen die Räume vorübergehend als Garderobe und Wartebereich hinter der Spielfläche.</p>",
+          "sessionIntro": "<p>Unter den Rängen liegen die Umkleiden und Vorbereitungsräume der Kämpfer. An langen Bänken werden Riemen nachgezogen und Arenarüstungen geprüft. Getrennte Ablagen halten die ausgegebene Ausrüstung bereit; aus dem Durchgang zum Sand fällt ein schmaler Streifen Tageslicht.</p><p>Ein Wasserbecken, saubere Tücher und eine freie Liege bieten Platz für die erste Versorgung. Die Kämpfer Gwynthors warten am rechten Tor auf ihren Aufruf, die Gäste am linken Tor. Vor dem Gang durch das Gitter bleibt Zeit für ein letztes Wort. Bei einer Theateraufführung dienen die Räume vorübergehend als Garderobe und Wartebereich hinter der Spielfläche.</p>",
           "sessionHint": "Vor dem Aufruf.",
           "sessionEmptyTitle": "Der nächste Aufruf steht noch aus",
           "sessionEmptyText": "Vom Rund her dringt gedämpfter Hall. Hier kann die Begegnung beginnen.",
@@ -119,6 +119,2203 @@
             "year": null,
             "month": null,
             "day": null
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Celtigerns Drachen",
+          "commentThreadKey": "gwynthor-gilde-verein",
+          "image": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+          "imageWidth": 32,
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "stats": [
+            [
+              "Stadtverein",
+              "Celtigerns Drachen"
+            ],
+            [
+              "Heimstätte",
+              "Kampfarena von Gwynthor"
+            ],
+            [
+              "Stadtkader",
+              "18 Aktive · 12 freie Plätze"
+            ],
+            [
+              "Aufsicht",
+              "Hochbund des Herion"
+            ]
+          ],
+          "description": "<p>Wenn sich in Gwynthor das rechte Tor öffnet, tritt zuerst der goldene Drache in die Sonne. Ihn tragen die Kämpfer der Stadt auf der Brust. Von den Rängen antwortet der Ruf <strong>„Celtigerns Drachen!“</strong></p><p>Die Drachen ehren <strong>Celtigern</strong> als ihren Gründervater. Als er Avallorn verließ, führte sein Weg an die Südküste Cenyrs. Gwynthor wurde zum Sitz seines Hauses. Der Drache im roten Rund hält Celtigerns Schwert. Im Heft sitzt ein roter Stein wie an seinem Stirnreif.</p><p>In der örtlichen Liga messen sich die Drachen mit Abergwint, Castellbryn und Rhosmere. Der Sieger zieht im Folgejahr in den <strong>Pokal von Cenyr</strong> ein. Dort zählen die Drachen zu den stärksten Vereinen. Als Maßstab gilt Talgarth.</p><p>Für die <strong>Siegerliga des Kontinents</strong> beruft die Landesgilde die besten Kämpfer aus ganz Cenyr. Hier können Rivalen aus der heimischen Liga Seite an Seite kämpfen.</p>"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Arenaverwaltung",
+          "commentThreadKey": "gwynthor-gilde-verwaltung",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Arenaverwaltung",
+            "eyebrow": "Kämpfergilde · Gwynthor",
+            "subtitle": "Leitung und Aufsicht",
+            "centerLabel": "Arenaverwaltung",
+            "emblem": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+            "sideImage": "./assets/gwynthor-arena/scenes/aussenansicht.png",
+            "motto": "Kampfarena von Gwynthor",
+            "description": "<p>Die Stadt Gwynthor und das Haus Draig haben der Kämpfergilde die Arena für Training und Wettkämpfe überlassen. Das Haus richtet hier auch eigene Turniere aus.</p>",
+            "detailsTitle": "Zuständigkeiten",
+            "details": [
+              {
+                "label": "Eigentum",
+                "value": "Stadt Gwynthor und Haus Draig"
+              },
+              {
+                "label": "Betrieb",
+                "value": "Örtliche Kämpfergilde"
+              },
+              {
+                "label": "Aufsicht",
+                "value": "Hochbund des Herion"
+              }
+            ],
+            "chartTitle": "Wer entscheidet in der Arena?",
+            "chartIntro": "Die Arenaleitung setzt die Kämpfe an. Auf dem Sand entscheiden die Schiedsrichter des Hochbundes.",
+            "treeDisplayMode": "tabs",
+            "portraitScale": 100,
+            "cardFontScale": 90,
+            "trees": [
+              {
+                "id": "arenaleitung",
+                "label": "Arenaleitung",
+                "parentTreeId": "kaempfergilde",
+                "levels": [
+                  {
+                    "label": "Leitung der Arena von Gwynthor",
+                    "nodes": [
+                      {
+                        "id": "schlachtpatronat",
+                        "title": "Schlachtpatron oder Schlachtmatrone",
+                        "subtitle": "Leitungsamt der örtlichen Kämpfergilde",
+                        "text": "<p>Wer dieses Amt innehat, verantwortet die Verträge der Kämpfer, setzt die Begegnungen an und wacht über die Einhaltung der Gildenordnung.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Aufgaben der Leitung",
+                    "nodes": [
+                      {
+                        "id": "vertraege",
+                        "title": "Gladiatorenverträge",
+                        "subtitle": "Aufnahme und Einsatz",
+                        "text": "<p>Die Arena wirbt neue Talente an. Die Leitung regelt vertraglich, wer für Gwynthor in den Sand tritt.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      },
+                      {
+                        "id": "kampfplanung",
+                        "title": "Kampfplanung",
+                        "subtitle": "Heim- und Auswärtskämpfe",
+                        "text": "<p>Die Leitung stimmt die Begegnungen der Stadtvereine auf den Ligaplan ab. Wer den festgesetzten Termin versäumt, zahlt ein Bußgeld.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "arenabetrieb",
+                "label": "Am Kampftag",
+                "parentTreeId": "arenaleitung",
+                "levels": [
+                  {
+                    "label": "Unter den Rängen",
+                    "nodes": [
+                      {
+                        "id": "ausruestung",
+                        "title": "Ausrüstungsausgabe",
+                        "subtitle": "Rüstung und Waffen",
+                        "text": "<p>Vor dem Aufruf erhalten die Kämpfer eine unverzauberte Arenarüstung und Waffen aus dem gemeinsamen Vorrat. Eigene Waffen bleiben draußen.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      },
+                      {
+                        "id": "vorbereitung",
+                        "title": "Kämpferräume",
+                        "subtitle": "Aufruf und Einzug",
+                        "text": "<p>Heimkämpfer und Gäste bereiten sich getrennt vor. Nach dem Aufruf betreten sie den Sand durch die gegenüberliegenden Tore.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Am Rand der Kampffläche",
+                    "nodes": [
+                      {
+                        "id": "versorgung",
+                        "title": "Heiler und Alchemisten",
+                        "subtitle": "Versorgung der Verletzten",
+                        "text": "<p>Verletzte bekommen am Rand des Runds Hilfe. In den Kämpferräumen stehen eine Liege, Wasser und saubere Tücher bereit.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              },
+              {
+                "id": "kaempfergilde",
+                "label": "Kämpfergilde",
+                "parentTreeId": "hochbund",
+                "levels": [
+                  {
+                    "label": "Verband",
+                    "nodes": [
+                      {
+                        "id": "verband",
+                        "title": "Kämpfergilde",
+                        "subtitle": "Untergilde des Hochbundes",
+                        "text": "<p>Die Gilde gibt den Arenen eine gemeinsame Wettkampfordnung. Sie regelt die Rangduelle und richtet das jährliche Großmeister-Turnier aus.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/gildenwappen.webp"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Landesgilde",
+                    "nodes": [
+                      {
+                        "id": "landesgilde",
+                        "title": "Landesgilde von Cenyr",
+                        "subtitle": "Arenen des Landes",
+                        "text": "<p>Die Landesgilde koordiniert Turniere und Rangaufstiege. Am Saisonende nominiert sie die besten Kämpfer für die Siegerliga.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Stadtverein",
+                    "nodes": [
+                      {
+                        "id": "stadtverein",
+                        "title": "Kämpfergilde von Gwynthor",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p>Die Gilde stellt den Kader der Stadt, nimmt Rekruten auf und tritt mit ihren Kämpfern in der Liga an.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "hochbund",
+                "label": "Hochbund des Herion",
+                "parentTreeId": "",
+                "levels": [
+                  {
+                    "label": "Oberste Wettkampfaufsicht",
+                    "nodes": [
+                      {
+                        "id": "konklave",
+                        "title": "Wettstreitskonklave",
+                        "subtitle": "Dreizehn Stimmen im Hochbund",
+                        "text": "<p>Unter dem Vorsitz des Hochmeisters entscheidet das Konklave vierteljährlich über Regeln, Ehrenkodex und Disziplinarverfahren. Drei Richter der Wolken der Dämmerung wachen über die Reinheit der Regeln.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Regionale Turnierkammer",
+                    "nodes": [
+                      {
+                        "id": "kapitelmeister",
+                        "title": "Kapitelmeister",
+                        "subtitle": "Kapitelhaus des Hochbundes",
+                        "text": "<p>Der Kapitelmeister verantwortet die Durchführung, Prüfung und Weihe regionaler Wettkämpfe. Er betreut die Untergilden, die Prüfung der Talente und das Turnierpersonal.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kampfaufsicht",
+                "label": "Unabhängige Aufsicht",
+                "parentTreeId": "hochbund",
+                "levels": [
+                  {
+                    "label": "Auf dem Sand",
+                    "nodes": [
+                      {
+                        "id": "schiedsrichter",
+                        "title": "Schiedsrichter",
+                        "subtitle": "Unabhängig von der Arenaleitung",
+                        "text": "<p>Die Schiedsrichter des Hochbundes wachen über den Kampf und sind unantastbar. Sobald ein Kämpfer aufgibt, endet der Kampf.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Weitere Aufgaben des Kapitels",
+                    "nodes": [
+                      {
+                        "id": "kaempferpruefung",
+                        "title": "Kämpferprüfer",
+                        "subtitle": "Einstufung",
+                        "text": "<p>Sie prüfen die Talente im Auftrag des Kapitels und entscheiden über die Aufnahme in den regulären Kader.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      },
+                      {
+                        "id": "herolde",
+                        "title": "Herolde",
+                        "subtitle": "Aufruf der Begegnungen",
+                        "text": "<p>Die Herolde rufen die Kämpfer auf und verkünden die Begegnungen vor den Rängen.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              }
+            ],
+            "levels": [],
+            "footerNote": "Offizielle Turniere tragen das Siegel des Hochbundes des Herion."
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Ränge der Kämpfergilde",
+          "commentThreadKey": "gwynthor-gilde-raenge",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Gwynthors Stadtkader",
+            "eyebrow": "Kämpfergilde · Gwynthor",
+            "subtitle": "Rangordnung der Kämpfer",
+            "centerLabel": "Gwynthors Stadtkader",
+            "emblem": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+            "sideImage": "./assets/gwynthor-arena/scenes/kampfflaeche.png",
+            "motto": "Celtigerns Drachen",
+            "description": "<p>Wer in die Arena von Gwynthor aufgenommen wird, beginnt als Rekrut. Die Gilde prüft, wer bereit für die Ligakämpfe ist. Über den Aufstieg zum Champion entscheidet das Rangduell.</p>",
+            "detailsTitle": "Aktive nach Rang",
+            "details": [
+              {
+                "label": "Arenachampions",
+                "value": "Nerys, Sigrun, Geraint"
+              },
+              {
+                "label": "Gildenkämpfer",
+                "value": "Llinos, Nuala, Aygul, Gethin, Carys, Conall, Rhodri, Egil, Tito"
+              },
+              {
+                "label": "Rekruten",
+                "value": "Eifion, Sten, Deiniol, Cadell, Rhosyn, Tadhg"
+              }
+            ],
+            "chartTitle": "Die drei Ränge der Arena",
+            "chartIntro": "Unter „Details“ stehen die Kämpfer jedes Rangs und ihre bevorzugten Waffen.",
+            "treeDisplayMode": "tabs",
+            "portraitScale": 100,
+            "cardFontScale": 90,
+            "trees": [
+              {
+                "id": "stadtraenge",
+                "label": "Ränge in Gwynthor",
+                "levels": [
+                  {
+                    "label": "Höchster Rang",
+                    "nodes": [
+                      {
+                        "id": "champion",
+                        "title": "Arenachampions",
+                        "subtitle": "3 Aktive · 3 Plätze frei",
+                        "text": "<p>Die Champions stehen gemeinsam an der Spitze des Stadtkaders. Verliert ein Champion im Rangduell, übernimmt der Herausforderer den Titel.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-champion.webp",
+                        "details": [
+                          {
+                            "label": "Nerys",
+                            "value": "Rapier und Parierdolch"
+                          },
+                          {
+                            "label": "Sigrun",
+                            "value": "Dreizack"
+                          },
+                          {
+                            "label": "Geraint",
+                            "value": "Großschwert"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Regulärer Kader",
+                    "nodes": [
+                      {
+                        "id": "gildenkaempfer",
+                        "title": "Gildenkämpfer",
+                        "subtitle": "9 Aktive · 3 Plätze frei",
+                        "text": "<p>Gildenkämpfer vertreten die Stadt bei Heim- und Auswärtskämpfen. Sie dürfen einen der Champions zum Rangduell fordern.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+                        "details": [
+                          {
+                            "label": "Llinos",
+                            "value": "Kurzschwert und Buckler"
+                          },
+                          {
+                            "label": "Nuala",
+                            "value": "Kampfstab"
+                          },
+                          {
+                            "label": "Aygul",
+                            "value": "Shamshir"
+                          },
+                          {
+                            "label": "Gethin",
+                            "value": "Langschwert"
+                          },
+                          {
+                            "label": "Carys",
+                            "value": "Einhand-Kriegshammer und Buckler"
+                          },
+                          {
+                            "label": "Conall",
+                            "value": "Speer"
+                          },
+                          {
+                            "label": "Rhodri",
+                            "value": "Hellebarde"
+                          },
+                          {
+                            "label": "Egil",
+                            "value": "Zweihand-Kriegshammer"
+                          },
+                          {
+                            "label": "Tito",
+                            "value": "Kurzschwert und Turmschild"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Einstieg",
+                    "nodes": [
+                      {
+                        "id": "rekrut",
+                        "title": "Rekruten",
+                        "subtitle": "6 Aktive · 6 Plätze frei",
+                        "text": "<p>Die Rekruten üben mit den Waffen der Gilde, lernen die Regeln und bereiten sich auf ihre Prüfung zum Gildenkämpfer vor.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+                        "details": [
+                          {
+                            "label": "Eifion",
+                            "value": "Degen"
+                          },
+                          {
+                            "label": "Sten",
+                            "value": "Handaxt und Rundschild"
+                          },
+                          {
+                            "label": "Deiniol",
+                            "value": "Stahlschwert und Rundschild"
+                          },
+                          {
+                            "label": "Cadell",
+                            "value": "Säbel"
+                          },
+                          {
+                            "label": "Rhosyn",
+                            "value": "Glefe"
+                          },
+                          {
+                            "label": "Tadhg",
+                            "value": "Streitkolben und Rundschild"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "kampffarben",
+                "label": "Rangduell",
+                "levels": [
+                  {
+                    "label": "Zwei Rollen für die Dauer des Rangduells",
+                    "nodes": [
+                      {
+                        "id": "aufsteiger",
+                        "title": "Aufsteiger",
+                        "subtitle": "Herausforderer",
+                        "text": "<p>Ein Gildenkämpfer fordert einen Champion heraus. Gewinnt er, übernimmt er dessen Rang.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "verteidiger",
+                        "title": "Verteidiger",
+                        "subtitle": "Ranginhaber",
+                        "text": "<p>Der Champion verteidigt seinen Platz. Verliert er, kehrt er zu den Gildenkämpfern zurück.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-champion.webp"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "meisterschaften",
+                "label": "Überregionale Titel",
+                "levels": [
+                  {
+                    "label": "Nationale Meisterschaft",
+                    "nodes": [
+                      {
+                        "id": "landestitel",
+                        "title": "Landesgilde von Cenyr",
+                        "subtitle": "Landeschampion und Herions Champion",
+                        "text": "<p>Die Landesgilde vergibt diese Titel bei ihren Meisterschaften. Zum Saisonende wählt sie die Kämpfer aus, die Cenyr auf dem Kontinent vertreten.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Kontinentaler Wettbewerb",
+                    "nodes": [
+                      {
+                        "id": "siegerliga",
+                        "title": "Siegerliga",
+                        "subtitle": "Jährlich",
+                        "text": "<p>Die besten Kämpfer der Landesgilden treten als Vertreter ihrer Länder gegen die übrigen Auswahlen des Kontinents an.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Weltweiter Wettbewerb",
+                    "nodes": [
+                      {
+                        "id": "weltmeisterschaft",
+                        "title": "Weltmeisterschaft",
+                        "subtitle": "Alle vier Jahre",
+                        "text": "<p>Unter dem Banner des Hochbundes treffen die besten Kämpfer aller Kontinente aufeinander. Der Sieger trägt den Titel „Champion der Welt“.</p>",
+                        "portrait": "../IconOrdner/Siluetten/Unbekannt.png"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              }
+            ],
+            "levels": [],
+            "footerNote": "Aufsteiger und Verteidiger bezeichnen die Rollen im Rangduell. Titel der Landesgilde und internationale Wettbewerbe stehen außerhalb der örtlichen Rangfolge."
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Stadtkader",
+          "commentThreadKey": "gwynthor-gilde-kader",
+          "profilePage": true,
+          "profileTitle": "Celtigerns Drachen",
+          "profileBackground": "",
+          "profiles": [
+            {
+              "id": "kader-nerys",
+              "name": "Nerys",
+              "role": "Arenachampion",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/portraits/nerys.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Cenyri"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Rapier und Parierdolch"
+                ]
+              ],
+              "note": "Lässt die Spitze sinken, fängt den Gegenstoß mit dem Dolch ab und trifft am Waffenarm."
+            },
+            {
+              "id": "kader-sigrun",
+              "name": "Sigrun",
+              "role": "Arenachampion",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-champion.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Aldrimarerin"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Dreizack"
+                ]
+              ],
+              "note": "Fängt den Schaft zwischen zwei Zinken und dreht die gegnerische Waffe mit der Hüfte aus der Linie."
+            },
+            {
+              "id": "kader-geraint",
+              "name": "Geraint",
+              "role": "Arenachampion",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-champion.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Cenyri"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Großschwert"
+                ]
+              ],
+              "note": "Versperrt mit weiten Bögen den Weg zur Mitte. Auf kurze Distanz drängt er mit der Parierstange zurück."
+            },
+            {
+              "id": "kader-champion-frei-4",
+              "name": "Arenachampions · Platz 4",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-champion.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-champion-frei-5",
+              "name": "Arenachampions · Platz 5",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-champion.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-champion-frei-6",
+              "name": "Arenachampions · Platz 6",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-champion.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-llinos",
+              "name": "Llinos",
+              "role": "Gildenkämpferin",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Cenyri"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Kurzschwert und Buckler"
+                ]
+              ],
+              "note": "Schiebt die fremde Klinge mit dem Buckler zur Seite und schlüpft unter der Deckung hindurch."
+            },
+            {
+              "id": "kader-nuala",
+              "name": "Nuala",
+              "role": "Gildenkämpferin",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Albin · Leitheach"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Kampfstab"
+                ]
+              ],
+              "note": "Wechselt im Schritt die Griffweite. Auf den hohen Schlag folgt ein Feger mit dem anderen Stabende."
+            },
+            {
+              "id": "kader-aygul",
+              "name": "Aygul",
+              "role": "Gildenkämpferin",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Ishtaran"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Shamshir"
+                ]
+              ],
+              "note": "Kreist zur offenen Seite und zieht die gebogene Klinge im Vorbeigehen über den Armschutz."
+            },
+            {
+              "id": "kader-gethin",
+              "name": "Gethin",
+              "role": "Gildenkämpfer",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Cenyri"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Langschwert"
+                ]
+              ],
+              "note": "Hält nach der Parade die Klingen in Kontakt und folgt dem nachlassenden Druck mit der Spitze."
+            },
+            {
+              "id": "kader-carys",
+              "name": "Carys",
+              "role": "Gildenkämpferin",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Cenyri"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Einhand-Kriegshammer und Buckler"
+                ]
+              ],
+              "note": "Lockt mit dem vorgestreckten Buckler zum Hieb und setzt den Hammer von unten an den Schildrand."
+            },
+            {
+              "id": "kader-conall",
+              "name": "Conall",
+              "role": "Gildenkämpfer",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Albe · Ceitheach"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Speer"
+                ]
+              ],
+              "note": "Zielt abwechselnd auf Schulter und Knie, bis sich die Deckung im falschen Augenblick hebt."
+            },
+            {
+              "id": "kader-rhodri",
+              "name": "Rhodri",
+              "role": "Gildenkämpfer",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Cenyri"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Hellebarde"
+                ]
+              ],
+              "note": "Deutet einen Stoß an, greift mit dem Haken hinter den Schild und zieht ihn seitlich auf."
+            },
+            {
+              "id": "kader-egil",
+              "name": "Egil",
+              "role": "Gildenkämpfer",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Aldrimarer"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Zweihand-Kriegshammer"
+                ]
+              ],
+              "note": "Wartet mit tiefem Hammerkopf, bis der Gegner fest auftritt. Dann hebt er dessen Schild mit dem Stiel aus."
+            },
+            {
+              "id": "kader-tito",
+              "name": "Tito",
+              "role": "Gildenkämpfer",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Kaiserreich Argentum"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Kurzschwert und Turmschild"
+                ]
+              ],
+              "note": "Rückt hinter dem Schild in kleinen Schritten vor und stößt abwechselnd an beiden Seiten vorbei."
+            },
+            {
+              "id": "kader-gildenkaempfer-frei-10",
+              "name": "Gildenkämpfer · Platz 10",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-gildenkaempfer-frei-11",
+              "name": "Gildenkämpfer · Platz 11",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-gildenkaempfer-frei-12",
+              "name": "Gildenkämpfer · Platz 12",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-eifion",
+              "name": "Eifion",
+              "role": "Rekrut",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Cenyri"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Degen"
+                ]
+              ],
+              "note": "Täuscht zwei kurze Ausfälle an. Beim dritten setzt er den hinteren Fuß nach und gewinnt eine Handbreit."
+            },
+            {
+              "id": "kader-sten",
+              "name": "Sten",
+              "role": "Rekrut",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Aldrimarer"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Handaxt und Rundschild"
+                ]
+              ],
+              "note": "Hakt die Axt am Schildrand ein und zieht den Gegner mit einem Schritt zurück aus dem Stand."
+            },
+            {
+              "id": "kader-deiniol",
+              "name": "Deiniol",
+              "role": "Rekrut",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Cenyri"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Stahlschwert und Rundschild"
+                ]
+              ],
+              "note": "Nimmt den ersten Hieb schräg auf den Schild und antwortet mit einem kurzen Schlag über dessen Rand."
+            },
+            {
+              "id": "kader-cadell",
+              "name": "Cadell",
+              "role": "Rekrut",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Cenyri"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Säbel"
+                ]
+              ],
+              "note": "Weicht einen halben Schritt zurück und trifft die vorgestreckte Hand mit der Rückkehr der Klinge."
+            },
+            {
+              "id": "kader-rhosyn",
+              "name": "Rhosyn",
+              "role": "Rekrutin",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Cenyri"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Glefe"
+                ]
+              ],
+              "note": "Führt die Schneide dicht über dem Sand und dreht den Schaft beim Aufsteigen in die Parade."
+            },
+            {
+              "id": "kader-tadhg",
+              "name": "Tadhg",
+              "role": "Rekrut",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [
+                [
+                  "Herkunft",
+                  "Albe · Leitheach"
+                ],
+                [
+                  "Aus dem Waffenpool",
+                  "Streitkolben und Rundschild"
+                ]
+              ],
+              "note": "Bindet den gegnerischen Schild mit der Schulter und schlägt aus der engen Drehung zur Flanke."
+            },
+            {
+              "id": "kader-rekrut-frei-7",
+              "name": "Rekruten · Platz 7",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-rekrut-frei-8",
+              "name": "Rekruten · Platz 8",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-rekrut-frei-9",
+              "name": "Rekruten · Platz 9",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-rekrut-frei-10",
+              "name": "Rekruten · Platz 10",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-rekrut-frei-11",
+              "name": "Rekruten · Platz 11",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            },
+            {
+              "id": "kader-rekrut-frei-12",
+              "name": "Rekruten · Platz 12",
+              "role": "Freier Kaderplatz",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/kader-rekrut.webp",
+              "stamp": "",
+              "fields": [],
+              "note": ""
+            }
+          ],
+          "profileLayout": [
+            {
+              "id": "kader-champion",
+              "type": "heading",
+              "title": "Arenachampions",
+              "subtitle": ""
+            },
+            {
+              "id": "kader-champion-ab-1",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "kader-nerys",
+                "kader-sigrun",
+                "kader-geraint"
+              ]
+            },
+            {
+              "id": "kader-champion-ab-4",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "kader-champion-frei-4",
+                "kader-champion-frei-5",
+                "kader-champion-frei-6"
+              ]
+            },
+            {
+              "id": "kader-gildenkaempfer",
+              "type": "heading",
+              "title": "Gildenkämpfer",
+              "subtitle": ""
+            },
+            {
+              "id": "kader-gildenkaempfer-ab-1",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "kader-llinos",
+                "kader-nuala",
+                "kader-aygul"
+              ]
+            },
+            {
+              "id": "kader-gildenkaempfer-ab-4",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "kader-gethin",
+                "kader-carys",
+                "kader-conall"
+              ]
+            },
+            {
+              "id": "kader-gildenkaempfer-ab-7",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "kader-rhodri",
+                "kader-egil",
+                "kader-tito"
+              ]
+            },
+            {
+              "id": "kader-gildenkaempfer-ab-10",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "kader-gildenkaempfer-frei-10",
+                "kader-gildenkaempfer-frei-11",
+                "kader-gildenkaempfer-frei-12"
+              ]
+            },
+            {
+              "id": "kader-rekrut",
+              "type": "heading",
+              "title": "Rekruten",
+              "subtitle": ""
+            },
+            {
+              "id": "kader-rekrut-ab-1",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "kader-eifion",
+                "kader-sten",
+                "kader-deiniol"
+              ]
+            },
+            {
+              "id": "kader-rekrut-ab-4",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "kader-cadell",
+                "kader-rhosyn",
+                "kader-tadhg"
+              ]
+            },
+            {
+              "id": "kader-rekrut-ab-7",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "kader-rekrut-frei-7",
+                "kader-rekrut-frei-8",
+                "kader-rekrut-frei-9"
+              ]
+            },
+            {
+              "id": "kader-rekrut-ab-10",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "kader-rekrut-frei-10",
+                "kader-rekrut-frei-11",
+                "kader-rekrut-frei-12"
+              ]
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kämpfer",
+          "commentThreadKey": "gwynthor-gilde-farben",
+          "profilePage": true,
+          "profileTitle": "Die Rüstungen von Celtigerns Drachen",
+          "profiles": [
+            {
+              "id": "rekrut",
+              "name": "Rekrut",
+              "role": "Gambeson und Eisenhut",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/ruestung-rekrut.webp",
+              "note": "Unter dem Wappenrock schützt ein gesteppter Waffenrock den Rumpf. Die beweglichen Ärmel lassen den Rekruten den Speer weit vorstrecken.",
+              "fields": [],
+              "stamp": ""
+            },
+            {
+              "id": "gildenkaempfer",
+              "name": "Gildenkämpfer",
+              "role": "Kettenhemd und Schulterplatten",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/ruestung-gildenkaempfer.webp",
+              "note": "Über dem Ringgeflecht liegen bewegliche Schulterplatten. Die Armschienen lassen genug Spiel für schnelle Paraden mit dem Buckler.",
+              "fields": [],
+              "stamp": ""
+            },
+            {
+              "id": "champion",
+              "name": "Champion",
+              "role": "Plattenharnisch und Visierhelm",
+              "banner": "Celtigerns Drachen",
+              "img": "./assets/gwynthor-arena/gilde/ruestung-champion.webp",
+              "note": "Geschobene Platten decken Schultern und Oberschenkel. Auf dem Wappenrock hält der goldene Drache Celtigerns Schwert, wie bei allen Kämpfern aus Gwynthor.",
+              "fields": [],
+              "stamp": ""
+            }
+          ],
+          "profileLayout": [
+            {
+              "id": "ruestungen",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "rekrut",
+                "gildenkaempfer",
+                "champion"
+              ]
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Ligavereine",
+          "commentThreadKey": "gwynthor-gilde-vereine",
+          "profilePage": true,
+          "profileTitle": "Die Rivalen der Drachen",
+          "enableComments": false,
+          "profiles": [
+            {
+              "id": "abergwint",
+              "name": "Abergwints Sturmsegel",
+              "role": "Abergwint",
+              "banner": "Lokale Liga",
+              "img": "./assets/gwynthor-arena/gilde/abergwint.webp",
+              "stamp": "",
+              "note": "Ein weißes Segel, eine Messingkrone und Wellen auf Blau zieren ihr Wappen. Auch die Angriffe kommen in Wellen. Die Sturmsegel weichen kurz zurück und fallen dem Gegner in die Flanke.",
+              "fields": [
+                [
+                  "Arenachampions",
+                  "Morgan, Eirlys"
+                ],
+                [
+                  "Gildenkämpfer",
+                  "Branwen, Tegid, Enfys, Rhun, Osian"
+                ],
+                [
+                  "Rekruten",
+                  "Gwenan, Iestyn, Aled"
+                ]
+              ]
+            },
+            {
+              "id": "castellbryn",
+              "name": "Rhonwens Schilde",
+              "role": "Castellbryn",
+              "banner": "Lokale Liga",
+              "img": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+              "stamp": "",
+              "note": "Über den Zinnen von Castellbryn weht Rhonwens Banner. Auf dem violetten Wappen der Schilde trägt sie einen Schleier und eine silberne Träne. Die Kämpfer von Castellbryn halten die Mitte, fangen den Hieb am Schildrand ab und antworten mit einem kurzen Stoß.",
+              "fields": [
+                [
+                  "Arenachampions",
+                  "Eluned, Caradog"
+                ],
+                [
+                  "Gildenkämpfer",
+                  "Bleddyn, Gwawr, Idris, Meinir, Taran"
+                ],
+                [
+                  "Rekruten",
+                  "Ffion, Cynan, Lowri"
+                ]
+              ]
+            },
+            {
+              "id": "rhosmere",
+              "name": "Rhosmeres Silberlanzen",
+              "role": "Rhosmere",
+              "banner": "Lokale Liga",
+              "img": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+              "stamp": "",
+              "note": "Ein Hengst im Rossharnisch und zwei gekreuzte Lanzen auf Grün erinnern an die Turnierritter von Rhosmere. Sie halten Abstand, bis sich die Deckung öffnet, und stoßen mit einem langen Ausfallschritt vor.",
+              "fields": [
+                [
+                  "Arenachampions",
+                  "Owain, Rhiain"
+                ],
+                [
+                  "Gildenkämpfer",
+                  "Madog, Eleri, Aneirin, Nesta, Brychan"
+                ],
+                [
+                  "Rekruten",
+                  "Ifor, Heledd, Guto"
+                ]
+              ]
+            }
+          ],
+          "profileLayout": [
+            {
+              "id": "ligavereine",
+              "type": "row",
+              "columns": 3,
+              "cardIds": [
+                "abergwint",
+                "castellbryn",
+                "rhosmere"
+              ]
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Lokale Liga",
+          "commentThreadKey": "gwynthor-gilde-liga",
+          "tournamentLeaguePage": true,
+          "enableComments": false,
+          "image": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+          "description": "<p><strong>Sechs Spieltage.</strong> Jeder Stadtverein empfängt alle drei Rivalen und reist einmal zu jedem von ihnen. Zwischen zwei Spieltagen liegen zwei Wochen für Überfahrt, Erholung und Training. Bei Sturm verlegt die Gilde den betroffenen Kampf.</p><p><strong>Acht reisen, fünf kämpfen.</strong> Beide Vereine melden dem Kampfgericht vorab verdeckt einen Rekruten, drei Gildenkämpfer und einen Champion. Je ein Ersatz pro Rang darf vor dem Aufruf einspringen. Niemand kämpft zweimal am selben Abend. Fehlt auch der Ersatz, geht dieses Duell an die andere Stadt.</p><p><strong>Fünf Einzelduelle.</strong> Die Rekruten eröffnen, dann folgen die Gildenkämpfer in der gemeldeten Reihenfolge. Die Champions schließen den Abend ab. Die Aufstellungen für ausstehende Abende sind Vorschläge. Jeder Verein trägt seinen Wappenrock zu Hause und auswärts. Rang und Titel bleiben bei Ligakämpfen unangetastet.</p><p><strong>Wertung.</strong> Aufgabe oder Kampfunfähigkeit entscheidet das Duell. Nach Ablauf der Kampfzeit entscheidet das Kampfgericht auf Sieg oder Remis. Jeder Sieg zählt einmal, ein Remis für keine Seite. Alle fünf Duelle zählen zur Bilanz, auch wenn der Abend bereits entschieden ist.</p><p><strong>Tabelle.</strong> Mehr Duellsiege bringen drei Punkte, Gleichstand beiden Vereinen einen Punkt, eine Niederlage keinen. Bei Punktgleichheit entscheidet die Differenz aus gewonnenen und verlorenen Duellen, danach die Zahl der Duellsiege. Bleibt die Pokalqualifikation offen, entscheidet eine Begegnung auf neutralem Sand. Bei erneutem Gleichstand fällt das Kampfgericht den Stichentscheid.</p><p><strong>Gildenordnung.</strong> Unverzauberte Arenarüstung bleibt angelegt. Die Waffen stammen aus dem Gildenvorrat. Aura ist erlaubt, Magie und Wetten der Aktiven sind verboten. Eine Aufgabe beendet das Duell sofort. Niemand darf den Gegner töten oder das Kampfgericht angreifen.</p>",
+          "tournamentLeague": {
+            "archiveLabel": "Stadtvereine in Celtigerns Wacht",
+            "season": "Lokale Liga 1740",
+            "cycle": "Saisonbeginn am 9. Sternwacht",
+            "round": "5. von 6 Spieltagen",
+            "nextDate": "9. Lichtkehr 1740",
+            "rulesLabel": "Ligaspiel und Regeln",
+            "tableTitle": "Stand nach dem 4. Spieltag",
+            "tableHeaders": {
+              "rank": "Platz",
+              "crest": "Zeichen",
+              "knight": "Verein",
+              "house": "Stadt",
+              "wins": "Spiele",
+              "hits": "S / U / N",
+              "honor": "Duelle",
+              "glory": "Punkte",
+              "status": "Diff."
+            },
+            "standings": [
+              {
+                "rank": "1",
+                "crest": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "knight": "Celtigerns Drachen",
+                "house": "Gwynthor",
+                "wins": "4",
+                "hits": "3 / 1 / 0",
+                "honor": "12:7",
+                "glory": "10",
+                "status": "+5"
+              },
+              {
+                "rank": "2",
+                "crest": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "knight": "Rhosmeres Silberlanzen",
+                "house": "Rhosmere",
+                "wins": "4",
+                "hits": "2 / 1 / 1",
+                "honor": "10:9",
+                "glory": "7",
+                "status": "+1"
+              },
+              {
+                "rank": "3",
+                "crest": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "knight": "Abergwints Sturmsegel",
+                "house": "Abergwint",
+                "wins": "4",
+                "hits": "1 / 0 / 3",
+                "honor": "9:11",
+                "glory": "3",
+                "status": "-2"
+              },
+              {
+                "rank": "4",
+                "crest": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "knight": "Rhonwens Schilde",
+                "house": "Castellbryn",
+                "wins": "4",
+                "hits": "1 / 0 / 3",
+                "honor": "8:12",
+                "glory": "3",
+                "status": "-4"
+              }
+            ],
+            "registeredNote": "Drei Punkte für einen Sieg, einer für ein Remis. Die Duelle zeigen Siege und Niederlagen im Einzel.",
+            "matchupTitle": "Ergebnisse und kommende Begegnungen",
+            "matchupVersusLabel": "gegen",
+            "matchups": [
+              {
+                "label": "1. Spieltag · 9. Sternwacht",
+                "time": "Gwynthor",
+                "leftName": "Celtigerns Drachen",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "rightName": "Abergwints Sturmsegel",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "type": "Hinrunde · Endstand 4:1",
+                "lineup": "Rekruten\nEifion – Gwenan · Sieg für Eifion\n\nGildenkämpfer\nLlinos – Branwen · Sieg für Llinos\nNuala – Tegid · Sieg für Tegid\nAygul – Enfys · Sieg für Aygul\n\nChampions\nNerys – Morgan · Sieg für Nerys\n\nErsatz in Rangfolge\nHeim · Sten, Gethin, Sigrun\nGast · Iestyn, Rhun, Eirlys"
+              },
+              {
+                "label": "1. Spieltag · 9. Sternwacht",
+                "time": "Castellbryn",
+                "leftName": "Rhonwens Schilde",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "rightName": "Rhosmeres Silberlanzen",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "type": "Hinrunde · Endstand 2:3",
+                "lineup": "Rekruten\nFfion – Ifor · Sieg für Ifor\n\nGildenkämpfer\nBleddyn – Madog · Sieg für Bleddyn\nGwawr – Eleri · Sieg für Eleri\nIdris – Aneirin · Sieg für Idris\n\nChampions\nEluned – Owain · Sieg für Owain\n\nErsatz in Rangfolge\nHeim · Cynan, Meinir, Caradog\nGast · Heledd, Nesta, Rhiain"
+              },
+              {
+                "label": "2. Spieltag · 27. Sternwacht",
+                "time": "Rhosmere",
+                "leftName": "Rhosmeres Silberlanzen",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "rightName": "Celtigerns Drachen",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "type": "Hinrunde · Endstand 2:2",
+                "lineup": "Rekruten\nHeledd – Sten · Sieg für Sten\n\nGildenkämpfer\nNesta – Gethin · Sieg für Nesta\nBrychan – Carys · Sieg für Brychan\nMadog – Conall · Sieg für Conall\n\nChampions\nRhiain – Sigrun · Remis\n\nErsatz in Rangfolge\nHeim · Guto, Eleri, Owain\nGast · Deiniol, Rhodri, Geraint"
+              },
+              {
+                "label": "2. Spieltag · 27. Sternwacht",
+                "time": "Abergwint",
+                "leftName": "Abergwints Sturmsegel",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "rightName": "Rhonwens Schilde",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "type": "Hinrunde · Endstand 2:3",
+                "lineup": "Rekruten\nIestyn – Cynan · Sieg für Iestyn\n\nGildenkämpfer\nRhun – Meinir · Sieg für Meinir\nOsian – Taran · Sieg für Taran\nBranwen – Bleddyn · Sieg für Branwen\n\nChampions\nEirlys – Caradog · Sieg für Caradog\n\nErsatz in Rangfolge\nHeim · Aled, Tegid, Morgan\nGast · Lowri, Gwawr, Eluned"
+              },
+              {
+                "label": "3. Spieltag · 9. Silberglanz",
+                "time": "Gwynthor",
+                "leftName": "Celtigerns Drachen",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "rightName": "Rhonwens Schilde",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "type": "Hinrunde · Endstand 3:2",
+                "lineup": "Rekruten\nDeiniol – Lowri · Sieg für Lowri\n\nGildenkämpfer\nRhodri – Gwawr · Sieg für Rhodri\nEgil – Idris · Sieg für Idris\nTito – Meinir · Sieg für Tito\n\nChampions\nGeraint – Eluned · Sieg für Geraint\n\nErsatz in Rangfolge\nHeim · Cadell, Llinos, Nerys\nGast · Ffion, Taran, Caradog"
+              },
+              {
+                "label": "3. Spieltag · 9. Silberglanz",
+                "time": "Rhosmere",
+                "leftName": "Rhosmeres Silberlanzen",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "rightName": "Abergwints Sturmsegel",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "type": "Hinrunde · Endstand 3:2",
+                "lineup": "Rekruten\nGuto – Aled · Sieg für Guto\n\nGildenkämpfer\nEleri – Tegid · Sieg für Tegid\nAneirin – Enfys · Sieg für Enfys\nNesta – Rhun · Sieg für Nesta\n\nChampions\nOwain – Morgan · Sieg für Owain\n\nErsatz in Rangfolge\nHeim · Ifor, Brychan, Rhiain\nGast · Gwenan, Osian, Eirlys"
+              },
+              {
+                "label": "4. Spieltag · 27. Silberglanz",
+                "time": "Gwynthor",
+                "leftName": "Celtigerns Drachen",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "rightName": "Rhosmeres Silberlanzen",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "type": "Rückrunde · Endstand 3:2",
+                "lineup": "Rekruten\nCadell – Ifor · Sieg für Ifor\n\nGildenkämpfer\nLlinos – Brychan · Sieg für Llinos\nNuala – Madog · Sieg für Nuala\nAygul – Eleri · Sieg für Eleri\n\nChampions\nNerys – Rhiain · Sieg für Nerys\n\nErsatz in Rangfolge\nHeim · Rhosyn, Gethin, Sigrun\nGast · Heledd, Aneirin, Owain"
+              },
+              {
+                "label": "4. Spieltag · 27. Silberglanz",
+                "time": "Castellbryn",
+                "leftName": "Rhonwens Schilde",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "rightName": "Abergwints Sturmsegel",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "type": "Rückrunde · Endstand 1:4",
+                "lineup": "Rekruten\nFfion – Gwenan · Sieg für Gwenan\n\nGildenkämpfer\nTaran – Osian · Sieg für Osian\nBleddyn – Branwen · Sieg für Bleddyn\nGwawr – Tegid · Sieg für Tegid\n\nChampions\nCaradog – Eirlys · Sieg für Eirlys\n\nErsatz in Rangfolge\nHeim · Cynan, Idris, Eluned\nGast · Iestyn, Enfys, Morgan"
+              },
+              {
+                "label": "5. Spieltag · 9. Lichtkehr",
+                "time": "Abergwint",
+                "leftName": "Abergwints Sturmsegel",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "rightName": "Celtigerns Drachen",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "type": "Rückrunde · Heute Abend",
+                "lineup": "Rekruten\nIestyn – Rhosyn\n\nGildenkämpfer\nEnfys – Gethin\nRhun – Carys\nOsian – Conall\n\nChampions\nMorgan – Sigrun\n\nErsatz in Rangfolge\nHeim · Aled, Branwen, Eirlys\nGast · Tadhg, Rhodri, Geraint"
+              },
+              {
+                "label": "5. Spieltag · 9. Lichtkehr",
+                "time": "Rhosmere",
+                "leftName": "Rhosmeres Silberlanzen",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "rightName": "Rhonwens Schilde",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "type": "Rückrunde · Heute Abend",
+                "lineup": "Rekruten\nHeledd – Cynan\n\nGildenkämpfer\nAneirin – Idris\nNesta – Meinir\nBrychan – Taran\n\nChampions\nOwain – Eluned\n\nErsatz in Rangfolge\nHeim · Guto, Madog, Rhiain\nGast · Lowri, Bleddyn, Caradog"
+              },
+              {
+                "label": "6. Spieltag · 27. Lichtkehr",
+                "time": "Castellbryn",
+                "leftName": "Rhonwens Schilde",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/castellbryn.webp",
+                "rightName": "Celtigerns Drachen",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+                "type": "Rückrunde · Ausstehend",
+                "lineup": "Rekruten\nLowri – Tadhg\n\nGildenkämpfer\nBleddyn – Rhodri\nGwawr – Egil\nIdris – Tito\n\nChampions\nCaradog – Geraint\n\nErsatz in Rangfolge\nHeim · Ffion, Meinir, Eluned\nGast · Eifion, Llinos, Nerys"
+              },
+              {
+                "label": "6. Spieltag · 27. Lichtkehr",
+                "time": "Abergwint",
+                "leftName": "Abergwints Sturmsegel",
+                "leftHouse": "Heim",
+                "leftPortrait": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "leftCrest": "./assets/gwynthor-arena/gilde/abergwint.webp",
+                "rightName": "Rhosmeres Silberlanzen",
+                "rightHouse": "Gast",
+                "rightPortrait": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "rightCrest": "./assets/gwynthor-arena/gilde/rhosmere.webp",
+                "type": "Rückrunde · Ausstehend",
+                "lineup": "Rekruten\nAled – Guto\n\nGildenkämpfer\nBranwen – Madog\nTegid – Eleri\nEnfys – Aneirin\n\nChampions\nEirlys – Rhiain\n\nErsatz in Rangfolge\nHeim · Gwenan, Rhun, Morgan\nGast · Ifor, Nesta, Owain"
+              }
+            ],
+            "chronicleTitle": "Die ersten beiden Monate",
+            "chronicle": [
+              {
+                "title": "9. Sternwacht · Auftakt",
+                "text": "Vier Siege für die Drachen. Nur Nuala muss sich Tegid geschlagen geben.",
+                "icon": "./assets/gwynthor-arena/gilde/gildenwappen.webp"
+              },
+              {
+                "title": "27. Sternwacht · Remis",
+                "text": "In Rhosmere gehen Sigrun und Rhiain beim Stand von 2:2 in den Sand. Beide stehen noch, als die Zeit abläuft.",
+                "icon": "./assets/gwynthor-arena/gilde/rhosmere.webp"
+              },
+              {
+                "title": "27. Silberglanz · Rückspiel",
+                "text": "Diesmal entscheidet Nerys das letzte Duell gegen Rhiain für Gwynthor. Die Drachen führen mit drei Punkten Vorsprung.",
+                "icon": "./assets/gwynthor-arena/gilde/kader-champion.webp"
+              }
+            ],
+            "featuredTitle": "Stadtverein von Gwynthor",
+            "featuredName": "Celtigerns Drachen",
+            "featuredPortrait": "./assets/gwynthor-arena/scenes/kampfflaeche.png",
+            "featuredCrest": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+            "featuredComment": "Heute sind die Drachen zu Gast in Abergwint. Mit einem Sieg können sie den Ligatitel vorzeitig sichern, falls Rhosmere gegen Castellbryn Punkte lässt.",
+            "combatTypesTitle": "Die fünf Duelle",
+            "combatTypes": [
+              {
+                "title": "Erster Aufruf",
+                "text": "Ein Rekrut aus jeder Stadt eröffnet den Abend.",
+                "icon": "./assets/gwynthor-arena/gilde/kader-rekrut.webp"
+              },
+              {
+                "title": "Hauptkämpfe",
+                "text": "Drei Gildenkämpfer je Verein treten nacheinander an.",
+                "icon": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+              }
+            ],
+            "injuriesTitle": "Schlusskampf",
+            "injuries": [
+              {
+                "title": "Die Champions",
+                "text": "Auch bei einem klaren Vorsprung zählt das letzte Duell für die Bilanz.",
+                "icon": "./assets/gwynthor-arena/gilde/kader-champion.webp"
+              }
+            ],
+            "topHitsTitle": "Wertung",
+            "topHits": [
+              {
+                "title": "Drei Punkte für den Sieg",
+                "text": "Bei Gleichstand erhalten beide Städte je einen Punkt.",
+                "icon": "./assets/gwynthor-arena/gilde/schiedsrichter.webp"
+              }
+            ],
+            "rumorsTitle": "Letzter Spieltag",
+            "rumors": [
+              {
+                "title": "27. Lichtkehr",
+                "text": "Castellbryn empfängt die Drachen. Die Silberlanzen reisen nach Abergwint.",
+                "icon": "./assets/gwynthor-arena/gilde/castellbryn.webp"
+              }
+            ],
+            "weatherTitle": "Landespokal",
+            "weatherText": "Der Meister qualifiziert sich für den nächsten Pokal von Cenyr.",
+            "locationTitle": "Arena in Gwynthor",
+            "locationImage": "./assets/kampfkarte/gwynthor-arena-v2.webp",
+            "footer": "Kämpfergilde · Celtigerns Wacht · Stand vor den Abendkämpfen am 9. Lichtkehr 1740"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Pokal von Cenyr",
+          "commentThreadKey": "gwynthor-gilde-pokal",
+          "tournamentPage": true,
+          "enableComments": false,
+          "tournament": {
+            "bracketSize": 8,
+            "host": "Landesgilde von Cenyr",
+            "location": "Cenyr",
+            "date": "Stand am 9. Lichtkehr 1740",
+            "rules": "Fünf Einzelduelle je Begegnung. Bei Gleichstand entscheidet ein Stichkampf der Champions.",
+            "participantSummary": "Neun Meister der Vorsaison · Halbfinale am 18. Lichtkehr",
+            "participants": [
+              {
+                "name": "Talgarth",
+                "title": "Klaueninsel",
+                "avatar": "./assets/gwynthor-arena/gilde/cenyr/talgarth.svg"
+              },
+              {
+                "name": "Glyndraith",
+                "title": "Ährental",
+                "avatar": "./assets/gwynthor-arena/gilde/cenyr/glyndraith.svg"
+              },
+              {
+                "name": "Llanvane",
+                "title": "Silberinsel",
+                "avatar": "./assets/gwynthor-arena/gilde/cenyr/llanvane.svg"
+              },
+              {
+                "name": "Mathragon",
+                "title": "Vortigerns Ruh",
+                "avatar": "./assets/gwynthor-arena/gilde/cenyr/mathragon.svg"
+              },
+              {
+                "name": "Tredegar",
+                "title": "Graue Weite",
+                "avatar": "./assets/gwynthor-arena/gilde/cenyr/tredegar.svg"
+              },
+              {
+                "name": "Cerrigarth",
+                "title": "Weidebucht",
+                "avatar": "./assets/gwynthor-arena/gilde/cenyr/cerrigarth.svg"
+              },
+              {
+                "name": "Celtigerns Drachen",
+                "title": "Gwynthor",
+                "avatar": "./assets/gwynthor-arena/gilde/gildenwappen.webp"
+              },
+              {
+                "name": "Penbryn",
+                "title": "Tal der Milane",
+                "avatar": "./assets/gwynthor-arena/gilde/cenyr/penbryn.svg"
+              }
+            ],
+            "scores": [
+              [
+                [
+                  4,
+                  1
+                ],
+                [
+                  2,
+                  3
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ]
+              ]
+            ],
+            "candidates": [
+              {
+                "name": "Talgarth",
+                "detail": "Der Favorit von der Klaueninsel trifft im Halbfinale auf Mathragon.",
+                "image": "./assets/gwynthor-arena/gilde/cenyr/talgarth.svg"
+              },
+              {
+                "name": "Celtigerns Drachen",
+                "detail": "Im zweiten Halbfinale wartet Tredegar auf die Drachen aus Gwynthor.",
+                "image": "./assets/gwynthor-arena/gilde/gildenwappen.webp"
+              }
+            ],
+            "heraldName": "Qualifikation · 18. Sternwacht",
+            "heraldAvatar": "./assets/gwynthor-arena/gilde/cenyr/aberon.svg",
+            "heraldText": "Glyndraith 3:2 Aberon. Der Außenseiter von der Sonnenküste holte zwei Duelle auf. Erst im Kampf der Champions sicherte sich Glyndraith den letzten Platz im Viertelfinale.",
+            "highlights": [
+              "18. Silberglanz · Talgarth ließ Glyndraith im Viertelfinale nur einen Duellsieg.",
+              "Gegen Penbryn mussten die Drachen bis zum letzten Aufruf zittern. Erst das fünfte Duell brachte das 3:2."
+            ],
+            "prizes": [
+              "Die Sieger der Halbfinale kämpfen am 9. Himmelsbogen um den Pokal von Cenyr.",
+              "Für die kontinentale Siegerliga stellt die Landesgilde eine eigene Auswahl zusammen."
+            ],
+            "bottomImage": "./assets/gwynthor-arena/scenes/tribuenen.png"
+          }
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Ligakader",
+          "commentThreadKey": "gwynthor-gilde-ligakader",
+          "enableComments": false,
+          "hierarchyPage": true,
+          "hierarchy": {
+            "organizationTitle": "Die vier Stadtvereine",
+            "eyebrow": "Kämpfergilden",
+            "subtitle": "Ligakader · Celtigerns Wacht",
+            "centerLabel": "Die vier Stadtvereine",
+            "emblem": "./assets/gwynthor-arena/gilde/gildenwappen.webp",
+            "sideImage": "./assets/gwynthor-arena/scenes/kaempferraeume.png",
+            "motto": "Vom Rekruten zum Champion",
+            "description": "<p>Die Wappenröcke begleiten die Kämpfer auf jede Reise. Vor dem Aufruf holen sie ihre Waffen in der Kammer der gastgebenden Arena ab.</p>",
+            "detailsTitle": "Stadtkader",
+            "details": [
+              {
+                "label": "Celtigerns Drachen",
+                "value": "18 Aktive"
+              },
+              {
+                "label": "Abergwints Sturmsegel",
+                "value": "10 Aktive"
+              },
+              {
+                "label": "Rhonwens Schilde",
+                "value": "10 Aktive"
+              },
+              {
+                "label": "Rhosmeres Silberlanzen",
+                "value": "10 Aktive"
+              }
+            ],
+            "chartTitle": "Kämpfer nach Rang",
+            "chartIntro": "Wähle eine Stadt und öffne eine Karte für die Waffe und den Kampfstil.",
+            "treeDisplayMode": "tabs",
+            "portraitScale": 100,
+            "cardFontScale": 90,
+            "trees": [
+              {
+                "id": "kader-gwynthor",
+                "label": "Gwynthor",
+                "levels": [
+                  {
+                    "label": "Arenachampions",
+                    "nodes": [
+                      {
+                        "id": "gwynthor-nerys",
+                        "title": "Nerys",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Rapier und Parierdolch</strong> · Lässt die Spitze sinken, fängt den Gegenstoß mit dem Dolch ab und trifft am Waffenarm.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/portraits/nerys.webp"
+                      },
+                      {
+                        "id": "gwynthor-sigrun",
+                        "title": "Sigrun",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Dreizack</strong> · Fängt den Schaft zwischen zwei Zinken und dreht die gegnerische Waffe mit der Hüfte aus der Linie.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-champion.webp"
+                      },
+                      {
+                        "id": "gwynthor-geraint",
+                        "title": "Geraint",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Großschwert</strong> · Versperrt mit weiten Bögen den Weg zur Mitte. Auf kurze Distanz drängt er mit der Parierstange zurück.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-champion.webp"
+                      },
+                      {
+                        "id": "gwynthor-champion-frei",
+                        "title": "3 freie Plätze",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p>Für weitere Kämpfer im Rang „Arenachampions“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-champion.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Gildenkämpfer",
+                    "nodes": [
+                      {
+                        "id": "gwynthor-llinos",
+                        "title": "Llinos",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Kurzschwert und Buckler</strong> · Schiebt die fremde Klinge mit dem Buckler zur Seite und schlüpft unter der Deckung hindurch.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "gwynthor-nuala",
+                        "title": "Nuala",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Kampfstab</strong> · Wechselt im Schritt die Griffweite. Auf den hohen Schlag folgt ein Feger mit dem anderen Stabende.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "gwynthor-aygul",
+                        "title": "Aygul",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Shamshir</strong> · Kreist zur offenen Seite und zieht die gebogene Klinge im Vorbeigehen über den Armschutz.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "gwynthor-gethin",
+                        "title": "Gethin",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Langschwert</strong> · Hält nach der Parade die Klingen in Kontakt und folgt dem nachlassenden Druck mit der Spitze.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "gwynthor-carys",
+                        "title": "Carys",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Einhand-Kriegshammer und Buckler</strong> · Lockt mit dem vorgestreckten Buckler zum Hieb und setzt den Hammer von unten an den Schildrand.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "gwynthor-conall",
+                        "title": "Conall",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Speer</strong> · Zielt abwechselnd auf Schulter und Knie, bis sich die Deckung im falschen Augenblick hebt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "gwynthor-rhodri",
+                        "title": "Rhodri",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Hellebarde</strong> · Deutet einen Stoß an, greift mit dem Haken hinter den Schild und zieht ihn seitlich auf.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "gwynthor-egil",
+                        "title": "Egil",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Zweihand-Kriegshammer</strong> · Wartet mit tiefem Hammerkopf, bis der Gegner fest auftritt. Dann hebt er dessen Schild mit dem Stiel aus.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "gwynthor-tito",
+                        "title": "Tito",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Kurzschwert und Turmschild</strong> · Rückt hinter dem Schild in kleinen Schritten vor und stößt abwechselnd an beiden Seiten vorbei.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "gwynthor-gildenkaempfer-frei",
+                        "title": "3 freie Plätze",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p>Für weitere Kämpfer im Rang „Gildenkämpfer“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Rekruten",
+                    "nodes": [
+                      {
+                        "id": "gwynthor-eifion",
+                        "title": "Eifion",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Degen</strong> · Täuscht zwei kurze Ausfälle an. Beim dritten setzt er den hinteren Fuß nach und gewinnt eine Handbreit.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rekrut.webp"
+                      },
+                      {
+                        "id": "gwynthor-sten",
+                        "title": "Sten",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Handaxt und Rundschild</strong> · Hakt die Axt am Schildrand ein und zieht den Gegner mit einem Schritt zurück aus dem Stand.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rekrut.webp"
+                      },
+                      {
+                        "id": "gwynthor-deiniol",
+                        "title": "Deiniol",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Stahlschwert und Rundschild</strong> · Nimmt den ersten Hieb schräg auf den Schild und antwortet mit einem kurzen Schlag über dessen Rand.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rekrut.webp"
+                      },
+                      {
+                        "id": "gwynthor-cadell",
+                        "title": "Cadell",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Säbel</strong> · Weicht einen halben Schritt zurück und trifft die vorgestreckte Hand mit der Rückkehr der Klinge.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rekrut.webp"
+                      },
+                      {
+                        "id": "gwynthor-rhosyn",
+                        "title": "Rhosyn",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Glefe</strong> · Führt die Schneide dicht über dem Sand und dreht den Schaft beim Aufsteigen in die Parade.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rekrut.webp"
+                      },
+                      {
+                        "id": "gwynthor-tadhg",
+                        "title": "Tadhg",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p><strong>Streitkolben und Rundschild</strong> · Bindet den gegnerischen Schild mit der Schulter und schlägt aus der engen Drehung zur Flanke.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rekrut.webp"
+                      },
+                      {
+                        "id": "gwynthor-rekrut-frei",
+                        "title": "6 freie Plätze",
+                        "subtitle": "Celtigerns Drachen",
+                        "text": "<p>Für weitere Kämpfer im Rang „Rekruten“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rekrut.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              },
+              {
+                "id": "kader-abergwint",
+                "label": "Abergwint",
+                "levels": [
+                  {
+                    "label": "Arenachampions",
+                    "nodes": [
+                      {
+                        "id": "abergwint-morgan",
+                        "title": "Morgan",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p><strong>Seemannssäbel</strong> · Wartet mit gesenktem Säbel auf den ersten Schritt. Dreht sich der Gegner zur Klinge, wechselt Morgan mit einem Ausfallschritt die Seite.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-champion.webp"
+                      },
+                      {
+                        "id": "abergwint-eirlys",
+                        "title": "Eirlys",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p><strong>Flügelspeer</strong> · Fängt den Schaft der gegnerischen Waffe zwischen Speerblatt und Flügel auf und lenkt ihn knapp an der Schulter vorbei.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-champion.webp"
+                      },
+                      {
+                        "id": "abergwint-champion-frei",
+                        "title": "Freier Platz",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p>Für weitere Kämpfer im Rang „Arenachampions“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-champion.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Gildenkämpfer",
+                    "nodes": [
+                      {
+                        "id": "abergwint-branwen",
+                        "title": "Branwen",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p><strong>Streitkolben</strong> · Schlägt zweimal kurz gegen den Schild. Beim dritten Mal dreht sie den Streitkolben am Schildrand vorbei.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "abergwint-tegid",
+                        "title": "Tegid",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p><strong>Langschwert</strong> · Geht der Klinge im Rückzug nach und setzt die Spitze an, sobald sein Gegenüber zu weit ausholt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "abergwint-enfys",
+                        "title": "Enfys",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p><strong>Kurzschwert und Buckler</strong> · Verbirgt die Schwertspitze hinter dem Buckler. Ein kleiner Schritt nach außen reicht für den Stoß.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "abergwint-rhun",
+                        "title": "Rhun",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p><strong>Bartaxt</strong> · Greift mit dem Bart der Axt an den oberen Schildrand und zieht ihn mit seinem ganzen Gewicht herab.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "abergwint-osian",
+                        "title": "Osian",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p><strong>Rapier</strong> · Wechselt im Ausfall das Ziel von der Brust zur Waffenhand und springt sofort aus der Reichweite.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "abergwint-gildenkaempfer-frei",
+                        "title": "Freier Platz",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p>Für weitere Kämpfer im Rang „Gildenkämpfer“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-gildenkaempfer.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Rekruten",
+                    "nodes": [
+                      {
+                        "id": "abergwint-gwenan",
+                        "title": "Gwenan",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p><strong>Einhand-Kriegshammer</strong> · Weicht dem ersten Hieb seitlich aus und bringt den Hammer mit einer kurzen Drehung von unten an den Armschutz.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-rekrut.webp"
+                      },
+                      {
+                        "id": "abergwint-iestyn",
+                        "title": "Iestyn",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p><strong>Kampfstab</strong> · Führt den Stab weit hinten am Ende. Beim Näherkommen schiebt er die Hände auseinander und blockt mit der Mitte.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-rekrut.webp"
+                      },
+                      {
+                        "id": "abergwint-aled",
+                        "title": "Aled",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p><strong>Kurzspeer</strong> · Hält den Speer nahe am Blatt und wechselt zwischen zwei kurzen Stößen die Führungshand.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-rekrut.webp"
+                      },
+                      {
+                        "id": "abergwint-rekrut-frei",
+                        "title": "Freier Platz",
+                        "subtitle": "Abergwints Sturmsegel",
+                        "text": "<p>Für weitere Kämpfer im Rang „Rekruten“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-abergwint-rekrut.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              },
+              {
+                "id": "kader-castellbryn",
+                "label": "Castellbryn",
+                "levels": [
+                  {
+                    "label": "Arenachampions",
+                    "nodes": [
+                      {
+                        "id": "castellbryn-eluned",
+                        "title": "Eluned",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p><strong>Kurzschwert und Rundschild</strong> · Nimmt einen Hieb auf der schrägen Schildfläche an und setzt das Kurzschwert über den abgleitenden Waffenarm.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-champion.webp"
+                      },
+                      {
+                        "id": "castellbryn-caradog",
+                        "title": "Caradog",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p><strong>Streithammer</strong> · Lässt den Hammer dicht am Körper kreisen. Erst im letzten Augenblick streckt er den Arm zum Schlag.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-champion.webp"
+                      },
+                      {
+                        "id": "castellbryn-champion-frei",
+                        "title": "Freier Platz",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p>Für weitere Kämpfer im Rang „Arenachampions“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-champion.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Gildenkämpfer",
+                    "nodes": [
+                      {
+                        "id": "castellbryn-bleddyn",
+                        "title": "Bleddyn",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p><strong>Flügelspeer</strong> · Hält die Mitte mit kurzen Speerstößen und fängt einen Gegenhieb mit den Flügeln am Speerblatt ab.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "castellbryn-gwawr",
+                        "title": "Gwawr",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p><strong>Bartaxt</strong> · Führt die Bartaxt tief und mit kurzem Griff. Hebt sich der gegnerische Schild, zieht sie ihn am unteren Rand zur Seite.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "castellbryn-idris",
+                        "title": "Idris",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p><strong>Streitkolben</strong> · Drängt mit der Schulter in die Deckung und braucht für seinen kurzen Schlag kaum eine Handbreit Platz.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "castellbryn-meinir",
+                        "title": "Meinir",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p><strong>Einhandfalchion</strong> · Täuscht mit der schweren Spitze einen Hieb von oben an und dreht die Schneide in die offene Flanke.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "castellbryn-taran",
+                        "title": "Taran",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p><strong>Zweihandschwert</strong> · Stellt die breite Klinge schräg vor den Körper und dreht einen aufgefangenen Hieb in einen weiten Gegenangriff.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "castellbryn-gildenkaempfer-frei",
+                        "title": "Freier Platz",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p>Für weitere Kämpfer im Rang „Gildenkämpfer“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-gildenkaempfer.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Rekruten",
+                    "nodes": [
+                      {
+                        "id": "castellbryn-ffion",
+                        "title": "Ffion",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p><strong>Hölzernes Übungsschwert</strong> · Zählt die Schritte ihres Gegenübers mit und schlägt im Augenblick des Fußwechsels gegen die offene Seite.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-rekrut.webp"
+                      },
+                      {
+                        "id": "castellbryn-cynan",
+                        "title": "Cynan",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p><strong>Übungskeule und Buckler</strong> · Rückt hinter dem Buckler vor und setzt die Keule erst ein, wenn der Gegner beim Zurückweichen die Füße kreuzt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-rekrut.webp"
+                      },
+                      {
+                        "id": "castellbryn-lowri",
+                        "title": "Lowri",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p><strong>Kampfstab</strong> · Lässt ihr Gegenüber auf das obere Stabende achten und tippt mit dem unteren gegen den vorderen Fuß.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-rekrut.webp"
+                      },
+                      {
+                        "id": "castellbryn-rekrut-frei",
+                        "title": "Freier Platz",
+                        "subtitle": "Rhonwens Schilde",
+                        "text": "<p>Für weitere Kämpfer im Rang „Rekruten“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-castellbryn-rekrut.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              },
+              {
+                "id": "kader-rhosmere",
+                "label": "Rhosmere",
+                "levels": [
+                  {
+                    "label": "Arenachampions",
+                    "nodes": [
+                      {
+                        "id": "rhosmere-owain",
+                        "title": "Owain",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p><strong>Partisane</strong> · Lockt mit zwei halben Schritten und überbrückt die letzte Distanz mit der Partisane in einem einzigen langen Stoß.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-champion.webp"
+                      },
+                      {
+                        "id": "rhosmere-rhiain",
+                        "title": "Rhiain",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p><strong>Langschwert</strong> · Lässt die Spitze über der gegnerischen Klinge stehen und gleitet bei der Parade bis an die Parierstange heran.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-champion.webp"
+                      },
+                      {
+                        "id": "rhosmere-champion-frei",
+                        "title": "Freier Platz",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p>Für weitere Kämpfer im Rang „Arenachampions“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-champion.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Gildenkämpfer",
+                    "nodes": [
+                      {
+                        "id": "rhosmere-madog",
+                        "title": "Madog",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p><strong>Streitkolben</strong> · Geht mit erhobenem Kolben vor. Gegen lange Waffen duckt er sich unter der Spitze hindurch und schlägt aus der Drehung.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "rhosmere-eleri",
+                        "title": "Eleri",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p><strong>Rapier</strong> · Zeigt beim Ausfall die Schulter als Ziel und entzieht sie dem Gegenstoß mit einer schmalen Körperdrehung.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "rhosmere-aneirin",
+                        "title": "Aneirin",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p><strong>Speer</strong> · Hält den Speer am hinteren Drittel und lässt den Schaft beim Stoß durch die vordere Hand gleiten.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "rhosmere-nesta",
+                        "title": "Nesta",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p><strong>Glefe</strong> · Streicht mit der Glefe flach über den Sand und reißt die Schneide im letzten Schritt bis auf Schulterhöhe hoch.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "rhosmere-brychan",
+                        "title": "Brychan",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p><strong>Handaxt</strong> · Setzt mit kurzen Schritten nach und schlägt mit dem Axtblatt gegen den Schaft einer zu weit vorgestreckten Waffe.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-gildenkaempfer.webp"
+                      },
+                      {
+                        "id": "rhosmere-gildenkaempfer-frei",
+                        "title": "Freier Platz",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p>Für weitere Kämpfer im Rang „Gildenkämpfer“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-gildenkaempfer.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  },
+                  {
+                    "label": "Rekruten",
+                    "nodes": [
+                      {
+                        "id": "rhosmere-ifor",
+                        "title": "Ifor",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p><strong>Kurzschwert</strong> · Lässt den ersten Stoß an sich vorbeiziehen und kommt mit einem langen Schritt in Reichweite seines Kurzschwerts.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-rekrut.webp"
+                      },
+                      {
+                        "id": "rhosmere-heledd",
+                        "title": "Heledd",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p><strong>Kampfstab</strong> · Dreht den Kampfstab beim Vorstoß und wechselt so von einer hohen Finte in einen tiefen Feger.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-rekrut.webp"
+                      },
+                      {
+                        "id": "rhosmere-guto",
+                        "title": "Guto",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p><strong>Speer</strong> · Holt den Speer nach jeder Finte ganz zurück. Der nächste Stoß kommt aus derselben Haltung, aber mit doppelter Schrittlänge.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-rekrut.webp"
+                      },
+                      {
+                        "id": "rhosmere-rekrut-frei",
+                        "title": "Freier Platz",
+                        "subtitle": "Rhosmeres Silberlanzen",
+                        "text": "<p>Für weitere Kämpfer im Rang „Rekruten“ vorgemerkt.</p>",
+                        "portrait": "./assets/gwynthor-arena/gilde/kader-rhosmere-rekrut.webp"
+                      }
+                    ],
+                    "startsGroup": true
+                  }
+                ]
+              }
+            ],
+            "levels": [],
+            "footerNote": "Silhouetten kennzeichnen Kämpfer ohne Porträt und freie Plätze.",
+            "nodeDisplayMode": "avatars"
           }
         }
       ]

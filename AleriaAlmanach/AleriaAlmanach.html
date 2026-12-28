@@ -64,7 +64,7 @@
 <link rel="stylesheet" href="./modules/calendar/calendar-date-picker.css?v=20260911-calendar-v2">
 <link rel="stylesheet" href="./modules/calendar/calendar-preview.css?v=20260911-calendar-v2">
 <link rel="stylesheet" href="./styles/scene-rest.css?v=20261103-scene-regeneration-v1">
-<link rel="stylesheet" href="./styles/combat-encounter.css?v=20261220-kampfbericht-v1">
+<link rel="stylesheet" href="./styles/combat-encounter.css?v=20261228-kampfkarte-v2">
 <link rel="stylesheet" href="./styles/battlefield.css?v=20261223-schuss-v1">
 <link rel="stylesheet" href="./styles/loot.css?v=20261220-kampfbericht-v1">
 <link rel="stylesheet" href="./styles/herausforderung.css?v=20261220-szenen-v2">
@@ -198,7 +198,7 @@
   <script src="./modules/language/ishtaran/ishtaran-entry.js?v=20261103-v1" defer></script>
   <script src="./modules/landing/landing-model.global.js?v=20261215-handbuch-v1" defer></script>
   <script src="./modules/group-adventures/group-adventures.global.js?v=20261221-handbuch" defer></script>
-  <script src="./modules/gwynthor-geography/gwynthor-geography.global.js?v=20261215-gwynthor-icons-v6" defer></script>
+  <script src="./modules/gwynthor-geography/gwynthor-geography.global.js?v=20261228-arenagilde-v3" defer></script>
   <script src="./modules/module-store/module-entry-migrations.js?v=20261101-group-systems-v2" defer></script>
   <script src="./modules/language/language-reference-entries.js?v=20260713-argenti-stoicheia-v1" defer></script>
   <script src="../Fonts/Arkanes-Alphabet/arcane.js?v=2" defer></script>
@@ -234,7 +234,7 @@
   <script src="./modules/castell-draig-rooms/wing-guides-data.js?v=20261203-draig-wing-guides-v1" defer></script>
   <script src="./modules/zum-honigtoertchen/honigtoertchen-data.js?v=20261105-v1" defer></script>
   <script src="./modules/gwynthor-theater/theater-data.js?v=20261114-glannadeor" defer></script>
-  <script src="./modules/gwynthor-arena/arena-data.js?v=20261017-local-v1" defer></script>
+  <script src="./modules/gwynthor-arena/arena-data.js?v=20261228-arenagilde-v5" defer></script>
   <script src="./modules/gwynthor-marktplatz/marketplace-data.js?v=20261101-v1" defer></script>
   <script src="./modules/gwynthor-stadtorte/stadtorte-data.js?v=20261123-viertel" defer></script>
   <script src="./modules/gwynthor-waisenhaus/waisenhaus-data.js?v=20261206-v2" defer></script>
@@ -322,7 +322,7 @@
   <script src="./modules/module-editor/module-editor-auth.js?v=20261005-group-edit-access-v1" defer></script>
   <script src="./modules/module-editor/module-editor-preview.js?v=20261217-gallery-v1" defer></script>
   <script src="./modules/module-editor/module-editor-dnd.js?v=20260520-cleanup-v1" defer></script>
-  <script src="./modules/module-editor/module-editor-data.js?v=20261217-gallery-v1" defer></script>
+  <script src="./modules/module-editor/module-editor-data.js?v=20261228-liga-v1" defer></script>
   <script src="./modules/family/family-api.js?v=20260715-family-editor-v1" defer></script>
   <script src="./modules/family/editor/family-editor-model.js?v=20260715-family-editor-v1" defer></script>
   <script src="./modules/family/workbench/family-workbench-state.js?v=20260715-family-workbench-v2" defer></script>
@@ -376,7 +376,7 @@
   <script src="./modules/module-editor/module-editor-bestiary.js?v=20260520-cleanup-v1" defer></script>
   <script src="./modules/module-editor/module-editor-recipe.js?v=20260603-module-editor-fields-v1" defer></script>
   <script src="./modules/module-editor/module-editor-quest.js?v=20260623-quest-editor-parity-v1" defer></script>
-  <script src="./modules/module-editor/module-editor-tournament.js?v=20260603-module-editor-fields-v1" defer></script>
+  <script src="./modules/module-editor/module-editor-tournament.js?v=20261228-liga-v1" defer></script>
   <script src="./modules/module-editor/module-editor-caste.js?v=20260712-image-tabs-v1" defer></script>
   <script src="./modules/module-editor/module-editor-court.js?v=20260603-court-editor-v1" defer></script>
   <script src="./modules/module-editor/module-editor-hierarchy.js?v=20261129-hierarchy-cards-v1" defer></script>
@@ -452,7 +452,7 @@
   <script type="module" src="./modules/biography/biography-card-rendering.js?v=20261218-figuren-v2"></script>
   <script src="../js/biography/public-biographies.generated.js?v=20261121-ysabel-v1" defer></script>
   <script src="./modules/story/story-description.js?v=20261228-lesebreite" defer></script>
-  <script src="./modules/rendering/module-renderer.js?v=20261228-modulbuch-v1" defer></script>
+  <script src="./modules/rendering/module-renderer.js?v=20261228-liga-v2" defer></script>
   <script src="./modules/archive/archive-card-meta.js?v=20261129-story-comments-v1" defer></script>
   <script src="./modules/archive/archive-scene-preview-art.js?v=20261203-draig-wing-guides-v1" defer></script>
   <script src="./modules/archive/archive-thumbnails.generated.js?v=20261213" defer></script>
@@ -639,10 +639,11 @@
   <link rel="stylesheet" href="./modules/module-editor/module-editor-handbook.css?v=20261219-handbuch-v1">
   <link rel="stylesheet" href="./modules/scene-elements/scene-dialogs-handbook.css?v=20261219-handbuch-v1">
   <link rel="stylesheet" href="./modules/dashboard/handbook/handbook-registers.css?v=20261221-handbuch">
-  <link rel="stylesheet" href="./modules/modal/handbook/pages.css?v=20261228-szenenbild-v1">
+  <link rel="stylesheet" href="./modules/modal/handbook/pages.css?v=20261228-arenagilde-v3">
   <link rel="stylesheet" href="./modules/modal/handbook/dossiers.css?v=20261228-modulbuch-v1">
   <link rel="stylesheet" href="./modules/modal/handbook/trade.css?v=20261228-modulbuch-v1">
-  <link rel="stylesheet" href="./modules/modal/handbook/registers.css?v=20261228-modulbuch-v1">
+  <link rel="stylesheet" href="./modules/modal/handbook/registers.css?v=20261228-liga-v1">
+  <link rel="stylesheet" href="./modules/gwynthor-arena/guild.css?v=20261228-arenagilde-v5">
 </head>
 <body class="almanach-app" data-almanach-design="handbook">
 

@@ -1,0 +1,257 @@
+{
+  "date": "2026-12-28",
+  "images": [
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/schiedsrichter.webp",
+          "filter": "format=rgba,scale=768:1152:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 768,
+          "height": 1152,
+          "sha256": "fa59dde57a41343ddfa8b0f7ee2c3276c293b34338cc85d062d1f21dcabc6461"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/gildenwappen.webp",
+          "filter": "format=rgba,crop=1216:1216:12:19,scale=450:450:flags=lanczos,pad=512:512:31:31:color=black@0,format=gbrap,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='if(lte(hypot(X-255.5,Y-255.5),224),255,0)',format=bgra",
+          "encoding": "libwebp lossless",
+          "width": 512,
+          "height": 512,
+          "sha256": "226ebe0e593210406546767222a27a2eb64ac86906535be3d98ced68f0455f90"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/ruestung-champion.webp",
+          "filter": "format=rgba,scale=768:1152:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 768,
+          "height": 1152,
+          "sha256": "6ae204d445ae58ba8ce9996076287f4f62320d3dda9f5d56a46cd16ab85746a2"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-rekrut.webp",
+          "filter": "format=rgba,crop=724:724:0:0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "e5e9e74b6f5c08ff254196fb403bb64ae339cdc6b976ad3b232e1c6278520521"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-gildenkaempfer.webp",
+          "filter": "format=rgba,crop=724:724:724:0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "3fe088a47addef3719f24ea823021973c05f8967f44be8f561e39e2f1eb36ab6"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-champion.webp",
+          "filter": "format=rgba,crop=724:724:1448:0,pad=748:748:0:12:color=black@0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "e8b2234d3a24e6ba033e3397a27144ac1e6161cc06dc78ab70e06481a0b7e4fa"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/abergwint.webp",
+          "filter": "format=rgba,crop=1200:1200:19:18,scale=450:450:flags=lanczos,pad=512:512:31:31:color=black@0,format=gbrap,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='if(lte(hypot(X-255.5,Y-255.5),224),255,0)',format=bgra",
+          "encoding": "libwebp lossless",
+          "width": 512,
+          "height": 512,
+          "sha256": "62eb029dcabb5aa14137656148ceb30fcc65a3f0a3b7f670f98331945b2f8928"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/castellbryn.webp",
+          "filter": "format=rgba,crop=1200:1200:20:24,scale=450:450:flags=lanczos,pad=512:512:31:31:color=black@0,format=gbrap,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='if(lte(hypot(X-255.5,Y-255.5),224),255,0)',format=bgra",
+          "encoding": "libwebp lossless",
+          "width": 512,
+          "height": 512,
+          "sha256": "48670bed6168507ad858a31b51bbb2fc74ab7123b0e5586798b2b32b06c5e760"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/rhosmere.webp",
+          "filter": "format=rgba,crop=1180:1180:34:32,scale=450:450:flags=lanczos,pad=512:512:31:31:color=black@0,format=gbrap,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='if(lte(hypot(X-255.5,Y-255.5),224),255,0)',format=bgra",
+          "encoding": "libwebp lossless",
+          "width": 512,
+          "height": 512,
+          "sha256": "b2a5b9441272bbb98c88a1307a5343ea859777b3793fdc962498038fd6463bae"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/ruestung-rekrut.webp",
+          "filter": "format=rgba,scale=768:1152:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 768,
+          "height": 1152,
+          "sha256": "9b9d006abcb9926cb3313f71d40e088bb9e0d8c8e1b046bb0ffee194fa153052"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/ruestung-gildenkaempfer.webp",
+          "filter": "format=rgba,scale=768:1152:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 768,
+          "height": 1152,
+          "sha256": "8e0db8dd317d7baf14d61501ffc03e294c9d2d0803d501f866519d7992b8b68f"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-abergwint-rekrut.webp",
+          "filter": "format=rgba,crop=724:724:0:0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "028127dcfef47ebdf5fe4c942a5e50020b07dd52862b260695a924e8e0cde7ec"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-abergwint-gildenkaempfer.webp",
+          "filter": "format=rgba,crop=724:724:724:0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "ec6af53757e6891bf44826d4ea840177e0666f0a40d787982b8a490e54befbf1"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-abergwint-champion.webp",
+          "filter": "format=rgba,crop=724:724:1448:0,pad=748:748:0:12:color=black@0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "c8dbdbb04c2904c1dae4dd69ff65b24b8e38c5c6e5183a848a0be6b4e049b2d3"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-castellbryn-rekrut.webp",
+          "filter": "format=rgba,crop=724:724:0:0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "893b818b2053897b879de9b48d5b1e312b148f38e2f58cbff1b7b0ef0368daed"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-castellbryn-gildenkaempfer.webp",
+          "filter": "format=rgba,crop=724:724:724:0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "c288936250cf8464924c86580d57083282d014428433d5d8f24b99d57f4647a9"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-castellbryn-champion.webp",
+          "filter": "format=rgba,crop=724:724:1448:0,pad=748:748:0:12:color=black@0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "77869bc69811e993bd46ff23bf3d932eccb3201d9e450af389869ee4c16c00be"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-rhosmere-rekrut.webp",
+          "filter": "format=rgba,crop=724:724:0:0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "35f32ff90ef1987cf452320e73e611b9c500785e4aef9156518ac856669f48f6"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-rhosmere-gildenkaempfer.webp",
+          "filter": "format=rgba,crop=724:724:724:0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "712286b277f7626f86946517c45e44bbd2184fea9a6cb1da3a922108817f5bbb"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/kader-rhosmere-champion.webp",
+          "filter": "format=rgba,crop=724:724:1448:0,pad=748:748:0:12:color=black@0,scale=384:384:flags=lanczos",
+          "encoding": "libwebp quality 94",
+          "width": 384,
+          "height": 384,
+          "sha256": "f616717f4a536f27ef4c015fa180e8f5ee41065e593987015bb625916047fa77"
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "destination": "AleriaAlmanach/assets/gwynthor-arena/gilde/portraits/nerys.webp",
+          "filter": "scale=768:1152:flags=lanczos",
+          "encoding": "libwebp quality 93",
+          "width": 768,
+          "height": 1152,
+          "sha256": "39367b37d314ee1802f4c58627d1c2c610e2abfb67e6bb98f9e6b17e82abe82c"
+        }
+      ]
+    }
+  ]
+}

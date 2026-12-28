@@ -75,7 +75,7 @@
     letter-spacing: 0;
     padding: .5rem .85rem;
     min-height: 36px;
-    &:enabled:hover, &:any-link:hover { background: var(--hb-tab-selected); }
+    &:where(:enabled:hover, :any-link:hover) { background: var(--hb-tab-selected); }
     &:is(.active, .is-active, [aria-selected="true"], [aria-pressed="true"], [aria-current="true"]) {
       background: var(--hb-tab-dark);
       color: var(--handbook-light);
