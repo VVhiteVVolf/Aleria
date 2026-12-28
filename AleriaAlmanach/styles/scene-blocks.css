@@ -7,7 +7,7 @@
     font-size: 0.944rem;
     line-height: 1.65;
     margin: 0;
-    max-width: 68ch;
+    overflow-wrap: anywhere;
     border-left: 2px solid var(--gold);
     padding-left: 0.75rem;
   }
@@ -17,7 +17,7 @@
     font-size: 0.847rem;
     color: var(--gold);
     margin: 0.1rem 0;
-    max-width: 68ch;
+    overflow-wrap: anywhere;
     letter-spacing: 0.06em;
     align-self: center;
   }

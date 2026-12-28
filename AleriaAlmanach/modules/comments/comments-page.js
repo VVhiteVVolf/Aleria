@@ -98,6 +98,27 @@ function buildCommentsPage(entry, pageIndex, total) {
     </div>`;
 }
 
+function buildSessionArtColumn(page, entry) {
+  // Keep site-root paths usable in a locally mounted Almanach.
+  const path = String(page.image || '').trim();
+  const src = sanitizeImageSrc(globalThis.location?.pathname?.includes('/AleriaAlmanach/')
+    ? path.replace(/^\/AleriaAlmanach\//, './') : path);
+  if (!src) return '';
+
+  const width = page.imageWidth != null && page.imageWidth !== ''
+    ? `${Math.max(20, Math.min(70, Number(page.imageWidth) || 38))}%`
+    : 'clamp(380px, 36vw, 560px)';
+  const settings = page.imageFit || page.imagePosition
+    ? buildModuleImageElementAttrs(page, 'cover', 'center center') : '';
+  return `
+    <div class="session-art-col" id="modal-img-col-el" style="width:${width};">
+      <img src="${src}" alt="${escapeHtml(entry.title)}" loading="eager" decoding="async" fetchpriority="high"${settings}>
+      <div class="session-art-overlay"></div>
+      <div class="session-art-stamp">${escapeHtml(entry.stamp)}</div>
+    </div>
+    <div class="modal-resizer" id="modal-resizer"></div>`;
+}
+
 function buildSessionPage(page, entry, pageIndex, total) {
   const nav = buildNav(page, pageIndex, total);
   const focusMode = isSessionFocusModeEnabled();
@@ -110,26 +131,12 @@ function buildSessionPage(page, entry, pageIndex, total) {
         <div class="session-stage-copy">${sanitizeContentHtml(page.sessionIntro)}</div>
       </details>`
     : '';
-  const imgW = page.imageWidth != null && page.imageWidth !== ''
-    ? `${Math.max(20, Math.min(70, Number(page.imageWidth) || 38))}%`
-    : 'clamp(380px, 36vw, 560px)';
   const threadId = getSessionThreadId(entry.id, getPageCommentThreadKey(page, pageIndex));
   const bubblePreference = window.AleriaCommentBubbles;
-  // Built-in scenes use site-root paths. Keep a locally mounted Almanach in its own directory.
-  const sceneImage = String(page.image || 'https://i.imgur.com/pEuJo6v.png');
-  const sceneSource = globalThis.location?.pathname?.includes('/AleriaAlmanach/')
-    ? sceneImage.replace(/^\/AleriaAlmanach\//, './') : sceneImage;
-  const imageSettings = page.imageFit || page.imagePosition
-    ? buildModuleImageElementAttrs(page, 'cover', 'center center') : '';
   return `
     ${nav}
     <div class="session-page${focusMode ? ' session-focus-mode' : ''}" data-animated-bubbles="${bubblePreference?.isEnabled() === true}">
-      <div class="session-art-col" id="modal-img-col-el" style="width:${imgW};">
-        <img src="${sanitizeImageSrc(sceneSource)}" alt="${escapeHtml(entry.title)}" loading="eager" decoding="async" fetchpriority="high"${imageSettings}>
-        <div class="session-art-overlay"></div>
-        <div class="session-art-stamp">${escapeHtml(entry.stamp)}</div>
-      </div>
-      <div class="modal-resizer" id="modal-resizer"></div>
+      ${buildSessionArtColumn(page, entry)}
       <div class="session-content">
         <div class="session-panel-switches" role="group" aria-label="Szenenleisten">
           <button type="button" data-action="toggle-session-panel" aria-expanded="false" aria-controls="session-stage">Szene &amp; Zeit</button>

@@ -1,0 +1,129 @@
+/* Shop records, guest books, services and ledgers. */
+:is(.goods-page, .trade-catalog-page) {
+  & :is(.goods-sheet, .trade-catalog-sheet) {
+    max-width: none;
+    border: 5px solid transparent;
+    border-image: var(--hb-frame);
+    background: var(--module-wash);
+    box-shadow: var(--module-shadow);
+  }
+  & :is(.goods-header, .trade-catalog-header) {
+    background: var(--hb-paper);
+    border-bottom: 3px double var(--handbook-rim);
+  }
+  & :is(.goods-header-icon, .trade-catalog-header-icon, .goods-item-image, .goods-offer-image,
+    .trade-catalog-image, .trade-catalog-visual h3, .goods-info-icon) {
+    font-family: var(--handbook-display);
+    border-color: var(--module-line);
+  }
+  & :is(.goods-header-title h2, .trade-catalog-header h2, .goods-table-title) { color: var(--handbook-wine); }
+  & :is(.goods-location, .goods-info-row strong, .goods-side-box-head span, .trade-catalog-note strong,
+    .trade-catalog-badge, .trade-catalog-search span, .trade-catalog-tags span, .trade-catalog-use-tags span,
+    .trade-catalog-footer, .goods-footer) {
+    font: 600 .78rem/1.35 var(--handbook-text);
+    letter-spacing: .035em;
+  }
+  & :is(.goods-side-box, .trade-catalog-note, .trade-catalog-item) {
+    border-color: var(--module-line);
+    background: var(--module-wash);
+    box-shadow: var(--module-shadow);
+  }
+  & .trade-catalog-item { border-block-start: 3px double var(--handbook-rim); }
+  & .trade-catalog-search input {
+    color: var(--ink);
+    font: .95rem/1.35 var(--handbook-text);
+    background: var(--module-paper-raised);
+    border-color: var(--handbook-rim);
+  }
+  & :is(.trade-catalog-price, .trade-money-part, .goods-price-cell) {
+    font-variant-numeric: tabular-nums;
+    color: var(--handbook-wine);
+  }
+  & .catalog-purchase-trigger:not(:disabled) {
+    min-height: 38px;
+    background: var(--hb-button-dark);
+    border: 1px solid var(--handbook-rim);
+    padding: .5rem 1rem;
+    color: var(--handbook-light);
+    font: 600 .9rem/1.25 var(--handbook-text);
+    &:hover { background: var(--hb-button-gold); color: var(--handbook-ink); }
+  }
+}
+
+.goods-table-wrap { container: goods-list / inline-size; }
+.goods-table-wrap .goods-table th, .economy-calculation .economy-panel thead th {
+  background: var(--hb-cover);
+  color: var(--handbook-light);
+  font-family: var(--handbook-text);
+}
+
+/* Use the actual table width, including in an editor pane or beside a sidebar.
+   Keep the same rows, filter visibility, detail actions and purchase locators. */
+@container goods-list (width < 780px) {
+  .goods-table {
+    display: block;
+    min-width: 0;
+    & thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    & tbody, & tr:not([hidden]), & td { display: block; min-width: 0; }
+    & .goods-product-row:not([hidden]) {
+      display: grid;
+      gap: 0;
+      padding: .35rem;
+      background: var(--module-wash);
+      border-bottom: 3px double var(--handbook-rim);
+    }
+    & .goods-product-row td {
+      padding: .45rem;
+      border-right: 0;
+      max-width: none;
+      white-space: normal;
+      text-align: left;
+      overflow-wrap: anywhere;
+      font-size: .94rem;
+    }
+    & .goods-product-row td.goods-name-cell {
+      display: grid;
+      grid-template-columns: minmax(0, min(22%, 5rem)) minmax(0, 1fr) auto;
+      gap: .55rem;
+      align-items: center;
+    }
+    & .goods-item-image { max-width: 100%; max-height: 6rem; }
+    & td[data-goods-label]::before {
+      content: attr(data-goods-label);
+      display: inline-block;
+      width: 38%;
+      vertical-align: top;
+      color: var(--handbook-wine);
+      font: 600 .81rem/1.45 var(--handbook-text);
+      padding-right: .4rem;
+      box-sizing: border-box;
+    }
+    & td.goods-description-cell::before { width: 100%; }
+    & .goods-detail-row td { padding: 0; }
+  }
+}
+
+:is(.guild-services-page, .theatre-program-page, .economy-calculation, .guest-register-page) {
+  & :is(.guild-services-kicker, .theatre-program-header span, .theatre-program-genre, .economy-kicker, .economy-metric span,
+    .guest-register-header p, .guest-register-header span, .guest-register-section-head span,
+    .guest-register-name em, .guest-register-rows span, .guest-register-footer) {
+    font: 600 .78rem/1.35 var(--handbook-text);
+    letter-spacing: .05em;
+    color: var(--handbook-wine);
+  }
+  & :is(.guest-register-name strong, .guest-register-portrait) { font-family: var(--handbook-display); }
+  & :is(.guild-service-card, .theatre-program-card, .guest-register-profile, .economy-metric) {
+    background: var(--module-wash);
+    border: 1px solid var(--module-line);
+    border-radius: var(--module-radius);
+    box-shadow: var(--module-inset), var(--module-shadow);
+  }
+  & :is(.guest-register-header, .guild-services-header, .theatre-program-header) {
+    border-bottom: 3px double var(--handbook-rim);
+    padding-block-end: 1rem;
+  }
+  & .economy-metric { border-top: 3px solid var(--handbook-wine); }
+  & :is(.economy-controls, .economy-header details) { background: var(--module-wash); border-radius: 2px; }
+  & .economy-money { font-variant-numeric: tabular-nums; }
+  & .economy-panel :is(button, th small) { font-family: var(--handbook-text); }
+}

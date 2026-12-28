@@ -429,7 +429,7 @@
 }
 
 .hierarchy-section-head p {
-  max-width: 48rem;
+  overflow-wrap: anywhere;
   margin: 0.35rem 0 0;
   color: var(--hierarchy-muted);
   line-height: 1.5;

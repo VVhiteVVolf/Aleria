@@ -24,7 +24,7 @@ function buildModalImageColumn(page, entry, inlineEditing = false) {
   if (!page?.image && !inlineEditing) return '';
   const { imgW, imgClass } = getModalImageLayout(page);
   const visual = page.image
-    ? `<img src="${sanitizeImageSrc(page.image)}" alt="${escapeHtml(entry?.title || 'Modulbild')}" loading="eager" decoding="async" fetchpriority="high"${buildModuleImageElementAttrs(page, 'cover', 'center center')}>`
+    ? `<img src="${sanitizeImageSrc(page.image)}" alt="${escapeHtml(entry?.title || 'Modulbild')}" loading="eager" decoding="async" fetchpriority="high"${buildModuleImageElementAttrs(page, 'cover', 'var(--modal-portrait-position, center center)')}>`
     : `<div class="card-placeholder-inner" style="flex:1;min-height:0;">🖼</div>`;
   return `
     <div class="${imgClass}" id="modal-img-col-el" style="width:${imgW};">
@@ -553,8 +553,8 @@ function buildBiographyReadView(page, entry) {
     richText: sanitizeContentHtml, documentRef: document });
 }
 
-function buildBiographyPage(page, entry, pageIndex, total) {
-  return buildNav(page, pageIndex, total) + buildBiographyReadView(page, entry);
+function buildBiographyPage(page, entry, pageIndex, total, header = '') {
+  return buildNav(page, pageIndex, total) + header + buildBiographyReadView(page, entry);
 }
 
 // House header: title + house motto (the same quote/quoteBy fields the biography sidebar
@@ -571,11 +571,7 @@ function buildHouseHeader(page, entry, house) {
         <h2 class="house-header-title">${title}</h2>
         ${motto ? `<p class="house-header-motto">${motto}${page.quoteBy ? ` <span>— ${escapeHtml(page.quoteBy)}</span>` : ''}</p>` : ''}
       </div>
-      <div class="house-header-crest">
-        ${crest
-          ? `<img src="${crest}" alt="" loading="lazy" decoding="async">`
-          : '<div class="house-header-crest-placeholder"></div>'}
-      </div>
+      ${crest ? `<div class="house-header-crest"><img src="${crest}" alt="" loading="lazy" decoding="async"></div>` : ''}
     </div>`;
 }
 
@@ -584,9 +580,8 @@ function buildHouseHeader(page, entry, house) {
 // own header above it for the house title, motto and coat of arms.
 function buildHousePage(page, entry, pageIndex, total) {
   const house = sanitizeHouseData(page.house || {});
-  const body = buildBiographyPage({ ...page, biography: house, quote: '' }, entry, pageIndex, total);
   const header = buildHouseHeader(page, entry, house);
-  return body.replace('<div class="biography-page"', `${header}<div class="biography-page"`);
+  return buildBiographyPage({ ...page, biography: house, quote: '' }, entry, pageIndex, total, header);
 }
 
 // Gilden-Template: biography shell with a guild-specific column plan. Header shows title,
@@ -603,15 +598,20 @@ function buildGuildPage(page, entry, pageIndex, total) {
   const connectionPortraitHeight = Math.max(44, Math.min(140, Number(data.connectionPortraitHeight) || 68));
   const connectionTextOffset = Math.max(0, Math.min(80, Number(data.connectionTextOffset) || 0));
   const header = buildHouseHeader(page, entry, data);
-  const abilities = buildBiographyTraitList(data.abilities);
+  const section = (title, body) => body ? buildBiographyHeading(title) + body : '';
+  const copy = text => text ? `<div class="biography-copy">${sanitizeContentHtml(text)}</div>` : '';
   const connections = data.connections.length ? `
     <div class="biography-connections">
       ${data.connections.map(buildBiographyConnectionItem).join('')}
     </div>` : '';
+  const sidebar = section(data.triviaTitle, buildBiographyLines(data.trivia))
+    + section(data.connectionsTitle, connections)
+    + section(data.contractsTitle, buildBiographyDocuments(data.contracts))
+    + section(data.documentsTitle, buildBiographyDocuments(data.documents));
   return `
     ${nav}
     ${header}
-    <div class="biography-page guild-page guild-portrait-${escapeHtml(data.portraitFormat)}" style="--biography-side-width:${sideWidth}%;--biography-connection-height:${connectionPortraitHeight}px;--biography-connection-text-offset:${connectionTextOffset}px;">
+    <div class="biography-page guild-page guild-portrait-${escapeHtml(data.portraitFormat)}${sidebar ? '' : ' biography-page--two-columns'}" style="--biography-side-width:${sideWidth}%;--biography-connection-height:${connectionPortraitHeight}px;--biography-connection-text-offset:${connectionTextOffset}px;">
       <aside class="biography-left">
         ${buildBiographyPortrait(page, entry)}
         ${stats.length ? `
@@ -622,28 +622,15 @@ function buildGuildPage(page, entry, pageIndex, total) {
           </div>` : ''}
       </aside>
       <main class="biography-main">
-        ${buildBiographyHeading(data.biographyTitle)}
-        <div class="biography-copy">${sanitizeContentHtml(data.biographyText || page.description || '')}</div>
+        ${section(data.biographyTitle, copy(data.biographyText || page.description))}
         ${buildBiographyExtraSections(data.extraSections, 'afterIntro')}
-        ${buildBiographyHeading(data.abilitiesTitle)}
-        ${abilities}
-        ${buildBiographyHeading(data.historyTitle)}
-        <div class="biography-copy">${sanitizeContentHtml(data.historyText || '')}</div>
-        ${buildBiographyHeading(data.worksTitle)}
-        ${buildBiographyLines(data.works, 'compact')}
+        ${section(data.abilitiesTitle, buildBiographyTraitList(data.abilities))}
+        ${section(data.historyTitle, copy(data.historyText))}
+        ${section(data.worksTitle, buildBiographyLines(data.works, 'compact'))}
         ${buildBiographyExtraSections(data.extraSections, 'afterWorks')}
         ${commentThread ? buildEmbeddedCommentsSection(commentThread) : ''}
       </main>
-      <aside class="biography-right">
-        ${buildBiographyHeading(data.triviaTitle)}
-        ${buildBiographyLines(data.trivia)}
-        ${buildBiographyHeading(data.connectionsTitle)}
-        ${connections}
-        ${buildBiographyHeading(data.contractsTitle)}
-        ${buildBiographyDocuments(data.contracts)}
-        ${buildBiographyHeading(data.documentsTitle)}
-        ${buildBiographyDocuments(data.documents)}
-      </aside>
+      ${sidebar ? `<aside class="biography-right">${sidebar}</aside>` : ''}
       ${data.footer ? `<div class="biography-footer">${escapeHtml(data.footer)}</div>` : ''}
     </div>`;
 }
@@ -1260,6 +1247,16 @@ function buildCardLayoutBlocks(layout, cards, renderCard, kind = 'card') {
   }).join('');
 }
 
+function buildModuleCardPortrait(card, link = '') {
+  const src = sanitizeImageSrc(card.img);
+  const name = escapeHtml(card.name || 'Charakter');
+  const portrait = src
+    ? `<img src="${src}" alt="${name}" loading="lazy" decoding="async">`
+    : `<div class="profile-card-image-placeholder">${name}</div>`;
+  const href = sanitizeHref(link);
+  return href ? `<a href="${href}" target="_blank" rel="noopener noreferrer">${portrait}</a>` : portrait;
+}
+
 function buildWantedPage(page, entry, pageIndex, total) {
   const nav = buildNav(page, pageIndex, total);
   const inlineCommentThread = getInlineCommentThreadForPage(page, entry, pageIndex);
@@ -1267,9 +1264,7 @@ function buildWantedPage(page, entry, pageIndex, total) {
   const cards = buildCardLayoutBlocks(page.wantedLayout, wantedCards, w => `
     <div class="wanted-card">
       <div class="wanted-card-header">⚔ &nbsp; Kopfgeld &nbsp; ⚔</div>
-        ${sanitizeHref(w.link)
-        ? `<a href="${sanitizeHref(w.link)}" target="_blank" rel="noopener noreferrer"><img src="${sanitizeImageSrc(w.img)}" alt="${escapeHtml(w.name)}" style="cursor:pointer" loading="lazy" decoding="async"></a>`
-        : `<img src="${sanitizeImageSrc(w.img)}" alt="${escapeHtml(w.name)}" loading="lazy" decoding="async">`}
+      ${buildModuleCardPortrait(w, w.link)}
       <div class="wanted-card-body">
         <div class="wanted-name">${escapeHtml(w.name)}</div>
         <div class="wanted-role">${escapeHtml(w.role)}</div>
@@ -1277,12 +1272,13 @@ function buildWantedPage(page, entry, pageIndex, total) {
         <div class="wanted-field"><span class="wanted-field-label">Kopfgeld</span><span class="wanted-field-val">${escapeHtml(w.kopfgeld)}</span></div>
         <div class="wanted-field"><span class="wanted-field-label">Letzter Aufenth.</span><span class="wanted-field-val">${escapeHtml(w.letzter)}</span></div>
         <div class="wanted-field"><span class="wanted-field-label">Bekannt</span><span class="wanted-field-val">${escapeHtml(w.bekannt)}</span></div>
-        <div class="wanted-egon">"${escapeHtml(w.egon)}"<br><span style="font-style:normal;font-size:0.62rem;font-family:'Cinzel',serif;color:var(--gold)">— Sir Egon Gafyr</span></div>
+        <div class="wanted-egon">"${escapeHtml(w.egon)}"<br><span>— Sir Egon Gafyr</span></div>
       </div>
     </div>`, 'wanted');
   const embeddedComments = inlineCommentThread ? buildOrganicCommentsContinuation(inlineCommentThread) : '';
   const sym = entry.symbol ? `<img class="modal-symbol" src="${sanitizeImageSrc(entry.symbol)}" alt="" loading="lazy" decoding="async">` : '';
-  return `${nav}<div class="wanted-page" style="background-image:url('${sanitizeStyleUrl(page.wantedBackground)}')"><div class="wanted-stamp">⚠ Gesucht</div><div class="wanted-grid module-card-layout">${cards}</div></div>${embeddedComments}${sym}`;
+  const background = sanitizeStyleUrl(page.wantedBackground);
+  return `${nav}<div class="wanted-page"${background ? ` style="background-image:url('${background}')"` : ''}><div class="wanted-stamp">⚠ Gesucht</div><div class="wanted-grid module-card-layout">${cards}</div></div>${embeddedComments}${sym}`;
 }
 
 function buildProfilesPage(page, entry, pageIndex, total) {
@@ -1291,9 +1287,7 @@ function buildProfilesPage(page, entry, pageIndex, total) {
   const cards = buildCardLayoutBlocks(page.profileLayout, visibleProfiles, p => `
     <div class="profile-card">
       <div class="profile-card-banner">✦ &nbsp; ${escapeHtml(p.banner || 'Ruinenpforte')} &nbsp; ✦</div>
-      ${p.img
-        ? `<img src="${sanitizeImageSrc(p.img)}" alt="${escapeHtml(p.name)}" loading="lazy" decoding="async">`
-        : `<div class="profile-card-image-placeholder">${escapeHtml(p.name || 'Charakter')}</div>`}
+      ${buildModuleCardPortrait(p)}
       <div class="profile-card-body">
         <div class="profile-card-name">${escapeHtml(p.name)}</div>
         <div class="profile-card-role">${escapeHtml(p.role)}</div>
@@ -1308,7 +1302,7 @@ function buildProfilesPage(page, entry, pageIndex, total) {
     </div>`, 'profile');
   return `
     ${nav}
-    <div class="profile-page" style="background:var(--parchment-dark);">
+    <div class="profile-page">
       <div class="profile-page-bg" style="background-image:url('${sanitizeStyleUrl(page.profileBackground)}')"></div>
       <div class="profile-page-title">${escapeHtml(page.profileTitle || '✦ — Mitglieder des Forschungsteams — ✦')}</div>
       <div class="profile-grid module-card-layout">${cards}</div>
@@ -1551,6 +1545,7 @@ function buildSceneBlocksPage(page, entry, pageIndex, total) {
       const side = b.side || 'left';
       const speakerKey = normalizeSearchText(b.name || '');
       const matchedCharacter = findModuleEditorCharacterMatch({ name: b.name, avatar: b.avatar });
+      const avatar = sanitizeImageSrc(b.avatar || matchedCharacter?.portrait);
       const speakerProfileAttrs = [
         'data-action="open-speaker-profile"',
         `data-speaker-name="${escapeHtml(b.name || '')}"`,
@@ -1560,7 +1555,9 @@ function buildSceneBlocksPage(page, entry, pageIndex, total) {
       ].join(' ');
       return `
         <div class="scene-bubble ${side} ${sceneType}" data-scene-speaker="${escapeHtml(speakerKey)}">
-          <img src="${sanitizeImageSrc(b.avatar)}" alt="${escapeHtml(b.name)}" loading="lazy" decoding="async" ${speakerProfileAttrs}>
+          ${avatar
+            ? `<img src="${avatar}" alt="${escapeHtml(b.name)}" loading="lazy" decoding="async" ${speakerProfileAttrs}>`
+            : `<button type="button" class="scene-speaker-placeholder" aria-label="Profil von ${escapeHtml(b.name)}" ${speakerProfileAttrs}></button>`}
           <div class="scene-bubble-body">
             <button class="scene-speaker" type="button" ${speakerProfileAttrs}>${escapeHtml(b.name)}</button>
             <div class="scene-speech">${sanitizeContentHtml(b.text)}</div>

@@ -214,6 +214,35 @@
 .world-codex .orte-region-table tr:nth-child(2) td { color: var(--codex-ink); background: #b28b4d2b; }
 .world-codex .orte-region-table tr:nth-child(2) :is(span, b) { color: inherit; background: none; }
 
+/* Compact only tall fact sheets alongside short copy. Keep each label with
+   its value, preserve row order and leave hidden rows to the template. */
+@media screen and (min-width: 68rem) {
+  .world-codex .grossstadt-template-frame > tbody > tr.codex-paired-facts {
+    grid-template-columns: minmax(0, 1fr) clamp(36rem, 44%, 42rem);
+  }
+  .world-codex .codex-paired-facts :is(.haeuser-info-table, .pt-s-0024, .zunft-info-table) {
+    display: block;
+    line-height: 1.45;
+
+    & > tbody {
+      display: block;
+      column-count: 2;
+      column-gap: 1rem;
+      column-rule: 1px solid var(--codex-line);
+    }
+    & > tbody > tr {
+      display: table;
+      width: 100%;
+      table-layout: fixed;
+      break-inside: avoid;
+      border-collapse: collapse;
+    }
+    & > tbody > tr:has(> td[colspan]) { break-after: avoid; }
+    & > tbody > tr > td:not(.zunft-spacer-row) { padding: 5px 8px; }
+    & > tbody > tr > td:first-child:not([colspan]) { width: 40%; }
+  }
+}
+
 @media (max-width: 1050px) {
   .world-codex .grossstadt-template-frame > :is(thead, tbody) > tr { grid-template-columns: minmax(0, 1fr) minmax(260px, 34%); gap: 0 24px; }
 }

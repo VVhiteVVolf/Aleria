@@ -1,0 +1,151 @@
+/* One book, four rendering surfaces. The editor form, character sheets and the
+   contents of embedded applications keep their own theme. */
+.flip-page, .inline-module-preview-frame, .module-editor-preview-card, .comment-module-preview-frame {
+  --module-paper: var(--handbook-panel);
+  --module-paper-raised: #fcf4e1;
+  --module-paper-soft: var(--handbook-page);
+  --module-line: var(--handbook-page-rule);
+  --module-bronze: var(--handbook-wine);
+  --module-radius: 2px;
+  --module-shadow: 0 3px 9px #52331617;
+  --module-wash: #fffaf080;
+  --module-margin: #97673912;
+  --module-inset: inset 0 0 0 3px #fff9e885, inset 0 0 0 4px #91672c38;
+  --ink: var(--handbook-ink);
+  --ink-faded: var(--handbook-muted);
+  --gold: var(--handbook-wine);
+  --gold-light: var(--handbook-brass);
+  --parchment: var(--module-paper-raised);
+  --parchment-dark: var(--module-paper);
+  --parchment-deeper: var(--module-line);
+  --ui-font: var(--handbook-text);
+  --font-display: var(--handbook-display);
+  color: var(--ink);
+  background: var(--module-paper);
+  font-family: var(--handbook-text);
+  scrollbar-color: var(--handbook-rim) transparent;
+}
+
+/* The session, the inventory and the adventure folio already have their own paper. */
+:is(.flip-page, .inline-module-preview-frame, .module-editor-preview-card, .comment-module-preview-frame)
+> :is(.modal-row, .biography-page, .house-warriors-page, .hierarchy-page,
+  .family-tree-embed-page, .family-directory-page, .organization-network-page,
+  .rank-directory-page, .notice-board-embed-page, .profile-page, .wanted-page,
+  .artifact-page, .recipe-page, .bestiary-page, .quest-file-page, .bounty-file-page,
+  .court-page, .caste-page, .goods-page, .trade-catalog-page, .guild-services-page,
+  .economy-calculation, .guest-register-page, .theatre-program-page, .map-template-page,
+  .language-page, .name-list-page, .script-table-page, .tournament-page, .tleague-page,
+  .archive-newspaper-page, .landing-page:where(:not(.landing-folio, .group-landing))) {
+  background: var(--hb-sheet);
+  font-family: var(--handbook-text);
+  color: var(--ink);
+  scrollbar-color: var(--handbook-rim) transparent;
+
+  & :is(h1, h2, h3, h4) {
+    font-family: var(--handbook-display);
+    font-weight: 700;
+    letter-spacing: .012em;
+    text-transform: none;
+  }
+  & h2 { font-size: clamp(1.55rem, 1.15rem + 1.1cqi, 2.45rem); line-height: 1.1; }
+  & h3 { font-size: 1.22rem; line-height: 1.22; }
+  & h3:where(:not(.rank-directory-group-title)) { color: var(--handbook-wine); }
+  & h4 { font-size: 1.06rem; line-height: 1.25; }
+  & :is(th, dt) { font-family: var(--handbook-text); font-size: .79rem; letter-spacing: .035em; }
+  & :is(a, button, summary, select, input):focus-visible {
+    outline: 2px solid var(--handbook-wine);
+    outline-offset: 2px;
+  }
+}
+
+/* Only controls belonging to the document. Comment tools have their own sizing. */
+:is(.flip-page, .inline-module-preview-frame, .module-editor-preview-card, .comment-module-preview-frame) {
+  & :is(.goods-filter-tab, .trade-catalog-tab, .hierarchy-view-button, .hierarchy-tree-tab,
+    .map-template-tab, .map-template-sidebar-toggle, .language-layer-tab, .tleague-round-block button,
+    .economy-tabs button, .economy-toolbar button, .family-tree-embed-open, .notice-board-embed-header a,
+    .organization-network-filters button) {
+    color: var(--ink);
+    background: var(--hb-tab-face);
+    border: 1px solid var(--handbook-rim);
+    border-image: var(--hb-tab-frame);
+    border-radius: 0;
+    font: 600 .86rem/1.26 var(--handbook-text);
+    text-transform: none;
+    text-decoration: none;
+    letter-spacing: 0;
+    padding: .5rem .85rem;
+    min-height: 36px;
+    &:enabled:hover, &:any-link:hover { background: var(--hb-tab-selected); }
+    &:is(.active, .is-active, [aria-selected="true"], [aria-pressed="true"], [aria-current="true"]) {
+      background: var(--hb-tab-dark);
+      color: var(--handbook-light);
+    }
+    &:disabled { opacity: .65; }
+  }
+}
+
+/* Failed illustrations release their column and handle. Keep any edit fields reachable. */
+.module-art-unavailable > img { display: none; }
+.module-art-unavailable:not(:has(.inline-image-panel)) {
+  display: none;
+  & + .modal-resizer { display: none; }
+}
+
+/* Illustrated chapters and transcribed conversations share the same page. */
+:is(.flip-page, .inline-module-preview-frame, .comment-module-preview-frame, .module-editor-preview-card) > .modal-row {
+  & .modal-text-col { background: transparent; }
+  & .modal-img-col { border: 5px solid transparent; border-image: var(--hb-frame); }
+  & .modal-img-stamp {
+    font: 600 .88rem/1.25 var(--handbook-display);
+    background: var(--hb-cover);
+    color: var(--handbook-light);
+    letter-spacing: .045em;
+  }
+  & .modal-category, & .stat-label {
+    color: var(--handbook-wine);
+    font: 600 .74rem/1.35 var(--handbook-text);
+    letter-spacing: .1em;
+  }
+  & .modal-title {
+    font: 700 clamp(1.65rem, 1.2rem + 1.3cqi, 2.75rem)/1.1 var(--handbook-display);
+    letter-spacing: -.01em;
+  }
+  & .modal-subtitle { color: var(--handbook-muted); }
+  & .modal-divider { height: 3px; border-block: 1px solid var(--module-line); background: transparent; }
+  & .stat-card, & .scene-speaker-filter, & .commentator-block {
+    background: var(--module-wash);
+    border: 1px solid var(--module-line);
+    box-shadow: var(--module-inset);
+  }
+  & .stat-card::before { display: none; }
+  & :is(.scene-speaker-filter label, .scene-speaker-filter select, .scene-intro, .scene-speech,
+    .scene-action, .scene-speaker, .commentator-name, .quote-attribution) { font-family: var(--handbook-text); }
+  & :is(.scene-speaker, .commentator-name) { font-size: .96rem; color: var(--handbook-wine); }
+  & .scene-speaker-filter select { background: var(--module-paper-raised); }
+  & .scene-speaker-placeholder, & .scene-bubble img[data-module-fallback="portrait"] {
+    width: clamp(3rem, 10cqi, 5.75rem);
+    height: auto;
+    aspect-ratio: 1;
+    flex: none;
+    align-self: flex-start;
+    border-radius: 50%;
+    border: 1px solid var(--handbook-rim);
+    background: var(--hb-cover);
+    object-fit: contain;
+    padding: .6rem;
+    cursor: pointer;
+  }
+  & .scene-speaker-placeholder { background: var(--hb-icon-people) center / 68% no-repeat, var(--hb-cover); }
+  & .entry-quote { border-color: var(--handbook-wine); background: var(--module-margin); }
+}
+
+:is(.modal-row, .session-page) :is(.comment-kind-badge span, .comment-pagination-summary) {
+  font-family: var(--handbook-text);
+}
+.modal-row .module-embedded-comments, .modal-row .comment-view-controls {
+  background: var(--module-wash);
+  border-color: var(--module-line);
+}
+.modal-row :is(.comment-scroll-btn, .comment-reader-reset, .module-embedded-comments-kicker, .comment-narrator-text, .comment-view-controls-label, .comment-tools-toggle, .comment-empty,
+  .comment-jump-field, .comment-jump-input, .comment-jump-btn, .comment-reader-control, .comment-turn-kicker,
+  .comment-turn-state, .comment-turn-btn, .comments-form-hint) { font-family: var(--handbook-text); }

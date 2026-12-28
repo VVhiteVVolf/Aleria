@@ -5,7 +5,7 @@
 - Die Überschrift in `orte-paired-heading` überspannt die ganze Seite. Die nächste Zeile `orte-paired-row` enthält links die Textzelle `orte-paired-copy` und rechts das Begleitbild, die Infobox oder die aktive Zeitungsausgabe.
 - Oberhalb von 800 px bestimmt die rechte Spalte die Höhe. CSS-Größencontainment begrenzt den Text auf dieselbe Höhe. Nur bei Überlauf scrollt die per Tastatur erreichbare Region `orte-paired-scroll`.
 - Fehlt ein Bild, nutzt der Text die ganze Breite. Ein eigenständiger Link zur Militäransicht bleibt unter dem Text erreichbar. Bis einschließlich 800 px und im Druck folgen Text und Bild untereinander im freien Textfluss.
-- Auch auf breiten Bildschirmen füllen Absätze und Listen die verfügbare Breite ihrer Spalte aus. Die allgemeine Zeilenbegrenzung des Weltatlas gilt weiterhin für Herrschaften und Länder.
+- Absätze, Listen und aufgeklappte Händlerbeschreibungen nutzen die verfügbare Spaltenbreite. Bei kurzem Hintergrundtext kann der [Weltatlas](../../../modules/world-codex/README.md#text-neben-bild-oder-infobox) die Fakten rechts auf zwei Spalten verteilen. Die gemeinsame Unterkante und der freie Textfluss auf kleinen Bildschirmen bleiben erhalten.
 
 Ausgeblendete Features behalten ihr natives `hidden`-Verhalten im gemeinsamen `codex-documents.css`. Die vorhandenen Ortsdaten entscheiden über Bezirke: Kleine Siedlungen haben keine; die größeren Städte führen ihre Bezirke weiter.
 

@@ -14,8 +14,9 @@ body.world-codex {
   --codex-label: var(--handbook-text);
   --codex-office-font: 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
   --codex-inset: 0 2px 6px #57341517, 4px 5px 0 #8465301c;
-  --codex-width: 1280px;
-  --codex-gutters: 64px;
+  --codex-width: var(--aleria-record-width);
+  /* Leave room for the fixed chapter and return controls beside the sheet. */
+  --codex-gutters: max(4rem, var(--aleria-layout-gutter) * 2);
   margin: 0;
   color: var(--codex-ink);
   background: var(--hb-paper) fixed;
@@ -181,15 +182,12 @@ body.world-codex {
 .codex-chapter-list a { display: block; padding: 9px 6px; color: var(--codex-ink); overflow-wrap: anywhere; text-decoration: none; border-bottom: 1px solid var(--codex-rule); }
 .codex-chapter-list a:hover { color: var(--codex-rubric); background: #b68b4030; }
 
-@media screen and (min-width: 100rem) {
-  body.world-codex {
-    --codex-width: var(--aleria-record-width);
-    --codex-gutters: calc(var(--aleria-layout-gutter) * 2);
-  }
-
-  .world-codex :is(.herrschaft-copy, .kingdom-main-column) > :is(p, ul, ol) {
-    max-inline-size: var(--aleria-reading-width);
-  }
+/* Let the document grid size the text. A second limit on individual
+   paragraphs used to leave a strip of empty paper beside the copy. */
+.world-codex :is(.haeuser-main-cell, .haeuser-section-cell, .herrschaft-copy,
+  .kingdom-content-column, .kingdom-main-column, .orte-place-prose, .zunft-main-cell) > :is(p, ul, ol) {
+  font-size: clamp(1em, .7rem + .35vw, 1.1875rem);
+  overflow-wrap: anywhere;
 }
 
 @media (max-width: 760px) {

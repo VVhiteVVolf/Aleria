@@ -53,7 +53,10 @@ Die Katalogsuche berücksichtigt die Bildnamen. Die Auswahl ist lokal und
 ## Zuständigkeiten
 
 - `modules/modal/modal-navigation.{js,css}`: Navigation und Aktionsmenü für Leseransicht und Inline-Bearbeitung. Bereits behandelte Tastaturereignisse eines Templates werden vom Modal nicht erneut verarbeitet.
-- `modules/modal/modal-surface.css`: gemeinsame Farben, Linien, Schatten, Schrift- und Formularoberflächen. Statusfarben und fachliche Diagrammfarben bleiben beim jeweiligen Feature.
+- `modules/modal/modal-surface.css` regelt den Lesefluss von Bild und Text, den äußeren Dialog und die Bearbeitungsfelder.
+- [Handbook-Seiten](../modules/modal/handbook/pages.css) verwenden die Schriften, Texturen, Symbole und Rahmen aus [shared/handbook](../../shared/handbook/) in Leseransicht, Inline-Vorschau, Modul-Editor und Kommentarvorschau. Die Navigation wählt das Kapitelsymbol am direkt folgenden Seitenelement.
+- [Dossiers](../modules/modal/handbook/dossiers.css) gestalten Akten, Personen und Hierarchien. [Handel](../modules/modal/handbook/trade.css) umfasst Waren, Dienstleistungen, Wirtschaft, Gäste und Theater. [Register](../modules/modal/handbook/registers.css) umfasst Verzeichnisse, Sprachen, Karten, Wettkämpfe, Zeitungen, Einbettungen und die klassische Einstiegsseite.
+- Die interaktive Szene, das Inventar und das Abenteuerbuch verwenden weiterhin ihre eigenen Handbook-Stile. Diagrammfarben, Schriftzeichen einer Sprache und Inhalte eingebetteter Anwendungen bleiben beim jeweiligen Feature.
 - `modules/module-editor/module-preview.css`: Rahmen und Container für Inline-, Voll- und eingebettete Vorschauen. Diese Regeln gehören nicht mehr zum Artefakt-/Rezept-Stylesheet.
 - `styles/module-page-*.css`, `styles/session*.css` und `styles/scene-blocks.css`: Darstellung und responsive Regeln des jeweiligen Templates.
 - `styles/archive.css`: ausschließlich Archivoberfläche. Der Archivkopf verwendet `.almanach-header`, der Hauptbereich `#main-content`; keine globalen `header`-/`main`-Selektoren für diese Gestaltung.
@@ -61,6 +64,8 @@ Die Katalogsuche berücksichtigt die Bildnamen. Die Auswahl ist lokal und
 `module-shell` misst die äußere Modulbreite für die Navigation. `module-content` misst den verfügbaren Platz einer Seite, Vorschau oder Bearbeitungsspalte. Inhaltslayouts verwenden benannte Container-Abfragen, damit eine schmale Vorschau auf einem großen Bildschirm ebenso umbricht wie eine schmale Leseransicht. Regeln für bildschirmfüllende Overlays bleiben an die Fensterbreite gebunden.
 
 Die Vorschau rendert in der verfügbaren Breite und Höhe, unter Berücksichtigung der gewählten Modulgröße. Lange Inhalte scrollen innerhalb der Seite und verkleinern nicht mehr den gesamten Text. Schmale Dossiers verwenden natürlichen vertikalen Inhaltsfluss; Turnierbäume und andere breite Diagramme behalten ihre eigenen Scroll- bzw. Verschiebebereiche.
+
+Bei neuen Vorlagen die Wurzel der gerenderten Seite in der zuständigen Stilgruppe berücksichtigen. Verwende für eine eingebettete Tabelle die Breite ihres eigenen Containers. Im Warenverzeichnis erscheinen beispielsweise die vorhandenen Spaltenbezeichnungen auf kleinen Flächen direkt an den Werten. Die Tabellenzeilen und ihre Aktionen bleiben dieselben.
 
 ## Verhalten der gemeinsamen Oberfläche
 
@@ -86,7 +91,10 @@ node tests/modal-navigation.test.mjs
 node tests/standard-page-comments.test.mjs
 node tests/language-module-editor.test.mjs
 node tests/module-preview.test.mjs
+node tests/module-handbook.browser.mjs
 ```
+
+Der Handbook-Browsertest öffnet die Standardseiten der Registry bei 1500 × 960 und 390 × 844 Pixeln in einem isolierten lokalen Browser. Am Tirfelyn-Hof prüft er zusätzlich den Seitenwechsel, das Menü, den Lesemodus, die Szenenwerkzeuge, eine lange lokale Questliste und die Hierarchie. Filter und Kartenreiter werden an den jeweiligen Vorlagen bedient.
 
 Wähle aus den Modulakten die betroffenen Beispielseiten und prüfe sie mit
 dem passenden lokalen Browser-Harness auf Desktop und Mobil. Öffne

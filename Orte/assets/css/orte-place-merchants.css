@@ -100,7 +100,7 @@
 .merchant-entry__fact:last-child { grid-column: 1 / -1; }
 .merchant-entry__fact dt { margin: 0 0 0.15rem; color: var(--merchant-muted); font-size: 0.75rem; }
 .merchant-entry__fact dd { margin: 0; }
-.merchant-entry__body .merchant-entry__description { margin: 1.25rem 0 0; max-width: 80ch; line-height: 1.8; }
+.merchant-entry__body .merchant-entry__description { margin: 1.25rem 0 0; overflow-wrap: anywhere; line-height: 1.8; }
 .merchant-directory__empty { margin: 0; padding: 1rem 0; color: var(--merchant-muted); }
 
 .merchant-rating { display: inline-flex; align-items: center; gap: 2px; white-space: nowrap; }

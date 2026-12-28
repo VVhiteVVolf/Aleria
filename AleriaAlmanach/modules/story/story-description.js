@@ -27,17 +27,28 @@
     });
   }
 
+  // A set of individually labelled entries can wrap alongside one another.
+  // Continuous prose, interleaved links and mixed markup stay in document flow.
+  function isEntryList(fragment) {
+    return fragment.childNodes.length > 1 && Array.from(fragment.childNodes).every(node =>
+      node.nodeName === 'P' && node.firstChild?.matches?.('strong, b')
+      && node.firstChild.textContent.trim() && node.firstChild.nextSibling
+    );
+  }
+
   function renderDescription(value, { sanitizeHtml }) {
     const source = String(value ?? '');
     let description = source;
+    let layout = '';
     if (/<(?:p|div)(?=[\s/>])/i.test(source)) {
       const template = document.createElement('template');
       template.innerHTML = source;
       normalizeParagraphs(template.content);
+      if (isEntryList(template.content)) layout = ' data-story-layout="entries"';
       description = template.innerHTML;
     }
     // Keep the shared sanitizer and plain-text line breaks unchanged for other features.
-    return `<div class="modal-description modal-story-description">${sanitizeHtml(description)}</div>`;
+    return `<div class="modal-description modal-story-description"${layout}>${sanitizeHtml(description)}</div>`;
   }
 
   root.AleriaStoryContent = Object.freeze({ renderDescription });

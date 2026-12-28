@@ -111,7 +111,8 @@
     flex-direction: column;
     overflow: hidden;
     border-right: 1px solid var(--parchment-deeper);
-    /* height comes from the flex row parent automatically */
+    /* Image ratios based on viewport height must still leave a readable column. */
+    max-width: clamp(30%, 100% - 26rem, 70%);
   }
   .modal-img-col img {
     flex: 1;
@@ -132,11 +133,8 @@
     object-fit: cover;
     object-position: center center;
   }
-  /* 1:2 tall portrait — cover from top */
-  .modal-img-col.tall img {
-    object-fit: cover;
-    object-position: top center;
-  }
+  /* Keep the face in view when the portrait is wider than its natural ratio. */
+  .modal-img-col.tall { --modal-portrait-position: center 11%; }
   .modal-img-stamp {
     flex-shrink: 0;
     background: var(--ink);
@@ -180,10 +178,7 @@
     gap: 1rem;
     padding-bottom: 1.25rem;
   }
-  .modal-story-text-inner {
-    width: 100%;
-    max-width: none;
-  }
+  .modal-text-col > .modal-text-inner { width: 100%; }
   .modal-copy-block {
     display: flex;
     flex-direction: column;
@@ -206,8 +201,8 @@
   .modal-title { font-family:'Cinzel',serif; font-size:1.1rem; font-weight:700; color:var(--ink); line-height:1.2; margin-bottom:0.2rem; }
   .modal-subtitle { font-style:italic; color:var(--ink-faded); font-size:0.85rem; line-height:1.4; margin-bottom:0; }
   .modal-divider { height:1px; background:linear-gradient(90deg,var(--gold),transparent); margin:0.5rem 0; flex-shrink:0; }
-  .modal-description { max-width: 68ch; font-size:0.92rem; line-height:1.82; color:var(--ink-faded); }
-  .modal-story-description { max-width: none; margin: 0; }
+  .modal-description { overflow-wrap: anywhere; font-size:0.92rem; line-height:1.82; color:var(--ink-faded); }
+  .modal-story-description { margin: 0; }
   .modal-story-description :where(p, div) { margin: 0; }
   .modal-story-description :where(p, div) + :where(p, div) { margin-block-start: 1em; }
 
@@ -226,7 +221,7 @@
   .stat-value { font-size:0.86rem; font-weight:600; color:#2e1e08; padding:0 9px 7px; display:block; line-height:1.45; }
 
   /* Commentator */
-  .commentator-block { margin-top:0; max-width:68ch; background:var(--parchment); border:1px solid var(--parchment-deeper); border-left:3px solid var(--gold); padding:0.8rem 0.9rem; }
+  .commentator-block { margin-top:0; overflow-wrap:anywhere; background:var(--parchment); border:1px solid var(--parchment-deeper); border-left:3px solid var(--gold); padding:0.8rem 0.9rem; }
   .commentator-header { display:flex; align-items:flex-start; gap:0.7rem; margin-bottom:0.5rem; }
   .commentator-avatar { width:60px; height:60px; border-radius:50%; border:2px solid var(--gold); object-fit:cover; flex-shrink:0; }
   .commentator-name { font-family:'Cinzel',serif; font-size:0.7rem; font-weight:600; color:var(--gold); letter-spacing:0.05em; display:block; }
@@ -234,7 +229,7 @@
   .commentator-text { font-size:0.86rem; line-height:1.72; color:var(--ink); }
 
   /* Quote */
-  .entry-quote { margin-top:0; max-width:68ch; padding:0.75rem 0.9rem 0.7rem 1.05rem; border-left:3px solid var(--red-wax); background:rgba(122,31,31,0.06); font-style:italic; color:var(--ink-faded); font-size:0.86rem; line-height:1.72; position:relative; }
+  .entry-quote { margin-top:0; overflow-wrap:anywhere; padding:0.75rem 0.9rem 0.7rem 1.05rem; border-left:3px solid var(--red-wax); background:rgba(122,31,31,0.06); font-style:italic; color:var(--ink-faded); font-size:0.86rem; line-height:1.72; position:relative; }
   .entry-quote::before { content:'\201C'; position:absolute; top:-4px; left:8px; font-size:3rem; color:var(--red-wax); opacity:0.18; font-family:'EB Garamond',serif; line-height:1; }
   .quote-attribution { margin-top:0.3rem; font-style:normal; font-size:0.7rem; color:var(--gold); font-family:'Cinzel',serif; letter-spacing:0.08em; }
 
@@ -277,13 +272,16 @@
   .biography-portrait-tabs { width: var(--biography-side-width); max-width: 100%; }
   .module-portrait-tabs .biography-portrait { width: 100%; }
 
-@container module-content (max-width: 860px) {
+/* A short landscape viewport can fit the picture beside the text. */
+@container module-content (max-width: clamp(640px, 150dvh, 860px)) {
   .modal-row {
     flex-direction: column;
+    overflow-y: auto;
   }
   .modal-img-col {
     width: 100% !important;
-    height: clamp(210px, 34vh, 320px);
+    max-width: 100%;
+    height: clamp(148px, 27dvh, 260px);
     border-right: none;
     border-bottom: 1px solid var(--parchment-deeper);
   }
@@ -291,6 +289,8 @@
     display: none;
   }
   .modal-text-col {
+    flex: 1 0 auto;
+    overflow: visible;
     padding: 0.9rem 1rem 1.1rem;
   }
   .modal-text-inner {
@@ -301,16 +301,17 @@
   .modal-title {
     font-size: 1rem;
   }
-  .modal-description,
-  .commentator-block,
-  .entry-quote,
-  .scene-intro,
-  .scene-action {
-    max-width: 100%;
-  }
   .stats-grid {
     grid-template-columns: 1fr;
   }
+}
+
+@media (max-height: 540px) {
+  .modal-img-col.tall { --modal-portrait-position: center 8%; }
+}
+
+@container module-content (max-width: 480px) {
+  .modal-img-col.tall { --modal-portrait-position: center 6%; }
 }
 
 @media (max-width: 860px) {

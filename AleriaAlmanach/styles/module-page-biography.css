@@ -2,6 +2,13 @@
 
   /* ── BIOGRAPHY DOSSIER ── */
   .biography-page.biography-page--two-columns { grid-template-columns: minmax(220px, 26%) minmax(0, 1fr); }
+  /* An initial alone doesn't need a full sidebar. Entries with facts,
+     a quotation, mentors or a real portrait retain the left column. */
+  .biography-page:has(> .biography-left > .biography-portrait.placeholder:only-child) {
+    grid-template-columns: minmax(0, 1fr) minmax(240px, 26%);
+    &.biography-page--two-columns { grid-template-columns: minmax(0, 1fr); }
+    & > .biography-left { display: none; }
+  }
   .biography-page .biography-section + .biography-section {
     margin-top: 1.7rem;
     padding-top: 1.5rem;
@@ -103,7 +110,10 @@
     box-shadow: 0 10px 24px rgba(80,50,20,0.12);
     display: block;
   }
-  .biography-portrait.placeholder {
+  .biography-page .biography-portrait.placeholder {
+    width: min(100%, 5rem);
+    aspect-ratio: 1;
+    flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;

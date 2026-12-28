@@ -1,0 +1,151 @@
+/* Surround the embedded application. Its own controls live in another document. */
+.family-tree-embed-page { grid-template-columns: minmax(0, 1fr); }
+.family-tree-embed-footer, .family-tree-embed-footer code { min-width: 0; }
+:is(.family-tree-embed-page, .notice-board-embed-page) {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  & :is(.family-tree-embed-header, .notice-board-embed-header) {
+    background: var(--hb-paper);
+    border: 1px solid var(--module-line);
+    border-bottom: 3px double var(--handbook-rim);
+    padding: .8rem 1rem;
+    flex-wrap: wrap;
+    box-shadow: none;
+  }
+  & :is(.family-tree-embed-eyebrow, .family-tree-embed-footer, .family-tree-embed-header p, .family-tree-embed-empty p) {
+    font-family: var(--handbook-text);
+    letter-spacing: .025em;
+    color: var(--handbook-muted);
+  }
+  & .family-tree-embed-empty { background: var(--module-wash); border-color: var(--module-line); }
+  & .family-tree-embed-empty strong { font: 700 1.3rem/1.2 var(--handbook-display); }
+  & .notice-board-embed-frame { border: 1px solid var(--handbook-rim); }
+}
+
+:is(.family-directory-page, .rank-directory-page, .organization-network-page) {
+  & :is(.family-directory-family, .family-directory-person, .rank-directory-card, .organization-network-site) {
+    background: var(--module-wash);
+    border-color: var(--module-line);
+    border-radius: var(--module-radius);
+    box-shadow: var(--module-inset);
+  }
+  & :is(.rank-directory-card-title, .rank-directory-group-title, .family-directory-family strong) {
+    font: 700 1.16rem/1.2 var(--handbook-display);
+    letter-spacing: .01em;
+  }
+  & :is(.organization-network-kicker, .organization-network-site-mark, .organization-network-links a, .rank-directory-description) {
+    font-family: var(--handbook-text);
+  }
+  & :is(.rank-directory-list, .rank-directory-pyramid, .rank-directory-stacked-groups) { max-width: none; }
+}
+
+.map-template-page .map-template-sidebar { background: var(--module-wash); border-color: var(--module-line); }
+.map-template-page .map-template-stage { border-color: var(--handbook-rim); }
+.map-template-page .map-template-placeholder { background: var(--module-margin); border-color: var(--module-line); }
+@container module-content (max-width: 640px) {
+  .map-template-toolbar { flex-wrap: wrap; gap: .4rem; }
+  .map-template-tabs { max-width: 100%; }
+  .map-template-page .map-template-tab { padding-inline: .65rem; }
+}
+
+/* Set the prose and table faces without changing the fonts assigned to custom glyphs. */
+:is(.language-page, .name-list-page, .script-table-page) {
+  & :is(.language-archive-label, .name-list-archive-label, .script-table-archive-label) {
+    color: var(--handbook-light);
+    background: var(--hb-cover);
+    border-block: 1px solid var(--handbook-rim);
+    font: 600 .77rem/1.45 var(--handbook-text);
+    letter-spacing: .08em;
+    padding: .25rem .75rem;
+  }
+  & :is(.script-table-grid, .script-table-header p, .language-header blockquote, .language-header blockquote p,
+    .language-header cite, .language-section-copy, .language-introduction > div, .language-layer-panel figcaption,
+    .language-meta dd, .name-list-introduction, .name-list-group, .name-list-header p, .name-list-group p,
+    .language-entry-category, .language-section-heading span, .language-section-number, .language-alphabet-placeholder strong,
+    .name-list-group-number, .language-footer, .name-list-footer, .script-table-footer) {
+    font-family: var(--handbook-text);
+  }
+  & :is(.language-layer-panel, .name-list-group, .script-table-scroll) {
+    border-color: var(--module-line);
+    background: var(--module-wash);
+    box-shadow: var(--module-shadow);
+  }
+  & :is(.name-list-ornament.ornament-plain, .script-table-symbol.script-style-plain,
+    .name-list-name, .language-native-name, .script-table-syllable-section > header p) { font-family: var(--handbook-text); }
+  & .language-layer-tabs { justify-content: safe center; }
+  & .script-table-grid th { background: var(--hb-cover); color: var(--handbook-light); }
+  & .script-table-grid { min-width: 0; overflow-wrap: anywhere; }
+}
+@container module-content (max-width: 640px) {
+  .script-table-grid :is(th, td) { padding: .5rem .3rem; }
+  .script-table-scroll .script-table-grid th { font-size: .73rem; text-transform: none; letter-spacing: 0; }
+  .script-table-grid:not(.script-table-syllables, .script-table-text) :is(td, th) {
+    &:nth-child(1) { width: 18%; }
+    &:nth-child(2) { width: 25%; }
+    &:nth-child(3) { width: 17%; }
+    &:nth-child(4) { width: 40%; }
+  }
+}
+
+:is(.tournament-page, .tleague-page) {
+  & :is(.tournament-round-title, .tournament-round-label, .tournament-side-title,
+    .tleague-season-block strong, .tleague-round-block strong, .tleague-matchup-head strong) {
+    font: 700 1rem/1.2 var(--handbook-display);
+    letter-spacing: .025em;
+  }
+  & :is(.tournament-avatar, .tournament-name, .tournament-score, .tournament-info-row span, .tournament-side-icon,
+    .tournament-side-card em, .tleague-header-crest, .tleague-crest, .rank, .knight, .tleague-matchup-head span,
+    .tleague-fighter-portrait, .tleague-fighter-crest, .tleague-fighter strong, .tleague-versus, .tleague-match-type,
+    .tleague-note-icon, .tleague-note strong, .tleague-note em, .tleague-featured-portrait, .tleague-featured-crest,
+    .tleague-side-section strong, .tleague-location-placeholder, .tleague-footer) {
+    font-family: var(--handbook-text);
+    letter-spacing: .015em;
+  }
+  & :is(.tournament-sidebar, .tleague-sidebar, .tournament-footer, .tleague-header, .tleague-matchup) {
+    background: var(--module-wash);
+    border-color: var(--module-line);
+  }
+  & .tleague-matchup-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
+  & .tleague-fighter :is(strong, span) { white-space: normal; overflow-wrap: anywhere; }
+  & .tleague-table th { background: var(--hb-cover); color: var(--handbook-light); }
+}
+/* Keep rank and name in view while comparing the remaining columns. */
+@container module-content (max-width: 980px) {
+  .tleague-table-wrap .tleague-table {
+    --rank-width: 3.8rem;
+    border-collapse: separate;
+    border-spacing: 0;
+    & :is(td, th):first-child { width: var(--rank-width); inset-inline-start: 0; }
+    & :is(td, th):nth-child(3) { width: 7rem; inset-inline-start: var(--rank-width); }
+    & :is(td, th):is(:first-child, :nth-child(3)) { position: sticky; z-index: 1; box-shadow: 1px 0 var(--module-line); }
+    & td:is(:first-child, :nth-child(3)) { background: var(--module-paper-raised); }
+  }
+}
+
+/* Let a wide issue use two newspaper columns. An expanded article gets a full row. */
+.archive-newspaper-page {
+  & :is(.archive-newspaper-toolbar, .archive-newspaper-sheet) { max-width: 90rem; }
+  & .archive-newspaper-sheet { background: var(--module-wash); border: 5px solid transparent; border-image: var(--hb-frame); }
+  & .archive-newspaper-toolbar select { background: var(--hb-tab-face); border-image: var(--hb-tab-frame); min-height: 40px; }
+  & .archive-newspaper-article-title { font-family: var(--handbook-display); }
+  & .archive-newspaper-masthead h2 { font-size: clamp(1.7rem, 3cqi, 3.2rem); }
+}
+@container module-content (min-width: 960px) {
+  .archive-newspaper-articles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2rem; }
+  .archive-newspaper-article[open], .archive-newspaper-article:only-child { grid-column: 1 / -1; }
+  .archive-newspaper-article .archive-newspaper-article-body { max-width: none; columns: 36rem 2; column-gap: 2rem; }
+}
+
+/* The optional classic page has a separate renderer from the adventure folio. */
+.landing-page:not(.group-landing, .landing-folio) {
+  & .landing-hero { background: var(--hb-cover); color: var(--handbook-light); border-bottom: 3px double var(--handbook-brass); }
+  & .landing-hero h2, & .landing-hero p { color: var(--handbook-light); }
+  & .landing-panel { background: var(--module-wash); border-color: var(--module-line); box-shadow: var(--module-inset); }
+  & :is(.landing-hero p, .landing-panel button, .landing-panel strong, .landing-event-date, .landing-config-button) {
+    font-family: var(--handbook-text);
+    letter-spacing: .02em;
+  }
+  & .landing-hero p { text-transform: none; }
+  & .landing-panel button.active, & .landing-config-button { background: var(--hb-button-dark); color: var(--handbook-light); }
+}

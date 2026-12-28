@@ -53,6 +53,9 @@ test('reader and editor keep page links visible while secondary actions use a cl
     assert.match(visible, /data-page-index="0" aria-current="page"/);
     assert.match(visible, /data-modal-action="toggle-focus-mode"/);
     assert.match(visible, /data-direction="-1" disabled/);
+    assert.match(visible, /<button[^>]+aria-label="Zurück"[^>]+data-direction="-1"/);
+    assert.match(visible, /<button[^>]+aria-label="Weiter"[^>]+data-direction="1"/);
+    assert.match(visible, /<a[^>]+aria-label="Quests &amp; Abenteuer"/);
   }
 });
 

@@ -89,9 +89,54 @@ try {
     const brokenLabels = await page.locator('.kingdom-place-card dt').evaluateAll(labels => labels.filter(label => label.getBoundingClientRect().height > parseFloat(getComputedStyle(label).lineHeight) + 2).map(label => label.textContent));
     assert.deepEqual(brokenLabels, [], `Unbroken place labels at ${width}`);
   }
+  await page.setViewportSize({ width: 2029, height: 1303 });
+  await page.goto(origin + county + 'Herrschaft der Gafyr/Herrschaft der Gafyr.html', { waitUntil: 'networkidle' });
+  await assertProseWidth(page, '.herrschaft-copy > p');
+  await page.goto(origin + '/Familien Häuser und Clans/haus.html?haus=haus-wyrm', { waitUntil: 'networkidle' });
+  await assertProseWidth(page, '.haeuser-main-cell > p, .haeuser-section-cell > p');
+  await assertCompactFacts(page, '.haeuser-info-table');
+  await page.goto(origin + '/Orte/grossstadt.html?ort=aldingen-welden', { waitUntil: 'networkidle' });
+  await assertCompactFacts(page, '.pt-s-0024');
+  await page.goto(origin + '/Orte/grossstadt.html?ort=gwynthor', { waitUntil: 'networkidle' });
+  await page.locator('.merchant-entry summary').first().click();
+  await assertProseWidth(page, '.merchant-entry[open] .merchant-entry__description');
   assert.deepEqual(errors, []);
   console.log('Reading panels: matched heights, keyboard/end access, resizing, chapter anchors, mobile, print, unbroken labels and delayed table cleanup passed');
 } finally { await browser.close(); }
+
+async function assertProseWidth(page, selector) {
+  const widths = await page.locator(selector).evaluateAll(elements => elements.filter(el => el.offsetWidth).map(el => {
+    const parent = el.parentElement;
+    const style = getComputedStyle(parent);
+    const available = parent.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight);
+    return Math.abs(el.getBoundingClientRect().width - available);
+  }));
+  assert.ok(widths.length && widths.every(delta => delta < 1), `Full text width for ${selector}`);
+}
+
+async function assertCompactFacts(page, selector) {
+  const sheet = page.locator(selector);
+  const text = await sheet.textContent();
+  for (const width of [2029, 390, 2029]) {
+    await page.setViewportSize({ width, height: 1000 });
+    await page.waitForFunction(({ selector, width }) => {
+      const table = document.querySelector(selector);
+      return getComputedStyle(table.tBodies[0]).columnCount === (width === 390 ? 'auto' : '2');
+    }, { selector, width });
+    assert.equal(await sheet.textContent(), text);
+    assert.ok(await sheet.evaluate(table => {
+      const bounds = table.getBoundingClientRect();
+      return Array.from(table.rows).every(row => {
+        if (!row.offsetHeight) return true;
+        const rect = row.getBoundingClientRect();
+        return rect.left >= bounds.left - 1 && rect.right <= bounds.right + 1 && rect.bottom <= bounds.bottom + 1;
+      });
+    }), `All facts fit at ${width}`);
+  }
+  await page.emulateMedia({ media: 'print' });
+  assert.equal(await sheet.locator('> tbody').evaluate(e => getComputedStyle(e).columnCount), 'auto');
+  await page.emulateMedia({ media: 'screen' });
+}
 
 async function assertPairedColumns(page, count) {
   await page.waitForFunction(expected => document.querySelectorAll('.codex-reading-column').length === expected, count);

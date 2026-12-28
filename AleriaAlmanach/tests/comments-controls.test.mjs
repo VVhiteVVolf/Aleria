@@ -53,7 +53,13 @@ test('scene artwork uses validated page positioning while unconfigured scenes re
     vm.runInContext(fs.readFileSync(new URL(`../modules/${path}.js`, import.meta.url), 'utf8'), context);
   }
   const entry = { id: 'scene', title: 'Szene' };
-  const artwork = page => context.buildSessionPage(page, entry, 0, 1).match(/<img[^>]*fetchpriority="high"[^>]*>/)[0];
+  const render = page => context.buildSessionPage(page, entry, 0, 1);
+  const artwork = settings => render({ image: './assets/scene.webp', ...settings })
+    .match(/<img[^>]*fetchpriority="high"[^>]*>/)[0];
+  for (const image of [undefined, '', '  ', 'javascript:invalid']) {
+    assert.doesNotMatch(render({ image }), /session-art-col|modal-resizer|i\.imgur\.com|archivfenster/);
+  }
+  assert.match(artwork({}), /src="\.\/assets\/scene\.webp"/);
   assert.match(artwork({ imagePosition: 'center 75%', imageFit: 'cover' }), /object-position:center 75%/);
   assert.match(artwork({ imagePosition: 'bottom', imageFit: 'contain' }), /object-fit:contain;object-position:center bottom/);
   assert.doesNotMatch(artwork({}), /style=/);

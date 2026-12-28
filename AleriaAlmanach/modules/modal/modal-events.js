@@ -3,6 +3,25 @@ document.getElementById('modal-overlay')?.addEventListener('click', event => {
   if (event.target === event.currentTarget) closeModal();
 });
 
+// The same rendered pages also appear in editor and comment previews.
+// Limit failed-image handling to their own illustrations, leaving source records intact.
+for (const id of ['modal-overlay', 'module-editor-overlay', 'module-insert-profile-overlay', 'module-insert-form-overlay']) {
+  document.getElementById(id)?.addEventListener('error', event => {
+    const image = event.target;
+    if (!image?.matches?.('img') || image.hasAttribute('data-module-fallback')) return;
+    if (image.matches('.modal-img-col > img, .session-art-col > img')) {
+      // Keep the authored URL. A different illustration would misidentify this scene.
+      const column = image.parentElement;
+      column.classList.add('module-art-unavailable');
+      image.addEventListener('load', () => column.classList.remove('module-art-unavailable'), { once: true });
+      return;
+    }
+    if (!image.matches('.wanted-card img, .profile-card > img, .scene-bubble > img')) return;
+    image.dataset.moduleFallback = 'portrait';
+    image.src = new URL('./public/assets/archive-handbook/werkzeuge/people-v1.webp', document.baseURI).href;
+  }, true);
+}
+
 document.addEventListener('click', event => {
   if (!event.target?.closest?.('[data-modal-menu]')) closeModalNavigationMenu();
   const trigger = event.target?.closest?.('[data-modal-action]');

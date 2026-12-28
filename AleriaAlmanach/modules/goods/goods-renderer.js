@@ -63,18 +63,20 @@ function buildGoodsCell(row, column, goods, table, rowIndex) {
           <button type="button" class="catalog-purchase-trigger" data-action="catalog-purchase">Kaufen</button>
         </td>`;
   }
+  // Narrow readers stack the cells. Keep the configured label with each value.
+  const label = `data-goods-label="${escapeHtml(column.label || column.id)}"`;
   if (column.id === 'price') {
     const coin = goods.coinIcon
       ? `<img class="goods-price-coin" src="${sanitizeImageSrc(goods.coinIcon)}" alt="" loading="lazy" decoding="async">`
       : '';
-    return `<td class="goods-price-cell">${escapeHtml(value || '-')}${coin}</td>`;
+    return `<td class="goods-price-cell" ${label}>${escapeHtml(value || '-')}${coin}</td>`;
   }
   if (column.id === 'kind') {
-    return `<td><span class="goods-kind">${escapeHtml(value || getGoodsCategoryLabel(table, row.category))}</span></td>`;
+    return `<td ${label}><span class="goods-kind">${escapeHtml(value || getGoodsCategoryLabel(table, row.category))}</span></td>`;
   }
-  if (column.id === 'description') return `<td class="goods-description-cell">${escapeHtml(value)}</td>`;
-  if (column.id === 'availability') return `<td class="goods-stock-cell">${escapeHtml(value || '-')}</td>`;
-  return `<td>${escapeHtml(value || '-')}</td>`;
+  if (column.id === 'description') return `<td class="goods-description-cell" ${label}>${escapeHtml(value)}</td>`;
+  if (column.id === 'availability') return `<td class="goods-stock-cell" ${label}>${escapeHtml(value || '-')}</td>`;
+  return `<td ${label}>${escapeHtml(value || '-')}</td>`;
 }
 
 function renderGoodsDetailText(value) {

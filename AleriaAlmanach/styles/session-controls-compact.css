@@ -1,8 +1,4 @@
 /* Compact scene controls. Story text and user-selected avatar sizes keep their existing scale. */
-.modal-navigation:has(+ .session-page) { min-height:50px; gap:5px 12px; padding:6px 56px 6px 16px; }
-.modal-navigation:has(+ .session-page) :is(.modal-page-btn,.modal-page-tool) { min-height:28px; padding:5px 8px; font-size:.64rem; }
-.modal-navigation:has(+ .session-page) .modal-menu-toggle { width:30px; padding:0 0 4px; font-size:1.25rem; }
-.modal-navigation:has(+ .session-page) .modal-page-tab { min-height:25px; padding:4px 7px; font-size:.6rem; }
 .session-page .session-content, .session-page .comments-scroll { background: var(--hb-paper); color: var(--handbook-ink); }
 .session-page .comments-scroll { min-height: 0; }
 .session-page :is(.comment-empty, .comment-empty-sub) { color: #503a24; opacity: 1; }
@@ -37,7 +33,12 @@
 }
 .session-page .session-stage-bar { padding:8px 12px 6px; }
 .session-page .session-stage-head { gap:8px; align-items:center; margin-bottom:5px; }
-.session-page .session-stage-kicker { font-size:.55rem; line-height:1.2; letter-spacing:.1em; }
+.session-page .session-stage-kicker { font: 600 .7rem/1.2 var(--handbook-text); color: var(--handbook-wine); letter-spacing:.08em; }
+.session-page :is(.scene-clock-copy strong, .scene-bubble-preference span, .session-stage-copy,
+  .comment-view-controls-label, .comment-jump-field span, .comment-reader-control span,
+  .comment-turn-kicker, .comment-turn-state, .comment-empty, .comment-narrator-text) {
+  font-family: var(--handbook-text);
+}
 .session-page .session-stage-title { margin-top:2px; font-size:1.04rem; line-height:1.2; }
 .session-page .session-stage-actions { gap:5px; }
 .session-page .session-stage-actions button img { width:20px; height:20px; }
@@ -72,7 +73,6 @@
 .session-page .comment-pagination { padding:5px; gap:4px; }
 .session-page .comment-divider { margin-block:14px; }
 @media (max-width:760px) {
-  .modal-navigation:has(+ .session-page) { padding:5px 48px 5px 8px; }
   .session-page .session-stage-bar { padding:6px 8px 4px; }
   .session-page .session-stage-head { flex-direction:row; flex-wrap:wrap; gap:5px; }
   .session-page .session-stage-actions { gap:4px; flex-wrap:wrap; }
@@ -306,7 +306,7 @@
     padding: 4px;
     background: #fff9e985;
     color: #422910;
-    font: 600 .8rem/1.2 Georgia, serif;
+    font: 600 .8rem/1.2 var(--handbook-text);
     border: 1px solid #b99a69;
     border-radius: 3px;
     cursor: pointer;

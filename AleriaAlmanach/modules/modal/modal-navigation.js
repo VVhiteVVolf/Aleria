@@ -88,12 +88,12 @@ function buildNav(page, pageIndex, total) {
       <span class="modal-page-title" title="${escapeHtml(getPageNavLabel(page, pageIndex, total))}">${escapeHtml(getPageNavLabel(page, pageIndex, total))}</span>
     </div>
     <div class="modal-page-nav" aria-label="Seitennavigation">
-      <button class="modal-page-btn" type="button" data-modal-action="flip-page" data-direction="-1" ${pageIndex === 0 ? 'disabled' : ''}>‹ Zurück</button>
+      <button class="modal-page-btn" type="button" data-modal-action="flip-page" aria-label="Zurück" title="Zurück" data-direction="-1" ${pageIndex === 0 ? 'disabled' : ''}><span aria-hidden="true">‹</span><span class="modal-step-label">Zurück</span></button>
       <span class="modal-page-indicator">${pageIndex + 1} <span class="modal-page-count-divider">/</span> ${total}</span>
-      <button class="modal-page-btn" type="button" data-modal-action="flip-page" data-direction="1" ${pageIndex === total - 1 ? 'disabled' : ''}>Weiter ›</button>
+      <button class="modal-page-btn" type="button" data-modal-action="flip-page" aria-label="Weiter" title="Weiter" data-direction="1" ${pageIndex === total - 1 ? 'disabled' : ''}><span class="modal-step-label">Weiter</span><span aria-hidden="true">›</span></button>
     </div>
     <div class="modal-page-actions">
-      ${entry ? `<a class="modal-page-tool" href="./quests.html?module=${encodeURIComponent(entry.id)}${thread?.threadId ? `&scene=${encodeURIComponent(thread.threadId)}` : ''}" target="_blank" rel="noopener">Quests &amp; Abenteuer ↗</a>` : ''}
+      ${entry ? `<a class="modal-page-tool modal-journal" title="Quests &amp; Abenteuer" aria-label="Quests &amp; Abenteuer" href="./quests.html?module=${encodeURIComponent(entry.id)}${thread?.threadId ? `&scene=${encodeURIComponent(thread.threadId)}` : ''}" target="_blank" rel="noopener"><span>Quests &amp; Abenteuer ↗</span></a>` : ''}
       ${buildModalFocusToggleButton()}
       <details class="modal-tools-menu" data-modal-menu>
         <summary class="modal-page-tool modal-menu-toggle" aria-label="Weitere Modulaktionen" title="Weitere Modulaktionen">…</summary>

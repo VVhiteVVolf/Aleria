@@ -1,0 +1,164 @@
+/* Dossiers share a book edge. The illustrations, status colours, seals and
+   the actual grid of each record remain with its template. */
+:is(.flip-page, .inline-module-preview-frame, .module-editor-preview-card, .comment-module-preview-frame) {
+  & :is(.house-header, .artifact-header, .recipe-header, .quest-file-header, .bounty-dossier-header,
+    .court-header, .caste-dossier-header, .hierarchy-topbar, .house-warriors-hero) {
+    background: var(--hb-paper);
+    color: var(--ink);
+    border-color: var(--module-line);
+    border-bottom: 3px double var(--handbook-rim);
+  }
+  & :is(.biography-left, .bestiary-left, .quest-file-left-panel, .artifact-left-panel,
+    .caste-column-left, .bounty-column-left, .hierarchy-sidebar) {
+    background: #fffaee4f;
+    border-color: var(--module-line);
+  }
+  & :is(.biography-right, .bestiary-right, .quest-file-right-panel, .artifact-right-panel,
+    .recipe-sidebar, .caste-column-right, .bounty-column-right) {
+    background: var(--module-margin);
+    border-color: var(--module-line);
+  }
+  & :is(.biography-footer, .bestiary-footer, .artifact-footer, .recipe-footer,
+    .quest-file-footer, .bounty-file-footer, .court-footer, .caste-footer) {
+    background: var(--hb-cover);
+    border-top: 1px solid var(--handbook-rim);
+    color: var(--handbook-light);
+    font: 600 .76rem/1.3 var(--handbook-text);
+    letter-spacing: .075em;
+  }
+
+  & :is(.biography-info-table, .biography-quote-card, .bestiary-panel, .quest-file-client-card,
+    .quest-file-center-section, .quest-file-sidebar-block, .artifact-section, .recipe-side-section,
+    .court-panel, .caste-role-card, .caste-symbol-card, .bounty-companion-card) {
+    background: var(--module-wash);
+    border-color: var(--module-line);
+    border-radius: var(--module-radius);
+    box-shadow: var(--module-shadow);
+  }
+  & :is(.biography-portrait, .bounty-portrait, .caste-portrait, .artifact-image-frame,
+    .quest-file-client-portrait-frame, .house-warriors-card-image) {
+    border: 4px solid transparent;
+    border-image: var(--hb-frame);
+    box-shadow: var(--module-shadow);
+  }
+  & :is(.biography-info-row span, .biography-mentor-role, .bestiary-fact-row span, .bestiary-class,
+    .bestiary-volume span, .bestiary-quote-body cite, .quest-file-info-row span, .quest-file-archive,
+    .quest-file-header p, .quest-file-confidentiality, .artifact-archive, .artifact-header p,
+    .artifact-info-row span, .artifact-stat span, .artifact-quote span, .artifact-seal, .recipe-archive,
+    .recipe-meta-grid span, .recipe-note-quote span, .recipe-variant-grid span, .bounty-info-row span,
+    .bounty-dossier-heading span, .bounty-identity span, .bounty-aliases span, .bounty-core-grid span,
+    .bounty-status, .bounty-threat span, .bounty-amount, .bounty-coin, .caste-kicker, .caste-info-row span,
+    .caste-organization-row span, .caste-dossier-marks strong, .court-header-title span, .court-header-meta > *,
+    .court-overview-row span, .court-date-row span, .court-evidence-meta span, .court-evidence-row time, .court-witness-status span,
+    .court-party-card em, .court-timeline-row time, .court-question-row span, .court-related-row span,
+    .house-warriors-eyebrow, .house-warriors-counts span, .house-warriors-section-heading span,
+    .house-warriors-card-badge, .house-warriors-divider strong) {
+    font-family: var(--handbook-text);
+    font-size: .76rem;
+    line-height: 1.35;
+    letter-spacing: .04em;
+  }
+  & :is(.biography-ability strong, .biography-connection strong, .biography-connection-heading strong,
+    .biography-ability-icon, .biography-connection-placeholder, .biography-quote-mark,
+    .bestiary-page strong, .bestiary-marker span, .bestiary-number, .quest-file-page strong,
+    .artifact-image-placeholder, .recipe-hero-placeholder, .recipe-step-number, .recipe-variant-tab strong,
+    .recipe-variant-summary strong, .recipe-variant-tab-icon span, .court-page strong, .court-charge-number,
+    .court-page .placeholder, .caste-page .placeholder, .caste-portrait-placeholder,
+    .bestiary-figure-placeholder, .quest-file-image-placeholder, .quest-file-client-portrait-frame span,
+    .quest-file-contact-image, .quest-file-reward-image, .caste-page strong, .bounty-file-page strong,
+    .bounty-regional-banner, .bounty-portrait, .house-warriors-counts strong) {
+    font-family: var(--handbook-text);
+  }
+  & :is(.house-header-title, .bounty-identity h1) {
+    font: 700 clamp(1.65rem, 1.15rem + 1.1cqi, 2.45rem)/1.08 var(--handbook-display);
+    color: var(--handbook-wine);
+  }
+  & :is(.biography-section-title, .bestiary-panel-title, .biography-side-label) {
+    font: 700 1.17rem/1.18 var(--handbook-display);
+    letter-spacing: .015em;
+    text-transform: none;
+    color: var(--handbook-wine);
+  }
+  & .biography-info-row strong { font-size: .91rem; }
+  & .biography-portrait.placeholder { font-family: var(--handbook-display); }
+  & .biography-copy { line-height: 1.65; }
+  & .house-header { padding-block: .7rem; }
+  & .house-warriors-card { background: var(--module-wash); border-color: var(--module-line); }
+  & .house-warriors-hero-copy h2 { font-size: clamp(2rem, 3cqi, 3.4rem); }
+  & .court-dossier { min-width: 0; }
+  & .court-party-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+  & .artifact-seal { overflow-wrap: normal; max-width: 100%; }
+  & .artifact-page::before, & .hierarchy-page::before { content: none; }
+}
+
+/* Preserve the scale controls and distinct rank and family marker colours. */
+.hierarchy-page {
+  & .hierarchy-topbar { padding: .5rem .7rem; }
+  & .hierarchy-titlemark h2 { font-size: 1.45rem; }
+  & :is(.hierarchy-side-copy h3, .hierarchy-section-head h3) { font-size: 1.35rem; }
+  & :is(.hierarchy-center-label, .hierarchy-quote span, .hierarchy-detail-row span, .hierarchy-node-subtitle,
+    .hierarchy-tree-heading, .hierarchy-empty-tree, .hierarchy-level-label, .hierarchy-level-heading,
+    .hierarchy-view-controls label, .hierarchy-view-controls label span, .hierarchy-view-controls label strong,
+    .family-legend-item, .family-chart-control span, .family-chart-control select, .family-chart-status, .f3-autocomplete-input-cont input) {
+    font-family: var(--handbook-text);
+    letter-spacing: .03em;
+  }
+  & :is(.family-card-context, .family-card-life, .card-label) { font-family: var(--handbook-text); }
+  & .hierarchy-node-title { font-family: var(--handbook-display); font-weight: 700; }
+  & .hierarchy-node-card { background-color: var(--module-paper-raised); border-color: var(--module-line); }
+  & .hierarchy-chart-viewport { background-color: #fffbef57; border-color: var(--module-line); }
+  & .hierarchy-node-portrait { border-color: var(--handbook-rim); }
+}
+@container module-content (max-width: 640px) {
+  .hierarchy-page[data-hierarchy-node-display]:not(.fullscreen-active) .hierarchy-sidebar {
+    max-height: clamp(9rem, 25dvh, 14rem);
+  }
+  .hierarchy-page .hierarchy-center-label { text-align: left; }
+  .hierarchy-page .hierarchy-top-actions { flex-wrap: wrap; }
+}
+
+/* Illustrated cards retain their own background images and poster rotations. */
+:is(.profile-page, .wanted-page) {
+  & .profile-stamp { top: 2rem; max-width: 90%; }
+  & :is(.profile-card-body, .wanted-card-body) { padding: clamp(.75rem, 1.2cqi, 1.25rem); gap: .38rem; }
+  & .wanted-field { flex-wrap: wrap; }
+  & .wanted-field-label { min-width: 6rem; }
+  & .wanted-egon span { font-style: normal; color: var(--handbook-wine); }
+  & .profile-card-image-placeholder, & img[data-module-fallback="portrait"] {
+    height: clamp(8rem, 18cqi, 11rem);
+    aspect-ratio: auto;
+    background: var(--hb-cover);
+  }
+  & img[data-module-fallback="portrait"] { object-fit: contain; object-position: center; padding: 2rem; }
+  & .profile-card-image-placeholder {
+    color: var(--handbook-light);
+    flex-direction: column;
+    gap: .75rem;
+    &::before { content: ""; width: min(45%, 5rem); aspect-ratio: 1; background: var(--hb-icon-people) center / contain no-repeat; }
+  }
+  & .profile-page-title, & .module-card-layout-heading h3 {
+    color: var(--handbook-wine);
+    text-shadow: none;
+    letter-spacing: .05em;
+  }
+  & .module-card-layout-heading p { color: var(--handbook-muted); }
+  & :is(.profile-card, .wanted-card) {
+    background: var(--hb-sheet);
+    border: 4px solid transparent;
+    border-image: var(--hb-frame);
+    box-shadow: 0 4px 10px #36221033;
+  }
+  & :is(.profile-card-banner, .wanted-card-header) {
+    background: var(--hb-cover);
+    color: var(--handbook-light);
+    font: 600 .78rem/1.4 var(--handbook-text);
+    letter-spacing: .075em;
+  }
+  & :is(.profile-card-name, .wanted-name, .profile-page-title) { font: 700 1.22rem/1.25 var(--handbook-display); }
+  & :is(.profile-card-label, .profile-card-role, .profile-card-val, .profile-card-note, .profile-stamp, .profile-card-image-placeholder,
+    .wanted-role, .wanted-field-label, .wanted-field-val, .wanted-stamp, .wanted-egon, .wanted-egon span) {
+    font-family: var(--handbook-text);
+    font-size: clamp(.85rem, .68rem + .32cqi, 1rem);
+    letter-spacing: .02em;
+  }
+}

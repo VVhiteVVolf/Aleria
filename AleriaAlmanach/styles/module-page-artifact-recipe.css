@@ -317,7 +317,7 @@
     font-style: italic;
   }
   .recipe-description {
-    max-width: 72ch;
+    overflow-wrap: anywhere;
     margin-top: 0.72rem;
     color: var(--ink-faded);
     font-size: 0.9rem;
@@ -600,7 +600,7 @@
     text-align: left;
   }
   .recipe-title-main > p {
-    max-width: 62ch;
+    overflow-wrap: anywhere;
     border-bottom: 1px solid rgba(139,105,20,0.16);
     padding-bottom: 0.56rem;
     text-align: left;

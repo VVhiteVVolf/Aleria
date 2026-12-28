@@ -19,47 +19,46 @@
   border-color: var(--module-line);
   overflow-wrap: anywhere;
 }
-.modal-card .modal-close {
-  top: 14px;
+/* Keep the editor forms and the independent profile dialog outside the reading theme. */
+.modal-card > .modal-close {
+  top: 8px;
   right: 12px;
-  width: 36px;
+  width: 40px;
   height: 40px;
   padding: 0;
-  border: 1px solid transparent;
-  border-radius: 5px;
-  background: transparent;
-  color: var(--ink-faded);
-  font-size: 1.25rem;
+  border: 1px solid #b39261;
+  border-radius: 2px;
+  border-image: var(--hb-tab-frame);
+  background: var(--modal-nav-control);
+  color: var(--modal-nav-text);
+  font-size: 1.15rem;
   z-index: 40;
 }
-.modal-card .modal-close:hover { background: var(--module-paper-soft); border-color: var(--module-line); }
-.modal-card .modal-close:focus-visible { outline: 2px solid var(--modal-accent, var(--module-bronze)); outline-offset: 2px; }
+.modal-card > .modal-close:hover { background: var(--hb-tab-selected); color: var(--handbook-ink); }
+.modal-card > .modal-close:focus-visible { outline: 2px solid #ffe3a3; outline-offset: 2px; }
+.modal-card:has(.session-page) > .modal-close { top: 5px; }
 .modal-card .modal-deco { display: none; }
 .modal-story-row .modal-text-col {
   padding: clamp(24px, 2.25vw, 40px);
   scrollbar-width: thin;
   scrollbar-color: var(--module-line) transparent;
-  background: var(--module-paper);
 }
-.modal-story-text-inner { width: 100%; max-width: none; margin-inline: 0; gap: 1.6rem; }
+.modal-story-text-inner { margin-inline: 0; gap: 1.6rem; }
 .modal-story-row .modal-copy-block { gap: 0.65rem; }
-.modal-story-row .modal-category { color: var(--module-bronze); font-size: 0.65rem; letter-spacing: 0.17em; }
-.modal-story-row .modal-title { font-size: clamp(1.4rem, 1.7vw, 1.85rem); line-height: 1.35; }
 .modal-story-row .modal-subtitle { font-size: 1.05rem; line-height: 1.5; }
-.modal-story-row .modal-divider { background: var(--module-line); margin-block: 1rem; }
-.modal-story-row .modal-description { font-size: 1.075rem; line-height: 1.8; color: var(--ink); overflow-wrap: break-word; }
+.modal-story-row .modal-divider { margin-block: 1rem; }
+.modal-story-row .modal-description { font-size: clamp(1.075rem, .875rem + .22cqi, 1.25rem); line-height: 1.8; color: var(--ink); }
 .modal-story-row .modal-description strong { color: var(--ink); font-weight: 700; }
 .modal-story-row .modal-description em { color: var(--ink-faded); }
-.modal-story-row .modal-img-col { background: var(--module-paper-soft); border-color: var(--module-line); }
+.modal-story-row .modal-img-col { background: var(--module-paper-soft); }
 .modal-story-row .modal-img-col img { filter: none; }
-.modal-story-row .modal-img-stamp { background: #3c3428; color: #e6d7b8; padding-block: 9px; letter-spacing: 0.15em; }
+.modal-story-row .modal-img-stamp { padding-block: 9px; }
 .modal-story-row .modal-resizer { width: 5px; background: var(--module-line); }
 .modal-story-row .modal-resizer:hover { background: var(--module-bronze); }
-.modal-story-row .stat-card { background: var(--module-paper-raised); border-color: var(--module-line); border-radius: 5px; box-shadow: 0 2px 5px rgba(48,42,33,0.04); }
-.modal-story-row .stat-card::before { display: none; }
-.modal-story-row .stat-label { padding: 11px 13px 5px; font-size: 0.6rem; color: var(--module-bronze); letter-spacing: 0.08em; }
+.modal-story-row .stat-card { border-radius: var(--module-radius); }
+.modal-story-row .stat-label { padding: 11px 13px 5px; }
 .modal-story-row .stat-value { padding: 0 13px 12px; font-size: 0.98rem; color: var(--ink); }
-.modal-story-row .module-embedded-comments { border: 1px solid var(--module-line); border-radius: 6px; background: var(--module-paper-raised); }
+.modal-story-row .module-embedded-comments { border: 1px solid var(--module-line); border-radius: var(--module-radius); }
 
 .inline-module-edit-pane { background: var(--module-paper-soft); }
 .inline-module-edit-pane .modal-text-inner { width: calc(100% - 32px); padding-block: 20px; }
@@ -85,20 +84,28 @@
 }
 .inline-module-splitter { background: var(--module-line); border: none; }
 
-@media (min-width: 112rem) {
-  .modal-story-description:not(:has(table, img, iframe, video)),
-  .modal-story-description > :is(p, ul, ol, blockquote) {
-    max-inline-size: var(--aleria-reading-width, 76ch);
-  }
+/* Use the space beside the illustration, including after a drag or in the
+   split preview. Independent entries wrap in reading order, row by row. */
+.modal-story-description[data-story-layout="entries"],
+.modal-scene-stack:not(:has(> :not(.scene-intro))) {
+  display: flex;
+  flex-flow: row wrap;
+  gap: 1em 2em;
+}
+.modal-story-description[data-story-layout="entries"] > p,
+.modal-scene-stack:not(:has(> :not(.scene-intro))) > .scene-intro {
+  flex: 1 1 30em;
+  min-inline-size: 0;
+  margin: 0;
 }
 
 @container (max-width: 680px) {
-  .modal-story-row { flex-direction: column; overflow-y: auto; }
-  .modal-story-row .modal-img-col { min-width: 100%; max-width: 100%; height: 240px; flex: 0 0 auto; border-right: none; }
-  .modal-story-row .modal-resizer { display: none; }
-  .modal-story-row .modal-text-col { flex: 1 0 auto; padding: 24px; overflow: visible; }
-  .modal-story-row .modal-title { font-size: 1.4rem; }
-  .modal-story-row .stats-grid { grid-template-columns: 1fr; }
+  .modal-story-row .modal-text-col { padding: 24px; }
+}
+@media (max-height: 540px) {
+  .modal-story-row .modal-text-col { padding-block: 14px; }
+  .modal-story-row .modal-copy-block { gap: .35rem; }
+  .modal-story-row .modal-divider { margin-block: .5rem; }
 }
 @media (max-width: 900px) {
   .inline-module-workspace { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(240px, 46%) minmax(240px, 1fr); overflow: auto; }
@@ -106,13 +113,16 @@
   .inline-module-edit-pane, .inline-module-preview-pane { min-width: 0; }
 }
 @container module-shell (max-width: 640px) {
-  .modal-card .modal-close { top: 4px; right: 8px; height: 36px; }
+  .modal-card > .modal-close, .modal-card.session-focus-expanded > .modal-close { top: 5px; right: 6px; }
   .modal-story-row .modal-text-col { padding: 22px 20px; }
   .modal-story-row .modal-description { font-size: 1.03rem; line-height: 1.75; }
   .modal-story-row .modal-subtitle { font-size: 0.98rem; }
   .inline-edit-grid { grid-template-columns: 1fr; }
   .inline-module-edit-pane .modal-text-inner { width: calc(100% - 20px); }
   .inline-edit-section { padding: 14px; }
+}
+@container module-shell (max-width: 360px) {
+  .modal-card > .modal-close { width: 35px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .modal-card, .modal-card .flip-page { animation: none; }

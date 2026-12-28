@@ -45,6 +45,10 @@ Stand 18. Oktober 2026: Der Vergleich der 18 Ansichten mit dem Git-Ausgangsstand
 
 ## Text neben Bild oder Infobox
 
+Die Breite der Lesespalte bestimmt den Umbruch ihrer Absätze und Listen. Der äußere Papierbogen wächst bis zur gemeinsamen Aktenbreite. Der Rand hält die seitlichen Navigationstasten frei.
+
+Bei Häusern, Orten und Zünften vergleicht `codex-fact-sheets.mjs` im vorhandenen Messdurchlauf die Höhe des Textes mit der Höhe seiner Infobox. Ab 68 rem verfügbarer **Zeilenbreite** und unter 45 % belegter Höhe verteilt `codex-documents.css` die Zeilen der Infobox auf zwei Spalten. Beschriftung und Wert bleiben zusammen. Der Vergleich erfolgt bei einspaltiger Infobox. Die Wahl bleibt bis zu einer Änderung von Inhalt, Breite oder Schrift bestehen, damit die verkürzte Infobox keinen ständigen Layoutwechsel auslöst. Druck und schmale Ansichten behalten die einfache Tabelle.
+
 Die Nutzervorgabe vom 18. Oktober 2026 gilt für sämtliche parallelen Textspalten:
 Langer Text erhält eine Scrollfläche, deren Unterkante mit dem rechts stehenden
 Bild beziehungsweise der Infobox abschließt. Für Haus-, Landes- und ältere

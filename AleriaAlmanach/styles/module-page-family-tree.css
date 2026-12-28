@@ -36,7 +36,7 @@
 }
 
 .family-tree-embed-header p {
-  max-width: 62rem;
+  overflow-wrap: anywhere;
   margin: 0;
   color: #705338;
   font: 0.9rem/1.45 'EB Garamond', serif;
