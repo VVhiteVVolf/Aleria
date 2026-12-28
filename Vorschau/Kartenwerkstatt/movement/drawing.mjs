@@ -129,31 +129,70 @@ function drawAim(c,state,px){
   }
 }
 
+function drawEncounter(c,result,px){
+  const {path,target,shot}=result;
+  c.save();
+  for(let i=1;i<path.length;i++){
+    line(c,path[i-1],path[i],dark,6*px);
+    line(c,path[i-1],path[i],gold,3*px);
+  }
+  if(path.length)disk(c,path.at(-1),5*px,gold,dark,2*px);
+  if(shot){
+    c.setLineDash([6*px,4*px]);
+    line(c,shot,target,'#73f4ec',2.4*px);c.setLineDash([]);
+    disk(c,shot,8*px,'#73f4ec',dark,2*px);
+  }
+  c.restore();
+}
+
+function drawIndicators(c,{starts,bottleneck},px){
+  c.save();
+  if(bottleneck){
+    const p=bottleneck.point;
+    disk(c,p,10*px,colors.far,dark,2*px);
+    for(const angle of [.79,-.79])line(c,around(p,6*px,angle),around(p,-6*px,angle),colors.far,2*px);
+  }
+  c.scale(px,px);c.font='bold 11px sans-serif';c.textAlign='center';
+  for(const entry of starts){
+    const p={x:entry.point.x/px+18,y:entry.point.y/px-18};
+    const hue=entry.blocked?colors.far:entry.immediate?colors.walk:gold;
+    disk(c,p,10,hue,dark,1.5);
+    c.fillStyle=hue;
+    c.fillText(String(entry.n),p.x,p.y+4);
+  }
+  c.restore();
+}
+
 export function paintTrial(canvas,map,view,state,images,movingEnemy){
   const {world,config,sentry:enemy,plan}=state;
   const c=canvas.getContext('2d'),s=view.s*map.width/world.width,px=1/s;
   const radius=config.mode==='hex'?map.metresPerHex/2:config.diameter/2;
   c.save();c.setTransform(view.dpr*s,0,0,view.dpr*s,view.dpr*view.x,view.dpr*view.y);
   c.beginPath();c.rect(0,0,world.width,world.height);c.clip();
-  if(state.showWalls)for(const {a,b,radius:r,kind} of world.obstacles){
+  if(state.showWalls||state.encounter?.rows)for(const {a,b,radius:r,kind} of world.obstacles){
     const color=kind==='low'?gold:'#78e5eb';
     if(r)disk(c,a,r,color,color+'30',1.8*px);
     else line(c,a,b,color,2*px);
   }
-  const from=plan.points[0],end=plan.points.at(-1);
+  const from=plan.points[0],end=plan.points.at(-1),comparison=state.encounter?.rows;
   c.setLineDash([6*px,5*px]);
-  if(!state.explore){
+  if(!state.explore&&!comparison){
     const budget=config.speed-state.spent;
     if(budget>0)disk(c,from,budget,'#55e4aa93',null,1.4*px);
     if(plan.threatTiles)drawCells(c,plan.threatTiles,'#f57e2519',colors.threat,px);
     else if(enemy)disk(c,enemy,contactRange(config,true),colors.threat,'#f57e2519',1.6*px);
   }
   const attack=weapons[config.weapon];
-  if(plan.contactTiles)drawCells(c,plan.contactTiles,'#f9dc930f','#ffe3a7af',px);
-  else disk(c,end,contactRange(config)||attack.range,'#ffe3a7d0','#f9dc930b',1.5*px);
+  if(!comparison){
+    if(plan.contactTiles)drawCells(c,plan.contactTiles,'#f9dc930f','#ffe3a7af',px);
+    else disk(c,end,contactRange(config)||attack.range,'#ffe3a7d0','#f9dc930b',1.5*px);
+  }
   c.setLineDash([]);
-  if(state.aim)drawAim(c,state,px);
-  drawTrack(c,state,px,radius);
+  if(comparison)drawEncounter(c,state.encounter,px);
+  else{
+    if(state.aim)drawAim(c,state,px);
+    drawTrack(c,state,px,radius);
+  }
   if(enemy)face(c,enemy,Math.max(14*px,enemyRadius*1.35),images.gildas,state.aim?.hit?gold:'#fd7665',px,'G');
   if(movingEnemy&&enemy){
     line(c,enemy,movingEnemy,'#ffc091ad',1.8*px);
@@ -162,7 +201,7 @@ export function paintTrial(canvas,map,view,state,images,movingEnemy){
   const model=models[config.model],size=Math.max(15*px,.5*config.portrait);
   // Target checks start at the planned end. Leave an origin marker instead
   // of showing the actor in an area they would already have left.
-  const projected=state.tool==='aim'&&plan.pins.length&&!plan.error;
+  const projected=!comparison&&state.tool==='aim'&&plan.pins.length&&!plan.error;
   const position=projected?end:from;
   if(projected){
     disk(c,from,6*px,gold,dark,2*px);
@@ -173,6 +212,7 @@ export function paintTrial(canvas,map,view,state,images,movingEnemy){
   disk(c,position,radius,'#142130a8',null,3*px);
   disk(c,position,radius,'#96edffb8',null,1.4*px);
   if(!state.showWalls)portrait();
-  drawReaction(c,state,px);
+  if(comparison)drawIndicators(c,state.encounter,px);
+  else drawReaction(c,state,px);
   c.restore();
 }

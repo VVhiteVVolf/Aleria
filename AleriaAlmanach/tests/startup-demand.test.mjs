@@ -241,6 +241,8 @@ test('creature demand joins pending reads, remains cached and mounts fresh hosts
   remote.resolve([{ id: 'troetzli' }]);
   const result = await first;
   assert.equal(result[0].id, 'troetzli');
+  assert.equal(context.getSceneActorById('troetzli').id, 'troetzli');
+  assert.equal(context.getSceneActorById('builtin'), null);
   assert.equal(calls.changed, 1);
   const previous = calls.renders;
   await context.mount();
@@ -255,7 +257,7 @@ test('scene actor readiness waits for both stores and reports an unavailable sto
   const source = read('characters/character-data.js');
   const context = vm.createContext({ Promise, console: { warn: (...args) => warnings.push(args) },
     loadCharacters: () => character.promise, window: { AleriaCreatures: { ensureLoaded: () => creature.promise } } });
-  vm.runInContext(source.slice(source.indexOf('async function loadSceneActorData()'), source.indexOf('function getAvailableCommentCharacters()')), context);
+  vm.runInContext(source.slice(source.indexOf('async function loadSceneActorData()'), source.indexOf('function getCommentCharactersInCastOrder(')), context);
   let ready = false;
   const request = context.loadSceneActorData().then(() => { ready = true; });
   character.resolve(); await turn(); assert.equal(ready, false);

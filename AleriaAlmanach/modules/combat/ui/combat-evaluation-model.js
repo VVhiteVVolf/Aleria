@@ -99,6 +99,7 @@ export function getEvaluationSelfLabel(resolution = {}) {
 }
 
 export function getEvaluationFactSummary(resolution = {}) {
+  if (resolution.profileActionId==='combat:wait') return 'Abwarten';
   const { sequence, self, automatic } = getEvaluationScenario(resolution);
   if (sequence.count > 1) return `${sequence.hits} von ${sequence.count} Angriffen ${sequence.hits === 1 ? 'trifft' : 'treffen'} ${resolution.targetName || 'das Ziel'}.${resolution.damage ? ` Insgesamt ${resolution.damage.total} Schaden nach Abwehr.` : ''}`;
   if (self && automatic) {
@@ -108,4 +109,23 @@ export function getEvaluationFactSummary(resolution = {}) {
       : cards.length ? `${resolution.actorName || 'Die Figur'} wirkt die Fähigkeit auf sich selbst. ${cards.map(c => c.name).join(' · ')}.` : `${resolution.actorName || 'Die Figur'} wendet die Fähigkeit auf sich selbst an.`;
   }
   return '';
+}
+
+// Only persisted changes belong in the short line. Keep rolls and arithmetic in the ledger.
+export function briefCombatResult(resolution) {
+  const snapshot = resolution.targetSnapshot || {};
+  const lost = snapshot.hitPointsBefore - snapshot.hitPointsAfter;
+  const shield = snapshot.temporaryHitPointsBefore - snapshot.temporaryHitPointsAfter;
+  const parts = [];
+  if (lost > 0) parts.push(lost + ' TP verloren');
+  if (lost < 0) parts.push(-lost + ' TP geheilt');
+  if (shield > 0) parts.push(shield + ' temporäre TP verbraucht');
+  if (shield < 0) parts.push('+' + -shield + ' temporäre TP');
+  for (const {recipient,operation,condition} of getRecordedConditionChanges(resolution)) {
+    if (recipient!=='target' && resolution.actorId!==resolution.targetId || operation==='updated') continue;
+    const count = condition.durationModel?.remainingActorComments;
+    const duration = count>0 ? ' für '+count+(count===1?' Beitrag':' Beiträge') : '';
+    parts.push(condition.name+(operation==='removed'?' beendet':duration));
+  }
+  return [...new Set(parts)].join(' · ');
 }

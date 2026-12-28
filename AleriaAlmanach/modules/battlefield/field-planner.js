@@ -1,3 +1,4 @@
+import {syncRiders} from './field-metric.js';
 import {freeRoutes} from './field-walk.js';
 import {isFree} from './field-hex.js';
 import {tokenAt} from './field-geometry.js';
@@ -49,8 +50,8 @@ export function describeRange(info,map,actor) {
     info.cover && 'Deckung +2 RK', info.long && 'Fernangriff mit Nachteil'].filter(Boolean).join(' · ');
 }
 
-export function startPlan(map, { actor, targetIds, order, combat, edit }) {
-  const selected = actor?.characterId || map.tokens.find(t=>visibleToken(t,null,edit))?.id || '';
+export function startPlan(map, { actor, measureFor, targetIds, order, combat, edit }) {
+  const selected = actor?.characterId || measureFor?.characterId || map.tokens.find(t=>visibleToken(t,null,edit))?.id || '';
   const usable = order?.actorId === selected && order.revision === map.revision;
   const action = combat ? actor.selectedAction : null;
   const spec = action && actionGeometry(action);
@@ -91,10 +92,11 @@ function targetRange(map, from, state, actor) {
   });
 }
 
-export function planView(map, state, { actor, spent = 0, profileFor, priorTrail = [], priorDashes = 0, alreadySafe = false, exploration = false }) {
+export function planView(map, state, { actor, measureFor, spent = 0, profileFor, priorTrail = [], priorDashes = 0, alreadySafe = false, exploration = false }) {
   const { selected, tool, path, aim, targetIds, spec } = state;
-  const origin = tokenFor(map, selected);
-  const display = readField(map);
+  const display = measureFor ? planSnapshot(map, selected) : readField(map);
+  if (actor) syncRiders(display,id=>id===selected ? actor : profileFor?.(id));
+  const origin = tokenFor(map,selected);
   const view = { selected, actor, map: display, path, aim, targetIds, origin, area: [], range: [], paths: new Map(), info: [] };
   if (!actor) return view;
   // A preview must not publish the location of an unseen blocker by leaving a hole.

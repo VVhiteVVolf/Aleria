@@ -54,7 +54,7 @@ const skillResolutionService = new SkillResolutionService({
     });
   }
 });
-const supportDefaults = new WeakMap();
+const supportContexts = new WeakMap();
 let latestComposerContext = null;
 let composerRefreshQueued = false;
 for (const name of ['aleria:comments-updated', 'aleria:combat-profile-committed', 'aleria:characters-changed', 'aleria:creatures-changed', 'aleria:item-definitions-changed']) document.addEventListener(name, () => {
@@ -238,19 +238,24 @@ function getContributionRankLabel(rank) {
 
 function renderModeControl(segment) {
   const options = getModeOptions(segment);
+  const free = segment.kind === 'interact' && !segment.storedInventoryUse && !segment.storedSkillResolution;
+  const labels = free ? { normal: 'Erzählen', skill: 'Probe', combat: 'Angriff' } : {};
   const requestedMode = normalizeMechanicMode(segment?.mechanicMode, segment);
   const mode = options.some(option => option.id === requestedMode) ? requestedMode : 'normal';
   segment.mechanicMode = mode;
   return `
     <div class="segment-mechanic-switch" role="group" aria-label="Mechanik für diesen Abschnitt">
-      <span class="segment-mechanic-switch-label">Dieser Abschnitt</span>
+      <span class="segment-mechanic-switch-label">${free ? 'Freie Handlung' : 'Dieser Abschnitt'}</span>
       ${options.map(option => `
-        <button type="button" class="segment-mechanic-option${mode === option.id ? ' active' : ''}" data-skill-action="set-mode" data-value="${option.id}" title="${escapeHtml(option.hint)}" aria-pressed="${mode === option.id}">${escapeHtml(option.label)}</button>`).join('')}
+        <button type="button" class="segment-mechanic-option${mode === option.id ? ' active' : ''}" data-skill-action="set-mode" data-value="${option.id}" title="${escapeHtml(option.hint)}" aria-pressed="${mode === option.id}">${escapeHtml(labels[option.id] || option.label)}</button>`).join('')}
     </div>`;
 }
 
 function prepareSkillSupport(segment, actor, settings, target, actors, resolver) {
   if (!actor) return [];
+  const contextKey = JSON.stringify([actor.id,settings.skillId,target?.id || '',latestComposerContext?.threadId]);
+  if (supportContexts.has(segment) && supportContexts.get(segment) !== contextKey) segment.skillRuleSelections = [];
+  supportContexts.set(segment,contextKey);
   const comments = globalThis.getCachedCommentsForThread?.(latestComposerContext?.threadId || '') || [];
   const encounter = getActiveCombatEncounter(comments);
   const present = new Set(encounter
@@ -274,13 +279,7 @@ function prepareSkillSupport(segment, actor, settings, target, actors, resolver)
       comments, { characterId: actor.id }),
     usedRuleFrequencyKeys: deriveCombatRuleFrequencyKeys(comments)
   });
-  const contextKey = `${actor.id}:${settings.skillId}:${target?.id || ''}`;
-  let defaults = supportDefaults.get(segment);
-  if (!defaults || defaults.contextKey !== contextKey) {
-    defaults = { contextKey, seen: new Set() };
-    supportDefaults.set(segment, defaults);
-  }
-  segment.skillRuleSelections = selectSkillSupportDefaults(options, segment.skillRuleSelections || [], defaults.seen, day);
+  segment.skillRuleSelections = selectSkillSupportDefaults(options, segment.skillRuleSelections || [], day);
   return options;
 }
 
@@ -288,7 +287,7 @@ function renderSkillSupportOptions(segment, options) {
   if (!options.length) return '';
   const selected = new Set((segment.skillRuleSelections || []).map(skillSupportOptionKey));
   return `<fieldset class="skill-check-support"><legend>Passende Unterstützung & Reaktionen</legend>
-    <p>Passende verfügbare Unterstützung ist vorausgewählt. Beim Eintragen werden die angegebenen Kosten fällig, wenn die Regel greift. Du kannst Unterstützung abwählen.</p>
+    <p>Wähle nur vereinbarte Hilfe aus. Die angegebenen Kosten werden fällig, wenn die Regel greift.</p>
     <div class="skill-check-support-options">${options.map(option => {
       const persistence = option.source.profile.persistence || {};
       const costs = [...option.costs.map(cost => `${cost.amount} ${cost.name || cost.resourceId}`), ...(option.consumesAbilityUse ? ['1 Nutzung'] : [])].join(' · ');
@@ -338,7 +337,7 @@ function renderSkillComposer(segment, actor, challenges, actors = [], sceneResol
   if (target && !getChallengeCheckRule(target, segment.skillId).allowed) {
     segment.skillId = target.preferredSkills.find(id => getCheckDefinition(id)) || '';
     settings.skillId = segment.skillId;
-    segment.kind = getCheckCommentKind(segment.skillId) || segment.kind;
+    segment.kind = getCheckCommentKind(segment.skillId, segment.kind) || segment.kind;
   }
   const checkRule = getChallengeCheckRule(target, segment.skillId);
   const checkValues = {};
@@ -474,7 +473,7 @@ function updateSegmentField(segment, field, value) {
     const challenge = getComposerChallenges(latestComposerContext?.threadId || '').find(item => item.id === segment.skillTargetChallengeId);
     if (!getCheckDefinition(value) || !getChallengeCheckRule(challenge, value).allowed) return;
     segment.skillId = String(value);
-    if (challenge?.source === 'herausforderung') segment.kind = getCheckCommentKind(segment.skillId) || segment.kind;
+    if (challenge?.source === 'herausforderung') segment.kind = getCheckCommentKind(segment.skillId, segment.kind) || segment.kind;
   }
   if (field === 'targetActorKey') {
     segment.skillTargetActorKey = String(value || '');
@@ -507,6 +506,7 @@ function rerenderSegmentEditor() {
   const listId = latestComposerContext?.list?.id || '';
   if (listId === 'cf-segment-list' && typeof globalThis.renderCommentSegmentList === 'function') {
     globalThis.renderCommentSegmentList();
+    globalThis.updateCommentFormPreview?.();
     return;
   }
   if (listId === 'ec-segment-list' && typeof globalThis.renderEditCommentSegmentList === 'function') {
@@ -516,8 +516,13 @@ function rerenderSegmentEditor() {
   remountAll();
 }
 
-function setSegmentMode(segment, mode) {
+function setSegmentMode(segment, mode, referenceId) {
   if (!segment || !getModeOptions(segment).some(option => option.id === mode)) return;
+  if (segment.kind === 'interact' && mode === 'combat' && referenceId) {
+    segment.combatTargetId = referenceId;
+    segment.combatTargetIds = [referenceId];
+    segment.combatPaymentConfirmed = false;
+  }
   globalThis.AleriaCommentSegmentModeRules?.applyMode?.(segment, mode, latestComposerContext?.list?.id === 'ec-segment-list');
   globalThis.persistCommentDraft?.();
   rerenderSegmentEditor();
@@ -752,7 +757,8 @@ function renderChallengeStatus(segment = {}) {
 document.addEventListener('click', event => {
   const trigger = event.target?.closest?.('[data-skill-action="set-mode"]');
   if (!trigger) return;
-  setSegmentMode(findComposerSegment(trigger), trigger.dataset.value || 'normal');
+  const reference = trigger.closest('[data-segment-id]')?.querySelector('[data-action-reference]')?.dataset.actionReference;
+  setSegmentMode(findComposerSegment(trigger), trigger.dataset.value || 'normal', reference);
 });
 
 document.addEventListener('change', event => {

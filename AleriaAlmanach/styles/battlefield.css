@@ -16,6 +16,10 @@
 [data-bf-plan-slot]:empty { display:none }
 .combat-composer-fields--magic:has(> .combat-action-field:only-child) .combat-action-field { grid-column:1 / -1 }
 .bf-controls[hidden] { display:none }
+.bf-action-reference summary { cursor:pointer; font-weight:600 }
+.bf-action-reference .bf-controls { margin:.5rem 0 }
+.bf-action-reference select { flex:1 1 11rem; min-width:0; max-width:100%; padding:.38rem; font:inherit }
+.bf-action-reference output { display:block; font-weight:600; overflow-wrap:anywhere }
 .bf-controls > span { flex:1 1 11rem }
 .bf-controls button, .bf-dialog button:not(.bf-cell) {
   padding:.56rem 1rem;

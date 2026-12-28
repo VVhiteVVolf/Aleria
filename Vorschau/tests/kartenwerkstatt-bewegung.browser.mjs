@@ -69,12 +69,44 @@ async function check(width,height){
     await act('hex');await act('free');assert.equal(await cost(),metres);
     await grab('weg');
     await act('step');assert.equal(await cost(),'0 m');
-    await act('undo');await click('walk');await click('player');
+    await act('undo');
+    const audit=p.locator('[data-encounter]');
+    const compare=()=>audit.locator('[data-check-encounter]').click();
+    await audit.locator('summary').click();await compare();
+    assert.match(await audit.innerText(),/Übungsgegner/);
+    await act('enemy');
+    const opponent={x:start.x+Math.min(190,view.width*.33),y:start.y+45};
+    if(width<500)await canvas.tap({position:opponent});else await canvas.click({position:opponent});
+    await compare();
+    assert.equal(await audit.locator('tbody tr').count(),7);
+    assert.match(await audit.innerText(),/Kurzbogen ab Start/);
+    assert.equal(await p.locator('#walk-panel').evaluate(e=>e.scrollWidth<=e.clientWidth+1),true);
+    await grab('begegnung');
+    await act('overlay');
+    assert.equal(await audit.locator('tbody').count(),0);
+    await audit.locator('summary').click();
+    await click('walk');await click('player');
     assert.ok(await p.locator('[data-action="walk"]').isHidden());
     await click('player');
     assert.equal(await prop('metresPerHex'),scale);
+    if(width>900){
+      await click('planning');
+      for(const [type,offset] of [['party',-80],['enemy',80],['occluder',0]]){
+        await p.locator('#library [data-tool='+type+']').click();
+        await canvas.click({position:{x:x+offset,y}});
+      }
+      await click('walk');
+      await audit.locator('summary').click();
+      for(const type of ['party','enemy'])await audit.locator('[data-entrance='+type+']').selectOption({index:1});
+      await compare();
+      assert.match(await audit.innerText(),/Kurzbogen nach/);
+      assert.match(await audit.innerText(),/Engstelle/);
+      await grab('saeule');
+      await p.keyboard.press('Escape');
+      await p.locator('#atelier.probing').waitFor({state:'detached'});
+    }
     assert.deepEqual(errors,[]);
-    console.log(width+' × '+height,'Einstieg, Bildmaßstab, Weg, Modi und Spieleransicht OK');
+    console.log(width+' × '+height,'Einstieg, Bildmaßstab, Weg, Modi, Begegnungsprüfung und Spieleransicht OK');
   }catch(e){await grab('fehler');console.log(errors);throw e}
   finally{await ctx.close()}
 }

@@ -1,3 +1,4 @@
+import {bodySize} from './field-metric.js';
 import {fixtureLabel} from './field-fixtures.js';
 import {travelTraits} from './field-travel.js';
 import {getCombatMounts} from '../combat/combat-support-equipment.js';
@@ -32,12 +33,21 @@ function travelBadge(t,ctx){
 }
 export const itemName = item => item?.item?.name || item?.name || 'Gegenstand';
 
+// Public history cannot assume the reader shares a caster's darkvision.
+export function visibleFieldResults(map, rolls) {
+  if (!map?.tokens) return rolls;
+  const seen = rolls.filter(r => visibleToken(tokenFor(map,r.targetId),r.actorId,false,map));
+  if (seen.length === rolls.length) return rolls;
+  return seen.map((roll,index) => ({...roll, multiTargetIndex:index, multiTargetCount:seen.length}));
+}
+
 export function renderFieldMove(comment, index) {
   if (!comment.serverValidatedMechanics || comment.importedHistoricalMechanics || !Array.isArray(comment.battlefieldMoves)) return '';
   const moves = comment.battlefieldMoves.filter(m => m.index === index && m.from && m.to);
   const segment = comment.commentSegments?.[index];
   const aim = segment?.battlefieldOrder?.aim;
-  const rolls = segment?.combatResolutions || [segment?.combatResolution].filter(Boolean);
+  const stored = segment?.combatResolutions || [segment?.combatResolution].filter(Boolean);
+  const rolls = visibleFieldResults(comment.battlefield, stored);
   const route = moves.flatMap(move => {
     const path = positionLabel(comment.battlefield,move.from) + ' → ' + positionLabel(comment.battlefield,move.to);
     if (!move.kind) {
@@ -51,12 +61,14 @@ export function renderFieldMove(comment, index) {
         ...attacks,...(move.exposures||[]).map(r=>r.actionName+' · '+(r.targetSnapshot.hitPointsBefore-r.targetSnapshot.hitPointsAfter)+' TP verloren'), move.stopped && 'Bewegung gestoppt. Weitere Handlungen dieser Figur entfallen.'];
     }
     const label = { push:'Geschoben', pull:'Herangezogen', blink:'Nebelschritt' }[move.kind];
-    return [label, tokenFor(comment.battlefield, move.id)?.name, path];
+    const moved = tokenFor(comment.battlefield, move.id);
+    if (!visibleToken(moved,stored[0]?.actorId,false,comment.battlefield)) return [];
+    return [label, moved?.name, path];
   });
-  if (aim && rolls.length) {
+  if (aim && stored.length) {
     const points = [aim,...(segment.battlefieldOrder.additionalAims || [])];
     route.push((points.length > 1 ? 'Zielfelder ' : 'Zielfeld ') + points.map(p=>positionLabel(comment.battlefield,p)).join(' · '),
-      rolls.map(r => r.targetName).filter(Boolean).join(', '));
+      rolls.map(r => r.targetName).filter(Boolean).join(', ') || 'Wirkungsfläche');
   }
   for (const roll of rolls) {
     const factors = roll.attack?.fieldPosition;
@@ -134,7 +146,7 @@ export function paintBoard(host, map, ctx, { selected, targetIds, path, aim, are
   if(free)for(const token of map.tokens){
     if(ctx.vision&&!ctx.vision.sees(token)||!visibleToken(token,ctx.viewer,ctx.edit,map,ctx.actor))continue;
     const classes=['bf-cell bf-badge bf-mobile-actor',token.id===selected&&'selected',targetIds.includes(token.id)&&'target',token.concealed&&'bf-hidden'].filter(Boolean).join(' ');
-    badges.push(`<button type="button" class="${classes}" style="${imageStyle(map,token)}" data-bf-actor="${esc(token.id)}" data-bf-cell="${cellKey(token)}" aria-label="${esc(token.name)}">
+    badges.push(`<button type="button" class="${classes}" style="${imageStyle(map,token)};--bf-body:${bodySize(token)}" data-bf-actor="${esc(token.id)}" data-bf-cell="${cellKey(token)}" aria-label="${esc(token.name)}">
       ${face(token,ctx)}${travelBadge(token,ctx)}<span class="bf-label">${esc(token.name.split(' ')[0])}</span></button>`);
   }
   if (origin && path.length) {

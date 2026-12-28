@@ -17,12 +17,10 @@ export function reactionControls(view, state, options, coordinate) {
   const alreadySafe = view.protected || options.alreadySafe;
   const protectedPath = alreadySafe || state.disengage && movement.path.length;
   const choices = ['hold','first', ...map.tokens.filter(t => hostile(origin,t) && t.active && visibleToken(t,origin.id,false,map,options.actor)).map(t => 'target:' + t.id)];
-  const warnings = threats.filter(exit=>exit.ready);
-  const title = warnings.length ? 'Gelegenheitsangriffe' : 'Nahkampfreichweite verlassen';
   return `<section class="bf-withdrawal">
-    ${!protectedPath && threats.length ? '<h4>' + title + '</h4>' +
-      threats.map(t => '<small class="' + (t.ready ? 'bf-warn' : '') + '">' + esc(t.name) +
-        ' · ' + coordinate(t.from) + ' → ' + coordinate(t.to) + (t.ready ? ' · schlägt zu' : ' · hält zurück') + '</small>').join('') : ''}
+    ${!protectedPath && threats.length ? '<h4>Gelegenheitsangriffe möglich</h4>' +
+      threats.map(t => '<small class="bf-warn">' + esc(t.name) +
+        ' · ' + coordinate(t.from) + ' → ' + coordinate(t.to) + '</small>').join('') : ''}
     ${alreadySafe ? '<strong>Bis zum Beitragsende sicher gelöst</strong>' :
       movement.path.length ? '<button type="button" class="bf-disengage" data-bf-action="disengage" aria-pressed="' +
         Boolean(state.disengage) + '">' + glyph('walk') + (state.disengage ? 'Sicher gelöst · aufheben' : 'Sicher lösen · 1 Aktion') + '</button>' : ''}

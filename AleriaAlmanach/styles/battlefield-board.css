@@ -133,7 +133,7 @@
 .bf-board[data-movement=free]:not(.bf-guides) .bf-cell:not(:focus-visible,.bf-reaction)::after {display:none}
 .bf-board[data-movement=free] .bf-cell.bf-mobile-actor {
   pointer-events:auto; touch-action:none; clip-path:none; z-index:7; height:calc(var(--unit)*1.15470054);
-  width:var(--unit); cursor:pointer; scale:var(--portrait-scale,1); transform-origin:0 0;
+  width:var(--unit); cursor:pointer; scale:calc(var(--portrait-scale,1) * var(--bf-body,1)); transform-origin:0 0;
 }
 .bf-board .bf-mobile-actor.selected {cursor:grab}
 .bf-board .bf-mobile-actor:active {cursor:grabbing}

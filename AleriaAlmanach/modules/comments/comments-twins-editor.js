@@ -60,7 +60,8 @@ globalThis.AleriaCommentTwins = (() => {
 
     const selected = getAvailableCommentCharacterById(_selectedCharId);
     const left = isEligible(selected) ? selected : null;
-    const choices = getAvailableCommentCharacters().filter(actor => isEligible(actor) && actor.id !== left?.id)
+    const choices = getAvailableCommentCharacters({ includeCreatures: false })
+      .filter(actor => isEligible(actor) && actor.id !== left?.id)
       .sort((a, b) => a.name.localeCompare(b.name, 'de'));
     rightSelect.replaceChildren(new Option('Figur auswählen', ''), ...choices.map(actor => new Option(actor.name, actor.id)));
     rightSelect.value = choices.some(actor => actor.id === rightId) ? rightId : '';

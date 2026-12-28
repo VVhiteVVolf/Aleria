@@ -24,8 +24,12 @@ export function reactionDescriptors(history, encounter, movers, normalizePersist
   if (!encounter || !movers.size) return result;
   const map = fieldFromHistory(history, encounter);
   for (const token of map?.enabled ? map.tokens : []) {
-    if (!token.active || token.extra || ![...movers.keys()].some(id => acceptsOpportunity(token,id))) continue;
+    if (!token.active || token.extra) continue;
+    // Older free maps have no persisted mounted state. Read missing profiles once.
+    if (!(map.movement==='free' && token.riding == null) &&
+        ![...movers.keys()].some(id => acceptsOpportunity(token,id))) continue;
     const source = encounter.participants.get(token.id);
+    if (!source?.persistence) continue;
     result.set(token.id,{ actorId:token.id, role:'opportunity', persistence:normalizePersistence(source.persistence,token.id) });
   }
   return result;

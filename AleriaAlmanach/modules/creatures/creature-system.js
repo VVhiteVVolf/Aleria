@@ -1170,6 +1170,11 @@ export function getSceneActors() {
   return state.creatures.map(makeCreatureSceneActor);
 }
 
+function getSceneActorById(id) {
+  const creature = state.creatures.find(item => item.id === id);
+  return creature ? makeCreatureSceneActor(creature) : null;
+}
+
 function mount() {
   // A fresh load renders its own loading state and then the merged catalogue.
   if (state.loaded || creatureLoadRequest) renderLibrary();
@@ -1200,6 +1205,7 @@ window.AleriaCreatures = Object.freeze({
   getAll: () => state.creatures.map(clone),
   getById: id => clone(state.creatures.find(item => item.id === id) || null),
   getSceneActors,
+  getSceneActorById,
   open: openSheet,
   duplicate: duplicateCreature,
   materializeBuiltin: materializeBuiltinCreature

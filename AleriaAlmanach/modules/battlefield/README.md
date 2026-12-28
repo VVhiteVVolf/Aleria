@@ -18,6 +18,8 @@ Ein Charakter mit Standardtempo hat 18 m pro Beitrag und mit einmal Spurten 36 m
 - **Bauwerk & Beute → Säule** markiert ein massives Hindernis. Auf einem eigenen Kartenbild für schon gemalte Säulen **Säule bereits im Kartenbild** aktivieren und jedes belegte Hex markieren. Die Markierung bleibt im Editor sichtbar. Säulen und Mauern sperren Bewegung, Licht und Sicht. Kisten und Fässer sperren nur den Weg. Für niedrige Hindernisse mit Schutzwirkung **Deckung** wählen.
 - **Ohne aktiven Kampf** platziert die Spielleitung die Figuren über **Karte bearbeiten**. Unter **Sitzung fortführen → Figur → Schlachtfeld** einen Weg wählen und mit **Jetzt bewegen** sofort bestätigen. Es gibt kein Meterlimit und keine Kampfreaktionen. Hindernisse, Figuren und bewegungshemmende Zustände gelten weiter.
 - **Im Kampf** öffnet **Schlachtfeld** die Planung für die ausgewählte Figur. Je Abschnitt den Weg und das Ziel per Klick oder Ziehen wählen und **In den Beitrag übernehmen**. Die Bewegung gilt vor der Aktion. Erst der eingetragene Beitrag ändert den gemeinsamen Stand.
+- **Interagieren → Freie Handlung** lässt den Text beim Wechsel zwischen **Erzählen**, **Probe** und **Angriff** stehen. Unter **Abstand und Sicht prüfen** kann man eine sichtbare Figur oder einen Ort auf der Karte auswählen. Die Messung löst keine Handlung aus. Beim Wechsel zum Angriff übernimmt die Kampfblase die gewählte Figur als Zielvorschlag. Reichweite, Kosten und Hindernisse prüft sie wie bei jedem Angriff.
+- Vorbereitete Konter und Waffenmanöver aus Herausforderungen nutzen die tatsächliche Reichweite der geführten Waffe und die Sichtlinie der reagierenden Figur. Ist der Angriff von dort aus unmöglich, entfallen der Angriff und seine Kosten. Ein vorbereiteter Konter bleibt bis zum regulären Ablauf erhalten.
 - **Fernkampf → Schlachtfeld → Ziele** zeigt die Schusslinie vom geplanten Standort. Über ein Feld oder einen Eintrag der Figurenliste fahren, per Tastatur fokussieren oder eine Figur antippen. Beim Verlassen bleibt das zuvor ausgewählte Ziel erhalten. Türkis bedeutet freie Bahn, Gold weist auf Deckung (+2 RK) oder lange Reichweite (Nachteil) hin. Rot mit Kreuz zeigt das Hindernis oder die Reichweitengrenze. Auch die Zielliste im Beitrag nennt den Grund. Bei einer Blockade unter **Bewegen** eine andere Position planen oder das Ziel wechseln.
 - Gegenstände aus dem Szeneninventar auf dem Boden, in Urnen oder Truhen platzieren. **Interagieren → Auf der Karte** zeigt die Funde. Ein Gegenstand kann auf demselben oder einem benachbarten Hexfeld mit freier Sicht aufgenommen werden. Das Aufheben kostet einen Aktionspunkt. Der Karteneintrag verweist auf den tatsächlichen Gegenstand.
 - **Erzählerwerkstatt → Gefahr → Fallenvorlagen** bietet eine sichtbare Druckplatte und einen verdeckten Stolperdraht. Feld wählen und Entwurf anpassen. Für Fallen, Rätsel und Herausforderungen steht vor dem Aufdecken nur ein Fragezeichen. Über **Beim Betreten** ein einzelnes Feld oder einen Radius bis zwölf Hexfelder wählen. Ohne Sichtbarkeit bleiben Position und Umriss bis zum Betreten geheim. Ein Schritt in den Bereich unterbricht den Weg und löst die Szene für die eintretende Figur aus. Eine verlangte Reaktion muss vor dem Weitergehen beantwortet werden.
@@ -53,7 +55,11 @@ Unter **Sitzung fortführen → Kampfhandlung → Basis** stehen jeder Figur sec
 | Ausweichen | Sichtbare Angreifer haben Nachteil. GES-Rettungswürfe erhalten Vorteil. Gilt bei Bewegungsfreiheit bis zum Ende des nächsten eigenen Beitrags. |
 | Helfen | Der nächste Angriff einer anderen Figur der eigenen Seite hat Vorteil. Beim Helfen muss sie direkt benachbart sein. |
 | Verstecken | Auf einem dunklen Feld für eine Aktion verbergen. Ohne Karte entscheidet die Spielleitung über Deckung und Entdeckung. |
-| Abwarten | Der Zug verstreicht kostenlos. Auch bei Handlungsunfähigkeit möglich. |
+| Abwarten | Der Zug verstreicht kostenlos. Auch bei Handlungsunfähigkeit möglich. Wer festgehalten wird, wählt eine Befreiungsprobe ausdrücklich selbst. |
+
+Die Wegvorschau markiert mögliche Gelegenheitsangriffe sichtbarer Gegner. Ob die Gegenseite ihre Reaktion vorbereitet hat, bleibt in der Warnung offen. Auf freien Karten gilt für berittene Figuren derselbe Platzbedarf beim Laufen und im Stand.
+
+Bei Flächenwirkungen erhält jede betroffene Figur die regelgerechte Auswertung. Der gemeinsame Beitrag zeigt nur die sichtbaren Ziele samt ihren Würfen und zählt sie neu. Das betrifft die Anzeige. Die vollständigen Regelbelege bleiben für Zustandsberechnung und Rücknahme erhalten.
 
 ## Fackeln aus dem Inventar
 
@@ -61,7 +67,7 @@ Die **Fackel** aus dem Gemischtwarenladen erscheint unter **Geführte Waffen**. 
 
 - **Fackelschlag** kostet eine Aktion. Im Nachbarfeld verursachen Treffer 1W4 Wucht und 1W4 Feuer. Eine 1 auf dem zusätzlichen W10 löst **Brennend** für zwei eigene Beiträge des Ziels aus.
 - **Fackel werfen** kostet eine Aktion. Nach der Kostenwahl ein freies sichtbares Feld bis 9 m Entfernung auf der Karte anklicken und die Lichtvorschau bestätigen. Über **Interagieren → Aufheben** lässt sich die Fackel vom selben oder einem benachbarten Feld aus löschen und mit der Restzeit verstauen.
-- **Fackel zuwerfen** kostet eine Aktion. Eine andere Figur innerhalb von 9 m mit freier Hand als Ziel auswählen. Fackel und Licht wechseln gemeinsam den Besitzer. Die Restzeit läuft weiter.
+- **Fackel zuwerfen** kostet eine Aktion. Eine andere Figur innerhalb von 9 m mit freier Hand als Ziel auswählen. Bestätige die abgesprochene Annahme für diese Figur. Fackel und Licht wechseln gemeinsam den Besitzer. Die Restzeit läuft weiter. Soll die Fackel auf dem Boden landen, wähle **Fackel werfen**. Auf freien Karten liegen Licht und Fundstück am gewählten Punkt.
 
 ## Licht und Schatten
 

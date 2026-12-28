@@ -1,5 +1,5 @@
 import {isFree,metricPoint,onMap,precise,validPosition} from './field-hex.js';
-import {fits,metricTrace} from './field-metric.js';
+import {fits,metricTrace,bodySize} from './field-metric.js';
 import { crossingCost, travelTraits } from './field-travel.js';
 import { distance, elevation, hexSteps, neighbours, rayCells, unit } from './field-hex.js';
 export { distance } from './field-hex.js';
@@ -26,7 +26,7 @@ export const tokenAt = (map,p) => {
   const q=metricPoint(map,p);
   return map.tokens.find(t=>{
     const a=metricPoint(map,t);
-    return Math.hypot(q.x-a.x,q.y-a.y)<=(t.diameter||1)/2+1e-7;
+    return Math.hypot(q.x-a.x,q.y-a.y)<=bodySize(t)/2+1e-7;
   });
 };
 export const tokenFor = (map, id) => map?.tokens.find(t => t.id === id);

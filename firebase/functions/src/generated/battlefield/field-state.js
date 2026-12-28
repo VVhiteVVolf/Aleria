@@ -98,7 +98,7 @@ export function readField(input) {
     requireField(typeof t.id === 'string' && t.id && t.id.length <= 180 && !ids.has(t.id) && freeCell(map, t),
       'Eine Figur steht auf einem Hindernis oder ist doppelt eingetragen.');
     if(isFree(map)){
-      const d=t.diameter??bodySize(t);
+      const d=t.diameter??1;
       requireField(Number.isFinite(d)&&d>=.25&&d<=10,'Ungültige Standfläche.');
       const pos=metricPoint(map,t);
       requireField(placed.every(q=>Math.hypot(q.x-pos.x,q.y-pos.y)>=(d+q.d)/2-1e-7),'Die Standflächen zweier Figuren überschneiden sich.');
@@ -106,7 +106,7 @@ export function readField(input) {
     }
     ids.add(t.id);
     const preference = typeof t.opportunity === 'string' && /^(?:first|target:.{1,180})$/.test(t.opportunity) ? t.opportunity : '';
-    return { ...(isFree(map)&&t.diameter!=null?{diameter:t.diameter}:{}),...(preference && !t.extra ? {opportunity:preference} : {}), ...(t.concealed===true ? {concealed:true} : {}), id: t.id, name: String(t.name || 'Figur').slice(0, 100), extra: t.extra === true,
+    return { ...(isFree(map)&&typeof t.riding==='boolean'?{riding:t.riding}:{}), ...(isFree(map)&&t.diameter!=null?{diameter:t.diameter}:{}),...(preference && !t.extra ? {opportunity:preference} : {}), ...(t.concealed===true ? {concealed:true} : {}), id: t.id, name: String(t.name || 'Figur').slice(0, 100), extra: t.extra === true,
       partyId: t.extra ? '' : String(t.partyId || '').slice(0,120), active: !t.extra && t.active !== false, canActAtZero: t.canActAtZero === true };
   },!isFree(map));
   readFog(input,map);

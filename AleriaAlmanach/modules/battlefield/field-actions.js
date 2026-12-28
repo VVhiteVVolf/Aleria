@@ -175,6 +175,22 @@ export function measuredSources(map, sources, actor, target) {
 export function fieldRoll(map, actor, target, segment, sources, ids, states, exposure, approach) {
   const info = assessAction(map, actor, target.characterId, segment.battlefieldOrder, ids, approach);
   if (info.error) throw new Error(info.error);
+  return { ...projectRoll(map, actor, target, sources, states, info, exposure), projectResponse: weaponResponseOn(map, states) };
+}
+
+// A response has its own origin, weapon, sight line and target. An illegal
+// follow-up skips just that attack, never the action which triggered it.
+export function weaponResponseOn(map, states) {
+  if (!map?.enabled) return undefined;
+  return (actor, target, pickupId) => {
+    const pickupError = pickupId && itemReachError(map, actor.characterId, pickupId);
+    if (pickupError) return { error: pickupError };
+    const info = assessAction(map, actor, target.characterId);
+    return info.error ? { error: info.error } : projectRoll(map, actor, target, [], states, info);
+  };
+}
+
+function projectRoll(map, actor, target, sources, states, info, exposure) {
   if (info.remoteTarget) return { info, actor, target, sources:measuredSources(map,sources,info.from,null), distance:null };
   if (info.terrainOnly) return {info,actor:terrainCaster(actor),target,sources:[],distance:info.required};
   const ground = groundAt(map, info.target);
@@ -195,12 +211,17 @@ export function fieldRoll(map, actor, target, segment, sources, ids, states, exp
     sources: measuredSources(map, sources, info.from, info.target), distance: info.distance };
 }
 
-export function checkItemReach(map, actorId, itemId) {
+function itemReachError(map, actorId, itemId) {
   const drop = map.loot.find(item => item.id === itemId);
   if (!drop) return;
-  if(!canLoot(map,drop))throw Error('Öffne zuerst den Behälter.');
+  if (!canLoot(map, drop)) return 'Öffne zuerst den Behälter.';
   const token = tokenFor(map, actorId);
   if (!token || !contact(map,token,drop) || sight(map, token, drop).blocked) {
-    throw new Error('Zum Aufheben musst du direkt neben dem Gegenstand oder seiner Truhe stehen.');
+    return 'Zum Aufheben musst du direkt neben dem Gegenstand oder seiner Truhe stehen.';
   }
+}
+
+export function checkItemReach(map, actorId, itemId) {
+  const error = itemReachError(map, actorId, itemId);
+  if (error) throw new Error(error);
 }

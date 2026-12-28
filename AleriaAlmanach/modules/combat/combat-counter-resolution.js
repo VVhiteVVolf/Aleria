@@ -80,17 +80,23 @@ export async function attachPreparedCounter(result, actor, target, options, reso
   const actorAfter = afterProfile(actor, result, 'actor');
   targetAfter.temporaryConditions = targetAfter.temporaryConditions.filter(condition => condition.id !== stance.id);
   targetAfter.conditions = targetAfter.conditions.filter(condition => condition.id !== stance.id);
-  result.targetConditionSnapshot = { before: result.targetConditionSnapshot?.before || target.temporaryConditions || [], after: targetAfter.temporaryConditions };
   const counterActor = resolvePreparedCounterProfile(targetAfter, stance);
   let unavailable = !counterActor ? 'Keine geführte, verfügbare Waffe.' : '';
   if (counterActor && !validateCombatActorProfile(counterActor).ready) unavailable = 'Die Figur kann nicht mehr gegenangreifen.';
   if (actorAfter.currentHitPoints <= 0) unavailable = 'Das angreifende Ziel ist bereits kampfunfähig.';
+  const spatial = !unavailable && options.projectResponse?.(counterActor, actorAfter);
+  if (spatial?.error) {
+    // The prepaid stance still waits for a valid opening until its normal expiry.
+    result.counterAttacks = [{ stance: stance.name, actorName: target.name, skipped: spatial.error }];
+    return result;
+  }
+  result.targetConditionSnapshot = { before: result.targetConditionSnapshot?.before || target.temporaryConditions || [], after: targetAfter.temporaryConditions };
   if (!unavailable) {
     try { consumeCombatAmmunition(counterActor.inventory, counterActor.weapon.ammunition); }
     catch (error) { unavailable = error.message; }
   }
   if (unavailable) { result.counterAttacks = [{ stance: stance.name, actorName: target.name, skipped: unavailable }]; return result; }
-  const counter = await resolve(counterActor, actorAfter);
+  const counter = await resolve(spatial?.actor ?? counterActor, spatial?.target ?? actorAfter, spatial?.distance);
   mergeCounterResult(result, counter, actor);
   result.counterAttacks = [{ stance: stance.name, actorName: target.name, targetName: actor.name, resolution: compactCombatResolution(counter) }];
   return result;

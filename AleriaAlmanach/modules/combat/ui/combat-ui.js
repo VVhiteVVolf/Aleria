@@ -22,7 +22,7 @@ import { renderCounterConsequences } from './combat-counter-view.js?v=20261218-o
 import { getStoredCriticalConsequences, getAttackSequenceOutcome } from '../combat-resolution-tree.js';
 import { summarizeRuleEffects } from './combat-rule-presentation.js';
 import { renderEvaluationStats } from './combat-evaluation-stats.js?v=20261218-oekonomie-v1';
-import { getEvaluationScenario, getEvaluationSelfLabel, getEvaluationFactSummary } from './combat-evaluation-model.js';
+import { briefCombatResult, getEvaluationScenario, getEvaluationSelfLabel, getEvaluationFactSummary } from './combat-evaluation-model.js';
 import { getCombatActionAvailability } from './combat-action-availability.js';
 import { renderEvaluationEffectCards } from './combat-evaluation-effects.js';
 import { renderEvaluationLedger } from './combat-evaluation-ledger.js?v=20261218-oekonomie-v1';
@@ -126,9 +126,17 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
     <select data-combat-input="spellChoice">${choices.map(c=>'<option value="' + escapeHtml(c.value) + '"' +
       (actor.selectedAction.choice === c.value ? ' selected' : '') + '>' + escapeHtml(c.label) + '</option>').join('')}</select>
     <small>${escapeHtml(actor.selectedAction.range)}${delivery.limit ? ' · höchstens ' + delivery.limit + ' m' : ''}</small></label>` : '';
-  const fact = delivery?.fact && selectedTargetId ? `<label class="combat-target-fact">
+  const requiredFact = delivery?.fact || actor.selectedAction?.targetFact;
+  const fact = requiredFact && selectedTargetId ? `<label class="combat-target-fact">
     <input type="checkbox" data-combat-input="spellFact" ${segment.combatSpellFactFor === factTargets(selectedTargetIds) ? 'checked' : ''}>
-    <span>${escapeHtml(delivery.fact)}</span></label>` : '';
+    <span>${escapeHtml(requiredFact)}</span></label>` : '';
+  const circumstance = magic && spellAction ? `<details class="combat-circumstance"${segment.combatCircumstance || segment.combatClarify ? ' open' : ''}>
+    <summary>Umstände festhalten · optional</summary>
+    <label class="combat-target-fact"><input type="checkbox" data-combat-input="clarify" ${segment.combatClarify === true ? 'checked' : ''}>
+      <span>Zusatzwirkung gemeinsam klären</span></label>
+    <label>Was gilt in dieser Szene?
+      <textarea data-combat-input="circumstance" rows="2" maxlength="320" placeholder="Etwa Material, Einverständnis oder eine Absprache zur Wirkung">${escapeHtml(segment.combatCircumstance || '')}</textarea>
+    </label><small>Für alle im Beitrag sichtbar. Verändert weder Würfe noch Kosten.</small></details>` : '';
   const targetField = isSelfTargetAction(actor.selectedAction)
     ? `<div class="combat-composer-field-static" data-combat-self-target="${escapeHtml(actor.characterId)}"><span>Ziel</span><strong>${escapeHtml(actor.name)} · Eigene Figur</strong><small>${equipmentSwitch ? 'Der Wechsel gilt für alle folgenden Kampfhandlungen.' : 'Wird automatisch auf dich angewandt.'}</small></div>`
     : `<label class="combat-target-field">${supportsMultipleTargets ? 'Ziele' : 'Ziel'}
@@ -159,10 +167,12 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
       ${fieldArea ? '' : targetField}
       ${fact}
     </div>
+    ${circumstance}
     <div class="combat-action-resolution">
       ${basic ? `<p class="combat-action-notice">${escapeHtml(actor.selectedAction.description)}</p>` : ''}
       ${automatic ? '' : guaranteed ? '<p class="combat-action-notice"><strong>GOD-Modus</strong> · Garantierter Treffer. Gegner ohne GOD-Modus fallen sofort auf 0 TP.</p>'
-        : magic ? renderMagicValueStrip(actor) : renderCombatValueStrip(actor)}
+        : basic || actor.selectedAction?.kind==='torch' ? renderCombatValueStrip(actor)
+        : `<details class="combat-preview-values"><summary>Werte und Schadensprognose</summary>${magic ? renderMagicValueStrip(actor) : renderCombatValueStrip(actor)}</details>`}
       ${protectedTargets.length && !equipmentSwitch ? '<p class="combat-action-notice">GOD-Modus · Vor Schaden geschützt · ' +
         escapeHtml(protectedTargets.map(t=>t.name).join(', ')) + '</p>' : ''}
       <div class="combat-action-controls">
@@ -230,6 +240,10 @@ export function setCombatResolutionStatus(message, detail = '') {
 }
 
 function getEvaluationLabel(resolution) {
+  if (resolution.profileActionId === 'combat:wait') return 'Abwarten';
+  if (resolution.profileActionId?.startsWith('combat:escape:')) {
+    return resolution.secondarySaves?.find(s=>s.type==='condition-escape')?.succeeded ? 'Befreiung gelungen' : 'Befreiung misslungen';
+  }
   if (resolution.attack?.godModeProtected) return 'GOD-Modus · Kein Schaden';
   if (resolution.defeat?.godMode) return 'GOD-Modus · Gegner besiegt';
   if (resolution.attack?.godModeHit) return 'GOD-Modus · Treffer';
@@ -275,8 +289,8 @@ function getEvaluationFallback(resolution) {
   if (!hasDamage && effectTypes.has('interrupt')) return 'Die laufende Handlung wird unterbrochen.';
   if (!hasDamage && resolution.attack?.resolutionMode === 'automatic'
     && resolution.effectResults?.some(result => result.effect?.type === 'narrative')) return 'Die Wirkung wird gemeinsam mit der Spielleitung aufgelöst.';
-  if (resolution.attack?.criticalFailure) return 'Der Angriff scheitert auf dramatische Weise.';
-  if (resolution.attack?.criticalSuccess) return 'Der Angriff trifft mit voller Wucht.';
+  if (resolution.attack?.criticalFailure) return 'Kritischer Fehlschlag.';
+  if (resolution.attack?.criticalSuccess) return 'Kritischer Treffer.';
   if (resolution.attack?.resolutionMode === 'saving-throw') {
     return resolution.attack.saveSucceeded
       ? 'Das Ziel widersteht der Wirkung.'
@@ -292,7 +306,7 @@ function getEvaluationFallback(resolution) {
 
 function getNarrationSourceMeta(narration = {}) {
   if (!narration?.source && !String(narration?.text || '').trim()) {
-    return { key: 'system', label: 'Regelauswertung', title: 'Das Kampfergebnis steht fest. Eine erg\u00e4nzende Erz\u00e4hlung kann nachtr\u00e4glich erscheinen.' };
+    return { key: 'system', label: 'Regelauswertung', title: 'Aus den gespeicherten Würfen und Wirkungen.' };
   }
   const source = String(narration?.source || '').trim();
   if (source === 'aleria-gpt') {
@@ -382,13 +396,17 @@ export function renderCombatEvaluation(source = {}, { open = false } = {}) {
   const narration = factSummary || originalNarration || getEvaluationFallback(resolution);
   const narrationSource = factSummary ? {key:'system',label:'Gespeicherte Regelbelege',title:'Diese Darstellung liest ausschließlich die gespeicherten Würfe und Wirkungen. Die ursprüngliche Erzählung bleibt erhalten.'} : storedNarrationSource;
   const actionName = resolution.actionName || resolution.weapon?.name || '';
+  const brief = briefCombatResult(resolution);
+  const subject = !scenario.self && resolution.targetName ? resolution.targetName + ' · ' : '';
   const areaLabel = scenario.multipleTargets ? ` · Flächenwirkung · Ziel ${Number(resolution.multiTargetIndex || 0) + 1}/${Number(resolution.multiTargetCount)} · ${resolution.targetName || 'Ziel'}` : '';
 
   return `
     <details class="combat-evaluation" data-state="${state}" data-narration-source="${narrationSource.key}" aria-label="Kampfauswertung"${open ? ' open' : ''}>
       <summary class="combat-evaluation-summary">
         ${renderEvaluationActors(resolution.actorId, resolution.actorName, resolution.targetId, resolution.targetName)}
-        <strong class="combat-evaluation-summary-label">${escapeHtml(getEvaluationLabel(resolution))}${resolution.counterAttacks?.some(counter => counter.resolution) ? ' · Konter' : ''}</strong>
+        <strong class="combat-evaluation-summary-label">${escapeHtml(subject + getEvaluationLabel(resolution))}${resolution.counterAttacks?.some(counter => counter.resolution) ? ' · Konter' : ''}</strong>
+        ${brief ? '<span class="combat-brief-result">'+escapeHtml(brief)+'</span>' : ''}
+        <small>Würfe und Regeln</small>
         <span class="combat-evaluation-toggle-icon" aria-hidden="true"></span>
       </summary>
       <div class="combat-evaluation-body">

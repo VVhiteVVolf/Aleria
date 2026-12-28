@@ -4,6 +4,7 @@ import {paintTrial} from './drawing.mjs';
 import {loadFaces} from './portraits.mjs';
 import {models,modes} from './options.mjs';
 import {length} from './clearance.mjs';
+import {encounterPanel} from './encounter-panel.mjs';
 
 export function movementProbe(root,session,stage,ui){
   const area=root.querySelector('.layout'),workspace=root.querySelector('#workspace');
@@ -14,8 +15,9 @@ export function movementProbe(root,session,stage,ui){
   root.querySelector('.mast').append(box.querySelector('.walk-legend'));
   const control=root.querySelector('[data-action=walk]');
   const canvas=workspace.querySelector('canvas');
-  let trial,images,camera,drag,frame;
-  const show=()=>{paintPanel(box,bar,trial.state);stage.invalidate()};
+  let trial,images,camera,drag,frame,comparison;
+  const repaint=()=>{paintPanel(box,bar,trial.state);stage.invalidate()};
+  const show=()=>{comparison.clear();repaint()};
   const locked=['.history','.files','[data-action=add]'];
   function display(on){
     root.classList.toggle('probing',on);
@@ -34,6 +36,7 @@ export function movementProbe(root,session,stage,ui){
     const next=createTrial(session.map);
     images??=loadFaces(stage.invalidate);
     camera=stage.camera();trial=next;
+    comparison=encounterPanel(box,trial,session.map,ui,repaint);
     display(true);
     root.querySelector('#coordinates').textContent='';
     root.querySelector('#summary').textContent='Laufprobe · ohne Buchung';
@@ -48,7 +51,7 @@ export function movementProbe(root,session,stage,ui){
   }
   function close(){
     if(!trial)return;
-    stop();stage.reset();trial=null;display(false);
+    stop();comparison.close();comparison=null;stage.reset();trial=null;display(false);
     ui.refresh(false,true);
     stage.restoreCamera(camera);
     control.focus({preventScroll:true});

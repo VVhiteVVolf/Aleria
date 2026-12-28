@@ -86,6 +86,7 @@ function readout(view, state, options) {
   const info = view.info.filter(result => visible(result.target));
   const affected = view.affected?.filter(visible);
   if (!movement) {
+    if (options.measureFor) return '<small>Wähle eine Figur oder einen Punkt. Du misst vom Standort von ' + esc(options.measureFor.name) + ' aus.</small>';
     if (options.edit) return '';
     if (!options.actor && ['personal','party'].includes(view.map.fog)) {
       return '<small>Für die Erkundung unter „Sitzung fortführen“ eine Figur wählen und das Schlachtfeld öffnen.</small>';
@@ -162,7 +163,7 @@ function updatePanels(root, state, view, ctx, options) {
     const apply = root.querySelector('[data-bf-action="apply"]');
     apply.disabled = !view.order?.aim || !view.targetIds.length || !!view.error || view.info.some(i => i.error);
   }
-  root.querySelector('[data-bf-objects]').innerHTML=fixturePanel(view.map,ctx);
+  root.querySelector('[data-bf-objects]').innerHTML=options.pick ? '' : fixturePanel(view.map,ctx);
   root.querySelector('[data-bf-items]').innerHTML = lootList(view, ctx, options);
   root.querySelector('[data-bf-places]').innerHTML = options.pick || options.edit ? '' : markerList(view.pins,view.map);
   root.querySelector('[data-bf-roster]').innerHTML = renderRoster(view.map, ctx, state.selected, state.targetIds, view.shots);
@@ -178,7 +179,7 @@ function updatePanels(root, state, view, ctx, options) {
   }
   root.querySelector('[data-bf-scale]').textContent = free?'Freie Bewegung':'1 Hex · ' + metres(view.map.metresPerHex);
   root.querySelector('#bf-title').textContent = view.map.name;
-  root.querySelector('[data-bf-detail]').textContent = options.pick ? 'Wähle die Mitte der Markierung auf der Karte.' : state.tool === 'calibrate'
+  root.querySelector('[data-bf-detail]').textContent = options.measureFor ? 'Figur oder Ort für die Messung wählen.' : options.pick ? 'Wähle die Mitte der Markierung auf der Karte.' : state.tool === 'calibrate'
     ? ['Ersten Messpunkt wählen.', 'Zweiten Messpunkt wählen.', 'Strecke in Metern eintragen und Maßstab übernehmen.'][state.marks.length] + ' ' + state.marks.map(p=>positionLabel(view.map,p)).join(' → ')
     : options.edit ?
     (state.tool === 'figure' ? 'Wähle eine Figur und ihren neuen Standort.' : (state.tool === 'height' ? 'Höhe ' + metres(state.height) : terrainGuide(state.tool) || lightGuide(state.tool) || (state.tool==='pillar' && 'Massive Säule') || OBJECTS[state.tool] || GROUND[state.tool] || 'Feld wählen') + ' · Tippe auf die Karte.') :
@@ -224,11 +225,12 @@ function wireBoard(board, onCell, detail,getView) {
 
 // The dialog owns a copy. Cancel / Escape never affects the contribution or the scene.
 export function openField(options) {
-  const map = planSnapshot(options.map, options.actor?.characterId);
+  const viewerProfile = options.actor || options.measureFor;
+  const map = planSnapshot(options.map, viewerProfile?.characterId);
   const ctx = setupContext(options), state = startPlan(map, options);
   ctx.edit=options.edit;
-  ctx.viewer=options.actor?.characterId;
-  ctx.actor=options.actor;
+  ctx.viewer=viewerProfile?.characterId;
+  ctx.actor=viewerProfile;
   const thread=globalThis.getCurrentCommentThreadId?.();
   state.attach=true;
   const root = document.createElement('dialog');
@@ -488,6 +490,7 @@ export function openField(options) {
         return;
       }
       if (id) {
+        if (options.measureFor) return cell(tokenFor(view.map,id));
         if (options.actor && state.policy) planCell(state, view, tokenFor(view.map,id));
         else if (options.actor) pickTarget(state, id);
         else { state.selected = id; state.tool = 'figure'; }

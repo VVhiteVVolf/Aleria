@@ -1,6 +1,7 @@
 import { weaponReachSource } from './combat-attack-range.js';
 import { getHealthTaskError } from '../character-health/health-trait-policy.js';
 import { createCatalogSpell } from '../spell-catalog/spell-catalog.js';
+import { validateSpellHitPoints } from '../spell-catalog/spell-catalog-targets.js';
 
 // Named delivery rules replace fallbacks for non-numeric catalogue ranges.
 // Only facts outside the scene model (e.g. familiarity) require an assertion.
@@ -15,7 +16,7 @@ const rules = new Map([
   ['verzauberung-licht', { mode:'location', point:'Leuchtender Gegenstand' }],
   ['verzauberung-dauerhafte-flamme', { mode:'location', point:'Leuchtender Gegenstand' }],
   ['illusion-dunkelheit', { mode:'location', point:'Dunkelheit' }],
-  ['celestial-goettliches-wort', { mode:'voice', hearing:true, fact:'Die ausgewählten Gegner haben höchstens 50 TP.' }],
+  ['celestial-goettliches-wort', { mode:'voice', hearing:true }],
   ['infernal-rudelruf', { mode:'voice', hearing:true }],
   ['infernal-tierhetze', { mode:'sight', fact:'Das Ziel ist ein gewöhnliches Tier.' }],
   ['infernal-traumfessel', { mode:'sight', fact:'Das Ziel schläft auf natürliche Weise.' }],
@@ -26,6 +27,7 @@ const rules = new Map([
   ...listeners.map(name=>['toene-'+name,{mode:'voice',hearing:true}]),
   ...understood.map(id=>[id,{mode:'voice',hearing:true,fact:'Alle gewählten Ziele verstehen meine Worte.'}]),
   ['schwarze-magie-verdorren',{mode:'sight',fact:'Gewählt sind die bis zu acht nächsten Lebenden. Untote und Konstrukte bleiben verschont.'}],
+  ['elementarismus-erdgriff',{mode:'material',fact:'Alle Ziele stehen auf mindestens 20 cm lockerer Erde oder Lehm und sind höchstens groß.'}],
   ['elementarismus-schlammbrand',{mode:'material',fact:'Die gewählte Fläche besteht aus Schlamm.'}],
   ['elementarismus-stroemungsgriff',{mode:'material',fact:'Die gewählten Ziele befinden sich im selben Gewässerabschnitt.'}],
   ['elemente-erdbruch',{mode:'material',fact:'Der Boden besteht aus Erde oder Fels und kann aufbrechen.'}],
@@ -46,12 +48,13 @@ const rules = new Map([
   ['erkenntnis-ausspaehung', { mode:'world', fact:'Ich kenne das Wesen und wir sind in derselben Welt.' }],
   ['erkenntnis-grosse-ausspaehung', { mode:'world', fact:'Das Wesen ist mir vertraut und wir sind in derselben Welt.' }],
   ['erkenntnis-aufenthaltsort-ergruenden', { mode:'remote' }],
-  ['erkenntnis-gedankengespraech', { mode:'remote', fact:'Das Wesen ist mir vertraut und willigt ein.' }],
+  ['erkenntnis-gedankengespraech', { mode:'remote', fact:'Das Wesen ist mir vertraut. Die Person, die es spielt, hat zugestimmt.' }],
   ['erkenntnis-seelenschau', { mode:'remote', fact:'Ich kenne das Wesen.' }],
   ['bezauberung-seelenherrschaft', { mode:'remote', fact:'Ich kenne das Wesen.' }]
 ]);
 
 export function spellDelivery(action) {
+  if (action?.catalogReference?.id==='elementarismus-erdgriff' && action.catalogReference.revision!==2) return;
   return rules.get(action?.catalogReference?.id);
 }
 
@@ -149,7 +152,7 @@ function carries(profile,pattern) {
 }
 
 export function checkSpellFacts(action, confirmedFor, target, actor={}, ids=[target?.characterId]) {
-  const rule = spellDelivery(action);
+  const rule = spellDelivery(action) || (action?.targetFact && { fact:action.targetFact });
   if (!rule) return;
   if (rule.hearing) {
     if (getHealthTaskError(actor,{requiresVoice:true}) || carries(actor,/^(silenced|verstummt|silentium|lautlosigkeit)$/i))
@@ -159,7 +162,8 @@ export function checkSpellFacts(action, confirmedFor, target, actor={}, ids=[tar
   }
   if (rule.fact && (!ids.includes(target?.characterId) || !confirmedFor || confirmedFor !== factTargets(ids)))
     throw Error('Bestätige die Zielvoraussetzung. ' + rule.fact);
-  const id = action.catalogReference.id;
+  const id = action.catalogReference?.id;
+  validateSpellHitPoints(id,target);
   if (id === 'erkenntnis-aufenthaltsort-ergruenden' && carries(target,/^(erkenntnis-|verzauberung-)?gedankenleere$/i))
     throw Error('Gedankenleere schützt das Ziel vor dieser Ortung.');
 }

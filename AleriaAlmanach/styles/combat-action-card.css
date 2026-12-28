@@ -291,7 +291,7 @@
   .combat-composer-profile strong { text-align: left; }
 }
 
-.combat-composer-fields label.combat-target-fact {
+:is(.combat-composer-fields, .combat-circumstance) label.combat-target-fact {
   grid-column: 1 / -1;
   display: flex;
   align-items: center;
@@ -304,10 +304,37 @@
   font: 600 .94rem/1.35 var(--handbook-text, Georgia, serif);
   cursor: pointer;
 }
-.combat-composer-fields .combat-target-fact input[type="checkbox"] {
+:is(.combat-composer-fields, .combat-circumstance) .combat-target-fact input[type="checkbox"] {
   flex: 0 0 1.1rem;
   width: 1.1rem;
   height: 1.1rem;
   margin: 0;
   accent-color: var(--composer-accent);
 }
+
+.combat-circumstance,
+.combat-preview-values {
+  width: 100%;
+  min-width: 0;
+  color: var(--composer-accent);
+  font-size: .92rem;
+}
+.combat-circumstance { margin-top: .6rem; }
+.combat-circumstance label { display: block; margin: .4rem 0; }
+.combat-circumstance .combat-target-fact { width: fit-content; max-width: 100%; box-sizing: border-box; }
+.combat-circumstance summary,
+.combat-preview-values summary { cursor: pointer; padding: .3rem 0; }
+.combat-circumstance textarea {
+  display: block;
+  margin-top: .25rem;
+  width: 100%;
+  box-sizing: border-box;
+  resize: vertical;
+  min-height: 4em;
+  font: inherit;
+  color: var(--composer-ink);
+  background: var(--composer-panel);
+  border: 1px solid var(--composer-line);
+  padding: .45rem;
+}
+.combat-circumstance small { color: var(--composer-ink); }

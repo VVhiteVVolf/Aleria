@@ -9,20 +9,9 @@ function contributionProfiles(segments, characterId, profileFor) {
     .filter(profile => profile?.currentHitPoints > 0);
 }
 
-export const hasCreatureContribution = (segments, characterId, profileFor, { deferConditionTime } = {}) => !deferConditionTime
-  && contributionProfiles(segments, characterId, profileFor).some(profile => getHeldCondition(profile) || hasCreatureTurnEnd(profile));
-
-function targetedByHold(segments, characterId, profiles) {
-  const byId = new Map(profiles.map(profile => [profile.characterId, profile]));
-  const targets = new Set();
-  for (const segment of segments) {
-    if (!segment.combatActionId) continue;
-    const actor = byId.get(segmentActorId(segment, characterId));
-    if (!actor?.actions.some(action => action.id === segment.combatActionId && action.holdAction)) continue;
-    for (const id of segment.combatTargetIds?.length ? segment.combatTargetIds : [segment.combatTargetId]) targets.add(id);
-  }
-  return targets;
-}
+export const hasCreatureContribution = (segments, characterId, profileFor, { deferConditionTime } = {}, chosen = () => false) => !deferConditionTime
+  && contributionProfiles(segments, characterId, profileFor).some(profile =>
+    hasCreatureTurnEnd(profile) || chosen(profile.characterId, getHeldCondition(profile)?.id));
 
 function creatureSegment(profile, combatActionId, text) {
   return { kind: 'speech', commentKind: 'speech', mechanicMode: 'combat', actorId: profile.characterId, characterId: profile.characterId,
@@ -35,13 +24,13 @@ export function withCreatureContribution(segments, characterId, profileFor, prev
   if (deferConditionTime) return segments.slice();
   const prepared = segments.slice();
   const profiles = contributionProfiles(segments, characterId, profileFor);
-  const holdTargets = targetedByHold(segments, characterId, profiles);
   for (const profile of profiles) {
     const waits = segments.some(segment => segmentActorId(segment, characterId) === profile.characterId
       && segment.combatActionId === COMBAT_WAIT_ACTION.id);
-    if (holdTargets.has(profile.characterId) || (!waits && getHeldCondition(profile))) {
-      const method = previews.get(profile.characterId)?.method || 'dexterity';
-      prepared.push(creatureSegment(profile, getEscapeActionId(method), 'Die Figur versucht, sich aus dem Griff zu befreien.'));
+    const held = getHeldCondition(profile);
+    const attempt = previews.get(profile.characterId);
+    if (!waits && held && attempt?.conditionId === held.id && attempt.method) {
+      prepared.push(creatureSegment(profile, getEscapeActionId(attempt.method), 'Befreiungsversuch'));
     }
     if (hasCreatureTurnEnd(profile)) prepared.push(creatureSegment(profile, CREATURE_TURN_END_ID, 'Trollblut wird am Ende des Beitrags ausgewertet.'));
   }

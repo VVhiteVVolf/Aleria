@@ -31,6 +31,15 @@ Gawain startet in einer neuen Probe mit 18 m pro Beitrag. Einmal Spurten ergibt 
 
 Die Probe folgt im Hexmodus der Projektion des Kampfsystems. Freie Bewegungen verwenden für beide Achsen denselben Maßstab aus Bildbreite und Kartenbreite. Bereits mit dem Gebietspinsel markierte Felder behalten ihre Lage im Raster. Die Werte der Vergleichsfiguren sind anpassbare Probegrößen. Für Reichweiten und Flächen dienen Waffenfamilien und Zauberformen aus dem Kampfsystem.
 
+### Begegnung prüfen
+
+Öffne in der **Laufprobe** den Abschnitt **Begegnung prüfen**. Wähle **Start** und **Gegner** auf der Karte oder über die vorhandenen Eintrittsmarker. **Wege vergleichen** prüft die Annäherung an Gildas ab dem gewählten Start für einen neuen Beitrag. Die Wegpunkte und bereits verbrauchte Bewegung der laufenden Probe bleiben dabei außen vor.
+
+- Die erste Zeile verwendet deine Figur mit den eingestellten Werten, die übrigen Zeilen verwenden die sechs anderen Vergleichsfiguren mit ihren Musterwerten. Wähle unter **Reichweite** eine Nahkampfwaffe. Bei Fernkampf oder Magie wird zum Vergleich das Schwert verwendet.
+- Gold markiert den geprüften Weg bis in Nahkampfreichweite. Die Tabelle zeigt, ob die normale Bewegung oder einmaliges Spurten genügt. Die Angriffskosten kommen hinzu. Türkis markiert die erste gefundene Schussposition mit dem Kurzbogen. Die Zahlen in beiden Waffenspalten geben verbrauchte Bewegung in Metern an. Prüfe Beleuchtung und individuelle Sicht separat.
+- Das rote Kreuz zeigt, wo eine größere Standfläche auf der goldenen Route erstmals anstößt. Ein Umweg kann dennoch möglich sein. Grün markierte Nummern zeigen Gruppeneingänge, von denen aus die gewählte Figur sofort im Nahkampf angreifen könnte. Bei einem blockierten Start steht die Nummer in Rot.
+- Die Prüfung verwendet die Bewegung und Sichtlinien der Kampfkarte. In freier Bewegung werden mögliche Nahkampfpositionen in 30°-Schritten am Gegner und die Schusslinie entlang der gefundenen Route stichprobenartig geprüft. „Kein Zugang gefunden“ lässt andere Annäherungen offen. Im Hexmodus werden erreichbare Felder geprüft. Änderungen an der Probe verwerfen den Vergleich. Vorbereitete Gegner und laufende Sitzungen bleiben unverändert.
+
 ## Planung → Kartenregeln & Räume
 
 - **Auswahl** sammelt Stamps per Klick und Rahmen. Umschalt erweitert, Strg + Klick entfernt. Eine Gruppe lässt sich gemeinsam ziehen. Strg + C kopiert die Auswahl, Strg + V und ein Klick setzen die Kopie am Ziel ab. Ein Rahmen nimmt auch die gemalten Regelfelder mit. Interne Schaltungen bekommen neue Kennungen.

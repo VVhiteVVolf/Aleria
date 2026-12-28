@@ -13,6 +13,13 @@ export function toolbar(){
 export function panel(){
   return `<div class="walk-head"><h2>Laufprobe</h2>${button('exit','close','Beenden')}</div>
     <div class="walk-mode">${Object.entries(modes).map(([id,title])=>button(id,id==='free'?'route':'hex',title)).join('')}</div>
+    <details data-encounter>
+      <summary>Begegnung prüfen</summary>
+      <p>Wähle „Start“ und „Gegner“ auf der Karte. Die Probe vergleicht einen neuen Beitrag ab dem Start ohne geplante Wegpunkte.</p>
+      <div class="walk-pair" data-entrances></div>
+      <button type="button" data-check-encounter>${icon('scan')} Wege vergleichen</button>
+      <div data-comparison role="status"></div>
+    </details>
     <div class="walk-data">
       <div class="walk-read"><div><small>Weg</small><strong data-distance></strong></div><div><small>Kosten</small><strong data-cost></strong></div><div><small data-remain-label>Übrig</small><strong data-remaining></strong></div></div>
       <div class="walk-meter"><div></div></div>

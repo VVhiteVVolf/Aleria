@@ -118,6 +118,10 @@ test('a challenge refreshes only the still-open reward picker after demand loadi
   const source = readFileSync(new URL('../modules/herausforderung/herausforderung-controller.js', import.meta.url), 'utf8');
   for (const closeBeforeReady of [false, true]) {
     const wait = deferred(), fields = new Map(), refreshed = [], statuses = [];
+    const directorOption = {};
+    fields.set('[data-director-approval]', {
+      closest: selector => selector === '[data-director-option]' ? directorOption : null
+    });
     const root = { dataset: {}, querySelector(selector) { if (!fields.has(selector)) fields.set(selector, {}); return fields.get(selector); } };
     const context = vm.createContext({ console, Map, crypto, SCENE_ELEMENT_TYPES, submitting: false, activeThreadId: '', editingComment: null, draftApproaches: [],
       draftAudience: {}, draftTargetActor: {}, dialogCombatContext: {}, draftCombatBound: false, operationId: '', submittedDraft: '',
@@ -129,6 +133,7 @@ test('a challenge refreshes only the still-open reward picker after demand loadi
       requestItemRegister: () => wait.promise, refreshHerausforderungRewardTemplates: node => refreshed.push(node), setHerausforderungStatus: message => statuses.push(message) });
     vm.runInContext(source.slice(source.indexOf('function openDialog('), source.indexOf('function addApproach(')), context);
     context.openDialog();
+    assert.equal(directorOption.hidden, true);
     const title = root.querySelector('[data-herausforderung-field="title"]'); title.value = 'Mein laufender Entwurf';
     if (closeBeforeReady) context.closeDialog();
     wait.resolve(); await tick();

@@ -13,8 +13,6 @@
     import { createCommentPageBundleRepository } from './modules/comments/comment-page-bundles-firebase.mjs?v=20261113-continuation-v2';
     import { compactMechanicalMetadata }
       from "./modules/combat/combat-resolution-storage.js?v=20260804-referee-v1";
-    import { finalizeCommittedCommentNarration }
-      from "./modules/comments/comments-narration-finalization.js";
     import { detectStaleCharacterFields, prepareCharacterDocumentWrite, sanitizeCharacterBiographyForFirestore, shouldBlockCharacterWriteDuringEncounter, stampFreshRevisions }
       from "./modules/characters/character-save-guard.js?v=20261006-regional-equipment-v2";
 
@@ -69,7 +67,6 @@
     const commitLootClaimCallable = httpsCallable(functions, 'commitLootClaim', { timeout: 30000 });
     const commitNarrativeCommentCallable = httpsCallable(functions, 'commitNarrativeComment', { timeout: 20000 });
     const commitCommentProseEditCallable = httpsCallable(functions, 'commitCommentProseEdit', { timeout: 20000 });
-    const finalizeCombatNarrationCallable = httpsCallable(functions, 'finalizeCombatNarration', { timeout: 15000 });
     const importBackupRecordsCallable = httpsCallable(functions, 'importBackupRecords', { timeout: 60000 });
     const endSceneSessionCallable = httpsCallable(functions, 'endSceneSession', { timeout: 60000 });
     const familyTreeDb = getFirestore(app, 'family-trees');
@@ -538,19 +535,7 @@
           narrator: narrator === true,
           metadata: cloneSerializableValue(compactMechanicalMetadata(normalizeCommentModuleInsertForFirestore(metadata)))
         });
-        // Firestore's comment subscription delivers the later prose update.
-        // Do not hold the successful mechanical commit behind text generation.
-        void finalizeCommittedCommentNarration({
-          committed: committed.data,
-          narrators: [
-            mechanics => window.AleriaCombat?.narrateCommittedMechanics?.(mechanics) || [],
-            mechanics => window.AleriaSkillChecks?.narrateCommittedMechanics?.(mechanics) || []
-          ],
-          finalize: finalizeCombatNarrationCallable
-        }).catch(narrationError => {
-          console.warn('combat narration finalization failed after committed mechanics:', narrationError);
-          notifyAppStatus('Der Kampfzustand ist sicher gespeichert; nur die erzählerische Auswertung konnte noch nicht ergänzt werden.', 'error');
-        });
+        // The players write the scene. The committed receipt is the entire automatic response.
         return committed.data;
 
 
@@ -567,14 +552,6 @@
           deleteCodeHash,
           narrator: narrator === true,
           metadata: cloneSerializableValue(compactMechanicalMetadata(normalizeCommentModuleInsertForFirestore(metadata)))
-        });
-        void finalizeCommittedCommentNarration({
-          committed: committed.data,
-          narrators: [mechanics => window.AleriaSkillChecks?.narrateCommittedMechanics?.(mechanics) || []],
-          finalize: finalizeCombatNarrationCallable
-        }).catch(narrationError => {
-          console.warn('skill narration finalization failed after committed mechanics:', narrationError);
-          notifyAppStatus('Die Fertigkeitsauswertung ist sicher gespeichert; nur ihre Erz\u00e4hlung konnte noch nicht erg\u00e4nzt werden.', 'error');
         });
         return committed.data;
       },

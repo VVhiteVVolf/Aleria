@@ -125,26 +125,20 @@ function setCommentFormCounter() {
   counter.classList.toggle('limit', length > COMMENT_MAX_LENGTH - 200);
 }
 
-function applyCommentCharacterFilter() {
-  const input = document.getElementById('cf-char-search');
-  const empty = document.getElementById('cf-char-search-empty');
+function applyCommentCharacterFilter({ edit = false } = {}) {
+  const prefix = edit ? 'ec' : 'cf';
+  const picker = document.getElementById(`${prefix}-char-picker`);
+  if (!picker) return;
+  const input = document.getElementById(`${prefix}-char-search`);
+  const empty = document.getElementById(`${prefix}-char-search-empty`);
   const needle = normalizeSearchText(input?.value || '');
   let visible = 0;
-
-  const charById = new Map(getAvailableCommentCharacters().map(char => [String(char.id || '').trim(), char]));
-
-  document.querySelectorAll('#cf-char-picker .cf-char-option').forEach(el => {
-    const char = charById.get(String(el.dataset.id || '').trim());
-    const haystack = normalizeSearchText([
-      char?.name,
-      char?.title,
-      ...normalizeCharacterImageSets(char || {}).flatMap(set => [set.name, ...set.emotes.map(emote => emote.label)])
-    ].filter(Boolean).join(' '));
-    const show = !needle || haystack.includes(needle);
-    el.style.display = show ? '' : 'none';
+  picker.querySelectorAll('.cf-char-option').forEach(option => {
+    const show = !needle || option.dataset.searchText.includes(needle);
+    const display = show ? '' : 'none';
+    if (option.style.display !== display) option.style.display = display;
     if (show) visible++;
   });
-
   if (empty) empty.style.display = visible ? 'none' : 'block';
 }
 
@@ -164,13 +158,11 @@ function commentActorMatchesComposerMode(actor, mode) {
 function updateCommentActorModeCopy(mode) {
   const creatureMode = mode === 'creature';
   const heading = document.getElementById('cf-actor-heading');
-  const label = document.getElementById('cf-actor-select-label');
   const search = document.getElementById('cf-char-search');
   const empty = document.getElementById('cf-char-search-empty');
   const playerFilter = document.getElementById('cf-player-filter');
   const manualToggle = document.getElementById('cf-manual-toggle');
   if (heading) heading.textContent = creatureMode ? 'Kreatur wählen' : 'Charakter wählen';
-  if (label) label.textContent = creatureMode ? 'Kreatur wählen' : 'Charakter wählen';
   if (search) search.placeholder = creatureMode ? 'Kreatur suchen...' : 'Figur suchen...';
   if (empty) empty.textContent = creatureMode
     ? 'Keine passende Kreatur im Kreaturenregister gefunden.'

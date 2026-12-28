@@ -3,7 +3,7 @@ import {sessionAccess} from '../scene-elements/field-session.js';
 import { checkSpellFacts } from '../generated/combat/combat-spell-delivery.js';
 import { readEntryFields, requireReadyToWalk } from '../scene-elements/scene-element-traversal.js';
 import { reactionDescriptors, reactionDice } from './battlefield-reactions.js';
-import { fieldActor } from '../generated/battlefield/field-state.js';
+import { interruptedContribution } from './interrupted-contribution.js';
 import { combatTargetLimit } from '../generated/combat/combat-action-targeting.js';
 import { fieldMoveDescriptors, fieldTransaction } from './battlefield-transaction.js';
 import { torchClock } from '../generated/combat/combat-torch-inventory.js';
@@ -254,6 +254,7 @@ export async function commitCombatCommentOperation(request, {
   let committedComment;
   let profileUpdates = [];
   let responseSegments = [];
+  let deferredSegmentIndexes = [];
   let criticalLifecycle = [];
 
   await database.runTransaction(async transaction => {
@@ -264,6 +265,7 @@ export async function commitCombatCommentOperation(request, {
         const comment = await transaction.get(commentRef);
         if (!comment.exists) fail('already-exists', 'Dieser Vorgang wurde bereits ausgeführt und anschließend zurückgenommen.');
         committedComment = comment.data(); responseSegments = committedComment.commentSegments || []; profileUpdates = [];
+        deferredSegmentIndexes = prior.data().deferredSegmentIndexes || [];
         return;
       }
     }
@@ -322,9 +324,11 @@ export async function commitCombatCommentOperation(request, {
     const workingStates = new Map(historyStates);
     const sceneHistory = allHistory.filter(isTrustedSceneContributionComment);
     const conditionClock = getSceneConditionClock(sceneHistory);
-    const torchTime = torchClock(sceneHistory,entryId,metadata.commentSegments);
+    const contribution = interruptedContribution(metadata.commentSegments, metadata.characterId);
+    const torchTime = torchClock(sceneHistory,entryId,contribution.segments);
     const workingInventories = new Map();
     const profileFor = actorId => {
+      if (!fieldActors.has(actorId)) return null;
       const { persistence } = fieldActors.get(actorId);
       const record = records.get(`${persistence.kind}:${persistence.recordId}`);
       const state = workingStates.get(actorId);
@@ -342,11 +346,12 @@ export async function commitCombatCommentOperation(request, {
     }
     const entryFields = movers.size || entries.length && trustedHistory.some(c=>c.battlefield) ? await readEntryFields(database,transaction,entryId,encounter) : [];
     for (const id of movers.keys()) requireReadyToWalk(trustedHistory,id,encounter);
-    const field = fieldTransaction({ entryFields, history: allHistory, encounter, metadata, states:workingStates, profileFor, entries });
+    const field = fieldTransaction({ entryFields, history: allHistory, encounter, states:workingStates, profileFor, entries,
+      metadata: { ...metadata, commentSegments: contribution.segments }, onStop: contribution.stop });
     const advanceToSegment = async (index, deferWalk=false) => {
       await field?.advanceWithReactions(deferWalk ? index - 1 : index, cursor => advanceTimedCombatState(workingStates,
-        sceneClockBeforeSegment(conditionClock, metadata.commentSegments, cursor), entryId), reactionContext);
-      const seconds = sceneClockBeforeSegment(conditionClock, metadata.commentSegments, index);
+        sceneClockBeforeSegment(conditionClock, contribution.segments, cursor), entryId), reactionContext);
+      const seconds = sceneClockBeforeSegment(conditionClock, contribution.segments, index);
       advanceTimedCombatState(workingStates, seconds, entryId);
       return seconds;
     };
@@ -370,7 +375,8 @@ export async function commitCombatCommentOperation(request, {
       await advanceToSegment(entry.index);
       if (interrupted(entry.index)) return;
       const validated = await validateSkillCommentSegments({ database, transaction, request,
-        metadata: { ...metadata, commentSegments: enhancedSegments }, history: trustedHistory, sceneClock: conditionClock,
+        battlefield: field?.map,
+        metadata: { ...metadata, commentSegments: contribution.timed(enhancedSegments) }, history: trustedHistory, sceneClock: conditionClock,
         challengeHistory: allHistory.filter(comment => isTrustedSkillChallengeComment(comment) || isTrustedHerausforderungComment(comment)),
         rulePeriods, usedRuleFrequencyKeys, usedConsequenceKeys, entryId, workingStates, persistentUpdates, workingInventories,
         deferClaimWrites: true, segmentIndexes: new Set([entry.index]), locallyClaimed: locallyClaimedSkills });
@@ -467,7 +473,7 @@ export async function commitCombatCommentOperation(request, {
             : { kind: descriptor.persistence.kind === 'creature' ? 'creatures' : 'characters', recordId: descriptor.persistence.recordId, itemId: moved?.id || usedItem.id } });
       }
       const triggered = applyInventoryUseAbilityEffects(actorProfile, applied.inventoryUse, recoveryDayKey, { definitions: itemDefinitions,
-        sceneClockSeconds: sceneClockBeforeSegment(conditionClock, metadata.commentSegments, entry.index), sceneId: entryId });
+        sceneClockSeconds: sceneClockBeforeSegment(conditionClock, contribution.segments, entry.index), sceneId: entryId });
       enhancedSegments[entry.index] = { ...enhancedSegments[entry.index], inventoryUse: triggered.inventoryUse };
       if (triggered.changed || applied.resources || applied.inventoryChanged) {
         workingStates.set(String(descriptor.actorId), {
@@ -524,7 +530,7 @@ export async function commitCombatCommentOperation(request, {
     const reactionContext = { dice, profileFor, sceneItems, validateResult, encounter, entryId, periods:rulePeriods, reactors,
       descriptors:fieldActors, states:workingStates, updates:persistentUpdates, records, entries:uniqueRecords,
       inventories:workingInventories, usedKeys:()=>usedRuleFrequencyKeys };
-    const interrupted = index => field?.stopped.has(fieldActor(metadata.commentSegments[index],metadata.characterId));
+    const interrupted = contribution.skipped;
     const precedingEntries = [...inventoryEntries.map(entry => ({ ...entry, mechanic: 'inventory' })),
       ...skillEntries.map(entry => ({ ...entry, mechanic: 'skill' }))].sort((a, b) => a.index - b.index);
     let nextPrecedingEntry = 0;
@@ -650,6 +656,7 @@ export async function commitCombatCommentOperation(request, {
       const resolution = await service.resolveAttack({
         actor: spatial?.actor ?? actor,
         target: spatial?.target ?? target,
+        projectResponse: spatial?.projectResponse,
         description: String(segment.text || submitted.originalDescription || ''),
         rollMode: String(segment.combatAction?.rollMode || submitted.attack?.rollMode || 'normal')
       }, {
@@ -792,20 +799,9 @@ export async function commitCombatCommentOperation(request, {
     }
     if (field) await advanceToSegment(metadata.commentSegments.length);
     const fieldSnapshot = field?.finish(enhancedSegments);
-    // Interrupted text remains in the history. No later draft can masquerade as an executed attack.
-    for (const move of fieldSnapshot?.battlefieldMoves || []) {
-      if (!move.stopped) continue;
-      for (const [index,segment] of enhancedSegments.entries()) {
-        if (index < move.index || fieldActor(segment,metadata.characterId) !== move.id) continue;
-        if (index === move.index && segment.combatResolution &&
-            ['combat:dash','combat:disengage'].includes(segment.combatAction?.profileActionId)) continue;
-        delete segment.combatAction;
-        delete segment.skillResolution;
-        delete segment.skillChallenge;
-        delete segment.battlefieldOrder;
-        segment.mechanicMode='none';
-      }
-    }
+    enhancedSegments = contribution.finish(enhancedSegments, fieldSnapshot?.battlefieldMoves);
+    deferredSegmentIndexes = contribution.draftIndexes();
+    const inventoryOperations = enhancedSegments.filter(segment => segment.inventoryUse).length;
     const commitUniqueMoves = await prepareUniqueItemClaims(database, transaction, uniqueItemMoves, { actorUid: request.auth.uid });
     criticalLifecycle = lifecycle.finish({ ...metadata, commentSegments: enhancedSegments, ...fieldSnapshot,
       serverValidatedMechanics:true, combatTransaction:{validatedBy:'commitCombatComment'} });
@@ -877,7 +873,7 @@ export async function commitCombatCommentOperation(request, {
       charName: cleanText(payload.charName, 160),
       charTitle: cleanText(payload.charTitle, 160),
       portrait: cleanText(payload.portrait, 2000) || null,
-      text,
+      text: deferredSegmentIndexes.length ? storedSegments.map(s => s.text).join('\n\n').trim() : text,
       deleteCodeHash: cleanText(payload.deleteCodeHash, 128),
       deleteCodeVersion: 1,
       narrator: payload.narrator === true,
@@ -904,11 +900,11 @@ export async function commitCombatCommentOperation(request, {
       },
       mechanicalUndo: Object.keys(mechanicalUndo).length ? mechanicalUndo : null,
       ...(commitUniqueMoves.undo.length ? { itemClaimUndo: commitUniqueMoves.undo } : {}),
-      ...(inventoryEntries.length ? {
+      ...(inventoryOperations ? {
         inventoryTransaction: {
           schemaVersion: 2,
           transactionId: commentRef.id,
-          operations: inventoryEntries.length,
+          operations: inventoryOperations,
           validatedBy: 'commitCombatComment'
         }
       } : {}),
@@ -924,13 +920,16 @@ export async function commitCombatCommentOperation(request, {
       ts: FieldValue.serverTimestamp()
     };
     transaction.create(commentRef, committedComment);
-    if (requestReceiptRef) transaction.create(requestReceiptRef, { actorUid: request.auth.uid, fingerprint: requestFingerprint, operationId, commentId: commentRef.id, entryId, at: new Date(nowClient).toISOString() });
+    if (requestReceiptRef) transaction.create(requestReceiptRef, { actorUid: request.auth.uid, fingerprint: requestFingerprint, operationId,
+      ...(deferredSegmentIndexes.length ? { deferredSegmentIndexes } : {}),
+      commentId: commentRef.id, entryId, at: new Date(nowClient).toISOString() });
   });
 
   return {
     id: commentRef.id,
     profileUpdates,
     mechanics: {
+      ...(deferredSegmentIndexes.length ? { deferredSegmentIndexes } : {}),
       ...(committedComment.battlefieldMoves ? {battlefieldMoves:committedComment.battlefieldMoves} : {}),
       ...(criticalLifecycle.length ? { criticalLifecycle } : {}),
       commentSegments: responseSegments,

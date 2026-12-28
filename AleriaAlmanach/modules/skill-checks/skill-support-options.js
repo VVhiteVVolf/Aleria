@@ -50,17 +50,14 @@ export function canSelectSkillSupport(options, recoveryDayKey = '') {
   }
 }
 
-export function selectSkillSupportDefaults(options, selections = [], seenKeys = new Set(), recoveryDayKey = '') {
+export function selectSkillSupportDefaults(options, selections = [], recoveryDayKey = '') {
   const selectedKeys = new Set(selections.map(skillSupportOptionKey));
-  // Keep explicit choices before adding newly applicable defaults. Competing
-  // reactions cannot collectively spend more resources than the source owns.
-  const ordered = [...options.filter(option => selectedKeys.has(skillSupportOptionKey(option))),
-    ...options.filter(option => !selectedKeys.has(skillSupportOptionKey(option)) && !seenKeys.has(skillSupportOptionKey(option)))];
+  // Assistance belongs to the contributing figure. Only retain explicit choices.
+  const ordered = options.filter(option => selectedKeys.has(skillSupportOptionKey(option)));
   const selected = [];
   for (const option of ordered) {
     if (selected.length < 20 && canSelectSkillSupport([...selected, option], recoveryDayKey)) selected.push(option);
   }
-  options.forEach(option => seenKeys.add(skillSupportOptionKey(option)));
   return selected.map(option => {
     const persistence = option.source.profile.persistence || option.source.persistence || {};
     return { sourceActorId: option.sourceActorId, ruleId: option.ruleId,

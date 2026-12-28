@@ -246,19 +246,32 @@ Auswahl der aktuellen Seite. Sie wird nicht ein zweites Mal berechnet. Die
 Seitengrenzen, Megaseiten, leeren Folgeseiten, Namen, Zeitanker und Größen bleiben
 unverändert.
 
-`character-data.js` trennt die bestehende Cast-Reihenfolge der Charakterakten
-von der Ergänzung des Kreaturenkatalogs. Eine direkte Charakter-ID kann so aus
-derselben bisherigen Charakterprojektion aufgelöst werden, ohne sämtliche
-Kreaturen aufzubereiten. Vollständige Auswahl und Kreaturen-/Aliasauflösung
-verwenden weiterhin den vollständigen bisherigen Weg. Es gibt keinen neuen
-dauerhaften Figuren- oder Inventarcache.
+`character-data.js` behält die Reihenfolge der Szenenbesetzung bei. Im
+Charaktermodus und für Zwillingsdialoge entfällt die Aufbereitung des
+Kreaturenkatalogs. Bei direkter Kennung hat eine Charakterakte Vorrang. Für
+eine einzelne Kreatur erzeugt `getSceneActorById` nur die benötigte Ansicht
+aus dem aktuellen Bestand. Die vollständige Liste bleibt für gemischte
+Auswahl und die Auflösung historischer Verweise verfügbar.
 
-Regression: `tests/comment-render-performance.test.mjs` prüft lineare Arbeit bei
-langen Megaseiten, aktuelle Ungelesen-Werte, einmalige Seiteneinteilung,
-Cast-Reihenfolge, Namens-/ID-Abgrenzung, Kreaturen und aktualisierte/archivierte
-Figuren. Der Fall ist in der bestehenden nativen Gruppe `scene-presentation`
-enthalten. Messung und echte Browserprüfung mit synthetischen Daten:
-`diagnostics/scene-performance-20261113/`.
+Beim Erstellen und Bearbeiten gehört der normalisierte Suchtext zu jeder
+Auswahloption. Er enthält Name, Titel, Bildsätze und Ausdrucksbezeichnungen.
+Ein Neuaufbau der Auswahl ersetzt auch die Suchtexte. Während des Ladens
+übernimmt der reguläre erste Aufbau die Markierung bereits aktiver Figuren.
+Unveränderte Markierungen und verspätete Ergebnisse anderer Module lösen
+keinen zusätzlichen Aufbau aus.
+
+Im Dialog zum Erstellen eines Beitrags gibt die verfügbare Höhe die Größe
+der Scrollbereiche vor. Die direkte Kindbeziehung in der Statusregel von
+`styles/scene-time.css` entspricht den beiden am Dokumentkörper eingehängten
+Dialogen für Kampf und Szenenelemente. Bei Änderungen am Zeichenzähler muss
+der Browser dadurch die Bedingung für die Meldungsposition nicht erneut im
+gesamten Dokument prüfen.
+
+`tests/comment-render-performance.test.mjs` prüft die Arbeit bei langen
+Megaseiten, Ungelesen-Werte, Seiteneinteilung, Besetzung, direkte Kennungen,
+Suche und Aktualisierungen. Browserprüfungen mit synthetischen Daten liegen
+in `diagnostics/scene-performance-20261113/` und
+`diagnostics/scene-composer-20261227/`.
 
 ## Persönliche Avatargrößen im Editor
 
@@ -312,6 +325,29 @@ Antwortpunkt bestimmt die Einfügestelle. Beim Szenenwechsel gehen Text,
 Figur und Aufbau mit. Ziele, Szeneninstanzen und Bodenfunde werden im neuen
 Kontext gewählt. Beim Laden wird ein bereits beschriebener aktueller Entwurf
 bei Bedarf ebenfalls abgelegt. Der automatische Entwurf gehört zur Szene.
+
+Unterbricht die Karte einen Weg, liegt die ungespielte Fortsetzung in
+**Gespeicherte Entwürfe → Fortsetzung · Figur** im absendenden Browser.
+Der Entwurf enthält die ursprünglichen Blasen und ihren Text. Die Person
+wählt Weg, Ziel, Kosten und gegebenenfalls eine neue Probe beim Fortsetzen
+wieder selbst. Bei gesperrtem oder vollem Browserspeicher bleibt diese Kopie
+bis zum Neuladen im Tab verfügbar. Der Hinweis beim Absenden nennt diesen Fall.
+
+Die Transaktion ermittelt die abgebrochenen Abschnitte je Figur in
+`firebase/functions/src/mechanics/interrupted-contribution.js`. Die Antwort
+enthält für die Wiederherstellung nur Abschnittsnummern der ursprünglichen
+Eingabe. Schon abgerechnete Handlungen, Wegbelege und andere Stimmen bleiben
+in der Szene. Ausgefallene Folgeabschnitte verbrauchen keine Szenenzeit.
+
+Neue Kampf- und Fertigkeitsbeiträge behalten den Text der Spielenden. Die
+Auswertung zeigt den Regelbeleg. Unter **Würfe und Regeln** lassen sich
+die Einzelheiten aufklappen. Frühere Erzählungen bleiben erhalten.
+Unterstützung für eine Probe wird erst durch ausdrückliche Auswahl aktiv.
+
+In der Zauberblase steht **Umstände festhalten** für gemeinsame Absprachen
+zur Verfügung. **Zusatzwirkung gemeinsam klären** markiert eine offene
+Frage im Beitrag. Beide Angaben sehen die Beteiligten der Szene. Sie ändern
+weder Würfe noch Kosten und ersetzen keine Voraussetzung für das Ziel.
 
 `comments-section-editor.js` besitzt Reihenfolge, Auswahl und Vorlagen.
 `comments-draft-library.js` verwendet die reguläre Entwurfsserialisierung.

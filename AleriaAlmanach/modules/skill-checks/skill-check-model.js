@@ -21,7 +21,7 @@ export const COMMENT_KIND_SKILL_IDS = Object.freeze({
   performance: ['deception', 'performance'],
   thought: ['insight', 'investigation', 'religion', 'arcane-kunde', 'history', 'nature', 'perception'],
   animal: ['animal-handling'],
-  interact: ['medicine', 'sleight-of-hand', 'acrobatics', 'athletics', 'body-control', 'survival', 'stealth'],
+  interact: ['medicine', 'sleight-of-hand', 'acrobatics', 'athletics', 'body-control', 'survival', 'stealth', 'intimidation'],
   flirt: ['seduction']
 });
 
@@ -62,7 +62,8 @@ export function getChecksForCommentKind(kind) {
   return kind === 'interact' ? [...skills, ...ATTRIBUTE_CHECK_DEFINITIONS, ...SAVING_THROW_DEFINITIONS] : skills;
 }
 
-export function getCheckCommentKind(id) {
+export function getCheckCommentKind(id, currentKind = '') {
+  if (COMMENT_KIND_SKILL_IDS[currentKind]?.includes?.(id)) return currentKind;
   const definition = getCheckDefinition(id);
   return definition?.checkType ? 'interact' : Object.keys(COMMENT_KIND_SKILL_IDS).find(kind => COMMENT_KIND_SKILL_IDS[kind].includes(id)) || '';
 }

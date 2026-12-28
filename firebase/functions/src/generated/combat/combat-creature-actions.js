@@ -6,7 +6,6 @@ import { naturalRollReceipt, rollProfileD20, succeedsProfileSavingThrow } from '
 export const CREATURE_TURN_END_ID = 'combat:creature-turn-end';
 export const ESCAPE_METHODS = Object.freeze({ athletics: 'Athletik', strength: 'Stärke', dexterity: 'Geschicklichkeit' });
 export const getEscapeActionId = method => `combat:escape:${method}`;
-const defaultEscape = 'dexterity';
 
 export function getHeldCondition(profile = {}) {
   return (profile.temporaryConditions || []).find(condition => condition.active !== false && condition.restraint?.dc > 0) || null;
@@ -75,20 +74,18 @@ export async function rollCreatureEscape(actor, method, dice, { container = null
 export async function attachCreatureEscape(resolution, actor, dice, options) {
   const held = getHeldCondition(actor);
   const method = actor.selectedAction?.escapeMethod;
+  if (!method) return resolution;
   if (Number(actor.currentHitPoints) <= 0) {
-    if (method) throw Error('Bei 0 TP ist keine Befreiungsprobe möglich.');
-    return resolution;
+    throw Error('Bei 0 TP ist keine Befreiungsprobe möglich.');
   }
   if (!held) {
-    if (method) throw Error('Die Figur wird nicht festgehalten.');
-    return resolution;
+    throw Error('Die Figur wird nicht festgehalten.');
   }
   const contribution = String(options.rulePeriods?.comment || '');
   if (contribution && held.restraint.lastAttempt === contribution) {
-    if (method) throw Error('Die Figur hat in diesem Beitrag bereits einen Befreiungsversuch gewürfelt.');
-    return resolution;
+    throw Error('Die Figur hat in diesem Beitrag bereits einen Befreiungsversuch gewürfelt.');
   }
-  const result = await rollCreatureEscape(actor, method || defaultEscape, dice, { container: options.container, prepared: options.escapePreview });
+  const result = await rollCreatureEscape(actor, method, dice, { container: options.container, prepared: options.escapePreview });
   const { roll } = result;
   const before = actor.temporaryConditions || [];
   const after = (resolution.actorConditionSnapshot?.after || before).flatMap(condition => {

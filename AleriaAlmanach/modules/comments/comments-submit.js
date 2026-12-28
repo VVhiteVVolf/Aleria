@@ -135,6 +135,9 @@ async function submitComment() {
   if (_commentSubmitInFlight) return;
   const draftId = getCommentDraftId();
   persistCommentDraft(true);
+  const keepContinuation = typeof commentDraftLibrary !== 'undefined' && commentSegments.some(s =>
+    s.battlefieldOrder || s.mechanicMode === 'combat' || s.mechanicMode === 'magic')
+    ? commentDraftLibrary.captureContinuation(commentSegments, threadId) : null;
   const automaticSceneDate = globalThis.AleriaSceneDateDefaults?.ensureForCurrentThread?.();
   if (automaticSceneDate && globalThis.AleriaWorldDateModel?.isValid?.(automaticSceneDate)) {
     commentMetadata.sceneStartDateAleria = globalThis.AleriaWorldDateModel.normalize(automaticSceneDate);
@@ -248,6 +251,8 @@ async function submitComment() {
         : await backend.addComment(threadId, name, title, portrait, text, deleteCode, isNarrator, commentMetadata));
     saveConfirmed = true;
     requestModule.completeMechanicalCommentRequest(threadId, draftId);
+    const deferred = saveResult?.mechanics?.deferredSegmentIndexes;
+    if (Array.isArray(deferred) && deferred.length) keepContinuation?.(deferred);
     if (Array.isArray(saveResult?.profileUpdates) && saveResult.profileUpdates.length) {
       document.dispatchEvent(new CustomEvent('aleria:combat-profile-committed', {
         detail: { updates: saveResult.profileUpdates }

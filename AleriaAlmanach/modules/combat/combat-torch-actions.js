@@ -21,6 +21,7 @@ function torchAction(id,name,description,error,attackModifier = 0) {
   const range = strike ? TORCH_WEAPON.range : [TORCH.pass,TORCH.toss].includes(id) ? TORCH_RANGE + ' m' : 'Selbst';
   const activationType = id === TORCH.snuff ? 'bonus-action' : 'action';
   return {id, sourceId:id, kind:'torch',kindLabel:'Fackel',name,description,image:combatActionArt(id),range,
+    ...(id===TORCH.pass ? {targetFact:'Die andere Figur nimmt die Fackel nach Absprache an.'} : {}),
     weapon:strike ? {...TORCH_WEAPON} : {name,range,damageFormula:''}, formula:strike ? '1d4' : '',
     attackModifier,damageModifier:0,activationType,costs:getDefaultActivationCosts(activationType),
     resolutionMode:strike ? 'weapon-attack' : 'automatic',nonDamaging:!strike,auraBypass:{allowed:false},
@@ -46,7 +47,7 @@ export function torchActions(inventory, profile, attackModifier, fieldActive) {
     torchAction(TORCH.strike,'Fackelschlag','1W4 Wucht + 1W4 Feuer. Bei einem Treffer besteht eine Chance von 10 %, dass das Ziel zwei Runden lang brennt.',cold,attackModifier),
     torchAction(TORCH.toss,'Fackel werfen','Wähle ein freies Feld in höchstens 9 m Entfernung. Dort brennt die Fackel weiter und kann aufgehoben werden.',
       cold || (fieldActive === false && 'Zum Werfen auf ein Feld braucht die Szene eine aktive Kampfkarte.')),
-    torchAction(TORCH.pass,'Fackel zuwerfen','Eine andere Figur mit freier Hand fängt die brennende Fackel in bis zu 9 m Entfernung.',cold)
+    torchAction(TORCH.pass,'Fackel zuwerfen','Nur nach Absprache und mit freier Hand bis 9 m. Andernfalls „Fackel werfen“ wählen.',cold)
   ];
 }
 

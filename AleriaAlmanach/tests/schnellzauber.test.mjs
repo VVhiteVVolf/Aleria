@@ -23,7 +23,10 @@ test('71 Schnellzauber aus fünf Vorlagen haben dieselbe Lern-, Archiv- und Serv
   const learnable = getDevelopmentSpellCatalog();
   assert.equal(current.length, 71);
   assert.equal(sources.length, current.length);
-  assert.equal(archive.length, 756);
+  const ids = listSpellCatalogSchools({ includeBound:true })
+    .flatMap(({id}) => listSpellCatalogEntries({catalog:id}).map(entry => entry.id));
+  assert.equal(new Set(ids).size, ids.length);
+  assert.deepEqual(archive.map(row => row.data.catalogReference.id).sort(), ids.sort());
   assert.deepEqual(new Set(sources.map(row => row.system.split(' ')[0])), new Set(['Morrowind', 'Oblivion', 'Skyrim', 'D&D', 'DSA']));
   for (const { id } of schools) assert.ok(current.filter(entry => entry.catalog === id).length >= 7);
   for (const entry of current) {

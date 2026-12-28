@@ -23,26 +23,7 @@ function setEditPortraitUrl(value) {
 }
 
 function applyEditCharacterFilter() {
-  const input = document.getElementById('ec-char-search');
-  const empty = document.getElementById('ec-char-search-empty');
-  const needle = normalizeSearchText(input?.value || '');
-  let visible = 0;
-
-  const charById = new Map(getAvailableCommentCharacters().map(char => [String(char.id || '').trim(), char]));
-
-  document.querySelectorAll('#ec-char-picker .cf-char-option').forEach(el => {
-    const char = charById.get(String(el.dataset.id || '').trim());
-    const haystack = normalizeSearchText([
-      char?.name,
-      char?.title,
-      ...normalizeCharacterImageSets(char || {}).flatMap(set => [set.name, ...set.emotes.map(emote => emote.label)])
-    ].filter(Boolean).join(' '));
-    const show = !needle || haystack.includes(needle);
-    el.style.display = show ? '' : 'none';
-    if (show) visible++;
-  });
-
-  if (empty) empty.style.display = visible ? 'none' : 'block';
+  applyCommentCharacterFilter({ edit: true });
 }
 
 function selectEditChar(id, options = {}) {
@@ -91,9 +72,8 @@ function renderEditCharPicker() {
   const picker = document.getElementById('ec-char-picker');
   if (!picker) return;
   picker.innerHTML = '';
-  getAvailableCommentCharacters().filter(c => _editMode === 'creature'
-    ? c.entityType === 'creature'
-    : c.entityType !== 'creature').forEach(c => {
+  const characters = getAvailableCommentCharacters({ includeCreatures: _editMode === 'creature' });
+  characters.filter(c => commentActorMatchesComposerMode(c, _editMode)).forEach(c => {
     const safeName = escapeHtml(c.name);
     const portraitSrc = sanitizeImageSrc(c.portrait);
     const opt = document.createElement('button');
@@ -103,6 +83,7 @@ function renderEditCharPicker() {
     opt.className = 'cf-char-option' + (_editSelectedCharId === c.id ? ' selected' : '');
     opt.dataset.id = c.id;
     opt.dataset.action = 'select-edit-character';
+    opt.dataset.searchText = getCommentCharacterOptionSearchText(c);
     opt.innerHTML = `
       ${portraitSrc
         ? `<img src="${portraitSrc}" alt="${safeName}" loading="lazy" decoding="async">`

@@ -461,6 +461,9 @@ async function refreshCurrentModuleCommenterHighlights() {
       const nameKey = normalizeSearchText(comment?.charName || '');
       if (nameKey) names.add(nameKey);
     });
+    if (currentEntry?.id !== entry.id) return;
+    if (_currentModuleCommenterEntryId === entry.id && names.size === _currentModuleCommenterNames.size
+      && [...names].every(name => _currentModuleCommenterNames.has(name))) return;
     _currentModuleCommenterEntryId = entry.id;
     _currentModuleCommenterNames = names;
     renderCharPickerInForm();
@@ -515,8 +518,9 @@ function getCommentCharactersInCastOrder() {
   return allCharacters;
 }
 
-function getAvailableCommentCharacters() {
-  return appendAvailableCreatureActors(getCommentCharactersInCastOrder());
+function getAvailableCommentCharacters({ includeCreatures = true } = {}) {
+  const characters = getCommentCharactersInCastOrder();
+  return includeCreatures ? appendAvailableCreatureActors(characters) : characters;
 }
 
 function appendAvailableCreatureActors(characters = []) {
@@ -532,6 +536,9 @@ function getAvailableCommentCharacterById(id) {
   const byId = new Map(characters.map(char => [String(char.id || '').trim(), char]));
   const direct = byId.get(safeId);
   if (direct) return direct;
+  const creature = window.AleriaCreatures?.getSceneActorById?.(safeId);
+  if (creature) return creature;
+  // Historical aliases can still resolve by name across the complete cast.
   const actors = appendAvailableCreatureActors(characters);
   return resolveCommentCastCharacter(safeId, actors, new Map(actors.map(actor => [String(actor.id || '').trim(), actor])));
 }

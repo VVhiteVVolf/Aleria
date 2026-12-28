@@ -115,6 +115,7 @@ export async function validateSkillCommentSegments({
   transaction,
   request,
   metadata,
+  battlefield,
   history = [],
   sceneClock = null,
   challengeHistory = [],
@@ -142,6 +143,9 @@ export async function validateSkillCommentSegments({
   ];
   const encounterParties = getActiveCombatPartyMap(history);
   const encounter = getActiveCombatEncounter(history);
+  // Mixed posts may already have moved a figure. Only standalone checks
+  // reconstruct the board from the latest validated scene snapshot.
+  const currentField = () => battlefield ??= fieldFromHistory(history, encounter);
   const encounterId = encounter?.encounterId || '';
   const revealed = collectRevealedChallengeIds(history);
   const challengeById = new Map(challenges.map(challenge => [String(challenge.id), challenge]));
@@ -222,7 +226,7 @@ export async function validateSkillCommentSegments({
       const entrant = source?.herausforderungTransaction?.fieldEntrant || source?.herausforderung?.reaction?.actorId;
       // The reaction to an involuntary entry belongs to the entrant even after a push.
       if (field && (field.mode!=='enter' || entrant!==actorDescriptor.actorId)) {
-        const error=markerReach(fieldFromHistory(history,encounter),actorDescriptor.actorId,field,encounter);
+        const error=markerReach(currentField(),actorDescriptor.actorId,field,encounter);
         if (error) fail('failed-precondition',error);
       }
     }
@@ -444,6 +448,7 @@ export async function validateSkillCommentSegments({
             holder: { kind: actorDescriptor.persistence.kind === 'creature' ? 'creatures' : 'characters', recordId: actorDescriptor.persistence.recordId, itemId: `reward:${claimId}:${index}` } })), { actorUid: request.auth.uid });
           pendingClaims.push(...rewardVersions.map(version => ({ write: () => version.write() })), { write: claimUnique });
           const combat = await stageHerausforderungCombatBenefits({ challenge, actorId: actorDescriptor.actorId, benefits, identity: claimId,
+            battlefield: encounter && currentField(),
             encounter, submitted: entry.submitted, descriptors, records, recordEntries, workingStates, persistentUpdates, workingInventories, recoveryDayKey: rulePeriods.day,
             history, rulePeriods, usedRuleFrequencyKeys: usedKeys, usedConsequenceKeys, maneuverDice, itemDefinitions });
           resolution.usedRuleFrequencyKeys = [...usedKeys];

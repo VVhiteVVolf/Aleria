@@ -18,7 +18,7 @@ import {
   getFirstHitDefenseRule, resolveFirstHitDefenseUse
 } from './combat-attack-evaluation.js?v=20261015-graded-challenges-v1';
 import { appliesCondition, bindActionDuration, createTimedActionMarker } from './combat-scene-effects.js';
-import { validateSpellCatalogTarget } from '../spell-catalog/spell-catalog-targets.js';
+import { targetSpellEffects, validateSpellCatalogTarget } from '../spell-catalog/spell-catalog-targets.js';
 import { buildAttackNotation, buildDamageNotation, combineDamageFormulas, evaluateAttackRoll } from './rules/combat-mvp-rules.js?v=20260905-party-combat-v1';
 import { rollProfileD20, naturalRollReceipt } from './combat-natural-roll-policy.js';
 import {
@@ -301,7 +301,7 @@ export function getCombatRollContext(actor, target = {}, options = {}) {
     : getActiveRollModes(actor)), ...conditionUsage.rollModes];
   const profileRollMode = mergeRollModes(profileRollModes);
   const auraRollMode = savingThrowMode ? actorAuraOnTarget.attackRollMode : targetAuraOnActor.attackRollMode;
-  const safeRollMode = mergeRestrictedRollModes(options.counterAttack ? ['advantage']
+  const safeRollMode = mergeRestrictedRollModes(options.counterAttack ? ['advantage', ...fieldModes]
     : [profileRollModes, auraRollMode, preRollApplications.map(application => application.effects?.rollMode)], preRollEffects);
   return { relationship, distanceMeters, auraContext, actorAuraOnTarget, targetAuraOnActor,
     resolutionMode, savingThrowMode, automaticMode, ruleSources, usedRuleFrequencyKeys, rulePeriods,
@@ -315,7 +315,7 @@ export class CombatResolutionService {
     this.dice = diceAdapter;
   }
 
-  async resolveAttack({ actor, target, description = '', rollMode = 'normal' } = {}, options = {}) {
+  async resolveAttack({ actor, target, description = '', rollMode = 'normal', projectResponse } = {}, options = {}) {
     // Targets at 0 HP remain rollable in every encounter type. Damage receipts
     // retain the full result; the shared damage model clamps remaining HP at 0.
     if (actor.selectedAction?.kind === 'wait' && actor.characterId !== target.characterId) throw Error('Diese Handlung gilt für die eigene Figur.');
@@ -328,14 +328,14 @@ export class CombatResolutionService {
     const ending = actor.selectedAction?.creatureTurnEnd ? prepareCreatureTurnEnd(actor) : null;
     const prepared = ending || await prepareCombatTurnStart(actor, this.dice, options);
     const resolved = await this.resolvePreparedAttack({ actor: prepared.actor,
-      target: actor.characterId === target.characterId ? prepared.actor : target, description, rollMode }, options);
+      target: actor.characterId === target.characterId ? prepared.actor : target, description, rollMode, projectResponse }, options);
     let resolution = attachCombatTurnStart(resolved, actor, prepared.turnStart);
     if (ending) resolution = { ...resolution, turnEnd: ending.turnEnd };
     else if (actor.selectedAction?.kind === 'wait') resolution = await attachCreatureEscape(resolution, actor, this.dice, options);
     return options.skipResourceCosts ? resolution : attachCombatEquipmentPreparation(resolveTorch(resolution,actor,target), actor);
   }
 
-  async resolvePreparedAttack({ actor, target, description = '', rollMode = 'normal' } = {}, options = {}) {
+  async resolvePreparedAttack({ actor, target, description = '', rollMode = 'normal', projectResponse } = {}, options = {}) {
     checkBaseTarget(actor, target, options.encounter,options.distanceMeters);
     checkTorchTarget(actor,target,options);
     actor = encounterCombatant(actor,options.encounter);
@@ -348,7 +348,7 @@ export class CombatResolutionService {
     const targetCheck = validateCombatTargetProfile(target);
     if (!targetCheck.ready) throw new Error('Für das Ziel fehlt die Verteidigung in den Kampfdaten.');
     validateSpellCatalogTarget(actor.selectedAction, target, actor);
-    const structuredEffects = normalizeCombatEffects(actor.selectedAction?.effects || [])
+    const structuredEffects = normalizeCombatEffects(targetSpellEffects(actor.selectedAction,target))
       .map(effect => resolveCombatEffectFormula(effect, actor, target));
     const actionEffects = needsImplicitCombatDamage(actor.selectedAction, actor.profileActionKind) ? [...normalizeCombatEffects([{
       id: 'implicit-weapon-damage',
@@ -1124,11 +1124,11 @@ export class CombatResolutionService {
     if (rollContext.conditionUsage.actorIds.length || rollContext.conditionUsage.targetIds.length) baseResolution.conditionUsage = { actorConditionIds: rollContext.conditionUsage.actorIds, targetConditionIds: rollContext.conditionUsage.targetIds };
     attachTechniqueDisarm(baseResolution, target);
     if (options.opportunityAttack) return baseResolution;
-    return attachPreparedCounter(baseResolution, actor, target, options, (counterActor, counterTarget) => {
+    return attachPreparedCounter(baseResolution, actor, target, { ...options, projectResponse }, (counterActor, counterTarget, distance) => {
       const dice = this.dice.forCounter?.(0) || this.dice;
       return new CombatResolutionService(dice).resolvePreparedAttack({ actor: counterActor, target: counterTarget }, {
         counterAttack: true, skipResourceCosts: true, skipChanneling: true, encounter: options.encounter,
-        relationship: options.relationship, distanceMeters: options.distanceMeters,
+        relationship: options.relationship, distanceMeters: distance ?? options.distanceMeters,
         rulePeriods: options.rulePeriods, usedRuleFrequencyKeys: new Set(baseResolution.usedRuleFrequencyKeys)
       });
     });

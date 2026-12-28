@@ -4917,9 +4917,12 @@
 }
 
 #comment-form-overlay .comment-compose-layout {
-  flex: 1 1 auto;
+  /* Size the scroll panes from the dialog. Content-based sizing remeasures
+     all segment and preview containers on each keystroke. */
+  flex: 1 1 0;
   min-height: 0;
   display: grid;
+  grid-template-rows: minmax(0, 1fr);
   grid-template-columns: minmax(0, 1fr) 14px minmax(320px, var(--comment-preview-width, 38%));
   gap: 0;
 }

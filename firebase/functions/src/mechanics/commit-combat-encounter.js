@@ -1,3 +1,4 @@
+import {syncRiders} from '../generated/battlefield/field-metric.js';
 import {sessionAccess} from '../scene-elements/field-session.js';
 import { canAssignGodMode } from '../generated/combat/combat-god-mode.js';
 import { encounterField, saveFieldLayout } from './battlefield-transaction.js';
@@ -209,6 +210,7 @@ export async function commitCombatEncounterOperation(request, {database = getFir
     const sceneStates = deriveCombatStateFromComments(history);
     mergedParticipants = prepareEncounterParticipants(requested, current, resolvedProfiles, sceneStates);
     const battlefield = encounterField(request.auth, history, metadata.battlefield, mergedParticipants.values(), entryId);
+    syncRiders(battlefield, id => resolvedProfiles.get(id));
     requested.combatType = current?.combatType || requested.combatType;
     requested.participants = requested.operation === 'end'
       ? [...mergedParticipants.values()]

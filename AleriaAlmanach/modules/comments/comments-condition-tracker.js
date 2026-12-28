@@ -16,7 +16,7 @@ function renderEscapeControls(condition, preview) {
   const choices = Object.entries(ESCAPE_METHODS).map(([method, label]) =>
     `<button type="button" data-action="roll-creature-escape" data-escape-method="${e(method)}"${preview?.pending || roll ? ' disabled' : ''}>${e(label)}</button>`).join('');
   const result = roll ? `${ESCAPE_METHODS[roll.method]} ${roll.roll.total} gegen SG ${roll.dc} · ${roll.succeeded ? 'gelungen' : 'misslungen'}. Der Versuch wird mit dem Beitrag gespeichert.`
-    : preview?.error || (preview?.pending ? 'Würfelt …' : `SG ${condition.restraint.dc}${condition.restraint.attempted ? '' : ' · erster Versuch mit Nachteil'}. Beim Eintragen wird automatisch GES gewürfelt.`);
+    : preview?.error || (preview?.pending ? 'Würfelt …' : `SG ${condition.restraint.dc}${condition.restraint.attempted ? '' : ' · erster Versuch mit Nachteil'}. Nur bei Auswahl wird eine Befreiung versucht.`);
   return `<details class="comment-condition-escape" data-condition-escape><summary>Festgehalten · Befreiung</summary><div>${choices}</div><small role="status">${e(result)}</small></details>`;
 }
 
@@ -63,6 +63,11 @@ function previewEscape(instance, actorId, conditionId, method) {
   }).catch(error => {
     preview.error = error.message || 'Die Probe konnte nicht gewürfelt werden.';
   }).finally(() => { preview.pending = false; render(instance); });
+}
+
+export function hasEscapeChoice(list,actorId,conditionId) {
+  const entry=instances.get(list)?.escape.get(actorId);
+  return !!conditionId && entry?.conditionId===conditionId && !!(entry.pending || entry.result);
 }
 
 export async function getCommentCreatureEscapePreviews(list) {

@@ -1,3 +1,4 @@
+import {syncRiders} from '../generated/battlefield/field-metric.js';
 import {tracePath} from '../generated/battlefield/field-walk.js';
 import {exposures} from '../generated/battlefield/field-hazards.js';
 import {hazardReceipt} from '../mechanics/battlefield-exposure.js';
@@ -58,9 +59,14 @@ export async function recordExploration(database, entryId, actorId, input, auth,
     if (!map?.enabled || map.revision!==revision || !token) reject(staleField);
     if (map.movement!=='free'&&path.length>map.cols*map.rows || !path.every(p=>inBounds(map,p))) reject('Der Weg verlässt die Karte.');
     requireReadyToWalk(history,actorId);
-    const descriptor=collectSceneElementParticipants(history).find(a=>a.actorId===actorId) ||
-      {actorId,recordId:actorId,kind:'character'};
-    const [actor]=await readParticipantProfiles(database,transaction,history,[descriptor]);
+    const participants=new Map(collectSceneElementParticipants(history).map(p=>[p.actorId,p]));
+    const descriptor=participants.get(actorId) || {actorId,recordId:actorId,kind:'character'};
+    const needed=map.movement==='free' ? map.tokens.filter(t=>!t.extra || t.id===actorId).map(t=>t.id) : [actorId];
+    const records=await readParticipantProfiles(database,transaction,history,needed.map(id=>
+      id===actorId ? descriptor : participants.get(id) || {actorId:id,recordId:id,kind:'character'}));
+    const profiles=new Map(records.map(row=>[row.actorId,row]));
+    syncRiders(map,id=>profiles.get(id)?.profile);
+    const actor=profiles.get(actorId);
     if (!actor) reject('Der Figur fehlt eine gültige Akte.');
     if (actor.record.ownerUid && actor.record.ownerUid!==auth.uid && !await sessionAccess(database,transaction,entryId,auth,now))
       throw new HttpsError('permission-denied','Diese Figur wird von einer anderen Person geführt.');

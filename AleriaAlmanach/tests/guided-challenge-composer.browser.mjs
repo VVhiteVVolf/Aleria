@@ -6,7 +6,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { person, gradedEvent, encounterComment } from './fixtures/graded-challenge-fixtures.mjs';
 const { chromium } = await import(pathToFileURL(resolve(process.argv[2])).href);
 const root = resolve(fileURLToPath(new URL('../../', import.meta.url)));
-const out = resolve(root, '.codex-temp/guided-challenge-browser'); await mkdir(out, { recursive: true });
+const out = resolve(root, '.codex-temp/guided-challenge-browser', 'browser-' + Date.now()); await mkdir(out, { recursive: true });
 const helper = person('helper');
 helper.combatProfile.quirks = [{ id: 'guidance', name: 'Taktische Hinweise', active: true, triggerRules: [
   { id: 'help-insight', name: 'Auf die Absicht hinweisen', activation: 'reaction', phase: 'pre-roll', sourceRelation: 'ally', actionKinds: ['skill'], skillIds: ['insight'], effects: { skillModifier: 2 } },
@@ -32,10 +32,11 @@ const server = createServer(async (request, response) => { try {
 } catch { response.writeHead(404); response.end(); } });
 await new Promise(done => server.listen(0, '127.0.0.1', done)); let browser;
 try {
-  browser = await chromium.launch({ headless: true });
+  browser = await chromium.launch({ headless: true, ...(process.env.ALERIA_TEST_CHROME ? { executablePath: process.env.ALERIA_TEST_CHROME } : {}) });
   const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } }); const errors = [];
   page.on('pageerror', error => errors.push(error.message));
   const origin = process.argv[3] || `http://127.0.0.1:${server.address().port}`;
+  if (!process.argv[3]) await page.route('**/*', route => route.request().method()==='GET' && new URL(route.request().url()).origin===origin ? route.continue() : route.abort());
   if (process.argv[3]) await page.route(origin + '/AleriaAlmanach/guided-test.html', route => route.fulfill({ contentType: 'text/html', body: fixture }));
   await page.goto(origin + '/AleriaAlmanach/guided-test.html'); await page.waitForFunction(() => window.ready);
   assert.equal(await page.locator('[data-skill-input="customModifier"]').count(), 0);
@@ -43,23 +44,24 @@ try {
   assert.equal(await page.locator('.skill-choice-preferred').count(), 3);
   assert.equal(await page.locator('[data-skill-input="skillId"]:checked').count(), 1);
   assert.equal(await page.locator('.skill-choice-selected').innerText(), '✓ Für diesen Wurf gewählt');
-  const support = page.locator('[data-skill-rule-toggle]'); assert.equal(await support.count(), 1); assert.equal(await support.isChecked(), true);
+  const support = page.locator('[data-skill-rule-toggle]'); assert.equal(await support.count(), 1); assert.equal(await support.isChecked(), false);
+  await support.check(); assert.equal(await support.isChecked(), true);
   assert.match(await page.locator('[data-skill-automatic-value]').innerText(), /W20 \+ 2/);
   assert.match(await page.locator('.skill-check-support').innerText(), /1 Reaktion/);
   assert.doesNotMatch(await page.locator('.skill-check-support').innerText(), /Angriffslinie|Nicht in diesem Kampf/);
   const color = await page.locator('.skill-choice-preferred .skill-choice-face').first().evaluate(el => getComputedStyle(el).borderColor);
-  assert.equal(color, 'rgb(140, 47, 41)');
+  assert.equal(color, 'rgb(136, 107, 72)');
   await support.uncheck(); assert.equal(await support.isChecked(), false);
   assert.match(await page.locator('[data-skill-automatic-value]').innerText(), /W20 \+ 0/);
   await page.evaluate(() => mount()); assert.equal(await support.isChecked(), false);
   await page.locator('.skill-choice').filter({ has: page.locator('[value="perception"]') }).click(); assert.equal(await support.count(), 0);
   assert.equal(await page.locator('.skill-choice-preferred').count(), 3);
-  await page.locator('.skill-choice').filter({ has: page.locator('[value="insight"]') }).click(); assert.equal(await support.isChecked(), true);
+  await page.locator('.skill-choice').filter({ has: page.locator('[value="insight"]') }).click(); assert.equal(await support.isChecked(), false);
   await page.screenshot({ path: resolve(out, 'desktop.png') });
   await page.setViewportSize({ width: 390, height: 1000 });
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
   await page.screenshot({ path: resolve(out, 'mobile.png'), fullPage: true });
   assert.deepEqual(errors, []);
-  const result = { passed: true, freeModifierRemoved: true, preferredSkills: 3, singleRollChoice: true, relevantSupportPreselected: true, irrelevantAndAbsentExcluded: true, deselectionRetained: true, automaticValueUpdates: true, mobileFits: true, errors, productionWrites: 0 };
+  const result = { passed: true, freeModifierRemoved: true, preferredSkills: 3, singleRollChoice: true, relevantSupportPreselected: false, manualSupportVerified:true, irrelevantAndAbsentExcluded: true, deselectionRetained: true, automaticValueUpdates: true, mobileFits: true, errors, productionWrites: 0 };
   await writeFile(resolve(out, process.argv[3] ? 'production-result.json' : 'result.json'), JSON.stringify(result, null, 2)); console.log(JSON.stringify(result));
 } finally { await browser?.close(); await new Promise(done => server.close(done)); }

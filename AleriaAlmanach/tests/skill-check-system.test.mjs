@@ -8,6 +8,7 @@ import {
   collectRecentSkillChallenges,
   collectSkillChallenges,
   getChallengeAffinityModifier,
+  getCheckCommentKind,
   getSkillsForCommentKind,
   isSuccessfulSkillOutcome,
   normalizeMechanicMode,
@@ -52,9 +53,11 @@ test('ordnet jeder geforderten Sprechblase nur ihre passenden Fertigkeiten zu', 
   assert.deepEqual(getSkillsForCommentKind('speech').map(skill => skill.id), ['persuasion', 'animal-handling']);
   assert.deepEqual(getSkillsForCommentKind('whisper').map(skill => skill.id), ['animal-handling']);
   assert.deepEqual(getSkillsForCommentKind('shout').map(skill => skill.id), ['intimidation', 'animal-handling']);
+  assert.equal(getCheckCommentKind('intimidation'), 'shout');
+  assert.equal(getCheckCommentKind('intimidation', 'interact'), 'interact');
   assert.deepEqual(getSkillsForCommentKind('performance').map(skill => skill.id), ['deception', 'performance']);
   assert.deepEqual(getSkillsForCommentKind('thought').map(skill => skill.id), ['insight', 'investigation', 'religion', 'arcane-kunde', 'history', 'nature', 'perception']);
-  assert.deepEqual(getSkillsForCommentKind('interact').map(skill => skill.id), ['medicine', 'sleight-of-hand', 'acrobatics', 'athletics', 'body-control', 'survival', 'stealth']);
+  assert.deepEqual(getSkillsForCommentKind('interact').map(skill => skill.id), ['medicine', 'sleight-of-hand', 'acrobatics', 'athletics', 'body-control', 'survival', 'stealth', 'intimidation']);
   assert.deepEqual(getSkillsForCommentKind('flirt').map(skill => skill.id), ['seduction']);
   assert.equal(getSkillsForCommentKind('flirt')[0].label, 'Flirten');
 });

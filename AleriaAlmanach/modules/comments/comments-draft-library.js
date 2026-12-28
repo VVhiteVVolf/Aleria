@@ -6,8 +6,10 @@ const commentDraftLibrary = (() => {
   const list = panel?.querySelector('[data-comment-saved-draft-list]');
   const status = document.getElementById('cf-saved-draft-status');
   const dateFormat = new Intl.DateTimeFormat('de', { dateStyle: 'short', timeStyle: 'short' });
+  const unsavedContinuations = new Map();
 
   function read(key) {
+    if (unsavedContinuations.has(key)) return unsavedContinuations.get(key);
     try {
       const entry = JSON.parse(localStorage.getItem(key));
       return entry?.id === key.slice(prefix.length) && typeof entry.draft?.text === 'string'
@@ -18,11 +20,15 @@ const commentDraftLibrary = (() => {
   }
 
   function entries() {
-    const result = [];
-    for (let index = 0; index < localStorage.length; index += 1) {
-      const key = localStorage.key(index);
-      const entry = key?.startsWith(prefix) ? read(key) : null;
-      if (entry) result.push(entry);
+    const result = [...unsavedContinuations.values()];
+    try {
+      for (let index = 0; index < localStorage.length; index += 1) {
+        const key = localStorage.key(index);
+        const entry = key?.startsWith(prefix) ? read(key) : null;
+        if (entry) result.push(entry);
+      }
+    } catch (error) {
+      if (!result.length) throw error;
     }
     return result.sort((first, second) => second.savedAt - first.savedAt || first.id.localeCompare(second.id));
   }
@@ -49,13 +55,42 @@ const commentDraftLibrary = (() => {
     }).join('') : '<li>Hier findest du deine im Browser gespeicherten Entwürfe.</li>';
   }
 
-  function store(draft, threadId) {
+  function store(draft, threadId, continuation = false) {
     const thread = getCurrentCommentThread();
     const id = crypto.randomUUID();
     const name = draft.mode === 'narrator' ? 'Erzähler'
       : getAvailableCommentCharacterById(draft.selectedCharId)?.name || draft.name || 'Beitragsentwurf';
     const origin = thread?.page?.pageTitle || thread?.entry?.title || threadId;
-    localStorage.setItem(prefix + id, JSON.stringify({ id, threadId, origin, name, savedAt: Date.now(), draft }));
+    const entry = { id, threadId, origin, name: continuation ? 'Fortsetzung · ' + name : name, savedAt: Date.now(), draft };
+    try {
+      localStorage.setItem(prefix + id, JSON.stringify(entry));
+      return true;
+    } catch (error) {
+      if (!continuation) throw error;
+      unsavedContinuations.set(prefix + id, entry);
+      return false;
+    }
+  }
+
+  // The server acknowledges original non-empty submission indices. Take the
+  // snapshot before rolling or switching tabs, without automatic rule segments.
+  function captureContinuation(source, threadId) {
+    const draft = getCommentDraftPayload();
+    const byId = new Map(_commentSegments.map((segment, i) => [segment.id, draft.segments[i]]));
+    const submitted = source.map(s => byId.get(s.clientSegmentId));
+    return indexes => {
+      const segments = indexes.map(i => submitted[i]).filter(Boolean).map(
+        ({ kind, text, actorId, imageSetId, emoteIndex, language, languageColor, durationSeconds, side, actionIconId }) =>
+          ({ kind, text, actorId, imageSetId, emoteIndex, language, languageColor, durationSeconds, side, actionIconId, mechanicMode:'normal' })
+      );
+      if (!segments.length) return;
+      const stored = store({ ...draft, draftId: crypto.randomUUID(), segments, commentKind: segments[0].kind,
+        text: segments.map(s=>s.text).join('\n\n'), ts: Date.now() }, threadId, true);
+      if (typeof showAppStatus === 'function') showAppStatus(stored
+        ? 'Weg unterbrochen. Der übrige Text liegt unter „Gespeicherte Entwürfe“.'
+        : 'Speicher voll oder gesperrt. Die Fortsetzung bleibt unter „Gespeicherte Entwürfe“ nur in diesem Tab bis zum Neuladen.',
+        stored ? 'info' : 'error');
+    };
   }
 
   function forDestination(entry, threadId) {
@@ -125,7 +160,7 @@ const commentDraftLibrary = (() => {
           break;
         }
         case 'delete-saved-comment-draft':
-          localStorage.removeItem(prefix + button.dataset.draftId);
+          if (!unsavedContinuations.delete(prefix + button.dataset.draftId)) localStorage.removeItem(prefix + button.dataset.draftId);
           render();
           panel.querySelector('summary')?.focus({ preventScroll: true });
           report('Gespeicherter Entwurf gelöscht.');
@@ -142,5 +177,5 @@ const commentDraftLibrary = (() => {
     }
   });
 
-  return { reset };
+  return { reset, captureContinuation };
 })();

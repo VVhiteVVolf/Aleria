@@ -7,6 +7,7 @@ import { ServerCombatDiceAdapter } from '../src/mechanics/server-combat-dice.js'
 import { deriveCombatStateFromComments } from '../src/generated/combat/combat-state-model.js';
 import { deriveSceneItems } from '../src/generated/scene-items/scene-items-model.js';
 import { getCommentCombatResolutionGroups } from '../src/generated/combat/combat-resolution-tree.js';
+import { createField, assignRoster } from '../src/generated/battlefield/field-state.js';
 
 const auth = { uid: 'gm', token: { aleriaRole: 'admin' } };
 const empty = () => ({ copper: 0, items: [], effects: [], combatEffects: [] });
@@ -46,6 +47,43 @@ function attempt(id, natural, submitted = {}) {
 const dice = values => new ServerCombatDiceAdapter(sides => { const value = values.shift() ?? 3; assert.ok(value > 0 && value <= sides); return value; });
 const resolve = async (setup, natural, values = [], submitted = {}) => (await commitSkillCommentOperation(attempt(setup.id, natural, submitted), { database: setup.db, now: 200, maneuverDice: dice(values) })).mechanics.commentSegments[0].skillResolution;
 const resource = (db, id, resourceId) => deriveCombatStateFromComments(history(db)).get(id).resources.find(r => r.id === resourceId).current;
+
+async function onField(distance, obstacle) {
+  const setup = await fixture();
+  const start = setup.db.data.get('comments/start');
+  const map = start.battlefield = assignRoster(createField(), start.combatEncounter.participants);
+  map.movement = 'free';
+  Object.assign(map.tokens[0],{x:2,y:6});
+  Object.assign(map.tokens[1],{x:2+distance,y:6});
+  if (obstacle) map.objects.push({x:3,y:6,...obstacle});
+  return setup;
+}
+
+test('Out of reach or behind a pillar the attempt stands, without a save, attack, pickup or cost', async () => {
+  for (const [distance, wall, reason] of [[12,null,/Reichweite/],[2,{kind:'wall',feature:'pillar'},/Säule/]]) {
+    for (const roll of [12,17]) {
+      const setup = await onField(distance,wall);
+      const rolls = [1,12,4,4];
+      const result = await resolve(setup,roll,rolls);
+      const m = result.herausforderungCombatResults[0];
+      assert.match(m.skipped,reason);
+      assert.ok(!m.save && !m.resolution && !m.pickup && !m.cost);
+      assert.equal(rolls.length,4);
+      assert.equal(resource(setup.db,'gais','reaction'),1);
+      assert.equal(deriveSceneItems(history(setup.db)).get('fallen-lance').available,true);
+    }
+  }
+});
+
+test('The spear reaches 3 m in free movement and half cover counts once', async () => {
+  for (const cover of [null,{kind:'cover'}]) {
+    const setup = await onField(3,cover);
+    const m = (await resolve(setup,17,[12,4,4])).herausforderungCombatResults[0];
+    assert.equal(m.resolution.attack.targetDefense,cover ? 18 : 16);
+    assert.equal(m.resolution.attack.hit,!cover);
+    assert.equal(resource(setup.db,'gais','reaction'),0);
+  }
+});
 
 test('good success picks up the same lance and attacks for exactly one reaction, even on a miss', async () => {
   for (const attackNatural of [2, 12]) {

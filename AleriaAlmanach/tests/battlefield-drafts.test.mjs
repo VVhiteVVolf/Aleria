@@ -7,6 +7,39 @@ const source=file=>readFile(new URL('../modules/comments/comments-'+file+'.js', 
 const draft=()=>({text:'',name:'',title:'',segments:[{kind:'speech',text:''}]});
 const order={revision:'scene-1',actorId:'a',path:[{x:2,y:3}]};
 
+test('a stopped route saves only deferred prose under a fresh draft ID, even with empty bubbles or a full store', async()=>{
+  for (const full of [false,true]) {
+    let click, loaded;
+    const stored = new Map(), statuses = [];
+    const context = vm.createContext({
+      window:{addEventListener(){}}, crypto,
+      document:{getElementById:id=>id==='cf-draft-library'?{addEventListener:(name,fn)=>{click=fn}}:null},
+      localStorage:{getItem:key=>stored.get(key),setItem(key,value){if(full) throw Error('full');stored.set(key,value);}},
+      _commentSubmitInFlight:false,_commentInsertAfterId:null,isCommentFormActorsReady:()=>true,
+      _commentSegments:[{id:'move'},{id:'empty'},{id:'hit'}],getCurrentCommentThread:()=>null,
+      getCurrentCommentThreadId:()=>'scene',getAvailableCommentCharacterById:()=>({name:'Anna'}),
+      syncCommentSegmentsToLegacyText(){},openCommentForm:options=>{loaded=options.draft;return true},
+      showAppStatus:s=>statuses.push(s)
+    });
+    vm.runInContext(await source('draft'),context);
+    context.getCommentDraftPayload=()=>({...draft(),draftId:'old',selectedCharId:'a',segments:[
+      {text:'Bereits veröffentlicht.'},{text:''},{text:'Schwertstoß',kind:'combataction',actorId:'a',mechanicMode:'combat',
+        combatTargetId:'b',combatPaymentConfirmed:true,battlefieldOrder:order}]});
+    vm.runInContext(await source('draft-library'),context);
+    vm.runInContext("commentDraftLibrary.captureContinuation([{clientSegmentId:'move'},{clientSegmentId:'hit'}],'scene')([1,2])",context);
+    assert.equal(stored.size,full?0:1);
+    assert.match(statuses[0], full ? /nur in diesem Tab/ : /Gespeicherte Entwürfe/);
+    if (full) continue;
+    const entry=JSON.parse([...stored.values()][0]);
+    context.getCommentDraftPayload=()=>draft();
+    await click({target:{closest:()=>({dataset:{action:'load-saved-comment-draft',draftId:entry.id}})}});
+    assert.notEqual(loaded.draftId,'old');
+    assert.equal(loaded.selectedCharId,'a');
+    assert.equal(loaded.text,'Schwertstoß');
+    assert.deepEqual(structuredClone(loaded.segments),[{kind:'combataction',text:'Schwertstoß',actorId:'a',mechanicMode:'normal'}]);
+  }
+});
+
 test('a map-only plan is draft content and survives loading only in the same scene', async()=>{
   const entry={id:'one',threadId:'here',savedAt:1,draft:draft()};
   const empty=draft();

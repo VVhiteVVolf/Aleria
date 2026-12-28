@@ -155,8 +155,9 @@
   display: flex;
 }
 
-/* Keep the dialog footer and its close button reachable during a connection notice. */
-body:has(.combat-encounter-overlay.active, .scene-elements-overlay.active) .app-status-toast {
+/* Both dialogs mount directly on body. Keep notices clear of their footers
+   without watching every text change inside the scene and its editors. */
+body:has(> .combat-encounter-overlay.active, > .scene-elements-overlay.active) .app-status-toast {
   inset: max(.65rem, env(safe-area-inset-top)) auto auto .65rem;
   max-width: min(28rem, calc(100vw - 6rem));
   box-sizing: border-box;

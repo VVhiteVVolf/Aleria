@@ -1,7 +1,8 @@
+import { syncRiders } from '../battlefield/field-metric.js';
 import { checkSpellFacts, factTargets } from './combat-spell-delivery.js';
 import { disengageReceipt } from '../battlefield/field-opportunity.js';
 import { areaPolicy, checkAreaSelection } from '../battlefield/field-targets.js';
-import { renderFieldMove } from '../battlefield/field-board.js';
+import { renderFieldMove, visibleFieldResults } from '../battlefield/field-board.js';
 import { fieldTargetChoices, mountFieldComposer, previewRoll } from '../battlefield/field-composer.js';
 import { fieldFromHistory, fieldActor } from '../battlefield/field-state.js';
 import { beginFieldTurn, draftFieldAction } from '../battlefield/field-turn.js';
@@ -28,7 +29,7 @@ import { getActorsWithCombatPosts, normalizeCombatLoadout, isPairedCombatWeapon,
 import { applyDismountSnapshots, canCarryCombatShield } from './combat-support-equipment.js';
 import { combatRulePhaseLabels } from './ui/combat-rule-presentation.js';
 import { CombatDiceAdapter } from './combat-dice-adapter.js?v=20260905-party-combat-v1';
-import { getCommentCreatureEscapePreviews, mountCommentConditionTracker, releaseCommentConditionTracker } from '../comments/comments-condition-tracker.js?v=20261121-encounter-cards-v1';
+import { hasEscapeChoice, getCommentCreatureEscapePreviews, mountCommentConditionTracker, releaseCommentConditionTracker } from '../comments/comments-condition-tracker.js?v=20261121-encounter-cards-v1';
 import { hasCreatureContribution, withCreatureContribution } from './combat-creature-contribution.js';
 import { CREATURE_TURN_END_ID, getEscapeActionId, getHeldCondition, rollCreatureEscape } from './combat-creature-actions.js';
 import { COMBAT_WAIT_ACTION } from './combat-wait-action.js';
@@ -694,6 +695,12 @@ function updateSegmentSetting(segmentId, field, value) {
   const segment = latestComposerContext?.segments?.find(item => String(item.id || '') === String(segmentId || ''));
   if (!segment) return;
   if (['targetId','targetIds','actionId','spellChoice','castLevel'].includes(field)) delete segment.combatSpellFactFor;
+  if (field === 'actionId' && segment.combatActionId !== value) {
+    delete segment.combatCircumstance;
+    delete segment.combatClarify;
+  }
+  if (field === 'clarify') segment.combatClarify = value === true;
+  if (field === 'circumstance') segment.combatCircumstance = String(value).slice(0,320);
   if (field === 'spellFact') segment.combatSpellFactFor = value ? factTargets(segment.combatTargetIds) : '';
   if (field === 'spellChoice') {
     segment.combatSpellChoice = String(value || '');
@@ -893,13 +900,16 @@ async function resolveCombatTarget(segment, characters, index, total, fallbackAc
   checkSpellFacts(actor.selectedAction,segment.combatSpellFactFor,target,actor,segment.combatTargetIds);
   const spatial = stateContext.fieldTurn && fieldRoll(stateContext.fieldTurn.map, actor, target, segment, ruleSources, segment.combatTargetIds, stateContext.workingStates, resolutionOptions.exposure, stateContext.fieldTurn.approach(actorId));
   const stage = document.getElementById('combat-dice-stage');
+  const unseen = !visibleFieldResults(stateContext.fieldTurn?.map, [{actorId, targetId}]).length;
+  const rollTarget = spatial?.target || target;
   setCombatResolutionStatus(
     total > 1 ? `Kampfauswertung ${index + 1} von ${total} …` : 'Angriffswurf …',
-    `${actor.name} gegen ${target.name}`
+    unseen ? 'Wirkungsfläche' : `${actor.name} gegen ${target.name}`
   );
   const resolution = await resolutionService.resolveAttack({
     actor: spatial?.actor || actor,
-    target: spatial?.target || target,
+    target: unseen ? {...rollTarget,name:'Wirkungsfläche'} : rollTarget,
+    projectResponse: spatial?.projectResponse,
     description: segment.text,
     rollMode: segment.combatRollMode
   }, {
@@ -1073,8 +1083,9 @@ function creatureContributionContext(threadId) {
 function hasCombatContribution(segments, { threadId = '', characterId = '' } = {}) {
   if ((segments || []).some(isCombatSegment)) return true;
   if (!threadId) return false;
-  const { profileFor, phaseClock } = creatureContributionContext(threadId);
-  return hasCreatureContribution(segments || [], characterId, profileFor, phaseClock);
+  const { profileFor, phaseClock, composer } = creatureContributionContext(threadId);
+  return hasCreatureContribution(segments || [], characterId, profileFor, phaseClock,
+    (id, condition) => hasEscapeChoice(composer?.list, id, condition));
 }
 
 function skipAutomaticCreatureSegment(segment, { workingStates, rulePeriods }) {
@@ -1095,6 +1106,7 @@ async function handleSubmission(submission = {}) {
   const hasOrder = segments.some(s => s.battlefieldOrder);
   const usesSceneItem = segments.some(s => s.sceneItemId || s.inventoryUse?.source === 'scene');
   const map = (encounter || usesSceneItem) && fieldFromHistory(cachedComments, encounter);
+  syncRiders(map,profileFor);
   if (hasOrder && (!encounter || !map?.enabled)) throw new Error('Die Kampfkarte ist nicht mehr aktiv. Entferne den Bewegungsplan.');
   if (!combatSegments.length) {
     if (hasOrder || map?.enabled && usesSceneItem) {
@@ -1226,6 +1238,8 @@ async function handleSubmission(submission = {}) {
           rollMode: combatResolution.attack.rollMode,
           loadout: normalizeCombatLoadout(storedSegment.combatLoadout),
           weaponGrip: combatResolution.weaponGrip || storedSegment.combatWeaponGrip || 'one-handed',
+          ...(storedSegment.combatCircumstance?.trim() ? {circumstance:storedSegment.combatCircumstance.trim().slice(0,320)} : {}),
+          ...(storedSegment.combatClarify === true ? {clarify:true} : {}),
           ...(storedSegment.combatSpellChoice ? {spellChoice:storedSegment.combatSpellChoice} : {}),
           ...(storedSegment.combatSpellFactFor ? {spellFactFor:storedSegment.combatSpellFactFor} : {}),
           castLevel: combatResolution.castLevel ?? storedSegment.combatCastLevel ?? 0,
@@ -1362,7 +1376,7 @@ globalThis.AleriaCombat = Object.freeze({
   handleSubmission,
   hasCombatSegments: hasCombatContribution,
   narrateCommittedMechanics,
-  renderFieldMove,
+  renderFieldMove, visibleFieldResults,
   renderEvaluation: renderCombatEvaluation
 });
 bindCombatTooltips(document);

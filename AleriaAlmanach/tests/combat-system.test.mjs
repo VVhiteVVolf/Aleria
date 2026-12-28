@@ -1077,7 +1077,7 @@ test('zeigt auch ohne KI-Antwort eine vollstaendige Kampfauswertung', () => {
   assert.equal(combatUiInternals.getEvaluationFallback({ attack: { resolutionMode: 'saving-throw', saveSucceeded: false } }), 'Das Ziel kann der Wirkung nicht widerstehen.');
   assert.match(
     combatUiInternals.getEvaluationFallback({ attack: { hit: true, criticalSuccess: true } }),
-    /voller Wucht/
+    /^Kritischer Treffer\.$/
   );
   assert.equal(combatUiInternals.getNarrationSourceMeta({ source: 'aleria-gpt' }).key, 'aleria-gpt');
   assert.equal(combatUiInternals.getNarrationSourceMeta({ source: 'deterministic' }).key, 'system');

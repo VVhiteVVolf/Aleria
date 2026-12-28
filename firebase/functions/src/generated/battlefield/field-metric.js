@@ -29,8 +29,20 @@ export function cellOutline(map,p,width,height){
     ({x:(c.x+u/2)*width/d.width,y:(c.y+v*hexHeight/4)*height/d.height}));
 }
 
+// Keep the authored footprint intact when a rider dismounts. All observers
+// use the same mounted state, including collision checks for stationary figures.
+export function syncRiders(map,profileFor) {
+  if (!isFree(map) || !profileFor) return;
+  for (const token of map.tokens) {
+    if (token.extra) continue;
+    const profile=profileFor(token.id);
+    if (profile) token.riding=travelTraits(profile).ride;
+  }
+}
+
 export function bodySize(t,profile){
-  return Math.max(t?.diameter??1,profile&&travelTraits(profile).ride?2:0);
+  const mounted=profile ? travelTraits(profile).ride : t?.riding;
+  return Math.max(t?.diameter??1,mounted?2:0);
 }
 export function reachMetres(map,a,b,rings=1){
   if(!isFree(map))return rings*unit(map);

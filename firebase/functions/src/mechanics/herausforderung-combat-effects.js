@@ -10,6 +10,7 @@ import { isTrustedMechanicalComment, sortSceneHistory } from './trusted-scene-hi
 import { ProvidedDiceAdapter } from './provided-dice-adapter.js';
 import { ServerCombatDiceAdapter } from './server-combat-dice.js';
 import { resolveChallengeWeaponManeuver } from '../generated/herausforderung/herausforderung-weapon-maneuver.js';
+import { weaponResponseOn } from '../generated/battlefield/field-actions.js';
 import { challengeWeaponManeuverActorIds } from '../generated/herausforderung/herausforderung-weapon-maneuver-model.js';
 import { deriveSceneItems } from '../generated/scene-items/scene-items-model.js';
 import { withEquippedCombatWeapon } from '../generated/combat/combat-equipment-state.js';
@@ -46,7 +47,7 @@ export function challengeCombatDescriptors(challenge, encounter) {
   });
 }
 
-export async function stageHerausforderungCombatBenefits({ challenge, actorId, benefits, identity, encounter, submitted, descriptors,
+export async function stageHerausforderungCombatBenefits({ challenge, actorId, benefits, identity, encounter, submitted, descriptors, battlefield,
   records, recordEntries, workingStates, persistentUpdates, workingInventories, recoveryDayKey, history = [], rulePeriods = {}, usedRuleFrequencyKeys = new Set(), usedConsequenceKeys = new Set(), maneuverDice, itemDefinitions }) {
   const error = getChallengeCombatBindingError(challenge, encounter, actorId);
   if (error) throw new HttpsError('failed-precondition', error);
@@ -71,6 +72,7 @@ export async function stageHerausforderungCombatBenefits({ challenge, actorId, b
     combat = await applyChallengeCombatBenefits({ actorId, benefits, recipients, identity, encounterId: encounter?.encounterId || '',
       dice: new ProvidedDiceAdapter({ effectResults: submitted.herausforderungCombatResults || [], secondarySaves: submitted.herausforderungCombatSaves || [] }),
       resolveWeaponManeuver: (effect, getContext) => resolveChallengeWeaponManeuver({ effect, getContext, sceneItems, dice: serverDice,
+        projectResponse: weaponResponseOn(battlefield, workingStates),
         encounter, periods: rulePeriods, usedKeys: usedRuleFrequencyKeys, usedConsequenceKeys,
         rollCritical: () => serverDice.rollDie ? serverDice.rollDie(20) : randomInt(1, 21), identity }) });
   } catch (error) { throw error instanceof HttpsError ? error : new HttpsError('failed-precondition', error.message); }

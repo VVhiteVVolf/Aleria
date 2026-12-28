@@ -49,6 +49,8 @@ function getCommentCombatSelection(settings = {}) {
     combatRollMode: ['advantage', 'disadvantage'].includes(rollMode) ? rollMode : 'normal',
     combatWeaponGrip: (settings.weaponGrip ?? settings.combatWeaponGrip ?? action.weaponGrip ?? receipt.weaponGrip) === 'two-handed'
       ? 'two-handed' : 'one-handed',
+    ...(settings.combatCircumstance || action.circumstance ? {combatCircumstance:String(settings.combatCircumstance || action.circumstance).slice(0,320)} : {}),
+    ...((settings.combatClarify ?? action.clarify) === true ? {combatClarify:true} : {}),
     ...(settings.combatSpellChoice || action.spellChoice ? {combatSpellChoice:String(settings.combatSpellChoice || action.spellChoice).slice(0,240)} : {}),
     ...(settings.combatSpellFactFor || action.spellFactFor ? {combatSpellFactFor:String(settings.combatSpellFactFor || action.spellFactFor).slice(0,4096)} : {}),
     combatCastLevel: Math.max(0, Math.min(10, Number(settings.castLevel ?? settings.combatCastLevel ?? action.castLevel) || 0)),

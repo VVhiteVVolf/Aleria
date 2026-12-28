@@ -1,3 +1,4 @@
+import {syncRiders} from './field-metric.js';
 import { moveTorchLight, placeSpellLight, spellLight } from './field-light-actions.js';
 import { visibleToken } from './field-concealment.js';
 import { shotPreview } from './field-shot.js';
@@ -7,6 +8,7 @@ import { areaPolicy } from './field-targets.js';
 import { areaReceipt, selectionError } from './field-area-receipt.js';
 import { describePosition } from './field-tactics.js';
 import { nearbyInteractions } from './field-interactions.js';
+import { mountActionReference } from './field-action-reference.js';
 import { fieldPins } from './field-elements.js';
 import { glyph } from './field-art.js';
 import { showSceneField } from './field-encounter.js';
@@ -150,6 +152,7 @@ export function mountFieldComposer(context, history, encounter, profileFor) {
   if (!list?.querySelectorAll || !context.onFieldChange) return null;
   list.querySelectorAll('.bf-segment, .bf-nearby').forEach(bar => bar.remove());
   const current = fieldFromHistory(history, encounter);
+  syncRiders(current, profileFor);
   mountQuickAccess(context, current, encounter, history, profileFor);
   const interactive = current?.enabled && segments.some(s => s.kind === 'interact' && !s.storedInventoryUse);
   if (!interactive && (!current?.enabled || !encounter) && !segments.some(s => s.battlefieldOrder)) return null;
@@ -181,6 +184,7 @@ export function mountFieldComposer(context, history, encounter, profileFor) {
     } catch (error) { frame.error = error.message; }
     frame.map = map?.enabled ? planSnapshot(map, id, current) : null;
     if (items && card && segment.kind === 'interact' && !segment.storedInventoryUse) {
+      mountActionReference({ card, segment, map: frame.map || current, actor: id && previewProfile(id), context, encounter });
       card.insertAdjacentHTML('beforeend', nearbyInteractions({
         history, actorId:id, items, encounter, current, map:frame.map || current,profile:id?previewProfile(id):undefined
       }));

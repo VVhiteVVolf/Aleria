@@ -12,7 +12,7 @@ const map={...createField(),ambient:'dark',
   lights:[{kind:'torch',seconds:6,x:5,y:4}],
   tokens:[{id:'a',name:'Wache',x:5,y:4,partyId:'a'}, {id:'b',name:'Schattenwolf',x:13,y:4,partyId:'b',concealed:true}],
   loot:[{id:'ring',x:9,y:4}]};
-const spells=['elemente-feuerball','verzauberung-licht','elemente-mitternachtsoel','erkenntnis-magie-entdecken','elemente-sturmwand'].map(id=>createCatalogSpell(id));
+const spells=['elemente-feuerball','verzauberung-licht','elemente-mitternachtsoel','erkenntnis-magie-entdecken','elemente-sturmwand','elementarismus-erdgriff'].map(id=>createCatalogSpell(id));
 page.setDefaultTimeout(6400);
 console.log(preview.output);
 try {
@@ -54,6 +54,8 @@ try {
           text:spell.name,combatActionId:'spell:'+id,combatCastLevel:spell.level,combatTargetIds:[]});
         mount();
       },
+      circumstance:()=>segments[0].combatCircumstance,
+      clarify:()=>segments[0].combatClarify,
       templateOrder:()=>({order:segments[0].battlefieldOrder,ids:segments[0].combatTargetIds}),
       testLight:()=>{
         segments.splice(2,2,{id:'light',kind:'spell',mechanicMode:'magic',actorId:'a',text:'Licht!',combatActionId:'spell:verzauberung-licht',combatCastLevel:0,combatTargetIds:[],durationSeconds:2},
@@ -125,7 +127,57 @@ try {
     assert.deepEqual(ids,['a']);
     assert.deepEqual([order.aim,...(order.additionalAims||[])].map(p=>p.x),xs);
   }
+  for (const width of [1440,390]) {
+    await page.setViewportSize({width,height:width===390?844:940});
+    await page.evaluate(()=>testTemplate('elementarismus-erdgriff'));
+    const note=q('[data-combat-input="circumstance"]');
+    await q('.combat-circumstance summary').click();
+    const clarify=q('[data-combat-input="clarify"]');
+    assert.equal(await clarify.isChecked(),false);
+    await clarify.check();
+    assert.equal(await page.evaluate(()=>clarify()),true);
+    await note.fill('Der Boden besteht aus Lehm.');
+    await note.blur();
+    assert.equal(await page.evaluate(()=>circumstance()),'Der Boden besteht aus Lehm.');
+    assert.equal(await q('.combat-preview-values').evaluate(el=>el.open),false);
+    await note.evaluate(el=>el.scrollIntoView({block:'center'}));
+    await preview.capture('erdgriff-'+width);
+    await q('.combat-preview-values summary').click();
+    assert.ok(await q('.combat-preview-values .combat-action-values').isVisible());
+  }
   console.log('Öl, Sichtkegel und Streifen in der Zauberblase OK');
+  for (const width of [1440,390]) {
+    await page.setViewportSize({width,height:width===390?844:940});
+    const report=await page.evaluate(map=>{
+      const visible={actorId:'a',actorName:'Wache',targetId:'c',targetName:'Wächter',
+        profileActionId:'spell:elemente-feuerball',actionName:'Feuerball',
+        attack:{hit:true,total:21,naturalRoll:16,modifier:5,diceResults:[16],targetDefense:15},
+        targetSnapshot:{hitPointsBefore:30,hitPointsAfter:22},
+        damage:{notation:'3d6',total:8,diceResults:[2,3,3]}};
+      const hidden={...visible,targetId:'b',targetName:'Schattenwolf'};
+      map.tokens.push({id:'c',name:'Wächter',x:6,y:4,partyId:'b'});
+      const root=document.getElementById('result-preview') || document.querySelector('[data-segment-id="area"]').parentElement;
+      root.id='result-preview';
+      const segment={kind:'spell',commentKind:'spell',characterId:'a',charName:'Wache',text:'Ich werfe die Flammenkugel in den Gang.',
+        combatAction:{circumstance:'Steinerner Boden',clarify:true},combatResolution:hidden,
+        combatResolutions:[hidden,visible],battlefieldOrder:{aim:{x:8,y:4}}};
+      root.innerHTML=renderCommentBubble({id:'area-result',characterId:'a',charName:'Wache',
+        serverValidatedMechanics:true,battlefield:map,battlefieldMoves:[],commentSegments:[segment]},0);
+      root.scrollTop=0;
+      return root.innerText;
+    },map);
+    assert.match(report,/Zusatzwirkung offen · Steinerner Boden/);
+    assert.match(report,/Wächter · Treffer/);
+    assert.match(report,/8 TP verloren/);
+    const card=q('.combat-evaluation');
+    assert.equal(await card.evaluate(el=>el.open),false);
+    await preview.capture('kurz-'+width);
+    await card.locator('.combat-evaluation-summary').click();
+    assert.equal(await card.evaluate(el=>el.open),true);
+    assert.doesNotMatch(await card.evaluate(el=>el.parentElement.innerHTML),/Schattenwolf/);
+    assert.ok(await card.locator('.combat-evaluation-ledger').isVisible());
+  }
+  console.log('Kompakter Treffer, aufklappbare Berechnung und verdecktes Zweitziel im Beitrag OK');
   assert.deepEqual(await page.evaluate(()=>getCachedCommentsForThread()[0].battlefield),map);
   assert.deepEqual(preview.errors,[]);
   console.log('Verborgenes Ziel, Bereichsvorschau und reserviertes Licht OK');

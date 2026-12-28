@@ -19,6 +19,22 @@
 .walk-mode{padding:3px;gap:1px;background:#131518a8;border:1px solid #403d39;border-radius:8px}
 .walk-mode button{flex:1 0 auto;min-height:30px;font-size:12px;padding:4px}
 .walk-mode .icon{width:15px}
+[data-encounter]{padding:9px 0;border-bottom:1px solid var(--edge);font-size:12px;line-height:1.4}
+[data-encounter] summary{color:var(--gold);cursor:pointer;font-weight:650}
+[data-encounter] p{margin:7px 0;color:var(--muted)}
+[data-encounter] label{min-width:0}
+[data-entrances]:empty{display:none}
+[data-encounter] select{width:100%;margin-top:4px;padding:5px;border:1px solid #49484a;border-radius:4px;background:#181b1e;color:var(--ink)}
+[data-check-encounter]{margin:8px 0;width:100%;border:1px solid #806344;color:var(--gold);background:#392e25}
+.encounter-results table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.encounter-results :is(td,th){border-bottom:1px solid var(--edge);padding:5px 3px;text-align:right}
+.encounter-results th:first-child{text-align:left}
+.encounter-results thead,.encounter-results tbody tr:first-child{color:var(--gold)}
+.encounter-results small{display:block;color:var(--muted);font-size:11px}
+.encounter-results tr:is([data-reach-tone=walk],[data-reach-tone=contact]) td:first-of-type{color:#88dbb2}
+.encounter-results [data-reach-tone=sprint] td:first-of-type{color:#ffda66}
+.encounter-results tr:is([data-reach-tone=blocked],[data-reach-tone=far]) td:first-of-type,.encounter-results .encounter-gap{color:#ff978b}
+.encounter-results .encounter-shot{color:#73f4ec}
 .walk-data{--tone:#88dbb2;padding:16px 0 10px}
 [data-tone=sprint] .walk-data{--tone:#ffda66}
 [data-tone=threat] .walk-data{--tone:#ffb36b}

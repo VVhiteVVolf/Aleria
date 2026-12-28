@@ -15,6 +15,7 @@ function getNarrativeEffectMode(facts = {}) {
 }
 
 function fallbackNarration(facts = {}) {
+  if (facts.profileActionId === 'combat:wait') return 'Abwarten';
   if (facts.followUpAttacks?.length) {
     const hits = [facts.attack, ...facts.followUpAttacks.map(entry => entry.attack)].filter(attack => attack?.hit).length;
     return hits ? `${facts.actor} führt eine Angriffsfolge gegen ${facts.target} aus und findet dabei eine Öffnung.`
@@ -38,8 +39,8 @@ function fallbackNarration(facts = {}) {
   if (effectMode === 'summon') return `${facts.actor} ruft die vorbereitete Beschwörung in die Szene.`;
   if (effectMode === 'move') return `${facts.actor} erzwingt eine Bewegung von ${facts.target}; die genaue Position bleibt erzählerisch.`;
   if (effectMode === 'interrupt') return `${facts.actor} unterbricht die laufende Handlung von ${facts.target}.`;
-  if (facts.criticalFailure) return `${facts.actor} setzt zum Angriff an, doch ${facts.target} entgeht dem Versuch vollständig.`;
-  if (!facts.hit) return `${facts.target} entzieht sich dem Angriff von ${facts.actor}, bevor ${facts.weapon || 'die Waffe'} Wirkung entfalten kann.`;
+  if (facts.criticalFailure) return `Kritischer Fehlschlag für ${facts.actor}.`;
+  if (!facts.hit) return `${facts.actor} verfehlt ${facts.target}.`;
   if (facts.critical) return `${facts.actor} findet eine seltene Öffnung. Der Angriff mit ${facts.weapon || 'der Waffe'} trifft ${facts.target} mit außergewöhnlicher Präzision.`;
   return `${facts.actor} überwindet die Verteidigung von ${facts.target}; ${facts.weapon || 'der Angriff'} trifft wirksam.`;
 }

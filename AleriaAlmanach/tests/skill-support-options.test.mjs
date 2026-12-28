@@ -3,7 +3,7 @@ import test from 'node:test';
 import { resolveCombatProfile } from '../modules/combat/combat-profile-resolver.js';
 import { overlayCombatHitPointState } from '../modules/combat/combat-state-model.js';
 import { SkillResolutionService } from '../modules/skill-checks/skill-resolution-service.js';
-import { collectSkillSupportOptions, selectSkillSupportDefaults, skillSupportOptionKey } from '../modules/skill-checks/skill-support-options.js';
+import { collectSkillSupportOptions, selectSkillSupportDefaults } from '../modules/skill-checks/skill-support-options.js';
 import { person } from './fixtures/graded-challenge-fixtures.mjs';
 
 const actor = person('reader');
@@ -51,12 +51,11 @@ test('spent frequencies, empty reactions and unknown range cannot be preselected
 test('defaults respect combined costs and retain deselection on remount', () => {
   const options = optionsFor([source([reaction('a'), reaction('b')])]);
   assert.equal(options.length, 2);
-  const seen = new Set();
-  const selected = selectSkillSupportDefaults(options, [], seen);
+  assert.deepEqual(selectSkillSupportDefaults(options), []);
+  const selected = selectSkillSupportDefaults(options, options);
   assert.equal(selected.length, 1, 'one reaction cannot pay two simultaneous rules');
-  assert.equal(selectSkillSupportDefaults(options, [], seen).length, 0, 'explicit deselection survives remount');
-  assert.equal(selectSkillSupportDefaults(options, selected, seen).length, 1);
-  assert.ok(seen.has(skillSupportOptionKey(options[0])));
+  assert.equal(selectSkillSupportDefaults(options, []).length, 0, 'explicit deselection survives remount');
+  assert.equal(selectSkillSupportDefaults(options, selected).length, 1);
 });
 
 test('exhausted ability uses are not offered', () => {

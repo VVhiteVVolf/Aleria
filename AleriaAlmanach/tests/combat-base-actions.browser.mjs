@@ -62,7 +62,7 @@ try {
   await table.locator('[data-action="close-action-table"]').click();
   await select('combat:dash');
   await q('#basis-preview [data-bf-open]').click();
-  assert.equal(await q('meter:visible').first().getAttribute('max'),'18');
+  assert.equal(await q('meter:visible').first().getAttribute('max'),'36');
   await q('[data-bf-cell="8,6"]').click();
   await q('[data-bf-action="apply"]').click();
   assert.equal(await page.evaluate(()=>basicSegment.battlefieldOrder.path.length),1);
@@ -85,7 +85,13 @@ try {
   await q('[data-bf-cell="11,6"]').click();
   await q('[data-bf-action="apply"]').click();
   assert.equal(await page.evaluate(()=>basicSegment.combatTargetId),'b');
+  const consent = q('[data-combat-input="spellFact"]');
+  assert.equal(await consent.isChecked(),false);
+  await consent.check();
+  assert.equal(await page.evaluate(()=>basicSegment.combatSpellFactFor),'b');
+  await preview.capture('desktop-fangen');
   await select('torch:throw');
+  assert.equal(await page.evaluate(()=>basicSegment.combatSpellFactFor),undefined);
   await q('[data-combat-controller-action="confirm-payment"]').click();
   await q('[data-bf-cell="9,6"]').click();
   await preview.capture('desktop-wurf');

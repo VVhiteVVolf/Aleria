@@ -1,3 +1,4 @@
+import {syncRiders} from '../generated/battlefield/field-metric.js';
 import { crossingLength } from '../scene-elements/scene-element-traversal.js';
 import { forcedExposure, resolveFieldMovement } from './battlefield-reactions.js';
 import { nextChannelProgress } from '../generated/combat/combat-action-targeting.js';
@@ -63,7 +64,7 @@ export function fieldMoveDescriptors(metadata, encounter, normalizePersistence) 
   return result;
 }
 
-export function fieldTransaction({ history, encounter, metadata, profileFor, states, entries = [], entryFields = [] }) {
+export function fieldTransaction({ history, encounter, metadata, profileFor, states, entries = [], entryFields = [], onStop }) {
   const map = fieldFromHistory(history, encounter);
   const segments = metadata.commentSegments;
   if (!map?.enabled || !encounter) {
@@ -73,6 +74,7 @@ export function fieldTransaction({ history, encounter, metadata, profileFor, sta
   // Only a combat entry that this same transaction resolves and pays for
   // can extend movement. Draft fields on speech or movement alone grant nothing.
   const paid = new Map(entries.filter(e => e.primary).map(e => [e.index, e]));
+  syncRiders(map,profileFor);
   const turn = beginFieldTurn(map, segments, metadata.characterId, profileFor, (segment, index, id) => {
     const entry = paid.get(index);
     if (!entry || entry.submitted.actorId !== id) return '';
@@ -80,6 +82,7 @@ export function fieldTransaction({ history, encounter, metadata, profileFor, sta
   });
   let group = [], exposure;
   return {
+    map,
     advance: (index, beforeMove) => validate(() => turn.advance(index, beforeMove)),
     stopped:turn.stopped,
     async advanceWithReactions(index, beforeMove, ctx) {
@@ -89,6 +92,7 @@ export function fieldTransaction({ history, encounter, metadata, profileFor, sta
           if (length < Infinity) step.interrupt(length);
           await resolveFieldMovement(ctx,step);
           arrival(map,step.move);
+          if (step.move.stopped) onStop?.(step.move, states.get(step.move.id)?.current !== 0);
         }
       } catch (error) {
         if (error instanceof HttpsError) throw error;
@@ -118,6 +122,7 @@ export function fieldTransaction({ history, encounter, metadata, profileFor, sta
           if (move.stopped) turn.stopped.add(move.id);
           forcedExposure(ctx,map,move);
           arrival(map,move);
+          if (move.stopped) onStop?.({...move,index}, states.get(move.id)?.current !== 0);
           turn.movements.push({...move,index});
         }
         for (const hit of group) applyItemChanges(map, sceneItemEvents({ combatResolution: hit.resolution }));
@@ -126,6 +131,7 @@ export function fieldTransaction({ history, encounter, metadata, profileFor, sta
     },
     finish(stored) {
       validate(() => turn.finish());
+      syncRiders(map,profileFor);
       for (const segment of stored) {
         const event = segment.inventoryUse?.sceneItemEvent;
         if (event) applyItemChanges(map, [event]);

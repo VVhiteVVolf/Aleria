@@ -3,15 +3,28 @@ let _manualMode = false;
 let _selectedEmoteIdx = null;
 let _selectedImageSetId = CHARACTER_IMAGE_SET_DEFAULT_ID;
 
+// The option and its search text share a lifetime. Rebuilding the picker after
+// an actor change also replaces all searchable names, sets and expressions.
+function getCommentCharacterOptionSearchText(character) {
+  return normalizeSearchText([
+    character.name,
+    character.title,
+    ...normalizeCharacterImageSets(character).flatMap(set => [set.name, ...set.emotes.map(emote => emote.label)])
+  ].filter(Boolean).join(' '));
+}
+
 function renderCharPickerInForm() {
   const picker = document.getElementById('cf-char-picker');
   if (!picker) return;
   if (typeof isCommentFormOpen === 'function' && !isCommentFormOpen()) return;
+  // Actor loading can notify listeners before the scheduled initial render.
+  if (typeof isCommentFormActorsReady === 'function' && !isCommentFormActorsReady()) return;
   const fragment = document.createDocumentFragment();
-  const creatureMode = typeof _commentMode !== 'undefined' && _commentMode === 'creature';
-  const characters = getAvailableCommentCharacters().filter(char => creatureMode
-    ? char.entityType === 'creature'
-    : char.entityType !== 'creature');
+  const mode = typeof _commentMode === 'undefined' ? 'charakter' : _commentMode;
+  const creatureMode = mode === 'creature';
+  const characters = getAvailableCommentCharacters({ includeCreatures: creatureMode })
+    .filter(char => commentActorMatchesComposerMode(char, mode));
+  const activeCharacters = new Set(characters.filter(isCharacterCommentedInCurrentModule));
   const playerFilter = !creatureMode && typeof getCommentPlayerFilter === 'function'
     ? normalizeCharacterPlayerOwner(getCommentPlayerFilter())
     : '';
@@ -30,8 +43,8 @@ function renderCharPickerInForm() {
       { label: 'Nicht zugewiesen', chars: unassigned, kind: 'unassigned' }
     ].filter(group => group.chars.length);
   } else {
-    const active = characters.filter(isCharacterCommentedInCurrentModule);
-    const inactive = characters.filter(char => !isCharacterCommentedInCurrentModule(char));
+    const active = [...activeCharacters];
+    const inactive = characters.filter(char => !activeCharacters.has(char));
     grouped = [
       { label: active.length ? 'Bereits im Modul aktiv' : '', chars: active.length ? active : inactive },
       ...(active.length ? [{ label: 'Weitere Charaktere', chars: inactive }] : [])
@@ -41,7 +54,7 @@ function renderCharPickerInForm() {
   const addCharacterOption = c => {
     const safeName = escapeHtml(c.name);
     const portraitSrc = sanitizeImageSrc(c.portrait);
-    const hasCommented = isCharacterCommentedInCurrentModule(c);
+    const hasCommented = activeCharacters.has(c);
     const playerOwner = normalizeCharacterPlayerOwner(c.playerOwner);
     const playerOwnerLabel = getCharacterPlayerOwnerLabel(playerOwner);
     const isPlayerBlocked = !creatureMode && !playerFilter && typeof isCommentCharacterAllowedForActivePlayer === 'function'
@@ -56,6 +69,7 @@ function renderCharPickerInForm() {
       + (isPlayerBlocked ? ' player-blocked' : '');
     opt.dataset.id = c.id;
     opt.dataset.action = 'select-comment-character';
+    opt.dataset.searchText = getCommentCharacterOptionSearchText(c);
     if (isPlayerBlocked) {
       opt.disabled = true;
       opt.setAttribute('aria-disabled', 'true');

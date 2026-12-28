@@ -362,9 +362,13 @@ function renderCommentBubble(c, idx) {
         _hideActions: !!c._hideActions || segmentIdx < cleanSegments.length - 1
       };
       const bubble = renderCommentBubble(segmentComment, idx + segmentIdx);
-      const combatResolutions = Array.isArray(segment.combatResolutions)
+      const receipts = Array.isArray(segment.combatResolutions)
         ? segment.combatResolutions
         : (segment.combatResolution ? [segment.combatResolution] : []);
+      const combatResolutions = window.AleriaCombat?.visibleFieldResults?.(c.battlefield, receipts) ?? receipts;
+      const circumstance = String(segment.combatAction?.circumstance || '').trim().slice(0,320);
+      const label = segment.combatAction?.clarify === true ? 'Zusatzwirkung offen' : circumstance ? 'Absprache' : '';
+      const note = label ? '<div class="bf-movement-note"><b>' + label + '</b>' + (circumstance ? ' · ' + escapeHtml(circumstance) : '') + '</div>' : '';
       const combatEvaluation = combatResolutions.map(combatResolution => (
         safeRenderCombatEvaluation({ ...segment, combatResolution })
       )).join('');
@@ -381,7 +385,7 @@ function renderCommentBubble(c, idx) {
         || [result.criticalConsequence?.sceneItemEvent, ...(result.sceneItemEvents || [])]).filter(Boolean)
         .map(event => window.AleriaSceneItems?.renderEvent?.(event) || '').join('');
       const movement = window.AleriaCombat?.renderFieldMove?.(c, c.commentSegments.indexOf(segment)) || '';
-      return `${bubble}${movement}${inventoryUse}${combatEvaluation}${droppedItems}${skillEvaluation}${challengeStatus}`;
+      return `${bubble}${note}${movement}${inventoryUse}${combatEvaluation}${droppedItems}${skillEvaluation}${challengeStatus}`;
     }).join('');
   }
 

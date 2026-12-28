@@ -1,3 +1,4 @@
+import { point } from '../battlefield/field-geometry.js';
 import { TORCH, heldTorch, withTorchState, changeTorch } from './combat-torch-inventory.js';
 
 export function previewTorchInventory(actor,target,segment,states) {
@@ -43,7 +44,7 @@ export function resolveTorch(resolution,actor,target) {
       changes.targetInventorySnapshot = {before:inventory,after:{...inventory,items:[...(inventory.items || []),item]}};
       changes.torchLight = {carrier:target.characterId,seconds:current.seconds};
     } else {
-      const torchPoint = {x:actor.fieldAim.x,y:actor.fieldAim.y};
+      const torchPoint = point(actor.fieldAim);
       changes.sceneItemEvents = [...(resolution.sceneItemEvents || []),{operation:'place',sceneItemId:id,item,torchPoint,
         text:actor.name + ' wirft die brennende Fackel.'}];
       changes.torchLight = {...torchPoint,seconds:current.seconds,owner:id};

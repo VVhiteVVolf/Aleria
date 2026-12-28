@@ -2,6 +2,7 @@ import { commitHerausforderungOperation } from '../src/mechanics/commit-herausfo
 import { commitSceneElementOperation, evaluateCreatedSceneComment } from '../src/scene-elements/commit-scene-element.js';
 import { evaluateSceneElements } from '../src/scene-elements/scene-element-evaluation.js';
 import { test } from 'node:test';
+import { advanceSceneConditionClock } from '../src/generated/scene-time/scene-condition-clock.js';
 import { deriveCombatStateFromComments } from '../src/generated/combat/combat-state-model.js';
 import { getActiveCombatEncounter } from '../src/generated/combat/combat-encounter-model.js';
 import { SeededCombatDice } from '../../../AleriaAlmanach/tests/support/combat-seeded-dice.mjs';
@@ -132,7 +133,7 @@ test('the sword from four metres away fails despite a forged distance, moving th
   assert.ok(db.data.get('characters/b').combatProfile.hitPoints.current < 40);
 });
 
-test('The server checks a bow shot against pillars before any damage, even with client-supplied distance and dice', async () => {
+function bowShot() {
   const event=start(), archer=sword('a'), arrow=attack();
   const weapon=archer.combatProfile.weapons[0], item=archer.inventory.items[0];
   Object.assign(weapon,{id:'bow',name:'Kurzbogen',weaponType:'bow',range:'Fernkampf · 15 / 30 m',damageFormula:'1d6'});
@@ -141,6 +142,43 @@ test('The server checks a bow shot against pillars before any damage, even with 
   item.combatDefinition.damageFormula=weapon.damageFormula;
   arrow.text='Schuss';
   arrow.combatAction.profileActionId=arrow.combatResolution.profileActionId='weapon:bow';
+  return {event,archer,arrow};
+}
+
+test('Prepared sword counters measure the return direction and keep the stance beyond contact', async () => {
+  for (const metres of [12, 4, 1.5]) {
+    const {event, archer, arrow} = bowShot();
+    const map = event.battlefield;
+    map.movement = 'free';
+    Object.assign(map.tokens[0], onMap(map,{x:2.5,y:5}));
+    Object.assign(map.tokens[1], onMap(map,{x:2.5+metres,y:5}));
+    const db = fixture(event, archer);
+    const after = { temporaryConditions: [{ id:'klaue', name:'Lauernde Klaue', active:true,
+      durationModel:{kind:'actor-comments',remainingActorComments:1}, counterAttack:{enabled:true} }] };
+    const ready = {entryId,orderKey:2,serverValidatedMechanics:true,combatStatus:{actorId:'b',operation:'add',after}};
+    db.data.set('comments/ready',ready);
+    const actor = browserProfile(archer,{actionId:'weapon:bow'});
+    const defender = browserProfile(sword('b'));
+    const target = {...defender,temporaryConditions:after.temporaryConditions,conditions:after.temporaryConditions};
+    const shot = browserFieldRoll(map, actor, target, arrow, [], ['b'], new Map());
+    const dice = new SeededCombatDice(1,2);
+    dice.forCounter = () => new SeededCombatDice(1,18);
+    const rolled = await new BrowserCombatService(dice).resolveAttack(shot, {distanceMeters: shot.distance});
+    arrow.combatResolution = {...rolled,actorPersistence:persistence('a'),targetPersistence:persistence('b')};
+    const {id} = await commit(db,[arrow]);
+    const saved = db.data.get('comments/'+id);
+    const counter = saved.commentSegments[0].combatResolution.counterAttacks[0];
+    assert.equal(counter.skipped,rolled.counterAttacks[0].skipped);
+    const replay = deriveCombatStateFromComments([event, ready, saved]).get('b');
+    assert.equal(replay.temporaryConditions.some(c=>c.id==='klaue'),metres>1.5);
+    if (metres>1.5) assert.match(counter.skipped,/Nicht nahe genug/);
+    else assert.equal(counter.resolution.attack.hit,true);
+    assert.equal(db.data.get('characters/a').combatProfile.hitPoints.current,metres>1.5 ? 40 : 32);
+  }
+});
+
+test('The server checks a bow shot against pillars before any damage, even with client-supplied distance and dice', async () => {
+  const {event, archer, arrow} = bowShot();
   event.battlefield.objects.push({kind:'wall',feature:'pillar',x:9,y:6});
   const db=fixture(event,archer);
   await assert.rejects(commit(db,[arrow]),/Sichtlinie ist blockiert.*Säule auf J7/);
@@ -545,6 +583,8 @@ test('Fackel · Zuwurf übergibt genau eine brennende Fackel samt Licht und Rest
   await lightTorch(db);
   const pass = attack();
   pass.combatAction.profileActionId = pass.combatResolution.profileActionId = 'torch:pass';
+  await assert.rejects(commit(db,[pass],'torch-pass-unconfirmed'),/Zielvoraussetzung/);
+  pass.combatAction.spellFactFor='b';
   await commit(db,[pass],'torch-pass');
   const {lights} = timeline(db).at(-1).battlefield;
   assert.deepEqual(lights.map(s=>[s.carrier,s.seconds]),[['b',3590]]);
@@ -556,6 +596,24 @@ test('Fackel · Zuwurf übergibt genau eine brennende Fackel samt Licht und Rest
   assert.equal(received.itemState.torch.hand,'left');
   assert.equal(received.itemState.torch.seconds,3595);
   assert.equal(resource(db,'a','action'),0);
+});
+
+test('Fackel · Im freien Modus behalten Licht und Beute die genaue Wurfposition bei beiden Maßstäben',async()=>{
+  for (const [metresPerHex,offset] of [[1,0.4],[3,1.3]]) {
+    const db = torchFixture();
+    const map = db.data.get('comments/start').battlefield;
+    Object.assign(map,{movement:'free',metresPerHex});
+    const revision = await lightTorch(db);
+    const mid = metricPoint(map,{x:9,y:6});
+    const aim = onMap(map,{x:mid.x + offset,y:mid.y});
+    const toss = basicAction('torch:throw');
+    toss.battlefieldOrder = {actorId:'a',revision,aim,path:[]};
+    await commit(db,[toss],'torch-exact');
+    const after = timeline(db).at(-1).battlefield;
+    for (const actual of [after.lights[0],after.loot[0]]) {
+      assert.deepEqual(metricPoint(after,actual),metricPoint(map,aim));
+    }
+  }
 });
 
 test('Fackel · Freifeld, Inventar, Reichweite, belegtes Feld und Licht werden zusammen geprüft',async()=>{
@@ -697,19 +755,50 @@ test('GOD applies to both sides of a reaction before movement, using the trusted
     assert.equal(resource(db,'b','reaction'),0);
   }
 });
-test('A lethal exit hit stops before leaving, cancels the later attack, and retains the description',async()=>{
+test('A lethal exit hit returns the unsent index privately and consumes no time for the cancelled strike',async()=>{
   const db=retreatFixture(1);
-  await commit(db,[move('start',[9,8]),attack()],'retreat-death',rollHit);
+  db.data.get('comments/start').battlefield.lights=[{x:3,y:6,kind:'torch',seconds:60}];
+  const sections=[move('start',[9,8]),{...attack(),durationSeconds:17}];
+  const result=await commit(db,sections,'retreat-death',rollHit);
   const event=timeline(db).at(-1);
   const [route]=event.battlefieldMoves;
   assert.equal(route.stopped,true);
   assert.equal(route.cost,0);
   assert.deepEqual(route.path,[]);
   assert.equal(event.battlefield.tokens[0].x,10);
-  assert.equal(event.commentSegments[1].text,'Hieb');
-  assert.equal(event.commentSegments[1].combatResolution,undefined);
+  assert.equal(event.commentSegments.length,1);
+  assert.equal(event.text,'Geht vor.');
+  assert.doesNotMatch(JSON.stringify(event),/Hieb|deferredSegmentIndexes/);
+  assert.deepEqual(result.mechanics.deferredSegmentIndexes,[1]);
+  assert.deepEqual((await commit(db,sections,'retreat-death',()=>assert.fail())).mechanics.deferredSegmentIndexes,[1]);
+  assert.equal(advanceSceneConditionClock({cursor:0,seconds:0},event).seconds,5);
+  assert.equal(event.battlefield.lights[0].seconds,55);
   assert.equal(db.data.get('characters/a').combatProfile.hitPoints.current,0);
   assert.equal(getActiveCombatEncounter(timeline(db)).participants.get('a').status,'defeated');
+  await undo(db,result.id);
+  assert.equal(db.data.get('characters/a').combatProfile.hitPoints.current,1);
+  assert.equal(timeline(db).at(-1).battlefield.lights[0].seconds,60);
+});
+test('A trigger interrupts the action attached to its path and later prose of the same actor only',async()=>{
+  const db=fixture();
+  await bind(db,'enter','danger',{x:9,y:6});
+  const sections=[
+    {...attack(),...move(),text:'Hieb an der Tür',durationSeconds:4},
+    {characterId:'a',text:'Ich betrete den Raum.',kind:'speech',durationSeconds:40},
+    {kind:'foreignvoice',text:'Halt!',durationSeconds:2},
+    {characterId:'b',kind:'speech',text:'Bleib stehen!',durationSeconds:3,
+      battlefieldOrder:{actorId:'b',revision:'start',path:[{x:12,y:6}]}}
+  ];
+  const result=await commit(db,sections,'trap-and-voices');
+  const event=db.data.get('comments/'+result.id);
+  assert.deepEqual(result.mechanics.deferredSegmentIndexes,[0,1]);
+  assert.doesNotMatch(JSON.stringify(event),/Hieb an der Tür|Ich betrete den Raum/);
+  assert.deepEqual(event.commentSegments.map(s=>s.text),['Bewegung unterbrochen.','Halt!','Bleib stehen!']);
+  assert.deepEqual(event.battlefieldMoves.map(m=>[m.index,m.to.x]),[[0,9],[2,12]]);
+  assert.equal(event.combatResolution,null);
+  assert.equal(event.combatAction,null);
+  assert.equal(advanceSceneConditionClock({cursor:0,seconds:0},event).seconds,9);
+  assert.equal(db.data.get('characters/b').combatProfile.hitPoints.current,40);
 });
 test('Disengaging pays a single action for the rest of the contribution without using a reaction',async()=>{
   const db=retreatFixture();
@@ -1003,8 +1092,13 @@ test('Successful saving throw still ignites the selected ground on server replay
 test('Donnerwoge stops at a private scene trigger and does not publish its coordinates in advance',async()=>{
   const {db,segment}=await fieldSpellSubmission('toene-donnerwoge',8,'b');
   await bind(db,'enter','danger',{x:13,y:6});
-  const saved=await commit(db,[segment],'thunder-into-hazard');
+  const saved=await commit(db,[segment,{characterId:'b',kind:'speech',text:'Unerreichter Ort.'},
+    {characterId:'a',kind:'speech',text:'Hört ihr das?'}],'thunder-into-hazard');
   const event=db.data.get('comments/'+saved.id);
+  assert.deepEqual(saved.mechanics.deferredSegmentIndexes,[1]);
+  assert.ok(event.commentSegments[0].combatResolution);
+  assert.equal(event.commentSegments[1].text,'Hört ihr das?');
+  assert.doesNotMatch(JSON.stringify(event),/Unerreichter Ort/);
   assert.equal(event.battlefield.tokens.find(t=>t.id==='b').x,13);
   assert.equal(event.battlefieldMoves[0].stopped,true);
   assert.deepEqual(event.battlefieldMoves[0].path.map(p=>p.x),[12,13]);

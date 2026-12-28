@@ -117,10 +117,13 @@ test('Der erfolgreiche Griff sperrt Handlungen, erlaubt Biss mit Vorteil und end
   assert(!released.get(fixture.id).temporaryConditions.some(entry => entry.restraint));
 });
 
-test('Eigene Beiträge buchen einmal GES mit Nachteil und spätere Befreiung auf Athletik normal', async () => {
+test('Nur explizite Befreiungsversuche buchen einmal GES mit Nachteil und spätere Befreiung auf Athletik normal', async () => {
   const { states, history } = await capturedActors();
   const profileFor = id => id === fixture.id ? actor(fixture, '', states.get(fixture.id)) : null;
-  const withEscape = withCreatureContribution([{ characterId: fixture.id, text: 'Ich versuche es.' }], fixture.id, profileFor);
+  const prose = [{ characterId: fixture.id, text: 'Ich halte still. Lasst uns reden.' }];
+  assert.deepEqual(withCreatureContribution(prose, fixture.id, profileFor), prose);
+  const conditionId = profileFor(fixture.id).temporaryConditions.find(c=>c.restraint).id;
+  const withEscape = withCreatureContribution(prose, fixture.id, profileFor, new Map([[fixture.id,{conditionId,method:'dexterity'}]]));
   assert.equal(withEscape[1].combatActionId, getEscapeActionId('dexterity'));
   const subject = actor(fixture, withEscape[1].combatActionId, fresh(states.get(fixture.id)));
   const first = await run(subject, subject, { save: 3 }, 'first');
@@ -138,15 +141,13 @@ test('Eigene Beiträge buchen einmal GES mit Nachteil und spätere Befreiung auf
   assert.equal(freed.actorConditionSnapshot.after.length, 0);
 });
 
-test('Bei einem gemeinsamen Beitrag kann das neue Opfer sich ebenfalls zu befreien versuchen', () => {
+test('Ein gemeinsamer Beitrag erzwingt keinen Befreiungsversuch des neuen Opfers', () => {
   const drowned = creature('versunkener-fahlhaeutig');
   const profiles = new Map([[drowned.id, actor(drowned)], [fixture.id, actor(fixture)]]);
   const capture = { actorId: drowned.id, combatActionId: holdId, combatTargetId: fixture.id };
   const replies = [{ actorId: fixture.id, text: 'Ich ziehe mich zurück.' }, capture];
   const planned = withCreatureContribution(replies, drowned.id, id => profiles.get(id));
-  assert.equal(planned.at(-1).actorId, fixture.id);
-  assert.equal(planned.at(-1).combatActionId, getEscapeActionId('dexterity'));
-  assert.equal(planned.at(-1).creatureAutomatic, true);
+  assert.deepEqual(planned, replies);
   assert.deepEqual(withCreatureContribution([capture], drowned.id, id => profiles.get(id)), [capture]);
 });
 

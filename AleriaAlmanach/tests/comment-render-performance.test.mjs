@@ -95,6 +95,87 @@ test('human actor lookup preserves cast priority and character precedence withou
   assert.equal(context.getAvailableCommentCharacterById('unknown'), null);
 });
 
+test('actor lists and single-creature previews do not rebuild unrelated creatures', () => {
+  const { context, projections } = actors();
+  let name = 'Owl', lookups = 0;
+  context.AleriaCreatures.getSceneActorById = id => {
+    lookups++;
+    return { id, name, entityType: 'creature' };
+  };
+  assert.deepEqual(Array.from(context.getAvailableCommentCharacters({ includeCreatures: false }), c => c.id), ['two', 'one']);
+  assert.equal(context.getAvailableCommentCharacterById('one').name, 'First');
+  assert.equal(lookups, 0);
+  assert.equal(context.getAvailableCommentCharacterById('owl').name, 'Owl');
+  name = 'Updated owl';
+  assert.equal(context.getAvailableCommentCharacterById('owl').name, name);
+  assert.equal(projections(), 0);
+});
+
+test('both composer filters reuse option text until the actor picker is rebuilt', () => {
+  const { context, projections } = actors();
+  const element = () => ({
+    dataset: {}, style: {}, children: [], setAttribute() {},
+    appendChild(child) { this.children.push(child); },
+    replaceChildren(fragment) { this.children = fragment.children; },
+    querySelectorAll() { return this.children.filter(child => child.dataset.id); }
+  });
+  const nodes = new Map();
+  Object.assign(context.document, { createElement: element, createDocumentFragment: element,
+    getElementById(id) { if (!nodes.has(id)) nodes.set(id, element()); return nodes.get(id); } });
+  Object.assign(context, { currentEntry: null, _editMode: 'charakter', _editSelectedCharId: null,
+    escapeHtml: String, sanitizeImageSrc: String, getInitialChar: name => name[0] });
+  for (const path of ['comments/comments-form-state.js', 'characters/character-comment-picker.js',
+    'comments/comments-edit-character-picker.js']) vm.runInContext(source(path), context);
+  context.isCommentFormOpen = () => true;
+  const first = context._characters[0];
+  first.title = 'Scout';
+  first.imageSets = [{ id: 'travel', name: 'Forest', emotes: [{ img: './owl.png', label: 'Laughing' }] }];
+  let normalizations = 0;
+  const normalize = context.normalizeCharacterImageSets;
+  context.normalizeCharacterImageSets = actor => { normalizations++; return normalize(actor); };
+  for (const [prefix, render, filter] of [
+    ['cf', context.renderCharPickerInForm, context.applyCommentCharacterFilter],
+    ['ec', context.renderEditCharPicker, context.applyEditCharacterFilter]
+  ]) {
+    render();
+    const before = normalizations;
+    const search = term => {
+      nodes.get(prefix + '-char-search').value = term;
+      filter();
+      return nodes.get(prefix + '-char-picker').children.filter(c => !c.style.display).map(c => c.dataset.id);
+    };
+    for (const term of ['first', 'SCOUT', 'forest', 'laughing']) assert.deepEqual(search(term), ['one']);
+    assert.deepEqual(search('unknown'), []);
+    assert.equal(nodes.get(prefix + '-char-search-empty').style.display, 'block');
+    assert.deepEqual(search(''), ['two', 'one']);
+    assert.equal(normalizations, before);
+  }
+  assert.equal(projections(), 0);
+  context._characters[0] = { ...first, title: 'Merchant' };
+  nodes.get('cf-char-search').value = 'scout';
+  context.renderCharPickerInForm();
+  assert.equal(nodes.get('cf-char-search-empty').style.display, 'block');
+});
+
+test('unchanged or late commenter highlights leave the active picker alone', async () => {
+  const { context } = actors();
+  let name = 'First', renders = 0;
+  Object.assign(context, { currentEntry: { id: 'module' }, getRenderableEntry: entry => entry,
+    getModuleCommentThreadIds: () => ['thread'], renderCharPickerInForm: () => renders++,
+    _fb: { loadComments: async () => [{ charName: name }] } });
+  await context.refreshCurrentModuleCommenterHighlights();
+  await context.refreshCurrentModuleCommenterHighlights();
+  assert.equal(renders, 1);
+  name = 'Second';
+  await context.refreshCurrentModuleCommenterHighlights();
+  assert.equal(renders, 2);
+  name = 'First';
+  const previous = context.refreshCurrentModuleCommenterHighlights();
+  context.currentEntry = { id: 'other' };
+  await previous;
+  assert.equal(renders, 2);
+});
+
 test('actor lookup has no stale cross-render cache after character updates or archival', () => {
   const { context } = actors();
   assert.equal(context.getAvailableCommentCharacterById('one').portrait, 'old');
