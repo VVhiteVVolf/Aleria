@@ -1,3 +1,4 @@
+import { MAX_TRADE_LINES } from '../scene-trade/scene-trade-state.js';
 import { createInventoryTransactionSubmission } from '../inventory-transactions/inventory-transaction-submission.js';
 
 export function createCatalogPurchaseSubmission(commit, makeId) {
@@ -5,8 +6,8 @@ export function createCatalogPurchaseSubmission(commit, makeId) {
     makeId, requirePersistence: true, namespace: 'aleria:catalog-purchase:pending:v1',
     validateRequest: request => request.action === 'catalog-checkout'
       && request.merchantId === `module:${request.entryId}` && !!request.actorCharacterId
-      && Array.isArray(request.lines) && request.lines.length === 1
-      && request.lines[0].direction === 'buy' && request.lines[0].priceMode === 'standard'
+      && Array.isArray(request.lines) && request.lines.length > 0 && request.lines.length <= (request.catalogBasket ? MAX_TRADE_LINES : 1)
+      && request.lines.every(line => line.direction === 'buy' && line.priceMode === 'standard')
       && !!request.expectedRevisions && typeof request.expectedRevisions === 'object',
     storageError: () => Error('Der offene Kauf kann nicht sicher im Sitzungsspeicher aufbewahrt werden. Bitte den Sitzungsspeicher erlauben.'),
     identityError: () => Error('Unter einer anderen Anmeldung ist noch ein Kauf offen. Bitte zuerst zu dieser Anmeldung zurückkehren.'),

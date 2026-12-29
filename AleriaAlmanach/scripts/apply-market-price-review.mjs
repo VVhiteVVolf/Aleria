@@ -1,5 +1,6 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import vm from 'node:vm';
+import { STANDARD_PRICE_REFERENCE } from '../modules/economy-pricing/price-reference.generated.mjs';
 import { MARKET_PRICE_REVIEW, VENUE_PRICE_REVIEW } from '../modules/economy-pricing/price-review-rules.mjs';
 const root = new URL('../../', import.meta.url), check = process.argv.includes('--check');
 const sources = { Taverne: ['Markt/Taverne/data/tavern-data.js', 'TAVERN_DATA'],
@@ -7,7 +8,10 @@ const sources = { Taverne: ['Markt/Taverne/data/tavern-data.js', 'TAVERN_DATA'],
   'Waffen & Rüstungen': ['Markt/WaffenRüstungen/data/shop-data.js', 'ARMORY_DATA'] };
 for (const [market, [path, name]] of Object.entries(sources)) {
   const url = new URL(path, root); let source = await readFile(url, 'utf8');
-  for (const rule of MARKET_PRICE_REVIEW[market]) {
+  // Do not reapply the October edits to items deliberately revised in Cenyr.
+  const relevant = MARKET_PRICE_REVIEW[market].filter(rule => !STANDARD_PRICE_REFERENCE.some(item =>
+    item.market === market && item.previousRange && item.id.endsWith(':' + rule.id)));
+  for (const rule of relevant) {
     if (market === 'Gemischtwarenhändler') {
       const lines = source.split('\n'), index = lines.findIndex(line => line.trimStart().startsWith(`['${rule.id}',`) || line.trimStart().startsWith(`["${rule.id}",`));
       if (index < 0) throw Error(`Missing market row ${market}/${rule.id}`);
@@ -22,7 +26,7 @@ for (const [market, [path, name]] of Object.entries(sources)) {
     }
   }
   const context = vm.createContext({ window: {} }); vm.runInContext(source, context);
-  for (const rule of MARKET_PRICE_REVIEW[market]) {
+  for (const rule of relevant) {
     const row = context.window[name].items.find(item => item.id === rule.id);
     if (!row || row.price.min !== rule.after[0] || row.price.max !== rule.after[1]) throw Error(`Market rewrite failed: ${rule.id}`);
   }

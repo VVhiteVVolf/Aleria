@@ -719,8 +719,8 @@
                 "value": 7
               }
             ],
-            "priceMin": "4,5",
-            "priceMax": "",
+            "priceMin": "2,5",
+            "priceMax": "3,5",
             "currencyCode": "KT",
             "currencyLabel": "Kupfertaler",
             "currencyIcon": "◈",

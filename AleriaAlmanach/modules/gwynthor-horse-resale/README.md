@@ -35,7 +35,7 @@ Familienaufgaben und unbesetzte externe Rollen erzeugen keine weiteren Personen.
 
 Das laufende Angebot verwendet unverändert Kennung und Bild des vorhandenen
 Handelsregistereintrags `standard:viehmarkt:arbeitsgaul`; sein Preisrahmen beträgt
-100–600 KT. Die vier benannten kräftigen Arbeitspferde sind einmalige Exemplare
+100–500 KT. Die vier benannten kräftigen Arbeitspferde sind einmalige Exemplare
 mit unbekannter Elternschaft, eigenem Wesen, Ankaufsgeschichte und eigenem
 Vollkörperbild vor dem Stall, ohne Sattel oder Geschirr. Körperbau wird nicht
 als Rassen- oder Zuchtnachweis ausgegeben. Nach einem tatsächlichen Kauf sind

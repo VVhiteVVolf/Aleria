@@ -2589,8 +2589,8 @@
               "Schale",
               "Eiche"
             ],
-            "priceMin": "2",
-            "priceMax": "",
+            "priceMin": "0,5",
+            "priceMax": "0,8",
             "priceNote": "",
             "conditions": "Nach Ladenbestand. Fehlende Ware kann zur nächsten Sammellieferung angefragt werden."
           },
@@ -4029,8 +4029,8 @@
               "Paket",
               "Grundbedarf"
             ],
-            "priceMin": "12",
-            "priceMax": "",
+            "priceMin": "2",
+            "priceMax": "3",
             "priceNote": "",
             "conditions": "Nach Ladenbestand. Fehlende Ware kann zur nächsten Sammellieferung angefragt werden."
           },
@@ -4193,8 +4193,8 @@
             "usageTags": [
               "Handwerk und Handel"
             ],
-            "priceMin": "48",
-            "priceMax": "",
+            "priceMin": "18",
+            "priceMax": "24",
             "priceNote": "Preis für die beschriebene Einheit.",
             "conditions": "Kleine Stückzahlen. Maße und passende Größen vor dem Kauf prüfen."
           },
@@ -4275,8 +4275,8 @@
             "usageTags": [
               "Im Haushalt"
             ],
-            "priceMin": "9",
-            "priceMax": "",
+            "priceMin": "2",
+            "priceMax": "4",
             "priceNote": "Preis für die beschriebene Einheit.",
             "conditions": "Kleine Stückzahlen. Maße und passende Größen vor dem Kauf prüfen."
           },
@@ -4316,8 +4316,8 @@
             "usageTags": [
               "Im Haushalt"
             ],
-            "priceMin": "3",
-            "priceMax": "",
+            "priceMin": "0,4",
+            "priceMax": "0,8",
             "priceNote": "Preis für die beschriebene Einheit.",
             "conditions": "Kleine Stückzahlen. Maße und passende Größen vor dem Kauf prüfen."
           },

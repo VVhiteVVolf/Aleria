@@ -1,3 +1,4 @@
+import { reviewTradePrice } from '../economy-pricing/price-review-model.mjs';
 import collection from '../../assets/goldene-fassung/items.catalog.json' with { type: 'json' };
 import { STANDARD_ITEMS } from '../item-register/item-register-standard.js';
 import { standardItemToTradeItem, fixedTradePrice } from '../trade-catalog/standard-goods-conversion.mjs';
@@ -35,7 +36,7 @@ function blackmarketItem(id) {
 
 export function buildFfalsCatalog(department) {
   const jewellery = department === 'juwelier';
-  const items = collection.items.filter(item => item.category === (jewellery ? 'Juwelier' : 'Hehler')).map(ownItem);
+  const items = collection.items.filter(item => item.category === (jewellery ? 'Juwelier' : 'Hehler')).map(item => reviewTradePrice(ownItem(item), 'die-goldene-fassung'));
   if (!jewellery) items.push(...FFALS_BLACKMARKET_IDS.map(blackmarketItem));
   return { title: jewellery ? 'Sortiment · Die goldene Fassung' : 'Hehler · Hinter dem Ladentisch',
     subtitle: jewellery ? 'Zwanzig klassische Schmuckstücke · schlicht bis gut' : 'Zehn wechselnde Gebrauchtwaren und eine kleine Schwarzmarktauswahl',

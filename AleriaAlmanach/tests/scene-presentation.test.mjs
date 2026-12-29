@@ -34,6 +34,20 @@ function runtime({ stored, blockedStorage = false } = {}) {
   } };
 }
 const sceneHtml = context => context.buildSessionPage({ sessionPage: true, pageTitle: 'Test' }, { id: 'test', title: 'Test' }, 0, 1);
+test('Szenen behalten Ort, Phase, Status und anwesende Figuren beim Import', () => {
+  const { context } = runtime();
+  vm.runInContext(read('AleriaAlmanach/modules/session/session-status.js'), context);
+  const page = { sessionPage: true, sessionLocation: '  Achterkastell · Kartenstube ',
+    sessionPhase: ' Wachwechsel ', sessionStatus: 'paused', sessionParticipants: 'Idwal, Trevor, Idwal' };
+  const clean = context.sanitizeModulePage(page);
+  assert.equal(clean.sessionLocation, 'Achterkastell · Kartenstube');
+  assert.equal(clean.sessionPhase, 'Wachwechsel');
+  assert.equal(clean.sessionStatus, 'paused');
+  assert.deepEqual([...clean.sessionParticipants], ['Idwal', 'Trevor']);
+  assert.deepEqual(context.sanitizeModulePage(clean), clean);
+  assert.equal(context.sanitizeModulePage({ ...page, sessionStatus: 'unbekannt' }).sessionStatus, undefined);
+  assert.equal(context.sanitizeModulePage({ ...page, sessionPage: false }).sessionLocation, undefined);
+});
 test('Szenen starten ohne persönliche Auswahl ausgeschaltet; frühere Modulflags verändern die Ansicht nicht',()=>{
   const { context:c }=runtime();
   for(const flag of [undefined,false,'true',1,true]) {

@@ -126,6 +126,7 @@ if (window.KARTO_BOOT_STATUS === 'active') {
 <div style="display:flex;flex-direction:column;height:100%;">
 
 <!-- TOPBAR -->
+<script type="module" src="/Orte/modules/trade/trade-entry.mjs"></script>
 <div id="topbar">
   <!-- Region icon -->
   <div id="region-icon-wrap" title="" data-action="edit-region-icon">🗺</div>
@@ -150,6 +151,7 @@ if (window.KARTO_BOOT_STATUS === 'active') {
   </div>
   <div class="sep"></div>
 
+  <template data-trade-map-entry><a class="tbtn">Handelsübersicht</a></template>
   <details class="map-view-settings">
     <summary class="tbtn">Anzeige</summary>
     <div class="map-view-settings-panel">

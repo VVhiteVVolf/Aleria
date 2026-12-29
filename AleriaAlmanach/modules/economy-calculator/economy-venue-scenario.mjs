@@ -13,7 +13,7 @@ export function buildVenueScenario(entry, section, calendar) {
   const assumptions = [...common,
     'Dieses Szenario wird aus der aktuellen Güterliste und Hierarchie dieses Orts aufgebaut. Freie Posten kosten keinen Lohn, unbenannte tatsächliche Rollen hingegen schon. Mehrfach genannte Personen werden einmal vergütet.',
     'Gelernte Rollen erhalten höhere Modelllöhne. Sie sind keine bestätigten Verträge. Sechs Diensttage und die betriebliche Öffnung werden getrennt gerechnet; Kost und Logis versorgen jeweils die einzelne Person.',
-    'Preisspannen verwenden als offenen Ansatz die geometrische Mitte, niemals automatisch den Höchstpreis. Stückzahlen sind Absatzannahmen und keine behaupteten Verkäufe.',
+    'Bei Preisspannen gilt für Waren der untere Kaufpreis und für Dienstleistungen die geometrische Mitte. Die Stückzahlen sind veränderbare Absatzannahmen.',
     'Die Sachkosten, Pacht, Gebühren und Erneuerung sind offene Wochenansätze. Eine feste Kreditaufnahme oder ein Immobilienvermögen wird ohne belegte Beträge nicht erfunden.',
     ...(profile.commission ? [`Zusätzlich zum festen Geldlohn gehen angenommen ${profile.commission * 100} % der erfassten Gesellschaftsleistungen an die entsprechenden Beschäftigten. Dieser Anteil wird als Lohn abgezogen, nicht zusätzlich als Materialkosten.`] : []),
     ...(profile.corporateOwner ? ['Der Überschuss bleibt auf dem Besitz- beziehungsweise Betriebskonto ausgewiesen. Bezahlte Leitung ist bereits Personalaufwand; private Ausschüttungen und Eigentumsquoten werden damit nicht automatisch festgelegt.'] : []),

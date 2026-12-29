@@ -13,7 +13,7 @@ export function buildResaleEconomy(entry) {
     introduction: 'Kleine Modellrechnung für Ankäufe, Weiterverkauf und sechs mithelfende Familienangehörige. Keine eigene Zucht und kein Zubehörverkauf.',
     overheads: [{ id: 'betrieb', label: 'Einstreu, Wasser, Fachbesuche und Kleinbedarf', weeklyCopper: 18 }], rentWeekly: 25,
     replacementWeekly: 15, householdWeekly: 35, levyRate: 0, churchEnabled: false,
-    assumptions: ['180 KT für das laufende Angebot liegen im Handelsregisterrahmen des schlichten Arbeitsgauls von 100–600 KT. Einzelpreise bilden Alter, begrenzte Ausbildung und unbekannte Herkunft ab.',
+    assumptions: ['180 KT für das laufende Angebot liegen im Handelsregisterrahmen des schlichten Arbeitsgauls von 100–500 KT. Einzelpreise bilden Alter, begrenzte Ausbildung und unbekannte Herkunft ab.',
       'Ankaufskosten, vorübergehende Futterhaltung und Pflege sind im Beschaffungsanteil enthalten. Es gibt keine Einnahmen aus Zucht, Deckdiensten oder Sattlerei.',
       'Vier durchschnittliche Verkäufe pro Neuntagewoche sind eine veränderbare Nachfrageannahme. Benannte Einzelpferde werden nicht jede Woche erneut verkauft.',
       'Die sechs benannten Angehörigen werden je einmal gezählt. Geteilte Abendkontrollen erzeugen keinen siebten Beschäftigten; Fachbesuche stehen im Betriebsbudget.',

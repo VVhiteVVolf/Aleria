@@ -15,6 +15,7 @@ const VALIDATION_CHECKS = new Set([
   "AleriaAlmanach/scripts/build-federkiel-gwynthor.mjs",
   "AleriaAlmanach/scripts/build-federkiel-couriers.mjs",
   "AleriaAlmanach/scripts/build-tirfelyn-hof-characters.mjs",
+  "AleriaAlmanach/scripts/build-tiefenwyrm.mjs",
   "Karten/tools/build-tirfelyn-hof-map.mjs",
   "AleriaAlmanach/scripts/admit-gwynthor-castle-art.mjs",
   "AleriaAlmanach/scripts/build-gwynthor-castles.mjs",

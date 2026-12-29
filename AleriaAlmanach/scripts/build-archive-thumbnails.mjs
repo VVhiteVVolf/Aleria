@@ -20,6 +20,7 @@ const sources = [
     'soeldner', 'sport', 'sprachen', 'techniken', 'voelker-kulturen', 'void', 'werke']
     .map(name => 'IconOrdner/ReiterIcons/Weltpfade/' + name + '.png'),
   'IconOrdner/Etablissemant Icons/LandkarteIcon.png',
+  'AleriaAlmanach/assets/tiefenwyrm/icons/mobile-orte-v1.png',
   ...['gwniwr', 'goettliche-eleganz', 'maerllys/szenen', 'pendrwn-general-store/scenes']
     .map(folder => 'AleriaAlmanach/assets/' + folder + '/aussenansicht.png')
 ];

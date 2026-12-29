@@ -4,6 +4,19 @@ import { escapeCombatMarkup as e, formatCombatModifier as signed, renderCombatCo
 import { isHealthTraitMechanicallyActive } from '../character-health/health-trait-policy.js';
 import { isPsychologicalTraitMechanicallyActive } from '../character-development/development-psychological-policy.js';
 import { isFamilyTraitMechanicallyActive } from '../character-development/development-family-policy.js';
+import { renderAttributeIcon } from '../skill-checks/attribute-icon-registry.js?v=20261015-check-options-v1';
+
+export function renderCombatAttributeOverview(profile) {
+  if (!profile.attributes?.length) return '';
+  const calculation = createCombatProfileReadModel(profile);
+  const attributes = calculation.attributes.map(base => {
+    const effective = getEffectiveCombatAttribute(calculation, base.key);
+    const modifier = signed(getAttributeModifier(effective));
+    return `<div><dt>${renderAttributeIcon(base, { className: 'speaker-attribute-icon', size: 40 })}${e(base.label)}</dt>
+      <dd>${e(effective.score)} <b aria-label="Modifikator ${modifier}">${modifier}</b></dd></div>`;
+  });
+  return `<dl class="speaker-profile-attributes" aria-label="Aktuelle Attribute und Modifikatoren">${attributes.join('')}</dl>`;
+}
 
 export function renderCombatProfileAttributes(profile = {}) {
   if (!profile.attributes?.length) return '';

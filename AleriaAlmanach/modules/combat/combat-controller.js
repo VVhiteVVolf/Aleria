@@ -307,7 +307,8 @@ function sceneProfileInput(character, options) {
   const state = options.workingStates?.get(actorId) || stored;
   // A live character's current stock comes from its record. Historical and
   // temporary scene actors can still use the inventory captured in the scene.
-  const inventory = options.historical || character.sourceCreatureId || state?.inventory !== stored?.inventory
+  const creatureInstance = character.sourceCreatureId || (character.entityType === 'creature' && actorId !== character.id);
+  const inventory = options.historical || creatureInstance || state?.inventory !== stored?.inventory
     ? state?.inventory : null;
   const current = inventory ? { ...character, inventory } : character;
   const equipped = state?.equippedWeaponId || state?.supportEquipment || options.loadout

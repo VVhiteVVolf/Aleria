@@ -1,3 +1,4 @@
+import { speakerRequest } from '../modules/speaker-profile/speaker-profile-actor.js';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import vm from 'node:vm';
@@ -24,21 +25,31 @@ test('saving into a live thread reuses the subscription and errors allow a new s
   assert.equal(subscriptions, 2);
 });
 
-test('speaker profiles share concurrent reads, retain full history if activity is unchanged and honor forced refresh', async () => {
-  let time = 100000, revision = 1, reads = 0;
-  const context = vm.createContext({ console, Date: { now: () => time }, getCommentBackend: async () => ({
-    loadAllComments: async () => { reads++; return [{ id: 'one', text: 'complete unshortened history' }]; },
-    loadCommentActivity: async () => [{ threadId: 'scene', commentCount: 1, capturedAt: { seconds: revision, nanoseconds: 0 } }]
-  }) });
-  vm.runInContext(await readFile(new URL('../modules/speaker-profile/speaker-profile-stats.js', import.meta.url), 'utf8'), context);
-  await Promise.all([context.loadSpeakerProfileComments(), context.loadSpeakerProfileComments()]);
-  assert.equal(reads, 1);
-  time += 61000;
-  assert.equal((await context.loadSpeakerProfileComments())[0].text, 'complete unshortened history');
-  assert.equal(reads, 1);
-  revision++; time += 61000;
-  await context.loadSpeakerProfileComments();
-  assert.equal(reads, 2);
-  await context.loadSpeakerProfileComments(true);
-  assert.equal(reads, 3);
+test('a scene speaker needs only its source record and the local thread, never the full comment archive', async () => {
+  const trigger = {
+    dataset: { speakerCharacterId: 'wolf', speakerActorId: 'wolf-2' },
+    closest: () => ({ dataset: { commentThreadId: 'scene' } })
+  };
+  const actor = { id: 'wolf', name: 'Wolf', entityType: 'creature' };
+  const speaker = await speakerRequest(trigger, {
+    getCurrentCommentThreadId: () => 'scene',
+    getCommentBackend: () => assert.fail('Unexpected comment archive read'),
+    getAvailableCommentCharacterById: id => id === actor.id && actor,
+    AleriaCreatures: { getById: id => id === actor.id && actor }
+  }).resolve();
+  assert.equal(speaker.profileKind, 'creature');
+  assert.deepEqual(speaker.context, { characterId: 'wolf', actorId: 'wolf-2', threadId: 'scene' });
+});
+
+test('unlinked speakers resolve only by an unambiguous name, explicit missing IDs never select a namesake', async () => {
+  const actor = { name: 'Edric', id: 'guard' };
+  const trigger = { dataset: { speakerName: actor.name }, closest: () => null };
+  const api = { normalizeSearchText: v => v, getCharacterNameKeys: c => new Set([c.name]),
+    getAvailableCommentCharacters: () => [actor], getCharacterById: id => id === actor.id ? actor : null };
+  assert.equal((await speakerRequest(trigger, api).resolve()).context.characterId, actor.id);
+  trigger.dataset.speakerCharacterId = 'removed';
+  assert.equal(await speakerRequest(trigger, api).resolve(), null);
+  delete trigger.dataset.speakerCharacterId;
+  api.getAvailableCommentCharacters = () => [actor, { ...actor, id: 'another' }];
+  assert.equal(await speakerRequest(trigger, api).resolve(), null);
 });

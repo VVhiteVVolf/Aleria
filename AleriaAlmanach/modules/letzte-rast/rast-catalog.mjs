@@ -1,3 +1,4 @@
+import { reviewTradePrice } from '../economy-pricing/price-review-model.mjs';
 import { RAST_ART } from './rast-people.mjs';
 import { RAST_DISHES } from './rast-menu.mjs';
 import { fixedTradePrice, convertStandardGoods } from '../trade-catalog/standard-goods-conversion.mjs';
@@ -52,7 +53,7 @@ export function buildRastCatalog(sourcePage,catalogs) {
       {id:'speisen',label:'Einfache Hausversorgung'},{id:'getranke',label:'Einfacher Ausschank'}],
     allLabel:'Alle Angebote',searchPlaceholder:'Gericht, Wein oder Zunft suchen …',filterLabel:'Die Karte des Hauses',
     noteIcon:'♧',noteTitle:'Die gute Tafel der Vanns',noteText:'Sorgfältige Zubereitung, gute Lieferungen und aufmerksamer Tischdienst bestimmen die Hauskarte. Frischer Fisch, Fleisch und Gemüse kommen aus Cenyr. Weine, Honig und ausgewählte Trockenfrüchte erreichen den Keller aus Weisenfluh.',
-    items:[...dishes,...wines,...guildImports(catalogs),...standard],
+    items:[...dishes.map(item => reviewTradePrice(item, 'celtigerns-letzte-rast')),...wines,...guildImports(catalogs),...standard],
     footerCards:[{icon:'◈',title:'Der besondere Abend',text:'Die Tafel des Hauses wird als dreigängiges Menü gereicht. Gemeinsame Platten und ganzer Lachs benötigen Vorbestellung.'},
       {icon:'♧',title:'Die guten Lieferungen',text:'Cenyrischer Frischbezug trifft auf haltbare Spezialitäten aus Weisenfluh. Herkunft und Jahrgang nennt Owain beim Bestellen.'},
       {icon:'☷',title:'Ruhig genießen',text:'Angharad und ihr Tischdienst stimmen die Gänge mit der Küche ab. Zimmer, Salons und weitere Dienste stehen auf der eigenen Dienstleistungsseite.'}]};

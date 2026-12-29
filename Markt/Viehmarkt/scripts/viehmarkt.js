@@ -42,11 +42,13 @@
       .replace(/[\u0300-\u036f]/g, '');
   }
 
+  const priceNumber = new Intl.NumberFormat('de-DE', { maximumFractionDigits: 2 });
+
   function formatPrice(animal) {
-    const same = animal.price.min === animal.price.max;
-    const amount = same ? animal.price.min : animal.price.min + ' - ' + animal.price.max;
-    const unit = animal.price.unit === 'G' ? 'Gold' : 'Kupfer';
-    return '<span class="price">' + amount + ' <span class="currency" data-unit="' + animal.price.unit + '">' + unit + '</span></span>';
+    const { min, max, unit } = animal.price;
+    const amount = min === max ? priceNumber.format(min) : priceNumber.format(min) + '–' + priceNumber.format(max);
+    const label = unit === 'G' ? 'Gold' : 'KT';
+    return '<span class="price">' + amount + ' <span class="currency" data-unit="' + unit + '">' + label + '</span></span>';
   }
 
   function searchText(animal) {
@@ -290,7 +292,7 @@
     });
 
     els.maxPrice.addEventListener('input', () => {
-      state.maxPrice = parseInt(els.maxPrice.value, 10) || 0;
+      state.maxPrice = els.maxPrice.valueAsNumber || 0;
       renderAnimals();
     });
 

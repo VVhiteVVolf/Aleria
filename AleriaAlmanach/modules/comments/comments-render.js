@@ -410,14 +410,19 @@ function renderCommentBubble(c, idx) {
   const charName = c.charName || 'Unbekannt';
   const safeCharName = escapeHtml(charName);
   const safeCharTitle = escapeHtml(c.charTitle || '');
-  const speakerProfileAttrs = hasAnonymousPresentation ? '' : [
+  const commentKind = normalizeCommentKind(c.commentKind, c.narrator);
+  const isSecretAction = commentKind === 'secretaction';
+  const combatProfileCharacterId = String(c.sceneActorSourceId || c.creatureId || c.characterId || '').trim();
+  const combatActorId = String(c.sceneActorId || c.characterId || combatProfileCharacterId).trim();
+  const speakerProfileAttrs = hasAnonymousPresentation || isSecretAction ? '' : [
     'data-action="open-speaker-profile"',
+    'aria-haspopup="dialog"',
     `data-speaker-name="${safeCharName}"`,
     `data-speaker-title="${safeCharTitle}"`,
     `data-speaker-portrait="${escapeHtml(c.portrait || '')}"`,
-    `data-speaker-character-id="${escapeHtml(c.characterId || '')}"`
+    `data-speaker-character-id="${escapeHtml(combatProfileCharacterId)}"`,
+    `data-speaker-actor-id="${escapeHtml(combatActorId)}"`
   ].join(' ');
-  const commentKind = normalizeCommentKind(c.commentKind, c.narrator);
   const kindLabel = getCommentKindLabel(commentKind);
   const divider = c._twinLane ? '' : renderCommentDivider(idx);
 
@@ -433,7 +438,6 @@ function renderCommentBubble(c, idx) {
   }
 
   const side = ['left', 'right'].includes(String(c.side || '')) ? String(c.side) : (idx % 2 === 0 ? 'left' : 'right');
-  const isSecretAction = commentKind === 'secretaction';
   const isFusedAction = isSecretAction || commentKind === 'combataction';
   const isCompactUsage = commentKind === 'interact' || commentKind === 'consume'
     || String(c.skillResolution?.targetChallengeId || '').startsWith('herausforderung:');
@@ -445,11 +449,9 @@ function renderCommentBubble(c, idx) {
   const entries = parts.map((part, partIdx) => {
     const portraitMarkup = part.portrait
       ? `<img class="comment-portrait${isSecretAction ? ' comment-portrait-silhouette' : ''}" src="${part.portrait}" alt="${safeDisplayCharName}" loading="lazy" decoding="async" ${speakerProfileAttrs}>`
-      : isNarratorSecretAction
+      : isSecretAction
         ? '<span class="comment-portrait-placeholder comment-portrait-silhouette" aria-label="Unbekannte Gestalt">?</span>'
-        : `<button type="button" class="comment-portrait-placeholder${isSecretAction ? ' comment-portrait-silhouette' : ''}" ${speakerProfileAttrs}>${isSecretAction ? '?' : getInitialChar(charName)}</button>`;
-    const combatProfileCharacterId = String(c.sceneActorSourceId || c.creatureId || c.characterId || '').trim();
-    const combatActorId = String(c.sceneActorId || c.characterId || combatProfileCharacterId).trim();
+        : `<button type="button" class="comment-portrait-placeholder" ${speakerProfileAttrs}>${getInitialChar(charName)}</button>`;
     const portrait = isCompactUsage || hasAnonymousPresentation || c._twinLane ? portraitMarkup : (window.AleriaCommentCombatMiniProfile?.renderPortrait?.({
       portraitMarkup,
       characterId: combatProfileCharacterId,
@@ -495,7 +497,7 @@ function renderCommentBubble(c, idx) {
         ${portrait}
         <div class="comment-content">
           <div class="comment-char-header">
-            ${hasAnonymousPresentation ? `<span class="comment-char-name${isForeignVoice ? ' comment-foreign-voice-speaker' : ''}">${safeDisplayCharName}</span>` : `<button type="button" class="comment-char-name" ${speakerProfileAttrs}>${safeDisplayCharName}</button>`}
+            ${!speakerProfileAttrs ? `<span class="comment-char-name${isForeignVoice ? ' comment-foreign-voice-speaker' : ''}">${safeDisplayCharName}</span>` : `<button type="button" class="comment-char-name" ${speakerProfileAttrs}>${safeDisplayCharName}</button>`}
             ${(c.charTitle && !isSecretAction) ? `<div class="comment-char-title">${safeCharTitle}</div>` : ''}
           </div>
           <div class="comment-body comment-kind-${commentKind}"${getCommentLanguageBubbleAttributes(c, commentKind)}>

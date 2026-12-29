@@ -1,0 +1,174 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-28T09:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Tiefenwyrm",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Tiefenwyrm"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "desc": "Sir Idwal Draigs schwere Kriegskogge aus Gwynthor.",
+      "entries": []
+    },
+    "entry": {
+      "id": "tiefenwyrm-hauptdeck",
+      "title": "Hauptdeck",
+      "subtitle": "Vom Fallreep bis ins Krähennest",
+      "type": "Schiff",
+      "category": "Tiefenwyrm",
+      "image": "./assets/tiefenwyrm/scenes/hauptmast-v1.png",
+      "previewImage": "./assets/tiefenwyrm/scenes/hauptmast-v1.png",
+      "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "stamp": "Tiefenwyrm · Hauptdeck",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Am Hauptmast",
+          "commentThreadKey": "hauptmast",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/hauptmast-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Unter dem Rahsegel trägt der Wind jedes Wort bis zum Bug. Zwischen Mast und Ladeluke bleibt eine Gasse frei. Ein Mann mit einem Sack auf der Schulter kommt gerade an der festgezurrten Jolle vorbei.</p><p>Sindre hat die Angewohnheit, jeden Knoten im Vorübergehen mit der Hand zu prüfen. Manchmal kehrt er eigens um. Diesmal liegt ein kurzes Stück ausgefranstes Tau auf dem Lukendeckel.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Trevor Gwyvern, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Abeiboot\">Fallreep und Beiboot</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Akraehennest\">Krähennest</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Abug\">Back und Ankerwinde</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Wasser und Proviant</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Averbandsplatz\">Verbandsplatz</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Hauptdeck · Am Hauptmast",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Am Hauptmast",
+          "sessionEmptyText": "Wem zeigst du das Tau, bevor die nächste Last hochkommt?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--sindre-brandstolz",
+              "role": "Bootsmann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "0Sku8euk5jhlWebdsskI",
+              "role": "Erster Maat"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "UGyqVN0iIIHlrLeQaMT6",
+              "role": "Knappe zur See"
+            }
+          ],
+          "sessionCast": [
+            "tiefenwyrm--sindre-brandstolz",
+            "0Sku8euk5jhlWebdsskI",
+            "UGyqVN0iIIHlrLeQaMT6"
+          ],
+          "enableComments": true,
+          "sessionHint": "Wem zeigst du das Tau, bevor die nächste Last hochkommt?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Fallreep und Beiboot",
+          "commentThreadKey": "beiboot",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/beiboot-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 33%",
+          "imageTall": true,
+          "sessionIntro": "<p>An der schmalen Pforte in der Bordwand endet das feste Deck. Das Fallreep schlägt gegen die Planken. Sobald die Jolle zu Wasser gelassen ist, hebt die nächste Welle ihre Sitzbank fast bis an die unterste Sprosse.</p><p>Von oben kann die Wache eine Leine reichen oder den Zugang sperren. Wer beide Hände an der Leiter braucht, muss sein Gepäck zuerst jemandem anvertrauen.</p><p><strong>Hier anzutreffen</strong> · Cederic Chwedonol, Sindre Brandstolz, Rhodri Aelmor</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Hauptdeck · Fallreep und Beiboot",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Fallreep und Beiboot",
+          "sessionEmptyText": "Wer wartet an der Pforte, und was soll zuerst an Bord?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "03d4RFlsrtZmobcmryW5",
+              "role": "Zweiter Maat"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--sindre-brandstolz",
+              "role": "Bootsmann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-aelmor--rhodri-aelmor",
+              "role": "Wachmeister"
+            }
+          ],
+          "sessionCast": [
+            "03d4RFlsrtZmobcmryW5",
+            "tiefenwyrm--sindre-brandstolz",
+            "person--haus-aelmor--rhodri-aelmor"
+          ],
+          "enableComments": true,
+          "sessionHint": "Wer wartet an der Pforte, und was soll zuerst an Bord?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Krähennest",
+          "commentThreadKey": "kraehennest",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/kraehennest-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 12%",
+          "imageTall": true,
+          "sessionIntro": "<p>Mit jeder Sprosse der Wanten wird das Rufen an Deck leiser. Hinter der runden Brüstung spürt man, wie weit der Mast bei jeder Welle ausschwingt. Hier oben hat Cenric die ganze Küste im Blick.</p><p>Vor den Klippen steht ein heller Fleck. Mal verschwindet er in der Gischt, mal scheint er sich gegen den Wind zu bewegen. Vom Deck aus ist er noch nicht zu sehen.</p><p><strong>Hier anzutreffen</strong> · Cenric Scandyn, Cederic Chwedonol</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Hauptdeck · Krähennest",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Krähennest",
+          "sessionEmptyText": "Was meldest du nach unten, und auf welche Antwort wartest du?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "Dud4fyF7ds8veV555aq3",
+              "role": "Ausguck auf dem Krähennest"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "03d4RFlsrtZmobcmryW5",
+              "role": "Zweiter Maat"
+            }
+          ],
+          "sessionCast": [
+            "Dud4fyF7ds8veV555aq3",
+            "03d4RFlsrtZmobcmryW5"
+          ],
+          "enableComments": true,
+          "sessionHint": "Was meldest du nach unten, und auf welche Antwort wartest du?"
+        }
+      ]
+    }
+  }
+}

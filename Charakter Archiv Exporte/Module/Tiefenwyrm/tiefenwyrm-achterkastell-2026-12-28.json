@@ -1,0 +1,244 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-28T09:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Tiefenwyrm",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Tiefenwyrm"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "desc": "Sir Idwal Draigs schwere Kriegskogge aus Gwynthor.",
+      "entries": []
+    },
+    "entry": {
+      "id": "tiefenwyrm-achterkastell",
+      "title": "Achterkastell",
+      "subtitle": "Kurs, Befehle und die beiden Kajüten",
+      "type": "Schiff",
+      "category": "Tiefenwyrm",
+      "image": "./assets/tiefenwyrm/scenes/pinne-v1.png",
+      "previewImage": "./assets/tiefenwyrm/scenes/pinne-v1.png",
+      "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "stamp": "Tiefenwyrm · Achterkastell",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Ruderpinne und Schiffsglocke",
+          "commentThreadKey": "pinne",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/pinne-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Die Pinne ragt weit über die Heckplanken. Bei schwerer See muss Ifor die Schulter dagegenstemmen. Hinter ihm verrät die helle Spur im Wasser, wie sauber die Tiefenwyrm den letzten Kurs gehalten hat.</p><p>Die Glockenleine hängt neben dem Steuerstand. Vom Krähennest dringt ein halber Ruf herüber. Den Rest holt sich der Wind.</p><p><strong>Hier anzutreffen</strong> · Ifor Beryn, Idwal Draig, Trevor Gwyvern, Cederic Chwedonol</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Atrevors-kammer\">Trevors Kammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awachkammer\">Wachkammer</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Achterkastell · Ruderpinne und Schiffsglocke",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Ruderpinne und Schiffsglocke",
+          "sessionEmptyText": "Lässt du die Meldung wiederholen oder weckst du den Kapitän?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-beryn--ifor-beryn",
+              "role": "Steuermann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "kJss0DGF1RLuVrrVCBQT",
+              "role": "Schiffskapitän"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "0Sku8euk5jhlWebdsskI",
+              "role": "Erster Maat"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "03d4RFlsrtZmobcmryW5",
+              "role": "Zweiter Maat"
+            }
+          ],
+          "sessionCast": [
+            "person--haus-beryn--ifor-beryn",
+            "kJss0DGF1RLuVrrVCBQT",
+            "0Sku8euk5jhlWebdsskI",
+            "03d4RFlsrtZmobcmryW5"
+          ],
+          "enableComments": true,
+          "sessionHint": "Lässt du die Meldung wiederholen oder weckst du den Kapitän?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Idwals Kajüte",
+          "commentThreadKey": "idwals-kajuete",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/idwals-kajuete-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 22%",
+          "imageTall": true,
+          "sessionIntro": "<p>Über der Tür schläft ein weißer Drache, den Kopf auf den eigenen Schweif gebettet. Neben dem Pfosten steckt Idwals Dreizack in zwei Lederriemen. Zwischen der schmalen Koje und dem Kartentisch müssen sich zwei Besucher schon seitlich aneinander vorbeischieben.</p><p>Wer nach dem Schnitzwerk fragt, hört von Uffyrmael, der den Ruf seines Gottes überging und als Meereswyrm in die Tiefe verbannt wurde. Idwal hat sich die Mahnung dorthin setzen lassen, wo er sie jedes Mal sieht, wenn er zum Dienst hinausgeht.</p><p><strong>Hier anzutreffen</strong> · Idwal Draig, Trevor Gwyvern, Talon Trydar, Llewarch Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Atrevors-kammer\">Trevors Kammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Achterkastell · Idwals Kajüte",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Idwals Kajüte",
+          "sessionEmptyText": "Was ist so wichtig, dass du es Idwal hinter verschlossener Tür sagen willst?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "kJss0DGF1RLuVrrVCBQT",
+              "role": "Schiffskapitän"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "0Sku8euk5jhlWebdsskI",
+              "role": "Erster Maat"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "UGyqVN0iIIHlrLeQaMT6",
+              "role": "Knappe zur See"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "Wrp54tDjahx8Re77rweq",
+              "role": "Quartiermeister"
+            }
+          ],
+          "sessionCast": [
+            "kJss0DGF1RLuVrrVCBQT",
+            "0Sku8euk5jhlWebdsskI",
+            "UGyqVN0iIIHlrLeQaMT6",
+            "Wrp54tDjahx8Re77rweq"
+          ],
+          "enableComments": true,
+          "sessionHint": "Was ist so wichtig, dass du es Idwal hinter verschlossener Tür sagen willst?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Trevors Kammer",
+          "commentThreadKey": "trevors-kammer",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/trevors-kammer-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Der Erste Maat kann von seiner Koje aus den Riegel erreichen. Die Schritte der ablösenden Wache erkennt er schon an der ersten Stufe. Wo der nasse Mantel tropft, muss man den Kopf einziehen.</p><p>Auf der Truhe bleiben helle und orangefarbene Haare zurück. Bwmbo hält den Deckel für seinen Platz. Uffel war schon auf der Kogge, als Idwal sie übernahm, und kennt wohl noch einen zweiten Weg herein.</p><p><strong>Hier anzutreffen</strong> · Trevor Gwyvern, Ifor Beryn, Cederic Chwedonol</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Achterkastell · Trevors Kammer",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Trevors Kammer",
+          "sessionEmptyText": "Wie bekommt man die Truhe auf, ohne die halbe Achterwache zu wecken?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "0Sku8euk5jhlWebdsskI",
+              "role": "Erster Maat"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-beryn--ifor-beryn",
+              "role": "Steuermann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "03d4RFlsrtZmobcmryW5",
+              "role": "Zweiter Maat"
+            }
+          ],
+          "sessionCast": [
+            "0Sku8euk5jhlWebdsskI",
+            "person--haus-beryn--ifor-beryn",
+            "03d4RFlsrtZmobcmryW5"
+          ],
+          "enableComments": true,
+          "sessionHint": "Wie bekommt man die Truhe auf, ohne die halbe Achterwache zu wecken?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kartenstube und Schiffskasse",
+          "commentThreadKey": "kartenstube",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/kartenstube-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 65%",
+          "imageTall": true,
+          "sessionIntro": "<p>Messinggewichte halten die Küstenkarte flach. Auf der einen Seite der Tafel führt Caradog das Logbuch, auf der anderen rechnet Cadell den Sold aus. Zwischen den beiden wandert ein einziges Tintenfass hin und her.</p><p>Unter den Luken ist die Schiffskasse festgezurrt. Für eine Kursbesprechung räumt Cadell die Bücher fort, schließt die Truhe und überlässt Ifor die ganze Tafel. Auf einer alten Karte läuft eine zweite Linie dicht an den Klippen entlang.</p><p><strong>Hier anzutreffen</strong> · Caradog Tonnarth, Cadell Ysgrif, Ifor Beryn, Idwal Draig</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Achterkastell · Kartenstube und Schiffskasse",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Kartenstube und Schiffskasse",
+          "sessionEmptyText": "Ist die zweite Linie eine Abkürzung, eine Warnung oder eine alte Peilung?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-tonnarth--caradog-bastard-tonnarth",
+              "role": "Schreiber & Adjutant"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-ysgrif--cadell-ysgrif",
+              "role": "Schiffsmeier"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-beryn--ifor-beryn",
+              "role": "Steuermann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "kJss0DGF1RLuVrrVCBQT",
+              "role": "Schiffskapitän"
+            }
+          ],
+          "sessionCast": [
+            "person--haus-tonnarth--caradog-bastard-tonnarth",
+            "person--haus-ysgrif--cadell-ysgrif",
+            "person--haus-beryn--ifor-beryn",
+            "kJss0DGF1RLuVrrVCBQT"
+          ],
+          "enableComments": true,
+          "sessionHint": "Ist die zweite Linie eine Abkürzung, eine Warnung oder eine alte Peilung?"
+        }
+      ]
+    }
+  }
+}

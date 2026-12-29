@@ -1,5 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { basketDraft, previewBasket, buildBasketCheckout, splitBasketRow } from '../modules/catalog-purchase/catalog-basket.js';
 import { buildModuleOffers } from '../modules/item-register/item-register-module-catalog.js';
 import { catalogPurchaseOffers, matchCatalogPurchaseOffers, catalogPurchaseGroupMembers,
   catalogPurchasePayerOptions, catalogPurchaseAccounts, resolveCatalogPurchaseSelection,
@@ -29,6 +30,33 @@ function fixture() {
 }
 const selection = data => ({ productId: data.offers.find(offer => offer.title === 'mantel').id, quantity: 2,
   actorCharacterId: 'gawain', payerKey: 'character:gawain', recipientKey: 'character:ylva', buyForOther: true });
+
+test('split lines require their own recipient and keep the total and account revisions', () => {
+  const data = fixture(), input = {...selection(data), quantity:5};
+  const rows = [basketDraft(input,data)];
+  splitBasketRow(rows,0);
+  assert.throws(()=>buildBasketCheckout(rows,input,data),/Figur/);
+  rows[1].recipientKey = input.payerKey;
+  const order = buildBasketCheckout(rows,input,data);
+  assert.deepEqual(order.expectedRevisions,{'character:gawain':2,'character:ylva':5});
+  assert.equal(order.catalogBasket,true);
+  assert.deepEqual(order.lines.map(line=>[line.quantity,line.recipientKey,line.expectedTotalMinor]),[
+    [3,'character:ylva',3000], [2,'character:gawain',2000]
+  ]);
+});
+
+test('basket checks the whole price, changed offers, unique goods and the booking limit', () => {
+  const data = fixture(), input = {...selection(data),quantity:6};
+  const row = basketDraft(input,data);
+  assert.ok(previewBasket([row],input,data).errors.length === 0);
+  assert.throws(()=>buildBasketCheckout([row,row],input,data),/nicht genug/);
+  assert.throws(()=>buildBasketCheckout([{...row,sourceRevision:'old'}],input,data),/geändert/);
+  assert.throws(()=>buildBasketCheckout(Array(21).fill(row),input,data),/20 Positionen/);
+  data.pageIndex = 2;
+  data.offers = catalogPurchaseOffers(offers,data).map(offer=>({...offer,availabilityStatus:'available'}));
+  const ring = basketDraft({...input,quantity:1,productId:data.offers.find(item=>item.title==='Namensring').id},data);
+  assert.throws(()=>buildBasketCheckout([ring,ring],input,data),/nur einmal/);
+});
 
 test('source identities select exact page rows, keep all price options, and preserve deduplicated references', () => {
   const page = catalogPurchaseOffers(offers, { moduleId: 'eleganz', pageIndex: 0 });

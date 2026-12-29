@@ -21,7 +21,7 @@ var AleriaEconomy = (() => {
   // modules/economy-calculator/economy-classic-api.mjs
   var economy_classic_api_exports = {};
   __export(economy_classic_api_exports, {
-    applyPriceReview: () => applyVenuePriceReview,
+    applyPriceReview: () => applyPriceReview,
     buildEditor: () => buildEditor,
     collectEditor: () => collectEditor,
     createDefaultPage: () => createDefaultPage,
@@ -34,7 +34,7 @@ var AleriaEconomy = (() => {
   });
 
   // modules/economy-calculator/economy-catalog.generated.mjs
-  var ECONOMY_EXAMPLES = [{ "id": "gwynthor-zum-kleinen-durst", "title": "Zum Kleinen Durst", "tier": "Knapp und verschuldet", "contextId": "gwynthor", "introduction": "Eine einzige angestellte Magd, f\xFCnf mitarbeitende Familienangeh\xF6rige, zwanzig Pl\xE4tze und keine Mietzimmer. Der Betrieb kann seine T\xFCr offen halten, ohne der Familie angemessene L\xF6hne zu erwirtschaften.", "assumptions": ["Testmodell, keine bereits festgelegte Steuer- oder Lohnordnung. Die \xF6rtliche Rechts-, Besitz- und Pachtordnung muss aus dem jeweiligen Weltkontext stammen.", "Kartenpreise stammen aus dem jeweiligen Modul und sind selbst vorl\xE4ufig. Absatz, Einkaufskostens\xE4tze, L\xF6hne, Pacht, Besitzwerte und Kreditbedingungen sind ver\xE4nderbare Annahmen.", "Eine Woche umfasst neun Tage, ein Monat vier Wochen und ein Jahr 52 Wochen. Gesellschaftliche Orientierung: drei Tage Arbeit, ein Tag frei, drei Tage Arbeit, zwei Tage frei. Regul\xE4re Modellstellen rechnen mit sechs Diensttagen; Teilzeit und Ausbildung gesondert. Vertr\xE4ge und Abl\xF6sungen sind Modellannahmen.", "Kopfzahlen sind keine Vollzeitstellen: \xC4ltere Angeh\xF6rige, Kinder und Lehrlinge haben eigene Diensttage. Die Rechnung ersetzt keinen \xFCberschneidungsfreien Dienstplan; Familie und Abl\xF6sungen m\xFCssen tats\xE4chliche Ruhezeiten erm\xF6glichen.", "Geldlohn wird zus\xE4tzlich zu ausgewiesener Kost und einfachem Schlafplatz gezahlt. Kostans\xE4tze sind Einkaufskosten, keine verkauften Restaurantmahlzeiten.", "Der Einkaufsanteil enth\xE4lt Anlieferung und vorgelagerte Einfuhrkosten. Verderb, Fassreste und Bruch erh\xF6hen den Einkauf; \xF6rtliche Boteng\xE4nge stehen gesondert unter Sachkosten.", "2 % auf Einnahmen und 10 % optionaler Kirchenbeitrag sind reine Testans\xE4tze, keine festgelegte Steuerordnung. Pacht und pers\xF6nliche Abgaben werden getrennt gepr\xFCft; eine Weiterverpflichtung des Empf\xE4ngers belastet den urspr\xFCnglichen Zahler nicht automatisch erneut.", "Zinsen sind Aufwand, Tilgung vermindert Schulden. Die Erneuerungsr\xFCcklage wird im Gewinn als Wertverzehr und in der Kasse einmal als gebundenes Geld gezeigt.", "Trinkgeld ist mangels belegter Hausregel nicht eingeplant. Familienentnahmen sind private Verwendung des \xDCberschusses, keine zweite Lohnzahlung.", "Schwache und gute Wochen \xE4ndern die Nachfrage auf 70 % bzw. 125 %. Das sind Szenarien, keine statistischen Vertrauensintervalle; Kalenderhochrechnungen sind Jahresdurchschnitte.", "192 Besuche pro gew\xF6hnlicher Woche: 20 Pl\xE4tze \xD7 1,5 Belegungen \xD7 80 % \xD7 8 \xD6ffnungstage. Besuche sind keine unterschiedlichen Personen. Gute Auslastung garantiert keine angemessene Verg\xFCtung aller Familienarbeit.", "Annahme: 900 KT Restschuld zu 8 % pro Jahr. Der genaue Schuldenbetrag ist nicht \xFCberliefert. Haus und Einrichtung werden als bescheidener Besitz, der Baugrund als gepachtet gerechnet.", "Das private Wochenbudget von 24 KT versorgt f\xFCnf Familienangeh\xF6rige; Carys erh\xE4lt gesonderte Kost. Geldbetr\xE4ge f\xFCr Nia, Meleri und Dewi sind geringe Hausverg\xFCtungen, keine markt\xFCblichen vollen L\xF6hne."], "seats": 20, "turns": 1.5, "occupancy": 0.8, "openDays": 8, "workers": [{ "id": "person-efa", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Zum Kleinen Durst / F\xFChrung", "name": "Efa", "role": "Witwe und Mitinhaberin \xB7 Kasse und Haus", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 3, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0.25, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-iorwerth", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Zum Kleinen Durst / F\xFChrung", "name": "Iorwerth Rhwyd", "role": "Mitinhaber \xB7 Tresen und Einkauf", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 6, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0.75, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-nia", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Zum Kleinen Durst / K\xFCche und Schank", "name": "Nia", "role": "Iorwerths Gemahlin \xB7 K\xFCche", "areas": ["K\xFCche und Schank"], "kind": "family", "count": 1, "days": 6, "dailyCash": 0.2, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 7, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-meleri", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Zum Kleinen Durst / K\xFCche und Schank", "name": "Meleri Rhwyd", "role": "Schwester \xB7 Bedienung", "areas": ["K\xFCche und Schank"], "kind": "family", "count": 1, "days": 6, "dailyCash": 0.15, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-carys", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Zum Kleinen Durst / Hausdienst und Kaminplatz", "name": "Carys", "role": "Magd \xB7 Reinigung, W\xE4sche und schwere Handgriffe", "areas": ["Hausdienst und Kaminplatz"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-dewi", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Zum Kleinen Durst / Hausdienst und Kaminplatz", "name": "Dewi Rhwyd", "role": "Hausbursche \xB7 hilft \xFCberall", "areas": ["Hausdienst und Kaminplatz"], "kind": "apprentice", "count": 1, "days": 4, "dailyCash": 0.08, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-bram", "label": "", "note": "", "source": "Hierarchie: Zum Kleinen Durst / Hausdienst und Kaminplatz", "name": "Bram", "role": "Alter Wachhund \xB7 meist am Kamin", "areas": ["Hausdienst und Kaminplatz"], "kind": "animal", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }], "channels": [{ "id": "goods-matrosenhappen", "label": "Matrosenhappen", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 matrosenhappen", "basis": "visits", "quantity": 0.2, "occupancy": 1, "days": 9, "unitCopper": 0.4, "materialRatio": 0.48, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Eine Portion" }, { "id": "goods-fischgerstentopf", "label": "Fisch-Gerstentopf", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 fischgerstentopf", "basis": "visits", "quantity": 0.27, "occupancy": 1, "days": 9, "unitCopper": 0.9, "materialRatio": 0.5, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Eine Portion" }, { "id": "goods-hafensuppe", "label": "Klare Hafensuppe", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 hafensuppe", "basis": "visits", "quantity": 0.22, "occupancy": 1, "days": 9, "unitCopper": 0.6, "materialRatio": 0.4, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Eine Portion" }, { "id": "goods-ganzer-hering", "label": "Ganzer Hering mit Wurzeln", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 ganzer-hering", "basis": "visits", "quantity": 0.12, "occupancy": 1, "days": 9, "unitCopper": 1.2, "materialRatio": 0.6, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Eine Portion" }, { "id": "goods-monatsfang", "label": "Der gute Fang des Monats", "note": "Annahme: h\xF6chstens 16 Portionen im Monat, auf vier Wochen gemittelt.", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 monatsfang", "basis": "visits", "quantity": 0.04, "occupancy": 1, "days": 9, "unitCopper": 2.5, "materialRatio": 0.65, "lossRate": 0.08, "maxWeekly": 4, "stockUnits": null, "unit": "Eine Portion" }, { "id": "goods-duennbier", "label": "D\xFCnnbier", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 duennbier", "basis": "visits", "quantity": 1.4, "occupancy": 1, "days": 9, "unitCopper": 0.3, "materialRatio": 0.5, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Ein Krug" }, { "id": "goods-klosterbier", "label": "Klosterbier", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 klosterbier", "basis": "visits", "quantity": 0.45, "occupancy": 1, "days": 9, "unitCopper": 1, "materialRatio": 0.62, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Ein Krug" }, { "id": "goods-wasser", "label": "Wasser", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 wasser", "basis": "visits", "quantity": 0.15, "occupancy": 1, "days": 9, "unitCopper": 0.03, "materialRatio": 0.15, "lossRate": 0.02, "maxWeekly": null, "stockUnits": null, "unit": "Ein Becher" }, { "id": "goods-branntwein", "label": "Einfacher Branntwein", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 branntwein", "basis": "visits", "quantity": 0.08, "occupancy": 1, "days": 9, "unitCopper": 1, "materialRatio": 0.6, "lossRate": 0.03, "maxWeekly": null, "stockUnits": null, "unit": "Ein kleines Glas" }], "overheads": [{ "id": "feuer", "label": "Brennholz und Talglicht", "note": "", "source": "", "weeklyCopper": 6 }, { "id": "wasser", "label": "Wassertragen, Seife und W\xE4sche", "note": "", "source": "", "weeklyCopper": 2.5 }, { "id": "reparatur", "label": "Kleine Reparaturen und zerbrochenes Geschirr", "note": "", "source": "", "weeklyCopper": 2 }, { "id": "lieferung", "label": "\xD6rtliche Boteng\xE4nge und Hafenlasten", "note": "", "source": "", "weeklyCopper": 1.5 }, { "id": "bram", "label": "Bram \xB7 Futter und Pflege", "note": "", "source": "", "weeklyCopper": 0.8 }, { "id": "gebuehr", "label": "Schankrecht und kleine feste Geb\xFChren", "note": "", "source": "", "weeklyCopper": 1 }], "rentWeekly": 5, "levyRate": 0.02, "guildWeekly": 0, "badDebtRate": 0.01, "churchEnabled": false, "churchRate": 0.1, "churchBasis": "surplus", "debt": 900, "annualInterestRate": 0.08, "principalWeekly": 1, "replacementWeekly": 2, "householdWeekly": 24, "assetValuesKnown": true, "assets": { "cash": 12, "receivables": 6, "building": 500, "equipment": 90, "inventory": 22 }, "coverage": [{ "id": "haushilfe", "label": "Reinigung und Hausarbeit", "note": "", "source": "", "workerIds": ["person-carys"], "dailyHours": 6, "shiftHours": 8 }] }, { "id": "modul-1781474092957", "title": "Die Krumme Kanne", "tier": "Solider Familienbetrieb", "contextId": "gwynthor", "introduction": "Drei Inhaberfamilien, K\xFCche, Zimmerdienst und eine kleine Hauswache. Alle tats\xE4chlich in der Hierarchie gef\xFChrten Menschen und Tiere werden ber\xFCcksichtigt; doppelte Aufgaben erzeugen keine doppelten L\xF6hne.", "assumptions": ["Testmodell, keine bereits festgelegte Steuer- oder Lohnordnung. Die \xF6rtliche Rechts-, Besitz- und Pachtordnung muss aus dem jeweiligen Weltkontext stammen.", "Kartenpreise stammen aus dem jeweiligen Modul und sind selbst vorl\xE4ufig. Absatz, Einkaufskostens\xE4tze, L\xF6hne, Pacht, Besitzwerte und Kreditbedingungen sind ver\xE4nderbare Annahmen.", "Eine Woche umfasst neun Tage, ein Monat vier Wochen und ein Jahr 52 Wochen. Gesellschaftliche Orientierung: drei Tage Arbeit, ein Tag frei, drei Tage Arbeit, zwei Tage frei. Regul\xE4re Modellstellen rechnen mit sechs Diensttagen; Teilzeit und Ausbildung gesondert. Vertr\xE4ge und Abl\xF6sungen sind Modellannahmen.", "Kopfzahlen sind keine Vollzeitstellen: \xC4ltere Angeh\xF6rige, Kinder und Lehrlinge haben eigene Diensttage. Die Rechnung ersetzt keinen \xFCberschneidungsfreien Dienstplan; Familie und Abl\xF6sungen m\xFCssen tats\xE4chliche Ruhezeiten erm\xF6glichen.", "Geldlohn wird zus\xE4tzlich zu ausgewiesener Kost und einfachem Schlafplatz gezahlt. Kostans\xE4tze sind Einkaufskosten, keine verkauften Restaurantmahlzeiten.", "Der Einkaufsanteil enth\xE4lt Anlieferung und vorgelagerte Einfuhrkosten. Verderb, Fassreste und Bruch erh\xF6hen den Einkauf; \xF6rtliche Boteng\xE4nge stehen gesondert unter Sachkosten.", "2 % auf Einnahmen und 10 % optionaler Kirchenbeitrag sind reine Testans\xE4tze, keine festgelegte Steuerordnung. Pacht und pers\xF6nliche Abgaben werden getrennt gepr\xFCft; eine Weiterverpflichtung des Empf\xE4ngers belastet den urspr\xFCnglichen Zahler nicht automatisch erneut.", "Zinsen sind Aufwand, Tilgung vermindert Schulden. Die Erneuerungsr\xFCcklage wird im Gewinn als Wertverzehr und in der Kasse einmal als gebundenes Geld gezeigt.", "Trinkgeld ist mangels belegter Hausregel nicht eingeplant. Familienentnahmen sind private Verwendung des \xDCberschusses, keine zweite Lohnzahlung.", "Schwache und gute Wochen \xE4ndern die Nachfrage auf 70 % bzw. 125 %. Das sind Szenarien, keine statistischen Vertrauensintervalle; Kalenderhochrechnungen sind Jahresdurchschnitte.", "864 Besuche pro gew\xF6hnlicher Woche: 40 Pl\xE4tze \xD7 3 Belegungen \xD7 80 % \xD7 9 \xD6ffnungstage. Dies verteilt sich \xFCber den Tag; tats\xE4chliche Laufkundschaft und Sitzzeiten bleiben zu pr\xFCfen.", "Nur die Zwei-Bett-Kammer ist konkret beschrieben; sechs geteilte Betten und zwei weitere Einzelkammern sind offen gekennzeichnete Kapazit\xE4tsannahmen.", "Keine zus\xE4tzliche Monatszimmer-Nachfrage eingeplant. Die Nachtpreise werden nicht zugleich mit einer Monatsmiete f\xFCr dieselben Betten angesetzt.", "2,5 % der Zechen werden als endg\xFCltig erlassen oder uneinbringlich angenommen. Reine Stundungen bleiben Forderungen und sind kein endg\xFCltiger Verlust; ihr Bestand ist bei den Verm\xF6genswerten ausgewiesen.", "Die L\xF6hne von Eirian, Mair, Celyn und weiteren angestellten Verwandten werden regul\xE4r bezahlt. 75 KT privates Haushaltsbudget versorgen die drei Inhaber und die sechs Kinder; die ausgewiesene Personalkost wird nicht nochmals berechnet.", "Caradog f\xE4hrt auf der Tiefenwyrm und steht nicht in der Diensthierarchie; er erzeugt hier keinen Personalaufwand."], "seats": 40, "turns": 3, "occupancy": 0.8, "openDays": 9, "workers": [{ "id": "person-merrik", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Merrik Trevoryn", "role": "Mitinhaber \xB7 Ortskontakte", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 6, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0.3333333333333333, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-hrolf", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Hrolf Svathamar", "role": "Mitinhaber \xB7 Hausfrieden", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 6, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0.3333333333333333, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-aedan", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Aedan Dubhdarach", "role": "Mitinhaber \xB7 Einkauf & G\xE4ste", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 6, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0.3333333333333333, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-eirian", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Eirian Trevoryn", "role": "Hausv\xF6gtin \xB7 Personal & Dienstpl\xE4ne", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 4.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-mair", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Mair", "role": "Rechnungsf\xFChrerin \xB7 Kasse & G\xE4stebuch", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 4.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-celyn", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung \xB7 Zimmer & Versorgung", "name": "Celyn", "role": "Vorratsmeisterin \xB7 Vorr\xE4te & W\xE4sche", "areas": ["F\xFChrung", "Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 9, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 9, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-gorwyst", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Gorwyst", "role": "Meier \xB7 Hof, F\xE4sser & Reparaturen", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 4.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-neifion", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Neifion Dubhdarach", "role": "Schreiberlehrling", "areas": ["F\xFChrung"], "kind": "apprentice", "count": 1, "days": 4, "dailyCash": 0.2, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 1.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-elidyr", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Elidyr Trevoryn", "role": "Schankwirtsmeister \xB7 Tresen & Empfang", "areas": ["Ausschank"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 9, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 9, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-delyth", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Delyth", "role": "Erste Schankmagd \xB7 Tischdienst", "areas": ["Ausschank"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-tesni", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Tesni", "role": "Schankmagd \xB7 Kr\xFCge & Tische", "areas": ["Ausschank"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-tangwystl", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Tangwystl", "role": "Schankmagd \xB7 Abendtische", "areas": ["Ausschank"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-fintan", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Fintan", "role": "Schankknecht \xB7 Speisen & Abenddienst", "areas": ["Ausschank"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 4.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-styr", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Styr Svathamar", "role": "Schanklehrling", "areas": ["Ausschank"], "kind": "apprentice", "count": 1, "days": 4, "dailyCash": 0.25, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 1.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-runa", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Runa Svathamar", "role": "Hausmeisterin \xB7 Zimmer & Kammern", "areas": ["Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 9, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 9, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-awenna", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Awenna", "role": "Zimmermagd \xB7 Obere Kammern", "areas": ["Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-llinos", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Llinos Celynfor", "role": "Hausmagd \xB7 Wasser & Lampen", "areas": ["Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-heilyn", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Heilyn", "role": "Hausbursche \xB7 Holz, Wasser & Boteng\xE4nge", "areas": ["Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-nestwen", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Nestwen Trevoryn", "role": "W\xE4scheh\xFCterin \xB7 Flickstube", "areas": ["Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 3, "dailyCash": 4.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-cadri", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Cadri Trevoryn", "role": "Hauskind \xB7 Kleine Werkstatt", "areas": ["Zimmer & Versorgung"], "kind": "dependent", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-heledd", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Heledd Svathamar", "role": "Hauskind \xB7 Tischblumen", "areas": ["Zimmer & Versorgung"], "kind": "dependent", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-eirlys", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Eirlys Dubhdarach", "role": "Hauskind \xB7 Geschichtenh\xF6rerin", "areas": ["Zimmer & Versorgung"], "kind": "dependent", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-enlli", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Enlli Trevoryn", "role": "Hauskind \xB7 Katerfreundin", "areas": ["Zimmer & Versorgung"], "kind": "dependent", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-tadhg", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / K\xFCche", "name": "Tadhg", "role": "Meisterkoch \xB7 Herd & Speisekarte", "areas": ["K\xFCche"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 9, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 9, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-alaw", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / K\xFCche", "name": "Alaw", "role": "Kochgehilfin \xB7 Br\xFChen, Gem\xFCse & Brot", "areas": ["K\xFCche"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 7, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 7, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-iorath", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / K\xFCche", "name": "Iorath", "role": "Kochgehilfe \xB7 Bratfeuer & Sp\xFClbank", "areas": ["K\xFCche"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 7, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 7, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-ketil", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Sicherheit", "name": "Ketil Svathamar", "role": "Wachf\xFChrer \xB7 T\xFCr & Nachtwache", "areas": ["Sicherheit"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 5.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-gwern", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Sicherheit", "name": "Gwern", "role": "T\xFCrw\xE4chter \xB7 Fr\xFChe Schicht", "areas": ["Sicherheit"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 5.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-rhunel", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Sicherheit", "name": "Rhunel", "role": "Nachtw\xE4chter \xB7 Hof & Hintert\xFCr", "areas": ["Sicherheit"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 5.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-carreg", "label": "", "note": "", "source": "Hierarchie: Die Krumme Kanne / Haustiere", "name": "Carreg", "role": "Ponter \xB7 Cenyrischer Wachhund", "areas": ["Haustiere"], "kind": "animal", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-briwsion", "label": "", "note": "", "source": "Hierarchie: Die Krumme Kanne / Haustiere", "name": "Briwsion", "role": "Cenyric \xB7 Hauskater & M\xE4usef\xE4nger", "areas": ["Haustiere"], "kind": "animal", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }], "channels": [{ "id": "goods-standard-01", "label": "Eintopf des Tages", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 standard-01", "basis": "visits", "quantity": 0.22, "occupancy": 1, "days": 9, "unitCopper": 0.9, "materialRatio": 0.46, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Pro Sch\xFCssel" }, { "id": "goods-standard-08", "label": "Fr\xFChst\xFCcksteller", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 standard-08", "basis": "visits", "quantity": 0.08, "occupancy": 1, "days": 9, "unitCopper": 1.2, "materialRatio": 0.45, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Pro Teller" }, { "id": "goods-gerstenbruehe", "label": "Klare Gerstenbr\xFChe der Heimkehrer", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 gerstenbruehe", "basis": "visits", "quantity": 0.12, "occupancy": 1, "days": 9, "unitCopper": 0.6, "materialRatio": 0.4, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Kleine Portion" }, { "id": "goods-merriks-rindertopf", "label": "Merriks dunkler Rindertopf", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 merriks-rindertopf", "basis": "visits", "quantity": 0.12, "occupancy": 1, "days": 9, "unitCopper": 2.8, "materialRatio": 0.48, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Pro Teller" }, { "id": "goods-hrolfs-schweinebauch", "label": "Hrolfs Met-Schweinebauch", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 hrolfs-schweinebauch", "basis": "visits", "quantity": 0.08, "occupancy": 1, "days": 9, "unitCopper": 3.2, "materialRatio": 0.52, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Pro Teller" }, { "id": "goods-huehnerpastete", "label": "Hafenviertler H\xFChnerpastete", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 huehnerpastete", "basis": "visits", "quantity": 0.12, "occupancy": 1, "days": 9, "unitCopper": 2.4, "materialRatio": 0.48, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Pro Teller" }, { "id": "goods-hirschbraten", "label": "Leitheacher Hirschbraten", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 hirschbraten", "basis": "visits", "quantity": 0.04, "occupancy": 1, "days": 9, "unitCopper": 5.5, "materialRatio": 0.56, "lossRate": 0.08, "maxWeekly": null, "stockUnits": null, "unit": "Pro Teller" }, { "id": "goods-standard-12", "label": "D\xFCnnes gew\xE4. Bier", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 standard-12", "basis": "visits", "quantity": 1, "occupancy": 1, "days": 9, "unitCopper": 0.15, "materialRatio": 0.5, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Pro Krug" }, { "id": "goods-standard-13", "label": "Einfaches Starkbier", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 standard-13", "basis": "visits", "quantity": 0.35, "occupancy": 1, "days": 9, "unitCopper": 0.5, "materialRatio": 0.57, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Pro Krug" }, { "id": "goods-standard-17", "label": "Klosterbier", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 standard-17", "basis": "visits", "quantity": 0.3, "occupancy": 1, "days": 9, "unitCopper": 1, "materialRatio": 0.6, "lossRate": 0.06, "maxWeekly": null, "stockUnits": null, "unit": "Pro Krug" }, { "id": "goods-teyrngarch-brauerzunft-bier-hopfgold", "label": "Hopfgold", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 teyrngarch-brauerzunft-bier-hopfgold", "basis": "visits", "quantity": 0.15, "occupancy": 1, "days": 9, "unitCopper": 1.3, "materialRatio": 0.64, "lossRate": 0.06, "maxWeekly": null, "stockUnits": null, "unit": "0,5 l" }, { "id": "goods-penderyn-brauer-destillierzunft-whisky-rhagorol", "label": "Penderyn \xB7 Rhagorol", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 penderyn-brauer-destillierzunft-whisky-rhagorol", "basis": "visits", "quantity": 0.02, "occupancy": 1, "days": 9, "unitCopper": 6.5, "materialRatio": 0.67, "lossRate": 0.02, "maxWeekly": null, "stockUnits": null, "unit": "4 cl" }, { "id": "service-0", "label": "Ein Bett in der geteilten Kammer", "note": "Annahme: sechs Betten; keine Fr\xFChst\xFCcksleistung im Nachtpreis.", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Ein Bett in der geteilten Kammer", "basis": "capacity", "quantity": 6, "occupancy": 0.6, "days": 9, "unitCopper": 2, "materialRatio": 0.18, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Ein Bett \xB7 eine Person \xB7 eine Nacht" }, { "id": "service-1", "label": "Eine Kammer f\xFCr sich", "note": "Annahme: zwei Einzelkammern; kein doppelt berechnetes Monatszimmer.", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Eine Kammer f\xFCr sich", "basis": "capacity", "quantity": 2, "occupancy": 0.6, "days": 9, "unitCopper": 3, "materialRatio": 0.18, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Kammer \xB7 eine Person \xB7 eine Nacht" }, { "id": "service-2", "label": "Die Drei Eichen", "note": "", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Die Drei Eichen", "basis": "capacity", "quantity": 1, "occupancy": 0.55, "days": 9, "unitCopper": 3.5, "materialRatio": 0.18, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Die ganze Kammer \xB7 bis zwei Personen \xB7 eine Nacht" }, { "id": "service-6", "label": "Das Hinterzimmer f\xFCr die eigene Runde", "note": "", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Das Hinterzimmer f\xFCr die eigene Runde", "basis": "fixed", "quantity": 12, "occupancy": 1, "days": 9, "unitCopper": 2, "materialRatio": 0.05, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Ein Hinterzimmer \xB7 bis drei G\xE4ste \xB7 je Stunde" }, { "id": "service-7", "label": "Ein warmer Zuber", "note": "", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Ein warmer Zuber", "basis": "fixed", "quantity": 8, "occupancy": 1, "days": 9, "unitCopper": 1, "materialRatio": 0.45, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Ein Bad \xB7 eine Person \xB7 nach Termin" }, { "id": "service-8", "label": "Eine kleine W\xE4sche", "note": "", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Eine kleine W\xE4sche", "basis": "fixed", "quantity": 12, "occupancy": 1, "days": 9, "unitCopper": 0.5, "materialRatio": 0.3, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Ein kleines W\xE4scheb\xFCndel \xB7 gew\xF6hnlich ein bis zwei Tage" }], "overheads": [{ "id": "feuer", "label": "K\xFCchenfeuer, Raumw\xE4rme, Talg und Lampen", "note": "", "source": "", "weeklyCopper": 20 }, { "id": "wasser", "label": "Allgemeine Seife, Wasser und Hausreinigung", "note": "", "source": "", "weeklyCopper": 7 }, { "id": "reparatur", "label": "Geschirr, Fasspflege und laufende Reparaturen", "note": "", "source": "", "weeklyCopper": 10 }, { "id": "lieferung", "label": "Boten, Lieferung und Marktg\xE4nge", "note": "", "source": "", "weeklyCopper": 5 }, { "id": "tiere", "label": "Carreg und Briwsion \xB7 Futter und Pflege", "note": "", "source": "", "weeklyCopper": 2 }, { "id": "gebuehr", "label": "Schankrecht und feste Geb\xFChren", "note": "", "source": "", "weeklyCopper": 3 }, { "id": "kleidung", "label": "Dienstw\xE4sche und Arbeitskleidung", "note": "", "source": "", "weeklyCopper": 5 }], "rentWeekly": 16, "levyRate": 0.02, "guildWeekly": 0, "badDebtRate": 0.025, "churchEnabled": false, "churchRate": 0.1, "churchBasis": "surplus", "debt": 1200, "annualInterestRate": 0.08, "principalWeekly": 4, "replacementWeekly": 10, "householdWeekly": 75, "assetValuesKnown": true, "assets": { "cash": 300, "receivables": 60, "building": 6500, "equipment": 900, "inventory": 220 }, "coverage": [{ "id": "wache", "label": "T\xFCr- und Hofwache", "note": "", "source": "", "workerIds": ["person-ketil", "person-gwern", "person-rhunel"], "dailyHours": 18, "shiftHours": 8 }] }, { "id": "celtigerns-letzte-rast", "title": "Celtigerns Letzte Rast", "tier": "Gehobene Tafel und gro\xDFe Herberge", "contextId": "gwynthor", "introduction": "Ein konservativer Rechenbestand von sechzig Kammern, acht Salons und insgesamt sechzig t\xE4tigen Personen. Gute Zutaten, Importweine und aufwendiger Dienst kosten deutlich mehr als in einer gew\xF6hnlichen Hafenkneipe.", "assumptions": ["Testmodell, keine bereits festgelegte Steuer- oder Lohnordnung. Die \xF6rtliche Rechts-, Besitz- und Pachtordnung muss aus dem jeweiligen Weltkontext stammen.", "Kartenpreise stammen aus dem jeweiligen Modul und sind selbst vorl\xE4ufig. Absatz, Einkaufskostens\xE4tze, L\xF6hne, Pacht, Besitzwerte und Kreditbedingungen sind ver\xE4nderbare Annahmen.", "Eine Woche umfasst neun Tage, ein Monat vier Wochen und ein Jahr 52 Wochen. Gesellschaftliche Orientierung: drei Tage Arbeit, ein Tag frei, drei Tage Arbeit, zwei Tage frei. Regul\xE4re Modellstellen rechnen mit sechs Diensttagen; Teilzeit und Ausbildung gesondert. Vertr\xE4ge und Abl\xF6sungen sind Modellannahmen.", "Kopfzahlen sind keine Vollzeitstellen: \xC4ltere Angeh\xF6rige, Kinder und Lehrlinge haben eigene Diensttage. Die Rechnung ersetzt keinen \xFCberschneidungsfreien Dienstplan; Familie und Abl\xF6sungen m\xFCssen tats\xE4chliche Ruhezeiten erm\xF6glichen.", "Geldlohn wird zus\xE4tzlich zu ausgewiesener Kost und einfachem Schlafplatz gezahlt. Kostans\xE4tze sind Einkaufskosten, keine verkauften Restaurantmahlzeiten.", "Der Einkaufsanteil enth\xE4lt Anlieferung und vorgelagerte Einfuhrkosten. Verderb, Fassreste und Bruch erh\xF6hen den Einkauf; \xF6rtliche Boteng\xE4nge stehen gesondert unter Sachkosten.", "2 % auf Einnahmen und 10 % optionaler Kirchenbeitrag sind reine Testans\xE4tze, keine festgelegte Steuerordnung. Pacht und pers\xF6nliche Abgaben werden getrennt gepr\xFCft; eine Weiterverpflichtung des Empf\xE4ngers belastet den urspr\xFCnglichen Zahler nicht automatisch erneut.", "Zinsen sind Aufwand, Tilgung vermindert Schulden. Die Erneuerungsr\xFCcklage wird im Gewinn als Wertverzehr und in der Kasse einmal als gebundenes Geld gezeigt.", "Trinkgeld ist mangels belegter Hausregel nicht eingeplant. Familienentnahmen sind private Verwendung des \xDCberschusses, keine zweite Lohnzahlung.", "Schwache und gute Wochen \xE4ndern die Nachfrage auf 70 % bzw. 125 %. Das sind Szenarien, keine statistischen Vertrauensintervalle; Kalenderhochrechnungen sind Jahresdurchschnitte.", "80 Speisepl\xE4tze sind eine Annahme. Bei 80 % Auslastung und 1,5 Belegungen ergeben sich 864 Restaurantbesuche pro Woche; die Salons werden gesondert genutzt. Das setzt entsprechend zahlungskr\xE4ftige Nachfrage voraus.", "60 t\xE4tige Personen einschlie\xDFlich Inhaber und Ausbildung: alle benannten Dienstposten und erg\xE4nzende anonyme Lohngruppen. Ausdr\xFCcklich freie Einzelstellen bleiben unbesetzt.", "Von genau 60 angenommenen Kammern sind 36 Einzelkammern, 20 Doppelkammern und vier Suiten. 12 Einzel- und vier Doppelkammern sind ausschlie\xDFlich im Monatssegment; dieselbe Kammer wird niemals zweimal vermietet.", "Zimmerpreise enthalten Fr\xFChst\xFCck. Dieses wird weder als zus\xE4tzlicher Umsatz noch als Restaurantgast erfasst; Fr\xFChst\xFCckszutaten, Gastw\xE4sche und Verbrauchsmittel sind im direkten Zimmeraufwand enthalten. Reinigungsl\xF6hne stehen nur in der Lohnliste.", "Bei Importwaren umfasst der Einkaufsanteil Fracht, Zoll und H\xE4ndlerspanne bis zur T\xFCr. H\xF6here Verderb- und Schankverluste bilden frische Spitzenware und angebrochene Weine ab.", "Pacht meint hier den Baugrund, nicht nochmals das seit Jahrhunderten gehaltene Haus. Kredit und Besitzwerte sind offene Modellannahmen. 280 KT private Haushaltsentnahme decken den Vann-Haushalt au\xDFerhalb der separat ausgewiesenen Geldl\xF6hne."], "seats": 80, "turns": 1.5, "occupancy": 0.8, "openDays": 9, "workers": [{ "id": "person-brenn", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Brenn Vann", "role": "Hausoberhaupt \xB7 leitender Inhaber", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 5, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0.5, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-madoc", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Madoc Vann", "role": "Mitinhaber \xB7 Meier und Rechnungen", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 6, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0.5, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-seren", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Seren", "role": "Hausmutter \xB7 Empfang und Festgesellschaften", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 5, "dailyCash": 11.25, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 11.25, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-cadeyrn", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Cadeyrn Vann", "role": "Erster Erbe \xB7 Leitung des Speisebetriebs", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 11.25, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 11.25, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-meleri", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Meleri", "role": "Kontor \xB7 Lieferlisten und Vorr\xE4te", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-aneirin", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Aneirin Vann", "role": "Kontorgehilfe \xB7 Ausbildung zum Gastwirt", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-gwenna", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Gwenna Vann", "role": "Schreiblehrling \xB7 Reservierungsbuch", "areas": ["F\xFChrung"], "kind": "apprentice", "count": 1, "days": 4, "dailyCash": 0.6, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 1.875, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-rhys", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Rhys Vann", "role": "Schreiblehrling \xB7 erste Kontor\xFCbungen", "areas": ["F\xFChrung"], "kind": "apprentice", "count": 1, "days": 2, "dailyCash": 0.12, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 1.875, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-schreiber", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 F\xFChrung", "name": "Freier Platz", "role": "Schreibgehilfe \xB7 Rechnungen", "areas": ["F\xFChrung"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-angharad", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Angharad", "role": "Speisemeisterin \xB7 Tischdienst und Bankette", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 11.25, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 11.25, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-tegwen", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Tegwen", "role": "Erste Kellnerin \xB7 Speisesaal", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-nerys", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Nerys", "role": "Kellnerin \xB7 Salons", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-ffion", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Ffion", "role": "Kellnerin \xB7 Abendtische", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-gareth", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Gareth", "role": "Erster Kellner \xB7 Weinservice", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-ifor", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Ifor", "role": "Kellner \xB7 Speisesaal und Gesellschaften", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-owain", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Owain Vann", "role": "Keller und Importbezug", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-keller", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Ausschank & Tafel", "name": "Freier Platz", "role": "Kellergehilfe", "areas": ["Ausschank & Tafel"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-service", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Ausschank & Tafel", "name": "Freier Platz", "role": "Kellner oder Kellnerin \xB7 weiterer Posten", "areas": ["Ausschank & Tafel"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-schank", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Ausschank & Tafel", "name": "Freier Platz", "role": "Schankwirt \xB7 Ausschank", "areas": ["Ausschank & Tafel"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-edern", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Herberge", "name": "Edern Vann", "role": "Herbergsmeister \xB7 Zimmer und Buchungen", "areas": ["Herberge"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 11.25, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 11.25, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-elowen", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Herberge", "name": "Elowen Maerllys", "role": "Empfang \xB7 Buchungen und Hausleinen", "areas": ["Herberge"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-enid", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Herberge", "name": "Enid Pendrwn", "role": "Empfangsgehilfin \xB7 G\xE4steank\xFCnfte", "areas": ["Herberge"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-lowri", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Herberge", "name": "Lowri", "role": "Hausdame \xB7 Kammern und Hausw\xE4sche", "areas": ["Herberge"], "kind": "employee", "count": 1, "days": 5, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-stube1", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Herberge", "name": "Freier Platz", "role": "Stubenmagd \xB7 unteres Geschoss", "areas": ["Herberge"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-stube2", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Herberge", "name": "Freier Platz", "role": "Stubenmagd \xB7 oberes Geschoss", "areas": ["Herberge"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-waesche", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Herberge", "name": "Freier Platz", "role": "W\xE4schegehilfin", "areas": ["Herberge"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-hausbursche", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Herberge", "name": "Freier Platz", "role": "Hausbursche \xB7 Gep\xE4ck", "areas": ["Herberge"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-cadoc", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / K\xFCche", "name": "Cadoc", "role": "K\xFCchenmeister \xB7 Hausmen\xFC und warme K\xFCche", "areas": ["K\xFCche"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 24, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 24, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-sauce", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 K\xFCche", "name": "Freier Platz", "role": "Koch oder K\xF6chin \xB7 Saucen", "areas": ["K\xFCche"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-fisch", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 K\xFCche", "name": "Freier Platz", "role": "Koch oder K\xF6chin \xB7 Fisch", "areas": ["K\xFCche"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-backen", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 K\xFCche", "name": "Freier Platz", "role": "B\xE4cker oder B\xE4ckerin \xB7 Pasteten und S\xFC\xDFspeisen", "areas": ["K\xFCche"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-kalt", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 K\xFCche", "name": "Freier Platz", "role": "K\xFCchengehilfe \xB7 kalte K\xFCche", "areas": ["K\xFCche"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-spuele", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 K\xFCche", "name": "Freier Platz", "role": "Sp\xFClkraft", "areas": ["K\xFCche"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-emlyn", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Stallungen", "name": "Emlyn", "role": "Stallmeister \xB7 Gastpferde und Kutschen", "areas": ["Stallungen"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 11.25, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 11.25, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-stall1", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Stallungen", "name": "Freier Platz", "role": "Stallknecht \xB7 Gastpferde", "areas": ["Stallungen"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-stall2", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Stallungen", "name": "Freier Platz", "role": "Stallknecht \xB7 Futter und Einstreu", "areas": ["Stallungen"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-kutsche", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Stallungen", "name": "Freier Platz", "role": "Kutscher \xB7 bestellte Fahrten", "areas": ["Stallungen"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-gwilym", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Sicherheit", "name": "Gwilym", "role": "Wachf\xFChrer \xB7 Eingang und Nacht", "areas": ["Sicherheit"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 6.875, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 6.875, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-tor", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Sicherheit", "name": "Freier Platz", "role": "Hauswache \xB7 Eingang", "areas": ["Sicherheit"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-nacht", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Sicherheit", "name": "Freier Platz", "role": "Hauswache \xB7 Nacht", "areas": ["Sicherheit"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-hof", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Sicherheit", "name": "Freier Platz", "role": "Hauswache \xB7 Lieferhof", "areas": ["Sicherheit"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "anonymous-tafel", "label": "", "note": "Erg\xE4nzende bestehende Belegschaft gem\xE4\xDF Hausangabe von insgesamt etwa 60 t\xE4tigen Personen; keine Besetzung ausdr\xFCcklich freier Stellen.", "source": "Hausangabe und Nutzervorgabe vom 19. Oktober 2026", "name": "Nicht einzeln benannte Besch\xE4ftigte", "role": "Weiterer Tischdienst und Ausschank", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 10, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": true, "salesShare": 0, "salesChannelIds": [] }, { "id": "anonymous-haus", "label": "", "note": "Erg\xE4nzende bestehende Belegschaft gem\xE4\xDF Hausangabe von insgesamt etwa 60 t\xE4tigen Personen; keine Besetzung ausdr\xFCcklich freier Stellen.", "source": "Hausangabe und Nutzervorgabe vom 19. Oktober 2026", "name": "Nicht einzeln benannte Besch\xE4ftigte", "role": "Weiterer Kammer-, Wasch- und Reinigungsdienst", "areas": ["Herberge"], "kind": "employee", "count": 12, "days": 6, "dailyCash": 3.75, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 3.75, "ownerShare": 0, "anonymous": true, "salesShare": 0, "salesChannelIds": [] }, { "id": "anonymous-kueche", "label": "", "note": "Erg\xE4nzende bestehende Belegschaft gem\xE4\xDF Hausangabe von insgesamt etwa 60 t\xE4tigen Personen; keine Besetzung ausdr\xFCcklich freier Stellen.", "source": "Hausangabe und Nutzervorgabe vom 19. Oktober 2026", "name": "Nicht einzeln benannte Besch\xE4ftigte", "role": "Weitere K\xFCche, Vorr\xE4te und Sp\xFCle", "areas": ["K\xFCche"], "kind": "employee", "count": 8, "days": 6, "dailyCash": 8.75, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 8.75, "ownerShare": 0, "anonymous": true, "salesShare": 0, "salesChannelIds": [] }, { "id": "anonymous-hof", "label": "", "note": "Erg\xE4nzende bestehende Belegschaft gem\xE4\xDF Hausangabe von insgesamt etwa 60 t\xE4tigen Personen; keine Besetzung ausdr\xFCcklich freier Stellen.", "source": "Hausangabe und Nutzervorgabe vom 19. Oktober 2026", "name": "Nicht einzeln benannte Besch\xE4ftigte", "role": "Weiterer Hof-, Stall- und Lieferdienst", "areas": ["Stallungen"], "kind": "employee", "count": 4, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": true, "salesShare": 0, "salesChannelIds": [] }, { "id": "anonymous-wache", "label": "", "note": "Erg\xE4nzende bestehende Belegschaft gem\xE4\xDF Hausangabe von insgesamt etwa 60 t\xE4tigen Personen; keine Besetzung ausdr\xFCcklich freier Stellen.", "source": "Hausangabe und Nutzervorgabe vom 19. Oktober 2026", "name": "Nicht einzeln benannte Besch\xE4ftigte", "role": "Weitere Wachleute und Abl\xF6sung", "areas": ["Sicherheit"], "kind": "employee", "count": 4, "days": 6, "dailyCash": 6.875, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 6.875, "ownerShare": 0, "anonymous": true, "salesShare": 0, "salesChannelIds": [] }], "channels": [{ "id": "goods-haus-lauchbruehe", "label": "Lauchbr\xFChe nach Art des Hauses", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-lauchbruehe", "basis": "visits", "quantity": 0.2, "occupancy": 1, "days": 9, "unitCopper": 8, "materialRatio": 0.52, "lossRate": 0.08, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-wildpastete", "label": "Wildpastete mit Birne und Senf", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-wildpastete", "basis": "visits", "quantity": 0.18, "occupancy": 1, "days": 9, "unitCopper": 16, "materialRatio": 0.59, "lossRate": 0.08, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-ziegenkaese", "label": "Gebackener Ziegenk\xE4se mit Honig", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-ziegenkaese", "basis": "visits", "quantity": 0.12, "occupancy": 1, "days": 9, "unitCopper": 12, "materialRatio": 0.57, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-lammkeule", "label": "Lammkeule mit Lauch und Minze", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-lammkeule", "basis": "visits", "quantity": 0.2, "occupancy": 1, "days": 9, "unitCopper": 38, "materialRatio": 0.59, "lossRate": 0.1, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-rind-ale", "label": "Rind in dunklem Ale", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-rind-ale", "basis": "visits", "quantity": 0.2, "occupancy": 1, "days": 9, "unitCopper": 34, "materialRatio": 0.59, "lossRate": 0.1, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-forelle", "label": "Forelle in Kr\xE4uterbutter", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-forelle", "basis": "visits", "quantity": 0.18, "occupancy": 1, "days": 9, "unitCopper": 32, "materialRatio": 0.62, "lossRate": 0.12, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-hirschruecken", "label": "Hirschr\xFCcken mit Wacholder", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-hirschruecken", "basis": "visits", "quantity": 0.15, "occupancy": 1, "days": 9, "unitCopper": 48, "materialRatio": 0.64, "lossRate": 0.1, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-apfeltarte", "label": "Warme Apfeltarte", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-apfeltarte", "basis": "visits", "quantity": 0.3, "occupancy": 1, "days": 9, "unitCopper": 12, "materialRatio": 0.5, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-weinlaub-1734", "label": "Weinlaub \xB7 Jahrgang 1734", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 weinlaub-1734", "basis": "visits", "quantity": 0.75, "occupancy": 1, "days": 9, "unitCopper": 10, "materialRatio": 0.67, "lossRate": 0.06, "maxWeekly": null, "stockUnits": null, "unit": "0,15 l" }, { "id": "goods-weissmann-weisswein", "label": "Weissmann \xB7 Wei\xDFwein", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 weissmann-weisswein", "basis": "visits", "quantity": 0.5, "occupancy": 1, "days": 9, "unitCopper": 8, "materialRatio": 0.67, "lossRate": 0.06, "maxWeekly": null, "stockUnits": null, "unit": "0,15 l" }, { "id": "goods-import-penderyn-brauer-destillierzunft-whisky-penderyn", "label": "Penderyn", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 import-penderyn-brauer-destillierzunft-whisky-penderyn", "basis": "visits", "quantity": 0.08, "occupancy": 1, "days": 9, "unitCopper": 12, "materialRatio": 0.7, "lossRate": 0.02, "maxWeekly": null, "stockUnits": null, "unit": "4 cl" }, { "id": "service-0", "label": "Einzelkammer", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Einzelkammer", "basis": "capacity", "quantity": 24, "occupancy": 0.45, "days": 9, "unitCopper": 12, "materialRatio": 0.23, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Person \xB7 eine Nacht" }, { "id": "service-3", "label": "Monats-Einzelkammern \xB7 anteilig je Nacht", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Einzelkammer f\xFCr einen Hausmonat", "basis": "capacity", "quantity": 12, "occupancy": 0.7, "days": 9, "unitCopper": 11, "materialRatio": 0.22, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Person \xB7 36 N\xE4chte" }, { "id": "service-1", "label": "Doppelkammer", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Doppelkammer", "basis": "capacity", "quantity": 16, "occupancy": 0.4, "days": 9, "unitCopper": 20, "materialRatio": 0.26, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Zwei Personen \xB7 eine Nacht" }, { "id": "service-4", "label": "Monats-Doppelkammern \xB7 anteilig je Nacht", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Doppelkammer f\xFCr einen Hausmonat", "basis": "capacity", "quantity": 4, "occupancy": 0.65, "days": 9, "unitCopper": 18.333333333333332, "materialRatio": 0.24, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Zwei Personen \xB7 36 N\xE4chte" }, { "id": "service-2", "label": "Suite Abendstern", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Suite Abendstern", "basis": "capacity", "quantity": 4, "occupancy": 0.3, "days": 9, "unitCopper": 48, "materialRatio": 0.3, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Bis zu zwei Personen \xB7 eine Nacht" }, { "id": "service-5", "label": "Gastpferd im Stall", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Gastpferd im Stall", "basis": "capacity", "quantity": 18, "occupancy": 0.45, "days": 9, "unitCopper": 4, "materialRatio": 0.5, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Ein Pferd \xB7 eine Nacht" }, { "id": "service-6", "label": "Kutschenplatz im Hof", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Kutschenplatz im Hof", "basis": "capacity", "quantity": 4, "occupancy": 0.4, "days": 9, "unitCopper": 3, "materialRatio": 0.12, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Kutsche \xB7 eine Nacht" }, { "id": "service-7", "label": "Privatsalon Gr\xFCne Laube", "note": "Vier Salonabende pro Woche, getrennt vom Bankett- und Restaurantabsatz.", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Privatsalon Gr\xFCne Laube", "basis": "fixed", "quantity": 4, "occupancy": 1, "days": 9, "unitCopper": 36, "materialRatio": 0.12, "lossRate": 0, "maxWeekly": 72, "stockUnits": null, "unit": "Bis zu sechs G\xE4ste \xB7 ein Abend" }, { "id": "service-8", "label": "Bankett des Hauses", "note": "Zwei vorbestellte Gesellschaften mit zw\xF6lf G\xE4sten; nicht zus\xE4tzlich im Restaurantkorb gez\xE4hlt. 78 KT pro Person.", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Bankett des Hauses", "basis": "fixed", "quantity": 24, "occupancy": 1, "days": 9, "unitCopper": 78, "materialRatio": 0.6, "lossRate": 0, "maxWeekly": 48, "stockUnits": null, "unit": "Ab sechs G\xE4sten \xB7 pro Person" }, { "id": "service-9", "label": "Weinbegleitung zur Tafel", "note": "F\xFCr einen Teil der Bankettg\xE4ste; diese Gl\xE4ser sind nicht im Restaurantkorb enthalten.", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Weinbegleitung zur Tafel", "basis": "fixed", "quantity": 12, "occupancy": 1, "days": 9, "unitCopper": 24, "materialRatio": 0.68, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Person \xB7 drei kleine Gl\xE4ser" }, { "id": "service-10", "label": "Warmes Bad", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Warmes Bad", "basis": "fixed", "quantity": 18, "occupancy": 1, "days": 9, "unitCopper": 6, "materialRatio": 0.4, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Person \xB7 ein Bad" }, { "id": "service-11", "label": "G\xE4stew\xE4sche", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 G\xE4stew\xE4sche", "basis": "fixed", "quantity": 16, "occupancy": 1, "days": 9, "unitCopper": 4, "materialRatio": 0.3, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Bis zu f\xFCnf einfache St\xFCcke" }], "overheads": [{ "id": "feuer", "label": "Grundw\xE4rme, K\xFCchenfeuer, Kerzen und Lampen", "note": "", "source": "", "weeklyCopper": 135 }, { "id": "haus", "label": "Hausreinigung, Sch\xE4dlingsvorsorge und Grundw\xE4sche", "note": "", "source": "", "weeklyCopper": 50 }, { "id": "reparatur", "label": "Laufende Geb\xE4ude-, Geschirr- und Mobiliarreparaturen", "note": "", "source": "", "weeklyCopper": 80 }, { "id": "lieferung", "label": "\xD6rtliche Lieferannahme, Kontor und Boteng\xE4nge", "note": "", "source": "", "weeklyCopper": 35 }, { "id": "kleidung", "label": "Dienstkleidung und Pr\xE4sentation", "note": "", "source": "", "weeklyCopper": 30 }, { "id": "gebuehr", "label": "Schank-, Herbergs- und feste Stadtgeb\xFChren", "note": "", "source": "", "weeklyCopper": 25 }, { "id": "feste", "label": "Zus\xE4tzliche Aushilfen f\xFCr gro\xDFe Gesellschaften", "note": "", "source": "", "weeklyCopper": 70 }], "rentWeekly": 60, "levyRate": 0.02, "guildWeekly": 0, "badDebtRate": 0.015, "churchEnabled": false, "churchRate": 0.1, "churchBasis": "surplus", "debt": 18e3, "annualInterestRate": 0.08, "principalWeekly": 60, "replacementWeekly": 180, "householdWeekly": 280, "assetValuesKnown": true, "assets": { "cash": 12500, "receivables": 4200, "building": 85e4, "equipment": 65e3, "inventory": 16e3 }, "coverage": [] }];
+  var ECONOMY_EXAMPLES = [{ "id": "gwynthor-zum-kleinen-durst", "title": "Zum Kleinen Durst", "tier": "Knapp und verschuldet", "contextId": "gwynthor", "introduction": "Eine einzige angestellte Magd, f\xFCnf mitarbeitende Familienangeh\xF6rige, zwanzig Pl\xE4tze und keine Mietzimmer. Der Betrieb kann seine T\xFCr offen halten, ohne der Familie angemessene L\xF6hne zu erwirtschaften.", "assumptions": ["Testmodell, keine bereits festgelegte Steuer- oder Lohnordnung. Die \xF6rtliche Rechts-, Besitz- und Pachtordnung muss aus dem jeweiligen Weltkontext stammen.", "Kartenpreise stammen aus dem jeweiligen Modul und sind selbst vorl\xE4ufig. Absatz, Einkaufskostens\xE4tze, L\xF6hne, Pacht, Besitzwerte und Kreditbedingungen sind ver\xE4nderbare Annahmen.", "Eine Woche umfasst neun Tage, ein Monat vier Wochen und ein Jahr 52 Wochen. Gesellschaftliche Orientierung: drei Tage Arbeit, ein Tag frei, drei Tage Arbeit, zwei Tage frei. Regul\xE4re Modellstellen rechnen mit sechs Diensttagen; Teilzeit und Ausbildung gesondert. Vertr\xE4ge und Abl\xF6sungen sind Modellannahmen.", "Kopfzahlen sind keine Vollzeitstellen: \xC4ltere Angeh\xF6rige, Kinder und Lehrlinge haben eigene Diensttage. Die Rechnung ersetzt keinen \xFCberschneidungsfreien Dienstplan; Familie und Abl\xF6sungen m\xFCssen tats\xE4chliche Ruhezeiten erm\xF6glichen.", "Geldlohn wird zus\xE4tzlich zu ausgewiesener Kost und einfachem Schlafplatz gezahlt. Kostans\xE4tze sind Einkaufskosten, keine verkauften Restaurantmahlzeiten.", "Der Einkaufsanteil enth\xE4lt Anlieferung und vorgelagerte Einfuhrkosten. Verderb, Fassreste und Bruch erh\xF6hen den Einkauf; \xF6rtliche Boteng\xE4nge stehen gesondert unter Sachkosten.", "2 % auf Einnahmen und 10 % optionaler Kirchenbeitrag sind reine Testans\xE4tze, keine festgelegte Steuerordnung. Pacht und pers\xF6nliche Abgaben werden getrennt gepr\xFCft; eine Weiterverpflichtung des Empf\xE4ngers belastet den urspr\xFCnglichen Zahler nicht automatisch erneut.", "Zinsen sind Aufwand, Tilgung vermindert Schulden. Die Erneuerungsr\xFCcklage wird im Gewinn als Wertverzehr und in der Kasse einmal als gebundenes Geld gezeigt.", "Trinkgeld ist mangels belegter Hausregel nicht eingeplant. Familienentnahmen sind private Verwendung des \xDCberschusses, keine zweite Lohnzahlung.", "Schwache und gute Wochen \xE4ndern die Nachfrage auf 70 % bzw. 125 %. Das sind Szenarien, keine statistischen Vertrauensintervalle; Kalenderhochrechnungen sind Jahresdurchschnitte.", "192 Besuche pro gew\xF6hnlicher Woche: 20 Pl\xE4tze \xD7 1,5 Belegungen \xD7 80 % \xD7 8 \xD6ffnungstage. Besuche sind keine unterschiedlichen Personen. Gute Auslastung garantiert keine angemessene Verg\xFCtung aller Familienarbeit.", "Annahme: 900 KT Restschuld zu 8 % pro Jahr. Der genaue Schuldenbetrag ist nicht \xFCberliefert. Haus und Einrichtung werden als bescheidener Besitz, der Baugrund als gepachtet gerechnet.", "Das private Wochenbudget von 24 KT versorgt f\xFCnf Familienangeh\xF6rige; Carys erh\xE4lt gesonderte Kost. Geldbetr\xE4ge f\xFCr Nia, Meleri und Dewi sind geringe Hausverg\xFCtungen, keine markt\xFCblichen vollen L\xF6hne."], "seats": 20, "turns": 1.5, "occupancy": 0.8, "openDays": 8, "workers": [{ "id": "person-efa", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Zum Kleinen Durst / F\xFChrung", "name": "Efa", "role": "Witwe und Mitinhaberin \xB7 Kasse und Haus", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 3, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0.25, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-iorwerth", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Zum Kleinen Durst / F\xFChrung", "name": "Iorwerth Rhwyd", "role": "Mitinhaber \xB7 Tresen und Einkauf", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 6, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0.75, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-nia", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Zum Kleinen Durst / K\xFCche und Schank", "name": "Nia", "role": "Iorwerths Gemahlin \xB7 K\xFCche", "areas": ["K\xFCche und Schank"], "kind": "family", "count": 1, "days": 6, "dailyCash": 0.2, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 7, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-meleri", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Zum Kleinen Durst / K\xFCche und Schank", "name": "Meleri Rhwyd", "role": "Schwester \xB7 Bedienung", "areas": ["K\xFCche und Schank"], "kind": "family", "count": 1, "days": 6, "dailyCash": 0.15, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-carys", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Zum Kleinen Durst / Hausdienst und Kaminplatz", "name": "Carys", "role": "Magd \xB7 Reinigung, W\xE4sche und schwere Handgriffe", "areas": ["Hausdienst und Kaminplatz"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-dewi", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Zum Kleinen Durst / Hausdienst und Kaminplatz", "name": "Dewi Rhwyd", "role": "Hausbursche \xB7 hilft \xFCberall", "areas": ["Hausdienst und Kaminplatz"], "kind": "apprentice", "count": 1, "days": 4, "dailyCash": 0.08, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-bram", "label": "", "note": "", "source": "Hierarchie: Zum Kleinen Durst / Hausdienst und Kaminplatz", "name": "Bram", "role": "Alter Wachhund \xB7 meist am Kamin", "areas": ["Hausdienst und Kaminplatz"], "kind": "animal", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }], "channels": [{ "id": "goods-matrosenhappen", "label": "Matrosenhappen", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 matrosenhappen", "basis": "visits", "quantity": 0.2, "occupancy": 1, "days": 9, "unitCopper": 0.4, "materialRatio": 0.48, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Eine Portion" }, { "id": "goods-fischgerstentopf", "label": "Fisch-Gerstentopf", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 fischgerstentopf", "basis": "visits", "quantity": 0.27, "occupancy": 1, "days": 9, "unitCopper": 0.9, "materialRatio": 0.5, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Eine Portion" }, { "id": "goods-hafensuppe", "label": "Klare Hafensuppe", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 hafensuppe", "basis": "visits", "quantity": 0.22, "occupancy": 1, "days": 9, "unitCopper": 0.6, "materialRatio": 0.4, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Eine Portion" }, { "id": "goods-ganzer-hering", "label": "Ganzer Hering mit Wurzeln", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 ganzer-hering", "basis": "visits", "quantity": 0.12, "occupancy": 1, "days": 9, "unitCopper": 1.2, "materialRatio": 0.6, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Eine Portion" }, { "id": "goods-monatsfang", "label": "Der gute Fang des Monats", "note": "Annahme: h\xF6chstens 16 Portionen im Monat, auf vier Wochen gemittelt.", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 monatsfang", "basis": "visits", "quantity": 0.04, "occupancy": 1, "days": 9, "unitCopper": 2.5, "materialRatio": 0.65, "lossRate": 0.08, "maxWeekly": 4, "stockUnits": null, "unit": "Eine Portion" }, { "id": "goods-duennbier", "label": "D\xFCnnbier", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 duennbier", "basis": "visits", "quantity": 1.4, "occupancy": 1, "days": 9, "unitCopper": 0.3, "materialRatio": 0.5, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Ein Krug" }, { "id": "goods-klosterbier", "label": "Klosterbier", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 klosterbier", "basis": "visits", "quantity": 0.45, "occupancy": 1, "days": 9, "unitCopper": 1, "materialRatio": 0.62, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Ein Krug" }, { "id": "goods-wasser", "label": "Wasser", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 wasser", "basis": "visits", "quantity": 0.15, "occupancy": 1, "days": 9, "unitCopper": 0.03, "materialRatio": 0.15, "lossRate": 0.02, "maxWeekly": null, "stockUnits": null, "unit": "Ein Becher" }, { "id": "goods-branntwein", "label": "Einfacher Branntwein", "note": "", "source": "Zum Kleinen Durst \xB7 G\xFCterregister \xB7 branntwein", "basis": "visits", "quantity": 0.08, "occupancy": 1, "days": 9, "unitCopper": 1, "materialRatio": 0.6, "lossRate": 0.03, "maxWeekly": null, "stockUnits": null, "unit": "Ein kleines Glas" }], "overheads": [{ "id": "feuer", "label": "Brennholz und Talglicht", "note": "", "source": "", "weeklyCopper": 6 }, { "id": "wasser", "label": "Wassertragen, Seife und W\xE4sche", "note": "", "source": "", "weeklyCopper": 2.5 }, { "id": "reparatur", "label": "Kleine Reparaturen und zerbrochenes Geschirr", "note": "", "source": "", "weeklyCopper": 2 }, { "id": "lieferung", "label": "\xD6rtliche Boteng\xE4nge und Hafenlasten", "note": "", "source": "", "weeklyCopper": 1.5 }, { "id": "bram", "label": "Bram \xB7 Futter und Pflege", "note": "", "source": "", "weeklyCopper": 0.8 }, { "id": "gebuehr", "label": "Schankrecht und kleine feste Geb\xFChren", "note": "", "source": "", "weeklyCopper": 1 }], "rentWeekly": 5, "levyRate": 0.02, "guildWeekly": 0, "badDebtRate": 0.01, "churchEnabled": false, "churchRate": 0.1, "churchBasis": "surplus", "debt": 900, "annualInterestRate": 0.08, "principalWeekly": 1, "replacementWeekly": 2, "householdWeekly": 24, "assetValuesKnown": true, "assets": { "cash": 12, "receivables": 6, "building": 500, "equipment": 90, "inventory": 22 }, "coverage": [{ "id": "haushilfe", "label": "Reinigung und Hausarbeit", "note": "", "source": "", "workerIds": ["person-carys"], "dailyHours": 6, "shiftHours": 8 }] }, { "id": "modul-1781474092957", "title": "Die Krumme Kanne", "tier": "Solider Familienbetrieb", "contextId": "gwynthor", "introduction": "Drei Inhaberfamilien, K\xFCche, Zimmerdienst und eine kleine Hauswache. Alle tats\xE4chlich in der Hierarchie gef\xFChrten Menschen und Tiere werden ber\xFCcksichtigt; doppelte Aufgaben erzeugen keine doppelten L\xF6hne.", "assumptions": ["Testmodell, keine bereits festgelegte Steuer- oder Lohnordnung. Die \xF6rtliche Rechts-, Besitz- und Pachtordnung muss aus dem jeweiligen Weltkontext stammen.", "Kartenpreise stammen aus dem jeweiligen Modul und sind selbst vorl\xE4ufig. Absatz, Einkaufskostens\xE4tze, L\xF6hne, Pacht, Besitzwerte und Kreditbedingungen sind ver\xE4nderbare Annahmen.", "Eine Woche umfasst neun Tage, ein Monat vier Wochen und ein Jahr 52 Wochen. Gesellschaftliche Orientierung: drei Tage Arbeit, ein Tag frei, drei Tage Arbeit, zwei Tage frei. Regul\xE4re Modellstellen rechnen mit sechs Diensttagen; Teilzeit und Ausbildung gesondert. Vertr\xE4ge und Abl\xF6sungen sind Modellannahmen.", "Kopfzahlen sind keine Vollzeitstellen: \xC4ltere Angeh\xF6rige, Kinder und Lehrlinge haben eigene Diensttage. Die Rechnung ersetzt keinen \xFCberschneidungsfreien Dienstplan; Familie und Abl\xF6sungen m\xFCssen tats\xE4chliche Ruhezeiten erm\xF6glichen.", "Geldlohn wird zus\xE4tzlich zu ausgewiesener Kost und einfachem Schlafplatz gezahlt. Kostans\xE4tze sind Einkaufskosten, keine verkauften Restaurantmahlzeiten.", "Der Einkaufsanteil enth\xE4lt Anlieferung und vorgelagerte Einfuhrkosten. Verderb, Fassreste und Bruch erh\xF6hen den Einkauf; \xF6rtliche Boteng\xE4nge stehen gesondert unter Sachkosten.", "2 % auf Einnahmen und 10 % optionaler Kirchenbeitrag sind reine Testans\xE4tze, keine festgelegte Steuerordnung. Pacht und pers\xF6nliche Abgaben werden getrennt gepr\xFCft; eine Weiterverpflichtung des Empf\xE4ngers belastet den urspr\xFCnglichen Zahler nicht automatisch erneut.", "Zinsen sind Aufwand, Tilgung vermindert Schulden. Die Erneuerungsr\xFCcklage wird im Gewinn als Wertverzehr und in der Kasse einmal als gebundenes Geld gezeigt.", "Trinkgeld ist mangels belegter Hausregel nicht eingeplant. Familienentnahmen sind private Verwendung des \xDCberschusses, keine zweite Lohnzahlung.", "Schwache und gute Wochen \xE4ndern die Nachfrage auf 70 % bzw. 125 %. Das sind Szenarien, keine statistischen Vertrauensintervalle; Kalenderhochrechnungen sind Jahresdurchschnitte.", "864 Besuche pro gew\xF6hnlicher Woche: 40 Pl\xE4tze \xD7 3 Belegungen \xD7 80 % \xD7 9 \xD6ffnungstage. Dies verteilt sich \xFCber den Tag; tats\xE4chliche Laufkundschaft und Sitzzeiten bleiben zu pr\xFCfen.", "Nur die Zwei-Bett-Kammer ist konkret beschrieben; sechs geteilte Betten und zwei weitere Einzelkammern sind offen gekennzeichnete Kapazit\xE4tsannahmen.", "Keine zus\xE4tzliche Monatszimmer-Nachfrage eingeplant. Die Nachtpreise werden nicht zugleich mit einer Monatsmiete f\xFCr dieselben Betten angesetzt.", "2,5 % der Zechen werden als endg\xFCltig erlassen oder uneinbringlich angenommen. Reine Stundungen bleiben Forderungen und sind kein endg\xFCltiger Verlust; ihr Bestand ist bei den Verm\xF6genswerten ausgewiesen.", "Die L\xF6hne von Eirian, Mair, Celyn und weiteren angestellten Verwandten werden regul\xE4r bezahlt. 75 KT privates Haushaltsbudget versorgen die drei Inhaber und die sechs Kinder; die ausgewiesene Personalkost wird nicht nochmals berechnet.", "Caradog f\xE4hrt auf der Tiefenwyrm und steht nicht in der Diensthierarchie; er erzeugt hier keinen Personalaufwand."], "seats": 40, "turns": 3, "occupancy": 0.8, "openDays": 9, "workers": [{ "id": "person-merrik", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Merrik Trevoryn", "role": "Mitinhaber \xB7 Ortskontakte", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 6, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0.3333333333333333, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-hrolf", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Hrolf Svathamar", "role": "Mitinhaber \xB7 Hausfrieden", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 6, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0.3333333333333333, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-aedan", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Aedan Dubhdarach", "role": "Mitinhaber \xB7 Einkauf & G\xE4ste", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 6, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 4.5, "ownerShare": 0.3333333333333333, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-eirian", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Eirian Trevoryn", "role": "Hausv\xF6gtin \xB7 Personal & Dienstpl\xE4ne", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 4.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-mair", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Mair", "role": "Rechnungsf\xFChrerin \xB7 Kasse & G\xE4stebuch", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 4.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-celyn", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung \xB7 Zimmer & Versorgung", "name": "Celyn", "role": "Vorratsmeisterin \xB7 Vorr\xE4te & W\xE4sche", "areas": ["F\xFChrung", "Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 9, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 9, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-gorwyst", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Gorwyst", "role": "Meier \xB7 Hof, F\xE4sser & Reparaturen", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 4.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-neifion", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / F\xFChrung", "name": "Neifion Dubhdarach", "role": "Schreiberlehrling", "areas": ["F\xFChrung"], "kind": "apprentice", "count": 1, "days": 4, "dailyCash": 0.2, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 1.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-elidyr", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Elidyr Trevoryn", "role": "Schankwirtsmeister \xB7 Tresen & Empfang", "areas": ["Ausschank"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 9, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 9, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-delyth", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Delyth", "role": "Erste Schankmagd \xB7 Tischdienst", "areas": ["Ausschank"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-tesni", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Tesni", "role": "Schankmagd \xB7 Kr\xFCge & Tische", "areas": ["Ausschank"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-tangwystl", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Tangwystl", "role": "Schankmagd \xB7 Abendtische", "areas": ["Ausschank"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-fintan", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Fintan", "role": "Schankknecht \xB7 Speisen & Abenddienst", "areas": ["Ausschank"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 4.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-styr", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / Ausschank", "name": "Styr Svathamar", "role": "Schanklehrling", "areas": ["Ausschank"], "kind": "apprentice", "count": 1, "days": 4, "dailyCash": 0.25, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 1.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-runa", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Runa Svathamar", "role": "Hausmeisterin \xB7 Zimmer & Kammern", "areas": ["Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 9, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 9, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-awenna", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Awenna", "role": "Zimmermagd \xB7 Obere Kammern", "areas": ["Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-llinos", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Llinos Celynfor", "role": "Hausmagd \xB7 Wasser & Lampen", "areas": ["Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-heilyn", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Heilyn", "role": "Hausbursche \xB7 Holz, Wasser & Boteng\xE4nge", "areas": ["Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 3, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 3, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-nestwen", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Nestwen Trevoryn", "role": "W\xE4scheh\xFCterin \xB7 Flickstube", "areas": ["Zimmer & Versorgung"], "kind": "employee", "count": 1, "days": 3, "dailyCash": 4.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 4.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-cadri", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Cadri Trevoryn", "role": "Hauskind \xB7 Kleine Werkstatt", "areas": ["Zimmer & Versorgung"], "kind": "dependent", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-heledd", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Heledd Svathamar", "role": "Hauskind \xB7 Tischblumen", "areas": ["Zimmer & Versorgung"], "kind": "dependent", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-eirlys", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Eirlys Dubhdarach", "role": "Hauskind \xB7 Geschichtenh\xF6rerin", "areas": ["Zimmer & Versorgung"], "kind": "dependent", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-enlli", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Die Krumme Kanne / Zimmer & Versorgung", "name": "Enlli Trevoryn", "role": "Hauskind \xB7 Katerfreundin", "areas": ["Zimmer & Versorgung"], "kind": "dependent", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-tadhg", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / K\xFCche", "name": "Tadhg", "role": "Meisterkoch \xB7 Herd & Speisekarte", "areas": ["K\xFCche"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 9, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 9, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-alaw", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / K\xFCche", "name": "Alaw", "role": "Kochgehilfin \xB7 Br\xFChen, Gem\xFCse & Brot", "areas": ["K\xFCche"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 7, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 7, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-iorath", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / K\xFCche", "name": "Iorath", "role": "Kochgehilfe \xB7 Bratfeuer & Sp\xFClbank", "areas": ["K\xFCche"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 7, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 7, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-ketil", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Sicherheit", "name": "Ketil Svathamar", "role": "Wachf\xFChrer \xB7 T\xFCr & Nachtwache", "areas": ["Sicherheit"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 5.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-gwern", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Sicherheit", "name": "Gwern", "role": "T\xFCrw\xE4chter \xB7 Fr\xFChe Schicht", "areas": ["Sicherheit"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 5.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-rhunel", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Die Krumme Kanne / Sicherheit", "name": "Rhunel", "role": "Nachtw\xE4chter \xB7 Hof & Hintert\xFCr", "areas": ["Sicherheit"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.5, "boardDays": 9, "boardDaily": 0.5, "lodgingWeekly": 1, "fairDaily": 5.5, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-carreg", "label": "", "note": "", "source": "Hierarchie: Die Krumme Kanne / Haustiere", "name": "Carreg", "role": "Ponter \xB7 Cenyrischer Wachhund", "areas": ["Haustiere"], "kind": "animal", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-briwsion", "label": "", "note": "", "source": "Hierarchie: Die Krumme Kanne / Haustiere", "name": "Briwsion", "role": "Cenyric \xB7 Hauskater & M\xE4usef\xE4nger", "areas": ["Haustiere"], "kind": "animal", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }], "channels": [{ "id": "goods-standard-01", "label": "Eintopf des Tages", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 standard-01", "basis": "visits", "quantity": 0.22, "occupancy": 1, "days": 9, "unitCopper": 0.9, "materialRatio": 0.46, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Pro Sch\xFCssel" }, { "id": "goods-standard-08", "label": "Fr\xFChst\xFCcksteller", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 standard-08", "basis": "visits", "quantity": 0.08, "occupancy": 1, "days": 9, "unitCopper": 1.2, "materialRatio": 0.45, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Pro Teller" }, { "id": "goods-gerstenbruehe", "label": "Klare Gerstenbr\xFChe der Heimkehrer", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 gerstenbruehe", "basis": "visits", "quantity": 0.12, "occupancy": 1, "days": 9, "unitCopper": 0.6, "materialRatio": 0.4, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Kleine Portion" }, { "id": "goods-merriks-rindertopf", "label": "Merriks dunkler Rindertopf", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 merriks-rindertopf", "basis": "visits", "quantity": 0.12, "occupancy": 1, "days": 9, "unitCopper": 2.8, "materialRatio": 0.48, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Pro Teller" }, { "id": "goods-hrolfs-schweinebauch", "label": "Hrolfs Met-Schweinebauch", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 hrolfs-schweinebauch", "basis": "visits", "quantity": 0.08, "occupancy": 1, "days": 9, "unitCopper": 3.2, "materialRatio": 0.52, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Pro Teller" }, { "id": "goods-huehnerpastete", "label": "Hafenviertler H\xFChnerpastete", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 huehnerpastete", "basis": "visits", "quantity": 0.12, "occupancy": 1, "days": 9, "unitCopper": 2.4, "materialRatio": 0.48, "lossRate": 0.05, "maxWeekly": null, "stockUnits": null, "unit": "Pro Teller" }, { "id": "goods-hirschbraten", "label": "Leitheacher Hirschbraten", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 hirschbraten", "basis": "visits", "quantity": 0.04, "occupancy": 1, "days": 9, "unitCopper": 5.5, "materialRatio": 0.56, "lossRate": 0.08, "maxWeekly": null, "stockUnits": null, "unit": "Pro Teller" }, { "id": "goods-standard-12", "label": "D\xFCnnes gew\xE4. Bier", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 standard-12", "basis": "visits", "quantity": 1, "occupancy": 1, "days": 9, "unitCopper": 0.15, "materialRatio": 0.5, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Pro Krug" }, { "id": "goods-standard-13", "label": "Einfaches Starkbier", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 standard-13", "basis": "visits", "quantity": 0.35, "occupancy": 1, "days": 9, "unitCopper": 0.5, "materialRatio": 0.57, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Pro Krug" }, { "id": "goods-standard-17", "label": "Klosterbier", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 standard-17", "basis": "visits", "quantity": 0.3, "occupancy": 1, "days": 9, "unitCopper": 1, "materialRatio": 0.6, "lossRate": 0.06, "maxWeekly": null, "stockUnits": null, "unit": "Pro Krug" }, { "id": "goods-teyrngarch-brauerzunft-bier-hopfgold", "label": "Hopfgold", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 teyrngarch-brauerzunft-bier-hopfgold", "basis": "visits", "quantity": 0.15, "occupancy": 1, "days": 9, "unitCopper": 1.3, "materialRatio": 0.64, "lossRate": 0.06, "maxWeekly": null, "stockUnits": null, "unit": "0,5 l" }, { "id": "goods-penderyn-brauer-destillierzunft-whisky-rhagorol", "label": "Penderyn \xB7 Rhagorol", "note": "", "source": "Die Krumme Kanne \xB7 G\xFCterregister \xB7 penderyn-brauer-destillierzunft-whisky-rhagorol", "basis": "visits", "quantity": 0.02, "occupancy": 1, "days": 9, "unitCopper": 6.5, "materialRatio": 0.67, "lossRate": 0.02, "maxWeekly": null, "stockUnits": null, "unit": "4 cl" }, { "id": "service-0", "label": "Ein Bett in der geteilten Kammer", "note": "Annahme: sechs Betten; keine Fr\xFChst\xFCcksleistung im Nachtpreis.", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Ein Bett in der geteilten Kammer", "basis": "capacity", "quantity": 6, "occupancy": 0.6, "days": 9, "unitCopper": 2, "materialRatio": 0.18, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Ein Bett \xB7 eine Person \xB7 eine Nacht" }, { "id": "service-1", "label": "Eine Kammer f\xFCr sich", "note": "Annahme: zwei Einzelkammern; kein doppelt berechnetes Monatszimmer.", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Eine Kammer f\xFCr sich", "basis": "capacity", "quantity": 2, "occupancy": 0.6, "days": 9, "unitCopper": 3, "materialRatio": 0.18, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Kammer \xB7 eine Person \xB7 eine Nacht" }, { "id": "service-2", "label": "Die Drei Eichen", "note": "", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Die Drei Eichen", "basis": "capacity", "quantity": 1, "occupancy": 0.55, "days": 9, "unitCopper": 3.5, "materialRatio": 0.18, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Die ganze Kammer \xB7 bis zwei Personen \xB7 eine Nacht" }, { "id": "service-6", "label": "Das Hinterzimmer f\xFCr die eigene Runde", "note": "", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Das Hinterzimmer f\xFCr die eigene Runde", "basis": "fixed", "quantity": 12, "occupancy": 1, "days": 9, "unitCopper": 2, "materialRatio": 0.05, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Ein Hinterzimmer \xB7 bis drei G\xE4ste \xB7 je Stunde" }, { "id": "service-7", "label": "Ein warmer Zuber", "note": "", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Ein warmer Zuber", "basis": "fixed", "quantity": 8, "occupancy": 1, "days": 9, "unitCopper": 1, "materialRatio": 0.45, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Ein Bad \xB7 eine Person \xB7 nach Termin" }, { "id": "service-8", "label": "Eine kleine W\xE4sche", "note": "", "source": "Die Krumme Kanne \xB7 Dienstleistungsseite \xB7 Eine kleine W\xE4sche", "basis": "fixed", "quantity": 12, "occupancy": 1, "days": 9, "unitCopper": 0.5, "materialRatio": 0.3, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Ein kleines W\xE4scheb\xFCndel \xB7 gew\xF6hnlich ein bis zwei Tage" }], "overheads": [{ "id": "feuer", "label": "K\xFCchenfeuer, Raumw\xE4rme, Talg und Lampen", "note": "", "source": "", "weeklyCopper": 20 }, { "id": "wasser", "label": "Allgemeine Seife, Wasser und Hausreinigung", "note": "", "source": "", "weeklyCopper": 7 }, { "id": "reparatur", "label": "Geschirr, Fasspflege und laufende Reparaturen", "note": "", "source": "", "weeklyCopper": 10 }, { "id": "lieferung", "label": "Boten, Lieferung und Marktg\xE4nge", "note": "", "source": "", "weeklyCopper": 5 }, { "id": "tiere", "label": "Carreg und Briwsion \xB7 Futter und Pflege", "note": "", "source": "", "weeklyCopper": 2 }, { "id": "gebuehr", "label": "Schankrecht und feste Geb\xFChren", "note": "", "source": "", "weeklyCopper": 3 }, { "id": "kleidung", "label": "Dienstw\xE4sche und Arbeitskleidung", "note": "", "source": "", "weeklyCopper": 5 }], "rentWeekly": 16, "levyRate": 0.02, "guildWeekly": 0, "badDebtRate": 0.025, "churchEnabled": false, "churchRate": 0.1, "churchBasis": "surplus", "debt": 1200, "annualInterestRate": 0.08, "principalWeekly": 4, "replacementWeekly": 10, "householdWeekly": 75, "assetValuesKnown": true, "assets": { "cash": 300, "receivables": 60, "building": 6500, "equipment": 900, "inventory": 220 }, "coverage": [{ "id": "wache", "label": "T\xFCr- und Hofwache", "note": "", "source": "", "workerIds": ["person-ketil", "person-gwern", "person-rhunel"], "dailyHours": 18, "shiftHours": 8 }] }, { "id": "celtigerns-letzte-rast", "title": "Celtigerns Letzte Rast", "tier": "Gehobene Tafel und gro\xDFe Herberge", "contextId": "gwynthor", "introduction": "Ein konservativer Rechenbestand von sechzig Kammern, acht Salons und insgesamt sechzig t\xE4tigen Personen. Gute Zutaten, Importweine und aufwendiger Dienst kosten deutlich mehr als in einer gew\xF6hnlichen Hafenkneipe.", "assumptions": ["Testmodell, keine bereits festgelegte Steuer- oder Lohnordnung. Die \xF6rtliche Rechts-, Besitz- und Pachtordnung muss aus dem jeweiligen Weltkontext stammen.", "Kartenpreise stammen aus dem jeweiligen Modul und sind selbst vorl\xE4ufig. Absatz, Einkaufskostens\xE4tze, L\xF6hne, Pacht, Besitzwerte und Kreditbedingungen sind ver\xE4nderbare Annahmen.", "Eine Woche umfasst neun Tage, ein Monat vier Wochen und ein Jahr 52 Wochen. Gesellschaftliche Orientierung: drei Tage Arbeit, ein Tag frei, drei Tage Arbeit, zwei Tage frei. Regul\xE4re Modellstellen rechnen mit sechs Diensttagen; Teilzeit und Ausbildung gesondert. Vertr\xE4ge und Abl\xF6sungen sind Modellannahmen.", "Kopfzahlen sind keine Vollzeitstellen: \xC4ltere Angeh\xF6rige, Kinder und Lehrlinge haben eigene Diensttage. Die Rechnung ersetzt keinen \xFCberschneidungsfreien Dienstplan; Familie und Abl\xF6sungen m\xFCssen tats\xE4chliche Ruhezeiten erm\xF6glichen.", "Geldlohn wird zus\xE4tzlich zu ausgewiesener Kost und einfachem Schlafplatz gezahlt. Kostans\xE4tze sind Einkaufskosten, keine verkauften Restaurantmahlzeiten.", "Der Einkaufsanteil enth\xE4lt Anlieferung und vorgelagerte Einfuhrkosten. Verderb, Fassreste und Bruch erh\xF6hen den Einkauf; \xF6rtliche Boteng\xE4nge stehen gesondert unter Sachkosten.", "2 % auf Einnahmen und 10 % optionaler Kirchenbeitrag sind reine Testans\xE4tze, keine festgelegte Steuerordnung. Pacht und pers\xF6nliche Abgaben werden getrennt gepr\xFCft; eine Weiterverpflichtung des Empf\xE4ngers belastet den urspr\xFCnglichen Zahler nicht automatisch erneut.", "Zinsen sind Aufwand, Tilgung vermindert Schulden. Die Erneuerungsr\xFCcklage wird im Gewinn als Wertverzehr und in der Kasse einmal als gebundenes Geld gezeigt.", "Trinkgeld ist mangels belegter Hausregel nicht eingeplant. Familienentnahmen sind private Verwendung des \xDCberschusses, keine zweite Lohnzahlung.", "Schwache und gute Wochen \xE4ndern die Nachfrage auf 70 % bzw. 125 %. Das sind Szenarien, keine statistischen Vertrauensintervalle; Kalenderhochrechnungen sind Jahresdurchschnitte.", "80 Speisepl\xE4tze sind eine Annahme. Bei 80 % Auslastung und 1,5 Belegungen ergeben sich 864 Restaurantbesuche pro Woche; die Salons werden gesondert genutzt. Das setzt entsprechend zahlungskr\xE4ftige Nachfrage voraus.", "60 t\xE4tige Personen einschlie\xDFlich Inhaber und Ausbildung: alle benannten Dienstposten und erg\xE4nzende anonyme Lohngruppen. Ausdr\xFCcklich freie Einzelstellen bleiben unbesetzt.", "Von genau 60 angenommenen Kammern sind 36 Einzelkammern, 20 Doppelkammern und vier Suiten. 12 Einzel- und vier Doppelkammern sind ausschlie\xDFlich im Monatssegment; dieselbe Kammer wird niemals zweimal vermietet.", "Zimmerpreise enthalten Fr\xFChst\xFCck. Dieses wird weder als zus\xE4tzlicher Umsatz noch als Restaurantgast erfasst; Fr\xFChst\xFCckszutaten, Gastw\xE4sche und Verbrauchsmittel sind im direkten Zimmeraufwand enthalten. Reinigungsl\xF6hne stehen nur in der Lohnliste.", "Bei Importwaren umfasst der Einkaufsanteil Fracht, Zoll und H\xE4ndlerspanne bis zur T\xFCr. H\xF6here Verderb- und Schankverluste bilden frische Spitzenware und angebrochene Weine ab.", "Pacht meint hier den Baugrund, nicht nochmals das seit Jahrhunderten gehaltene Haus. Kredit und Besitzwerte sind offene Modellannahmen. 280 KT private Haushaltsentnahme decken den Vann-Haushalt au\xDFerhalb der separat ausgewiesenen Geldl\xF6hne."], "seats": 80, "turns": 1.5, "occupancy": 0.8, "openDays": 9, "workers": [{ "id": "person-brenn", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Brenn Vann", "role": "Hausoberhaupt \xB7 leitender Inhaber", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 5, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0.5, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-madoc", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Madoc Vann", "role": "Mitinhaber \xB7 Meier und Rechnungen", "areas": ["F\xFChrung"], "kind": "owner", "count": 1, "days": 6, "dailyCash": 0, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0.5, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-seren", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Seren", "role": "Hausmutter \xB7 Empfang und Festgesellschaften", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 5, "dailyCash": 11.25, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 11.25, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-cadeyrn", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Cadeyrn Vann", "role": "Erster Erbe \xB7 Leitung des Speisebetriebs", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 11.25, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 11.25, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-meleri", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Meleri", "role": "Kontor \xB7 Lieferlisten und Vorr\xE4te", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-aneirin", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Aneirin Vann", "role": "Kontorgehilfe \xB7 Ausbildung zum Gastwirt", "areas": ["F\xFChrung"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-gwenna", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Gwenna Vann", "role": "Schreiblehrling \xB7 Reservierungsbuch", "areas": ["F\xFChrung"], "kind": "apprentice", "count": 1, "days": 4, "dailyCash": 0.6, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 1.875, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-rhys", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / F\xFChrung", "name": "Rhys Vann", "role": "Schreiblehrling \xB7 erste Kontor\xFCbungen", "areas": ["F\xFChrung"], "kind": "apprentice", "count": 1, "days": 2, "dailyCash": 0.12, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 1.875, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-schreiber", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 F\xFChrung", "name": "Freier Platz", "role": "Schreibgehilfe \xB7 Rechnungen", "areas": ["F\xFChrung"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-angharad", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Angharad", "role": "Speisemeisterin \xB7 Tischdienst und Bankette", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 11.25, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 11.25, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-tegwen", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Tegwen", "role": "Erste Kellnerin \xB7 Speisesaal", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-nerys", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Nerys", "role": "Kellnerin \xB7 Salons", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-ffion", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Ffion", "role": "Kellnerin \xB7 Abendtische", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-gareth", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Gareth", "role": "Erster Kellner \xB7 Weinservice", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-ifor", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Ifor", "role": "Kellner \xB7 Speisesaal und Gesellschaften", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-owain", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Ausschank & Tafel", "name": "Owain Vann", "role": "Keller und Importbezug", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-keller", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Ausschank & Tafel", "name": "Freier Platz", "role": "Kellergehilfe", "areas": ["Ausschank & Tafel"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-service", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Ausschank & Tafel", "name": "Freier Platz", "role": "Kellner oder Kellnerin \xB7 weiterer Posten", "areas": ["Ausschank & Tafel"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-schank", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Ausschank & Tafel", "name": "Freier Platz", "role": "Schankwirt \xB7 Ausschank", "areas": ["Ausschank & Tafel"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-edern", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Herberge", "name": "Edern Vann", "role": "Herbergsmeister \xB7 Zimmer und Buchungen", "areas": ["Herberge"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 11.25, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 11.25, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-elowen", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Herberge", "name": "Elowen Maerllys", "role": "Empfang \xB7 Buchungen und Hausleinen", "areas": ["Herberge"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-enid", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Herberge", "name": "Enid Pendrwn", "role": "Empfangsgehilfin \xB7 G\xE4steank\xFCnfte", "areas": ["Herberge"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-lowri", "label": "", "note": "Familienunterhalt wird aus dem getrennten Haushaltsbudget bestritten; kein zweites Kostgeld.", "source": "Hierarchie: Celtigerns Letzte Rast / Herberge", "name": "Lowri", "role": "Hausdame \xB7 Kammern und Hausw\xE4sche", "areas": ["Herberge"], "kind": "employee", "count": 1, "days": 5, "dailyCash": 5.625, "boardDays": 0, "boardDaily": 0, "lodgingWeekly": 0, "fairDaily": 5.625, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-stube1", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Herberge", "name": "Freier Platz", "role": "Stubenmagd \xB7 unteres Geschoss", "areas": ["Herberge"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-stube2", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Herberge", "name": "Freier Platz", "role": "Stubenmagd \xB7 oberes Geschoss", "areas": ["Herberge"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-waesche", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Herberge", "name": "Freier Platz", "role": "W\xE4schegehilfin", "areas": ["Herberge"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-hausbursche", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Herberge", "name": "Freier Platz", "role": "Hausbursche \xB7 Gep\xE4ck", "areas": ["Herberge"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-cadoc", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / K\xFCche", "name": "Cadoc", "role": "K\xFCchenmeister \xB7 Hausmen\xFC und warme K\xFCche", "areas": ["K\xFCche"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 24, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 24, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-sauce", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 K\xFCche", "name": "Freier Platz", "role": "Koch oder K\xF6chin \xB7 Saucen", "areas": ["K\xFCche"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-fisch", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 K\xFCche", "name": "Freier Platz", "role": "Koch oder K\xF6chin \xB7 Fisch", "areas": ["K\xFCche"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-backen", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 K\xFCche", "name": "Freier Platz", "role": "B\xE4cker oder B\xE4ckerin \xB7 Pasteten und S\xFC\xDFspeisen", "areas": ["K\xFCche"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-kalt", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 K\xFCche", "name": "Freier Platz", "role": "K\xFCchengehilfe \xB7 kalte K\xFCche", "areas": ["K\xFCche"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-spuele", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 K\xFCche", "name": "Freier Platz", "role": "Sp\xFClkraft", "areas": ["K\xFCche"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-emlyn", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Stallungen", "name": "Emlyn", "role": "Stallmeister \xB7 Gastpferde und Kutschen", "areas": ["Stallungen"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 11.25, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 11.25, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-stall1", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Stallungen", "name": "Freier Platz", "role": "Stallknecht \xB7 Gastpferde", "areas": ["Stallungen"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-stall2", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Stallungen", "name": "Freier Platz", "role": "Stallknecht \xB7 Futter und Einstreu", "areas": ["Stallungen"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-kutsche", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Stallungen", "name": "Freier Platz", "role": "Kutscher \xB7 bestellte Fahrten", "areas": ["Stallungen"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "person-gwilym", "label": "", "note": "Kost f\xFCr neun Tage und einfacher Schlafplatz zus\xE4tzlich zum Geldlohn; Ansatz zu Selbstkosten.", "source": "Hierarchie: Celtigerns Letzte Rast / Sicherheit", "name": "Gwilym", "role": "Wachf\xFChrer \xB7 Eingang und Nacht", "areas": ["Sicherheit"], "kind": "employee", "count": 1, "days": 6, "dailyCash": 6.875, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 6.875, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-tor", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Sicherheit", "name": "Freier Platz", "role": "Hauswache \xB7 Eingang", "areas": ["Sicherheit"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-nacht", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Sicherheit", "name": "Freier Platz", "role": "Hauswache \xB7 Nacht", "areas": ["Sicherheit"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "position-rast-frei-hof", "label": "", "note": "Lohnansatz f\xFCr diese Rolle; Kost und einfacher Schlafplatz nur f\xFCr die Person. Keine Lohnableitung aus Geschlecht oder Herkunft.", "source": "Aktuelle Hierarchie \xB7 Celtigerns Letzte Rast \xB7 Sicherheit", "name": "Freier Platz", "role": "Hauswache \xB7 Lieferhof", "areas": ["Sicherheit"], "kind": "vacancy", "count": 1, "days": 0, "dailyCash": 0, "boardDays": 0, "boardDaily": 0.5, "lodgingWeekly": 0, "fairDaily": 0, "ownerShare": 0, "anonymous": false, "salesShare": 0, "salesChannelIds": [] }, { "id": "anonymous-tafel", "label": "", "note": "Erg\xE4nzende bestehende Belegschaft gem\xE4\xDF Hausangabe von insgesamt etwa 60 t\xE4tigen Personen; keine Besetzung ausdr\xFCcklich freier Stellen.", "source": "Hausangabe und Nutzervorgabe vom 19. Oktober 2026", "name": "Nicht einzeln benannte Besch\xE4ftigte", "role": "Weiterer Tischdienst und Ausschank", "areas": ["Ausschank & Tafel"], "kind": "employee", "count": 10, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": true, "salesShare": 0, "salesChannelIds": [] }, { "id": "anonymous-haus", "label": "", "note": "Erg\xE4nzende bestehende Belegschaft gem\xE4\xDF Hausangabe von insgesamt etwa 60 t\xE4tigen Personen; keine Besetzung ausdr\xFCcklich freier Stellen.", "source": "Hausangabe und Nutzervorgabe vom 19. Oktober 2026", "name": "Nicht einzeln benannte Besch\xE4ftigte", "role": "Weiterer Kammer-, Wasch- und Reinigungsdienst", "areas": ["Herberge"], "kind": "employee", "count": 12, "days": 6, "dailyCash": 3.75, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 3.75, "ownerShare": 0, "anonymous": true, "salesShare": 0, "salesChannelIds": [] }, { "id": "anonymous-kueche", "label": "", "note": "Erg\xE4nzende bestehende Belegschaft gem\xE4\xDF Hausangabe von insgesamt etwa 60 t\xE4tigen Personen; keine Besetzung ausdr\xFCcklich freier Stellen.", "source": "Hausangabe und Nutzervorgabe vom 19. Oktober 2026", "name": "Nicht einzeln benannte Besch\xE4ftigte", "role": "Weitere K\xFCche, Vorr\xE4te und Sp\xFCle", "areas": ["K\xFCche"], "kind": "employee", "count": 8, "days": 6, "dailyCash": 8.75, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 8.75, "ownerShare": 0, "anonymous": true, "salesShare": 0, "salesChannelIds": [] }, { "id": "anonymous-hof", "label": "", "note": "Erg\xE4nzende bestehende Belegschaft gem\xE4\xDF Hausangabe von insgesamt etwa 60 t\xE4tigen Personen; keine Besetzung ausdr\xFCcklich freier Stellen.", "source": "Hausangabe und Nutzervorgabe vom 19. Oktober 2026", "name": "Nicht einzeln benannte Besch\xE4ftigte", "role": "Weiterer Hof-, Stall- und Lieferdienst", "areas": ["Stallungen"], "kind": "employee", "count": 4, "days": 6, "dailyCash": 5.625, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 5.625, "ownerShare": 0, "anonymous": true, "salesShare": 0, "salesChannelIds": [] }, { "id": "anonymous-wache", "label": "", "note": "Erg\xE4nzende bestehende Belegschaft gem\xE4\xDF Hausangabe von insgesamt etwa 60 t\xE4tigen Personen; keine Besetzung ausdr\xFCcklich freier Stellen.", "source": "Hausangabe und Nutzervorgabe vom 19. Oktober 2026", "name": "Nicht einzeln benannte Besch\xE4ftigte", "role": "Weitere Wachleute und Abl\xF6sung", "areas": ["Sicherheit"], "kind": "employee", "count": 4, "days": 6, "dailyCash": 6.875, "boardDays": 9, "boardDaily": 0.7, "lodgingWeekly": 1.4, "fairDaily": 6.875, "ownerShare": 0, "anonymous": true, "salesShare": 0, "salesChannelIds": [] }], "channels": [{ "id": "goods-haus-lauchbruehe", "label": "Lauchbr\xFChe nach Art des Hauses", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-lauchbruehe", "basis": "visits", "quantity": 0.2, "occupancy": 1, "days": 9, "unitCopper": 2, "materialRatio": 0.52, "lossRate": 0.08, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-wildpastete", "label": "Wildpastete mit Birne und Senf", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-wildpastete", "basis": "visits", "quantity": 0.18, "occupancy": 1, "days": 9, "unitCopper": 4, "materialRatio": 0.59, "lossRate": 0.08, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-ziegenkaese", "label": "Gebackener Ziegenk\xE4se mit Honig", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-ziegenkaese", "basis": "visits", "quantity": 0.12, "occupancy": 1, "days": 9, "unitCopper": 3, "materialRatio": 0.57, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-lammkeule", "label": "Lammkeule mit Lauch und Minze", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-lammkeule", "basis": "visits", "quantity": 0.2, "occupancy": 1, "days": 9, "unitCopper": 9, "materialRatio": 0.59, "lossRate": 0.1, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-rind-ale", "label": "Rind in dunklem Ale", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-rind-ale", "basis": "visits", "quantity": 0.2, "occupancy": 1, "days": 9, "unitCopper": 8, "materialRatio": 0.59, "lossRate": 0.1, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-forelle", "label": "Forelle in Kr\xE4uterbutter", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-forelle", "basis": "visits", "quantity": 0.18, "occupancy": 1, "days": 9, "unitCopper": 7, "materialRatio": 0.62, "lossRate": 0.12, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-hirschruecken", "label": "Hirschr\xFCcken mit Wacholder", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-hirschruecken", "basis": "visits", "quantity": 0.15, "occupancy": 1, "days": 9, "unitCopper": 12, "materialRatio": 0.64, "lossRate": 0.1, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-haus-apfeltarte", "label": "Warme Apfeltarte", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 haus-apfeltarte", "basis": "visits", "quantity": 0.3, "occupancy": 1, "days": 9, "unitCopper": 3, "materialRatio": 0.5, "lossRate": 0.07, "maxWeekly": null, "stockUnits": null, "unit": "Ein Teller" }, { "id": "goods-weinlaub-1734", "label": "Weinlaub \xB7 Jahrgang 1734", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 weinlaub-1734", "basis": "visits", "quantity": 0.75, "occupancy": 1, "days": 9, "unitCopper": 10, "materialRatio": 0.67, "lossRate": 0.06, "maxWeekly": null, "stockUnits": null, "unit": "0,15 l" }, { "id": "goods-weissmann-weisswein", "label": "Weissmann \xB7 Wei\xDFwein", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 weissmann-weisswein", "basis": "visits", "quantity": 0.5, "occupancy": 1, "days": 9, "unitCopper": 8, "materialRatio": 0.67, "lossRate": 0.06, "maxWeekly": null, "stockUnits": null, "unit": "0,15 l" }, { "id": "goods-import-penderyn-brauer-destillierzunft-whisky-penderyn", "label": "Penderyn", "note": "", "source": "Celtigerns Letzte Rast \xB7 G\xFCterregister \xB7 import-penderyn-brauer-destillierzunft-whisky-penderyn", "basis": "visits", "quantity": 0.08, "occupancy": 1, "days": 9, "unitCopper": 12, "materialRatio": 0.7, "lossRate": 0.02, "maxWeekly": null, "stockUnits": null, "unit": "4 cl" }, { "id": "service-0", "label": "Einzelkammer", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Einzelkammer", "basis": "capacity", "quantity": 24, "occupancy": 0.45, "days": 9, "unitCopper": 12, "materialRatio": 0.23, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Person \xB7 eine Nacht" }, { "id": "service-3", "label": "Monats-Einzelkammern \xB7 anteilig je Nacht", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Einzelkammer f\xFCr einen Hausmonat", "basis": "capacity", "quantity": 12, "occupancy": 0.7, "days": 9, "unitCopper": 11, "materialRatio": 0.22, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Person \xB7 36 N\xE4chte" }, { "id": "service-1", "label": "Doppelkammer", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Doppelkammer", "basis": "capacity", "quantity": 16, "occupancy": 0.4, "days": 9, "unitCopper": 20, "materialRatio": 0.26, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Zwei Personen \xB7 eine Nacht" }, { "id": "service-4", "label": "Monats-Doppelkammern \xB7 anteilig je Nacht", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Doppelkammer f\xFCr einen Hausmonat", "basis": "capacity", "quantity": 4, "occupancy": 0.65, "days": 9, "unitCopper": 18.333333333333332, "materialRatio": 0.24, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Zwei Personen \xB7 36 N\xE4chte" }, { "id": "service-2", "label": "Suite Abendstern", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Suite Abendstern", "basis": "capacity", "quantity": 4, "occupancy": 0.3, "days": 9, "unitCopper": 48, "materialRatio": 0.3, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Bis zu zwei Personen \xB7 eine Nacht" }, { "id": "service-5", "label": "Gastpferd im Stall", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Gastpferd im Stall", "basis": "capacity", "quantity": 18, "occupancy": 0.45, "days": 9, "unitCopper": 4, "materialRatio": 0.5, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Ein Pferd \xB7 eine Nacht" }, { "id": "service-6", "label": "Kutschenplatz im Hof", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Kutschenplatz im Hof", "basis": "capacity", "quantity": 4, "occupancy": 0.4, "days": 9, "unitCopper": 3, "materialRatio": 0.12, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Kutsche \xB7 eine Nacht" }, { "id": "service-7", "label": "Privatsalon Gr\xFCne Laube", "note": "Vier Salonabende pro Woche, getrennt vom Bankett- und Restaurantabsatz.", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Privatsalon Gr\xFCne Laube", "basis": "fixed", "quantity": 4, "occupancy": 1, "days": 9, "unitCopper": 36, "materialRatio": 0.12, "lossRate": 0, "maxWeekly": 72, "stockUnits": null, "unit": "Bis zu sechs G\xE4ste \xB7 ein Abend" }, { "id": "service-8", "label": "Bankett des Hauses", "note": "Zwei vorbestellte Gesellschaften mit zw\xF6lf G\xE4sten; nicht zus\xE4tzlich im Restaurantkorb gez\xE4hlt. 78 KT pro Person.", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Bankett des Hauses", "basis": "fixed", "quantity": 24, "occupancy": 1, "days": 9, "unitCopper": 78, "materialRatio": 0.6, "lossRate": 0, "maxWeekly": 48, "stockUnits": null, "unit": "Ab sechs G\xE4sten \xB7 pro Person" }, { "id": "service-9", "label": "Weinbegleitung zur Tafel", "note": "F\xFCr einen Teil der Bankettg\xE4ste; diese Gl\xE4ser sind nicht im Restaurantkorb enthalten.", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Weinbegleitung zur Tafel", "basis": "fixed", "quantity": 12, "occupancy": 1, "days": 9, "unitCopper": 24, "materialRatio": 0.68, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Person \xB7 drei kleine Gl\xE4ser" }, { "id": "service-10", "label": "Warmes Bad", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 Warmes Bad", "basis": "fixed", "quantity": 18, "occupancy": 1, "days": 9, "unitCopper": 6, "materialRatio": 0.4, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Eine Person \xB7 ein Bad" }, { "id": "service-11", "label": "G\xE4stew\xE4sche", "note": "", "source": "Celtigerns Letzte Rast \xB7 Dienstleistungsseite \xB7 G\xE4stew\xE4sche", "basis": "fixed", "quantity": 16, "occupancy": 1, "days": 9, "unitCopper": 4, "materialRatio": 0.3, "lossRate": 0, "maxWeekly": null, "stockUnits": null, "unit": "Bis zu f\xFCnf einfache St\xFCcke" }], "overheads": [{ "id": "feuer", "label": "Grundw\xE4rme, K\xFCchenfeuer, Kerzen und Lampen", "note": "", "source": "", "weeklyCopper": 135 }, { "id": "haus", "label": "Hausreinigung, Sch\xE4dlingsvorsorge und Grundw\xE4sche", "note": "", "source": "", "weeklyCopper": 50 }, { "id": "reparatur", "label": "Laufende Geb\xE4ude-, Geschirr- und Mobiliarreparaturen", "note": "", "source": "", "weeklyCopper": 80 }, { "id": "lieferung", "label": "\xD6rtliche Lieferannahme, Kontor und Boteng\xE4nge", "note": "", "source": "", "weeklyCopper": 35 }, { "id": "kleidung", "label": "Dienstkleidung und Pr\xE4sentation", "note": "", "source": "", "weeklyCopper": 30 }, { "id": "gebuehr", "label": "Schank-, Herbergs- und feste Stadtgeb\xFChren", "note": "", "source": "", "weeklyCopper": 25 }, { "id": "feste", "label": "Zus\xE4tzliche Aushilfen f\xFCr gro\xDFe Gesellschaften", "note": "", "source": "", "weeklyCopper": 70 }], "rentWeekly": 60, "levyRate": 0.02, "guildWeekly": 0, "badDebtRate": 0.015, "churchEnabled": false, "churchRate": 0.1, "churchBasis": "surplus", "debt": 18e3, "annualInterestRate": 0.08, "principalWeekly": 60, "replacementWeekly": 180, "householdWeekly": 280, "assetValuesKnown": true, "assets": { "cash": 12500, "receivables": 4200, "building": 85e4, "equipment": 65e3, "inventory": 16e3 }, "coverage": [] }];
 
   // modules/economy-calculator/economy-model.mjs
   var text = (value, length = 1600) => String(value ?? "").trim().slice(0, length);
@@ -128,7 +128,13 @@ var AleriaEconomy = (() => {
     return errors;
   }
   function sanitizePageData(value = {}) {
-    return { scenario: sanitizeScenario(value?.scenario), showComparison: value?.showComparison !== false, showHouseholds: value?.showHouseholds !== false };
+    const priceReview = text(value?.priceReview, 40);
+    return {
+      scenario: sanitizeScenario(value?.scenario),
+      showComparison: value?.showComparison !== false,
+      showHouseholds: value?.showHouseholds !== false,
+      ...priceReview ? { priceReview } : {}
+    };
   }
   var ECONOMY_PAGE_KEY = "wirtschaft-kalkulation";
   function createPage(scenario = {}, index = 0) {
@@ -1277,6 +1283,225 @@ var AleriaEconomy = (() => {
     });
   }
 
+  // modules/economy-pricing/cenyr-venue-prices.mjs
+  var changes = /* @__PURE__ */ new Map();
+  var menu = /* @__PURE__ */ new Map();
+  function record(moduleId, items) {
+    const catalog = /* @__PURE__ */ new Map();
+    for (const [id, price, min, max = min, legacy] of items) {
+      const change = { before: [price, price], after: [min, max] };
+      catalog.set(id, change);
+      if (legacy) {
+        const [name, portion, oldPrice] = legacy;
+        menu.set(name, { portion, before: [oldPrice, oldPrice], after: change.after });
+      }
+    }
+    changes.set(moduleId, catalog);
+  }
+  record("gwynthor-zum-vollen-korb", [
+    ["pendrwn:balkenwaage", 48, 18, 24],
+    ["pendrwn:fasshahn", 9, 2, 4],
+    ["pendrwn:tuerkeil", 3, 0.4, 0.8]
+  ]);
+  record("celtigerns-letzte-rast", [
+    ["haus-lauchbruehe", 8, 2, 4, ["Lauchbr\xFChe nach Art des Hauses", "Pro Sch\xFCssel", 0.7]],
+    ["haus-ziegenkaese", 12, 3, 5, ["Gebackener Ziegenk\xE4se mit Honig", "Pro Teller", 1.2]],
+    ["haus-raeucherforelle", 14, 4, 6, ["R\xE4ucherforelle auf Haferfladen", "Pro Teller", 1.8]],
+    ["haus-wildpastete", 16, 4, 7, ["Wildpastete mit Birne und Senf", "Pro Teller", 2.2]],
+    ["haus-waldpilze", 13, 3, 5, ["Waldpilze in Alebutter", "Pro Schale", 1.4]],
+    ["haus-cawl", 24, 5, 8, ["Cawl der Letzten Rast", "Pro Sch\xFCssel", 3.8]],
+    ["haus-lammkeule", 38, 9, 14, ["Lammkeule mit Lauch und Minze", "Pro Teller", 6]],
+    ["haus-rind-ale", 34, 8, 13, ["Rind in dunklem Ale", "Pro Teller", 5.5]],
+    ["haus-hirschruecken", 48, 12, 18, ["Hirschr\xFCcken mit Wacholder", "Pro Teller", 7]],
+    ["haus-kapaun", 42, 10, 16, ["Gef\xFCllter Kapaun", "Pro Teller", 6.5]],
+    ["haus-forelle", 32, 7, 11, ["Forelle in Kr\xE4uterbutter", "Pro Teller", 4.8]],
+    ["haus-hecht", 35, 8, 13, ["Hecht in Biersauce", "Pro Teller", 5]],
+    ["haus-aalpastete", 36, 7, 12, ["Aalpastete mit Lauch", "Pro Pastete", 4.5]],
+    ["haus-kaninchenpastete", 29, 6, 10, ["Kaninchenpastete des K\xFCchenmeisters", "Pro Pastete", 3.8]],
+    ["haus-hammel", 30, 7, 12, ["Hammel mit Senfzwiebeln", "Pro Teller", 4]],
+    ["haus-gans", 44, 10, 16, ["Gans mit Apfel und Salbei", "Pro Teller", 6.8]],
+    ["haus-kaesebrot", 18, 4, 7, ["\xDCberbackenes K\xE4sebrot der Vanns", "Pro Teller", 2.6]],
+    ["haus-drachenplatte", 96, 20, 32, ["Drachenplatte f\xFCr Zwei", "F\xFCr 2 Personen", 12]],
+    ["haus-tafel-vann", 78, 16, 24, ["Tafel des Hauses Vann", "Pro Person", 14]],
+    ["haus-jaegermahl", 68, 14, 20, ["J\xE4germahl von Gwynthor", "Pro gro\xDFe Platte", 10]],
+    ["haus-kraeuterlachs", 88, 20, 32, ["Ganzer Kr\xE4uterlachs", "F\xFCr 2\u20133 Personen", 14]],
+    ["haus-fruechtebrot", 9, 2, 4, ["Gew\xFCrztes Fr\xFCchtebrot", "Pro Portion", 1]],
+    ["haus-haferkuechlein", 8, 2, 3, ["Haferk\xFCchlein mit Honig", "Pro Teller", 0.8]],
+    ["haus-apfeltarte", 12, 3, 5, ["Warme Apfeltarte", "Pro St\xFCck", 1.6]],
+    ["haus-gewuerzbirne", 14, 4, 6, ["Birnen in Gew\xFCrzwein", "Pro Schale", 2]],
+    ["haus-honigquark", 10, 2, 4, ["Honigquark mit ger\xF6stetem Hafer", "Pro Schale", 1.2]],
+    ["haus-brotpudding", 11, 2, 4, ["Brotpudding der Letzten Rast", "Pro Schale", 1.5]]
+  ]);
+  record("die-goldene-fassung", [
+    ["goldene-fassung-gebrauchter-guertelbeutel", 5, 1.5, 2.4],
+    ["goldene-fassung-gebrauchter-holzkamm", 3, 0.5, 0.8],
+    ["goldene-fassung-holzspielwuerfel", 5, 1.5, 2.4]
+  ]);
+  record("zum-silberhalm-halenrhyd", [
+    ["halenrhyd-zubehoer-reitsattel", 480, 60],
+    ["halenrhyd-zubehoer-packsattel", 420, 45],
+    ["halenrhyd-zubehoer-zaumzeug", 145, 18],
+    ["halenrhyd-zubehoer-halfter", 65, 8],
+    ["halenrhyd-zubehoer-sattelgurt", 55, 7],
+    ["halenrhyd-zubehoer-steigbuegel", 140, 15],
+    ["halenrhyd-zubehoer-satteltaschen", 190, 24],
+    ["halenrhyd-zubehoer-satteldecke", 95, 10],
+    ["halenrhyd-zubehoer-putzzeug", 38, 4],
+    ["halenrhyd-zubehoer-hufkratzer", 18, 1.5]
+  ]);
+  record("rhosmeres-roesser-gwynthor", [
+    ["rhosmere-zubehoer-reitsattel", 720, 90],
+    ["rhosmere-zubehoer-packsattel", 630, 67.5],
+    ["rhosmere-zubehoer-zaumzeug", 218, 27],
+    ["rhosmere-zubehoer-halfter", 98, 12],
+    ["rhosmere-zubehoer-sattelgurt", 83, 10.5],
+    ["rhosmere-zubehoer-steigbuegel", 210, 22.5],
+    ["rhosmere-zubehoer-satteltaschen", 285, 36],
+    ["rhosmere-zubehoer-satteldecke", 143, 15],
+    ["rhosmere-zubehoer-putzzeug", 57, 6],
+    ["rhosmere-zubehoer-hufkratzer", 27, 2.25]
+  ]);
+  record("zum-honigtoertchen", [
+    ["landbrot", 2, 0.32],
+    ["roggenlaib", 2, 0.3],
+    ["haferbrot", 2, 0.25],
+    ["kraeuterbroetchen", 1, 0.16],
+    ["mohnzoepfchen", 1, 0.22],
+    ["kaesestange", 2, 0.45],
+    ["honigtoertchen", 4, 1.5],
+    ["apfeltasche", 3, 0.9],
+    ["birnentarte", 4, 1.4],
+    ["beerenkuechlein", 4, 1.3],
+    ["quarktasche", 3, 1],
+    ["nussrolle", 4, 1.5]
+  ]);
+  record("glynnaer-gruene-sehne", [
+    ["glynnaer:jagdbogen", 320, 60, 95],
+    ["glynnaer:kriegsbogen", 680, 120, 200],
+    ["glynnaer:reiterbogen", 410, 90, 155],
+    ["glynnaer:flachbogen", 340, 55, 95],
+    ["glynnaer:feldbogen", 280, 45, 80],
+    ["glynnaer:turnierbogen", 530, 120, 200],
+    ["glynnaer:jagdarmbrust", 570, 170, 280],
+    ["glynnaer:taschenzwille", 20, 3, 7],
+    ["glynnaer:feldzwille", 34, 8, 15],
+    ["glynnaer:gebrauchspfeile", 18, 3, 5],
+    ["glynnaer:uebungspfeile", 14, 2, 3],
+    ["glynnaer:jagdpfeile", 25, 6, 10],
+    ["glynnaer:turnierpfeile", 31, 9, 14],
+    ["glynnaer:pfeilschaefte", 8, 1, 2],
+    ["glynnaer:armbrustbolzen", 25, 5, 9],
+    ["glynnaer:schleudersteine", 5, 0.3, 0.6],
+    ["glynnaer:hueftkoecher", 42, 8, 14],
+    ["glynnaer:rueckenkoecher", 55, 12, 20],
+    ["glynnaer:reisekoecher", 78, 18, 30]
+  ]);
+  record("der-sternenfang-aurdden", [
+    ["sternenfang-rohstoff-amethyst", 75, 22.5, 28.8],
+    ["sternenfang-rohstoff-rubin", 450, 112.5, 144],
+    ["sternenfang-rohstoff-saphir", 400, 100, 128],
+    ["sternenfang-rohstoff-smaragd", 425, 106.25, 136],
+    ["sternenfang-rohstoff-diamant", 900, 200, 256],
+    ["sternenfang-rohstoff-opal", 250, 68.75, 88],
+    ["sternenfang-rohstoff-topas", 100, 31.25, 40],
+    ["sternenfang-rohstoff-granat", 85, 25, 32],
+    ["sternenfang-rohstoff-aquamarin", 150, 43.75, 56],
+    ["sternenfang-rohstoff-turmalin", 125, 37.5, 48],
+    ["sternenfang-rohstoff-jade", 60, 18.75, 24],
+    ["sternenfang-rohstoff-bergkristall", 20, 6.25, 8],
+    ["sternenfang-rohstoff-onyx", 50, 15, 19.2],
+    ["sternenfang-rohstoff-mondstein", 100, 27.5, 35.2],
+    ["sternenfang-rohstoff-tuerkis", 50, 15, 19.2],
+    ["sternenfang-rohstoff-bernstein", 40, 12.5, 16],
+    ["sternenfang-rohstoff-perle", 120, 30, 38.4],
+    ["sternenfang-rohstoff-lapislazuli", 60, 17.5, 22.4],
+    ["sternenfang-rohstoff-malachit", 35, 10, 12.8],
+    ["sternenfang-rohstoff-zirkon", 120, 35, 44.8]
+  ]);
+  record("caer-ysgellfor-sattlerei", [
+    ["ysgellfor-zubehoer-reitsattel", 480, 60],
+    ["ysgellfor-zubehoer-zaumzeug", 145, 18],
+    ["ysgellfor-zubehoer-sattelgurt", 55, 7]
+  ]);
+  record("caer-ysgellfor-baeckerei", [
+    ["nanthelyn-landbrot", 2, 0.32],
+    ["nanthelyn-roggenlaib", 2, 0.3]
+  ]);
+  function findVenuePriceChange(moduleId, itemId) {
+    return changes.get(moduleId)?.get(itemId);
+  }
+  function findMenuPriceChange(moduleId, row2) {
+    if (moduleId !== "celtigerns-letzte-rast") return;
+    const change = menu.get(row2.name);
+    return change?.portion === row2.portion ? change : void 0;
+  }
+
+  // modules/economy-pricing/price-review-rules.mjs
+  var rule = (id, before, after, reason) => ({ id, before: Array.isArray(before) ? before : [before, before], after: Array.isArray(after) ? after : [after, after], reason });
+  var OCTOBER_PRICE_REVIEW = "2026-10-19-v1";
+  var PRICE_REVIEW_VERSION = "2026-12-28-v2";
+  var MARKET_PRICE_REVIEW = {
+    Taverne: [
+      rule("hafergruetze", 0.1, 0.25, "Auch eine billige warme Schale tr\xE4gt Brennstoff, Bedienung und Grundzutaten."),
+      rule("gebackenes-huhn", 1.8, 4.5, "Halbes gebackenes Huhn mit Beilagen muss zum erhaltenen Preis lebender H\xFChner von 4\u20138 KT passen."),
+      rule("bauernbrot", 0.35, 0.2, "Zwei einfache ger\xF6stete Scheiben bleiben unter dem Preis eines vollst\xE4ndigen einfachen Gerichts."),
+      rule("fruehstuecksteller", 0.5, 1.2, "Brot, Ei, K\xE4se und gegebenenfalls Speck sind mehr als eine reine Brotportion.")
+    ],
+    "Gemischtwarenh\xE4ndler": [
+      rule("wasserschlauch", 1, 3, "Dichter gen\xE4hter Zwei-Liter-Lederschlauch braucht mehr Material und Arbeit als die kleine Ausf\xFChrung."),
+      rule("bettrolle", 3, 8, "Eine ganze Wolldecke mit Leinenrolle ist kein billiger Stoffrest."),
+      rule("fackel", 1, 0.25, "Eine Stunde einfaches Verbrauchslicht darf keinen gro\xDFen Teil eines Tageslohns kosten."),
+      rule("lampenoel", 4, 0.6, "Sechs Stunden gew\xF6hnliches Lampenlicht sollen gegen\xFCber dem Anschaffungspreis der Laterne tragbar bleiben."),
+      rule("seil", 2, 6, "F\xFCnfzehn Meter verl\xE4ssliches Hanfseil enthalten sp\xFCrbar Material und Seilerarbeit."),
+      rule("kreide", 1, 0.05, "Ein einzelnes gew\xF6hnliches Kreidest\xFCck ist ein billiges Verbrauchsgut."),
+      rule("notizbuch", 5, 8, "Handgesch\xF6pftes Papier und Lederbindung stehen \xFCber einfachen Schreibutensilien."),
+      rule("seife", 1, 0.5, "Einfache Kernseife bleibt ein regelm\xE4\xDFig erschwingliches Haushaltsgut."),
+      rule("kochgeschirr", 2, 12, "Kupferner Topf samt Zubeh\xF6r darf nicht ungef\xE4hr wie eine einfache Holzsch\xFCssel kosten."),
+      rule("rationen", [5, 10], [1.5, 3], "Eine Tagesration ist teurer als Eigenversorgung, aber keine t\xE4glichen Luxusausgaben \xFCber einem gew\xF6hnlichen Tageslohn."),
+      rule("signalpfeife", 10, 3, "Kleine gew\xF6hnliche Metallpfeife gegen\xFCber aufwendigerem Reisegep\xE4ck eingeordnet."),
+      rule("verbandstoff", 25, 4, "Gew\xF6hnliche Leinenbinden mit Kr\xE4uterpaste sind deutlich g\xFCnstiger als magische Heilmittel."),
+      rule("kraeutermoerser", 35, 6, "Kleiner Tonm\xF6rser ohne seltenen Werkstoff ist ein einfaches Handwerksger\xE4t."),
+      rule("holzloeffel", 1, 0.4, "Schlichtes geschnitztes Einzelst\xFCck gegen\xFCber haltbaren Werkzeugen eingeordnet."),
+      rule("tonbecher", 1, 0.3, "Einfaches gew\xF6hnliches Geschirr ist erschwingliches Massenhandwerk."),
+      rule("trinkschlauch-klein", 2, 1.5, "Halber Liter Fassungsverm\xF6gen liegt unter dem Zwei-Liter-Schlauch."),
+      rule("kieselsteinbeutel", 1, 0.1, "Der Wert liegt im kleinen Beutel und dem Zusammenstellen, nicht in seltenem Material."),
+      rule("salzbeutel", 4, 0.5, "Kleine gew\xF6hnliche W\xFCrzmenge f\xFCr die K\xFCche statt mehrerer einfacher Mahlzeiten."),
+      rule("holznadel", 1, 0.15, "Schlichte Holznadel liegt unter dem Metalln\xE4hset."),
+      rule("talgkerze", 1, 0.2, "Zwei Stunden einfaches Hauslicht bleiben regelm\xE4\xDFig erschwinglich."),
+      rule("stoffstreifen", 3, 1.5, "Zehn einfache saubere Stoffstreifen ohne seltene Medizin."),
+      rule("lederflicken", 2, 0.5, "Kleiner Reparaturrest statt eines gr\xF6\xDFeren verarbeiteten Lederst\xFCcks."),
+      rule("tonlampe", 6, 2, "Schlichte offene Tonlampe liegt deutlich unter der Blech- und Glaslaterne.")
+    ],
+    "Waffen & R\xFCstungen": [
+      rule("dreizack", 800, 350, "Geschmiedeter Mehrzackenkopf bleibt aufwendiger als ein einfacher Spie\xDF, unter einer langen Schwertklinge."),
+      rule("flegel", 600, 150, "Schlichter Kriegsflegel ohne die Arbeit einer langen Stahlklinge."),
+      rule("streitaxt", 1300, 450, "Gew\xF6hnliche Axt aus Holz und Stahl unter einem Langschwert, Meisterarbeiten bleiben separat."),
+      rule("rattenpruegel", 300, 25, "Die ausdr\xFCcklich billige einfache Holz-Eisen-Wuchtwaffe wird gegen\xFCber Standardschwert und Handwerksaufwand eingeordnet."),
+      rule("hellebarde", [2e3, 3e3], [500, 800], "Gew\xF6hnliche Infanteriewaffe unter einem ritterlichen Ma\xDFschwert; Kopf und Schaft bleiben wertvolles Handwerk."),
+      rule("streitkolben", 800, 300, "Gew\xF6hnliche Stahl-Eisen-Wuchtwaffe relativ zum Standardschwert eingeordnet."),
+      rule("kriegshammer", 1500, 650, "Gro\xDFer geschmiedeter Kopf bleibt teurer als einfacher Kolben, ohne ritterliche Luxusausf\xFChrung."),
+      rule("morgenstern", 1e3, 400, "Komplexerer Kopf \xFCber einfachem Streitkolben, ohne den Preis eines Langschwerts."),
+      rule("lanze", 1200, 150, "Die Beschreibung nennt einen einfach herstellbaren Spie\xDF f\xFCr Formationen, keinen prunkvollen Turnierspeer."),
+      rule("langbogen", 1e3, 500, "Ausgew\xE4hltes Bogenholz und Bogenbauerarbeit bleiben teuer, stehen aber im Verh\xE4ltnis zu gew\xF6hnlichen Waffen."),
+      rule("buckler", 15, 30, "Geschmiedeter kleiner Stahlschild tr\xE4gt Metallarbeit; bleibt unter veredelten Hausarbeiten."),
+      rule("saex", 400, 250, "Gutes einschneidiges Langmesser unter einem vollst\xE4ndigen Standardschwert.")
+    ]
+  };
+  var VENUE_PRICE_REVIEW = {
+    "goettliche-eleganz": [
+      rule("lichtleinen", 18, 45, "Mehrteilige angepasste Leinen-Wollgarnitur muss Stoff und ausgebildete Schneiderarbeit tragen."),
+      rule("heller-faden", 18, 45, "Dreiteilige angepasste Herrengarnitur \xFCber gew\xF6hnlicher Standardkleidung."),
+      rule("gassenbluete", 32, 75, "Gef\xFCttertes Wollkleid mit Wechsel\xE4rmeln und Anpassung ist gelernte mehrt\xE4gige Arbeit."),
+      rule("innenstadt", 35, 80, "Gef\xFCttertes Wams, Hemd und Hose stehen \xFCber der einfachen Einstiegsarbeit."),
+      rule("kaufmannstochter", 65, 130, "Gef\xFCttertes Besuchskleid mit feiner Wollqualit\xE4t, Seidenborte und Anprobe."),
+      rule("kontorrock", 70, 140, "Gutes mehrteiliges Kontorgewand mit zus\xE4tzlicher Verarbeitung gegen\xFCber der Alltagseinstiegsarbeit.")
+    ],
+    "zum-dritten-funken": [
+      rule("gofrann:speer", 650, 350, "Gute handwerkliche Hausausf\xFChrung bleibt \xFCber dem gew\xF6hnlichen Spie\xDF, unter einer langen Hausklinge."),
+      rule("gofrann:hellebarde", 3900, 1600, "Hausqualit\xE4t bleibt deutlich \xFCber der gew\xF6hnlichen Infanteriewaffe ohne ein Vielfaches der Haus-Langschwertarbeit zu verlangen.")
+    ]
+  };
+
   // modules/economy-pricing/price-reference.generated.mjs
   var STANDARD_PRICE_REFERENCE = [
     {
@@ -1330,6 +1555,10 @@ var AleriaEconomy = (() => {
       "category": "speisen",
       "unit": "Halbes Huhn",
       "range": [
+        2.5,
+        3.5
+      ],
+      "previousRange": [
         4.5,
         4.5
       ]
@@ -1562,6 +1791,10 @@ var AleriaEconomy = (() => {
       "unit": "",
       "range": [
         100,
+        500
+      ],
+      "previousRange": [
+        100,
         600
       ]
     },
@@ -1572,6 +1805,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        1.5,
+        3
+      ],
+      "previousRange": [
         4,
         8
       ]
@@ -1583,6 +1820,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        5,
+        10
+      ],
+      "previousRange": [
         8,
         15
       ]
@@ -1594,6 +1835,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        2,
+        5
+      ],
+      "previousRange": [
         10,
         20
       ]
@@ -1605,6 +1850,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        12,
+        28
+      ],
+      "previousRange": [
         40,
         100
       ]
@@ -1616,6 +1865,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        10,
+        22
+      ],
+      "previousRange": [
         80,
         140
       ]
@@ -1627,6 +1880,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        28,
+        55
+      ],
+      "previousRange": [
         60,
         130
       ]
@@ -1638,6 +1895,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        50,
+        100
+      ],
+      "previousRange": [
         100,
         200
       ]
@@ -1649,6 +1910,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        45,
+        85
+      ],
+      "previousRange": [
         70,
         120
       ]
@@ -1671,6 +1936,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        8,
+        25
+      ],
+      "previousRange": [
         30,
         100
       ]
@@ -1704,6 +1973,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        100,
+        220
+      ],
+      "previousRange": [
         200,
         400
       ]
@@ -1715,6 +1988,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        20,
+        45
+      ],
+      "previousRange": [
         80,
         200
       ]
@@ -1726,6 +2003,10 @@ var AleriaEconomy = (() => {
       "category": "vieh",
       "unit": "",
       "range": [
+        4,
+        9
+      ],
+      "previousRange": [
         10,
         20
       ]
@@ -3288,6 +3569,10 @@ var AleriaEconomy = (() => {
       "category": "werkzeuge",
       "unit": "1 St\xFCck",
       "range": [
+        0.5,
+        0.8
+      ],
+      "previousRange": [
         2,
         2
       ]
@@ -3486,6 +3771,10 @@ var AleriaEconomy = (() => {
       "category": "speisen",
       "unit": "1 Paket",
       "range": [
+        2,
+        3
+      ],
+      "previousRange": [
         12,
         12
       ]
@@ -3508,6 +3797,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        75,
+        120
+      ],
+      "previousRange": [
         500,
         500
       ]
@@ -3519,6 +3812,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        75,
+        120
+      ],
+      "previousRange": [
         1e3,
         1e3
       ]
@@ -3530,6 +3827,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        35,
+        65
+      ],
+      "previousRange": [
         350,
         350
       ]
@@ -3541,6 +3842,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        35,
+        65
+      ],
+      "previousRange": [
         150,
         150
       ]
@@ -3552,6 +3857,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        40,
+        80
+      ],
+      "previousRange": [
         450,
         450
       ]
@@ -3563,6 +3872,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        4,
+        10
+      ],
+      "previousRange": [
         25,
         25
       ]
@@ -3574,6 +3887,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        180,
+        360
+      ],
+      "previousRange": [
         2e3,
         5e3
       ]
@@ -3585,6 +3902,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        55,
+        105
+      ],
+      "previousRange": [
         500,
         800
       ]
@@ -3596,6 +3917,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        120,
+        200
+      ],
+      "previousRange": [
         400,
         400
       ]
@@ -3607,6 +3932,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        28,
+        55
+      ],
+      "previousRange": [
         300,
         300
       ]
@@ -3618,6 +3947,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        75,
+        135
+      ],
+      "previousRange": [
         650,
         650
       ]
@@ -3629,6 +3962,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        45,
+        85
+      ],
+      "previousRange": [
         400,
         400
       ]
@@ -3640,6 +3977,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        25,
+        50
+      ],
+      "previousRange": [
         150,
         150
       ]
@@ -3651,6 +3992,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        25,
+        40
+      ],
+      "previousRange": [
         100,
         100
       ]
@@ -3662,6 +4007,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        40,
+        70
+      ],
+      "previousRange": [
         200,
         200
       ]
@@ -3673,6 +4022,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        90,
+        160
+      ],
+      "previousRange": [
         500,
         500
       ]
@@ -3684,6 +4037,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        65,
+        110
+      ],
+      "previousRange": [
         500,
         500
       ]
@@ -3695,6 +4052,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        120,
+        200
+      ],
+      "previousRange": [
         800,
         800
       ]
@@ -3706,6 +4067,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        25,
+        45
+      ],
+      "previousRange": [
         50,
         50
       ]
@@ -3717,6 +4082,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        300,
+        550
+      ],
+      "previousRange": [
         1e3,
         1e3
       ]
@@ -3728,6 +4097,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        420,
+        750
+      ],
+      "previousRange": [
         2e3,
         2e3
       ]
@@ -3739,6 +4112,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        250,
+        450
+      ],
+      "previousRange": [
         1200,
         1200
       ]
@@ -3750,6 +4127,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        1200,
+        3e3
+      ],
+      "previousRange": [
         5e3,
         4e4
       ]
@@ -3761,6 +4142,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        60,
+        120
+      ],
+      "previousRange": [
         300,
         300
       ]
@@ -3772,6 +4157,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        160,
+        280
+      ],
+      "previousRange": [
         600,
         600
       ]
@@ -3783,6 +4172,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        500,
+        850
+      ],
+      "previousRange": [
         2e3,
         5e3
       ]
@@ -3794,6 +4187,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        450,
+        750
+      ],
+      "previousRange": [
         2e3,
         5e3
       ]
@@ -3805,6 +4202,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        2e3,
+        5e3
+      ],
+      "previousRange": [
         5e3,
         5e4
       ]
@@ -3816,6 +4217,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        400,
+        950
+      ],
+      "previousRange": [
         1e3,
         1e4
       ]
@@ -3827,6 +4232,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        55,
+        95
+      ],
+      "previousRange": [
         100,
         100
       ]
@@ -3838,6 +4247,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        15,
+        25
+      ],
+      "previousRange": [
         30,
         30
       ]
@@ -3849,6 +4262,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        28,
+        50
+      ],
+      "previousRange": [
         100,
         100
       ]
@@ -3860,6 +4277,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        40,
+        70
+      ],
+      "previousRange": [
         80,
         80
       ]
@@ -3871,6 +4292,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        12,
+        24
+      ],
+      "previousRange": [
         30,
         30
       ]
@@ -3882,6 +4307,10 @@ var AleriaEconomy = (() => {
       "category": "ruestungen",
       "unit": "",
       "range": [
+        38,
+        70
+      ],
+      "previousRange": [
         100,
         100
       ]
@@ -3893,6 +4322,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        24,
+        45
+      ],
+      "previousRange": [
         250,
         250
       ]
@@ -3904,6 +4337,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        90,
+        160
+      ],
+      "previousRange": [
         650,
         650
       ]
@@ -3915,6 +4352,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        120,
+        220
+      ],
+      "previousRange": [
         850,
         850
       ]
@@ -3926,6 +4367,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        85,
+        155
+      ],
+      "previousRange": [
         500,
         500
       ]
@@ -3937,6 +4382,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        12,
+        22
+      ],
+      "previousRange": [
         80,
         80
       ]
@@ -3948,6 +4397,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        45,
+        80
+      ],
+      "previousRange": [
         250,
         250
       ]
@@ -3959,6 +4412,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        22,
+        42
+      ],
+      "previousRange": [
         140,
         140
       ]
@@ -3970,6 +4427,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        45,
+        85
+      ],
+      "previousRange": [
         250,
         250
       ]
@@ -3981,6 +4442,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        16,
+        30
+      ],
+      "previousRange": [
         160,
         160
       ]
@@ -3992,6 +4457,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        25,
+        50
+      ],
+      "previousRange": [
         220,
         220
       ]
@@ -4003,6 +4472,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        40,
+        75
+      ],
+      "previousRange": [
         400,
         400
       ]
@@ -4014,6 +4487,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        50,
+        95
+      ],
+      "previousRange": [
         450,
         450
       ]
@@ -4025,6 +4502,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        12,
+        25
+      ],
+      "previousRange": [
         100,
         100
       ]
@@ -4036,6 +4517,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        60,
+        105
+      ],
+      "previousRange": [
         550,
         550
       ]
@@ -4047,6 +4532,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        50,
+        95
+      ],
+      "previousRange": [
         500,
         500
       ]
@@ -4058,6 +4547,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        25,
+        50
+      ],
+      "previousRange": [
         180,
         180
       ]
@@ -4069,6 +4562,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        6,
+        14
+      ],
+      "previousRange": [
         30,
         30
       ]
@@ -4080,6 +4577,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        240,
+        400
+      ],
+      "previousRange": [
         800,
         800
       ]
@@ -4091,6 +4592,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        180,
+        330
+      ],
+      "previousRange": [
         650,
         650
       ]
@@ -4102,6 +4607,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        15,
+        35
+      ],
+      "previousRange": [
         100,
         100
       ]
@@ -4113,6 +4622,10 @@ var AleriaEconomy = (() => {
       "category": "waffen",
       "unit": "",
       "range": [
+        2,
+        6
+      ],
+      "previousRange": [
         20,
         20
       ]
@@ -4625,127 +5138,211 @@ var AleriaEconomy = (() => {
     }
   ];
 
-  // modules/economy-pricing/price-review-rules.mjs
-  var rule = (id, before, after, reason) => ({ id, before: Array.isArray(before) ? before : [before, before], after: Array.isArray(after) ? after : [after, after], reason });
-  var PRICE_REVIEW_VERSION = "2026-10-19-v1";
-  var MARKET_PRICE_REVIEW = {
-    Taverne: [
-      rule("hafergruetze", 0.1, 0.25, "Auch eine billige warme Schale tr\xE4gt Brennstoff, Bedienung und Grundzutaten."),
-      rule("gebackenes-huhn", 1.8, 4.5, "Halbes gebackenes Huhn mit Beilagen muss zum erhaltenen Preis lebender H\xFChner von 4\u20138 KT passen."),
-      rule("bauernbrot", 0.35, 0.2, "Zwei einfache ger\xF6stete Scheiben bleiben unter dem Preis eines vollst\xE4ndigen einfachen Gerichts."),
-      rule("fruehstuecksteller", 0.5, 1.2, "Brot, Ei, K\xE4se und gegebenenfalls Speck sind mehr als eine reine Brotportion.")
-    ],
-    "Gemischtwarenh\xE4ndler": [
-      rule("wasserschlauch", 1, 3, "Dichter gen\xE4hter Zwei-Liter-Lederschlauch braucht mehr Material und Arbeit als die kleine Ausf\xFChrung."),
-      rule("bettrolle", 3, 8, "Eine ganze Wolldecke mit Leinenrolle ist kein billiger Stoffrest."),
-      rule("fackel", 1, 0.25, "Eine Stunde einfaches Verbrauchslicht darf keinen gro\xDFen Teil eines Tageslohns kosten."),
-      rule("lampenoel", 4, 0.6, "Sechs Stunden gew\xF6hnliches Lampenlicht sollen gegen\xFCber dem Anschaffungspreis der Laterne tragbar bleiben."),
-      rule("seil", 2, 6, "F\xFCnfzehn Meter verl\xE4ssliches Hanfseil enthalten sp\xFCrbar Material und Seilerarbeit."),
-      rule("kreide", 1, 0.05, "Ein einzelnes gew\xF6hnliches Kreidest\xFCck ist ein billiges Verbrauchsgut."),
-      rule("notizbuch", 5, 8, "Handgesch\xF6pftes Papier und Lederbindung stehen \xFCber einfachen Schreibutensilien."),
-      rule("seife", 1, 0.5, "Einfache Kernseife bleibt ein regelm\xE4\xDFig erschwingliches Haushaltsgut."),
-      rule("kochgeschirr", 2, 12, "Kupferner Topf samt Zubeh\xF6r darf nicht ungef\xE4hr wie eine einfache Holzsch\xFCssel kosten."),
-      rule("rationen", [5, 10], [1.5, 3], "Eine Tagesration ist teurer als Eigenversorgung, aber keine t\xE4glichen Luxusausgaben \xFCber einem gew\xF6hnlichen Tageslohn."),
-      rule("signalpfeife", 10, 3, "Kleine gew\xF6hnliche Metallpfeife gegen\xFCber aufwendigerem Reisegep\xE4ck eingeordnet."),
-      rule("verbandstoff", 25, 4, "Gew\xF6hnliche Leinenbinden mit Kr\xE4uterpaste sind deutlich g\xFCnstiger als magische Heilmittel."),
-      rule("kraeutermoerser", 35, 6, "Kleiner Tonm\xF6rser ohne seltenen Werkstoff ist ein einfaches Handwerksger\xE4t."),
-      rule("holzloeffel", 1, 0.4, "Schlichtes geschnitztes Einzelst\xFCck gegen\xFCber haltbaren Werkzeugen eingeordnet."),
-      rule("tonbecher", 1, 0.3, "Einfaches gew\xF6hnliches Geschirr ist erschwingliches Massenhandwerk."),
-      rule("trinkschlauch-klein", 2, 1.5, "Halber Liter Fassungsverm\xF6gen liegt unter dem Zwei-Liter-Schlauch."),
-      rule("kieselsteinbeutel", 1, 0.1, "Der Wert liegt im kleinen Beutel und dem Zusammenstellen, nicht in seltenem Material."),
-      rule("salzbeutel", 4, 0.5, "Kleine gew\xF6hnliche W\xFCrzmenge f\xFCr die K\xFCche statt mehrerer einfacher Mahlzeiten."),
-      rule("holznadel", 1, 0.15, "Schlichte Holznadel liegt unter dem Metalln\xE4hset."),
-      rule("talgkerze", 1, 0.2, "Zwei Stunden einfaches Hauslicht bleiben regelm\xE4\xDFig erschwinglich."),
-      rule("stoffstreifen", 3, 1.5, "Zehn einfache saubere Stoffstreifen ohne seltene Medizin."),
-      rule("lederflicken", 2, 0.5, "Kleiner Reparaturrest statt eines gr\xF6\xDFeren verarbeiteten Lederst\xFCcks."),
-      rule("tonlampe", 6, 2, "Schlichte offene Tonlampe liegt deutlich unter der Blech- und Glaslaterne.")
-    ],
-    "Waffen & R\xFCstungen": [
-      rule("dreizack", 800, 350, "Geschmiedeter Mehrzackenkopf bleibt aufwendiger als ein einfacher Spie\xDF, unter einer langen Schwertklinge."),
-      rule("flegel", 600, 150, "Schlichter Kriegsflegel ohne die Arbeit einer langen Stahlklinge."),
-      rule("streitaxt", 1300, 450, "Gew\xF6hnliche Axt aus Holz und Stahl unter einem Langschwert, Meisterarbeiten bleiben separat."),
-      rule("rattenpruegel", 300, 25, "Die ausdr\xFCcklich billige einfache Holz-Eisen-Wuchtwaffe wird gegen\xFCber Standardschwert und Handwerksaufwand eingeordnet."),
-      rule("hellebarde", [2e3, 3e3], [500, 800], "Gew\xF6hnliche Infanteriewaffe unter einem ritterlichen Ma\xDFschwert; Kopf und Schaft bleiben wertvolles Handwerk."),
-      rule("streitkolben", 800, 300, "Gew\xF6hnliche Stahl-Eisen-Wuchtwaffe relativ zum Standardschwert eingeordnet."),
-      rule("kriegshammer", 1500, 650, "Gro\xDFer geschmiedeter Kopf bleibt teurer als einfacher Kolben, ohne ritterliche Luxusausf\xFChrung."),
-      rule("morgenstern", 1e3, 400, "Komplexerer Kopf \xFCber einfachem Streitkolben, ohne den Preis eines Langschwerts."),
-      rule("lanze", 1200, 150, "Die Beschreibung nennt einen einfach herstellbaren Spie\xDF f\xFCr Formationen, keinen prunkvollen Turnierspeer."),
-      rule("langbogen", 1e3, 500, "Ausgew\xE4hltes Bogenholz und Bogenbauerarbeit bleiben teuer, stehen aber im Verh\xE4ltnis zu gew\xF6hnlichen Waffen."),
-      rule("buckler", 15, 30, "Geschmiedeter kleiner Stahlschild tr\xE4gt Metallarbeit; bleibt unter veredelten Hausarbeiten."),
-      rule("saex", 400, 250, "Gutes einschneidiges Langmesser unter einem vollst\xE4ndigen Standardschwert.")
-    ]
-  };
-  var VENUE_PRICE_REVIEW = {
-    "goettliche-eleganz": [
-      rule("lichtleinen", 18, 45, "Mehrteilige angepasste Leinen-Wollgarnitur muss Stoff und ausgebildete Schneiderarbeit tragen."),
-      rule("heller-faden", 18, 45, "Dreiteilige angepasste Herrengarnitur \xFCber gew\xF6hnlicher Standardkleidung."),
-      rule("gassenbluete", 32, 75, "Gef\xFCttertes Wollkleid mit Wechsel\xE4rmeln und Anpassung ist gelernte mehrt\xE4gige Arbeit."),
-      rule("innenstadt", 35, 80, "Gef\xFCttertes Wams, Hemd und Hose stehen \xFCber der einfachen Einstiegsarbeit."),
-      rule("kaufmannstochter", 65, 130, "Gef\xFCttertes Besuchskleid mit feiner Wollqualit\xE4t, Seidenborte und Anprobe."),
-      rule("kontorrock", 70, 140, "Gutes mehrteiliges Kontorgewand mit zus\xE4tzlicher Verarbeitung gegen\xFCber der Alltagseinstiegsarbeit.")
-    ],
-    "zum-dritten-funken": [
-      rule("gofrann:speer", 650, 350, "Gute handwerkliche Hausausf\xFChrung bleibt \xFCber dem gew\xF6hnlichen Spie\xDF, unter einer langen Hausklinge."),
-      rule("gofrann:hellebarde", 3900, 1600, "Hausqualit\xE4t bleibt deutlich \xFCber der gew\xF6hnlichen Infanteriewaffe ohne ein Vielfaches der Haus-Langschwertarbeit zu verlangen.")
-    ]
-  };
-
   // modules/economy-pricing/price-review-model.mjs
   var normalizePriceName = (value) => String(value || "").normalize("NFD").replace(/[\u0300-\u036f\u200b]/g, "").toLowerCase().replace(/[^a-z0-9]/g, "");
   var names = new Map(STANDARD_PRICE_REFERENCE.map((item) => [normalizePriceName(item.title), item]));
   var ids = new Map(STANDARD_PRICE_REFERENCE.map((item) => [item.id, item]));
-  var same = (range, pair) => range && Math.abs(range.minCopper - pair[0]) < 1e-5 && Math.abs(range.maxCopper - pair[1]) < 1e-5;
+  var same = (range, pair) => range && pair && range.minCopper === pair[0] && range.maxCopper === pair[1];
   var format = (value) => value.toLocaleString("de-DE", { maximumFractionDigits: 2 });
   var fixed = (pair) => ({ priceMin: format(pair[0]), priceMax: pair[0] === pair[1] ? "" : format(pair[1]), currencyCode: "KT", currencyLabel: "Kupfertaler" });
+  var asText = (pair) => `${[...new Set(pair)].map(format).join("\u2013")} Kupfertaler`;
   function findStandardPrice(item) {
     return ids.get(item.canonicalKey || item.id) || names.get(normalizePriceName(item.title || item.name));
   }
   function oldStandardPrices(standard) {
     const original = MARKET_PRICE_REVIEW[standard.market]?.find((rule2) => standard.id.endsWith(`:${rule2.id}`));
-    const pairs = [standard.range, ...original ? [original.before] : []];
+    const pairs = [standard.previousRange || standard.range, ...original ? [original.before] : []];
     if (standard.id === "standard:taverne:eintopf-des-tages") pairs.push([0.5, 0.5]);
     if (standard.id === "standard:taverne:bauernbrot") pairs.push([0.15, 0.15]);
     if (["standard:taverne:kraeuterschnaps", "standard:taverne:kloster-spiritus"].includes(standard.id)) pairs.push([1, 1]);
     return pairs;
   }
-  function reviewTradePrice(item, moduleId = "") {
+  function standardTarget(standard, actual, unit, unreviewed) {
+    if (!standard || !actual) return;
+    if (standard.id === "standard:taverne:wasser" && /becher/i.test(unit || "")) return;
+    if (same(actual, standard.previousRange) || unreviewed && oldStandardPrices(standard).some((pair) => same(actual, pair))) return standard.range;
+  }
+  function reviewTradePrice(item, moduleId = "", unreviewed = true) {
     if (["planned", "unavailable"].includes(item.status) || item.priceOptions?.length) return item;
+    if (moduleId === "zum-schiefen-nagel-ruddgraen" && item.priceNote?.includes("100\u2013600 KT") && /Arbeitsgaul(?:“ von)? 100–600 KT/.test(item.priceNote)) {
+      return { ...item, priceNote: item.priceNote.replace("100\u2013600 KT", "100\u2013500 KT") };
+    }
     const actual = parsePrice(item.priceMax ? `${item.priceMin} - ${item.priceMax}` : item.priceMin, item.currencyCode || item.currencyLabel);
     if (!actual) return item;
-    const ownRule = VENUE_PRICE_REVIEW[moduleId]?.find((rule2) => rule2.id === item.id);
-    if (ownRule && same(actual, ownRule.before)) return { ...item, ...fixed(ownRule.after) };
+    const change = findVenuePriceChange(moduleId, item.id);
+    if (change) return same(actual, change.before) ? { ...item, ...fixed(change.after) } : item;
+    if (unreviewed) {
+      const ownRule = VENUE_PRICE_REVIEW[moduleId]?.find((rule2) => rule2.id === item.id);
+      if (ownRule && same(actual, ownRule.before)) return { ...item, ...fixed(ownRule.after) };
+    }
+    const markedStandard = /^(?:standard[-:]|heller-|krone-standard-)/.test(item.id || "") || !!item.canonicalKey || moduleId === "selfaen-schmiede" && item.id?.startsWith("selfaen-standard-") || moduleId === "zum-roten-drachen-taverne" && item.id === "drache-bestand-05";
+    if (!markedStandard) return item;
     const standard = findStandardPrice(item);
-    const markedStandard = /^(?:standard[-:]|heller-|krone-standard-)/.test(item.id || "") || !!item.canonicalKey;
-    if (!standard || !markedStandard || !oldStandardPrices(standard).some((pair) => same(actual, pair))) return item;
-    if (standard.id === "standard:taverne:wasser" && /becher/i.test(item.unit || "")) return item;
-    if (same(actual, standard.range) && item.currencyCode === "KT") return item;
-    return { ...item, ...fixed(standard.range) };
+    if (moduleId === "zum-dritten-funken" && standard && item.title !== standard.title && !item.canonicalKey) return item;
+    const pair = standardTarget(standard, actual, item.unit, unreviewed);
+    return !pair || same(actual, pair) && item.currencyCode === "KT" ? item : { ...item, ...fixed(pair) };
   }
-  function reviewGoodsPrice(value, moduleId = "") {
-    const legacy = moduleId === "zum-roten-drachen-taverne" ? { "Penderyn Whiskey": [8, 12], "Rhagorol Whiskey": [5, 6.5] }[value.name] : null;
-    if (legacy && same(parsePrice(value.price), [legacy[0], legacy[0]])) return { ...value, price: `${format(legacy[1])} Kupfertaler`, portion: "Pro Glas \xB7 4 cl" };
-    const standard = findStandardPrice({ title: value.name });
+  var laundryTemplates = /* @__PURE__ */ new Set(["vorlage-kneipe-schenke-spelunke", "vorlage-freudenhaus"]);
+  function reviewGoodsPrice(value, moduleId = "", unreviewed = true) {
+    if (laundryTemplates.has(moduleId) && value.name === "W\xE4scheservice" && /^0[.,]50\s+Pfennig$/i.test(value.price)) {
+      return { ...value, price: "50 Pfennig" };
+    }
     const actual = parsePrice(value.price);
-    if (!standard || !actual || !oldStandardPrices(standard).some((pair2) => same(actual, pair2))) return value;
-    if (standard.id === "standard:taverne:wasser" && /becher/i.test(value.portion || "")) return value;
-    const pair = standard.range;
-    if (same(actual, pair)) return value;
-    return { ...value, price: `${format(pair[0])}${pair[0] !== pair[1] ? `\u2013${format(pair[1])}` : ""} Kupfertaler` };
+    const menu2 = findMenuPriceChange(moduleId, value);
+    if (menu2 && same(actual, menu2.before)) return { ...value, price: asText(menu2.after) };
+    const legacy = unreviewed && moduleId === "zum-roten-drachen-taverne" ? { "Penderyn Whiskey": [8, 12], "Rhagorol Whiskey": [5, 6.5] }[value.name] : null;
+    if (legacy && same(actual, [legacy[0], legacy[0]])) return { ...value, price: `${format(legacy[1])} Kupfertaler`, portion: "Pro Glas \xB7 4 cl" };
+    const pair = standardTarget(findStandardPrice({ title: value.name }), actual, value.portion, unreviewed);
+    return !pair || same(actual, pair) ? value : { ...value, price: asText(pair) };
+  }
+  function reviewService(service, moduleId) {
+    if (moduleId === "zum-dritten-funken" && service.title === "Sch\xE4rfen und Abziehen" && service.terms === "Ab 8 Kupfertalern je Klinge") {
+      return { ...service, terms: "1,50\u20134 Kupfertaler je Klinge" };
+    }
+    if (moduleId === "modul-1781474092957" && service.title === "Die Drei Eichen f\xFCr einen Hausmonat" && service.terms === "130 Kupfertaler f\xFCr den Hausmonat \xB7 im Voraus") {
+      return { ...service, terms: "115\u2013125 Kupfertaler f\xFCr den Hausmonat \xB7 im Voraus" };
+    }
+    return service;
   }
   function applyVenuePriceReview(entry) {
-    if (!entry?.pages?.some((page) => page.tradeCatalogPage || page.goodsTablePage) || entry.economyPriceReview === PRICE_REVIEW_VERSION) return entry;
+    if (entry?.economyPriceReview && entry.economyPriceReview !== OCTOBER_PRICE_REVIEW) return entry;
+    if (!entry?.pages?.some((page) => page.tradeCatalogPage || page.goodsTablePage || page.guildServicesPage)) return entry;
+    const unreviewed = !entry.economyPriceReview;
+    const goods = (value) => reviewGoodsPrice(value, entry.id, unreviewed);
     const pages = entry.pages.map((page) => {
       if (page.tradeCatalogPage) return { ...page, tradeCatalog: {
         ...page.tradeCatalog,
-        items: (page.tradeCatalog?.items || []).map((item) => reviewTradePrice(item, entry.id))
+        items: (page.tradeCatalog?.items || []).map((item) => reviewTradePrice(item, entry.id, unreviewed))
       } };
-      if (page.goodsTablePage) return { ...page, goodsTable: { ...page.goodsTable, tables: (page.goodsTable?.tables || []).map((table2) => ({
-        ...table2,
-        rows: (table2.rows || []).map((row2) => row2.values ? { ...row2, values: reviewGoodsPrice(row2.values, entry.id) } : reviewGoodsPrice(row2, entry.id))
-      })) } };
+      if (page.goodsTablePage) return { ...page, goodsTable: {
+        ...page.goodsTable,
+        ...page.goodsTable?.offers ? { offers: page.goodsTable.offers.map(goods) } : {},
+        tables: (page.goodsTable?.tables || []).map((table2) => ({
+          ...table2,
+          rows: (table2.rows || []).map((row2) => row2.values ? { ...row2, values: goods(row2.values) } : goods(row2))
+        }))
+      } };
+      if (page.guildServicesPage && page.guildServices?.services) return { ...page, guildServices: {
+        ...page.guildServices,
+        services: page.guildServices.services.map((service) => reviewService(service, entry.id))
+      } };
       return page;
     });
     return { ...entry, economyPriceReview: PRICE_REVIEW_VERSION, pages };
+  }
+
+  // modules/economy-calculator/economy-venue-offers.mjs
+  function midpointCopper(range) {
+    return Math.round(Math.sqrt(range.minCopper * range.maxCopper) * 100) / 100;
+  }
+  function selectedOfferPrice(text2, currency) {
+    const range = parsePrice(text2, currency);
+    if (!range || range.minCopper <= 0) return null;
+    return { range, unitCopper: range.minCopper };
+  }
+  function classifyOffer(offer) {
+    const text2 = `${offer.category} ${offer.title} ${offer.unit}`;
+    if (/pferd|zuchtrasse|reittier|rossverkauf/i.test(text2)) return "animal";
+    if (/getr[aä]nk|getranke|bier|whisk|wein|brannt|schnaps|spiritus|wasser|aufguss|honigmet|apfelwein/i.test(text2)) return "drink";
+    if (/speis|hauskarte|men[uü]|snack|vorspeis|hauptspeis|schüssel|teller|portion|eintopf|suppe|brot|fisch/i.test(text2)) return "food";
+    return "goods";
+  }
+  function stockFor(item) {
+    const text2 = [item.conditions, item.description, ...(item.features || []).map((row2) => typeof row2 === "string" ? row2 : row2.text)].join(" ");
+    if (item.id === "bun-na-h-aibhne") return 70;
+    const stock = text2.match(/\b([45])\s+(?:verbliebene\s+)?Flaschen\b/i);
+    if (!stock || !/brevanor|bielle|desele/i.test(`${item.id} ${text2}`)) return null;
+    return Number(stock[1]);
+  }
+  function readVenueOffers(entry) {
+    const offers = [];
+    for (const [pi, page] of (entry.pages || []).entries()) {
+      if (page.tradeCatalogPage) for (const [ii, item] of (page.tradeCatalog?.items || []).entries()) {
+        if (["planned", "unavailable"].includes(item.status) || /^(?:neues handelsgut|freier sortimentsplatz)/i.test(item.title || "")) continue;
+        const option = item.priceOptions?.[0], selected = selectedOfferPrice(option?.price ?? (item.priceMax ? `${item.priceMin} - ${item.priceMax}` : item.priceMin), item.currencyCode || item.currencyLabel);
+        if (!selected) continue;
+        const offer = {
+          id: `goods-${pi}-${ii}`,
+          itemId: item.id,
+          title: item.title,
+          category: item.category,
+          unit: option?.unit || item.unit || "Eine Verkaufseinheit",
+          ...selected,
+          stockUnits: stockFor(item),
+          source: `${entry.title} \xB7 G\xFCterregister \xB7 ${item.id}`
+        };
+        offers.push({ ...offer, kind: classifyOffer(offer) });
+      }
+      if (page.goodsTablePage) for (const [ti, table2] of (page.goodsTable?.tables || []).entries()) for (const [ri, row2] of (table2.rows || []).entries()) {
+        const value = row2.values || row2, selected = selectedOfferPrice(value.price);
+        if (!value.name || !selected) continue;
+        const offer = {
+          id: `goods-${pi}-${ti}-${ri}`,
+          itemId: `${table2.id}:${ri}`,
+          title: value.name,
+          category: row2.category,
+          unit: value.portion || value.unit || "Eine Portion",
+          ...selected,
+          stockUnits: null,
+          source: `${entry.title} \xB7 Warenregister \xB7 ${table2.id} \xB7 ${value.name}`
+        };
+        offers.push({ ...offer, kind: classifyOffer(offer) });
+      }
+    }
+    return offers;
+  }
+  function readVenueServices(entry) {
+    return entry.pages.flatMap((page) => page.guildServicesPage ? page.guildServices?.services || [] : []).flatMap((service, index) => {
+      const priceText = String(service.terms || "").match(/\d[\d.,]*(?:\s*[-–—]\s*\d[\d.,]*)?\s+(?:(?:Kupfer|Silber|Gold)talern?|(?:Eisen)?Pfennig)\b/i)?.[0];
+      const range = priceText && parsePrice(priceText.replace(/talern$/i, "taler"));
+      return range?.minCopper > 0 ? [{
+        id: `service-${index}`,
+        title: service.title,
+        unit: service.scope || "Eine Leistung",
+        range,
+        unitCopper: midpointCopper(range),
+        terms: service.terms,
+        source: `${entry.title} \xB7 Dienstleistungsseite \xB7 ${service.title}`
+      }] : [];
+    });
+  }
+
+  // modules/economy-calculator/economy-venue-prices.mjs
+  function oldDefaultPrices(moduleId, offer, previous) {
+    const prices = /* @__PURE__ */ new Set();
+    if (previous && previous.unit === offer.unit) prices.add(midpointCopper(previous.range));
+    const change = findVenuePriceChange(moduleId, offer.itemId);
+    if (change && change.after[0] === offer.range.minCopper && change.after[1] === offer.range.maxCopper) {
+      prices.add(change.before[0]);
+    }
+    return prices;
+  }
+  function adjustedChannel(moduleId, channel2, offer) {
+    if (!offer || channel2.label !== offer.title || channel2.unit !== offer.unit || channel2.unitCopper === offer.unitCopper || !offer.oldPrices.has(channel2.unitCopper)) return channel2;
+    const updated = { ...channel2, unitCopper: offer.unitCopper };
+    if (moduleId === "der-sternenfang-aurdden" && offer.category === "rohstoffe") {
+      const stone = findStandardPrice({ id: offer.itemId.replace(/^sternenfang-rohstoff-/, "standard:arkanist:") });
+      if (stone && Math.abs(channel2.unitCopper * channel2.materialRatio - 0.8 * stone.range[0]) < 1e-8) {
+        updated.materialRatio = 0.8 * stone.range[0] / offer.unitCopper;
+      }
+    }
+    return updated;
+  }
+  var offersBySource = (entry) => new Map([...readVenueOffers(entry), ...readVenueServices(entry)].map((offer) => [offer.source, offer]));
+  function applyPriceReview(original) {
+    const entry = applyVenuePriceReview(original);
+    const pending = (page) => page.economyCalculationPage && page.economyCalculation?.priceReview !== PRICE_REVIEW_VERSION && page.economyCalculation?.scenario?.id === entry.id && Array.isArray(page.economyCalculation?.scenario?.channels);
+    if (entry?.economyPriceReview !== PRICE_REVIEW_VERSION || !entry.pages?.some(pending)) return entry;
+    const previous = original === entry ? /* @__PURE__ */ new Map() : offersBySource(original);
+    const offers = offersBySource(entry);
+    for (const offer of offers.values()) offer.oldPrices = oldDefaultPrices(entry.id, offer, previous.get(offer.source));
+    const pages = entry.pages.map((page) => {
+      if (!pending(page)) return page;
+      const { scenario } = page.economyCalculation;
+      const channels = scenario.channels.map((channel2) => adjustedChannel(entry.id, channel2, offers.get(channel2?.source)));
+      return { ...page, economyCalculation: { ...page.economyCalculation, priceReview: PRICE_REVIEW_VERSION, scenario: { ...scenario, channels } } };
+    });
+    return { ...entry, pages };
   }
 
   // modules/economy-calculator/economy-venue-scope.mjs
@@ -4777,6 +5374,67 @@ var AleriaEconomy = (() => {
 
   // modules/economy-calculator/economy-venue-profiles.mjs
   var VENUE_PROFILES = {
+    "zum-honigtoertchen": {
+      kind: "bakery",
+      tier: "Stadtb\xE4ckerei und Konditorei",
+      owners: [],
+      household: 0,
+      rent: 10,
+      overhead: 15,
+      reserve: 5,
+      materialRatio: 0.45,
+      lossRate: 0.05,
+      weeklySales: {
+        landbrot: 360,
+        roggenlaib: 225,
+        haferbrot: 135,
+        kraeuterbroetchen: 180,
+        mohnzoepfchen: 108,
+        kaesestange: 72,
+        honigtoertchen: 72,
+        apfeltasche: 54,
+        birnentarte: 27,
+        beerenkuechlein: 36,
+        quarktasche: 45,
+        nussrolle: 36,
+        honigkuchen: 3,
+        apfelkuchen: 2,
+        mohnkuchen: 2,
+        fruechtebrot: 2,
+        butterplaetzchen: 8,
+        zimtsterne: 4,
+        mandelkringel: 6,
+        honigkonfekt: 3
+      },
+      annualSales: { festtagstorte: 26, hochzeitstorte: 6, wappentorte: 12, "festgebaeck-platte": 52 },
+      note: "Die Backstube verkauft im Modell t\xE4glich 80 Laibe, 40 St\xFCck Kleingeb\xE4ck und 30 St\xFCck Feingeb\xE4ck. Hinzu kommen ganze Kuchen und abgepackte S\xFC\xDFwaren. F\xFCr den Ladenverkauf sind 5 % Schwund angesetzt. Festtorten und Platten entstehen nur auf Bestellung und werden \xFCber das Jahr gemittelt."
+    },
+    "caer-ysgellfor-baeckerei": {
+      kind: "bakery",
+      tier: "Backstube f\xFCr Burgk\xFCche und Reisende",
+      owners: [],
+      household: 0,
+      rent: 10,
+      overhead: 15,
+      reserve: 5,
+      materialRatio: 0.45,
+      lossRate: 0.05,
+      weeklySales: { "nanthelyn-landbrot": 405, "nanthelyn-roggenlaib": 324, "nanthelyn-hartbrot": 162 },
+      note: "Im Tagesmittel sind 45 Landbrote, 36 Roggenlaibe und 18 Packungen Hartbrot angesetzt. Der Ansatz umfasst Burgk\xFCche und Reisende zusammen. F\xFCr Zutaten sind 45 % des Verkaufspreises vor 5 % Schwund veranschlagt."
+    },
+    "caer-ysgellfor-sattlerei": {
+      kind: "saddlery",
+      tier: "Sattlerei und Riemerei",
+      owners: [],
+      household: 0,
+      rent: 10,
+      overhead: 15,
+      reserve: 5,
+      materialRatio: 0.55,
+      lossRate: 0.01,
+      weeklySales: { "ysgellfor-zubehoer-reitsattel": 2, "ysgellfor-zubehoer-zaumzeug": 4, "ysgellfor-zubehoer-sattelgurt": 8 },
+      note: "Pro Neuntagewoche sind zwei Reits\xE4ttel, vier Zaumzeuge und acht Ersatzgurte angesetzt. Die Rechnung \xFCbernimmt die Material- und Schwundannahmen f\xFCr Gest\xFCtszubeh\xF6r. Reparaturen bleiben bis zur gesonderten Erfassung der Auftr\xE4ge offen."
+    },
     "zum-roten-tor": {
       kind: "inn",
       tier: "Bodenst\xE4ndiger Landgasthof und Herberge",
@@ -4976,78 +5634,6 @@ var AleriaEconomy = (() => {
     note: "Neuer Verkaufsort: Absatz, Personalvertr\xE4ge und Kosten m\xFCssen an diesen Betrieb angepasst werden."
   };
 
-  // modules/economy-calculator/economy-venue-offers.mjs
-  function selectedOfferPrice(text2, currency) {
-    const range = parsePrice(text2, currency);
-    if (!range || range.minCopper <= 0) return null;
-    return { range, unitCopper: Math.round(Math.sqrt(range.minCopper * range.maxCopper) * 100) / 100 };
-  }
-  function classifyOffer(offer) {
-    const text2 = `${offer.category} ${offer.title} ${offer.unit}`;
-    if (/pferd|zuchtrasse|reittier|rossverkauf/i.test(text2)) return "animal";
-    if (/getr[aä]nk|getranke|bier|whisk|wein|brannt|schnaps|spiritus|wasser|aufguss|honigmet|apfelwein/i.test(text2)) return "drink";
-    if (/speis|hauskarte|men[uü]|snack|vorspeis|hauptspeis|schüssel|teller|portion|eintopf|suppe|brot|fisch/i.test(text2)) return "food";
-    return "goods";
-  }
-  function stockFor(item) {
-    const text2 = [item.conditions, item.description, ...(item.features || []).map((row2) => typeof row2 === "string" ? row2 : row2.text)].join(" ");
-    if (item.id === "bun-na-h-aibhne") return 70;
-    const stock = text2.match(/\b([45])\s+(?:verbliebene\s+)?Flaschen\b/i);
-    if (!stock || !/brevanor|bielle|desele/i.test(`${item.id} ${text2}`)) return null;
-    return Number(stock[1]);
-  }
-  function readVenueOffers(entry) {
-    const offers = [];
-    for (const [pi, page] of (entry.pages || []).entries()) {
-      if (page.tradeCatalogPage) for (const [ii, item] of (page.tradeCatalog?.items || []).entries()) {
-        if (["planned", "unavailable"].includes(item.status) || /^(?:neues handelsgut|freier sortimentsplatz)/i.test(item.title || "")) continue;
-        const option = item.priceOptions?.[0], selected = selectedOfferPrice(option?.price ?? (item.priceMax ? `${item.priceMin} - ${item.priceMax}` : item.priceMin), item.currencyCode || item.currencyLabel);
-        if (!selected) continue;
-        const offer = {
-          id: `goods-${pi}-${ii}`,
-          itemId: item.id,
-          title: item.title,
-          category: item.category,
-          unit: option?.unit || item.unit || "Eine Verkaufseinheit",
-          ...selected,
-          stockUnits: stockFor(item),
-          source: `${entry.title} \xB7 G\xFCterregister \xB7 ${item.id}`
-        };
-        offers.push({ ...offer, kind: classifyOffer(offer) });
-      }
-      if (page.goodsTablePage) for (const [ti, table2] of (page.goodsTable?.tables || []).entries()) for (const [ri, row2] of (table2.rows || []).entries()) {
-        const value = row2.values || row2, selected = selectedOfferPrice(value.price);
-        if (!value.name || !selected) continue;
-        const offer = {
-          id: `goods-${pi}-${ti}-${ri}`,
-          itemId: `${table2.id}:${ri}`,
-          title: value.name,
-          category: row2.category,
-          unit: value.portion || value.unit || "Eine Portion",
-          ...selected,
-          stockUnits: null,
-          source: `${entry.title} \xB7 Warenregister \xB7 ${table2.id} \xB7 ${value.name}`
-        };
-        offers.push({ ...offer, kind: classifyOffer(offer) });
-      }
-    }
-    return offers;
-  }
-  function readVenueServices(entry) {
-    return entry.pages.flatMap((page) => page.guildServicesPage ? page.guildServices?.services || [] : []).flatMap((service, index) => {
-      const priceText = String(service.terms || "").match(/(?:ab\s+)?[\d.,]+\s+(?:Kupfertaler(?:n)?|Pfennig|Silbertaler(?:n)?|Goldtaler(?:n)?)/i)?.[0];
-      const selected = priceText ? selectedOfferPrice(priceText.replace(/^ab\s+/i, "").replace(/talern/i, "taler")) : null;
-      return selected ? [{
-        id: `service-${index}`,
-        title: service.title,
-        unit: service.scope || "Eine Leistung",
-        ...selected,
-        terms: service.terms,
-        source: `${entry.title} \xB7 Dienstleistungsseite \xB7 ${service.title}`
-      }] : [];
-    });
-  }
-
   // modules/economy-calculator/economy-venue-channels.mjs
   var channel = (offer, quantity, profile, extra = {}) => ({
     id: offer.id,
@@ -5060,7 +5646,7 @@ var AleriaEconomy = (() => {
     lossRate: 0,
     source: offer.source,
     stockUnits: offer.stockUnits,
-    note: offer.range?.minCopper !== offer.range?.maxCopper ? "Preisannahme: geometrische Mitte der ausgewiesenen Spanne; im Modell \xE4nderbar." : "",
+    note: offer.range?.minCopper !== offer.range?.maxCopper ? offer.itemId ? "Der Ansatz entspricht dem unteren Kaufpreis." : "Der Ansatz entspricht der geometrischen Mitte der Dienstleistungspreise." : "",
     ...extra
   });
   var distribute = (offers, quantity, profile, extra = {}) => offers.map((offer) => channel(offer, quantity / Math.max(offers.length, 1), profile, extra));
@@ -5082,14 +5668,31 @@ var AleriaEconomy = (() => {
     return channels;
   }
   function manufacturedChannels(offers, profile) {
-    const basic = offers.filter((offer) => offer.unitCopper < (profile.kind === "tailor" ? 250 : 2500));
+    const tierPrice = (offer) => offer.range ? midpointCopper(offer.range) : offer.unitCopper;
+    const basic = offers.filter((offer) => tierPrice(offer) < (profile.kind === "tailor" ? 250 : 2500));
     const expensive = offers.filter((offer) => !basic.includes(offer));
     return [...distribute(basic, profile.salesPerWeek, profile), ...expensive.map((offer) => channel(
       offer,
-      offer.unitCopper > 1e4 ? profile.luxuryAnnualSales / profile.weeksPerYear : 0.5 / Math.max(expensive.length, 1),
+      tierPrice(offer) > 1e4 ? profile.luxuryAnnualSales / profile.weeksPerYear : 0.5 / Math.max(expensive.length, 1),
       profile,
-      { materialRatio: offer.unitCopper > 1e4 ? 0.78 : profile.materialRatio, note: "Seltene Auftragsarbeit: Jahresabsatz gemittelt, keine w\xF6chentliche Gro\xDFbestellung zugesagt." }
+      { materialRatio: tierPrice(offer) > 1e4 ? 0.78 : profile.materialRatio, note: "Seltene Auftragsarbeit: Jahresabsatz gemittelt, keine w\xF6chentliche Gro\xDFbestellung zugesagt." }
     ))];
+  }
+  function workshopChannels(offers, profile) {
+    return offers.map((offer) => {
+      const { itemId } = offer;
+      if (Object.hasOwn(profile.annualSales || {}, itemId)) {
+        const orders = profile.annualSales[itemId];
+        return channel(
+          offer,
+          orders / profile.weeksPerYear,
+          profile,
+          { note: `Angenommen sind ${orders} Vorbestellungen im Jahr, gleichm\xE4\xDFig auf die Wochen umgerechnet.` }
+        );
+      }
+      if (!Object.hasOwn(profile.weeklySales, itemId)) return channel(offer, 0, profile, { note: "Der Wochenabsatz f\xFCr diese Ware ist noch offen." });
+      return channel(offer, profile.weeklySales[itemId], profile, { lossRate: profile.lossRate });
+    });
   }
   function serviceChannels(services, profile) {
     const pick = (pattern, id, quantity, ratio, extra = {}) => {
@@ -5152,7 +5755,8 @@ var AleriaEconomy = (() => {
   }
   function buildVenueChannels(offers, services, profile) {
     let channels;
-    if (["tailor", "smith"].includes(profile.kind)) channels = [...manufacturedChannels(offers, profile), ...serviceChannels(services, profile)];
+    if (profile.weeklySales) channels = workshopChannels(offers, profile);
+    else if (["tailor", "smith"].includes(profile.kind)) channels = [...manufacturedChannels(offers, profile), ...serviceChannels(services, profile)];
     else if (profile.kind === "retail") channels = distribute(offers, profile.conversion, profile, { basis: "visits", materialRatio: 0.64 });
     else if (profile.kind === "stud") channels = offers.map((offer) => channel(
       offer,
@@ -6158,7 +6762,7 @@ var AleriaEconomy = (() => {
       ...common,
       "Dieses Szenario wird aus der aktuellen G\xFCterliste und Hierarchie dieses Orts aufgebaut. Freie Posten kosten keinen Lohn, unbenannte tats\xE4chliche Rollen hingegen schon. Mehrfach genannte Personen werden einmal verg\xFCtet.",
       "Gelernte Rollen erhalten h\xF6here Modelll\xF6hne. Sie sind keine best\xE4tigten Vertr\xE4ge. Sechs Diensttage und die betriebliche \xD6ffnung werden getrennt gerechnet; Kost und Logis versorgen jeweils die einzelne Person.",
-      "Preisspannen verwenden als offenen Ansatz die geometrische Mitte, niemals automatisch den H\xF6chstpreis. St\xFCckzahlen sind Absatzannahmen und keine behaupteten Verk\xE4ufe.",
+      "Bei Preisspannen gilt f\xFCr Waren der untere Kaufpreis und f\xFCr Dienstleistungen die geometrische Mitte. Die St\xFCckzahlen sind ver\xE4nderbare Absatzannahmen.",
       "Die Sachkosten, Pacht, Geb\xFChren und Erneuerung sind offene Wochenans\xE4tze. Eine feste Kreditaufnahme oder ein Immobilienverm\xF6gen wird ohne belegte Betr\xE4ge nicht erfunden.",
       ...profile.commission ? [`Zus\xE4tzlich zum festen Geldlohn gehen angenommen ${profile.commission * 100} % der erfassten Gesellschaftsleistungen an die entsprechenden Besch\xE4ftigten. Dieser Anteil wird als Lohn abgezogen, nicht zus\xE4tzlich als Materialkosten.`] : [],
       ...profile.corporateOwner ? ["Der \xDCberschuss bleibt auf dem Besitz- beziehungsweise Betriebskonto ausgewiesen. Bezahlte Leitung ist bereits Personalaufwand; private Aussch\xFCttungen und Eigentumsquoten werden damit nicht automatisch festgelegt."] : [],
@@ -6211,21 +6815,23 @@ var AleriaEconomy = (() => {
     mount({ ...context, calendar: globalThis.AleriaCalendar, examples: ECONOMY_EXAMPLES.filter((scenario) => COMPARISON_IDS.includes(scenario.id)) });
   }
   function upgradeEntry(original, section) {
-    const entry = applyVenuePriceReview(original);
+    const entry = applyPriceReview(original);
     if (!evaluateVenueScope(entry, section).eligible || !globalThis.AleriaCalendar) return entry;
-    const calculations = entry.pages.filter((page) => page.economyCalculationPage);
+    const calculations = entry.pages.filter((page2) => page2.economyCalculationPage);
     if (calculations.length) {
       if (calculations.length === 1 && entry.pages.at(-1) === calculations[0]) return entry;
-      const seen = /* @__PURE__ */ new Set(), unique = calculations.filter((page) => {
-        const key = JSON.stringify(page);
+      const seen = /* @__PURE__ */ new Set(), unique = calculations.filter((page2) => {
+        const key = JSON.stringify(page2);
         if (seen.has(key)) return false;
         seen.add(key);
         return true;
       });
-      return { ...entry, pages: [...entry.pages.filter((page) => !page.economyCalculationPage), ...unique] };
+      return { ...entry, pages: [...entry.pages.filter((page2) => !page2.economyCalculationPage), ...unique] };
     }
     const scenario = buildExampleScenario(entry, globalThis.AleriaCalendar) || buildVenueScenario(entry, section, globalThis.AleriaCalendar);
-    return { ...entry, pages: [...entry.pages, createPage(scenario)] };
+    const page = createPage(scenario);
+    if (entry.economyPriceReview) page.economyCalculation.priceReview = entry.economyPriceReview;
+    return { ...entry, pages: [...entry.pages, page] };
   }
   if (typeof document !== "undefined") bindEditorEvents(document);
   return __toCommonJS(economy_classic_api_exports);

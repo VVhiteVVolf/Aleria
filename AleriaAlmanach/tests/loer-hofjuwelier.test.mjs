@@ -61,12 +61,13 @@ test('venue gemstone markups preserve the canonical definitions, quantity and at
     const parsed = readVenueOffers({ pages: [{ tradeCatalogPage: true, tradeCatalog: { items: [offer] } }] })[0];
     assert.equal(parsed.unitCopper, aurddenRawPrice(stone));
     assert(parsed.unitCopper > stone.priceRange.maxCopper);
+    assert.equal(parsed.range.maxCopper, Math.round(stone.priceRange.minCopper * 160) / 100);
     const channel = entry.pages.at(-1).economyCalculation.scenario.channels.find(channel => channel.id === 'absatz-' + offer.id);
     assert(Math.abs(channel.unitCopper * channel.materialRatio - stone.priceRange.minCopper * .8) < 1e-8);
   }
-  assert.equal(aurddenRawPrice(AURDDEN_RAW_STONES.find(stone => stone.id.endsWith(':saphir'))), 400);
-  assert.equal(aurddenRawPrice(AURDDEN_RAW_STONES.find(stone => stone.id.endsWith(':rubin'))), 450);
-  assert.equal(aurddenRawPrice(AURDDEN_RAW_STONES.find(stone => stone.id.endsWith(':diamant'))), 900);
+  assert.equal(aurddenRawPrice(AURDDEN_RAW_STONES.find(stone => stone.id.endsWith(':saphir'))), 100);
+  assert.equal(aurddenRawPrice(AURDDEN_RAW_STONES.find(stone => stone.id.endsWith(':rubin'))), 112.5);
+  assert.equal(aurddenRawPrice(AURDDEN_RAW_STONES.find(stone => stone.id.endsWith(':diamant'))), 200);
 });
 
 test('economy counts people once and leaves unsupported bank and Loer income out', () => {

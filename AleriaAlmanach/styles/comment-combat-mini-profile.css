@@ -1,14 +1,18 @@
-@import url("./comment-combat-card.css?v=20261221-kampfleiste-v1");
-@import url("./comment-combat-card-details.css?v=20261221-kampfleiste-v1");
+@import url("./comment-combat-card.css?v=20261229-szenenbogen");
+@import url("./comment-combat-card-details.css?v=20261229-szenenreiter");
 
-.comment-combat-profile-shell {
-  --comment-combat-profile-size: 158px;
-  --comment-combat-profile-open-size: 370px;
+.comment-combat-profile-shell,
+.speaker-profile-sheet {
   --mini-profile-text: #39271e;
   --mini-profile-muted: #5e4a36;
   --mini-profile-gold: #673c20;
   --mini-profile-line: #b4966b;
   --mini-profile-inset: #fff6df9c;
+}
+
+.comment-combat-profile-shell {
+  --comment-combat-profile-size: 158px;
+  --comment-combat-profile-open-size: 370px;
   position: relative;
   width: var(--comment-combat-profile-size);
   height: var(--comment-combat-profile-size);
@@ -128,7 +132,8 @@
   width: 100%;
   max-height: 80dvh;
   min-height: 8rem;
-  padding: clamp(.85rem, 2vw, 1.4rem);
+  --sheet-inset: clamp(.85rem, 2vw, 1.4rem);
+  padding: var(--sheet-inset);
   overflow: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;

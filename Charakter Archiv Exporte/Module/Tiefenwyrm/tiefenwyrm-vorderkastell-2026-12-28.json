@@ -1,0 +1,134 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-28T09:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Tiefenwyrm",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Tiefenwyrm"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "desc": "Sir Idwal Draigs schwere Kriegskogge aus Gwynthor.",
+      "entries": []
+    },
+    "entry": {
+      "id": "tiefenwyrm-vorderkastell",
+      "title": "Vorderkastell",
+      "subtitle": "Ankergeschirr und bewaffnete Wache",
+      "type": "Schiff",
+      "category": "Tiefenwyrm",
+      "image": "./assets/tiefenwyrm/scenes/bug-v1.png",
+      "previewImage": "./assets/tiefenwyrm/scenes/bug-v1.png",
+      "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "stamp": "Tiefenwyrm · Vorderkastell",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Back und Ankerwinde",
+          "commentThreadKey": "bug",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/bug-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 65%",
+          "imageTall": true,
+          "sessionIntro": "<p>Die Gischt reicht über die vordere Schanz. Wer an den Spaken der Winde steht, spürt am Zug der schweren Trosse, ob der Anker schon frei ist. Ein Zuruf vom Heck kann im nächsten Brecher untergehen.</p><p>Außen am Bug liegt das schmale Abtrittsbrett. Innen bleibt der Weg zwischen Klüse und Winde frei. Selbst die Schiffsjungen wissen, wie schnell eine lose Schlinge um einen Stiefel gerät.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Ifor Beryn, Rhodri Aelmor</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Vorderkastell · Back und Ankerwinde",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Back und Ankerwinde",
+          "sessionEmptyText": "Von achtern kommt ein Handzeichen. Wer gibt es an die Männer an der Winde weiter?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--sindre-brandstolz",
+              "role": "Bootsmann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-beryn--ifor-beryn",
+              "role": "Steuermann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-aelmor--rhodri-aelmor",
+              "role": "Wachmeister"
+            }
+          ],
+          "sessionCast": [
+            "tiefenwyrm--sindre-brandstolz",
+            "person--haus-beryn--ifor-beryn",
+            "person--haus-aelmor--rhodri-aelmor"
+          ],
+          "enableComments": true,
+          "sessionHint": "Von achtern kommt ein Handzeichen. Wer gibt es an die Männer an der Winde weiter?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Wachbank und Waffenkammer",
+          "commentThreadKey": "waffenkammer",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/waffenkammer-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 36%",
+          "imageTall": true,
+          "sessionIntro": "<p>Neben der Tür steht die Wachbank. Von hier sieht man die Pforte am Fallreep und hört, wer die Stufen aus dem vorderen Quartier heraufkommt. Speere sitzen in Lederschlaufen, die Schilde lassen sich mit einem Griff abheben.</p><p>Rhodri Aelmor führt die Bordwache. Solange der Posten des Waffenmeisters frei ist, muss bei der Ablösung besonders genau geklärt werden, wer welche Waffe mitgenommen hat.</p><p><strong>Hier anzutreffen</strong> · Rhodri Aelmor, Afan Gwyntog, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Abug\">Back und Ankerwinde</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Abordwache\">Quartier der Bordwache</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Abeiboot\">Fallreep und Beiboot</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Vorderkastell · Wachbank und Waffenkammer",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Wachbank und Waffenkammer",
+          "sessionEmptyText": "Zu welchem Mann gehört der Helm, der nach der Ablösung noch auf der Bank liegt?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-aelmor--rhodri-aelmor",
+              "role": "Wachmeister"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-gwyntog--afan-gwyntog",
+              "role": "Ritter zur See"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "UGyqVN0iIIHlrLeQaMT6",
+              "role": "Knappe zur See"
+            }
+          ],
+          "sessionCast": [
+            "person--haus-aelmor--rhodri-aelmor",
+            "person--haus-gwyntog--afan-gwyntog",
+            "UGyqVN0iIIHlrLeQaMT6"
+          ],
+          "enableComments": true,
+          "sessionHint": "Zu welchem Mann gehört der Helm, der nach der Ablösung noch auf der Bank liegt?"
+        }
+      ]
+    }
+  }
+}

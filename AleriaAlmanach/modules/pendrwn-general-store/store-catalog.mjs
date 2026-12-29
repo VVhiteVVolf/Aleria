@@ -1,3 +1,4 @@
+import { reviewTradePrice } from '../economy-pricing/price-review-model.mjs';
 import { STANDARD_ITEMS } from '../item-register/item-register-standard.js';
 import { STORE_ART, PENDRWN_EMBLEM } from './store-people.mjs';
 
@@ -54,7 +55,7 @@ export function buildStoreStandardCatalog() {
     description: `<p>${item.description}</p>`, features: [feature(item.hiddenMeta.unit), ...item.tags.map(feature)],
     origin: 'Regelmäßige Sammellieferungen des Marktes der Fortuna nach Gwynthor', usageTags: [...item.tags],
     priceMin: amount(item.priceRange.minCopper), priceMax: item.priceRange.maxCopper === item.priceRange.minCopper ? '' : amount(item.priceRange.maxCopper),
-    priceNote: item.priceRange.minCopper !== item.priceRange.maxCopper ? 'Je nach Zusammenstellung der Tagesration.' : '',
+    priceNote: item.id.endsWith(':rationen') ? 'Je nach Zusammenstellung der Tagesration.' : '',
     conditions: 'Nach Ladenbestand. Fehlende Ware kann zur nächsten Sammellieferung angefragt werden.',
     attributes: item.attributes.map(a => ({ ...a }))
   })), [{ id: 'standard', label: 'Werkzeuge & Sonstiges' }],
@@ -68,6 +69,6 @@ export function buildStoreSpecialCatalog() {
     usageTags: [item.category === 'unterwegs' ? 'Unterwegs' : item.category === 'werkzeug' ? 'Handwerk und Handel' : 'Im Haushalt'],
     priceMin: amount(item.price), priceMax: '', priceNote: 'Preis für die beschriebene Einheit.',
     conditions: 'Kleine Stückzahlen. Maße und passende Größen vor dem Kauf prüfen.'
-  })), [{ id: 'haushalt', label: 'Im Haushalt' }, { id: 'werkzeug', label: 'Handwerk und Handel' }, { id: 'unterwegs', label: 'Unterwegs' }],
+  })).map(item => reviewTradePrice(item, 'gwynthor-zum-vollen-korb')), [{ id: 'haushalt', label: 'Im Haushalt' }, { id: 'werkzeug', label: 'Handwerk und Handel' }, { id: 'unterwegs', label: 'Unterwegs' }],
   'Zehn zusätzliche Waren außerhalb des Standardsortiments: praktische Lösungen für kleine alltägliche Ärgernisse. Cadwgan wählt sie selbst aus und bestellt nur überschaubare Mengen.');
 }

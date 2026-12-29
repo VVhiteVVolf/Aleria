@@ -6,6 +6,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { resolve, extname, relative, isAbsolute, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { resolveCombatProfile } from '../modules/combat/combat-profile-resolver.js';
+import { paceFromMetres } from '../modules/combat/combat-pace.js';
 import { collectCombatTriggerRules, getCombatRuleApplicationKey } from '../modules/combat/combat-trigger-rules.js';
 const { chromium } = await import(process.argv[2] ? pathToFileURL(resolve(process.argv[2])).href : 'playwright');
 const root = resolve(fileURLToPath(new URL('../../', import.meta.url)));
@@ -50,7 +51,17 @@ await import('./modules/comments/comments-combat-mini-profile.js');
 function render(index=0){document.getElementById('entry').innerHTML=window.AleriaCommentCombatMiniProfile.renderPortrait({characterId:actorId,threadId,displayName:'Nudd Saethwyr',commentId:'visible',renderIndex:index,portraitMarkup:'<button class="comment-portrait-placeholder">Nudd</button>'})+'<div class="comment-content"><h2>Nudd Saethwyr</h2><p>Lokale Prüfung der aktuellen Szenenanzeige.</p></div>';}
 window.updateScene=(next,event='aleria:comments-updated',rerender=false)=>{history=next;if(rerender)render(17);document.dispatchEvent(new CustomEvent(event,{detail:{threadId,comments:history}}));};
 window.setAvailable=available=>{records=available?${JSON.stringify([record])}:[];document.dispatchEvent(new CustomEvent('aleria:characters-changed'));};
-window.mutateProfile=()=>{records[0].combatProfile.combat.movement=12;document.dispatchEvent(new CustomEvent('aleria:characters-changed'));};
+window.mutateProfile=()=>{records[0].combatProfile.combat.movement=${paceFromMetres(12)};document.dispatchEvent(new CustomEvent('aleria:characters-changed'));};
+window.creatureStock=()=>{
+  const source={...records[0],id:'creature-source',entityType:'creature',inventory:{items:[{id:'original',name:'Grundbestand'}]}};
+  const instance='creature-instance';
+  records.push(source);
+  history.push({id:'creature-stock',serverValidatedMechanics:true,characterId:source.id,commentSegments:[{
+    inventoryUse:{actorId:instance,mode:'consume',inventorySnapshot:{after:{items:[{id:'remaining',name:'Restbestand'}]}}}
+  }]});
+  const stock=id=>window.AleriaCombat.getProfile(source.id,{threadId,actorId:id}).inventory.items.map(item=>item.id);
+  return {first:stock(instance),second:stock('another-instance')};
+};
 window.setInventory=(current,previous)=>{
   records[0].inventory={items:[current]};
   history.push({id:'old-inventory',serverValidatedMechanics:true,characterId:actorId,commentSegments:[{inventoryUse:{actorId,mode:'consume',inventorySnapshot:{after:{items:[previous]}}}}]});
@@ -170,6 +181,8 @@ try {
   await panel.getByText('12 m',{exact:true}).waitFor();
   const inventory = await page.evaluate(() => window.setInventory({ id: 'purchase', name: 'Neuer Kauf' }, { id: 'old', name: 'Alter Besitz' }));
   assert.deepEqual(inventory, { live: ['purchase'], historic: ['old'] });
+  const creatureStock = await page.evaluate(() => window.creatureStock());
+  assert.deepEqual(creatureStock, { first: ['remaining'], second: ['original'] });
   await page.evaluate(() => window.queueWard());
   await page.waitForFunction(() => window.wardRequested);
   assert.equal(await panel.getByText('−3 Schaden · Prüfamulett').count(), 0);
@@ -199,6 +212,12 @@ try {
     assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
     const collisions = await panel.locator(':is(.comment-combat-card-actions, .comment-combat-profile-resources) li:visible').evaluateAll(items => items.flatMap(item => {
       const label = item.children[1];
+      const frame = item.getBoundingClientRect();
+      const icon = item.firstElementChild.getBoundingClientRect();
+      if (item.closest('.comment-combat-card-actions') &&
+          (icon.top < frame.top || icon.bottom > frame.bottom || icon.left < frame.left || icon.right > frame.right)) {
+        return ['Symbol außerhalb des Rahmens: ' + label.textContent];
+      }
       const count = item.querySelector('b').getBoundingClientRect();
       const text = document.createRange();
       text.selectNodeContents(label);
@@ -221,7 +240,7 @@ try {
     keyboardOpenAndClose:true,wideByDefault:true,skillsPreserved:true,cancelConditionRemoval:true,
     remoteUpdate:true,rerenderIndexChange:true,scrollAndDetailsPreserved:true,limitedItemUsage:true,
     counterDocumentation:true,loadingRecovery:true,creatureRefresh:true,profileCacheInvalidation:true,
-    liveAndHistoricalInventory:inventory,lateItemDefinitionRefresh:true,
+    liveAndHistoricalInventory:inventory,creatureStock,lateItemDefinitionRefresh:true,
     dailyRecovery:{restAbilityUnchanged:true,historicalUses,viewports:[1280,390,320]},errors,missing};
   await writeFile(resolve(out,'browser.json'),JSON.stringify(result,null,2));
   console.log(JSON.stringify(result,null,2));

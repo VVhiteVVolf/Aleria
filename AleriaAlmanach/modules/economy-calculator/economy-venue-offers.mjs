@@ -1,9 +1,14 @@
 import { parsePrice } from '../item-register/item-register-money.js';
 
+export function midpointCopper(range) {
+  return Math.round(Math.sqrt(range.minCopper * range.maxCopper) * 100) / 100;
+}
+
 export function selectedOfferPrice(text, currency) {
   const range = parsePrice(text, currency);
   if (!range || range.minCopper <= 0) return null;
-  return { range, unitCopper: Math.round(Math.sqrt(range.minCopper * range.maxCopper) * 100) / 100 };
+  // Match the purchase dialog unless the scenario specifies another sales mix.
+  return { range, unitCopper: range.minCopper };
 }
 
 export function classifyOffer(offer) {
@@ -46,9 +51,9 @@ export function readVenueOffers(entry) {
 
 export function readVenueServices(entry) {
   return entry.pages.flatMap(page => page.guildServicesPage ? page.guildServices?.services || [] : []).flatMap((service, index) => {
-    const priceText = String(service.terms || '').match(/(?:ab\s+)?[\d.,]+\s+(?:Kupfertaler(?:n)?|Pfennig|Silbertaler(?:n)?|Goldtaler(?:n)?)/i)?.[0];
-    const selected = priceText ? selectedOfferPrice(priceText.replace(/^ab\s+/i, '').replace(/talern/i, 'taler')) : null;
-    return selected ? [{ id: `service-${index}`, title: service.title, unit: service.scope || 'Eine Leistung', ...selected,
+    const priceText = String(service.terms || '').match(/\d[\d.,]*(?:\s*[-–—]\s*\d[\d.,]*)?\s+(?:(?:Kupfer|Silber|Gold)talern?|(?:Eisen)?Pfennig)\b/i)?.[0];
+    const range = priceText && parsePrice(priceText.replace(/talern$/i, 'taler'));
+    return range?.minCopper > 0 ? [{ id: `service-${index}`, title: service.title, unit: service.scope || 'Eine Leistung', range, unitCopper: midpointCopper(range),
       terms: service.terms, source: `${entry.title} · Dienstleistungsseite · ${service.title}` }] : [];
   });
 }

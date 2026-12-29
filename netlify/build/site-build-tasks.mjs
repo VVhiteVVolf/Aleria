@@ -55,6 +55,18 @@ const economySourceInputs = [
 // which deliberately blocks image requests, but CSS, vendor code and family data do.
 export const SITE_BUILD_TASKS = [
   {
+    id: 'tiefenwyrm', label: 'Tiefenwyrm deck modules, crew, artwork and archive paths',
+    inputs: ['AleriaAlmanach/modules/tiefenwyrm/', 'AleriaAlmanach/assets/tiefenwyrm/',
+      'AleriaAlmanach/docs/art/tiefenwyrm-20261228/', 'AleriaAlmanach/modules/archive/archive-section-registration.mjs',
+      'AleriaAlmanach/modules/archive/thumbnails/', 'AleriaAlmanach/modules/cenyr-play-regions/location-scene-modules.mjs',
+      'AleriaAlmanach/modules/group-adventures/source/idwals-schiffsmannschaft-2026-11-01.json',
+      'AleriaAlmanach/modules/landing/group-landing-roster.js', 'AleriaAlmanach/AleriaAlmanach.html',
+      'AleriaAlmanach/scripts/build-tiefenwyrm.mjs', 'AleriaAlmanach/scripts/artwork/admit-authored-raster-art.mjs',
+      'Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png', 'Charakter Archiv Exporte/Module/Tiefenwyrm/',
+      'CharakterDatenbank/registry.json', 'netlify/build/publication-policy.mjs', almanach('tiefenwyrm')],
+    commands: [['AleriaAlmanach/scripts/build-tiefenwyrm.mjs', '--check'], testCommand(almanach('tiefenwyrm'))]
+  },
+  {
     id: 'goldene-fassung', label: 'Ffals jewellery shop, catalogues, staffing and four rooms', parallelValidation: true,
     inputs: ['AleriaAlmanach/modules/goldene-fassung/', 'AleriaAlmanach/assets/goldene-fassung/',
       'AleriaAlmanach/scripts/build-goldene-fassung.mjs', 'AleriaAlmanach/tests/goldene-fassung.test.mjs',
@@ -868,7 +880,7 @@ export const SITE_BUILD_TASKS = [
       'firebase/functions/src/generated/item-register/', 'firebase/functions/src/generated/economy-pricing/',
       'AleriaAlmanach/scripts/build-economy-calculator.mjs',
       'AleriaAlmanach/scripts/build-economy-price-reference.mjs', 'AleriaAlmanach/scripts/build-economy-price-review.mjs',
-      'AleriaAlmanach/tests/economy-calculator.test.mjs', 'AleriaAlmanach/tests/economy-price-review.test.mjs', 'AleriaAlmanach/AleriaAlmanach.html',
+      'AleriaAlmanach/tests/economy-calculator.test.mjs', 'AleriaAlmanach/tests/economy-calculator-prices.test.mjs', 'AleriaAlmanach/tests/economy-price-review.test.mjs', 'AleriaAlmanach/AleriaAlmanach.html',
       "AleriaAlmanach/scripts/check-module-template-assets.js",
       "AleriaAlmanach/scripts/check-module-template-roundtrip.js",
       "AleriaAlmanach/modules/family-directory/",
@@ -879,7 +891,7 @@ export const SITE_BUILD_TASKS = [
       "Fonts/"
     ],
     commands: [['AleriaAlmanach/scripts/build-economy-price-reference.mjs', '--check'], ['AleriaAlmanach/scripts/build-economy-price-review.mjs', '--check'],
-      ['AleriaAlmanach/scripts/build-economy-calculator.mjs', '--check'], testCommand(almanach('economy-calculator'), almanach('economy-price-review')),
+      ['AleriaAlmanach/scripts/build-economy-calculator.mjs', '--check'], testCommand(almanach('economy-calculator'), almanach('economy-calculator-prices'), almanach('economy-price-review')),
       ['AleriaAlmanach/scripts/check-module-template-assets.js'], ['AleriaAlmanach/scripts/check-module-template-roundtrip.js']]
   },
   {

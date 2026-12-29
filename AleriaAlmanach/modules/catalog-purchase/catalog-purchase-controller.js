@@ -1,5 +1,8 @@
+import { MAX_TRADE_LINES } from '../scene-trade/scene-trade-state.js';
+import { requireBasketSpace, splitBasketRow, basketDraft, basketFromPending, previewBasket, buildBasketCheckout } from './catalog-basket.js';
+import { money } from './catalog-purchase-view.js';
 import { createCatalogPurchaseService } from './catalog-purchase-service.js';
-import { catalogPurchasePayerOptions, catalogPurchaseGroupMembers, resolveCatalogPurchaseSelection,
+import { uniqueProduct, catalogPurchasePayerOptions, catalogPurchaseGroupMembers, resolveCatalogPurchaseSelection,
   matchCatalogPurchaseOffers, catalogPurchasePreview, buildCatalogPurchaseCheckout } from './catalog-purchase-model.js';
 import { createCatalogPurchasePreferences } from './catalog-purchase-preferences.js';
 import { createCatalogPurchaseSubmission } from './catalog-purchase-submission.js';
@@ -20,7 +23,7 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
   const sessionFor = moduleId => {
     if (!sessions.has(moduleId)) {
       const service = createService();
-      sessions.set(moduleId, { service, submission: createCatalogPurchaseSubmission(input => service.checkout(input), makeId) });
+      sessions.set(moduleId, { service, rows: [], submission: createCatalogPurchaseSubmission(input => service.checkout(input), makeId) });
     }
     return sessions.get(moduleId);
   };
@@ -33,7 +36,40 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
     view.dialog.close(); view.dialog.remove();
     if (view.options.trigger?.isConnected) view.options.trigger.focus({ preventScroll: true });
   }
+  function updateBaskets(moduleId) {
+    for (const root of roots) {
+      if (!root.isConnected || root.dataset.catalogPurchaseModule !== moduleId) continue;
+      const button = root.querySelector('[data-action="catalog-basket"]');
+      if (button) button.textContent = 'Warenkorb (' + sessionFor(moduleId).rows.length + ')';
+    }
+  }
+  function changeBasket(view, remove, split) {
+    if (view.busy || view.session.submission.pending()) return;
+    try {
+      if (split != null) splitBasketRow(view.rows,Number(split));
+      else if (remove != null) view.rows.splice(Number(remove), 1);
+      else {
+        requireBasketSpace(view.rows);
+        const row = basketDraft(view.selection, view.data);
+        view.rows.push(row);
+        view.basket = true;
+      }
+      view.status = ''; view.error = false; view.completed = null;
+      updateBaskets(view.options.moduleId);
+      render(view); void prepareAccounts(view);
+    } catch (error) {
+      view.status = error.message; view.error = true;
+      if (view.dialog.querySelector('[data-catalog-purchase-summary]')) summary(view);
+      else { render(view); void prepareAccounts(view); }
+    }
+  }
   function preview(view) {
+    if (view.basket) {
+      const result = previewBasket(view.rows, view.selection, view.data);
+      const pending = view.session.submission.pending();
+      if (pending) result.totalMinor = pending.lines.reduce((sum, line) => sum + line.expectedTotalMinor, 0);
+      return result;
+    }
     const result = catalogPurchasePreview(view.selection, view.data);
     const pending = view.session.submission.pending();
     return pending ? { ...result, totalMinor: pending.lines[0].expectedTotalMinor } : result;
@@ -48,7 +84,12 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
   function summary(view) {
     if (!alive(view)) return;
     const target = view.dialog.querySelector('[data-catalog-purchase-summary]');
-    if (target) target.innerHTML = renderCatalogPurchaseSummary(preview(view), {
+    const cost = preview(view);
+    cost.lines?.forEach((line, i) => {
+      const total = view.dialog.querySelector('[data-basket-total="' + i + '"]');
+      if (total && !view.session.submission.pending()) total.textContent = Number.isSafeInteger(line.totalMinor) ? money(line.totalMinor) : '–';
+    });
+    if (target) target.innerHTML = renderCatalogPurchaseSummary(cost, {
       busy: view.busy, pending: !!view.session.submission.pending(), ready: view.ready, completed: view.completed });
     const status = view.dialog.querySelector('.catalog-purchase-status');
     if (status) { status.textContent = view.status; status.classList.toggle('is-error', view.error); }
@@ -59,7 +100,8 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
     summary(view);
     try {
       const options = catalogPurchasePayerOptions(view.data);
-      const records = options.filter(account => [view.selection.payerKey, view.selection.recipientKey].includes(account.key)).map(account => account.record);
+      const keys = new Set([view.selection.payerKey, ...(view.basket ? view.rows.map(row => row.recipientKey) : [view.selection.recipientKey])]);
+      const records = options.filter(account => keys.has(account.key)).map(account => account.record);
       await view.session.service.ensureAccountsVersions(records);
       if (!alive(view) || token !== view.accountsToken) return;
       view.ready = true; summary(view);
@@ -68,10 +110,13 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
       view.status = error.message; view.error = true; render(view);
     }
   }
-  function select(view, { field, value }) {
+  function select(view, { field, value, lineId }) {
     if (!alive(view) || view.busy || view.session.submission.pending()) return;
     const options = catalogPurchasePayerOptions(view.data);
-    if (field === 'payerKey') {
+    if (field === 'basketRecipient') {
+      if (!view.basket || !view.rows[lineId] || !options.some(o => o.kind === 'character' && o.id === value)) return;
+      view.rows[lineId].recipientKey = 'character:' + value;
+    } else if (field === 'payerKey') {
       const payer = options.find(option => option.key === value && option.canDebit);
       if (!payer) return;
       const selected = resolveCatalogPurchaseSelection(view.data, { ...view.selection, payerKey: value });
@@ -86,6 +131,9 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
       view.selection.actorCharacterId = value;
       if (!view.selection.buyForOther) view.selection.recipientKey = `character:${value}`;
     } else return;
+    if (view.basket && field === 'payerKey') for (const row of view.rows) if (!row.recipientKey && !row.chooseRecipient && view.selection.actorCharacterId) {
+      row.recipientKey = 'character:' + view.selection.actorCharacterId;
+    }
     view.preferences.save(view.selection);
     view.status = ''; view.error = false; view.completed = null;
     render(view, field); void prepareAccounts(view);
@@ -95,19 +143,28 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
     view.busy = true; view.error = false; view.completed = null; view.status = 'Kauf wird bestätigt …'; render(view);
     try {
       const result = retry ? await view.session.submission.retry()
-        : await view.session.submission.submit(buildCatalogPurchaseCheckout(view.selection, view.data));
+        : await view.session.submission.submit(view.basket
+          ? buildBasketCheckout(view.rows, view.selection, view.data)
+          : buildCatalogPurchaseCheckout(view.selection, view.data));
       // A reply can arrive after this dialog was closed. Its operation and the
       // public availability still need reconciliation without reopening it.
       const line = result.receipt?.lines?.[0];
+      const lines = result.receipt.lines;
       const bought = view.data.offers.find(item => item.id === line?.productId);
-      if (bought?.definitionKind === 'unique') {
-        view.data.offers = view.data.offers.map(item => item.definitionRef?.id === bought.definitionRef?.id
-          ? { ...item, available: false, availabilityStatus: 'owned' } : item);
+      const products = view.data.moduleOffers || view.data.offers;
+      const sold = products.filter(p => uniqueProduct(p) && lines.some(row => row.productId === p.id));
+      view.data.moduleOffers = products.map(item => sold.some(p => p.id === item.id || (p.definitionRef?.id && p.definitionRef.id === item.definitionRef?.id))
+        ? { ...item, available: false, availabilityStatus: 'owned' } : item);
+      const pageIds = new Set(view.data.offers.map(p => p.id));
+      view.data.offers = view.data.moduleOffers.filter(p => pageIds.has(p.id));
+      if (view.basket && view.session.uid === view.data.access.uid) {
+        view.session.rows.length = 0;
+        updateBaskets(view.options.moduleId);
       }
       availability.delete(view.options.moduleId);
       const visibleRoots = [...roots].filter(root => root.isConnected && root.dataset.catalogPurchaseModule === view.options.moduleId);
-      const localAvailability = view.data.offers.map(product => ({ productId: product.id, sourceRefs: product.sourceRefs,
-        available: product.available !== false, unique: product.definitionKind === 'unique', status: product.availabilityStatus || 'available' }));
+      const localAvailability = view.data.moduleOffers.map(product => ({ productId: product.id, sourceRefs: product.sourceRefs,
+        available: product.available !== false, unique: uniqueProduct(product), status: product.availabilityStatus || 'available' }));
       for (const root of visibleRoots) applyAvailability(root, localAvailability);
       void Promise.all(visibleRoots.map(root => decorate(root, true)));
       if (!alive(view)) return;
@@ -115,6 +172,12 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
       const recipient = view.data.characters.find(record => `character:${record.id}` === line?.recipientKey);
       view.completed = { totalMinor: line?.totalMinor };
       view.status = `${line?.quantity || view.selection.quantity} × ${line?.name || bought?.title || 'Ware'} gekauft und ins Inventar übertragen.${recipient ? ` Ware für ${recipient.name}.` : ''}`;
+      if (view.basket) {
+        view.completed = { totalMinor: lines.reduce((sum, row) => sum + row.totalMinor, 0), lines };
+        view.rows = [];
+        view.status = lines.length === 1 ? 'Eine Position bezahlt und ins Inventar übertragen.'
+          : lines.length + ' Positionen bezahlt und auf die Inventare verteilt.';
+      }
       view.ready = true;
     } catch (error) {
       if (!alive(view)) return;
@@ -140,8 +203,10 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
   }
   async function refreshAvailability(view, force = false) {
     const products = await confirmedAvailability(view.options.moduleId, view.session.service, force);
-    const result = reconcileSceneTradeAvailability(view.data.offers, view.data.merchantId, products);
-    view.data.offers = result.offers;
+    const result = reconcileSceneTradeAvailability(view.data.moduleOffers || view.data.offers, view.data.merchantId, products);
+    const pageIds = new Set(view.data.offers.map(p => p.id));
+    view.data.moduleOffers = result.offers;
+    view.data.offers = result.offers.filter(p => pageIds.has(p.id));
     view.products = view.products.map(product => view.data.offers.find(item => item.id === product.id) || product);
     for (const root of roots) if (root.isConnected && root.dataset.catalogPurchaseModule === view.options.moduleId) applyAvailability(root, products);
     return result;
@@ -154,6 +219,8 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
       const blocked = matches.length > 0 && matches.every(product => !product.available);
       row?.classList.toggle('catalog-purchase-sold', sold);
       button.disabled = sold || blocked;
+      const add = row?.querySelector('[data-action="catalog-add-direct"]');
+      if (add) add.disabled = button.disabled;
       button.textContent = sold ? 'Gekauft · nicht verfügbar' : blocked ? 'Nicht verfügbar' : 'Kaufen';
     }
   }
@@ -161,6 +228,23 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
     if (!root?.isConnected || !root.dataset.catalogPurchaseModule) return;
     for (const previous of roots) if (!previous.isConnected) roots.delete(previous);
     roots.add(root);
+    for (const purchase of root.querySelectorAll('[data-action="catalog-purchase"]')) {
+      if (purchase.parentElement.classList.contains('catalog-purchase-actions')) continue;
+      const actions = doc.createElement('div');
+      actions.className = 'catalog-purchase-actions';
+      const add = doc.createElement('button');
+      add.type = 'button'; add.dataset.action = 'catalog-add-direct'; add.className = 'catalog-purchase-trigger';
+      add.textContent = '+ Warenkorb'; add.disabled = purchase.disabled;
+      purchase.replaceWith(actions);
+      actions.append(purchase, add);
+    }
+    const heading = root.querySelector('.goods-header-title, .trade-catalog-header h2')?.parentElement;
+    if (heading && root.querySelector('[data-action="catalog-purchase"]') && !root.querySelector('[data-action="catalog-basket"]')) {
+      const button = doc.createElement('button');
+      button.type = 'button'; button.dataset.action = 'catalog-basket'; button.className = 'catalog-purchase-trigger';
+      (root.querySelector('.goods-header-title') || heading).append(button);
+      updateBaskets(root.dataset.catalogPurchaseModule);
+    }
     try {
       const moduleId = root.dataset.catalogPurchaseModule;
       const products = await confirmedAvailability(moduleId, sessionFor(moduleId).service, force);
@@ -181,12 +265,22 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
     dialog.addEventListener('keydown', event => event.stopPropagation(), { signal: view.lifetime.signal });
     dialog.addEventListener('click', event => {
       const action = event.target.closest?.('[data-action]')?.dataset.action;
-      if (action === 'close-catalog-purchase') close();
+      const remove = event.target.closest?.('[data-basket-remove]');
+      const split = event.target.closest?.('[data-basket-split]');
+      if (remove || split || action === 'catalog-add') changeBasket(view, remove?.dataset.basketRemove, split?.dataset.basketSplit);
+      else if (action === 'close-catalog-purchase' || action === 'continue-shopping') close();
       else if (action === 'confirm-catalog-purchase') void confirm(view);
       else if (action === 'retry-catalog-purchase') void confirm(view, true);
       else if (action === 'refresh-catalog-purchase') void open(options);
     }, { signal: view.lifetime.signal });
     dialog.addEventListener('input', event => {
+      const index = event.target.dataset.basketQuantity;
+      if (index != null && view.basket && !view.busy && !session.submission.pending()) {
+        view.rows[index].quantity = event.target.value;
+        const split = dialog.querySelector('[data-basket-split="' + index + '"]');
+        if (split) split.disabled = !event.target.validity.valid || Number(event.target.value)<2;
+        view.status = ''; summary(view); return;
+      }
       if (event.target.dataset.catalogField !== 'quantity' || view.busy || session.submission.pending()) return;
       view.selection.quantity = event.target.value; view.completed = null; view.status = ''; summary(view);
     }, { signal: view.lifetime.signal });
@@ -219,6 +313,10 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
       }
       view.selection = { ...resolveCatalogPurchaseSelection(view.data, view.preferences.read()), quantity: 1 };
       view.products = matchCatalogPurchaseOffers(view.data.offers, { ...options.sourceRef, moduleId: options.moduleId, pageIndex: options.pageIndex });
+      if (session.uid !== view.data.access.uid) { session.rows = []; session.uid = view.data.access.uid; }
+      view.basket = !!(pending ? pending.catalogBasket : options.basket);
+      view.rows = pending?.catalogBasket ? basketFromPending(pending, view.data) : session.rows;
+      updateBaskets(options.moduleId);
       if (pending) {
         const line = pending.lines[0];
         view.selection = { actorCharacterId: pending.actorCharacterId, payerKey: line.payerKey, recipientKey: line.recipientKey,
@@ -226,7 +324,7 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
           buyForOther: line.recipientKey !== `character:${pending.actorCharacterId}` };
         view.products = view.data.offers.filter(product => product.id === line.productId);
       } else view.selection.productId = view.products[0]?.id || '';
-      if (!view.products.length && !pending) throw Error('Diese Ware wurde im aktuellen Register nicht eindeutig gefunden. Bitte das Modul neu laden.');
+      if (!view.basket && !view.products.length && !pending) throw Error('Diese Ware wurde im aktuellen Register nicht eindeutig gefunden. Bitte das Modul neu laden.');
       await refreshAvailability(view);
       if (!alive(view) || token !== sequence) return;
       view.pickers = mountSceneTradeActorPickers(dialog, { canEdit: () => alive(view) && !view.busy && !session.submission.pending(),
@@ -237,7 +335,12 @@ export function createCatalogPurchaseController({ document: doc = globalThis.doc
           const group = accounts.find(account => account.key === view.selection.payerKey && account.kind === 'group');
           return accounts.filter(account => account.kind === 'character' && group?.members.some(member => member.id === account.id));
         }, onSelect: selection => select(view, selection) });
-      view.busy = false; render(view); void prepareAccounts(view);
+      view.busy = false;
+      if (options.add && !pending && view.products.length === 1 && view.products[0].available !== false && view.rows.length < MAX_TRADE_LINES) {
+        changeBasket(view);
+      } else {
+        render(view); void prepareAccounts(view);
+      }
     } catch (error) {
       if (!alive(view) || token !== sequence) return;
       view.busy = false; view.dialog.innerHTML = renderCatalogPurchaseLoading(error.message || 'Der Schnellkauf konnte nicht geladen werden.');

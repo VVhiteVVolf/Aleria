@@ -868,6 +868,7 @@
     opacity: 0.72;
   }
   .module-rich-editor a,
+  .session-stage-copy a,
   .modal-text-inner a {
     color: var(--modal-accent, var(--gold));
     text-decoration: underline;

@@ -95,7 +95,7 @@ test('all newly referenced scenes, portraits, signs and inventory images exist',
 });
 
 test('the published price review matches all thirty-three current shop offers', async () => {
-  const report = JSON.parse(await readFile(new URL('../docs/economy/price-review-2026-10-19.json', import.meta.url), 'utf8'));
+  const report = JSON.parse(await readFile(new URL('../docs/economy/price-review-2026-12-28.json', import.meta.url), 'utf8'));
   const records = report.records.filter(row => row.moduleId === entry.id);
   assert.equal(records.length, 33, 'Rebuild the public price review after editing this catalogue.');
   for (const [pageIndex, page] of entry.pages.entries()) for (const item of page.tradeCatalog?.items || []) {

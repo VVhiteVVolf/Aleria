@@ -49,11 +49,11 @@ Nachzuchtrechner liefern die Preisgrundlage; die Gilde bietet die höhere
 Auswahlstufe. Unikate erzeugen keinen wiederkehrenden Wochenabsatz.
 
 Die zehn Zubehörmotive sind eigens erzeugte Warenbilder. Preise in KT bei
-Halenrhyd / Gilde: Reitsattel 480/720, Packsattel 420/630, Zaumzeug 145/218,
-Halfter 65/98, Sattelgurt 55/83, Steigbügel 140/210, Satteltaschen 190/285,
-Wolldecke 95/143, Striegel und Bürste 38/57, Hufkratzer 18/27.
-Diese vom Nutzer verlangte Verteuerung betrifft nur das örtliche Zubehör;
-die globalen Handelsregisterpreise bleiben erhalten.
+Halenrhyd und bei der Gilde liegen seit dem 28.12.2026 für den Reitsattel bei
+60 / 90, Packsattel 45 / 67,50, Zaumzeug 18 / 27, Halfter 8 / 12, Sattelgurt
+7 / 10,50, Steigbügel 15 / 22,50, Satteltaschen 24 / 36, Wolldecke 10 / 15,
+Striegel und Bürste 4 / 6 sowie Hufkratzer 1,50 / 2,25. Für die Gilde gilt
+ein Zuschlag von 50 Prozent. Bruchteile bleiben bis zum Eisenpfennig erhalten.
 
 Die Kalkulation besetzt die geplanten Rollen rechnerisch, ohne Figuren oder
 Arbeitsverträge anzulegen. Pacht, Löhne, Absatz und Beschaffung sind veränderbare

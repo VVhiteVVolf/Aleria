@@ -3271,7 +3271,7 @@
                   "quantity": 0.17,
                   "occupancy": 1,
                   "days": 9,
-                  "unitCopper": 1.41,
+                  "unitCopper": 1,
                   "materialRatio": 0.48,
                   "lossRate": 0.05,
                   "maxWeekly": null,

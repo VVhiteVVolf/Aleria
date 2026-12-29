@@ -326,6 +326,10 @@ function sanitizeModulePage(page, fallbackTitle = '') {
 
   if (page.sessionPage) {
     if (page.sessionAnimatedBubbles === true) next.sessionAnimatedBubbles = true;
+    if (page.sessionLocation != null) next.sessionLocation = String(page.sessionLocation).trim();
+    if (page.sessionPhase != null) next.sessionPhase = String(page.sessionPhase).trim();
+    if (page.sessionParticipants != null) next.sessionParticipants = normalizeSessionStatusParticipants(page.sessionParticipants);
+    if (['active', 'paused', 'ended'].includes(page.sessionStatus)) next.sessionStatus = page.sessionStatus;
     next.sessionIntro = String(page.sessionIntro || '').trim();
     next.sessionHint = String(page.sessionHint || '').trim();
     next.sessionEmptyTitle = String(page.sessionEmptyTitle || '').trim();

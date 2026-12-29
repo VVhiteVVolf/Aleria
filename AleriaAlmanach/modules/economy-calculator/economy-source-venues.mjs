@@ -3,14 +3,14 @@ import { readFile } from 'node:fs/promises';
 import vm from 'node:vm';
 import { buildKleinerDurst } from '../kleiner-durst/durst-module.mjs';
 import { withKanneServices } from '../krumme-kanne/krumme-kanne-services.mjs';
-import { applyVenuePriceReview } from '../economy-pricing/price-review-model.mjs';
+import { applyPriceReview } from './economy-venue-prices.mjs';
 import { projectGwynthorSections } from '../gwynthor-geography/gwynthor-section-layout.mjs';
 
 export async function readEconomyVenues() {
   const kanne = JSON.parse(await readFile(new URL('../krumme-kanne/source/module-before-services.json', import.meta.url), 'utf8'));
   const context = vm.createContext({ SECTIONS: [], structuredClone });
   vm.runInContext(await readFile(new URL('../letzte-rast/rast-data.js', import.meta.url), 'utf8'), context);
-  return [buildKleinerDurst(), withKanneServices(kanne.entry), ...structuredClone(context.SECTIONS.flatMap(section => section.entries))].map(applyVenuePriceReview);
+  return [buildKleinerDurst(), withKanneServices(kanne.entry), ...structuredClone(context.SECTIONS.flatMap(section => section.entries))].map(applyPriceReview);
 }
 
 export async function readEconomyModuleSources() {
@@ -28,7 +28,7 @@ export async function readEconomyModuleSources() {
   for (const { section, entry } of legacy.records) if (!ids.has(entry.id)) {
     sections.push({ ...section, entries: [entry] }); ids.add(entry.id);
   }
-  return projectGwynthorSections(sections).map(section => ({ ...section, entries: (section.entries || []).map(applyVenuePriceReview) }));
+  return projectGwynthorSections(sections).map(section => ({ ...section, entries: (section.entries || []).map(applyPriceReview) }));
 }
 
 export async function readEconomyCalendar() {

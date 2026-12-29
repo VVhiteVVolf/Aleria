@@ -1,3 +1,4 @@
+import { reviewTradePrice } from '../economy-pricing/price-review-model.mjs';
 import { STANDARD_ITEMS } from '../item-register/item-register-standard.js';
 
 const standardByType = new Map(
@@ -107,5 +108,6 @@ export function buildGlynnaerCatalog(asset, crest, unique = false) {
       ? 'Die vier gezeigten Bögen stehen jeweils einzeln zur Abgabe. Ausführung und Zeitpunkt der Übergabe werden am Tresen besprochen.'
       : 'Bögen, Zubehör, Sätze und Bündel werden in der jeweils angegebenen Verkaufseinheit ausgegeben.',
     items: groups.flatMap(group => group.rows.map(row => catalogItem(row, group, asset, unique)))
+      .map(item => reviewTradePrice(item, 'glynnaer-gruene-sehne'))
   };
 }

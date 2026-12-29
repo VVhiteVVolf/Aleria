@@ -19,7 +19,8 @@ const authoredAt = '2026-12-08T12:00:00.000Z';
 const source = 'AleriaAlmanach/scripts/build-gwynthor-handwerksfamilien.mjs';
 const tabs = { tab: 'Völker & Kulturen', path: [...GWYNTHOR_CITY_PATH], key: GWYNTHOR_CITY_PATH.at(-1) };
 const argumentsFound = process.argv.slice(2);
-assert.ok(argumentsFound.every(argument => argument === '--check'), 'Use build-gwynthor-handwerksfamilien.mjs [--check].');
+assert.ok(argumentsFound.every(argument => ['--check', '--modules-only'].includes(argument)), 'Use build-gwynthor-handwerksfamilien.mjs [--check] [--modules-only].');
+const modulesOnly = argumentsFound.includes('--modules-only');
 const check = argumentsFound.includes('--check');
 
 function asset(key, fallback = '') {
@@ -65,7 +66,7 @@ for (const { entry, ...section } of registrations) {
   }, null, 2) + '\n');
 }
 
-const characterSources = buildHandwerksfamilienCharacters([...shops, ...places]);
+const characterSources = modulesOnly ? [] : buildHandwerksfamilienCharacters([...shops, ...places]);
 for (const character of characterSources) {
   outputs.set(character.sourcePath, JSON.stringify(character, null, 2) + '\n');
 }
@@ -79,7 +80,7 @@ for (const [path, content] of outputs) {
     await writeFile(target, content);
   }
 }
-await importAuthoredCharacters({
+if (!modulesOnly) await importAuthoredCharacters({
   sources: characterSources.map(character => character.sourcePath),
   feature: 'gwynthor-handwerksfamilien',
   familyCandidates: handwerksfamilienCharacterCandidates,

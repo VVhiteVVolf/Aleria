@@ -61,7 +61,7 @@ if (check) {
   const inputs = Object.fromEntries(await Promise.all(Object.keys(bundle.metafile.inputs).sort().map(async input => [input, digest(await readFile(new URL(input, root)))])));
   await output(receiptPath, JSON.stringify({ version: 1, inputs, output: digest(content) }, null, 2) + '\n');
 }
-const report = { type: 'aleria-economy-test-report', version: 1, date: '2026-10-19', inputMoneyUnit: 'Kupfertaler', ledgerMoneyUnit: 'Eisenpfennig', calendar,
+const report = { type: 'aleria-economy-test-report', version: 1, date: '2026-12-28', inputMoneyUnit: 'Kupfertaler', ledgerMoneyUnit: 'Eisenpfennig', calendar,
   worldContext: GWYNTHOR_ECONOMY, priceLayers: ECONOMY_PRICE_LAYERS, socialWorkCycle: CENYR_WORK_CYCLE, purchasingReference: createPurchasingReference(),
   venueScope: scope,
   businesses: examples.map(scenario => ({ scenario, ordinary: calculateBusiness(scenario, calendar), demandCases: demandCases(scenario, calendar),
@@ -69,5 +69,5 @@ const report = { type: 'aleria-economy-test-report', version: 1, date: '2026-10-
     month: projectBusiness(scenario, calendar, calendar.daysPerMonth / calendar.daysPerWeek), year: projectBusiness(scenario, calendar, calendar.daysPerYear / calendar.daysPerWeek) })),
   households: HOUSEHOLD_PROFILES.map(profile => ({ profile, calculation: calculateHousehold(profile, calendar) })),
   serviceIncome: createServiceIncomeGuide(calendar) };
-await output(new URL('docs/economy/venue-calculations-2026-10-19.json', root), JSON.stringify(report, null, 2) + '\n');
+await output(new URL('docs/economy/venue-calculations-2026-12-28.json', root), JSON.stringify(report, null, 2) + '\n');
 console.log(JSON.stringify({ businesses: report.businesses.map(({ scenario, ordinary }) => ({ title: scenario.title, people: ordinary.activeCount, revenueWeekKT: ordinary.totals.gross / 100, freeCashWeekKT: ordinary.totals.freeCash / 100 })), householdProfiles: HOUSEHOLD_PROFILES.length }));

@@ -11,6 +11,20 @@ function handleCharacterProfileClick(event) {
 
   event.preventDefault();
 
+  if (action === 'compare') {
+    const currentId = _editingChar;
+    actionTarget.disabled = true;
+    void import('./character-comparison.js?v=20261228-v1')
+      .then(({ openCharacterComparison }) => {
+        if (currentId === _editingChar && document.getElementById('char-profile-overlay')?.getAttribute('aria-hidden') !== 'true') {
+          openCharacterComparison(AleriaCharacterDirectory, currentId);
+        }
+      })
+      .catch(() => showAppStatus('Der Charaktervergleich konnte nicht geladen werden.', 'error'))
+      .finally(() => { actionTarget.disabled = false; });
+    return;
+  }
+
   if (action === 'switch-tab') {
     switchCharTab(actionTarget.dataset.charProfileTab || 'info');
     return;

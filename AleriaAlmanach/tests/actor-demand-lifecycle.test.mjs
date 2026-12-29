@@ -1,3 +1,4 @@
+import { speakerRequest } from '../modules/speaker-profile/speaker-profile-actor.js';
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import vm from 'node:vm';
@@ -215,56 +216,52 @@ test('genealogy close/reopen invalidates older actor demands and failed matching
 });
 
 function speakerFixture() {
-  const dom = elementsFixture(), demands = [], displayed = [], actor = { id: 'stored', name: 'Stored actor' };
-  let thread = 'scene:one';
-  const choice = dom.get('speaker-profile-choice-overlay'), mini = dom.get('speaker-profile-overlay');
-  for (const overlay of [choice, mini]) {
-    let active = false;
-    overlay.classList = { add() { active = true; }, remove() { active = false; }, contains: () => active };
-  }
-  const actions = ['close', 'mini', 'full', 'inventory'].map(action => ({ dataset: { speakerChoiceAction: action }, disabled: false }));
-  const fields = new Map(); choice.querySelector = selector => { if (!fields.has(selector)) fields.set(selector, dom.make()); return fields.get(selector); };
-  choice.querySelectorAll = () => actions;
-  const context = vm.createContext({ ...dom, console, currentEntry: { id: 'entry' },
-    document: { ...dom.document, addEventListener() {} },
-    getCurrentCommentThreadId: () => thread, getRenderableEntry: entry => entry,
-    loadSceneActorData() { const demand = deferred(); demands.push(demand); return demand.promise.then(() => { context.actorsReady = true; }); },
-    getCharacterById: () => context.actorsReady ? actor : null,
-    resolveSpeakerProfileCharacter: () => { assert.equal(context.actorsReady, true); return actor; },
-    loadSpeakerProfileComments: () => context.commentsGate?.promise || Promise.resolve([]),
-    buildSpeakerProfileStats: () => ({}), renderSpeakerProfileLoading: name => `loading:${name}`,
-    renderSpeakerProfileContent: character => `profile:${character.id}`,
-    sanitizeImageSrc: value => value, escapeHtml: value => String(value).replace(/</g, '&lt;'), getInitialChar: value => value[0],
-    activateDialog(id) { dom.get(id).classList.add('active'); }, deactivateDialog(id) { dom.get(id).classList.remove('active'); }
-  }); context.window = context;
-  vm.runInContext(source('speaker-profile/speaker-profile-render.js'), context);
-  vm.runInContext(source('speaker-profile/speaker-profile-choice.js'), context);
-  vm.runInContext(source('speaker-profile/speaker-profile-events.js'), context);
-  context.showSpeakerProfileOverlay = markup => { displayed.push(markup); mini.classList.add('active'); mini.hidden = false; };
-  context.renderSpeakerProfileLoading = name => `loading:${name}`; context.renderSpeakerProfileContent = character => `profile:${character.id}`;
-  return { context, demands, displayed, actions, fields, choice, mini, setThread: value => { thread = value; },
-    trigger: { dataset: { speakerCharacterId: 'stored', speakerName: 'Stored actor' } } };
+  const gate = deferred();
+  const actor = { id: 'stored', name: 'Stored actor' };
+  const entry = {};
+  let reads = 0;
+  const api = {
+    getActiveCommentEntry: () => entry,
+    getCurrentCommentThreadId: () => 'scene:one',
+    loadSceneActorData: () => gate.promise,
+    getAvailableCommentCharacterById: () => { reads++; return actor; },
+    getCharacterById: () => actor
+  };
+  const trigger = { dataset: { speakerCharacterId: 'stored' }, closest: () => null };
+  return { request: speakerRequest(trigger, api), api, gate, reads: () => reads };
 }
 
-test('portrait choice waits for deferred actor before offering full profile and inventory', async () => {
-  const { context, demands, actions, trigger } = speakerFixture(); const pending = context.openSpeakerProfileChoice(trigger);
-  assert.ok(actions.filter(action => action.dataset.speakerChoiceAction !== 'close').every(action => action.disabled));
-  demands[0].resolve(); assert.equal(await pending, true);
-  assert.ok(actions.every(action => !action.disabled));
+test('speaker sheet resolves the full profile only after actor demand', async () => {
+  const fixture = speakerFixture();
+  const pending = fixture.request.resolve();
+  assert.equal(fixture.reads(), 0);
+  fixture.gate.resolve();
+  const result = await pending;
+  assert.equal(result.profileKind, 'character');
+  assert.deepEqual(result.context, { characterId: 'stored', actorId: 'stored', threadId: 'scene:one' });
 });
 
-test('closing a pending portrait choice or changing its scene cannot reopen a profile', async () => {
-  for (const cancel of [fixture => fixture.context.closeSpeakerProfileChoice(), fixture => fixture.setThread('scene:two'), fixture => fixture.choice.classList.remove('active')]) {
-    const fixture = speakerFixture(), pending = fixture.context.openSpeakerProfileChoice(fixture.trigger); cancel(fixture);
-    fixture.demands[0].resolve(); assert.equal(await pending, false); assert.equal(fixture.displayed.length, 0);
+test('closing the sheet or leaving the scene during demand discards the response', async () => {
+  for (const cancel of [
+    (_, lifetime) => lifetime.abort(),
+    api => { api.getActiveCommentEntry = () => ({}); },
+    api => { api.getCurrentCommentThreadId = () => 'scene:two'; }
+  ]) {
+    const { request, gate, api, reads } = speakerFixture();
+    const lifetime = new AbortController();
+    const pending = request.resolve(lifetime.signal);
+    cancel(api, lifetime);
+    gate.resolve();
+    assert.equal(await pending, null);
+    assert.equal(reads(), 0);
   }
 });
 
-test('mini profile waits for actors and suppresses late comment responses after closing', async () => {
-  const fixture = speakerFixture(); fixture.context.commentsGate = deferred();
-  const pending = fixture.context.openSpeakerProfileFromTrigger(fixture.trigger);
-  assert.equal(fixture.displayed.length, 1); fixture.demands[0].resolve(); await settle();
-  fixture.context.closeSpeakerProfileOverlay(); fixture.context.commentsGate.resolve([]);
-  assert.equal(await pending, false); assert.equal(fixture.displayed.length, 1);
-  assert.equal(fixture.mini.classList.contains('active'), false);
+test('failed actor demand can be retried without retaining the previous speaker', async () => {
+  const { request, gate, api } = speakerFixture();
+  const pending = request.resolve();
+  gate.reject(new Error('Actor failed'));
+  await assert.rejects(pending, /Actor failed/);
+  api.loadSceneActorData = async () => {};
+  assert.equal((await request.resolve()).name, 'Stored actor');
 });

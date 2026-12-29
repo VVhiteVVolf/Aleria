@@ -1,314 +1,3 @@
-/* Speaker mini profile overlay. */
-.speaker-profile-overlay {
-  position: fixed;
-  inset: 0;
-  z-index: 3400;
-  display: none;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
-  background: rgba(35,20,8,0.42);
-  backdrop-filter: blur(3px);
-}
-.speaker-profile-overlay.active {
-  display: flex;
-}
-.speaker-profile-card {
-  position: relative;
-  width: min(940px, calc(100vw - 2rem));
-  max-height: min(960px, calc(100dvh - 1rem));
-  overflow-y: auto;
-  border: 1px solid rgba(139,105,20,0.38);
-  background:
-    linear-gradient(180deg, rgba(255,255,255,0.2), rgba(255,255,255,0)),
-    var(--parchment);
-  box-shadow: 0 20px 58px rgba(26,14,5,0.52);
-  padding: 1rem;
-}
-#speaker-profile-content {
-  min-width: 0;
-}
-.speaker-profile-close {
-  position: absolute;
-  top: 0.45rem;
-  right: 0.5rem;
-  width: 1.65rem;
-  height: 1.65rem;
-  border: 1px solid rgba(139,105,20,0.25);
-  background: rgba(255,255,255,0.24);
-  color: var(--gold);
-  cursor: pointer;
-  font-family: 'Cinzel', serif;
-  line-height: 1;
-}
-.speaker-profile-head {
-  display: flex;
-  align-items: center;
-  gap: 0.85rem;
-  padding-right: 1.8rem;
-  margin-bottom: 0.85rem;
-}
-.speaker-profile-portrait {
-  width: 72px;
-  height: 72px;
-  border-radius: 50%;
-  border: 2px solid var(--gold);
-  object-fit: cover;
-  object-position: top center;
-  flex: 0 0 auto;
-  background: var(--ink);
-}
-.speaker-profile-initial {
-  display: grid;
-  place-items: center;
-  color: var(--gold-light);
-  font-family: 'Cinzel', serif;
-  font-size: 1.25rem;
-}
-.speaker-profile-title-block {
-  min-width: 0;
-}
-.speaker-profile-kicker,
-.speaker-profile-section-title,
-.speaker-profile-stat span {
-  font-family: 'Cinzel', serif;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-.speaker-profile-kicker {
-  font-size: 0.54rem;
-  color: var(--gold);
-  margin-bottom: 0.18rem;
-}
-.speaker-profile-name {
-  font-family: 'Cinzel', serif;
-  font-size: 1.05rem;
-  color: var(--ink);
-  line-height: 1.2;
-}
-.speaker-profile-subtitle {
-  margin-top: 0.16rem;
-  color: var(--ink-faded);
-  font-style: italic;
-  font-size: 0.82rem;
-}
-.speaker-profile-meta,
-.speaker-profile-stats {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.45rem;
-  margin-bottom: 0.85rem;
-}
-.speaker-profile-stat {
-  border: 1px solid rgba(139,105,20,0.18);
-  background: rgba(255,255,255,0.22);
-  padding: 0.45rem 0.52rem;
-  min-width: 0;
-}
-.speaker-profile-stat span {
-  display: block;
-  color: var(--gold);
-  font-size: 0.48rem;
-  margin-bottom: 0.16rem;
-}
-.speaker-profile-stat strong {
-  display: block;
-  color: var(--ink);
-  font-size: 0.84rem;
-  line-height: 1.28;
-  overflow-wrap: anywhere;
-}
-.speaker-profile-section {
-  margin-top: 0.8rem;
-}
-.speaker-profile-section-title {
-  color: var(--gold);
-  font-size: 0.56rem;
-  margin-bottom: 0.36rem;
-}
-.speaker-profile-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.35rem;
-}
-.speaker-profile-chip {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.25rem;
-  border: 1px solid rgba(139,105,20,0.2);
-  background: rgba(255,255,255,0.26);
-  color: var(--ink);
-  padding: 0.22rem 0.45rem;
-  font-size: 0.78rem;
-}
-.speaker-profile-chip strong {
-  color: var(--gold);
-  font-family: 'Cinzel', serif;
-  font-size: 0.58rem;
-}
-.speaker-profile-empty {
-  color: var(--ink-faded);
-  font-size: 0.82rem;
-  font-style: italic;
-  line-height: 1.45;
-}
-.speaker-profile-link {
-  display: inline-flex;
-  margin-top: 0.95rem;
-  border: 1px solid rgba(139,105,20,0.28);
-  color: var(--gold);
-  text-decoration: none;
-  font-family: 'Cinzel', serif;
-  font-size: 0.58rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  padding: 0.38rem 0.62rem;
-}
-.speaker-profile-ai {
-  border: 1px solid rgba(139,105,20,0.2);
-  background: rgba(255,255,255,0.18);
-  padding: 0.72rem;
-}
-.speaker-profile-ai-body {
-  color: var(--ink-faded);
-  font-size: 0.84rem;
-  line-height: 1.45;
-  margin-bottom: 0.62rem;
-}
-.speaker-profile-ai-chat {
-  display: grid;
-  gap: 0.5rem;
-  max-height: min(620px, 56dvh);
-  min-height: min(260px, 34dvh);
-  overflow-y: auto;
-  padding-right: 0.2rem;
-}
-.speaker-profile-ai-message {
-  border: 1px solid rgba(139,105,20,0.18);
-  background: rgba(255,255,255,0.26);
-  padding: 0.55rem 0.62rem;
-}
-.speaker-profile-ai-message.user {
-  background: rgba(115,37,28,0.08);
-}
-.speaker-profile-ai-message-role {
-  color: var(--gold);
-  font-family: 'Cinzel', serif;
-  font-size: 0.5rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  margin-bottom: 0.22rem;
-}
-.speaker-profile-ai-message-text {
-  color: var(--ink);
-  font-size: 0.86rem;
-  line-height: 1.48;
-  overflow-wrap: anywhere;
-}
-.speaker-profile-ai-message-text p {
-  margin: 0 0 0.55rem;
-}
-.speaker-profile-ai-message-text p:last-child,
-.speaker-profile-ai-message-text ul:last-child,
-.speaker-profile-ai-message-text ol:last-child {
-  margin-bottom: 0;
-}
-.speaker-profile-ai-message-text ul,
-.speaker-profile-ai-message-text ol {
-  margin: 0 0 0.55rem;
-  padding-left: 1.15rem;
-}
-.speaker-profile-ai-message-text li + li {
-  margin-top: 0.25rem;
-}
-.speaker-profile-ai-message-text strong {
-  color: var(--ink);
-  font-weight: 700;
-}
-.speaker-profile-ai-message-text code {
-  border: 1px solid rgba(139,105,20,0.18);
-  background: rgba(255,255,255,0.26);
-  color: var(--red-wax);
-  padding: 0 0.18rem;
-  font-size: 0.78rem;
-}
-.speaker-profile-ai-message-text h4 {
-  margin: 0 0 0.45rem;
-  color: var(--gold);
-  font-family: 'Cinzel', serif;
-  font-size: 0.66rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.speaker-profile-ai-form {
-  display: grid;
-  gap: 0.55rem;
-  margin-top: 0.68rem;
-}
-.speaker-profile-ai-input {
-  width: 100%;
-  min-height: 5.2rem;
-  resize: vertical;
-  border: 1px solid rgba(139,105,20,0.24);
-  background: rgba(255,255,255,0.28);
-  color: var(--ink);
-  font: inherit;
-  font-size: 0.88rem;
-  line-height: 1.42;
-  padding: 0.55rem 0.62rem;
-}
-.speaker-profile-ai-input:focus {
-  outline: 2px solid rgba(139,105,20,0.24);
-  outline-offset: 2px;
-}
-.speaker-profile-ai-actions {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.45rem;
-  justify-content: flex-end;
-}
-.speaker-profile-ai-style {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  margin-right: auto;
-  color: var(--ink-faded);
-  font-size: 0.76rem;
-}
-.speaker-profile-ai-style span {
-  font-family: 'Cinzel', serif;
-  font-size: 0.54rem;
-  color: var(--gold);
-  text-transform: uppercase;
-}
-.speaker-profile-ai-style select {
-  min-height: 2rem;
-  border: 1px solid rgba(139,105,20,0.28);
-  background: rgba(255,255,255,0.26);
-  color: var(--ink);
-  font: inherit;
-  font-size: 0.82rem;
-  padding: 0 0.45rem;
-}
-.speaker-profile-ai-btn {
-  border: 1px solid rgba(139,105,20,0.28);
-  background: rgba(255,255,255,0.24);
-  color: var(--gold);
-  cursor: pointer;
-  font-family: 'Cinzel', serif;
-  font-size: 0.58rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  padding: 0.42rem 0.62rem;
-}
-.speaker-profile-ai-btn:disabled {
-  cursor: wait;
-  opacity: 0.62;
-}
-.speaker-profile-ai[data-speaker-profile-ai-state="error"] .speaker-profile-ai-body {
-  color: var(--red-wax);
-}
 .scene-speaker[data-action="open-speaker-profile"],
 .comment-char-name[data-action="open-speaker-profile"],
 .comment-portrait-placeholder[data-action="open-speaker-profile"] {
@@ -327,29 +16,150 @@
 .comment-portrait[data-action="open-speaker-profile"] {
   cursor: pointer;
 }
-@media (max-width: 520px) {
-  .speaker-profile-meta,
-  .speaker-profile-stats {
-    grid-template-columns: 1fr;
+
+/* The portrait opens above the book. Its content uses the combat sheet's
+   container queries at every window size. */
+dialog.speaker-profile-sheet {
+  position: fixed;
+  inset: 0;
+  width: min(64rem, 96vw);
+  height: max-content;
+  max-height: none;
+  margin: auto;
+  --mini-tools-space: 2.7rem;
+}
+dialog.speaker-profile-sheet::backdrop {
+  background: #241306af;
+  backdrop-filter: blur(3px);
+}
+.speaker-profile-sheet .comment-combat-profile-panel {
+  max-height: calc(100dvh - 2rem);
+  box-shadow: 0 16px 54px #20100375, inset 0 0 28px #92501724;
+}
+.speaker-profile-sheet .comment-combat-profile-tools {
+  top: .85rem;
+  right: .85rem;
+}
+.speaker-profile-title {
+  color: #724128;
+  font-style: italic;
+}
+.speaker-profile-portrait {
+  grid-area: portrait;
+  align-self: stretch;
+  display: grid;
+  grid-template-areas: "portrait" "profile";
+  grid-template-rows: 1fr auto;
+  grid-template-columns: minmax(0, 1fr);
+  gap: .35rem;
+}
+.speaker-profile-portrait .comment-combat-card-avatar { min-height: 15.5cqi; }
+.comment-combat-card .speaker-profile-open,
+.speaker-profile-sheet [data-action="reload-speaker-sheet"] {
+  justify-self: stretch;
+  min-height: 2.5rem;
+  padding: .42em .55em;
+  border: none;
+  border-radius: 2px;
+  background: linear-gradient(#ac301580, #730c0880), var(--hb-button-dark);
+  box-shadow: inset 0 0 0 1px #561f09, inset 0 0 0 3px #dca453, 0 2px 3px #65250151;
+  color: #fff3d8;
+  font: 650 clamp(.8rem, 1.48cqi, .92rem)/1.15 var(--handbook-text);
+  cursor: pointer;
+}
+.comment-combat-card .speaker-profile-open {
+  grid-area: profile;
+  gap: .35em;
+  text-wrap: balance;
+}
+.speaker-profile-short { display: none; }
+.speaker-profile-open::before {
+  content: "";
+  flex: none;
+  width: 1.4em;
+  height: 1.4em;
+  background: url("../public/assets/combat-encounter/protokoll-v1.webp") center / contain no-repeat;
+}
+.speaker-profile-mana {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: center;
+  row-gap: .17rem;
+  margin-top: .22rem;
+  color: #233e66;
+  font-size: clamp(.85rem, 1.78cqi, 1.08rem);
+  font-weight: 600;
+}
+.speaker-profile-mana > :first-child {
+  grid-row: 1 / 3;
+  width: 76%;
+  justify-self: center;
+}
+.speaker-profile-mana > div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .25em;
+}
+.comment-combat-card-hp .speaker-profile-mana b {
+  color: #174e84;
+  font-size: 1.32em;
+}
+.comment-combat-card-hp .speaker-profile-mana meter {
+  --life-fill: linear-gradient(#165b9e, #51c2fa 32%, #1671c7 52%, #0c3174);
+  height: clamp(.57rem, 1.35cqi, .85rem);
+  border-width: 1px;
+}
+@container combat-profile (max-width: 850px) {
+  .speaker-profile-open > span:first-child { display: none; }
+  .speaker-profile-open .speaker-profile-short { display: inline; }
+  .comment-combat-card .speaker-profile-open {
+    padding-inline: .25em;
+    min-height: 2.15rem;
   }
-  .speaker-profile-card {
-    width: calc(100vw - 1rem);
-    max-height: calc(100dvh - 1rem);
-    padding: 0.8rem;
-  }
-  .speaker-profile-ai-actions {
-    align-items: stretch;
+}
+@container combat-profile (max-width: 560px) {
+  .speaker-profile-portrait .comment-combat-card-avatar { min-height: clamp(4.5rem, 22cqi, 6rem); }
+  .speaker-profile-mana { margin-top: 0; }
+  .speaker-profile-open::before { width: 1.1em; }
+}
+.speaker-profile-attributes {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  margin: 0;
+  padding: .2rem 0 .7rem;
+  border-bottom: 1px solid var(--card-rule);
+  font-size: clamp(.78rem, 1.57cqi, .98rem);
+  line-height: 1.17;
+}
+.speaker-profile-attributes > div {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: .4rem;
+  padding-inline: .85cqi;
+}
+.speaker-profile-attributes > div + div { border-left: 1px solid var(--card-rule); }
+.speaker-profile-attributes dt { display: contents; }
+.speaker-attribute-icon {
+  grid-row: 1 / 3;
+  width: clamp(2.1rem, 4.5cqi, 2.9rem);
+  height: auto;
+}
+.speaker-profile-attributes dd { margin: 0; font-size: 1.3em; font-weight: 650; }
+.speaker-profile-attributes b { font-size: .82em; margin-left: .1em; color: var(--card-wine); }
+@container combat-profile (max-width: 820px) {
+  .speaker-profile-attributes { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: .7rem; }
+  .speaker-profile-attributes > div:nth-child(4) { border-left: 0; }
+}
+@container combat-profile (max-width: 460px) {
+  .speaker-profile-attributes > div {
+    display: flex;
     flex-direction: column;
+    text-align: center;
+    gap: .12rem;
   }
-  .speaker-profile-ai-style {
-    justify-content: space-between;
-    margin-right: 0;
-    width: 100%;
-  }
-  .speaker-profile-ai-style select {
-    flex: 1;
-  }
-  .speaker-profile-ai-btn {
-    width: 100%;
-  }
+  .speaker-profile-attributes dt { display: grid; justify-items: center; gap: .15rem; }
+  .speaker-attribute-icon { width: 1.85rem; }
 }

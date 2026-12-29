@@ -404,7 +404,7 @@
                 "definitionKind": "shared",
                 "badge": "Nachlieferbares Angebot",
                 "origin": "Von Bauern, Fuhrleuten, Söldnern und Reisenden angekauft. Keine eigene Zucht.",
-                "priceNote": "Örtlicher Richtpreis innerhalb des Handelsregisterrahmens „Schlichter Arbeitsgaul“ von 100–600 KT.",
+                "priceNote": "Örtlicher Richtpreis innerhalb des Handelsregisterrahmens „Schlichter Arbeitsgaul“ von 100–500 KT.",
                 "conditions": "Ein passendes einzelnes Pferd wird vor der Übergabe ausgewählt und besichtigt. Bekannte Eigenheiten und offene Herkunftsfragen werden genannt."
               },
               {
@@ -466,7 +466,7 @@
                 "usageTags": [
                   "Geprüftes Gebrauchs- und Reisepferd"
                 ],
-                "priceNote": "Preisgrundlage: Handelsregister · Arbeitsgaul 100–600 KT; ältere oder einfach ausgebildete angekaufte Mischlinge. Pflege, Ausbildung und örtliche Auswahl sind berücksichtigt.",
+                "priceNote": "Preisgrundlage: Handelsregister · Arbeitsgaul 100–500 KT; ältere oder einfach ausgebildete angekaufte Mischlinge. Pflege, Ausbildung und örtliche Auswahl sind berücksichtigt.",
                 "conditions": "Genau dieses Pferd ist einmalig erhältlich. Nach abgeschlossenem Kauf ist das Exemplar verkauft und nicht erneut verfügbar. Pferdezubehör ist nicht im Kaufpreis enthalten."
               },
               {
@@ -528,7 +528,7 @@
                 "usageTags": [
                   "Geprüftes Gebrauchs- und Reisepferd"
                 ],
-                "priceNote": "Preisgrundlage: Handelsregister · Arbeitsgaul 100–600 KT; ältere oder einfach ausgebildete angekaufte Mischlinge. Pflege, Ausbildung und örtliche Auswahl sind berücksichtigt.",
+                "priceNote": "Preisgrundlage: Handelsregister · Arbeitsgaul 100–500 KT; ältere oder einfach ausgebildete angekaufte Mischlinge. Pflege, Ausbildung und örtliche Auswahl sind berücksichtigt.",
                 "conditions": "Genau dieses Pferd ist einmalig erhältlich. Nach abgeschlossenem Kauf ist das Exemplar verkauft und nicht erneut verfügbar. Pferdezubehör ist nicht im Kaufpreis enthalten."
               },
               {
@@ -590,7 +590,7 @@
                 "usageTags": [
                   "Geprüftes Gebrauchs- und Reisepferd"
                 ],
-                "priceNote": "Preisgrundlage: Handelsregister · Arbeitsgaul 100–600 KT; ältere oder einfach ausgebildete angekaufte Mischlinge. Pflege, Ausbildung und örtliche Auswahl sind berücksichtigt.",
+                "priceNote": "Preisgrundlage: Handelsregister · Arbeitsgaul 100–500 KT; ältere oder einfach ausgebildete angekaufte Mischlinge. Pflege, Ausbildung und örtliche Auswahl sind berücksichtigt.",
                 "conditions": "Genau dieses Pferd ist einmalig erhältlich. Nach abgeschlossenem Kauf ist das Exemplar verkauft und nicht erneut verfügbar. Pferdezubehör ist nicht im Kaufpreis enthalten."
               },
               {
@@ -652,7 +652,7 @@
                 "usageTags": [
                   "Geprüftes Gebrauchs- und Reisepferd"
                 ],
-                "priceNote": "Preisgrundlage: Handelsregister · Arbeitsgaul 100–600 KT; ältere oder einfach ausgebildete angekaufte Mischlinge. Pflege, Ausbildung und örtliche Auswahl sind berücksichtigt.",
+                "priceNote": "Preisgrundlage: Handelsregister · Arbeitsgaul 100–500 KT; ältere oder einfach ausgebildete angekaufte Mischlinge. Pflege, Ausbildung und örtliche Auswahl sind berücksichtigt.",
                 "conditions": "Genau dieses Pferd ist einmalig erhältlich. Nach abgeschlossenem Kauf ist das Exemplar verkauft und nicht erneut verfügbar. Pferdezubehör ist nicht im Kaufpreis enthalten."
               }
             ],
@@ -736,7 +736,7 @@
               "contextId": "gwynthor",
               "introduction": "Kleine Modellrechnung für Ankäufe, Weiterverkauf und sechs mithelfende Familienangehörige. Keine eigene Zucht und kein Zubehörverkauf.",
               "assumptions": [
-                "180 KT für das laufende Angebot liegen im Handelsregisterrahmen des schlichten Arbeitsgauls von 100–600 KT. Einzelpreise bilden Alter, begrenzte Ausbildung und unbekannte Herkunft ab.",
+                "180 KT für das laufende Angebot liegen im Handelsregisterrahmen des schlichten Arbeitsgauls von 100–500 KT. Einzelpreise bilden Alter, begrenzte Ausbildung und unbekannte Herkunft ab.",
                 "Ankaufskosten, vorübergehende Futterhaltung und Pflege sind im Beschaffungsanteil enthalten. Es gibt keine Einnahmen aus Zucht, Deckdiensten oder Sattlerei.",
                 "Vier durchschnittliche Verkäufe pro Neuntagewoche sind eine veränderbare Nachfrageannahme. Benannte Einzelpferde werden nicht jede Woche erneut verkauft.",
                 "Die sechs benannten Angehörigen werden je einmal gezählt. Geteilte Abendkontrollen erzeugen keinen siebten Beschäftigten; Fachbesuche stehen im Betriebsbudget.",

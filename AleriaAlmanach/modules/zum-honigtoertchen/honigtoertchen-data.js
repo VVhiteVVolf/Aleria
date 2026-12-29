@@ -696,7 +696,7 @@
             "noteText": "Brot und kleine Backwaren nach Tagesvorrat. Ganze Kuchen und Torten bitte rechtzeitig vorbestellen. Die Preise gelten für die jeweils genannte feste Ausführung; zusätzliche Verzierungen, Sondergrößen und Lieferung werden vorab vereinbart.",
             "items": [
               {
-                "priceMin": "2",
+                "priceMin": "0,32",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -744,7 +744,7 @@
                 ]
               },
               {
-                "priceMin": "2",
+                "priceMin": "0,3",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -792,7 +792,7 @@
                 ]
               },
               {
-                "priceMin": "2",
+                "priceMin": "0,25",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -840,7 +840,7 @@
                 ]
               },
               {
-                "priceMin": "1",
+                "priceMin": "0,16",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -888,7 +888,7 @@
                 ]
               },
               {
-                "priceMin": "1",
+                "priceMin": "0,22",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -936,7 +936,7 @@
                 ]
               },
               {
-                "priceMin": "2",
+                "priceMin": "0,45",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -984,7 +984,7 @@
                 ]
               },
               {
-                "priceMin": "4",
+                "priceMin": "1,5",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -1020,7 +1020,7 @@
                   "Frisch und kühl halten; zum gleichen Tagesverzehr gedacht."
                 ],
                 "priceTitle": "Preis für die genannte Einheit",
-                "priceFill": 16,
+                "priceFill": 15,
                 "priceOptions": [],
                 "priceNote": "Der genannte Umfang ist vollständig enthalten. Sonderwünsche und Lieferung werden zusätzlich vereinbart.",
                 "conditionsTitle": "Bestellung & Vorrat",
@@ -1032,7 +1032,7 @@
                 ]
               },
               {
-                "priceMin": "3",
+                "priceMin": "0,9",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -1068,7 +1068,7 @@
                   "Lauwarm besonders duftig; ohne zusätzliche Beilage."
                 ],
                 "priceTitle": "Preis für die genannte Einheit",
-                "priceFill": 16,
+                "priceFill": 15,
                 "priceOptions": [],
                 "priceNote": "Der genannte Umfang ist vollständig enthalten. Sonderwünsche und Lieferung werden zusätzlich vereinbart.",
                 "conditionsTitle": "Bestellung & Vorrat",
@@ -1080,7 +1080,7 @@
                 ]
               },
               {
-                "priceMin": "4",
+                "priceMin": "1,4",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -1116,7 +1116,7 @@
                   "Nach Tagesfrucht; enthält Mandeln."
                 ],
                 "priceTitle": "Preis für die genannte Einheit",
-                "priceFill": 16,
+                "priceFill": 15,
                 "priceOptions": [],
                 "priceNote": "Der genannte Umfang ist vollständig enthalten. Sonderwünsche und Lieferung werden zusätzlich vereinbart.",
                 "conditionsTitle": "Bestellung & Vorrat",
@@ -1128,7 +1128,7 @@
                 ]
               },
               {
-                "priceMin": "4",
+                "priceMin": "1,3",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -1164,7 +1164,7 @@
                   "Fruchtmischung beim Bestellen erfragen; kühl halten und am selben Tag verzehren."
                 ],
                 "priceTitle": "Preis für die genannte Einheit",
-                "priceFill": 16,
+                "priceFill": 15,
                 "priceOptions": [],
                 "priceNote": "Der genannte Umfang ist vollständig enthalten. Sonderwünsche und Lieferung werden zusätzlich vereinbart.",
                 "conditionsTitle": "Bestellung & Vorrat",
@@ -1176,7 +1176,7 @@
                 ]
               },
               {
-                "priceMin": "3",
+                "priceMin": "1",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -1212,7 +1212,7 @@
                   "Frisch verzehren und kühl aufbewahren; Rosinen auf Vorbestellung weglassen."
                 ],
                 "priceTitle": "Preis für die genannte Einheit",
-                "priceFill": 16,
+                "priceFill": 15,
                 "priceOptions": [],
                 "priceNote": "Der genannte Umfang ist vollständig enthalten. Sonderwünsche und Lieferung werden zusätzlich vereinbart.",
                 "conditionsTitle": "Bestellung & Vorrat",
@@ -1224,7 +1224,7 @@
                 ]
               },
               {
-                "priceMin": "4",
+                "priceMin": "1,5",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -1260,7 +1260,7 @@
                   "Enthält Haselnüsse; gut zum Mitnehmen."
                 ],
                 "priceTitle": "Preis für die genannte Einheit",
-                "priceFill": 16,
+                "priceFill": 15,
                 "priceOptions": [],
                 "priceNote": "Der genannte Umfang ist vollständig enthalten. Sonderwünsche und Lieferung werden zusätzlich vereinbart.",
                 "conditionsTitle": "Bestellung & Vorrat",

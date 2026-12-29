@@ -9,6 +9,7 @@ import { startChartQualityServer } from '../../Stammbäume/tools/chart-quality-s
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const sourceFiles = ['modules/catalog-purchase/catalog-purchase-controller.js', 'modules/catalog-purchase/catalog-purchase-entry.js',
+  'modules/catalog-purchase/catalog-basket.js', 'modules/catalog-purchase/catalog-basket-view.js',
   'modules/catalog-purchase/catalog-purchase-view.js', 'modules/catalog-purchase/catalog-purchase-model.js',
   'modules/catalog-purchase/catalog-purchase-service.js', 'modules/catalog-purchase/catalog-purchase-source.js',
   'modules/catalog-purchase/catalog-purchase-preferences.js', 'modules/catalog-purchase/catalog-purchase-submission.js',
@@ -19,6 +20,8 @@ const sourceFiles = ['modules/catalog-purchase/catalog-purchase-controller.js', 
   'modules/module-editor/module-editor-character-inventory.js', 'modules/character-inventory/character-inventory-renderer.js',
   'styles/module-page-character-inventory.css', 'styles/character-inventory-cards.css',
   'styles.css', 'styles/modal.css', 'styles/scene-trade.css', 'styles/module-page-trade-catalog.css', 'styles/module-page-goods.css',
+  '../shared/handbook/handbook-ornaments.css', '../shared/handbook/handbook-foundation.css',
+  'modules/modal/handbook/pages.css', 'modules/modal/handbook/trade.css',
   'styles/catalog-purchase.css', 'tests/fixtures/catalog-purchase-fixture.mjs', 'tests/catalog-purchase.browser.mjs'];
 async function hashSources() {
   const hashes = {};
@@ -56,6 +59,7 @@ globalThis.catalogPurchaseFixtureReady = true;
   } }] });
 await writeFile(resolve(output, 'fixture.html'), `<!doctype html><html lang="de"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><base href="/AleriaAlmanach/">
 <title>Isolierte Schnellkaufprüfung</title>
+<link rel="stylesheet" href="/shared/handbook/handbook-ornaments.css">
 <link rel="stylesheet" href="/AleriaAlmanach/styles.css"><link rel="stylesheet" href="/AleriaAlmanach/styles/modal.css">
 <link rel="stylesheet" href="/AleriaAlmanach/styles/module-page-trade-catalog.css"><link rel="stylesheet" href="/AleriaAlmanach/styles/module-page-goods.css">
 <link rel="stylesheet" href="/AleriaAlmanach/modules/module-editor/module-preview.css">
@@ -63,6 +67,8 @@ await writeFile(resolve(output, 'fixture.html'), `<!doctype html><html lang="de"
 <link rel="stylesheet" href="/AleriaAlmanach/styles/catalog-purchase.css">
 <link rel="stylesheet" href="/AleriaAlmanach/styles/module-page-character-inventory.css">
 <link rel="stylesheet" href="/AleriaAlmanach/styles/character-inventory-cards.css">
+<link rel="stylesheet" href="/AleriaAlmanach/modules/modal/handbook/pages.css">
+<link rel="stylesheet" href="/AleriaAlmanach/modules/modal/handbook/trade.css">
 <style>body{margin:0;padding:12px;overflow:auto}#fixture-pages{max-width:1400px;margin:auto}#unchanged-scene{padding:8px}dialog{color:inherit}</style>
 <main id="fixture-pages" class="comment-module-preview-frame"><p id="unchanged-scene">Die laufende Szene bleibt unverändert.</p><section id="trade-catalog"></section><section id="goods-register"></section><section id="cp-inventory-editor"></section><p id="cp-save-status"></p></main>
 <script src="/AleriaAlmanach/modules/core/content-safety.js"></script>
@@ -107,6 +113,9 @@ try {
     assert.equal(await other.locator('..').evaluate(node => node.closest('[data-catalog-source-kind]').dataset.catalogItemId), '', 'An idless catalog item uses its original index rather than a sanitizer-generated ID');
     assert.deepEqual(await goods.evaluate(node => { const row = node.closest('[data-catalog-source-kind]'); return { table: row.dataset.catalogTableId, row: row.dataset.catalogRowIndex }; }),
       { table: '0', row: '1' }, 'The idless goods table preserves its original numeric table and row indices past an empty row');
+    await page.evaluate(() => document.fonts.ready.then(() => true));
+    await checkCartButtons(page, label, 'catalog', normal);
+    await checkCartButtons(page, label, 'goods', goods);
     await normal.click();
     await ready(page);
     assert(await confirmButton(page).isDisabled(), 'An opening must not automatically choose a payer');
@@ -173,6 +182,7 @@ try {
     assert.match(await dialog(page).locator('.catalog-purchase-totals').textContent(), /Geldbeutel jetzt\s*97 Kupfer, 20 Eisenpfennig/,
       'A completed unique purchase shows the actual remaining balance, not another hypothetical debit');
     assert(await unique.isDisabled(), 'Only the purchased unique becomes unavailable');
+    assert(await page.locator('[data-catalog-item-id="sternensiegel"] [data-action="catalog-add-direct"]').isDisabled());
     assert(await normal.isEnabled()); assert(await other.isEnabled()); assert(await goods.isEnabled());
     assert.equal(await page.locator('.catalog-purchase-sold').count(), 1);
     await shot(page, label, 'unique-bought');
@@ -251,6 +261,41 @@ try {
     assert(await other.evaluate(node => document.activeElement === node));
     assert.equal(await page.locator('#unchanged-scene').textContent(), 'Die laufende Szene bleibt unverändert.');
     cases.push({ label, name: 'keyboard-entry-escape-and-focus-return', passed: true });
+    await other.click(); await ready(page);
+    await choose(page, 'payerKey', 'Reisekasse', 'group:companions-fixture');
+    await dialog(page).locator('[data-action="catalog-add"]').click();
+    await dialog(page).locator('[data-basket-quantity="0"]').fill('2');
+    await close(page, other);
+    const direct = page.locator('#goods-register [data-action="catalog-add-direct"]');
+    await direct.click();
+    await dialog(page).locator('[data-basket-quantity="1"]').waitFor();
+    await close(page, direct);
+    const openCart = page.locator('#trade-catalog [data-action="catalog-basket"]');
+    assert.match(await openCart.textContent(), /2/);
+    await openCart.click();
+    await dialog(page).locator('[data-basket-split="0"]').click();
+    assert.equal(await dialog(page).locator('[data-basket-quantity="0"]').inputValue(), '1');
+    assert.equal(await dialog(page).locator('[data-basket-quantity="1"]').inputValue(), '1');
+    await dialog(page).locator('[data-basket-remove="1"]').click();
+    await dialog(page).locator('[data-basket-quantity="0"]').fill('2');
+    const destination = dialog(page).locator('[data-picker-field="basketRecipient"]').nth(1);
+    await destination.locator('summary').click();
+    await destination.locator('[data-trade-picker-value="ylva-fixture"]').click();
+    const start = await snapshot(page);
+    measurements.push(await measure(page, label, 'basket', viewport));
+    await shot(page, label, 'basket');
+    await confirmButton(page).click();
+    await dialog(page).getByText(/2 Positionen bezahlt/).waitFor();
+    assert.equal(await dialog(page).locator('[data-basket-receipt]').count(),2);
+    assert.match(await dialog(page).locator('[data-basket-receipt]').nth(1).textContent(),/Ylva/i);
+    assert.equal(await confirmButton(page).count(),0);
+    assert.doesNotMatch(await dialog(page).textContent(),/Warenkorb ist leer/);
+    await shot(page, label, 'basket-receipt');
+    const after = await snapshot(page);
+    assert.equal(after.committedOperations, start.committedOperations + 1);
+    assert.deepEqual(after.calls.at(-1).lines.map(line => [line.quantity, line.recipientKey]), [[2,'character:gawain-fixture'],[1,'character:ylva-fixture']]);
+    assert.match(await openCart.textContent(), /0/);
+    cases.push({ label, name: 'module-basket-cross-page-group-payment', passed: true });
     await context.close();
   }
   assert.deepEqual(errors, []); assert.deepEqual(consoleErrors, []); assert.deepEqual(failedResources, []);
@@ -334,6 +379,38 @@ async function measure(page, label, state, viewport) {
   }
   return { label, state, viewport, ...result };
 }
+async function checkCartButtons(page, label, type, purchase) {
+  const panel = page.locator(type === 'goods' ? '#goods-register' : '#trade-catalog');
+  const cart = panel.locator('[data-action="catalog-basket"]');
+  const add = purchase.locator('..').locator('[data-action="catalog-add-direct"]');
+  const appearance = button => button.evaluate(node => {
+    const s = getComputedStyle(node);
+    return [s.backgroundImage, s.backgroundColor, s.color, s.border, s.borderRadius, s.font, s.padding, s.minHeight];
+  });
+  await cart.waitFor();
+  await page.mouse.move(0,0);
+  const resting = await appearance(purchase);
+  assert.match(resting[0], /taste-leder/);
+  assert.deepEqual(await appearance(cart), resting);
+  assert.deepEqual(await appearance(add), resting);
+  if (type === 'catalog') {
+    await cart.evaluate(node => node.scrollIntoView({block:'center',behavior:'instant'}));
+    await shot(page, label, 'cart-header');
+  }
+  await purchase.evaluate(node => node.scrollIntoView({block:'center',behavior:'instant'}));
+  const [a,b] = await Promise.all([purchase.boundingBox(),add.boundingBox()]);
+  assert(Math.abs(a.width-b.width)<1 && Math.abs(a.height-b.height)<1, 'Both actions have the same size');
+  for (const rect of [a,b]) assert(rect.x>=0 && rect.x+rect.width<=page.viewportSize().width+1, 'Action stays in the viewport');
+  await shot(page, label, type+'-buttons');
+  await purchase.hover();
+  const hover = await appearance(purchase);
+  assert.match(hover[0], /taste-messing/);
+  await add.hover();
+  assert.deepEqual(await appearance(add), hover);
+  if (type === 'catalog' && label === 'desktop') await shot(page, label, 'cart-hover');
+  cases.push({ label, name:type+'-matching-handbook-buttons', passed:true });
+}
+
 async function shot(page, label, state) {
   const file = `${label}-${state}.png`;
   await page.screenshot({ path: resolve(output, file), fullPage: false });

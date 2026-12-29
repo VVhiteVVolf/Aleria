@@ -1,6 +1,24 @@
 // Operating assumptions, not additions to the fictional employee registry.
-// All volumes are per 9-day week. Long-lived luxury stock sells infrequently.
+// Volumes are per 9-day week unless marked as annual sales.
 export const VENUE_PROFILES = {
+  'zum-honigtoertchen': { kind: 'bakery', tier: 'Stadtbäckerei und Konditorei', owners: [], household: 0, rent: 10, overhead: 15, reserve: 5,
+    materialRatio: .45, lossRate: .05,
+    weeklySales: {
+      landbrot: 360, roggenlaib: 225, haferbrot: 135, kraeuterbroetchen: 180, mohnzoepfchen: 108, kaesestange: 72,
+      honigtoertchen: 72, apfeltasche: 54, birnentarte: 27, beerenkuechlein: 36, quarktasche: 45, nussrolle: 36,
+      honigkuchen: 3, apfelkuchen: 2, mohnkuchen: 2, fruechtebrot: 2,
+      butterplaetzchen: 8, zimtsterne: 4, mandelkringel: 6, honigkonfekt: 3
+    },
+    annualSales: { festtagstorte: 26, hochzeitstorte: 6, wappentorte: 12, 'festgebaeck-platte': 52 },
+    note: 'Die Backstube verkauft im Modell täglich 80 Laibe, 40 Stück Kleingebäck und 30 Stück Feingebäck. Hinzu kommen ganze Kuchen und abgepackte Süßwaren. Für den Ladenverkauf sind 5 % Schwund angesetzt. Festtorten und Platten entstehen nur auf Bestellung und werden über das Jahr gemittelt.' },
+  'caer-ysgellfor-baeckerei': { kind: 'bakery', tier: 'Backstube für Burgküche und Reisende', owners: [], household: 0, rent: 10, overhead: 15, reserve: 5,
+    materialRatio: .45, lossRate: .05,
+    weeklySales: { 'nanthelyn-landbrot': 405, 'nanthelyn-roggenlaib': 324, 'nanthelyn-hartbrot': 162 },
+    note: 'Im Tagesmittel sind 45 Landbrote, 36 Roggenlaibe und 18 Packungen Hartbrot angesetzt. Der Ansatz umfasst Burgküche und Reisende zusammen. Für Zutaten sind 45 % des Verkaufspreises vor 5 % Schwund veranschlagt.' },
+  'caer-ysgellfor-sattlerei': { kind: 'saddlery', tier: 'Sattlerei und Riemerei', owners: [], household: 0, rent: 10, overhead: 15, reserve: 5,
+    materialRatio: .55, lossRate: .01,
+    weeklySales: { 'ysgellfor-zubehoer-reitsattel': 2, 'ysgellfor-zubehoer-zaumzeug': 4, 'ysgellfor-zubehoer-sattelgurt': 8 },
+    note: 'Pro Neuntagewoche sind zwei Reitsättel, vier Zaumzeuge und acht Ersatzgurte angesetzt. Die Rechnung übernimmt die Material- und Schwundannahmen für Gestütszubehör. Reparaturen bleiben bis zur gesonderten Erfassung der Aufträge offen.' },
   'zum-roten-tor': { kind: 'inn', tier: 'Bodenständiger Landgasthof und Herberge', owners: ['Carwyn Penrudd', 'Olwen'], household: 54, rent: 12, overhead: 36, reserve: 10,
     seats: 36, turns: 1.65, occupancy: .75, materialRatio: .52,
     note: 'Der Gasthof besitzt eine eigene ausgearbeitete Kalkulationsseite mit sechs Kammern, zehn Gastpferdeplätzen, bezahlten Hoflieferungen und Teilzeit-Familienarbeit. Der Lieferhof ist kein Teil seiner Belegschaft.' },

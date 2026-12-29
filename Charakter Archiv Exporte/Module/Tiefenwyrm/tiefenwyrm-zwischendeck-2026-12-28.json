@@ -1,0 +1,296 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-28T09:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Tiefenwyrm",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Tiefenwyrm"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "desc": "Sir Idwal Draigs schwere Kriegskogge aus Gwynthor.",
+      "entries": []
+    },
+    "entry": {
+      "id": "tiefenwyrm-zwischendeck",
+      "title": "Zwischendeck",
+      "subtitle": "Kojen, Kombüse und Verbandsplatz",
+      "type": "Schiff",
+      "category": "Tiefenwyrm",
+      "image": "./assets/tiefenwyrm/scenes/logis-v1.png",
+      "previewImage": "./assets/tiefenwyrm/scenes/logis-v1.png",
+      "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "stamp": "Tiefenwyrm · Zwischendeck",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Mannschaftslogis und Backen",
+          "commentThreadKey": "logis",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/logis-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Unter dem Lukengitter stehen die langen Tische. An einem Pfosten hängt Rhys Laute. Meistens geht der erste Takt schon auf einem Zinnbecher los, und wer beim Essen kleckert, hört sich wenig später im nächsten Vers wieder.</p><p>Nach der letzten Mahlzeit lassen sich die Tische hochklappen. Die Haken in den Balken tragen bei Bedarf zehn weitere Hängematten. Selbst dann bleibt der Gang zum Verbandsplatz frei.</p><p><strong>Hier anzutreffen</strong> · Rhy Dyger, Cenric Scandyn, Murdo Marlòn, Angus Lònan, Cadell Ysgrif, Caradog Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awachkammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Abordwache\">Quartier der Bordwache</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Averbandsplatz\">Verbandsplatz</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Zwischendeck · Mannschaftslogis und Backen",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Mannschaftslogis und Backen",
+          "sessionEmptyText": "Welches Missgeschick soll Rhy heute aus seinem Lied streichen?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--rhy-dyger",
+              "role": "Schiffsbarde"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "Dud4fyF7ds8veV555aq3",
+              "role": "Ausguck auf dem Krähennest"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--murdo-marlon",
+              "role": "Schiffskoch"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--angus-lonan",
+              "role": "Proviantmeister"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-ysgrif--cadell-ysgrif",
+              "role": "Schiffsmeier"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-tonnarth--caradog-bastard-tonnarth",
+              "role": "Schreiber & Adjutant"
+            }
+          ],
+          "sessionCast": [
+            "tiefenwyrm--rhy-dyger",
+            "Dud4fyF7ds8veV555aq3",
+            "tiefenwyrm--murdo-marlon",
+            "tiefenwyrm--angus-lonan",
+            "person--haus-ysgrif--cadell-ysgrif",
+            "person--haus-tonnarth--caradog-bastard-tonnarth"
+          ],
+          "enableComments": true,
+          "sessionHint": "Welches Missgeschick soll Rhy heute aus seinem Lied streichen?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Wachkammer",
+          "commentThreadKey": "wachkammer",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/wachkammer-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 32%",
+          "imageTall": true,
+          "sessionIntro": "<p>Zwei Kojen übereinander an jeder Seite, dazwischen der Aufgang zum Heck. Zieht jemand im Halbschlaf am falschen Vorhang, hat er schnell den Fuß des Bootsmanns im Gesicht.</p><p>Durch die Luke hört man die Glocke gut. Bei der Ablösung reicht ein Griff nach den Stiefeln und ein kurzer Bericht auf der Leiter. Wer von der nächsten Wache etwas unter vier Augen wissen will, wartet besser oben.</p><p><strong>Hier anzutreffen</strong> · Cederic Chwedonol, Ifor Beryn, Sindre Brandstolz, Llewarch Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Zwischendeck · Wachkammer",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Wachkammer",
+          "sessionEmptyText": "Wen weckst du vor der Zeit, und wer soll davon nichts hören?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "03d4RFlsrtZmobcmryW5",
+              "role": "Zweiter Maat"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-beryn--ifor-beryn",
+              "role": "Steuermann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--sindre-brandstolz",
+              "role": "Bootsmann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "Wrp54tDjahx8Re77rweq",
+              "role": "Quartiermeister"
+            }
+          ],
+          "sessionCast": [
+            "03d4RFlsrtZmobcmryW5",
+            "person--haus-beryn--ifor-beryn",
+            "tiefenwyrm--sindre-brandstolz",
+            "Wrp54tDjahx8Re77rweq"
+          ],
+          "enableComments": true,
+          "sessionHint": "Wen weckst du vor der Zeit, und wer soll davon nichts hören?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Quartier der Bordwache",
+          "commentThreadKey": "bordwache",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/bordwache-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Die vordersten Kojen liegen so dicht unter der Back, dass jeder Schlag der Ankerwinde durchs Kopfbrett fährt. Wämser, Gurte und Scheiden hängen an den Pfosten. Vom Fuß der Treppe aus kann Rhodri sehen, wer seine Stiefel schon anhat.</p><p>Talon schläft bei der Wache. Wenn Idwal nach seinem Knappen schickt, läuft der Ruf durch die ganze Kogge, lange bevor der Bote hier unten ist.</p><p><strong>Hier anzutreffen</strong> · Rhodri Aelmor, Afan Gwyntog, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Zwischendeck · Quartier der Bordwache",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Quartier der Bordwache",
+          "sessionEmptyText": "Ein Paar Stiefel steht noch unter der Koje. Wer fehlt beim Antreten?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-aelmor--rhodri-aelmor",
+              "role": "Wachmeister"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-gwyntog--afan-gwyntog",
+              "role": "Ritter zur See"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "UGyqVN0iIIHlrLeQaMT6",
+              "role": "Knappe zur See"
+            }
+          ],
+          "sessionCast": [
+            "person--haus-aelmor--rhodri-aelmor",
+            "person--haus-gwyntog--afan-gwyntog",
+            "UGyqVN0iIIHlrLeQaMT6"
+          ],
+          "enableComments": true,
+          "sessionHint": "Ein Paar Stiefel steht noch unter der Koje. Wer fehlt beim Antreten?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kombüse",
+          "commentThreadKey": "kombuese",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/kombuese-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Über der eingefassten Glut pendelt Murdos Kessel an einer kurzen Kette. Die erste Schale geht an die Wache, die letzte bleibt für den Ausguck warm. Wer sich früher anstellt, darf Kohl schneiden.</p><p>Eine verbeulte Kanne hängt am Balken. Rhy braucht nur auf sie zu zeigen und von der Rosenhecke anzufangen, schon schaut jeder zur Treppe, ob der Kapitän in Hörweite ist.</p><p><strong>Hier anzutreffen</strong> · Murdo Marlòn, Angus Lònan, Rhy Dyger</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Wasser und Proviant</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Zwischendeck · Kombüse",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Kombüse",
+          "sessionEmptyText": "Angus hat nachgezählt. Für wen ist die zusätzliche Schale gedacht?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--murdo-marlon",
+              "role": "Schiffskoch"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--angus-lonan",
+              "role": "Proviantmeister"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--rhy-dyger",
+              "role": "Schiffsbarde"
+            }
+          ],
+          "sessionCast": [
+            "tiefenwyrm--murdo-marlon",
+            "tiefenwyrm--angus-lonan",
+            "tiefenwyrm--rhy-dyger"
+          ],
+          "enableComments": true,
+          "sessionHint": "Angus hat nachgezählt. Für wen ist die zusätzliche Schale gedacht?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Verbandsplatz",
+          "commentThreadKey": "verbandsplatz",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/verbandsplatz-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Zwei Bahnen Segeltuch schirmen eine einzelne Liege vom Logis ab. Tageslicht fällt durch die Luke auf die Waschschale. Die Binden liegen zusammengerollt neben dem kleinen Kasten, weit genug vom Spritzwasser entfernt.</p><p>Die Stelle des Feldschers ist frei. Llewarch kennt den Bestand, und Rhodri kann einen Boten von der Wache abstellen. Die Liege bleibt auch dann frei, wenn im Logis die letzten Hängematten hängen.</p><p><strong>Hier anzutreffen</strong> · Llewarch Tonnarth, Rhodri Aelmor, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Zwischendeck · Verbandsplatz",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Verbandsplatz",
+          "sessionEmptyText": "Wer bleibt bei einem Verletzten, während jemand Hilfe holt?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "Wrp54tDjahx8Re77rweq",
+              "role": "Quartiermeister"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-aelmor--rhodri-aelmor",
+              "role": "Wachmeister"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "UGyqVN0iIIHlrLeQaMT6",
+              "role": "Knappe zur See"
+            }
+          ],
+          "sessionCast": [
+            "Wrp54tDjahx8Re77rweq",
+            "person--haus-aelmor--rhodri-aelmor",
+            "UGyqVN0iIIHlrLeQaMT6"
+          ],
+          "enableComments": true,
+          "sessionHint": "Wer bleibt bei einem Verletzten, während jemand Hilfe holt?"
+        }
+      ]
+    }
+  }
+}

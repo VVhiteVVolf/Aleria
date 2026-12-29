@@ -15,7 +15,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl',
-      price: { min: 500, max: 500, unit: 'K' },
+      price: { min: 75, max: 120, unit: 'K' },
       image: 'https://i.imgur.com/D9FpjAw.png',
       tags: ['Einhand', 'Soeldner', 'Alltag'],
       desc: 'Das Stahlschwert ist der treue Begleiter eines jeden Soeldners: erschwinglich, zuverlaessig und stets zur Hand. Nicht die beste Wahl gegen Unholde oder schwere Panzerung, aber hervorragend gegen Banditen, Raeuber und alle Streitigkeiten, die mit blankem Stahl enden.'
@@ -30,7 +30,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl',
-      price: { min: 1, max: 1, unit: 'G' },
+      price: { min: 75, max: 120, unit: 'K' },
       image: 'https://i.imgur.com/B3z1M1N.png',
       tags: ['Einhand', 'Zweihand', 'Reichweite'],
       desc: 'Das Langschwert ist in vielen Kulturen verbreitet und fuer den groben Soeldner eine verlaessliche Wahl. Es bietet mehr Reichweite als ein kurzes Schwert, bleibt aber handlicher als ein echter Zweihandkoloss.'
@@ -46,7 +46,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl',
-      price: { min: 350, max: 350, unit: 'K' },
+      price: { min: 35, max: 65, unit: 'K' },
       image: 'https://i.imgur.com/pHC5Rn8.png',
       tags: ['Stangenwaffe', 'Gilde', 'Kontrolle'],
       desc: 'Der Dreizack ist in der Kaempfergilde beliebt und wird von verschiedenen Klassen gefuehrt. Er eignet sich zum Kontrollieren von Abstand, zum Haken, Stossen und zum Abfangen entschlossener Gegner.'
@@ -62,7 +62,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Eisen, Stahl, Holz',
-      price: { min: 150, max: 150, unit: 'K' },
+      price: { min: 35, max: 65, unit: 'K' },
       image: 'https://i.imgur.com/rHrQKct.png',
       tags: ['Beritten', 'Wucht', 'Ruestungsbrecher'],
       desc: 'Der Flegel ist besonders bei berittenen Kaempfern beliebt. Im vollen Galopp entfaltet er brachiale Wucht, doch in engen Raeumen verlangt er eine sichere Hand.'
@@ -77,7 +77,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Holz',
-      price: { min: 450, max: 450, unit: 'K' },
+      price: { min: 40, max: 80, unit: 'K' },
       image: 'https://i.imgur.com/m8sI75k.png',
       tags: ['Nordisch', 'Wucht', 'Schnitt'],
       desc: 'Die Streitaxt wird von vielen noerdlichen Klassen gefuehrt. Ihre breite Schneide und ihr Gewicht koennen verheerende Wunden verursachen, wenn der Schlag sauber landet.'
@@ -93,7 +93,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Holz, Eisen',
-      price: { min: 25, max: 25, unit: 'K' },
+      price: { min: 4, max: 10, unit: 'K' },
       image: 'https://i.imgur.com/zB184e2.png',
       tags: ['Billig', 'Banditen', 'Wucht'],
       desc: 'Der Rattenpruegel ist der beste Freund eines Wegelagerers. Einfach herzustellen, guenstig und laut genug, um Eindruck zu machen, auch wenn er keine Schmiedekunst gewinnt.'
@@ -108,7 +108,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl',
-      price: { min: 2, max: 5, unit: 'G' },
+      price: { min: 180, max: 360, unit: 'K' },
       image: 'https://i.imgur.com/bthNwPb.png',
       tags: ['Ritter', 'Zweihand', 'Schwer'],
       desc: 'Das Großschwert ist eine schwere zweihändig geführte Klinge für weite, kraftvolle Hiebe. Es verursacht 1W12 Hiebschaden und lässt keine Hand für einen Schild frei. Die handlicheren persönlichen Ritterschwerter und Jungritterklingen bleiben eigenständige Waffen.'
@@ -123,7 +123,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Holz',
-      price: { min: 500, max: 800, unit: 'K' },
+      price: { min: 55, max: 105, unit: 'K' },
       image: 'https://i.imgur.com/6edJ9lt.png',
       tags: ['Infanterie', 'Krieg', 'Formation'],
       desc: 'Die Hellebarde ist eine Infanteriewaffe fuer Krieg und Stadtwache. Sie hat Reichweite und Autoritaet, ist fuer einzelne Abenteurer aber oft zu sperrig.'
@@ -138,7 +138,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Holz, Stahl',
-      price: { min: 400, max: 400, unit: 'K' },
+      price: { min: 120, max: 200, unit: 'K' },
       image: 'https://i.imgur.com/IGfodi4.png',
       tags: ['Fernkampf', 'Panzerbrechend', 'Einfach'],
       desc: 'Die einfache Armbrust ist schlicht, aber effektiv gegen gepanzerte Feinde. Sie laesst sich leichter zielen als ein Bogen, braucht dafuer Zeit beim Nachladen.'
@@ -153,7 +153,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Eisen',
-      price: { min: 300, max: 300, unit: 'K' },
+      price: { min: 28, max: 55, unit: 'K' },
       image: 'https://i.imgur.com/9ePLjBG.png',
       tags: ['Wucht', 'Einfach', 'Ruestungsbrecher'],
       desc: 'Der Streitkolben ist eine Waffe fuer Kaempfer, die weniger fechten als einschlagen wollen. Gegen Kettenzeug und Knochen ist er deutlich ehrlicher als eine feine Klinge.'
@@ -168,7 +168,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Holz',
-      price: { min: 650, max: 650, unit: 'K' },
+      price: { min: 75, max: 135, unit: 'K' },
       image: 'https://i.imgur.com/PmdDJuQ.png',
       tags: ['Zweihand', 'Wucht', 'Schwer'],
       desc: 'Der Kriegshammer bringt Masse, Hebel und brutale Wirkung. Wer ihn fuehrt, plant selten elegante Duelle, sondern will Ruestungen eindellen und Reihen brechen.'
@@ -183,7 +183,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Eisen',
-      price: { min: 400, max: 400, unit: 'K' },
+      price: { min: 45, max: 85, unit: 'K' },
       image: 'https://i.imgur.com/iRJ3UUf.png',
       tags: ['Ruestungsbrecher', 'Wucht', 'Einschuechterung'],
       desc: 'Der Morgenstern demoliert Ruestungen und Stolz zugleich. Ritter moegen den Kampf gegen solche Waffen nicht, denn selbst ein Sieg kann eine teure Reparatur bedeuten.'
@@ -199,7 +199,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Holz',
-      price: { min: 150, max: 150, unit: 'K' },
+      price: { min: 25, max: 50, unit: 'K' },
       image: 'https://i.imgur.com/8FAAa56.png',
       tags: ['Reichweite', 'Krieg', 'Formation'],
       desc: 'Die Lanze ist im Krieg unverzichtbar: einfach herzustellen, leicht zu erlernen und mit gewaltiger Reichweite. In Formation wird aus einfachem Holz eine Mauer aus Spitzen.'
@@ -214,7 +214,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Holz, Sehne',
-      price: { min: 100, max: 100, unit: 'K' },
+      price: { min: 25, max: 40, unit: 'K' },
       image: 'https://i.imgur.com/BEinUAB.png',
       tags: ['Fernkampf', 'Billig', 'Banditen'],
       desc: 'Der einfache Bogen besteht aus biegsamem Holz und bietet ordentliche Reichweite. Gegen Stahl versagt er schnell, gegen Leder, Wild und ungeschuetzte Gegner reicht er oft aus.'
@@ -229,7 +229,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Holz, Sehne',
-      price: { min: 200, max: 200, unit: 'K' },
+      price: { min: 40, max: 70, unit: 'K' },
       image: 'https://i.imgur.com/CSJgYLE.png',
       tags: ['Fernkampf', 'Jagd', 'Beweglich'],
       desc: 'Der Kurzbogen ist bei Jaegern beliebt. Er ist handlich, schnell genug und nuetzlich gegen Wild, Woelfe und schlecht geschuetzte Gegner.'
@@ -244,7 +244,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Holz, Sehne',
-      price: { min: 500, max: 500, unit: 'K' },
+      price: { min: 90, max: 160, unit: 'K' },
       image: 'https://i.imgur.com/hX1q2xf.png',
       tags: ['Fernkampf', 'Reichweite', 'Durchschlag'],
       desc: 'Der Langbogen bietet bessere Reichweite und Durchschlagskraft als einfache Boegen. Gegen Schuppen, Lamellen und Ketten kann er gefaehrlich werden, an guter Platte scheitert er meist.'
@@ -259,7 +259,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Leder',
-      price: { min: 500, max: 500, unit: 'K' },
+      price: { min: 65, max: 110, unit: 'K' },
       image: 'https://i.imgur.com/BIdH5Ua.png',
       tags: ['Leicht', 'Beweglich', 'Reise'],
       desc: 'Die einfache Lederruestung ist unauffaellig, bewaehrt und ueberall verbreitet. Sie schuetzt gegen leichte Hiebe, Scheuerwunden und Wetter, bleibt aber gegen Stahl und harte Wucht klar verwundbar.'
@@ -274,7 +274,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Leder, Eisen',
-      price: { min: 800, max: 800, unit: 'K' },
+      price: { min: 120, max: 200, unit: 'K' },
       image: 'https://i.imgur.com/ZXpYbiv.png',
       tags: ['Leicht', 'Kundschafter', 'Kompromiss'],
       desc: 'Die verstaerkte Lederruestung gewinnt durch Metallplatten, Knochenschuppen oder gehaertetes Leder an Stabilitaet, ohne ihre Flexibilitaet ganz zu verlieren.'
@@ -289,7 +289,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stoff, Leder',
-      price: { min: 50, max: 50, unit: 'K' },
+      price: { min: 25, max: 45, unit: 'K' },
       image: 'https://i.imgur.com/iQPfSfs.png',
       tags: ['Billig', 'Leicht', 'Miliz'],
       desc: 'Die Stoffruestung ist kaum mehr als dicke, vernaeht geschichtete Kleidung. Sie schuetzt minimal, ist dafuer leicht, billig und in armen Gegenden oft die einzige Wahl.'
@@ -304,7 +304,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl',
-      price: { min: 1, max: 1, unit: 'G' },
+      price: { min: 300, max: 550, unit: 'K' },
       image: 'https://i.imgur.com/CsuC9v6.png',
       tags: ['Mittel', 'Schnittschutz', 'Soeldner'],
       desc: 'Die Kettenruestung besteht aus vielen verflochtenen Metallringen. Sie schuetzt gut gegen Schnitte und Hiebe, braucht Pflege und hilft gegen harte Wucht nur begrenzt.'
@@ -319,7 +319,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl',
-      price: { min: 2, max: 2, unit: 'G' },
+      price: { min: 420, max: 750, unit: 'K' },
       image: 'https://i.imgur.com/qzp1ns5.png',
       tags: ['Mittel', 'Martialisch', 'Hiebschutz'],
       desc: 'Der Schuppenpanzer besteht aus ueberlappenden Schuppen auf einem Traegermaterial. Er wirkt eindrucksvoll und schuetzt gut gegen Hiebe, hat aber Luecken gegen guenstig gesetzte Stiche.'
@@ -334,7 +334,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Leder, Stahl',
-      price: { min: 1.2, max: 1.2, unit: 'G' },
+      price: { min: 250, max: 450, unit: 'K' },
       image: 'https://i.imgur.com/odk71kX.png',
       tags: ['Brustschutz', 'Wache', 'Nahkampf'],
       desc: 'Der Stahlkuerass schuetzt den Oberkoerper mit solidem Metall und laesst an Seiten und Gelenken Leder arbeiten. Frontal stark, aber nicht vollstaendig.'
@@ -349,7 +349,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Gold, Stahl',
-      price: { min: 5, max: 40, unit: 'G' },
+      price: { min: 1200, max: 3000, unit: 'K' },
       image: 'https://i.imgur.com/9F6XSK5.png',
       tags: ['Schwer', 'Ritter', 'Prestige'],
       desc: 'Diese Plattenrüstung bildet den schweren Jungritterstandard: Basis-RK 15 ohne Geschicklichkeitsbonus. Ihr Grundschutz mindert Hieb-, Stich- und Wuchtschaden um 1 je Schadensinstanz; ein individueller stärkerer Schutz ersetzt diesen Grundschutz.'
@@ -364,7 +364,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Pelz, Leder, Stahl',
-      price: { min: 300, max: 300, unit: 'K' },
+      price: { min: 60, max: 120, unit: 'K' },
       image: 'https://i.imgur.com/xobn5Jp.png',
       tags: ['Nordisch', 'Waerme', 'Leise'],
       desc: 'Die Fellruestung ist eher Ueberlebenswerkzeug als Praezisionsruestung. Sie waermt, daempft leichte Schlaege und passt zu Grenzjaegern, Nomaden und Stammeskriegern.'
@@ -379,7 +379,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Leder, Stahl',
-      price: { min: 600, max: 600, unit: 'K' },
+      price: { min: 160, max: 280, unit: 'K' },
       image: 'https://i.imgur.com/yJFFSiq.png',
       tags: ['Mittel', 'Miliz', 'Kostenguenstig'],
       desc: 'Die Ringpanzer-Ruestung nietet Metallringe auf Leder oder Stoff. Sie ist grober als Kettenzeug, schneller herzustellen und fuer Milizen und Stadtwachen attraktiv.'
@@ -394,7 +394,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Leder, Stoff',
-      price: { min: 2, max: 5, unit: 'G' },
+      price: { min: 500, max: 850, unit: 'K' },
       image: 'https://i.imgur.com/lgThAao.png',
       tags: ['Mittel', 'Leibwache', 'Unscheinbar'],
       desc: 'Die Brigantine verbirgt viele kleine Metallplatten unter Stoff oder Leder. Sie schuetzt stark, bleibt beweglicher als Vollplatte und wirkt von aussen oft harmloser als sie ist.'
@@ -409,7 +409,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Leder',
-      price: { min: 2, max: 5, unit: 'G' },
+      price: { min: 450, max: 750, unit: 'K' },
       image: 'https://i.imgur.com/HJRXH7Y.png',
       tags: ['Mittel', 'Reiter', 'Modular'],
       desc: 'Die Lamellenruestung besteht aus kleinen ueberlappenden Platten, die miteinander verschnuert werden. Sie ist modular, reparierbar und bei Reitern und Nomaden beliebt.'
@@ -425,7 +425,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Gold, Silber',
-      price: { min: 5, max: 50, unit: 'G' },
+      price: { min: 2000, max: 5000, unit: 'K' },
       image: 'https://i.imgur.com/t60KL2f.png',
       tags: ['Schwer', 'Ritter', 'Adel'],
       desc: 'Die Ritterrüstung bietet besseren schweren Schutz als die einfache Plattenrüstung. Ihre Basis-RK beträgt 18 ohne Geschicklichkeitsbonus; sie ist eine hochwertige Feldrüstung für erfahrene Ritter.'
@@ -440,7 +440,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Leder, Stoff',
-      price: { min: 1, max: 10, unit: 'G' },
+      price: { min: 400, max: 950, unit: 'K' },
       image: 'https://i.imgur.com/iyVfWmQ.png',
       tags: ['Ritter', 'Identitaet', 'Formation'],
       desc: 'Diese Kombination verbindet funktionalen Schutz mit Wiedererkennung. Der Wappenrock schuetzt kaum, aber er zeigt Familie, Orden, Banner und Rang.'
@@ -455,7 +455,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stoff',
-      price: { min: 100, max: 100, unit: 'K' },
+      price: { min: 55, max: 95, unit: 'K' },
       image: 'https://i.imgur.com/82i1Egu.png',
       tags: ['Polsterung', 'Billig', 'Miliz'],
       desc: 'Der Gambeson ist gesteppt, gepolstert und erstaunlich nuetzlich. Allein getragen schuetzt er gegen Hiebe, unter Metall verhindert er, dass die Ruestung den Traeger selbst bestraft.'
@@ -471,7 +471,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Holz, Leder, Eisen',
-      price: { min: 30, max: 30, unit: 'K' },
+      price: { min: 15, max: 25, unit: 'K' },
       image: 'https://i.imgur.com/XpGJAGz.png',
       tags: ['Schild', 'Beweglich', 'Nordisch'],
       desc: 'Der Rundschild ist der Urvater vieler Schilde: beweglich, direkt und fuer aktives Parieren gemacht. Er schuetzt weniger Flaeche als ein Langschild, ist dafuer schnell.'
@@ -487,7 +487,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Holz, Leder, Stahl',
-      price: { min: 100, max: 100, unit: 'K' },
+      price: { min: 28, max: 50, unit: 'K' },
       image: 'https://i.imgur.com/f8KMN3d.png',
       tags: ['Schild', 'Ritter', 'Beritten'],
       desc: 'Der Kite-Schild deckt Oberkoerper und Beine, besonders fuer Reiter und organisierte Fusskaempfer. Er ist schwerer und weniger flexibel als ein Rundschild.'
@@ -503,7 +503,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Holz, Stahl',
-      price: { min: 80, max: 80, unit: 'K' },
+      price: { min: 40, max: 70, unit: 'K' },
       image: 'https://i.imgur.com/gra8539.png',
       tags: ['Schild', 'Formation', 'Deckung'],
       desc: 'Der Turmschild ist gross, schwer und kompromisslos. Er eignet sich fuer Schildwaelle, Belagerungen und das Vorruecken unter Beschuss, aber kaum fuer flinke Duelle.'
@@ -518,7 +518,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl',
-      price: { min: 30, max: 30, unit: 'K' },
+      price: { min: 12, max: 24, unit: 'K' },
       image: 'https://i.imgur.com/19cXHC2.png',
       tags: ['Schild', 'Duell', 'Leicht'],
       desc: 'Der Buckler schuetzt nicht durch Flaeche, sondern durch Timing. Er ist klein, schnell, aggressiv und nur fuer Leute wirklich gut, die wissen, was sie tun.'
@@ -533,7 +533,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Holz, Leder, Stahl',
-      price: { min: 100, max: 100, unit: 'K' },
+      price: { min: 38, max: 70, unit: 'K' },
       image: 'https://i.imgur.com/lAB8NU4.png',
       tags: ['Schild', 'Fernkampf', 'Belagerung'],
       desc: 'Die Pavese ist ein grosser, aufstellbarer Schild fuer Armbrustschuetzen, Bogner und Belagerungstruppen. Im Nahkampf unhandlich, hinter der Linie Gold wert.'
@@ -548,7 +548,7 @@ window.ARMORY_DATA = {
       enchantment: 'Keine',
       mana: '-',
       material: 'Stahl, Holz',
-      price: { min: 250, max: 250, unit: 'K' },
+      price: { min: 24, max: 45, unit: 'K' },
       image: '/AleriaAlmanach/public/assets/character-equipment/ylva-saex-v2.png',
       tags: ['Einhändig', 'Nordisch', '1W8 Hieb', 'Sax', 'Seax'],
       desc: 'Ein nordisches Langmesser mit einer Schneide, kräftigem Klingenrücken und kurzem Holzgriff. Die Saex wird einhändig geführt und verursacht standardmäßig 1W8 Hiebschaden. Der Grundangriff verwendet Kraft und kostet eine Aktion.',
@@ -906,8 +906,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 650,
-      "max": 650,
+      "min": 90,
+      "max": 160,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/degen.png",
@@ -964,8 +964,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 850,
-      "max": 850,
+      "min": 120,
+      "max": 220,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/rapier.png",
@@ -1022,8 +1022,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 500,
-      "max": 500,
+      "min": 85,
+      "max": 155,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/saebel.png",
@@ -1080,8 +1080,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 80,
-      "max": 80,
+      "min": 12,
+      "max": 22,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/dolch.png",
@@ -1138,8 +1138,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 250,
-      "max": 250,
+      "min": 45,
+      "max": 80,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/kurzschwert.png",
@@ -1196,8 +1196,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 140,
-      "max": 140,
+      "min": 22,
+      "max": 42,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/parierdolch.png",
@@ -1254,8 +1254,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Leder",
     "price": {
-      "min": 250,
-      "max": 250,
+      "min": 45,
+      "max": 85,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/kampfklauen.png",
@@ -1312,8 +1312,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 160,
-      "max": 160,
+      "min": 16,
+      "max": 30,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/handaxt.png",
@@ -1370,8 +1370,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 220,
-      "max": 220,
+      "min": 25,
+      "max": 50,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/enteraxt.png",
@@ -1428,8 +1428,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 400,
-      "max": 400,
+      "min": 40,
+      "max": 75,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/einhand-kriegshammer.png",
@@ -1486,8 +1486,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 450,
-      "max": 450,
+      "min": 50,
+      "max": 95,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/rabenschnabel.png",
@@ -1544,8 +1544,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 100,
-      "max": 100,
+      "min": 12,
+      "max": 25,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/speer.png",
@@ -1602,8 +1602,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 550,
-      "max": 550,
+      "min": 60,
+      "max": 105,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/partisane.png",
@@ -1660,8 +1660,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 500,
-      "max": 500,
+      "min": 50,
+      "max": 95,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/glefe.png",
@@ -1718,8 +1718,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz",
     "price": {
-      "min": 180,
-      "max": 180,
+      "min": 25,
+      "max": 50,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/harpunenspeer.png",
@@ -1776,8 +1776,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Hartholz",
     "price": {
-      "min": 30,
-      "max": 30,
+      "min": 6,
+      "max": 14,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/kampfstab.png",
@@ -1834,8 +1834,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 800,
-      "max": 800,
+      "min": 240,
+      "max": 400,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/schwere-armbrust.png",
@@ -1897,8 +1897,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Stahl, Holz, Leder",
     "price": {
-      "min": 650,
-      "max": 650,
+      "min": 180,
+      "max": 330,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/handarmbrust.png",
@@ -1960,8 +1960,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Leder, Holz",
     "price": {
-      "min": 100,
-      "max": 100,
+      "min": 15,
+      "max": 35,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/peitsche.png",
@@ -2018,8 +2018,8 @@ window.ARMORY_DATA = {
     "mana": "-",
     "material": "Leder, Flachs",
     "price": {
-      "min": 20,
-      "max": 20,
+      "min": 2,
+      "max": 6,
       "unit": "K"
     },
     "image": "/AleriaAlmanach/public/assets/weapon-standards/schleuder.png",

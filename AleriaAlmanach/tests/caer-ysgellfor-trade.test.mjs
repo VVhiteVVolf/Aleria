@@ -17,8 +17,8 @@ const venues = [
   { id: 'caer-ysgellfor-schmiede', itemPrices: [40, 140, 95, 120, 450], servicePrices: [200, 250, 80] },
   { id: 'caer-ysgellfor-kraemerladen', itemPrices: [600, 60, 100, 200, 25, 150, 30, 20, 200, 50, 100, 50, 100,
     250, 35, 55, 150, 45, 40, 80, 140, 50, 35, 75], servicePrices: [] },
-  { id: 'caer-ysgellfor-sattlerei', itemPrices: [48000, 14500, 5500], servicePrices: [] },
-  { id: 'caer-ysgellfor-baeckerei', itemPrices: [200, 200, 35], servicePrices: [] }
+  { id: 'caer-ysgellfor-sattlerei', itemPrices: [6000, 1800, 700], servicePrices: [] },
+  { id: 'caer-ysgellfor-baeckerei', itemPrices: [32, 30, 35], servicePrices: [] }
 ];
 const offers = buildModuleOffers(entries, STANDARD_ITEMS);
 

@@ -116,7 +116,7 @@
 .comment-combat-card [data-profile-details-key="traits"] { --detail-icon: var(--hb-icon-leaf); }
 .comment-combat-card [data-profile-details-key="item-rules"] { --detail-icon: var(--hb-icon-scroll); }
 .comment-combat-card [data-profile-details-key="activity"] { --detail-icon: var(--hb-icon-quill); }
-:is(.comment-combat-card, .comment-combat-card-economy, .comment-combat-card-effects) > details > summary::before {
+:is(.comment-combat-card, .speaker-page, .comment-combat-card-economy, .comment-combat-card-effects) > details > summary::before {
   content: "";
   display: inline-block;
   vertical-align: middle;
@@ -125,7 +125,7 @@
   margin-right: .38em;
   background: var(--detail-icon) center / contain no-repeat;
 }
-.comment-combat-card > details { border-top: 1px solid var(--mini-profile-line); padding-top: .1rem; }
+:is(.comment-combat-card, .speaker-page) > details { border-top: 1px solid var(--mini-profile-line); padding-top: .1rem; }
 .comment-combat-card-menus > details > summary {
   display: flex;
   align-items: center;

@@ -1,6 +1,9 @@
+import { midpointCopper } from './economy-venue-offers.mjs';
+
 const channel = (offer, quantity, profile, extra = {}) => ({ id: offer.id, label: offer.title, unit: offer.unit, unitCopper: offer.unitCopper,
   quantity, basis: 'fixed', materialRatio: profile.materialRatio, lossRate: 0, source: offer.source, stockUnits: offer.stockUnits,
-  note: offer.range?.minCopper !== offer.range?.maxCopper ? 'Preisannahme: geometrische Mitte der ausgewiesenen Spanne; im Modell änderbar.' : '', ...extra });
+  note: offer.range?.minCopper !== offer.range?.maxCopper
+    ? (offer.itemId ? 'Der Ansatz entspricht dem unteren Kaufpreis.' : 'Der Ansatz entspricht der geometrischen Mitte der Dienstleistungspreise.') : '', ...extra });
 const distribute = (offers, quantity, profile, extra = {}) => offers.map(offer => channel(offer, quantity / Math.max(offers.length, 1), profile, extra));
 
 function walkInChannels(offers, profile) {
@@ -16,11 +19,26 @@ function walkInChannels(offers, profile) {
 }
 
 function manufacturedChannels(offers, profile) {
-  const basic = offers.filter(offer => offer.unitCopper < (profile.kind === 'tailor' ? 250 : 2500));
+  // Keep the demand tier independent of the selected selling price.
+  const tierPrice = offer => offer.range ? midpointCopper(offer.range) : offer.unitCopper;
+  const basic = offers.filter(offer => tierPrice(offer) < (profile.kind === 'tailor' ? 250 : 2500));
   const expensive = offers.filter(offer => !basic.includes(offer));
   return [...distribute(basic, profile.salesPerWeek, profile), ...expensive.map(offer => channel(offer,
-    offer.unitCopper > 10000 ? profile.luxuryAnnualSales / profile.weeksPerYear : .5 / Math.max(expensive.length, 1), profile,
-    { materialRatio: offer.unitCopper > 10000 ? .78 : profile.materialRatio, note: 'Seltene Auftragsarbeit: Jahresabsatz gemittelt, keine wöchentliche Großbestellung zugesagt.' }))];
+    tierPrice(offer) > 10000 ? profile.luxuryAnnualSales / profile.weeksPerYear : .5 / Math.max(expensive.length, 1), profile,
+    { materialRatio: tierPrice(offer) > 10000 ? .78 : profile.materialRatio, note: 'Seltene Auftragsarbeit: Jahresabsatz gemittelt, keine wöchentliche Großbestellung zugesagt.' }))];
+}
+
+function workshopChannels(offers, profile) {
+  return offers.map(offer => {
+    const { itemId } = offer;
+    if (Object.hasOwn(profile.annualSales || {}, itemId)) {
+      const orders = profile.annualSales[itemId];
+      return channel(offer, orders / profile.weeksPerYear, profile,
+        { note: `Angenommen sind ${orders} Vorbestellungen im Jahr, gleichmäßig auf die Wochen umgerechnet.` });
+    }
+    if (!Object.hasOwn(profile.weeklySales, itemId)) return channel(offer, 0, profile, { note: 'Der Wochenabsatz für diese Ware ist noch offen.' });
+    return channel(offer, profile.weeklySales[itemId], profile, { lossRate: profile.lossRate });
+  });
 }
 
 function serviceChannels(services, profile) {
@@ -63,7 +81,8 @@ function wholesaleChannels(offers, profile) {
 
 export function buildVenueChannels(offers, services, profile) {
   let channels;
-  if (['tailor', 'smith'].includes(profile.kind)) channels = [...manufacturedChannels(offers, profile), ...serviceChannels(services, profile)];
+  if (profile.weeklySales) channels = workshopChannels(offers, profile);
+  else if (['tailor', 'smith'].includes(profile.kind)) channels = [...manufacturedChannels(offers, profile), ...serviceChannels(services, profile)];
   else if (profile.kind === 'retail') channels = distribute(offers, profile.conversion, profile, { basis: 'visits', materialRatio: .64 });
   else if (profile.kind === 'stud') channels = offers.map(offer => channel(offer, (/Mischling/i.test(offer.title) ? profile.annualMixedSales : profile.annualBreedSales) / profile.weeksPerYear, profile,
     { materialRatio: .15, note: 'Angenommener Jahresverkauf, auf Wochen gemittelt. Zuchtbestand und Pferdeunterhalt stehen getrennt; Rasse, tatsächliche Verkaufstermine und erzielbarer Preis sind noch offen.' }));

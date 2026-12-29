@@ -1,7 +1,6 @@
-﻿import { renderMiniCombatProfile, escapeCombatMarkup as e, safeCombatImage } from './comments-combat-mini-profile-view.js?v=20261221-kampfleiste-v1';
+﻿import { escapeCombatMarkup as e, safeCombatImage } from '../combat-status/combat-status-view.js';
+import { currentSceneSheet, handleSceneSheetAction, rememberSheetDetails, replaceSceneSheet, watchSceneSheet } from './comments-combat-scene-sheet.js?v=20261229-szenenreiter';
 import { refreshCommentStatusStrips, renderCommentStatusStrip } from './comments-combat-status-strip.js';
-import { openCombatStatusDialog } from '../combat-status/combat-status-controller.js?v=20260928-equipment-art-v4';
-import { getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
 
 const ROOT_SELECTOR = '[data-comment-combat-profile]';
 const compactViewport = matchMedia('(max-width: 760px)');
@@ -49,8 +48,7 @@ function setProfileWidth(root, wide) {
 }
 
 function rememberDetails(root, panel) {
-  const saved = detailStates.get(root) || new Map();
-  for (const item of panel?.querySelectorAll('details[data-profile-details-key]') || []) saved.set(item.dataset.profileDetailsKey, item.open);
+  const saved = rememberSheetDetails(panel, detailStates.get(root));
   detailStates.set(root, saved);
   return saved;
 }
@@ -71,17 +69,13 @@ function updateProfile() {
   const root = activeRoot;
   if (!root) return;
   const options = context(root);
-  const profile = globalThis.AleriaCombat?.getProfile?.(options.characterId, options);
   const panel = root.querySelector('[data-comment-combat-profile-panel]');
   if (!panel) return;
-  const history = globalThis.getCachedCommentsForThread?.(options.threadId) || [];
   const details = rememberDetails(root, panel);
-  panel.querySelector('[data-comment-combat-profile-body]').innerHTML = profile ? renderMiniCombatProfile(profile, root.dataset.combatDisplayName, {
-    wide: root.classList.contains('is-profile-wide'), portrait: root.dataset.combatPortrait,
-    encounter: getActiveCombatEncounter(history),
-    canManage: !!options.threadId && globalThis.getCurrentCommentThread?.()?.kind === 'session'
-  }) : '<p class="comment-combat-profile-empty" role="status">Kampfprofil wird geladen. Die Anzeige aktualisiert sich automatisch.</p>';
-  for (const item of panel.querySelectorAll('details[data-profile-details-key]')) item.open = details.get(item.dataset.profileDetailsKey) || false;
+  const markup = currentSceneSheet(options, root.dataset.combatDisplayName, {
+    wide: root.classList.contains('is-profile-wide'), portrait: root.dataset.combatPortrait
+  }) || '<p class="comment-combat-profile-empty" role="status">Kampfprofil wird geladen. Die Anzeige aktualisiert sich automatisch.</p>';
+  replaceSceneSheet(panel.querySelector('[data-comment-combat-profile-body]'), markup, details);
 }
 
 function showProfileSheet(root) {
@@ -151,10 +145,7 @@ document.addEventListener('click', event => {
     panel.scrollTop = scroll;
     return;
   }
-  const operations = { 'add-comment-combat-condition': 'add', 'remove-comment-combat-condition': 'remove', 'reset-comment-combat-profile': 'reset' };
-  if (root && operations[action]) {
-    openCombatStatusDialog(context(root), { operation: operations[action], conditionId: trigger.dataset.conditionId, trigger }); return;
-  }
+  if (root && handleSceneSheetAction(context(root), trigger)) return;
   if (activeRoot && !activeRoot.contains(event.target) && !event.target.closest('.combat-status-dialog')) closeProfile();
 });
 
@@ -177,17 +168,11 @@ compactViewport.addEventListener('change', () => {
   panel.scrollTop = scroll;
 });
 document.addEventListener('aleria:comment-tools-visibility-changed', event => { if (event.detail?.visible === false) closeProfile(); });
-document.addEventListener('aleria:comments-updated', event => {
-  if (activeRoot && event.detail?.threadId === activeThreadId) scheduleRefresh();
-});
-document.addEventListener('aleria:combat-profile-committed', scheduleRefresh);
-document.addEventListener('aleria:characters-changed', scheduleRefresh);
-document.addEventListener('aleria:creatures-changed', scheduleRefresh);
-document.addEventListener('aleria:item-definitions-changed', scheduleRefresh);
+watchSceneSheet(() => activeThreadId, scheduleRefresh);
 document.addEventListener('error', event => {
   const image = event.target;
-  if (image?.matches?.('img[data-combat-avatar]') && image.closest(ROOT_SELECTOR)) { image.remove(); return; }
-  if (!image?.matches?.('img[data-combat-image-fallback]') || !image.closest(`${ROOT_SELECTOR}, .combat-status-dialog, [data-comment-condition-strip]`)) return;
+  if (image?.matches?.('img[data-combat-avatar]') && image.closest('.comment-combat-profile-panel')) { image.remove(); return; }
+  if (!image?.matches?.('img[data-combat-image-fallback]') || !image.closest('.comment-combat-profile-panel, .combat-status-dialog, [data-comment-condition-strip]')) return;
   const fallback = document.createElement('span');
   fallback.className = 'combat-status-icon-fallback';
   fallback.setAttribute('aria-hidden', 'true');

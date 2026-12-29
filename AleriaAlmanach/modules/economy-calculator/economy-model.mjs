@@ -62,7 +62,9 @@ export function validateScenario(scenario, calendar) {
 }
 
 export function sanitizePageData(value = {}) {
-  return { scenario: sanitizeScenario(value?.scenario), showComparison: value?.showComparison !== false, showHouseholds: value?.showHouseholds !== false };
+  const priceReview = text(value?.priceReview, 40);
+  return { scenario: sanitizeScenario(value?.scenario), showComparison: value?.showComparison !== false, showHouseholds: value?.showHouseholds !== false,
+    ...(priceReview ? { priceReview } : {}) };
 }
 
 export const ECONOMY_PAGE_KEY = 'wirtschaft-kalkulation';

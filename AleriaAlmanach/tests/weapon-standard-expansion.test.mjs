@@ -115,6 +115,18 @@ test('cultural silhouettes retain ordinary budgets and manufactured claws remain
   }
 });
 
+test('weapon price bands and fixed amounts survive market generation and registration in copper', () => {
+  assert.ok(WEAPON_STANDARD_CATALOG.some(({ price }) => price.min < price.max));
+  assert.ok(WEAPON_STANDARD_CATALOG.some(({ price }) => price.min === price.max));
+  for (const { id, price } of WEAPON_STANDARD_CATALOG) {
+    assert.equal(price.unit, 'K', id);
+    assert.ok(price.min > 0 && price.min <= price.max, id);
+    assert.deepEqual(sourceRows.find(row => row.id === id)?.price, price, id);
+    const standard = STANDARD_ITEMS.find(row => row.id === sourceId(id));
+    assert.deepEqual(standard?.priceRange, { minCopper: price.min, maxCopper: price.max }, id);
+  }
+});
+
 test('authored weapon kg survive the real register, unique-item builder and inventory without replacing pinned history', () => {
   for (const row of getWeaponStandardMarketItems()) {
     const standard = STANDARD_ITEMS.find(item => item.id === sourceId(row.id));

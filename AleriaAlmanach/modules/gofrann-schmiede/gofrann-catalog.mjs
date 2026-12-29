@@ -1,7 +1,8 @@
 import { STANDARD_ITEMS } from '../item-register/item-register-standard.js';
 import { GOFRANN_ART } from './gofrann-people.mjs';
 import { GOFRANN_OWN_CATEGORIES, buildGofrannOwnCatalogItems } from './gofrann-products.mjs';
-export const GOFRANN_STANDARD_ITEMS = Object.freeze(STANDARD_ITEMS.filter(item => item.id.startsWith('standard:waffen-rustungen:')));
+import { gofrannAssortment } from './gofrann-assortment.mjs';
+export const GOFRANN_STANDARD_ITEMS = Object.freeze(gofrannAssortment(STANDARD_ITEMS));
 const paragraphs = text => String(text || '').split(/\n\s*\n/).filter(Boolean).map(text => `<p>${text}</p>`).join('');
 export function buildGofrannCatalog() {
   return { headerIcon:`${GOFRANN_ART}/schild.png`,title:'Güterregister',subtitle:'Waffen und Rüstungen · Zum Dritten Funken',

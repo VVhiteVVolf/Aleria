@@ -113,6 +113,33 @@ test('selling returns 50 percent of actual purchase price and preserves a receip
   assert.equal(resalePrice({}), null);
   assert.equal(resalePrice({ purchase: { unitCopper: .01 } }), 0);
 });
+test('historical module purchases use the revised resale limit without rewriting the receipt', () => {
+  const product = { id: 'module:0d08be5fcd0092e5:61377025012dae05', section: 'offer', category: 'werkzeuge',
+    moduleId: 'zum-silberhalm-halenrhyd', title: 'Reitsattel', priceRange: { minCopper: 480, maxCopper: 480 } };
+  const record = character();
+  const item = createOwnedItem(product, { id: 'saddle', characterId: record.id, unitCopper: 480, now: '1739' });
+  item.name = 'Gawains alter Sattel';
+  record.inventory.items.push(item);
+  const before = structuredClone(item);
+  const sell = unitCopper => applyRegisterTrade(record, product, { direction: 'sell', inventoryItemId: item.id, quantity: 1, unitCopper });
+  assert.equal(resalePrice(item, product), 30);
+  assert.throws(() => sell(240), /Ankaufspreis hat sich geändert/);
+  const result = sell(30);
+  assert.equal(result.inventory.moneyState.totalCopper, 3030.6);
+  assert.deepEqual(result.receipt.itemSnapshot, before);
+  assert.deepEqual(item, before);
+  assert.equal(resalePrice(item, { ...product, buybackCopper: 80 }), 80);
+  assert.equal(resalePrice({ ...item, purchase: { ...item.purchase, unitCopper: 21.03 } }), 10.51);
+  assert.equal(resalePrice({ ...item, purchase: null }), null);
+});
+test('standard resale respects the current price range and never infers an identity from the name', () => {
+  const sourceId = 'standard:waffen-rustungen:stahlschwert';
+  const sword = unitCopper => ({ name: 'Sternenklinge', templateId: sourceId, purchase: { unitCopper, sourceId } });
+  assert.equal(resalePrice(sword(500)), 37.5);
+  assert.equal(resalePrice(sword(120)), 60);
+  assert.equal(resalePrice(sword(0)), 0);
+  assert.equal(resalePrice({ name: 'Stahlschwert', purchase: { unitCopper: 500 } }), 250);
+});
 test('provider variants stay separate and configured buyback overrides the default', () => {
   const first = normalizeOffer({ ...horse, id: 'offer:one', templateId: horse.id, listId: 'one', listName: 'Erster Markt', stock: 3, buybackCopper: 123 }, STANDARD_ITEMS);
   const second = normalizeOffer({ ...first, id: 'offer:two', listId: 'two', listName: 'Zweiter Markt' }, STANDARD_ITEMS);

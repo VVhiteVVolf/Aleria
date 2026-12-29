@@ -109,6 +109,21 @@ test('sales have unlimited NPC funding and source purchase metadata remains unch
   assert.equal(Object.hasOwn(merchant, 'moneyState'), false);
 });
 
+test('scene resale caps historical receipts and valuations but honors negotiated totals', () => {
+  const offerId = 'module:0d08be5fcd0092e5:61377025012dae05';
+  const saddle = { id: 'saddle', name: 'Alter Sattel', quantity: '1', offerId, valuation: { minCopper: 480, maxCopper: 480 } };
+  const bought = { ...saddle, purchase: { sourceId: offerId, unitCopper: 480 } };
+  for (const item of [saddle, bought]) {
+    const records = [character('gawain', 0, [item])];
+    const standard = order(records, [sale('sell', item.id)]);
+    assert.equal(standard.records[0].inventory.moneyState.totalCopper, 30);
+    const agreed = order(records, [sale('sell', item.id, { priceMode: 'agreed', agreedTotalMinor: 8101 })]);
+    assert.equal(agreed.receipt.lines[0].baselineTotalMinor, 3000);
+    assert.equal(agreed.records[0].inventory.moneyState.totalCopper, 81.01);
+    assert.deepEqual(agreed.soldItems[0].item, item);
+  }
+});
+
 test('standard resale falls back to authoritative valuation, while unknown prices require agreement', () => {
   const item = { id: 'old', name: 'Buch', quantity: '1', valuation: { minCopper: 2.03 } };
   assert.equal(order([character('gawain', 0, [item])], [sale('sell', 'old')]).receipt.lines[0].totalMinor, 101);
@@ -148,6 +163,23 @@ test('indivisible stack package prices preserve exact total without inventing a 
   assert.equal(purchase.quantity, 3);
   assert.equal(purchase.totalMinor, 1);
   assert.equal(Object.hasOwn(purchase, 'unitCopper'), false);
+});
+
+test('automatic resale of indivisible bundles uses the original paid share through partial sales', () => {
+  const product = { id: 'standard:taverne:gebackenes-huhn', title: 'Gebackenes Huhn', category: 'speisen',
+    priceRange: { minCopper: 4.5, maxCopper: 4.5 } };
+  for (const [agreedTotalMinor, unitMinor] of [[1, 0], [101, 16], [1351, 125]]) {
+    const purchased = order([character('gawain')], [buy('bundle', { product, productId: product.id, quantity: 3,
+      priceMode: 'agreed', agreedTotalMinor })]);
+    const item = purchased.records[0].inventory.items[0];
+    assert.equal(item.purchase.totalMinor, agreedTotalMinor);
+    assert.equal(Object.hasOwn(item.purchase, 'unitCopper'), false);
+    const first = order(purchased.records, [sale('first', item.id)]);
+    const rest = order(first.records, [sale('rest', item.id, { quantity: 2 })]);
+    assert.equal(first.receipt.totals.sellMinor, unitMinor);
+    assert.equal(rest.receipt.totals.sellMinor, 2 * unitMinor);
+    assert.deepEqual(rest.soldItems[0].item.purchase, item.purchase);
+  }
 });
 
 test('unique purchases have one stable holder claim and cannot be stacked or repeated within the cart', () => {

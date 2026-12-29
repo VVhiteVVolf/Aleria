@@ -30,12 +30,12 @@ export function buildResaleCatalog() {
     description: '<p>Solide, kaltblüterartige Gebrauchsmischlinge aus wechselnden Ankäufen. Kräftige Körper, genügsame Haltung und Eignung für einfache Wagen- oder Hofarbeit stehen im Vordergrund. Die genaue Abstammung ist nicht belegt.</p>',
     features: [{ icon: '*', text: 'Mischling ohne gesichertes Zuchtbuch' }, { icon: '*', text: 'Auswahl aus angekauften Gebrauchspferden' }],
     origin: 'Von Bauern, Fuhrleuten, Söldnern und Reisenden angekauft. Keine eigene Zucht.',
-    priceNote: 'Örtlicher Richtpreis innerhalb des Handelsregisterrahmens „Schlichter Arbeitsgaul“ von 100–600 KT.',
+    priceNote: 'Örtlicher Richtpreis innerhalb des Handelsregisterrahmens „Schlichter Arbeitsgaul“ von 100–500 KT.',
     conditions: 'Ein passendes einzelnes Pferd wird vor der Übergabe ausgewählt und besichtigt. Bekannte Eigenheiten und offene Herkunftsfragen werden genannt.' };
   return { title: 'Zum Schiefen Nagel · Mischlinge', subtitle: 'Günstiger Pferdeankauf und Weiterverkauf', headerIcon: `${RESALE_ART}/signs/schiefer-nagel-schild-v1.png`,
     categories: [{ id: 'angebot', label: 'Mischlinge · laufendes Angebot' }, { id: 'mischling', label: 'Mischlings-Exemplare' }],
     allLabel: 'Alle Mischlinge', searchPlaceholder: 'Name, Wesen oder Erfahrung suchen …', noteTitle: 'Gebrauch statt Zuchtbuch',
     noteText: 'Hier werden ausschließlich angekaufte Mischlinge verkauft. Das laufende Angebot ist nachlieferbar; jedes benannte Pferd existiert nur einmal. Statur und Fellfarbe erlauben keine verlässliche Angabe der Elternrassen.',
     items: [bulk, ...RESALE_HORSES.map(h => createHorseExemplar(h, { artRoot: RESALE_ART, namespace: 'gwynthor-horse-resale',
-      price: { amount: h.price, source: 'Handelsregister · Arbeitsgaul 100–600 KT; ältere oder einfach ausgebildete angekaufte Mischlinge' } }))], footerCards: [] };
+      price: { amount: h.price, source: 'Handelsregister · Arbeitsgaul 100–500 KT; ältere oder einfach ausgebildete angekaufte Mischlinge' } }))], footerCards: [] };
 }

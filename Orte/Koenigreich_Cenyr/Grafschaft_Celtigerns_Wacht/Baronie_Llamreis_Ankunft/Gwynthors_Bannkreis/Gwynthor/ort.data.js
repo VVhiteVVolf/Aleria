@@ -193,7 +193,7 @@
       lehnsherr: "Haus Draig",
       "bekannte familien": "Draig und die ansässigen Vasallenhäuser",
       stände: "Adel, Klerus, Bürgertum, Handwerk und einfache Bevölkerung",
-      einwohnerzahl: "Etwa 30.000",
+      einwohnerzahl: "175.000",
       ritter: "Haus Draig und Vasallen",
       waffenknechte: "Haus Draig und Vasallen",
       ortswache: "Cochllamwyr – bis zu 600 Rotmäntel; Ortswachen im Bannkreis",
@@ -461,7 +461,7 @@
 
     sections: Object.freeze({
       introduction: section(
-        paragraph("Gwynthor ist die Hauptstadt der Grafschaft Celtigerns Wacht und mit etwa 30.000 Einwohnern eine der größten Städte Cenyrs. Zwischen der südlichen Küste, den verzweigten Flussarmen und dem Gebirge im Nordwesten verbindet sie den Sitz des Hauses Draig mit dem wichtigsten Handelshafen des Königreichs."),
+        paragraph("Gwynthor ist die Hauptstadt der Grafschaft Celtigerns Wacht und mit 175.000 Einwohnern eine der größten Städte Cenyrs. Zwischen der südlichen Küste, den verzweigten Flussarmen und dem Gebirge im Nordwesten verbindet sie den Sitz des Hauses Draig mit dem wichtigsten Handelshafen des Königreichs."),
         paragraph("In ihren Mauern laufen gräfliche Verwaltung, Ritteradel, Handwerk, Schifffahrt und Fernhandel zusammen. Alte albische Bauten stehen neben jüngeren cenyrischen Vierteln; über allem wacht der Drachenhort, während sich die Stadt vom Berg bis an die Kais und weit vor ihre jüngeren Tore erstreckt.")
       ),
 
@@ -568,7 +568,7 @@
         list(
           "Der antike Name der Stadt lautet Áinmardh; die alte Fürstenburg wurde Dún Áinmardh genannt.",
           "Gwynthor wuchs aus einer Bergfestung und einer ursprünglich getrennten Hafenstätte zusammen.",
-          "Mit etwa 30.000 Einwohnern zählt Gwynthor zu den größten Städten Cenyrs."
+          "Mit 175.000 Einwohnern zählt Gwynthor zu den größten Städten Cenyrs."
         )
       )
     })

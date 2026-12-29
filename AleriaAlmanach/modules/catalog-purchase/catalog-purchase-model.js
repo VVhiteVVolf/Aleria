@@ -1,3 +1,4 @@
+import { isUniqueTradeItem } from '../scene-trade/scene-trade-state.js';
 import { tradeAccount as account } from '../scene-trade/scene-trade-account.js';
 import { sceneTradeLinePrice } from '../scene-trade/scene-trade-model.js';
 
@@ -7,7 +8,7 @@ const validIndex = value => ['string', 'number'].includes(typeof value) && text(
   && Number.isSafeInteger(Number(value)) && Number(value) >= 0;
 const hasId = value => !!text(value);
 const usableCharacter = record => hasId(record?.id) && record.archived !== true && record.mergeIdentity?.status !== 'merged';
-const uniqueProduct = product => product?.definitionKind === 'unique' || product?.kind === 'unique' || product?.stockPolicy === 'unique';
+export const uniqueProduct = product => !!product && isUniqueTradeItem(product);
 
 /** Match source identities rather than titles, prices, or the rendered row order. */
 export function matchCatalogPurchaseOffers(offers = [], sourceRef = {}) {
@@ -74,10 +75,10 @@ export function resolveCatalogPurchaseSelection(data, saved = {}) {
     actorCharacterId: actor.id };
 }
 
-export function catalogPurchasePreview(input = {}, data = {}) {
+export function catalogPurchasePreview(input = {}, data = {}, accounts = catalogPurchaseAccounts(data, input.actorCharacterId)) {
   const errors = [], quantity = Number(input.quantity ?? 1), merchantId = `module:${data.moduleId || ''}`;
   const product = catalogPurchaseOffers(data.offers, data).find(offer => offer.id === input.productId && offer.listId === merchantId);
-  const accounts = catalogPurchaseAccounts(data, input.actorCharacterId), payer = accounts.find(option => option.key === input.payerKey && option.canDebit);
+  const payer = accounts.find(option => option.key === input.payerKey && option.canDebit);
   const actor = accounts.find(option => option.kind === 'character' && option.id === input.actorCharacterId && option.canDebit);
   // An item destination is internal checkout data. Only an explicit gift asks
   // for another figure; old remembered recipients must never redirect a buy.
@@ -108,7 +109,10 @@ export function catalogPurchasePreview(input = {}, data = {}) {
 
 /** One captured request is submitted/retried by the existing durable submission owner. */
 export function buildCatalogPurchaseCheckout(input, data) {
-  const preview = catalogPurchasePreview(input, data);
+  return checkoutFromPreview(input, data, catalogPurchasePreview(input, data));
+}
+
+export function checkoutFromPreview(input, data, preview) {
   if (preview.errors.length) throw Error(preview.errors[0]);
   const { product, quantity, totalMinor, payer, recipient } = preview;
   return { action: 'catalog-checkout', entryId: data.moduleId, merchantId: `module:${data.moduleId}`, catalogPageIndex: data.pageIndex,

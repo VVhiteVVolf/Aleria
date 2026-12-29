@@ -15,6 +15,8 @@ import { calculateBusiness, projectBusiness } from '../modules/economy-calculato
 import { createOwnedItem, buildOwnedItems } from '../modules/item-register/item-register-model.js';
 import { buildModuleOffers } from '../modules/item-register/item-register-module-catalog.js';
 import { buildModuleOffers as buildServerOffers } from '../../firebase/functions/src/generated/item-register/item-register-module-catalog.js';
+import { findBuiltinTradeModule } from '../../firebase/functions/src/generated/scene-trade/scene-trade-builtins.js';
+import { PREVIOUS_OFFERS } from '../modules/economy-pricing/previous-offers.mjs';
 import { STANDARD_VERSION } from '../modules/item-register/item-register-standard.js';
 import { STANDARD_ITEMS as SERVER_STANDARDS, STANDARD_VERSION as SERVER_VERSION } from '../../firebase/functions/src/generated/item-register/item-register-standard.js';
 const calendar = await readEconomyCalendar(), sections = await readEconomyModuleSources();
@@ -58,7 +60,8 @@ test('every qualifying module receives exactly one final calculation without cha
 test('price review is once-only, source guarded, denomination aware and preserves later author edits', () => {
   const item = { id: 'standard:waffen-rustungen:lanze', title: 'Lanze', priceMin: '1,2', priceMax: '', currencyCode: 'GT', status: 'available' };
   const first = applyVenuePriceReview({ id: 'shop', pages: [{ tradeCatalogPage: true, tradeCatalog: { items: [item] } }] });
-  assert.equal(first.pages[0].tradeCatalog.items[0].priceMin, '150');
+  assert.equal(first.pages[0].tradeCatalog.items[0].priceMin, '25');
+  assert.equal(first.pages[0].tradeCatalog.items[0].priceMax, '50');
   assert.equal(first.pages[0].tradeCatalog.items[0].currencyCode, 'KT');
   assert.equal(applyVenuePriceReview(first), first);
   first.pages[0].tradeCatalog.items[0].priceMin = '1,2'; first.pages[0].tradeCatalog.items[0].currencyCode = 'GT';
@@ -66,11 +69,20 @@ test('price review is once-only, source guarded, denomination aware and preserve
   assert.equal(reviewTradePrice({ ...item, priceMin: '2,2' }).priceMin, '2,2', 'unknown authored amount is not silently replaced');
 });
 
-test('all 50 canonical livestock and horse price bands remain unchanged', async () => {
+test('only the 13 reviewed livestock bands change, horse breeds and trained oxen stay intact', async () => {
   const baseline = JSON.parse(await readFile(new URL('../modules/economy-pricing/sources/prices-before-2026-10-19.json', import.meta.url), 'utf8'));
   const animals = baseline.filter(row => ['Viehmarkt', 'Rossmarkt'].includes(row.source));
   assert.equal(animals.length, 50);
-  for (const old of animals) assert.deepEqual(STANDARD_ITEMS.find(item => item.id === old.id).priceRange, old.price);
+  const revised = {
+    arbeitsgaul: [100, 500], huhn: [1.5, 3], gans: [5, 10], kaninchen: [2, 5], ziege: [12, 28],
+    schaf: [10, 22], schwein: [28, 55], kuh: [50, 100], esel: [45, 85], haushund: [8, 25],
+    'hochland-rind': [100, 220], 'hochland-schaf': [20, 45], 'blaufeder-huhn': [4, 9]
+  };
+  for (const old of animals) {
+    const pair = old.source === 'Viehmarkt' && revised[old.id.split(':').at(-1)];
+    const expected = pair ? { minCopper: pair[0], maxCopper: pair[1] } : old.price;
+    assert.deepEqual(STANDARD_ITEMS.find(item => item.id === old.id).priceRange, expected, old.id);
+  }
 });
 
 test('the server rebuilds exactly the reviewed browser offers from an old stored module', async () => {
@@ -80,6 +92,49 @@ test('the server rebuilds exactly the reviewed browser offers from an old stored
   assert.equal(SERVER_VERSION, STANDARD_VERSION);
   assert.deepEqual(buildServerOffers([raw], SERVER_STANDARDS), buildModuleOffers([applyVenuePriceReview(raw)], STANDARD_ITEMS));
   assert.equal(JSON.stringify(raw), before, 'a purchase lookup never rewrites the stored module');
+});
+
+test('the previous merchant snapshots and the rebuilt shops agree on IDs, prices and revisions', () => {
+  const sources = records.map(row => row.entry).filter(entry => findBuiltinTradeModule(entry.id));
+  const remote = sources.map(entry => findBuiltinTradeModule(entry.id).entry);
+  const local = buildModuleOffers(sources, STANDARD_ITEMS);
+  const digest = offers => offers.map(({ id, sourceRevision, priceRange }) => ({ id, sourceRevision, priceRange }));
+  assert.ok(local.length >= 1000);
+  assert.deepEqual(digest(buildServerOffers(remote, SERVER_STANDARDS)), digest(local));
+  assert.equal(local.filter(offer => PREVIOUS_OFFERS.has(offer.id)).length, 0);
+});
+
+test('both copies of the menu migrate once, without changing custom portions, variants, or unavailable goods', () => {
+  const rows = [
+    { name: 'Lauchbrühe nach Art des Hauses', portion: 'Pro Schüssel', price: '70 Pfennig' },
+    { name: 'Lauchbrühe nach Art des Hauses', portion: 'Pro Kessel', price: '70 Pfennig' },
+    { name: 'Lauchbrühe nach Art des Hauses', portion: 'Pro Schüssel', price: '90 Pfennig' }
+  ];
+  const soup = { id: 'haus-lauchbruehe', title: rows[0].name, priceMin: '8', currencyCode: 'KT' };
+  const entry = { id: 'celtigerns-letzte-rast', economyPriceReview: '2026-10-19-v1', pages: [
+    { goodsTablePage: true, goodsTable: { tables: [{ rows: rows.map(values => ({ values })) }] } },
+    { tradeCatalogPage: true, tradeCatalog: { items: [soup, { ...soup, status: 'unavailable' },
+      { ...soup, priceOptions: [{ price: '8', unit: '1 l', label: 'Kanne' }] }] } }
+  ] };
+  const result = applyVenuePriceReview(entry);
+  assert.equal(applyVenuePriceReview(result), result);
+  assert.deepEqual(result.pages[0].goodsTable.tables[0].rows.map(row => row.values.price), ['2–4 Kupfertaler', '70 Pfennig', '90 Pfennig']);
+  const items = result.pages[1].tradeCatalog.items;
+  assert.deepEqual([items[0].priceMin, items[0].priceMax], ['2', '4']);
+  assert.deepEqual(items.slice(1), entry.pages[1].tradeCatalog.items.slice(1));
+  assert.equal(soup.priceMin, '8');
+  assert.equal(rows[0].price, '70 Pfennig');
+  assert.deepEqual(buildServerOffers([entry], SERVER_STANDARDS), buildModuleOffers([result], STANDARD_ITEMS));
+});
+
+test('a completed October revision never reapplies older prices to an author edit', () => {
+  const item = { id: 'standard:waffen-rustungen:lanze', title: 'Lanze', priceMin: '1200', currencyCode: 'KT' };
+  const entry = { id: 'shop', economyPriceReview: '2026-10-19-v1', pages: [{ tradeCatalogPage: true, tradeCatalog: { items: [item] } }] };
+  assert.equal(applyVenuePriceReview(entry).pages[0].tradeCatalog.items[0].priceMin, '1200');
+  item.priceMin = '150';
+  assert.equal(applyVenuePriceReview(entry).pages[0].tradeCatalog.items[0].priceMin, '25');
+  entry.economyPriceReview = 'future';
+  assert.equal(applyVenuePriceReview(entry), entry);
 });
 
 test('ordinary goods reflect material and portion costs rather than inconsistent copied prices', () => {

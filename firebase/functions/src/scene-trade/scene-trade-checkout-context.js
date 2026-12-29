@@ -2,16 +2,18 @@ import { HttpsError } from 'firebase-functions/v2/https';
 import { readTradeMerchant, readTradeScene } from './scene-trade-context.js';
 
 // Checkout context is a server policy, never a client-supplied permission flag.
-// The catalog entry point deliberately exposes only the module goods register's
-// one-product purchase. Scene carts retain their existing trading behavior.
+// Catalog orders, including baskets, are purchases from one module with a single payer.
 export function tradeCheckoutPolicy(input) {
   if (input.action === 'checkout') return { kind: 'scene', createsComment: true };
   if (input.action !== 'catalog-checkout') throw new HttpsError('invalid-argument', 'Der Handelskontext ist ungültig.');
-  const line = input.lines?.[0];
+  const lines = input.lines, first = lines?.[0];
   if (!input.merchantId?.startsWith('module:') || input.merchantId.length <= 7
-    || input.entryId !== input.merchantId.slice(7) || input.lines?.length !== 1 || line?.direction !== 'buy'
-    || line.priceMode !== 'standard' || !line.recipientKey?.startsWith('character:')) {
-    throw new HttpsError('invalid-argument', 'Ein Direktkauf benötigt genau eine Modulware zum Standardpreis und eine Empfängerfigur.');
+    || input.entryId !== input.merchantId.slice(7) || !Array.isArray(lines) || !lines.length
+    || lines.length > (input.catalogBasket === true ? 20 : 1)
+    || lines.some(line => line?.direction !== 'buy' || line.priceMode !== 'standard'
+      || line.payerKey !== first.payerKey || !line.recipientKey?.startsWith('character:')
+      || (input.catalogBasket === true && line.moduleId !== input.entryId))) {
+    throw new HttpsError('invalid-argument', 'Ein Katalogkauf benötigt Modulwaren zum Standardpreis, eine Kasse und je Ware eine Empfängerfigur.');
   }
   return { kind: 'catalog', createsComment: false };
 }

@@ -40,7 +40,13 @@ export async function openVenueBrowserPreview(name, { entryId, root: checkoutRoo
     await page.waitForFunction(() => !document.documentElement.hasAttribute('data-almanach-loading'));
     return { page, origin: pageUrl.origin, output, errors,
       async openPage(entry, index) {
-        await page.evaluate(({ entry, index }) => { closeModal(); openModal(entry, { pageIndex: index }); }, { entry, index });
+        // Closing the previous book may queue history.go(). Let the archive
+        // finish that navigation before opening the next book.
+        if (await page.locator('#modal-overlay.active').count()) {
+          await page.evaluate(() => closeModal());
+          await page.waitForFunction(() => !history.state?.aleriaArchive?.depth);
+        }
+        await page.evaluate(({ entry, index }) => openModal(entry, { pageIndex: index }), { entry, index });
         await page.locator('#modal-overlay').waitFor({ state: 'visible' });
       },
       async decodeImages(selector) {

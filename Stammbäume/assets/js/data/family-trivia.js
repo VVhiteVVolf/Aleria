@@ -28,6 +28,7 @@ export const REVISED_FAMILY_TRIVIA = [
 ];
 
 export const NEW_FAMILY_TRIVIA = [
+  { id: 'haus-brynfael-chronik-01', houseId: 'haus-brynfael', text: 'Als Leutnant der Cochllamwyr teilt Edric Brynfael die Wachen für den Tordienst in Gwynthor ein. Auch seine Schwester Mabli und sein Vetter Aled tragen die Farben der Stadtwache.' },
   { id: 'haus-clogwyn-chronik-01', houseId: 'haus-clogwyn', text: 'Warum lachen die Ziegen im Wappen der Clogwyn? Ein Fischer aus Morddwr entdeckte eine blinde Passagierin in seinem Boot. Als er die Ziege zu ihrer Gefährtin auf der Klippe zurückbrachte, freuten sich beide so sehr, dass er die Geschichte noch Jahre später erzählte.' },
   { id: 'haus-carn-chronik-01', houseId: 'haus-carn', text: 'Sämtliche Reitpferde der Ritterfürstenfamilie Gafyr und ihrer berittenen Truppen gehen durch die Hände der Carn. Auf Wunsch bilden die Carn das Pferd für seinen künftigen Reiter aus.' },
   { id: 'haus-corn-chronik-01', houseId: 'haus-corn', text: 'Die Beschläge des Alten Horns wurden über die Jahrhunderte immer wieder erneuert. Der Hornkörper, in den heute nur Sir Cadfan Corn blasen darf, stammt noch aus der Gründungszeit.' },

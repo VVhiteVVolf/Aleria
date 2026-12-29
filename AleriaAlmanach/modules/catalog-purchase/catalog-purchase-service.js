@@ -38,7 +38,8 @@ export function createCatalogPurchaseService({ createTradeService = createSceneT
       const context = moduleContext(options), generation = ++loadGeneration, trade = createTradeService();
       const source = await trade.load({ moduleId: context.moduleId });
       const offers = catalogPurchaseOffers(source.offers, context);
-      const data = { ...source, ...context, offers, moduleTitle: offers[0]?.listName || context.moduleId };
+      const moduleOffers = source.offers.filter(offer => offer.listId === context.merchantId && offer.moduleId === context.moduleId);
+      const data = { ...source, ...context, offers, moduleOffers, moduleTitle: offers[0]?.listName || context.moduleId };
       // The existing client binds checkout to the UID read by its load. Keep
       // that client together with its own snapshot even when loads overlap.
       if (generation === loadGeneration) { loaded = data; loadedTrade = trade; }

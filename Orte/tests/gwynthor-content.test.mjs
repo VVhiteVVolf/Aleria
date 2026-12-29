@@ -76,7 +76,10 @@ test("Gwynthor besitzt vollständige, strukturierte Ortsinhalte", async () => {
 test("Gwynthors Infobox und erste Etablissements beruhen auf belegten Angaben", async () => {
   const data = await loadGwynthorData();
 
-  assert.equal(data.structure.einwohnerzahl, "Etwa 30.000");
+  assert.equal(data.structure.einwohnerzahl, "175.000");
+  for (const section of [data.sections.introduction, data.sections.trivia]) {
+    assert.match(JSON.stringify(section), /175\.000 Einwohnern/);
+  }
   assert.equal(data.structure.ortswache, "Cochllamwyr – bis zu 600 Rotmäntel; Ortswachen im Bannkreis");
   assert.equal(data.features.personalitiesCollapsed, true);
   const original = ["Celtigerns Letzte Rast", "Die Lachende Nixe", "Die Krumme Kanne"].map(name => data.merchants.find(merchant => merchant.name === name));

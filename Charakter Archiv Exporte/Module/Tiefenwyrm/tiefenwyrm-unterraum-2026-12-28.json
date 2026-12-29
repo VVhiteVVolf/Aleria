@@ -1,0 +1,174 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-28T09:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Tiefenwyrm",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Tiefenwyrm"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "desc": "Sir Idwal Draigs schwere Kriegskogge aus Gwynthor.",
+      "entries": []
+    },
+    "entry": {
+      "id": "tiefenwyrm-unterraum",
+      "title": "Unterraum",
+      "subtitle": "Vorräte, Reparaturen und Bilge",
+      "type": "Schiff",
+      "category": "Tiefenwyrm",
+      "image": "./assets/tiefenwyrm/scenes/proviant-v1.png",
+      "previewImage": "./assets/tiefenwyrm/scenes/proviant-v1.png",
+      "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "stamp": "Tiefenwyrm · Unterraum",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Wasser und Proviant",
+          "commentThreadKey": "proviant",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/proviant-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Unter der Ladeluke hängen die Taljen still, bis jemand oben am Tau zieht. Seitlich stehen die Wasserfässer zwischen Keilen. Getreidesäcke und Schiffszwieback liegen auf Rosten über den feuchten Planken.</p><p>Angus misst die Ausgabe ab, Llewarch vergleicht sie mit dem Bestand. An einem Fass zieht sich ein nasser Streifen bis unter den untersten Reifen. Sindre würde keinen Tropfen davon einfach versickern lassen.</p><p><strong>Hier anzutreffen</strong> · Angus Lònan, Llewarch Tonnarth, Murdo Marlòn</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Asegellast\">Segellast und Werkbank</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Unterraum · Wasser und Proviant",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Wasser und Proviant",
+          "sessionEmptyText": "Ist beim Schöpfen etwas übergelaufen oder gibt eine Daube nach?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--angus-lonan",
+              "role": "Proviantmeister"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "Wrp54tDjahx8Re77rweq",
+              "role": "Quartiermeister"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--murdo-marlon",
+              "role": "Schiffskoch"
+            }
+          ],
+          "sessionCast": [
+            "tiefenwyrm--angus-lonan",
+            "Wrp54tDjahx8Re77rweq",
+            "tiefenwyrm--murdo-marlon"
+          ],
+          "enableComments": true,
+          "sessionHint": "Ist beim Schöpfen etwas übergelaufen oder gibt eine Daube nach?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Segellast und Werkbank",
+          "commentThreadKey": "segellast",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/segellast-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 71%",
+          "imageTall": true,
+          "sessionIntro": "<p>Unter dem Gitter erkennt man selbst einen feinen Riss im Segeltuch. Sindre lässt die guten Bahnen verschnüren und die schadhaften auf dem Werktisch ausbreiten. Ein Satz Blöcke hängt nach Größe geordnet an der Wand.</p><p>Neben Schlägel und Kalfateisen ist Platz für eine zweite Hand. Wird oben ein Ersatzfall verlangt, muss hier jemand das richtige Tau aus den Buchten heben und bis zur Luke durchreichen.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Llewarch Tonnarth, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Wasser und Proviant</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Abilge\">Bilge und Lenzpumpe</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Unterraum · Segellast und Werkbank",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Segellast und Werkbank",
+          "sessionEmptyText": "Welches Stück lässt sich noch flicken, und wofür muss das letzte gute Tuch herhalten?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--sindre-brandstolz",
+              "role": "Bootsmann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "Wrp54tDjahx8Re77rweq",
+              "role": "Quartiermeister"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "UGyqVN0iIIHlrLeQaMT6",
+              "role": "Knappe zur See"
+            }
+          ],
+          "sessionCast": [
+            "tiefenwyrm--sindre-brandstolz",
+            "Wrp54tDjahx8Re77rweq",
+            "UGyqVN0iIIHlrLeQaMT6"
+          ],
+          "enableComments": true,
+          "sessionHint": "Welches Stück lässt sich noch flicken, und wofür muss das letzte gute Tuch herhalten?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Bilge und Lenzpumpe",
+          "commentThreadKey": "bilge",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/bilge-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 33%",
+          "imageTall": true,
+          "sessionIntro": "<p>Unter der letzten Leiter bleibt gerade genug Platz, um sich am Pumpenhebel vorbeizudrehen. Ein schmaler Steg trennt die beiden Reihen Ballaststeine. Durch die offene Bodenplanke glänzt das Wasser über dem Kiel.</p><p>Hier unten hört man die See durch das Holz. Ein dumpfer Schlag kann ein Stein sein, der sich gelöst hat. Wer mit der Geschichte vom schlafenden Wyrm aufgewachsen ist, lauscht beim zweiten Mal ein wenig länger.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Llewarch Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Asegellast\">Segellast und Werkbank</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Unterraum · Bilge und Lenzpumpe",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Bilge und Lenzpumpe",
+          "sessionEmptyText": "Hältst du die Laterne tiefer oder rufst du jemanden an die Pumpe?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--sindre-brandstolz",
+              "role": "Bootsmann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "Wrp54tDjahx8Re77rweq",
+              "role": "Quartiermeister"
+            }
+          ],
+          "sessionCast": [
+            "tiefenwyrm--sindre-brandstolz",
+            "Wrp54tDjahx8Re77rweq"
+          ],
+          "enableComments": true,
+          "sessionHint": "Hältst du die Laterne tiefer oder rufst du jemanden an die Pumpe?"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,29 @@
+.grossstadt-template a.place-trade-link:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  min-height: 44px;
+  width: fit-content;
+  max-width: 100%;
+  justify-self: start;
+  margin: .4rem 0 .65rem;
+  padding: .5rem 1.4rem;
+  border: 1px solid #a47737;
+  border-radius: 4px;
+  color: #492d16;
+  background: var(--hb-button, #ebd5ab);
+  font: bold 1rem/1.3 var(--handbook-display, Georgia);
+  text-decoration: none;
+  text-shadow: none;
+}
+.grossstadt-template .place-trade-link::before {
+  content: "";
+  flex: 0 0 1.65rem;
+  height: 1.65rem;
+  background: url("/AleriaAlmanach/public/assets/archive-handbook/werkzeuge/coin-v1.webp") center / contain no-repeat;
+}
+.grossstadt-template a.place-trade-link:is(:hover, :focus-visible) {
+  outline: 2px solid #985618;
+  outline-offset: 2px;
+}

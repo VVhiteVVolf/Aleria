@@ -122,7 +122,12 @@ test('a challenge refreshes only the still-open reward picker after demand loadi
     fields.set('[data-director-approval]', {
       closest: selector => selector === '[data-director-option]' ? directorOption : null
     });
-    const root = { dataset: {}, querySelector(selector) { if (!fields.has(selector)) fields.set(selector, {}); return fields.get(selector); } };
+    const panels = [{ scrollTop: 64 }, { scrollTop: 32 }];
+    const root = {
+      dataset: {},
+      querySelector(selector) { if (!fields.has(selector)) fields.set(selector, {}); return fields.get(selector); },
+      querySelectorAll(selector) { return selector === '.herausforderung-card, .herausforderung-body' ? panels : []; }
+    };
     const context = vm.createContext({ console, Map, crypto, SCENE_ELEMENT_TYPES, submitting: false, activeThreadId: '', editingComment: null, draftApproaches: [],
       draftAudience: {}, draftTargetActor: {}, dialogCombatContext: {}, draftCombatBound: false, operationId: '', submittedDraft: '',
       getCurrentCommentThread: () => ({ kind: 'session' }), getCurrentCommentThreadId: () => 'scene', getCachedCommentsForThread: () => [], getAvailableCommentCharacters: () => [],
@@ -133,6 +138,7 @@ test('a challenge refreshes only the still-open reward picker after demand loadi
       requestItemRegister: () => wait.promise, refreshHerausforderungRewardTemplates: node => refreshed.push(node), setHerausforderungStatus: message => statuses.push(message) });
     vm.runInContext(source.slice(source.indexOf('function openDialog('), source.indexOf('function addApproach(')), context);
     context.openDialog();
+    assert.deepEqual(panels.map(panel => panel.scrollTop), [0, 0]);
     assert.equal(directorOption.hidden, true);
     const title = root.querySelector('[data-herausforderung-field="title"]'); title.value = 'Mein laufender Entwurf';
     if (closeBeforeReady) context.closeDialog();

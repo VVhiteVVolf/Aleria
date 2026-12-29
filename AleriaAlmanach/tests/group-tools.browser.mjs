@@ -55,6 +55,32 @@ try {
     && node.getBoundingClientRect().right<=innerWidth+1),selector);
   for (const [width,height] of [[1440,940],[390,844],[320,720],[844,390]]) {
     await page.setViewportSize({width,height});
+    await page.evaluate(()=>openCharProfile('one'));
+    await q('#cp-name').fill('Entwurf');
+    await q('[data-char-profile-action="compare"]').click();
+    await q('.character-comparison table').waitFor();
+    await q('[data-find]').fill('Bela');
+    await q('[data-add="two"]').click();
+    await page.locator('.character-comparison th[scope="col"]').nth(2).waitFor();
+    await checkWidth('.character-comparison');
+    await preview.capture('vergleich-'+width);
+    await q('.character-comparison select').selectOption({label:'Attribute'});
+    assert.match(await q('.cc-sheet').textContent(),/Kraft1214/);
+    await q('.cc-tools input[type=checkbox]').check();
+    assert.equal(await page.locator('.cc-sheet td.cc-best').count(),1);
+    await q('.character-comparison select').selectOption({label:'Ausrüstung'});
+    assert.match(await q('.cc-sheet').textContent(),/KurzschwertLangbogen/);
+    await q('.character-comparison select').selectOption({label:'Fertigkeiten'});
+    await q('[data-search]').fill('Akrobatik');
+    assert.match(await q('.cc-sheet').textContent(),/Akrobatik/);
+    await q('[data-find]').fill('Cara');
+    await q('[data-add="three"]').click();
+    await q('[data-remove="three"]').click();
+    await page.keyboard.press('Escape');
+    await q('.character-comparison').waitFor({state:'detached'});
+    assert.equal(await q('#cp-name').inputValue(),'Entwurf');
+    await q('#cp-name').fill('Aron');
+    await page.evaluate(()=>closeCharProfile());
     db=game();
     const history=[...db.data].filter(([key,v])=>key.startsWith('comments/')&&v.entryId===entryId).map(([id,v])=>({...v,id}));
     await page.evaluate(async ({entryId,history,people})=>{

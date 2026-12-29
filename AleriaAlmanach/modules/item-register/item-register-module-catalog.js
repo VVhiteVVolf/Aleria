@@ -1,6 +1,6 @@
 import { searchText } from './item-register-model.js?v=20261006-regional-equipment-v2';
 import { parsePrice } from './item-register-money.js?v=20260919-shop-v1';
-import { applyVenuePriceReview } from '../economy-pricing/price-review-model.mjs?v=20261019-prices-v1';
+import { applyVenuePriceReview } from '../economy-pricing/price-review-model.mjs?v=20261228-cenyr-v2';
 import { normalizeItemDefinition, itemDefinitionContent } from '../item-definitions/item-definition-model.js';
 import { itemDefinitionRegistry } from '../item-definitions/item-definition-registry.js';
 

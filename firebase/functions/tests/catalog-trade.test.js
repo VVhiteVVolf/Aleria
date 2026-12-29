@@ -24,6 +24,27 @@ async function rejectsWithoutWrites(db, input, pattern) {
   assert.deepEqual([...db.data], before);
 }
 
+test('catalog basket debits one wallet once and delivers distinct goods atomically', async () => {
+  const entry = catalogEntry();
+  entry.pages[0].tradeCatalog.items.push({ id:'ink', title:'Tinte', priceMin:'2', priceMax:'2', currencyCode:'KT', unit:'Glas' });
+  const input = catalogRequest(entry, {catalogBasket:true});
+  const other = buildModuleOffers([entry], STANDARD_ITEMS)[1];
+  input.lines.push({ ...input.lines[0], id:'second', recipientKey:'character:gawain', productId:other.id,
+    sourceRevision:other.sourceRevision, expectedTotalMinor:Math.round(other.priceRange.minCopper * 100) });
+  const db = seed(entry);
+  for (const patch of [{payerKey:'character:ylva'},{priceMode:'agreed'}, {direction:'sell'}, {moduleId:'other'}, {expectedTotalMinor:1}]) {
+    const bad = structuredClone(input);
+    Object.assign(bad.lines[1],patch);
+    await rejectsWithoutWrites(db,bad);
+  }
+  const {receipt} = await commitSceneTradeOperation(db,auth,input);
+  assert.equal(receipt.lines.length,2);
+  assert.equal(receipt.totals.buyMinor,301);
+  await commitSceneTradeOperation(db,auth,input);
+  for (const id of ['gawain','ylva']) assert.equal(db.data.get('characters/'+id).inventory.items.length,1);
+  assert.equal(rows(db,'comments').length,0);
+});
+
 test('catalog gift converts gold change exactly, preserves all profiles and merchant purse, and creates no scene event', async () => {
   const db = seed(), before = structuredClone([...db.data]);
   const response = await commitSceneTradeOperation(db, auth, catalogRequest());

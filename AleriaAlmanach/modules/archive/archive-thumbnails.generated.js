@@ -43,6 +43,7 @@ const ARCHIVE_THUMBNAIL_PATHS = Object.freeze({
   "/iconordner/reitericons/weltpfade/void.png": "./modules/archive/thumbnails/weltpfade-void.webp?v=2c6d28eee1cb",
   "/iconordner/reitericons/weltpfade/werke.png": "./modules/archive/thumbnails/weltpfade-werke.webp?v=4e504c1e9005",
   "/iconordner/etablissemant icons/landkarteicon.png": "./modules/archive/thumbnails/etablissemant-icons-landkarteicon.webp?v=d2d8e7f50b2b",
+  "/aleriaalmanach/assets/tiefenwyrm/icons/mobile-orte-v1.png": "./modules/archive/thumbnails/tiefenwyrm-icons-mobile-orte-v1.webp?v=41883b1ca55c",
   "/aleriaalmanach/assets/gwniwr/aussenansicht.png": "./modules/archive/thumbnails/gwniwr-aussenansicht.webp?v=2163455538d5",
   "/aleriaalmanach/assets/goettliche-eleganz/aussenansicht.png": "./modules/archive/thumbnails/goettliche-eleganz-aussenansicht.webp?v=4f12156dd323",
   "/aleriaalmanach/assets/maerllys/szenen/aussenansicht.png": "./modules/archive/thumbnails/maerllys-szenen-aussenansicht.webp?v=b853d5adbf0e",

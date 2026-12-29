@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { openVenueBrowserPreview } from './support/venue-browser-preview.mjs';
 import { evaluateVenueScope } from '../modules/economy-calculator/economy-venue-scope.mjs';
 const legacy = JSON.parse(await readFile(new URL('../modules/economy-calculator/sources/public-shop-modules-2026-10-19.json', import.meta.url), 'utf8'));
-const preview = await openVenueBrowserPreview('economy-venues'), { page } = preview;
+const preview = await openVenueBrowserPreview('economy-venues', { localOnly: true }), { page } = preview;
 try {
   await page.evaluate(records => {
     const payload = readLocalModuleStorePayload();
@@ -12,7 +12,7 @@ try {
   }, legacy.records);
   const records = await page.evaluate(() => getValidSections().flatMap(section => section.entries.map(entry => ({ section: { tab: section.tab, path: section.path }, entry }))));
   const shops = records.filter(({ entry, section }) => evaluateVenueScope(entry, section).eligible);
-  assert.equal(shops.length, 15);
+  assert.equal(shops.length, 33);
   for (const { entry, section } of records) {
     const calculators = entry.pages?.filter(page => page.economyCalculationPage) || [];
     assert.equal(calculators.length, evaluateVenueScope(entry, section).eligible ? 1 : 0, entry.title);
@@ -35,7 +35,7 @@ try {
       checks.push({ layout, id: entry.id, workers: entry.pages.at(-1).economyCalculation.scenario.workers.length, ...width });
     }
   }
-  await page.goto(`${preview.origin}/AleriaAlmanach/docs/economy/price-review-2026-10-19.html`);
+  await page.goto(`${preview.origin}/AleriaAlmanach/docs/economy/price-review-2026-12-28.html`);
   await page.locator('select[data-decision]').selectOption('angepasst');
   const changed = await page.locator('[data-row]:visible').count();
   assert.ok(changed >= 47);

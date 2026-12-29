@@ -5729,7 +5729,7 @@
                 "priceOptions": [],
                 "conditionsTitle": "Vor der Übergabe",
                 "attributes": [],
-                "priceMin": "480",
+                "priceMin": "60",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -5777,7 +5777,7 @@
                 "priceOptions": [],
                 "conditionsTitle": "Vor der Übergabe",
                 "attributes": [],
-                "priceMin": "145",
+                "priceMin": "18",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -5825,7 +5825,7 @@
                 "priceOptions": [],
                 "conditionsTitle": "Vor der Übergabe",
                 "attributes": [],
-                "priceMin": "55",
+                "priceMin": "7",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -6086,7 +6086,7 @@
             "noteText": "Gwenia stellt die bestellten Laibe für die Küche der Burg beiseite. Peren packt das hart gebackene Brot für die Reise in Leinen.",
             "items": [
               {
-                "priceMin": "2",
+                "priceMin": "0,32",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",
@@ -6134,7 +6134,7 @@
                 ]
               },
               {
-                "priceMin": "2",
+                "priceMin": "0,3",
                 "priceMax": "",
                 "currencyCode": "KT",
                 "currencyLabel": "Kupfertaler",

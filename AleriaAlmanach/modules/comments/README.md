@@ -402,6 +402,25 @@ Online-Beiträge ohne Verfasserfeld.
 
 ## Kampfdaten am Beitrag
 
+Ein Klick auf den Namen oder das Porträt öffnet den Szenenbogen aus
+`speaker-profile/speaker-profile.js`. Die Übersicht zeigt die sechs Attribute
+mit ihren wirksamen Werten und Modifikatoren. Inventar und Arsenal sind
+durchsuchbare Leseansichten desselben Szenenstands. Suchbegriffe, Gruppenfilter
+und offene Einträge gehören zum jeweiligen Reiter und verfallen beim Schließen.
+Unter dem Porträt öffnet „Charakterprofil öffnen“ (schmal „Profil“) die
+vollständige Akte. Zauberwirker sehen ihr verbleibendes Mana direkt unter
+den Lebenspunkten. Beide Leisten bleiben auf allen drei Seiten sichtbar,
+solange der Kopf des Bogens im Blick ist.
+Kreaturen führen zum Kreaturenbogen.
+Fremdstimmen und verdeckte Aktionen bieten keinen Einstieg in die Akte.
+
+`comments-combat-scene-sheet.js` verbindet beide Einstiege mit dem
+aktuellen Szenenstand. Die Quellen-ID bestimmt den Bogen, die Instanz-ID
+den Akteur im Kommentarthread. Beim Nachladen bleiben offene Abschnitte
+und die Leseposition erhalten. Das Öffnen benötigt keinen Archivabruf.
+Die Browserprüfungen stehen in `tests/speaker-profile.browser.mjs` und
+`tests/combat-scene-profile.browser.mjs`.
+
 Der Schwertknopf am Porträt öffnet die breite Kampfleiste mit Lebenspunkten,
 Kampfwerten, Aktionsvorräten und Szenenzuständen. Arsenal, Attribute und
 Fertigkeiten lassen sich bei vorhandenen Einträgen aufklappen. Der Knopf

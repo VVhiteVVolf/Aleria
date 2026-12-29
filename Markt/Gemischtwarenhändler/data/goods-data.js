@@ -36,7 +36,7 @@ window.GOODS_DATA = {
     ['leinentasche', 'Leinentasche', 'Ausrüstung', '1 Stück', 'Grober Stoffbeutel mit Trägern.', 2, [6, 4, 9, 8, 8, 10], ['Beutel', 'Leinen', 'Tragen']],
     ["holzloeffel","Holzlöffel","Küchengerät","1 Stück","Einfacher geschnitzter Löffel.",0.4,[4,5,10,10,7,10],["Holz","Essen","Einfach"]],
     ["tonbecher","Tonbecher","Geschirr","1 Stück","Schlichter Becher aus gebranntem Ton.",0.3,[4,5,8,10,5,10],["Ton","Becher","Alltag"]],
-    ['holzschuessel', 'Holzschüssel', 'Geschirr', '1 Stück', 'Runde Schüssel aus Eichenholz.', 2, [5, 7, 7, 10, 6, 10], ['Holz', 'Schale', 'Eiche']],
+    ['holzschuessel', 'Holzschüssel', 'Geschirr', '1 Stück', 'Runde Schüssel aus Eichenholz.', [0.5, 0.8], [5, 7, 7, 10, 6, 10], ['Holz', 'Schale', 'Eiche']],
     ["trinkschlauch-klein","Trinkschlauch (klein)","Behälter","1 Stück","Fassungsvermögen 0,5 L, gut für Wein oder Wasser.",1.5,[6,5,9,8,9,10],["Behälter","Leder","Trinken"]],
     ['leinenband', 'Leinenband (5m)', 'Verbrauchsgut', '1 Rolle', 'Vielseitiges Stoffband, zum Binden, Verpacken oder Versorgen.', 1, [6, 4, 10, 8, 8, 10], ['Leinen', 'Binden', 'Rolle']],
     ['pergamentrolle', 'Pergamentrolle (leer)', 'Schreibmaterial', '1 Stück', 'Für Aufzeichnungen, Verträge oder Karten.', 3, [6, 4, 8, 8, 7, 9], ['Pergament', 'Vertrag', 'Schreiben']],
@@ -54,7 +54,7 @@ window.GOODS_DATA = {
     ["lederflicken","Lederflicken","Werkstoff","1 Stück","Kleines Lederstück zum Reparieren.",0.5,[5,6,10,7,8,10],["Leder","Reparatur","Werkstoff"]],
     ['holznadelspiel', 'Holznadelspiel', 'Handwerk', '1 Set', 'Vier Nadeln für das Stricken von Socken.', 4, [5, 5, 9, 8, 5, 8], ['Stricken', 'Handwerk', 'Holz']],
     ["tonlampe","Tonlampe","Lichtquelle","1 Stück","Öllampe aus Ton mit Dochtöffnung.",2,[7,5,7,8,7,8],["Lampe","Ton","Öl"]],
-    ['reisepaket-klein', 'Reisepaket (klein)', 'Proviantpaket', '1 Paket', 'Tuchbündel mit Seife, Löffel, Brot und Wasser.', 12, [8, 4, 6, 8, 10, 7], ['Reise', 'Paket', 'Grundbedarf']],
+    ['reisepaket-klein', 'Reisepaket (klein)', 'Proviantpaket', '1 Paket', 'Tuchbündel mit Seife, Löffel, Brot und Wasser.', [2, 3], [8, 4, 6, 8, 10, 7], ['Reise', 'Paket', 'Grundbedarf']],
     ['holzstab', 'Holzstab (1m)', 'Ausrüstung', '1 Stück', 'Stabiler Wanderstab oder einfache Tragehilfe.', 3, [6, 6, 7, 4, 8, 10], ['Wanderstab', 'Holz', 'Tragehilfe']]
   ].map(([id, name, category, unit, desc, price, stats, tags]) => ({
     id,

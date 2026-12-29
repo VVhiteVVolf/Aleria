@@ -51,6 +51,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "speisen",
     "unit": "Halbes Huhn",
     "range": [
+      2.5,
+      3.5
+    ],
+    "previousRange": [
       4.5,
       4.5
     ]
@@ -283,6 +287,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "unit": "",
     "range": [
       100,
+      500
+    ],
+    "previousRange": [
+      100,
       600
     ]
   },
@@ -293,6 +301,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      1.5,
+      3
+    ],
+    "previousRange": [
       4,
       8
     ]
@@ -304,6 +316,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      5,
+      10
+    ],
+    "previousRange": [
       8,
       15
     ]
@@ -315,6 +331,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      2,
+      5
+    ],
+    "previousRange": [
       10,
       20
     ]
@@ -326,6 +346,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      12,
+      28
+    ],
+    "previousRange": [
       40,
       100
     ]
@@ -337,6 +361,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      10,
+      22
+    ],
+    "previousRange": [
       80,
       140
     ]
@@ -348,6 +376,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      28,
+      55
+    ],
+    "previousRange": [
       60,
       130
     ]
@@ -359,6 +391,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      50,
+      100
+    ],
+    "previousRange": [
       100,
       200
     ]
@@ -370,6 +406,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      45,
+      85
+    ],
+    "previousRange": [
       70,
       120
     ]
@@ -392,6 +432,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      8,
+      25
+    ],
+    "previousRange": [
       30,
       100
     ]
@@ -425,6 +469,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      100,
+      220
+    ],
+    "previousRange": [
       200,
       400
     ]
@@ -436,6 +484,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      20,
+      45
+    ],
+    "previousRange": [
       80,
       200
     ]
@@ -447,6 +499,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "vieh",
     "unit": "",
     "range": [
+      4,
+      9
+    ],
+    "previousRange": [
       10,
       20
     ]
@@ -2009,6 +2065,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "werkzeuge",
     "unit": "1 Stück",
     "range": [
+      0.5,
+      0.8
+    ],
+    "previousRange": [
       2,
       2
     ]
@@ -2207,6 +2267,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "speisen",
     "unit": "1 Paket",
     "range": [
+      2,
+      3
+    ],
+    "previousRange": [
       12,
       12
     ]
@@ -2229,6 +2293,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      75,
+      120
+    ],
+    "previousRange": [
       500,
       500
     ]
@@ -2240,6 +2308,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      75,
+      120
+    ],
+    "previousRange": [
       1000,
       1000
     ]
@@ -2251,6 +2323,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      35,
+      65
+    ],
+    "previousRange": [
       350,
       350
     ]
@@ -2262,6 +2338,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      35,
+      65
+    ],
+    "previousRange": [
       150,
       150
     ]
@@ -2273,6 +2353,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      40,
+      80
+    ],
+    "previousRange": [
       450,
       450
     ]
@@ -2284,6 +2368,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      4,
+      10
+    ],
+    "previousRange": [
       25,
       25
     ]
@@ -2295,6 +2383,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      180,
+      360
+    ],
+    "previousRange": [
       2000,
       5000
     ]
@@ -2306,6 +2398,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      55,
+      105
+    ],
+    "previousRange": [
       500,
       800
     ]
@@ -2317,6 +2413,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      120,
+      200
+    ],
+    "previousRange": [
       400,
       400
     ]
@@ -2328,6 +2428,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      28,
+      55
+    ],
+    "previousRange": [
       300,
       300
     ]
@@ -2339,6 +2443,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      75,
+      135
+    ],
+    "previousRange": [
       650,
       650
     ]
@@ -2350,6 +2458,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      45,
+      85
+    ],
+    "previousRange": [
       400,
       400
     ]
@@ -2361,6 +2473,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      25,
+      50
+    ],
+    "previousRange": [
       150,
       150
     ]
@@ -2372,6 +2488,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      25,
+      40
+    ],
+    "previousRange": [
       100,
       100
     ]
@@ -2383,6 +2503,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      40,
+      70
+    ],
+    "previousRange": [
       200,
       200
     ]
@@ -2394,6 +2518,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      90,
+      160
+    ],
+    "previousRange": [
       500,
       500
     ]
@@ -2405,6 +2533,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      65,
+      110
+    ],
+    "previousRange": [
       500,
       500
     ]
@@ -2416,6 +2548,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      120,
+      200
+    ],
+    "previousRange": [
       800,
       800
     ]
@@ -2427,6 +2563,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      25,
+      45
+    ],
+    "previousRange": [
       50,
       50
     ]
@@ -2438,6 +2578,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      300,
+      550
+    ],
+    "previousRange": [
       1000,
       1000
     ]
@@ -2449,6 +2593,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      420,
+      750
+    ],
+    "previousRange": [
       2000,
       2000
     ]
@@ -2460,6 +2608,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      250,
+      450
+    ],
+    "previousRange": [
       1200,
       1200
     ]
@@ -2471,6 +2623,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      1200,
+      3000
+    ],
+    "previousRange": [
       5000,
       40000
     ]
@@ -2482,6 +2638,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      60,
+      120
+    ],
+    "previousRange": [
       300,
       300
     ]
@@ -2493,6 +2653,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      160,
+      280
+    ],
+    "previousRange": [
       600,
       600
     ]
@@ -2504,6 +2668,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      500,
+      850
+    ],
+    "previousRange": [
       2000,
       5000
     ]
@@ -2515,6 +2683,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      450,
+      750
+    ],
+    "previousRange": [
       2000,
       5000
     ]
@@ -2526,6 +2698,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      2000,
+      5000
+    ],
+    "previousRange": [
       5000,
       50000
     ]
@@ -2537,6 +2713,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      400,
+      950
+    ],
+    "previousRange": [
       1000,
       10000
     ]
@@ -2548,6 +2728,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      55,
+      95
+    ],
+    "previousRange": [
       100,
       100
     ]
@@ -2559,6 +2743,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      15,
+      25
+    ],
+    "previousRange": [
       30,
       30
     ]
@@ -2570,6 +2758,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      28,
+      50
+    ],
+    "previousRange": [
       100,
       100
     ]
@@ -2581,6 +2773,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      40,
+      70
+    ],
+    "previousRange": [
       80,
       80
     ]
@@ -2592,6 +2788,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      12,
+      24
+    ],
+    "previousRange": [
       30,
       30
     ]
@@ -2603,6 +2803,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "ruestungen",
     "unit": "",
     "range": [
+      38,
+      70
+    ],
+    "previousRange": [
       100,
       100
     ]
@@ -2614,6 +2818,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      24,
+      45
+    ],
+    "previousRange": [
       250,
       250
     ]
@@ -2625,6 +2833,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      90,
+      160
+    ],
+    "previousRange": [
       650,
       650
     ]
@@ -2636,6 +2848,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      120,
+      220
+    ],
+    "previousRange": [
       850,
       850
     ]
@@ -2647,6 +2863,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      85,
+      155
+    ],
+    "previousRange": [
       500,
       500
     ]
@@ -2658,6 +2878,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      12,
+      22
+    ],
+    "previousRange": [
       80,
       80
     ]
@@ -2669,6 +2893,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      45,
+      80
+    ],
+    "previousRange": [
       250,
       250
     ]
@@ -2680,6 +2908,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      22,
+      42
+    ],
+    "previousRange": [
       140,
       140
     ]
@@ -2691,6 +2923,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      45,
+      85
+    ],
+    "previousRange": [
       250,
       250
     ]
@@ -2702,6 +2938,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      16,
+      30
+    ],
+    "previousRange": [
       160,
       160
     ]
@@ -2713,6 +2953,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      25,
+      50
+    ],
+    "previousRange": [
       220,
       220
     ]
@@ -2724,6 +2968,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      40,
+      75
+    ],
+    "previousRange": [
       400,
       400
     ]
@@ -2735,6 +2983,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      50,
+      95
+    ],
+    "previousRange": [
       450,
       450
     ]
@@ -2746,6 +2998,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      12,
+      25
+    ],
+    "previousRange": [
       100,
       100
     ]
@@ -2757,6 +3013,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      60,
+      105
+    ],
+    "previousRange": [
       550,
       550
     ]
@@ -2768,6 +3028,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      50,
+      95
+    ],
+    "previousRange": [
       500,
       500
     ]
@@ -2779,6 +3043,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      25,
+      50
+    ],
+    "previousRange": [
       180,
       180
     ]
@@ -2790,6 +3058,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      6,
+      14
+    ],
+    "previousRange": [
       30,
       30
     ]
@@ -2801,6 +3073,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      240,
+      400
+    ],
+    "previousRange": [
       800,
       800
     ]
@@ -2812,6 +3088,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      180,
+      330
+    ],
+    "previousRange": [
       650,
       650
     ]
@@ -2823,6 +3103,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      15,
+      35
+    ],
+    "previousRange": [
       100,
       100
     ]
@@ -2834,6 +3118,10 @@ export const STANDARD_PRICE_REFERENCE = [
     "category": "waffen",
     "unit": "",
     "range": [
+      2,
+      6
+    ],
+    "previousRange": [
       20,
       20
     ]
