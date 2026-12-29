@@ -1,0 +1,500 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-28T00:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Gwynthor",
+      "tab": "Gruppen",
+      "path": [
+        "Cenyr",
+        "Celtigerns Wacht",
+        "Gwynthor"
+      ],
+      "iconUrl": "../Stammbäume/assets/images/regions/gwynthor.png",
+      "desc": "Die Gemeinschaften und städtischen Dienste von Gwynthor."
+    },
+    "entry": {
+      "id": "gwynthor-stadtwache",
+      "title": "Cochllamwyr · Stadtwache von Gwynthor",
+      "subtitle": "Die Rotmäntel an Llamreis Toren",
+      "type": "Stadtwache",
+      "category": "Cenyr · Celtigerns Wacht · Gwynthor",
+      "symbol": "../Stammbäume/assets/images/regions/gwynthor.png",
+      "image": "./public/assets/gwynthor-stadtorte/nordtor-bruecke-v1.webp",
+      "previewImage": "./public/assets/gwynthor-stadtorte/nordtor-bruecke-v1.webp",
+      "stamp": "GWYNTHOR · STADTWACHE",
+      "icon": "♜",
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [
+        "person--haus-gafyr--ferydnand-gafyr",
+        "person--gwynthor-stadtwache--edric-brynfael",
+        "person--glynmor--person-f1b4fd4f",
+        "person--haus-brynfael--mabli-brynfael",
+        "person--haus-brynfael--aled-brynfael"
+      ],
+      "pages": [
+        {
+          "pageTitle": "I. — Die Rotmäntel von Gwynthor",
+          "commentThreadKey": "cochllamwyr-stadt",
+          "image": "./public/assets/gwynthor-stadtorte/nordtor-bruecke-v1.webp",
+          "imageWidth": 38,
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "description": "<p>Wer von Norden über die steinerne Brücke nach Gwynthor kommt, sieht die roten Mäntel der Wachen schon vor den eisenbeschlagenen Torflügeln. Auf ihren Schilden erhebt sich ein goldener Drache über der Burg und den Wellen der Stadt.</p><p>Die <strong>Cochllamwyr</strong> tragen auch den Namen <strong>Llamreis Garde</strong>. Llamrei, der zweite Sohn Celtigerns, stellte die erste Wache aus Veteranen des Krieges gegen die Norrnaigh zusammen. Ihre Nachkommen führten den Dienst fort.</p><p>Heute schützen bis zu sechshundert Rotmäntel Gwynthor. Ihre Aufgabe ist die Verteidigung der Stadt. Sie wachen an den Toren, begleiten den Betrieb auf den Märkten und gehen an den Kais und in den Straßen Streife.</p>",
+          "stats": [
+            [
+              "Dienst",
+              "Stadtwache von Gwynthor"
+            ],
+            [
+              "Beiname",
+              "Rotmäntel · Llamreis Garde"
+            ],
+            [
+              "Kommandant",
+              "Ferydnand Gafyr"
+            ]
+          ],
+          "commentSequence": []
+        },
+        {
+          "pageTitle": "II. — Am Stadttor",
+          "commentThreadKey": "cochllamwyr-tor",
+          "image": "./public/assets/gwynthor-stadtorte/osttor-brunnenplatz-v2.webp",
+          "imageWidth": 38,
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "description": "<p>Zwischen Brunnen und Torbrücke warten Fuhrleute, Reisende und ihre Begleiter. Hier teilt <strong>Leutnant Edric Brynfael</strong> die Wachen ein. Über besondere Vorfälle berichtet er seinem Hauptmann.</p><p>Wenn zwei Reisende dieselbe Begebenheit verschieden schildern, lässt Edric sich von beiden den Weg durch die Stadt beschreiben. Oft genügt die Frage, an welchem Brunnen sie abgebogen sind. Er hebt eine Braue und wartet, wer zuerst die Stille bricht.</p><p>Auch in der eigenen Familie treffen sich unterschiedliche Dienste. Edrics Schwester Mabli und ihr Vetter Aled tragen den roten Mantel. Edrics Vater Brynmor und sein Bruder Gethin tragen als Waffenknechte der Draig den schwarzen Drachen auf der Brust.</p>",
+          "stats": [
+            [
+              "Tordienst",
+              "Edric Brynfael"
+            ],
+            [
+              "Dienstgrad",
+              "Leutnant der Cochllamwyr"
+            ]
+          ],
+          "commentSequence": []
+        },
+        {
+          "pageTitle": "III. — Vom Markt zum Kai",
+          "commentThreadKey": "cochllamwyr-kais",
+          "image": "./public/assets/gwynthor-stadtorte/hafen-zentral-v1.webp",
+          "imageWidth": 38,
+          "imageFit": "contain",
+          "imagePosition": "center",
+          "description": "<p>An den Kais treffen Schiffsleute und Träger auf die Fuhrwerke, die den Markt versorgen. Wo sich die Wege der Händler, Reisenden und Anwohner kreuzen, halten die Rotmäntel den Durchgang frei und gehen Streitigkeiten nach.</p><p>Auch <strong>Ilar Glynmor</strong> gehört der Stadtwache an. Seine Familie ist in Gwynthor für ihre Kerzenzieherei bekannt. Durch die Heirat seiner Schwester Ffraid mit Edric Brynfael verbindet die beiden Wachleute seit 1738 auch ein Familienband.</p><p>Hinter den Toren beginnt ein anderer Wachbereich. Dort schützen Ortswachen die Höfe und die Wege des Bannkreises. Sie folgen derselben städtischen Befehlsgewalt und haben ihren eigenen Dienst.</p>",
+          "stats": [
+            [
+              "Streife",
+              "Märkte, Kais und Straßen"
+            ],
+            [
+              "Grenze des Wachbereichs",
+              "Stadttore von Gwynthor"
+            ]
+          ],
+          "commentSequence": []
+        },
+        {
+          "pageTitle": "IV. — Dienstordnung & Namen",
+          "commentThreadKey": "cochllamwyr-dienst",
+          "hierarchyPage": true,
+          "image": "../Orte/Koenigreich_Cenyr/Grafschaft_Celtigerns_Wacht/Baronie_Llamreis_Ankunft/Gwynthors_Bannkreis/Gwynthor/assets/cochllamwyr-v1.png",
+          "commentSequence": [],
+          "hierarchy": {
+            "layoutMode": "vertical",
+            "treeDisplayMode": "tabs",
+            "cardFontScale": 100,
+            "portraitScale": 85,
+            "chartScale": 75,
+            "eyebrow": "Gwynthor",
+            "subtitle": "Die Stadtwache",
+            "centerLabel": "Cochllamwyr",
+            "emblem": "../Stammbäume/assets/images/regions/gwynthor.png",
+            "sideImage": "./public/assets/gwynthor-stadtorte/nordtor-bruecke-v1.webp",
+            "organizationTitle": "Unter dem Wappen der Stadt",
+            "motto": "Tore, Märkte, Kais und Straßen",
+            "description": "<p>Grafschaftsmarschall Egon Gafyr führt die Wachen der Grafschaft. Feldmarschall Maredudd Draig verantwortet das landgebundene Wehrwesen. In Gwynthor liegt das Kommando bei Ferydnand Gafyr.</p><p>Die beiden Stellvertreter stehen auf einer Stufe. Ihnen folgen vier gleichrangige Hauptleute. Der zuständige Hauptmann nimmt die Meldungen seiner Leutnante entgegen.</p>",
+            "detailsTitle": "Wachbereich und Stärke",
+            "details": [
+              {
+                "icon": "⌂",
+                "label": "Wachbereich",
+                "value": "Stadtgebiet von Gwynthor"
+              },
+              {
+                "icon": "⚑",
+                "label": "Verband",
+                "value": "Bis zu 600 Rotmäntel"
+              },
+              {
+                "icon": "♜",
+                "label": "Kommandant",
+                "value": "Ferydnand Gafyr"
+              }
+            ],
+            "quote": "",
+            "chartTitle": "Dienstweg der Rotmäntel",
+            "chartIntro": "Die Reihen zeigen die Rangfolge. Welchem der vier Hauptleute Edric untersteht und wie sich die einzelnen Wachen auf die Dienstgruppen verteilen, ist offen.",
+            "trees": [
+              {
+                "id": "cochllamwyr-aktiv",
+                "label": "Cochllamwyr",
+                "levels": [
+                  {
+                    "label": "Kommando",
+                    "nodes": [
+                      {
+                        "title": "Kommandant",
+                        "subtitle": "Ferydnand Gafyr",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+                        "text": "Ferydnand führt die Cochllamwyr und die Wache von Gwynthor innerhalb der Marschallstruktur der Grafschaft. Für die Cochllamwyr stehen ihm zwei Stellvertreter und vier Hauptmänner zur Seite.",
+                        "details": [
+                          {
+                            "label": "Familie",
+                            "value": "Haus Gafyr"
+                          },
+                          {
+                            "label": "Unterstellt",
+                            "value": "Feldmarschall · Maredudd Draig"
+                          },
+                          {
+                            "label": "Dienst",
+                            "value": "Cochllamwyr · Gwynthor"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Stellvertretung · gleichrangig",
+                    "nodes": [
+                      {
+                        "title": "1. Stellvertreter",
+                        "subtitle": "Nicht benannt",
+                        "text": "Unterstützt Ferydnand bei Dienstplanung, Einsatzbereitschaft und der Weitergabe von Befehlen an die vier Hauptmänner. Übernimmt das Kommando nur im Rahmen einer ausdrücklich geregelten Vertretung. Beide Stellvertreter stehen auf derselben Amtsebene; die Zählung kennzeichnet die zwei Stellen.",
+                        "details": [
+                          {
+                            "label": "Dienstweg",
+                            "value": "Kommandant der Cochllamwyr und von Gwynthor · Ferydnand Gafyr"
+                          }
+                        ]
+                      },
+                      {
+                        "title": "2. Stellvertreter",
+                        "subtitle": "Nicht benannt",
+                        "text": "Unterstützt Ferydnand bei Dienstplanung, Einsatzbereitschaft und der Weitergabe von Befehlen an die vier Hauptmänner. Übernimmt das Kommando nur im Rahmen einer ausdrücklich geregelten Vertretung. Beide Stellvertreter stehen auf derselben Amtsebene; die Zählung kennzeichnet die zwei Stellen.",
+                        "details": [
+                          {
+                            "label": "Dienstweg",
+                            "value": "Kommandant der Cochllamwyr und von Gwynthor · Ferydnand Gafyr"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Hauptleute · gleichrangig",
+                    "nodes": [
+                      {
+                        "title": "1. Hauptmann",
+                        "subtitle": "Nicht benannt",
+                        "text": "Führt einen zugewiesenen Teil der Cochllamwyr, organisiert dessen Wach- und Übungsdienst und meldet Bereitschaft, Bedarf und Vorkommnisse entlang der Verbandskette. Die vier Hauptmänner sind gleichrangig; die Zählung erfindet keine besonderen Abteilungsnamen.",
+                        "details": [
+                          {
+                            "label": "Dienstweg",
+                            "value": "Kommandant der Cochllamwyr · Dienstweg über seine Stellvertreter"
+                          }
+                        ]
+                      },
+                      {
+                        "title": "2. Hauptmann",
+                        "subtitle": "Nicht benannt",
+                        "text": "Führt einen zugewiesenen Teil der Cochllamwyr, organisiert dessen Wach- und Übungsdienst und meldet Bereitschaft, Bedarf und Vorkommnisse entlang der Verbandskette. Die vier Hauptmänner sind gleichrangig; die Zählung erfindet keine besonderen Abteilungsnamen.",
+                        "details": [
+                          {
+                            "label": "Dienstweg",
+                            "value": "Kommandant der Cochllamwyr · Dienstweg über seine Stellvertreter"
+                          }
+                        ]
+                      },
+                      {
+                        "title": "3. Hauptmann",
+                        "subtitle": "Nicht benannt",
+                        "text": "Führt einen zugewiesenen Teil der Cochllamwyr, organisiert dessen Wach- und Übungsdienst und meldet Bereitschaft, Bedarf und Vorkommnisse entlang der Verbandskette. Die vier Hauptmänner sind gleichrangig; die Zählung erfindet keine besonderen Abteilungsnamen.",
+                        "details": [
+                          {
+                            "label": "Dienstweg",
+                            "value": "Kommandant der Cochllamwyr · Dienstweg über seine Stellvertreter"
+                          }
+                        ]
+                      },
+                      {
+                        "title": "4. Hauptmann",
+                        "subtitle": "Nicht benannt",
+                        "text": "Führt einen zugewiesenen Teil der Cochllamwyr, organisiert dessen Wach- und Übungsdienst und meldet Bereitschaft, Bedarf und Vorkommnisse entlang der Verbandskette. Die vier Hauptmänner sind gleichrangig; die Zählung erfindet keine besonderen Abteilungsnamen.",
+                        "details": [
+                          {
+                            "label": "Dienstweg",
+                            "value": "Kommandant der Cochllamwyr · Dienstweg über seine Stellvertreter"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Leutnante",
+                    "nodes": [
+                      {
+                        "title": "Leutnant",
+                        "subtitle": "Edric Brynfael",
+                        "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
+                        "text": "Edric teilt die Wachen am Stadttor ein. Besondere Vorkommnisse meldet er seinem Hauptmann.",
+                        "details": [
+                          {
+                            "label": "Familie",
+                            "value": "Haus Brynfael"
+                          },
+                          {
+                            "label": "Unterstellt",
+                            "value": "Zuständiger Hauptmann"
+                          },
+                          {
+                            "label": "Dienst",
+                            "value": "Cochllamwyr · Gwynthor"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Unteroffiziere",
+                    "nodes": [
+                      {
+                        "title": "Unteroffiziere",
+                        "subtitle": "Nicht benannt",
+                        "text": "Sie führen die einzelnen Wachgruppen und geben die Meldungen ihrer Leute an den zuständigen Offizier weiter."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Mannschaft",
+                    "nodes": [
+                      {
+                        "title": "Stadtwache",
+                        "subtitle": "Ilar Glynmor",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-f1b4fd4f.jpg",
+                        "text": "Ilar stammt aus der Gwynthorer Kerzenzieherfamilie Glynmor. Seine Schwester Ffraid ist mit Edric verheiratet.",
+                        "details": [
+                          {
+                            "label": "Familie",
+                            "value": "Familie Glynmor"
+                          },
+                          {
+                            "label": "Dienst",
+                            "value": "Cochllamwyr · Gwynthor"
+                          }
+                        ]
+                      },
+                      {
+                        "title": "Stadtwache",
+                        "subtitle": "Mabli Brynfael",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp",
+                        "text": "Mabli trägt wie ihr älterer Bruder Edric den roten Mantel der Stadtwache. Ihr Bruder Gethin dient als Waffenknecht im Haus Draig.",
+                        "details": [
+                          {
+                            "label": "Familie",
+                            "value": "Haus Brynfael"
+                          },
+                          {
+                            "label": "Dienst",
+                            "value": "Cochllamwyr · Gwynthor"
+                          }
+                        ]
+                      },
+                      {
+                        "title": "Stadtwache",
+                        "subtitle": "Aled Brynfael",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+                        "text": "Aled ist der Sohn des Kammerdieners Meilyr Brynfael und der Vetter von Edric und Mabli.",
+                        "details": [
+                          {
+                            "label": "Familie",
+                            "value": "Haus Brynfael"
+                          },
+                          {
+                            "label": "Dienst",
+                            "value": "Cochllamwyr · Gwynthor"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "stadtwache-ehemalige",
+                "label": "Ehemalige Stadtwächter",
+                "levels": [
+                  {
+                    "label": "Verstorbene",
+                    "nodes": [
+                      {
+                        "title": "Früherer Stadtwächter",
+                        "subtitle": "Idwalladr Arwydd",
+                        "portrait": "../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg",
+                        "text": "Idwalladr diente zunächst als Stadtwächter in Gwynthor, später am Hof. Er fiel 1720 in der Schlacht um Castellbryn und wurde postum zum Ritter geschlagen.",
+                        "details": [
+                          {
+                            "label": "Familie",
+                            "value": "Haus Arwydd"
+                          },
+                          {
+                            "label": "Dienst",
+                            "value": "Ehemalige Stadtwache · † 1720"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "footerNote": "Waffenknechte und Leibgarde der Draig dienen der Hausmacht. Für die Ortschaften im Bannkreis sind eigene Ortswachen zuständig."
+          }
+        },
+        {
+          "pageTitle": "Gruppenübersicht",
+          "landingPage": true,
+          "landing": {
+            "presentation": "folio",
+            "coverImage": "",
+            "bannerImage": "../Stammbäume/assets/images/regions/gwynthor.png",
+            "title": "Cochllamwyr · Stadtwache von Gwynthor",
+            "subtitle": "Die Rotmäntel an Llamreis Toren",
+            "memberTitle": "Unsere Gefährten",
+            "questTitle": "Gemeinsame Vorhaben",
+            "notesTitle": "Aus dem Reisebuch",
+            "eventsTitle": "Was bisher geschah",
+            "mapTitle": "Unsere Wege",
+            "mapKartenId": "",
+            "mapImage": "",
+            "mapDisplay": "embed",
+            "mapLink": "",
+            "mapButtonLabel": "Karte öffnen",
+            "infoTitle": "Am Wegesrand",
+            "members": [],
+            "quests": [],
+            "questJournal": {
+              "enabled": true,
+              "questIds": [],
+              "runIds": [],
+              "includeMembers": true
+            },
+            "notes": [],
+            "events": [],
+            "info": [],
+            "group": {
+              "version": 2,
+              "location": "",
+              "activity": "",
+              "status": "",
+              "supplies": "",
+              "threadId": "",
+              "includeCompanions": true,
+              "sceneThreads": [],
+              "members": [
+                {
+                  "id": "hierarchy:ferydnand gafyr",
+                  "characterId": "person--haus-gafyr--ferydnand-gafyr",
+                  "kind": "character",
+                  "creatureId": "",
+                  "linkMode": "auto",
+                  "assignment": "active",
+                  "status": "auto",
+                  "note": "",
+                  "badgeIcon": ""
+                },
+                {
+                  "id": "hierarchy:edric brynfael",
+                  "characterId": "person--gwynthor-stadtwache--edric-brynfael",
+                  "kind": "character",
+                  "creatureId": "",
+                  "linkMode": "auto",
+                  "assignment": "active",
+                  "status": "auto",
+                  "note": "",
+                  "badgeIcon": ""
+                },
+                {
+                  "id": "hierarchy:ilar glynmor",
+                  "characterId": "person--glynmor--person-f1b4fd4f",
+                  "kind": "character",
+                  "creatureId": "",
+                  "linkMode": "auto",
+                  "assignment": "active",
+                  "status": "auto",
+                  "note": "",
+                  "badgeIcon": ""
+                },
+                {
+                  "id": "hierarchy:mabli brynfael",
+                  "characterId": "person--haus-brynfael--mabli-brynfael",
+                  "kind": "character",
+                  "creatureId": "",
+                  "linkMode": "auto",
+                  "assignment": "active",
+                  "status": "auto",
+                  "note": "",
+                  "badgeIcon": ""
+                },
+                {
+                  "id": "hierarchy:aled brynfael",
+                  "characterId": "person--haus-brynfael--aled-brynfael",
+                  "kind": "character",
+                  "creatureId": "",
+                  "linkMode": "auto",
+                  "assignment": "active",
+                  "status": "auto",
+                  "note": "",
+                  "badgeIcon": ""
+                }
+              ],
+              "guests": [],
+              "presets": [],
+              "treasury": {
+                "openingCopper": null,
+                "entries": []
+              },
+              "inventory": [],
+              "icons": {
+                "roster": "",
+                "scene": "",
+                "quests": "",
+                "inventory": "",
+                "notes": "",
+                "map": "",
+                "location": "",
+                "status": "",
+                "activity": "",
+                "supplies": "",
+                "treasury": ""
+              }
+            }
+          },
+          "stats": [],
+          "commentDivider": false,
+          "commentSequence": [],
+          "commentThreadKey": "group-overview"
+        }
+      ]
+    }
+  }
+}

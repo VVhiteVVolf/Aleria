@@ -18,23 +18,26 @@ async function loadCountyData() {
   return context.window.KONTINENTE_DATA;
 }
 
-test("Celtigerns Wacht führt Haus Falchdyn als Gwynthorer Bürgerhaus", async () => {
+test("Celtigerns Wacht führt Falchdyn und Brynfael als Gwynthorer Bürgerhäuser", async () => {
   const data = await loadCountyData();
   const commonerSection = data.view.familySections.find(
     (section) => section.title === "Bürgerliche Häuser · Llamreis Ankunft",
   );
-  const falchdynCards = commonerSection.cards.filter((card) => card.id === "haus-falchdyn");
-
-  assert.equal(falchdynCards.length, 1);
-  assert.equal(falchdynCards[0].name, "Falchdyn");
-  assert.equal(falchdynCards[0].seat, "Gwynthor");
-  assert.equal(falchdynCards[0].liege, "Draig");
-  assert.equal(
-    falchdynCards[0].href,
-    "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-falchdyn",
-  );
-  assert.match(decodeURI(falchdynCards[0].imageSrc), /Bürgerliche\/Gwynthor\/Falchdyn\.png$/);
-  await access(resolve(projectRoot, falchdynCards[0].imageSrc.slice(1)));
+  for (const [id, name, emblem] of [
+    ["haus-falchdyn", "Falchdyn", "Falchdyn.png"],
+    ["haus-brynfael", "Brynfael", "Brynfael/brynfael-emblem.png"],
+  ]) {
+    const matches = commonerSection.cards.filter((card) => card.id === id);
+    assert.equal(matches.length, 1, id);
+    const [card] = matches;
+    assert.equal(card.name, name);
+    assert.equal(card.seat, "Gwynthor");
+    assert.equal(card.liege, "Draig");
+    assert.equal(card.href, `/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=${id}`);
+    const image = decodeURI(card.imageSrc);
+    assert.ok(image.endsWith(`Bürgerliche/Gwynthor/${emblem}`), id);
+    await access(resolve(projectRoot, image.slice(1)));
+  }
 });
 
 test("Vorhandene Hausseiten sind bereits ohne nachgeladenes Register direkt verlinkt", async () => {

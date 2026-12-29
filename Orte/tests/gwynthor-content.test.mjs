@@ -54,7 +54,12 @@ test("Gwynthor besitzt vollständige, strukturierte Ortsinhalte", async () => {
   assert.match(content, /Flüsterfächer/);
   assert.match(content, /Samt & Sünde/);
   const commonerHouses = data.houses.find(group => group.title === "Bürgerliche Häuser")?.items || [];
-  for (const [familyId, name] of [["haus-falchdyn", "Falchdyn"], ["haus-coeddu", "Coeddu"], ["craigddu", "Craigddu"]]) {
+  for (const [familyId, name, emblem = `${name}.png`] of [
+    ["haus-falchdyn", "Falchdyn"],
+    ["haus-coeddu", "Coeddu"],
+    ["craigddu", "Craigddu"],
+    ["haus-brynfael", "Brynfael", "Brynfael/brynfael-emblem.png"]
+  ]) {
     const matches = commonerHouses.filter(house => house.familyId === familyId);
     assert.equal(matches.length, 1, `Haus ${name} muss genau einmal bei den Gwynthorer Bürgerhäusern stehen`);
     const house = matches[0];
@@ -62,7 +67,7 @@ test("Gwynthor besitzt vollständige, strukturierte Ortsinhalte", async () => {
     assert.equal(house.rank, "Bürgerliches Haus");
     assert.equal(house.seat, "Gwynthor");
     assert.equal(house.liege, "Haus Draig");
-    assert.ok(decodeURI(house.emblem).endsWith(`Bürgerliche/Gwynthor/${name}.png`));
+    assert.ok(decodeURI(house.emblem).endsWith(`Bürgerliche/Gwynthor/${emblem}`));
     await access(resolve(root, decodeURI(house.emblem).slice(1)));
   }
   assert.doesNotMatch(content, /im alten (?:Code|Quellcode)/i);

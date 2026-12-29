@@ -53,8 +53,8 @@ window.HAEUSER_DATA = {
     "category": "Familien Häuser und Clans",
     "houseType": "Bürgerliches Haus",
     "scale": "Gemischter Familienhof",
-    "parentHouseId": "",
-    "rootHouseId": "haus-tirfelyn",
+    "parentHouseId": "haus-draig",
+    "rootHouseId": "haus-draig",
     "territoryId": "grafschaft-celtigerns-wacht"
   },
   "profile": {
@@ -101,7 +101,7 @@ window.HAEUSER_DATA = {
     "knighthood": "Die Tirfelyn sind bürgerliche Bauern. Gemeinsame Hofleitung und praktische Verantwortung bestimmen ihren Alltag.",
     "succession": "Caradog und Eudaf führen den Hof gemeinsam. Eine förmliche Erbfolge oder Aufteilung des Betriebs ist nicht beschlossen.",
     "cultureReligion": "Die Familie gehört zu den Rheunwaith im Gwynthorer Bannkreis. Besondere religiöse Familienbräuche sind nicht überliefert.",
-    "conflictsAlliances": "Die Familie beliefert Gwynthor. Ceridwens beendete Verlobung mit Gorwyn Helfaen verbindet ihre Geschichte mit dem Jagdhaus Helfaen. Eine Eheschließung hatte nicht stattgefunden. Weitere Verwandtschaften oder politische Bindungen sind nicht festgelegt.",
+    "conflictsAlliances": "Die Tirfelyn unterstehen unmittelbar dem Haus Draig. Ihr Hof versorgt Gwynthor mit Vieh, Getreide und Gemüse. Ceridwens beendete Verlobung mit Gorwyn Helfaen verbindet ihre Geschichte mit dem Jagdhaus Helfaen. Eine Eheschließung hatte nicht stattgefunden. Weitere Verwandtschaften oder politische Bindungen sind nicht festgelegt.",
     "court": "Caradog koordiniert Feldbau und Lieferungen, Eudaf Viehwirtschaft und Stallarbeit. Enid und Madrun stimmen Garten, Vorräte und gemeinsame Mahlzeiten ab. Gareth und Cynddylan helfen am Vieh, Gwallog bei Feldern und Fuhren. Gwenfyl betreut Milch und Vorräte, Gwenfron und Eiliwedd Gemüse und Ernteaufbereitung. Tegfedd, Bedwyr und Gwynllyw übernehmen altersgemäße Arbeiten. Eiliwen, Cynwal und Clydog werden im gemeinsamen Haushalt versorgt.",
     "familyTree": "Die Namen und Lebensdaten der älteren Gründer sind unbekannt. Auch die dazwischenliegenden Generationen sind nicht überliefert. Die näher bekannte Familie beginnt bei den Brüdern Caradog und Eudaf und führt zu ihren Kindern und Enkeln.\n\nCaradog und Enid sind die Eltern Gareths, Ceridwens und Bedwyrs. Gareth und seine Frau Gwenfyl haben die Kinder Eiliwen und Clydog. Eudaf und Madrun sind die Eltern Gwallogs, Cynddylans, Eiliwedds, Tegfedds und Gwynllyws. Gwallog und Gwenfron haben den Sohn Cynwal. Die Herkunftsfamilien der angeheirateten Frauen sind noch nicht benannt.\n\nCeridwen wurde 1740 mit zweiundzwanzig Jahren vor wenigen Wochen Opfer des Fleischsammlers. Sie wollte ihren Verlobten Gorwyn Helfaen besuchen und kehrte am folgenden Morgen nicht nach Hause zurück. Ihr Tod trifft den gesamten Hof und den Jagdhaushalt der Helfaen. Der genaue Tat- und Fundort ist nicht bekannt.",
     "historicalFigures": "17 Angehörige sind namentlich bekannt; davon leben 16. Die Namen der älteren Gründer und der dazwischenliegenden Generationen sind nicht überliefert."

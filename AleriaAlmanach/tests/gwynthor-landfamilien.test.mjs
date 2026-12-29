@@ -28,6 +28,26 @@ test('three rural categories retain their original scenes while Tirfelyn adds it
   }
 });
 
+test('the Tirfelyn farm and biography distinguish the liege from the two brothers running the farm', () => {
+  const { pages } = buildLandfamilienEntries().find(entry => entry.id === 'tirfelyn-hof');
+  assert.match(pages[0].description, /unterstehen unmittelbar dem Haus Draig/);
+  assert.match(pages[0].description, /Caradog und Eudaf führen den Hof gemeinsam/);
+  assert.equal(Object.fromEntries(pages[2].stats).Lehnsherr, 'Haus Draig');
+  const liege = pages[2].biography.documents.find(record => record.title === 'Haus Draig');
+  assert.equal(liege.link, '../Familien Häuser und Clans/haus.html?haus=haus-draig');
+});
+
+test('Marchwern supplies riding horses from Gwynthor as a direct Wyrm vassal with a single liege link', () => {
+  const { pages } = buildLandfamilienEntries().find(entry => entry.id === 'marchwern-gestuet');
+  assert.match(pages[0].description, /unmittelbare Vasallen des Hauses Wyrm.*Reitpferde/);
+  assert.match(pages[0].description, /Rhyfel.*Ceffyl/);
+  assert.equal(Object.fromEntries(pages[2].stats).Lehnsherr, 'Haus Wyrm');
+  const links = pages[2].biography.documents.filter(record => record.title === 'Haus Wyrm');
+  assert.equal(links.length, 1);
+  assert.equal(links[0].link, '../Familien Häuser und Clans/haus.html?haus=haus-wyrm');
+  assert.match(links[0].text, /Unmittelbarer Lehnsherr der Familie Marchwern/);
+});
+
 test('the hierarchy lists each living person once, preserves three biography portraits and excludes the dead from play', () => {
   const entries = buildLandfamilienEntries().slice(0, 3);
   assert.deepEqual(LAND_FAMILIEN_ROSTER.families.map(family => family.persons.filter(person => person.status === 'alive').length), [16, 5, 14]);

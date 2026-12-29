@@ -146,6 +146,17 @@
     "Charakter Archiv Exporte/Biographien/caralyn-chwedonol-2026-11-02/caralyn-lokaler-abgleich.json",
     "Charakter Archiv Exporte/Biographien/rheinallt-gafyr-2026-11-15/rheinallt-aktuell.json",
     "Charakter Archiv Exporte/Biographien/ysabel-bronnor-2026-11-21/ysabel-bronnor-aktuell.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/glynmor/person-8615e1f2.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-arwydd/idwalladr-arwydd.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/aled-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/brynmor-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/cledwyn-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/eira-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/gethin-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/mabli-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/meilyr-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/nia-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-gafyr/ferydnand-gafyr.json",
     "Charakter Archiv Exporte/Caer Ysgellfor/abaelen.json",
     "Charakter Archiv Exporte/Caer Ysgellfor/abaelor.json",
     "Charakter Archiv Exporte/Caer Ysgellfor/aderys.json",
@@ -1509,8 +1520,8 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-28T19:07:23.302Z",
-  "count": 1013,
+  "sourceExportedAt": "2026-12-28T21:40:00.000Z",
+  "count": 1023,
   "records": [
     {
       "recordId": "character--kCmUm4WvMZDYetqrSWQ0",
@@ -26812,9 +26823,9 @@
       },
       "familyStatus": "linked",
       "path": "records/familien/glynmor/ffraid-glynmor--person--glynmor--person-8615e1f2/character.json",
-      "contentHash": "51b90ec63c7b71fd26a94aee08d9a0b385e069ec9794a468406cc021475fa183",
+      "contentHash": "1df6f4282611f8563e07eb3afe07b64976e96f7f6f96e69a8672e553cd8a1f15",
       "directory": {
-        "sourceHash": "51b90ec63c7b71fd26a94aee08d9a0b385e069ec9794a468406cc021475fa183",
+        "sourceHash": "1df6f4282611f8563e07eb3afe07b64976e96f7f6f96e69a8672e553cd8a1f15",
         "fields": {
           "name": "Ffraid Glynmor",
           "title": "",
@@ -26828,6 +26839,7 @@
           "currentLocation": "",
           "origin": "",
           "archived": false,
+          "updatedAt": "2026-12-28T21:40:00.000Z",
           "identity": {
             "worldPersonId": "person--glynmor--person-8615e1f2"
           },
@@ -26840,6 +26852,10 @@
             "sources": [
               {
                 "familyId": "glynmor",
+                "personId": "person-8615e1f2"
+              },
+              {
+                "familyId": "haus-brynfael",
                 "personId": "person-8615e1f2"
               }
             ]
@@ -60339,16 +60355,15 @@
         "person--gwynthor-stadtwache--edric-brynfael"
       ],
       "primary": {
-        "kind": "place",
-        "id": "gwynthor",
-        "label": "Gwynthor",
-        "source": "archive-tab"
+        "kind": "family",
+        "id": "haus-brynfael",
+        "label": "Haus Brynfael"
       },
-      "familyStatus": "pending",
-      "path": "records/orte/gwynthor/edric-brynfael--person--gwynthor-stadtwache--edric-brynfael/character.json",
-      "contentHash": "77e6dc4e6f488a41949e49519439203953ed0c76883aaccde18c6daefd35238c",
+      "familyStatus": "linked",
+      "path": "records/familien/haus-brynfael/edric-brynfael--person--gwynthor-stadtwache--edric-brynfael/character.json",
+      "contentHash": "1b88831853ac7b4f35fe496b9b7c8a4377f7411fb6c5614098016fcc6975c85b",
       "directory": {
-        "sourceHash": "77e6dc4e6f488a41949e49519439203953ed0c76883aaccde18c6daefd35238c",
+        "sourceHash": "1b88831853ac7b4f35fe496b9b7c8a4377f7411fb6c5614098016fcc6975c85b",
         "fields": {
           "name": "Edric Brynfael",
           "title": "Leutnant der Cochllamwyr",
@@ -60361,17 +60376,26 @@
           "currentLocation": "Gwynthor",
           "archived": false,
           "createdAt": "2026-12-28T19:06:10.333Z",
-          "updatedAt": "2026-12-28T19:07:23.302Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
           "identity": {
             "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael"
           },
           "genealogy": {
             "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
-            "houseId": "",
-            "houseName": "",
-            "birth": "",
+            "houseId": "house-brynfael",
+            "houseName": "Haus Brynfael",
+            "birth": "1708",
             "death": "",
-            "sources": []
+            "sources": [
+              {
+                "familyId": "haus-brynfael",
+                "personId": "edric-brynfael"
+              },
+              {
+                "familyId": "glynmor",
+                "personId": "edric-brynfael"
+              }
+            ]
           },
           "localRecord": {
             "firestoreDocumentIds": [
@@ -60920,6 +60944,606 @@
           }
         }
       }
+    },
+    {
+      "recordId": "character--person--haus-brynfael--cledwyn-brynfael",
+      "name": "Cledwyn Brynfael",
+      "aliases": [],
+      "worldPersonId": "person--haus-brynfael--cledwyn-brynfael",
+      "firestoreDocumentId": "person--haus-brynfael--cledwyn-brynfael",
+      "firestoreDocumentIds": [
+        "person--haus-brynfael--cledwyn-brynfael"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-brynfael",
+        "label": "Haus Brynfael"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-brynfael/cledwyn-brynfael--person--haus-brynfael--cledwyn-brynfael/character.json",
+      "contentHash": "03f21f2f171a950902ebcf7267a39c7b176ab2230a54ca59caea8b6ed30cfb94",
+      "directory": {
+        "sourceHash": "03f21f2f171a950902ebcf7267a39c7b176ab2230a54ca59caea8b6ed30cfb94",
+        "fields": {
+          "name": "Cledwyn Brynfael",
+          "title": "Waffenknecht des Hauses Draig",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/cledwyn-brynfael-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Draig",
+          "role": "Waffenknecht des Hauses Draig",
+          "status": "dead",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-brynfael--cledwyn-brynfael"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-brynfael--cledwyn-brynfael",
+            "houseId": "house-brynfael",
+            "houseName": "Haus Brynfael",
+            "birth": "1675",
+            "death": "1720",
+            "sources": [
+              {
+                "familyId": "haus-brynfael",
+                "personId": "cledwyn-brynfael"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-brynfael--cledwyn-brynfael"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-brynfael--brynmor-brynfael",
+      "name": "Brynmor Brynfael",
+      "aliases": [],
+      "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+      "firestoreDocumentId": "person--haus-brynfael--brynmor-brynfael",
+      "firestoreDocumentIds": [
+        "person--haus-brynfael--brynmor-brynfael"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-brynfael",
+        "label": "Haus Brynfael"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-brynfael/brynmor-brynfael--person--haus-brynfael--brynmor-brynfael/character.json",
+      "contentHash": "a0bfb065e14f71ee21f11ec2900dfddb405cb52fe8d1d17417368a84f2d112bb",
+      "directory": {
+        "sourceHash": "a0bfb065e14f71ee21f11ec2900dfddb405cb52fe8d1d17417368a84f2d112bb",
+        "fields": {
+          "name": "Brynmor Brynfael",
+          "title": "Familienoberhaupt · Waffenknecht des Hauses Draig",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/brynmor-brynfael-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Draig",
+          "role": "Familienoberhaupt · Waffenknecht des Hauses Draig",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-brynfael--brynmor-brynfael"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+            "houseId": "house-brynfael",
+            "houseName": "Haus Brynfael",
+            "birth": "1678",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-brynfael",
+                "personId": "brynmor-brynfael"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-brynfael--brynmor-brynfael"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-brynfael--meilyr-brynfael",
+      "name": "Meilyr Brynfael",
+      "aliases": [],
+      "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+      "firestoreDocumentId": "person--haus-brynfael--meilyr-brynfael",
+      "firestoreDocumentIds": [
+        "person--haus-brynfael--meilyr-brynfael"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-brynfael",
+        "label": "Haus Brynfael"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-brynfael/meilyr-brynfael--person--haus-brynfael--meilyr-brynfael/character.json",
+      "contentHash": "f12f984957f441083a19d2127da565a6f26d2c63f8ad36625b0beddd062b779e",
+      "directory": {
+        "sourceHash": "f12f984957f441083a19d2127da565a6f26d2c63f8ad36625b0beddd062b779e",
+        "fields": {
+          "name": "Meilyr Brynfael",
+          "title": "Kammerdiener im Hause Draig",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Draig",
+          "role": "Kammerdiener im Hause Draig",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-brynfael--meilyr-brynfael"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+            "houseId": "house-brynfael",
+            "houseName": "Haus Brynfael",
+            "birth": "1682",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-brynfael",
+                "personId": "meilyr-brynfael"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-brynfael--meilyr-brynfael"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-brynfael--aled-brynfael",
+      "name": "Aled Brynfael",
+      "aliases": [],
+      "worldPersonId": "person--haus-brynfael--aled-brynfael",
+      "firestoreDocumentId": "person--haus-brynfael--aled-brynfael",
+      "firestoreDocumentIds": [
+        "person--haus-brynfael--aled-brynfael"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-brynfael",
+        "label": "Haus Brynfael"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-brynfael/aled-brynfael--person--haus-brynfael--aled-brynfael/character.json",
+      "contentHash": "4007f9645ad177812a31df8c59c2be75ebece29ebb97702d207a980dc14bf105",
+      "directory": {
+        "sourceHash": "4007f9645ad177812a31df8c59c2be75ebece29ebb97702d207a980dc14bf105",
+        "fields": {
+          "name": "Aled Brynfael",
+          "title": "Stadtwache",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+          "aliases": [],
+          "fraktion": "Cochllamwyr",
+          "role": "Stadtwache",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-brynfael--aled-brynfael"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-brynfael--aled-brynfael",
+            "houseId": "house-brynfael",
+            "houseName": "Haus Brynfael",
+            "birth": "1716",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-brynfael",
+                "personId": "aled-brynfael"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-brynfael--aled-brynfael"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-brynfael--mabli-brynfael",
+      "name": "Mabli Brynfael",
+      "aliases": [],
+      "worldPersonId": "person--haus-brynfael--mabli-brynfael",
+      "firestoreDocumentId": "person--haus-brynfael--mabli-brynfael",
+      "firestoreDocumentIds": [
+        "person--haus-brynfael--mabli-brynfael"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-brynfael",
+        "label": "Haus Brynfael"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-brynfael/mabli-brynfael--person--haus-brynfael--mabli-brynfael/character.json",
+      "contentHash": "898be60c7e8452a83bed6ebcf8064e53810254674146932ee7c3b4182ce82b5b",
+      "directory": {
+        "sourceHash": "898be60c7e8452a83bed6ebcf8064e53810254674146932ee7c3b4182ce82b5b",
+        "fields": {
+          "name": "Mabli Brynfael",
+          "title": "Stadtwache",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp",
+          "aliases": [],
+          "fraktion": "Cochllamwyr",
+          "role": "Stadtwache",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-brynfael--mabli-brynfael"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-brynfael--mabli-brynfael",
+            "houseId": "house-brynfael",
+            "houseName": "Haus Brynfael",
+            "birth": "1717",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-brynfael",
+                "personId": "mabli-brynfael"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-brynfael--mabli-brynfael"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-brynfael--gethin-brynfael",
+      "name": "Gethin Brynfael",
+      "aliases": [],
+      "worldPersonId": "person--haus-brynfael--gethin-brynfael",
+      "firestoreDocumentId": "person--haus-brynfael--gethin-brynfael",
+      "firestoreDocumentIds": [
+        "person--haus-brynfael--gethin-brynfael"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-brynfael",
+        "label": "Haus Brynfael"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-brynfael/gethin-brynfael--person--haus-brynfael--gethin-brynfael/character.json",
+      "contentHash": "ee8bff6a6079bf449b419d26e47659d03dd03126dd155a62a56e799155645a1e",
+      "directory": {
+        "sourceHash": "ee8bff6a6079bf449b419d26e47659d03dd03126dd155a62a56e799155645a1e",
+        "fields": {
+          "name": "Gethin Brynfael",
+          "title": "Waffenknecht des Hauses Draig",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Draig",
+          "role": "Waffenknecht des Hauses Draig",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-brynfael--gethin-brynfael"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-brynfael--gethin-brynfael",
+            "houseId": "house-brynfael",
+            "houseName": "Haus Brynfael",
+            "birth": "1719",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-brynfael",
+                "personId": "gethin-brynfael"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-brynfael--gethin-brynfael"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-brynfael--nia-brynfael",
+      "name": "Nia Brynfael",
+      "aliases": [],
+      "worldPersonId": "person--haus-brynfael--nia-brynfael",
+      "firestoreDocumentId": "person--haus-brynfael--nia-brynfael",
+      "firestoreDocumentIds": [
+        "person--haus-brynfael--nia-brynfael"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-brynfael",
+        "label": "Haus Brynfael"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-brynfael/nia-brynfael--person--haus-brynfael--nia-brynfael/character.json",
+      "contentHash": "de817bdf4ef430e3ca0beafe45ba6479c7ae6eb485e616f94c94834f0de28dec",
+      "directory": {
+        "sourceHash": "de817bdf4ef430e3ca0beafe45ba6479c7ae6eb485e616f94c94834f0de28dec",
+        "fields": {
+          "name": "Nia Brynfael",
+          "title": "Zofe im Hause Draig",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Draig",
+          "role": "Zofe im Hause Draig",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-brynfael--nia-brynfael"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-brynfael--nia-brynfael",
+            "houseId": "house-brynfael",
+            "houseName": "Haus Brynfael",
+            "birth": "1723",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-brynfael",
+                "personId": "nia-brynfael"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-brynfael--nia-brynfael"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-brynfael--eira-brynfael",
+      "name": "Eira Brynfael",
+      "aliases": [],
+      "worldPersonId": "person--haus-brynfael--eira-brynfael",
+      "firestoreDocumentId": "person--haus-brynfael--eira-brynfael",
+      "firestoreDocumentIds": [
+        "person--haus-brynfael--eira-brynfael"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-brynfael",
+        "label": "Haus Brynfael"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-brynfael/eira-brynfael--person--haus-brynfael--eira-brynfael/character.json",
+      "contentHash": "a95b57c9b817f0aae3449e2bc9abc8d637197602f7cfe0c9080e59916954701d",
+      "directory": {
+        "sourceHash": "a95b57c9b817f0aae3449e2bc9abc8d637197602f7cfe0c9080e59916954701d",
+        "fields": {
+          "name": "Eira Brynfael",
+          "title": "Tochter von Edric und Ffraid",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/eira-brynfael-v1.webp",
+          "aliases": [],
+          "fraktion": "Haus Brynfael",
+          "role": "Tochter von Edric und Ffraid",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-brynfael--eira-brynfael"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-brynfael--eira-brynfael",
+            "houseId": "house-brynfael",
+            "houseName": "Haus Brynfael",
+            "birth": "1739",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-brynfael",
+                "personId": "eira-brynfael"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-brynfael--eira-brynfael"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-gafyr--ferydnand-gafyr",
+      "name": "Ferydnand Gafyr",
+      "aliases": [],
+      "worldPersonId": "person--haus-gafyr--ferydnand-gafyr",
+      "firestoreDocumentId": "person--haus-gafyr--ferydnand-gafyr",
+      "firestoreDocumentIds": [
+        "person--haus-gafyr--ferydnand-gafyr"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-gafyr",
+        "label": "Haus Gafyr"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-gafyr/ferydnand-gafyr--person--haus-gafyr--ferydnand-gafyr/character.json",
+      "contentHash": "e452671cd2d4b840586bf339b0fe7bf54048786bff9a42263a64dc3a8e7e274b",
+      "directory": {
+        "sourceHash": "e452671cd2d4b840586bf339b0fe7bf54048786bff9a42263a64dc3a8e7e274b",
+        "fields": {
+          "name": "Ferydnand Gafyr",
+          "title": "Kommandant",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+          "aliases": [],
+          "fraktion": "Cochllamwyr",
+          "role": "Kommandant",
+          "status": "active",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+          "currentLocation": "Gwynthor",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-gafyr--ferydnand-gafyr"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-gafyr--ferydnand-gafyr",
+            "houseId": "house-gafyr",
+            "houseName": "Haus Gafyr",
+            "birth": "1674",
+            "death": "",
+            "sources": [
+              {
+                "familyId": "haus-gafyr",
+                "personId": "ferydnand-gafyr"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-gafyr--ferydnand-gafyr"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "recordId": "character--person--haus-arwydd--idwalladr-arwydd",
+      "name": "Idwalladr Arwydd",
+      "aliases": [],
+      "worldPersonId": "person--haus-arwydd--idwalladr-arwydd",
+      "firestoreDocumentId": "person--haus-arwydd--idwalladr-arwydd",
+      "firestoreDocumentIds": [
+        "person--haus-arwydd--idwalladr-arwydd"
+      ],
+      "primary": {
+        "kind": "family",
+        "id": "haus-arwydd",
+        "label": "Haus Arwydd"
+      },
+      "familyStatus": "linked",
+      "path": "records/familien/haus-arwydd/idwalladr-arwydd--person--haus-arwydd--idwalladr-arwydd/character.json",
+      "contentHash": "4463ea485abf97413c4143e1eaa83cfd39ac4c88cd13647e2821dea9cf0e9dda",
+      "directory": {
+        "sourceHash": "4463ea485abf97413c4143e1eaa83cfd39ac4c88cd13647e2821dea9cf0e9dda",
+        "fields": {
+          "name": "Idwalladr Arwydd",
+          "title": "Ehemaliger Stadtwächter",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg",
+          "aliases": [],
+          "fraktion": "Haus Arwydd",
+          "role": "Ehemaliger Stadtwächter",
+          "status": "dead",
+          "relevance": "",
+          "taxonomyPath": "Cenyr > Celtigerns Wacht > Rhonwens Tränen > Castellbryn",
+          "currentLocation": "",
+          "origin": "",
+          "plotNode": "",
+          "playerOwner": "",
+          "archived": false,
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z",
+          "identity": {
+            "worldPersonId": "person--haus-arwydd--idwalladr-arwydd"
+          },
+          "genealogy": {
+            "worldPersonId": "person--haus-arwydd--idwalladr-arwydd",
+            "houseId": "house-arwydd",
+            "houseName": "Haus Arwydd",
+            "birth": "1653",
+            "death": "1720",
+            "sources": [
+              {
+                "familyId": "haus-arwydd",
+                "personId": "idwalladr-arwydd"
+              }
+            ]
+          },
+          "localRecord": {
+            "firestoreDocumentIds": [
+              "person--haus-arwydd--idwalladr-arwydd"
+            ]
+          }
+        }
+      }
     }
   ],
   "directoryVersion": 1,
@@ -61458,7 +62082,17 @@
         "person--gwynthor-waisenhaus--leif",
         "person--gwynthor-waisenhaus--sairwen",
         "person--gwynthor-waisenhaus--irma",
-        "person--gwynthor-waisenhaus--cyror"
+        "person--gwynthor-waisenhaus--cyror",
+        "person--haus-brynfael--cledwyn-brynfael",
+        "person--haus-brynfael--brynmor-brynfael",
+        "person--haus-brynfael--meilyr-brynfael",
+        "person--haus-brynfael--aled-brynfael",
+        "person--haus-brynfael--mabli-brynfael",
+        "person--haus-brynfael--gethin-brynfael",
+        "person--haus-brynfael--nia-brynfael",
+        "person--haus-brynfael--eira-brynfael",
+        "person--haus-gafyr--ferydnand-gafyr",
+        "person--haus-arwydd--idwalladr-arwydd"
       ],
       "Dun Athar": [
         "2bCru7S3YGrzjFnYpnN9",

@@ -14,6 +14,7 @@ export function buildLandfamilienBiography(place, household, family) {
     schemaVersion: 1, pageTitle: `Familie ${surname} · Hausbio`, commentThreadKey: `${place.slug}-hausbio`, biographyPage: true,
     image: primary[0].portrait, imageWidth: 31, imageTall: true, imageFit: 'contain', imagePosition: 'center',
     stats: [['Familie', surname], ['Stand', 'Bürgerliche Rheunwaith-Familie'], ['Wohnort', place.title],
+      ...(household.liege ? [['Lehnsherr', household.liege.name]] : []),
       ['Lebende Angehörige', String(living.length)], ...(dead.length ? [['Verstorben', dead.map(person => `${person.name} · ${person.birth}–${person.death}`).join(' · ')]] : [])],
     biography: {
       portraitFit: 'contain', biographyTitle: source.biographyTitle || place.title,
@@ -31,6 +32,8 @@ export function buildLandfamilienBiography(place, household, family) {
           icon: source.crestImage, link: `../Familien Häuser und Clans/kleinehaeuser.html?haus=haus-${place.slug}` },
         { title: place.title, text: 'Der bestehende Standort auf der Bannkreiskarte.', icon: source.crestImage,
           link: `../Karten/karte.html?map=${LANDFAMILIEN_MAP_ID}&pin=${place.pinId}` },
+        ...(household.liege ? [{ title: household.liege.name, text: `Unmittelbarer Lehnsherr der Familie ${surname}.`,
+          icon: source.crestImage, link: `../Familien Häuser und Clans/haus.html?haus=${household.liege.familyId}` }] : []),
         ...place.connections.map(connection => ({ title: connection.name, text: connection.detail,
           icon: source.crestImage, link: connection.link || `../Stammb%C3%A4ume/Stammbaum.html?family=${connection.familyId}&mode=view` }))
       ], footer: `${place.title} · Bannkreis Gwynthor · Jahr 1740`

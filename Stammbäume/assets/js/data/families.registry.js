@@ -54,6 +54,7 @@ import { GWYNTHOR_COMMONER_HOUSE_FAMILIES } from './gwynthor-commoner-house-fami
 import { HOUSE_BRADRHITH_FAMILY } from './house-bradrhith-family.js';
 import { HOUSE_PERLLAN_FAMILY } from './house-perllan-family.js';
 import { HOUSE_GLYNMOR_FAMILY } from './house-glynmor-family.js';
+import { withBrynfaelMarriage } from './brynfael-glynmor-marriage.js';
 import { HOUSE_CHAMOIS_FAMILY } from './house-chamois-family.js';
 import { HOUSE_CARN_FAMILY } from './house-carn-family.js';
 import { HOUSE_CLOGWYN_FAMILY } from './house-clogwyn-family.js';
@@ -221,7 +222,7 @@ export const FAMILY_REGISTRY = Object.freeze([
   familyRecord({ id: HOUSE_MELYN_FAMILY.document.id, title: HOUSE_MELYN_FAMILY.document.title, family: HOUSE_MELYN_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'melog', title: 'Familie Melog', family: HOUSE_MELOG_FAMILY, type: 'commoner' }),
   familyRecord({ id: 'perllan', title: 'Familie Perllan', family: HOUSE_PERLLAN_FAMILY, type: 'commoner' }),
-  familyRecord({ id: 'glynmor', title: 'Familie Glynmor', family: HOUSE_GLYNMOR_FAMILY, type: 'commoner' }),
+  familyRecord({ id: 'glynmor', title: 'Familie Glynmor', family: withBrynfaelMarriage(HOUSE_GLYNMOR_FAMILY), type: 'commoner' }),
   ...GWYNTHOR_NORTHERN_FARM_FAMILIES.map(family => familyRecord({
     id: family.document.id, title: family.document.title, family, type: 'commoner'
   })),

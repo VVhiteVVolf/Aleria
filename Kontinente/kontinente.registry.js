@@ -20526,8 +20526,8 @@ window.KONTINENTE_REGISTRY = [
     name: "Grafschaft Celtigerns Wacht - Gwyl Celtigern",
     type: "Grafschaft",
     page: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html",
-    data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/grafschaft.data.js?v=20261215-branwydd",
-    contentSource: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/celtigerns-wacht-grafschaft.inline-export.json?v=20261215-branwydd",
+    data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/grafschaft.data.js?v=20261228-gwynthor-vasallen",
+    contentSource: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/celtigerns-wacht-grafschaft.inline-export.json?v=20261228-gwynthor-vasallen",
     contentPolicy: {
       blockedLinkHosts: ["animexx.de"],
       linkReplacements: {
@@ -20647,7 +20647,7 @@ window.KONTINENTE_REGISTRY = [
     name: "Herrschaft der Wyrm",
     type: "Herrschaft",
     page: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Herrschaft der Wyrm/Herrschaft der Wyrm.html",
-    data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Herrschaft der Wyrm/herrschaft.data.js?v=20261205-llysfaen-crests",
+    data: "Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Herrschaft der Wyrm/herrschaft.data.js?v=20261228-gwynthor-vasallen",
     hierarchy: [
       { type: "Sammlung", name: "Kontinente", slug: "kontinente" },
       { type: "Kontinent", name: "Estryll", slug: "estryll" },

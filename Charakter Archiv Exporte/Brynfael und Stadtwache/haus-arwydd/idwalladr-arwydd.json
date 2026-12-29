@@ -1,0 +1,144 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-28T21:40:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-arwydd/idwalladr-arwydd.json",
+  "character": {
+    "name": "Idwalladr Arwydd",
+    "title": "Ehemaliger Stadtwächter",
+    "fraktion": "Haus Arwydd",
+    "role": "Ehemaliger Stadtwächter",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Rhonwens Tränen > Castellbryn",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Idwalladr diente zunächst als Stadtwächter in Gwynthor, später am Hof. Er fiel 1720 in der Schlacht um Castellbryn und wurde postum zum Ritter geschlagen.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-28T21:40:00.000Z",
+    "updatedAt": "2026-12-28T21:40:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg",
+        "emotes": [],
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Idwalladr Arwydd",
+      "stats": [
+        {
+          "label": "Haus",
+          "value": "Haus Arwydd"
+        },
+        {
+          "label": "Geboren",
+          "value": "1653"
+        },
+        {
+          "label": "Gestorben",
+          "value": "1720"
+        },
+        {
+          "label": "Rolle",
+          "value": "Ehemaliger Stadtwächter"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg",
+        "portraitFit": "contain",
+        "biographyTitle": "Idwalladr Arwydd",
+        "biographyText": "<p>Idwalladr diente zunächst als Stadtwächter in Gwynthor, später am Hof. Er fiel 1720 in der Schlacht um Castellbryn und wurde postum zum Ritter geschlagen.</p>"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-arwydd--idwalladr-arwydd"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-arwydd--idwalladr-arwydd",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1653",
+      "death": "1720",
+      "houseId": "house-arwydd",
+      "houseName": "Haus Arwydd",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-arwydd",
+          "personId": "idwalladr-arwydd",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-28T21:40:00.000Z",
+          "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-arwydd&mode=view&person=idwalladr-arwydd",
+          "fingerprint": "{\"name\":\"Idwalladr Arwydd\",\"title\":\"\",\"birth\":\"1653\",\"death\":\"1720\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-arwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"carys\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--carys\",\"name\":\"Carys\"}],\"children\":[{\"personId\":\"imogen-arwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--imogen-arwydd\",\"name\":\"Imogen Arwydd\"},{\"personId\":\"idris-arwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--idris-arwydd\",\"name\":\"Idris Arwydd\"},{\"personId\":\"iseult-arwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--iseult-arwydd\",\"name\":\"Iseult Arwydd\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [],
+        "partners": [
+          {
+            "personId": "carys",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-arwydd--carys",
+            "name": "Carys"
+          }
+        ],
+        "children": [
+          {
+            "personId": "imogen-arwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-arwydd--imogen-arwydd",
+            "name": "Imogen Arwydd"
+          },
+          {
+            "personId": "idris-arwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-arwydd--idris-arwydd",
+            "name": "Idris Arwydd"
+          },
+          {
+            "personId": "iseult-arwydd",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-arwydd--iseult-arwydd",
+            "name": "Iseult Arwydd"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-arwydd--idwalladr-arwydd",
+    "gender": "male",
+    "age": 67,
+    "race": "Mensch"
+  },
+  "sourceNote": "Personenakte aus dem Stammbaum Haus Arwydd.",
+  "mergeStrategy": "replace-exported-fields",
+  "assignedTab": "Gwynthor"
+}

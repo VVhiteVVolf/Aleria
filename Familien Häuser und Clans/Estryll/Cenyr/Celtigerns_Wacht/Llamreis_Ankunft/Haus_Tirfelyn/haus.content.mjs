@@ -8,9 +8,16 @@ export const HOUSE_CONTENT = createLandfamilienHouseContent('tirfelyn', {
   values: 'Die Brüder erwarten verlässliche Absprachen und helfen selbst bei den alltäglichen Arbeiten. Gute Versorgung heißt für sie, Tiere, Felder und Vorräte gleichermaßen im Blick zu behalten. Die Familie ist freundlich und hilfsbereit; trotz des Verlusts müssen die täglichen Arbeiten weitergehen.',
   household: 'Caradog koordiniert Feldbau und Lieferungen, Eudaf Viehwirtschaft und Stallarbeit. Enid und Madrun stimmen Garten, Vorräte und gemeinsame Mahlzeiten ab. Gareth und Cynddylan helfen am Vieh, Gwallog bei Feldern und Fuhren. Gwenfyl betreut Milch und Vorräte, Gwenfron und Eiliwedd Gemüse und Ernteaufbereitung. Tegfedd, Bedwyr und Gwynllyw übernehmen altersgemäße Arbeiten. Eiliwen, Cynwal und Clydog werden im gemeinsamen Haushalt versorgt.',
   holdings: 'Die Lebensgrundlage ist der bestehende Tirfelyn-Hof südwestlich von Caer Ysgellfor. Gemischte Viehhaltung, Getreide- und Gemüseanbau liefern für Hof und Stadt. Genaue Flächen, Tierzahlen, Besitzgrenzen oder weitere Güter sind nicht festgelegt.',
-  relations: 'Die Familie beliefert Gwynthor. Ceridwens beendete Verlobung mit Gorwyn Helfaen verbindet ihre Geschichte mit dem Jagdhaus Helfaen. Eine Eheschließung hatte nicht stattgefunden. Weitere Verwandtschaften oder politische Bindungen sind nicht festgelegt.',
+  relations: 'Die Tirfelyn unterstehen unmittelbar dem Haus Draig. Ihr Hof versorgt Gwynthor mit Vieh, Getreide und Gemüse. Ceridwens beendete Verlobung mit Gorwyn Helfaen verbindet ihre Geschichte mit dem Jagdhaus Helfaen. Eine Eheschließung hatte nicht stattgefunden. Weitere Verwandtschaften oder politische Bindungen sind nicht festgelegt.',
   tradeDescription: 'Die Tirfelyn sind bürgerliche Bauern. Gemeinsame Hofleitung und praktische Verantwortung bestimmen ihren Alltag.',
   succession: 'Caradog und Eudaf führen den Hof gemeinsam. Eine förmliche Erbfolge oder Aufteilung des Betriebs ist nicht beschlossen.',
-  relatedRecords: [{ title: 'Familie Helfaen', text: 'Gorwyn Helfaen war Ceridwen Tirfelyns Verlobter.', link: '../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-helfaen' }],
+  relatedRecords: [
+    { title: 'Haus Draig', text: 'Unmittelbarer Lehnsherr der Familie Tirfelyn.', link: '../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-draig' },
+    { title: 'Familie Helfaen', text: 'Gorwyn Helfaen war Ceridwen Tirfelyns Verlobter.', link: '../Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-helfaen' }
+  ],
   trivia: ['Zwei Brüder über fünfzig führen den Hof gemeinsam.', 'Sechzehn lebende Angehörige gehören zum Familienbetrieb.', 'Ceridwens Erinnerung wird in beiden betroffenen Familienakten erhalten.']
+}, {
+  sourceRevision: 3,
+  previousDefaultFingerprints: ['6077:4a3f3756:fed9bc8c'],
+  contentVersion: '20261228-tirfelyn-v3'
 });

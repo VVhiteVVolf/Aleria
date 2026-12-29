@@ -2,6 +2,7 @@ import { createFounderTimeJumpPlaceholderHouseFamily } from './blank-house-famil
 import { GWYNTHOR_COMMONER_HOUSE_PROFILES } from './celtigerns-wacht-house-profiles.js';
 import { HOUSE_AELMOR_FAMILY } from './house-aelmor-family.js';
 import { HOUSE_BRAGLAS_FAMILY } from './house-braglas-family.js';
+import { HOUSE_BRYNFAEL_FAMILY } from './house-brynfael-family.js';
 import { HOUSE_DRAENMELYN_FAMILY } from './house-draenmelyn-family.js';
 import { HOUSE_FALCHDYN_FAMILY } from './house-falchdyn-family.js';
 import { HOUSE_MAERLLYS_FAMILY } from './house-maerllys-family.js';
@@ -32,6 +33,7 @@ export const GWYNTHOR_COMMONER_HOUSE_DEFINITIONS = Object.freeze([
   Object.freeze({ slug: 'draenmelyn', title: 'Draenmelyn', file: 'Draenmelyn.png' }),
   Object.freeze({ slug: 'pendrwn', title: 'Pendrwn', file: 'Pendrwn.png' }),
   Object.freeze({ slug: 'swyll', title: 'Swyll', file: 'Swyll.png' }),
+  Object.freeze({ slug: 'brynfael', title: 'Brynfael', file: 'Brynfael/brynfael-emblem.png' }),
   Object.freeze({ slug: 'aelmor', title: 'Aelmor', file: 'Aelmor.png' }),
   Object.freeze({ slug: 'maerllys', title: 'Maerllys', file: 'Maerllys.png' }),
   Object.freeze({ slug: 'braglas', title: 'Braglas', file: 'Braglas.png' }),
@@ -58,6 +60,7 @@ const DEVELOPED_FAMILIES = Object.freeze({
   maerllys: HOUSE_MAERLLYS_FAMILY,
   pendrwn: HOUSE_PENDRWN_FAMILY,
   swyll: HOUSE_SWYLL_FAMILY,
+  brynfael: HOUSE_BRYNFAEL_FAMILY,
   tonnarth: HOUSE_TONNARTH_FAMILY,
   ysgrif: HOUSE_YSGRIF_FAMILY,
   coeddu: HOUSE_COEDDU_FAMILY,

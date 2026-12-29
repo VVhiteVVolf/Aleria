@@ -8,6 +8,7 @@ export function createLandfamilienHouseContent(slug, text, { additionalPersons =
   const family = LAND_FAMILIEN_ROSTER.families.find(entry => entry.slug === slug);
   const locality = fleischsammlerFamilyLocality(slug);
   const name = `Familie ${locality.surname}`;
+  const liege = family.liege?.name ?? 'Haus Draig';
   const persons = [...family.persons, ...additionalPersons];
   const card = person => ({ id: person.id, familyId: family.familyId, name: person.name,
     role: person.role, image: person.portrait, silhouette: person.sex,
@@ -17,7 +18,7 @@ export function createLandfamilienHouseContent(slug, text, { additionalPersons =
   const living = family.persons.filter(person => person.status === 'alive');
   return {
     id: family.familyId, name, type: 'Bürgerliches Haus', page: 'kleinehaeuser.html',
-    county: 'Celtigerns Wacht', liege: 'Haus Draig', parentHouseId: '',
+    county: 'Celtigerns Wacht', liege, parentHouseId: family.liege?.familyId ?? '',
     territoryId: 'grafschaft-celtigerns-wacht', territoryName: 'Celtigerns Wacht',
     territoryHref: '../Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html',
     extinct: false, showMotto: false, registerPage: true, prepared: false,
@@ -34,7 +35,7 @@ export function createLandfamilienHouseContent(slug, text, { additionalPersons =
       ['Familie', name, family.familyId]
     ].map(([type, name, slug]) => ({ type, name, slug })),
     profile: { highestTitle: 'Bürgerlich', rank: 'Bürgerlich', houseType: text.trade,
-      motto: '', quoteAuthor: '', seat: family.placeName, affiliation: '', liege: 'Haus Draig',
+      motto: '', quoteAuthor: '', seat: family.placeName, affiliation: '', liege,
       patron: '', knightingPatron: '', founding: 'Nicht überliefert', milestoneOne: '', milestoneTwo: '',
       people: 'Rheunwaith', wealth: text.wealth, religion: '', patronDeities: '',
       origin: 'Östlicher Bannkreis von Gwynthor', cadetBranches: '', allies: '', enemies: '',

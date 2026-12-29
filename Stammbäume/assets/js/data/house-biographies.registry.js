@@ -224,6 +224,7 @@ import { HOUSE_BIOGRAPHY as haus_bleiddorn } from "../../../../Familien Häuser 
 import { HOUSE_BIOGRAPHY as haus_braglas } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Braglas/haus.biography.mjs?v=20261128-familienzweige";
 import { HOUSE_BIOGRAPHY as haus_brandyddyn } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Brandyddyn/haus.biography.mjs?v=20261124-brandyddyn-v2";
 import { HOUSE_BIOGRAPHY as haus_branwydd } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Branwydd/haus.biography.mjs?v=20261215-branwydd-v4";
+import { HOUSE_BIOGRAPHY as haus_brynfael } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Brynfael/haus.biography.mjs?v=20261228-brynfael-v1";
 import { HOUSE_BIOGRAPHY as haus_bwach } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Bwach/haus.biography.mjs?v=20261124-bwach-v1";
 import { HOUSE_BIOGRAPHY as haus_caeffyn } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Caeffyn/haus.biography.mjs?v=20261113-horse-studs-v1";
 import { HOUSE_BIOGRAPHY as haus_caelrith } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Caelrith/haus.biography.mjs?v=20261202-caelrith-portraits-v1";
@@ -266,7 +267,7 @@ import { HOUSE_BIOGRAPHY as haus_llythfor } from "../../../../Familien Häuser u
 import { HOUSE_BIOGRAPHY as haus_loer } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Loer/haus.biography.mjs?v=20261109-aurdden-loer-v1";
 import { HOUSE_BIOGRAPHY as haus_macrell } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Macrell/haus.biography.mjs?v=20261204-wohnort";
 import { HOUSE_BIOGRAPHY as haus_maerllys } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Maerllys/haus.biography.mjs?v=20261128-familienzweige";
-import { HOUSE_BIOGRAPHY as haus_marchwern } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Marchwern/haus.biography.mjs?v=20261114-fleischsammler-v1";
+import { HOUSE_BIOGRAPHY as haus_marchwern } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Marchwern/haus.biography.mjs?v=20261228-marchwern-v4";
 import { HOUSE_BIOGRAPHY as haus_melyn } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Melyn/haus.biography.mjs?v=20261206-melyn-v1";
 import { HOUSE_BIOGRAPHY as haus_mur } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Mur/haus.biography.mjs?v=20261204-wohnort";
 import { HOUSE_BIOGRAPHY as haus_myrgath } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Myrgath/haus.biography.mjs?v=20261128-myrgath-portraets-v2";
@@ -282,7 +283,7 @@ import { HOUSE_BIOGRAPHY as haus_selfaen } from "../../../../Familien Häuser un
 import { HOUSE_BIOGRAPHY as haus_sgrechiwr } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Sgrechiwr/haus.biography.mjs?v=20261024-housebio-v1";
 import { HOUSE_BIOGRAPHY as haus_svathamar } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Svathamar/haus.biography.mjs?v=20261024-housebio-v1";
 import { HOUSE_BIOGRAPHY as haus_swyll } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Swyll/haus.biography.mjs?v=20261128-familienzweige";
-import { HOUSE_BIOGRAPHY as haus_tirfelyn } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Tirfelyn/haus.biography.mjs?v=20261107-landfamilien-v1";
+import { HOUSE_BIOGRAPHY as haus_tirfelyn } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Tirfelyn/haus.biography.mjs?v=20261228-tirfelyn-v3";
 import { HOUSE_BIOGRAPHY as haus_tlawd } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Tlawd/haus.biography.mjs?v=20261024-housebio-v1";
 import { HOUSE_BIOGRAPHY as haus_tonnarth } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Tonnarth/haus.biography.mjs?v=20261128-familienzweige";
 import { HOUSE_BIOGRAPHY as haus_torvik } from "../../../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Torvik/haus.biography.mjs?v=20261024-housebio-v1";
@@ -972,6 +973,7 @@ export const HOUSE_BIOGRAPHY_DEFAULTS = Object.freeze({
   "haus-braglas": Object.freeze({ sourceRevision: 4, biography: haus_braglas, replacedDefaultFingerprints: Object.freeze(["1733:b2a9f4d3:52dee3e5","2790:2ec94e77:6f934545"]) }),
   "haus-brandyddyn": Object.freeze({ sourceRevision: 6, biography: haus_brandyddyn, replacedDefaultFingerprints: Object.freeze(["3396:bc6d84f5:38ca1fa3","3113:c610cd5f:b272e245"]) }),
   "haus-branwydd": Object.freeze({ sourceRevision: 3, biography: haus_branwydd, replacedDefaultFingerprints: Object.freeze(["5965:6108fa7a:76b71698","6080:8912127f:420908d9"]) }),
+  "haus-brynfael": Object.freeze({ sourceRevision: 2, biography: haus_brynfael, replacedDefaultFingerprints: Object.freeze(["4002:f86d60f4:5b462dba"]) }),
   "haus-bwach": Object.freeze({ sourceRevision: 1, biography: haus_bwach, replacedDefaultFingerprints: Object.freeze([]) }),
   "haus-caeffyn": Object.freeze({ sourceRevision: 1, biography: haus_caeffyn, replacedDefaultFingerprints: Object.freeze([]) }),
   "haus-caelrith": Object.freeze({ sourceRevision: 4, biography: haus_caelrith, replacedDefaultFingerprints: Object.freeze([]) }),
@@ -1014,7 +1016,7 @@ export const HOUSE_BIOGRAPHY_DEFAULTS = Object.freeze({
   "haus-loer": Object.freeze({ sourceRevision: 4, biography: haus_loer, replacedDefaultFingerprints: Object.freeze(["2412:7d5646a3:56e86079","5096:eb86cfe:eea034ac"]) }),
   "haus-macrell": Object.freeze({ sourceRevision: 3, biography: haus_macrell, replacedDefaultFingerprints: Object.freeze(["2538:2b3bc9d6:fc771088","2542:884d681a:f6dffe54"]) }),
   "haus-maerllys": Object.freeze({ sourceRevision: 14, biography: haus_maerllys, replacedDefaultFingerprints: Object.freeze(["1741:ce940b97:2291e4d9","2459:f04827ea:91600d9c","7107:60d1720b:18fc3609"]) }),
-  "haus-marchwern": Object.freeze({ sourceRevision: 3, biography: haus_marchwern, replacedDefaultFingerprints: Object.freeze(["3169:2201d0d8:b25303c6","6115:e9ddf66f:db4493c1"]) }),
+  "haus-marchwern": Object.freeze({ sourceRevision: 4, biography: haus_marchwern, replacedDefaultFingerprints: Object.freeze(["3169:2201d0d8:b25303c6","6115:e9ddf66f:db4493c1","6114:a6a3c2f5:dac6ff93","6261:f6a590df:672c6add"]) }),
   "haus-melyn": Object.freeze({ sourceRevision: 1, biography: haus_melyn, replacedDefaultFingerprints: Object.freeze([]) }),
   "haus-mur": Object.freeze({ sourceRevision: 3, biography: haus_mur, replacedDefaultFingerprints: Object.freeze(["2193:a5cdf57:b325c655","2197:c867893b:2184d869"]) }),
   "haus-myrgath": Object.freeze({ sourceRevision: 7, biography: haus_myrgath, replacedDefaultFingerprints: Object.freeze(["2813:b5d337bd:1584330b","2988:311ea7df:9af8420d"]) }),
@@ -1030,7 +1032,7 @@ export const HOUSE_BIOGRAPHY_DEFAULTS = Object.freeze({
   "haus-sgrechiwr": Object.freeze({ sourceRevision: 3, biography: haus_sgrechiwr, replacedDefaultFingerprints: Object.freeze(["2443:cc07ad1b:2a0abf3d"]) }),
   "haus-svathamar": Object.freeze({ sourceRevision: 3, biography: haus_svathamar, replacedDefaultFingerprints: Object.freeze(["3335:d9a453de:2720dcec","3134:fed25b6d:dbe6dceb"]) }),
   "haus-swyll": Object.freeze({ sourceRevision: 13, biography: haus_swyll, replacedDefaultFingerprints: Object.freeze(["1749:46e266c5:9da98dcf","2988:ae2612a4:bd4cb0ea"]) }),
-  "haus-tirfelyn": Object.freeze({ sourceRevision: 2, biography: haus_tirfelyn, replacedDefaultFingerprints: Object.freeze(["2170:1c8941b6:e39c7424"]) }),
+  "haus-tirfelyn": Object.freeze({ sourceRevision: 3, biography: haus_tirfelyn, replacedDefaultFingerprints: Object.freeze(["2170:1c8941b6:e39c7424","6077:4a3f3756:fed9bc8c"]) }),
   "haus-tlawd": Object.freeze({ sourceRevision: 4, biography: haus_tlawd, replacedDefaultFingerprints: Object.freeze(["2530:b8df5838:3d8100ae"]) }),
   "haus-tonnarth": Object.freeze({ sourceRevision: 6, biography: haus_tonnarth, replacedDefaultFingerprints: Object.freeze(["1741:aba1b335:1a6f51bf","3016:8715a6e4:c65bcd9a"]) }),
   "haus-torvik": Object.freeze({ sourceRevision: 3, biography: haus_torvik, replacedDefaultFingerprints: Object.freeze([]) }),

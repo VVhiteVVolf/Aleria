@@ -1,0 +1,331 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-brynfael--aled-brynfael",
+  "slug": "aled-brynfael",
+  "identity": {
+    "name": "Aled Brynfael",
+    "aliases": [],
+    "worldPersonId": "person--haus-brynfael--aled-brynfael"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-brynfael",
+      "label": "Haus Brynfael"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-brynfael",
+        "familyTitle": "Haus Brynfael",
+        "personId": "aled-brynfael",
+        "worldPersonId": "person--haus-brynfael--aled-brynfael",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=aled-brynfael",
+        "fingerprint": "{\"name\":\"Aled Brynfael\",\"title\":\"Stadtwache von Gwynthor · Cochllamwyr\",\"birth\":\"1716\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"meilyr-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--meilyr-brynfael\",\"name\":\"Meilyr Brynfael\"},{\"personId\":\"ehefrau-meilyr-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-meilyr-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-brynfael--aled-brynfael",
+      "documentIds": [
+        "person--haus-brynfael--aled-brynfael"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-brynfael--aled-brynfael",
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-brynfael",
+        "personId": "aled-brynfael",
+        "worldPersonId": "person--haus-brynfael--aled-brynfael",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=aled-brynfael"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/aled-brynfael.json",
+    "sourceExportedAt": "2026-12-28T21:40:00.000Z",
+    "sourceUpdatedAt": "2026-12-28T21:40:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-brynfael--aled-brynfael"
+    ],
+    "contentHash": "4007f9645ad177812a31df8c59c2be75ebece29ebb97702d207a980dc14bf105"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gwynthor-stadtwache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Aled Brynfael",
+        "title": "Stadtwache",
+        "fraktion": "Cochllamwyr",
+        "role": "Stadtwache",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Gwynthor",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Aled ist der Sohn des Kammerdieners Meilyr Brynfael und der Vetter von Edric und Mabli.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-12-28T21:40:00.000Z",
+            "updatedAt": "2026-12-28T21:40:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Aled Brynfael",
+          "stats": [
+            {
+              "label": "Haus",
+              "value": "Haus Brynfael"
+            },
+            {
+              "label": "Geboren",
+              "value": "1716"
+            },
+            {
+              "label": "Rolle",
+              "value": "Stadtwache"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+            "portraitFit": "contain",
+            "biographyTitle": "Aled Brynfael",
+            "biographyText": "<p>Aled ist der Sohn des Kammerdieners Meilyr Brynfael und der Vetter von Edric und Mabli.</p>"
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-brynfael--aled-brynfael"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-brynfael--aled-brynfael",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1716",
+          "death": "",
+          "houseId": "house-brynfael",
+          "houseName": "Haus Brynfael",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-brynfael",
+              "personId": "aled-brynfael",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-28T21:40:00.000Z",
+              "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=aled-brynfael",
+              "fingerprint": "{\"name\":\"Aled Brynfael\",\"title\":\"Stadtwache von Gwynthor · Cochllamwyr\",\"birth\":\"1716\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"meilyr-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--meilyr-brynfael\",\"name\":\"Meilyr Brynfael\"},{\"personId\":\"ehefrau-meilyr-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-meilyr-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "meilyr-brynfael",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+                "name": "Meilyr Brynfael"
+              },
+              {
+                "personId": "ehefrau-meilyr-brynfael",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-brynfael--ehefrau-meilyr-brynfael",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-brynfael--aled-brynfael",
+        "gender": "male",
+        "age": 24,
+        "race": "Mensch"
+      }
+    ]
+  },
+  "character": {
+    "name": "Aled Brynfael",
+    "title": "Stadtwache",
+    "fraktion": "Cochllamwyr",
+    "role": "Stadtwache",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Aled ist der Sohn des Kammerdieners Meilyr Brynfael und der Vetter von Edric und Mabli.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-28T21:40:00.000Z",
+    "updatedAt": "2026-12-28T21:40:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Aled Brynfael",
+      "stats": [
+        {
+          "label": "Haus",
+          "value": "Haus Brynfael"
+        },
+        {
+          "label": "Geboren",
+          "value": "1716"
+        },
+        {
+          "label": "Rolle",
+          "value": "Stadtwache"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+        "portraitFit": "contain",
+        "biographyTitle": "Aled Brynfael",
+        "biographyText": "<p>Aled ist der Sohn des Kammerdieners Meilyr Brynfael und der Vetter von Edric und Mabli.</p>"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-brynfael--aled-brynfael"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brynfael--aled-brynfael",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1716",
+      "death": "",
+      "houseId": "house-brynfael",
+      "houseName": "Haus Brynfael",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-brynfael",
+          "personId": "aled-brynfael",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-28T21:40:00.000Z",
+          "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=aled-brynfael",
+          "fingerprint": "{\"name\":\"Aled Brynfael\",\"title\":\"Stadtwache von Gwynthor · Cochllamwyr\",\"birth\":\"1716\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"meilyr-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--meilyr-brynfael\",\"name\":\"Meilyr Brynfael\"},{\"personId\":\"ehefrau-meilyr-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-meilyr-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "meilyr-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+            "name": "Meilyr Brynfael"
+          },
+          {
+            "personId": "ehefrau-meilyr-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--ehefrau-meilyr-brynfael",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-brynfael--aled-brynfael",
+    "gender": "male",
+    "age": 24,
+    "race": "Mensch"
+  }
+}

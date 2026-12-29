@@ -1,0 +1,123 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-28T21:40:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/eira-brynfael.json",
+  "character": {
+    "name": "Eira Brynfael",
+    "title": "Tochter von Edric und Ffraid",
+    "fraktion": "Haus Brynfael",
+    "role": "Tochter von Edric und Ffraid",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Tochter von Edric und Ffraid, geboren 1739.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-28T21:40:00.000Z",
+    "updatedAt": "2026-12-28T21:40:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/eira-brynfael-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/eira-brynfael-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Eira Brynfael",
+      "stats": [
+        {
+          "label": "Haus",
+          "value": "Haus Brynfael"
+        },
+        {
+          "label": "Geboren",
+          "value": "1739"
+        },
+        {
+          "label": "Rolle",
+          "value": "Tochter von Edric und Ffraid"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/eira-brynfael-v1.webp",
+        "portraitFit": "contain",
+        "biographyTitle": "Eira Brynfael",
+        "biographyText": "<p>Tochter von Edric und Ffraid, geboren 1739.</p>"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-brynfael--eira-brynfael"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brynfael--eira-brynfael",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1739",
+      "death": "",
+      "houseId": "house-brynfael",
+      "houseName": "Haus Brynfael",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-brynfael",
+          "personId": "eira-brynfael",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-28T21:40:00.000Z",
+          "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=eira-brynfael",
+          "fingerprint": "{\"name\":\"Eira Brynfael\",\"title\":\"\",\"birth\":\"1739\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/eira-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"edric-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwynthor-stadtwache--edric-brynfael\",\"name\":\"Edric Brynfael\"},{\"personId\":\"person-8615e1f2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-8615e1f2\",\"name\":\"Ffraid Glynmor\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "edric-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+            "name": "Edric Brynfael"
+          },
+          {
+            "personId": "person-8615e1f2",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--glynmor--person-8615e1f2",
+            "name": "Ffraid Glynmor"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-brynfael--eira-brynfael",
+    "gender": "female",
+    "age": 1,
+    "race": "Mensch"
+  },
+  "sourceNote": "Familienentwurf Brynfael. Personenakte aus dem Stammbaum Haus Brynfael.",
+  "mergeStrategy": "replace-exported-fields",
+  "assignedTab": "Gwynthor"
+}

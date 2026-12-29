@@ -2825,6 +2825,10 @@
       "title": "Owetas Quartett"
     },
     {
+      "id": "gwynthor-stadtwache",
+      "title": "Cochllamwyr · Stadtwache von Gwynthor"
+    },
+    {
       "id": "drachentanz-volkstanz",
       "title": "Drachentanz (Volkstanz)"
     },
@@ -3962,6 +3966,36 @@
       "id": "oweta-quartett::session:mittagsrast",
       "title": "Owetas Quartett · Mittagsrast am Lagerfeuer",
       "moduleId": "oweta-quartett"
+    },
+    {
+      "id": "gwynthor-stadtwache",
+      "title": "Cochllamwyr · Stadtwache von Gwynthor",
+      "moduleId": "gwynthor-stadtwache"
+    },
+    {
+      "id": "gwynthor-stadtwache::page:cochllamwyr-stadt",
+      "title": "Cochllamwyr · Stadtwache von Gwynthor · I. — Die Rotmäntel von Gwynthor",
+      "moduleId": "gwynthor-stadtwache"
+    },
+    {
+      "id": "gwynthor-stadtwache::page:cochllamwyr-tor",
+      "title": "Cochllamwyr · Stadtwache von Gwynthor · II. — Am Stadttor",
+      "moduleId": "gwynthor-stadtwache"
+    },
+    {
+      "id": "gwynthor-stadtwache::page:cochllamwyr-kais",
+      "title": "Cochllamwyr · Stadtwache von Gwynthor · III. — Vom Markt zum Kai",
+      "moduleId": "gwynthor-stadtwache"
+    },
+    {
+      "id": "gwynthor-stadtwache::page:cochllamwyr-dienst",
+      "title": "Cochllamwyr · Stadtwache von Gwynthor · IV. — Dienstordnung & Namen",
+      "moduleId": "gwynthor-stadtwache"
+    },
+    {
+      "id": "gwynthor-stadtwache::page:group-overview",
+      "title": "Cochllamwyr · Stadtwache von Gwynthor · Gruppenübersicht",
+      "moduleId": "gwynthor-stadtwache"
     },
     {
       "id": "drachentanz-volkstanz",
@@ -11067,6 +11101,7 @@
     "AleriaAlmanach/modules/gwynthor-landfamilien/landfamilien-data.js",
     "AleriaAlmanach/modules/gwynthor-marktplatz/marketplace-data.js",
     "AleriaAlmanach/modules/gwynthor-stadtorte/stadtorte-data.js",
+    "AleriaAlmanach/modules/gwynthor-stadtwache/watch-data.js",
     "AleriaAlmanach/modules/gwynthor-theater/theater-data.js",
     "AleriaAlmanach/modules/gwynthor-underworld/underworld-data.js",
     "AleriaAlmanach/modules/gwynthor-waisenhaus/waisenhaus-data.js",

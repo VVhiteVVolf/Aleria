@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "familyId": "haus-marchwern",
-  "revision": 1,
-  "updatedAt": "2026-11-07T19:09:43.724Z",
+  "revision": 2,
+  "updatedAt": "2026-12-28T21:32:46.204Z",
   "family": {
     "schema": "aleria.family-tree",
     "schemaVersion": 1,
@@ -19,8 +19,8 @@
         "county": "Celtigerns Wacht",
         "kingdom": "Cenyr",
         "secondarySeats": [],
-        "liegeHouseId": "",
-        "liegeHouseName": "",
+        "liegeHouseId": "haus-wyrm",
+        "liegeHouseName": "Haus Wyrm",
         "folderPath": [
           "Cenyr",
           "Celtigerns Wacht",
@@ -948,7 +948,7 @@
           ],
           [
             "Lehnsherr",
-            "Haus Draig"
+            "Haus Wyrm"
           ],
           [
             "Ursprung",

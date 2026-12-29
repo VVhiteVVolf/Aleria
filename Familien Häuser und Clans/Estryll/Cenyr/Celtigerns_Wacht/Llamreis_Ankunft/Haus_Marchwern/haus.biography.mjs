@@ -8,7 +8,7 @@ export const HOUSE_BIOGRAPHY = {
   "imageWidth": 38,
   "imageSquare": false,
   "imageTall": true,
-  "description": "Das Marchwern-Gestüt ist ein wichtiger Zuchtbetrieb im östlichen Bannkreis von Gwynthor. Die Familie steht unmittelbar im Dienst des Hauses Wyrm und stellt gute Reitpferde bereit. Gwrgi Marchwern leitet den Betrieb mit Unterstützung seines Bruders Gwynog und seiner Frau Mared. Vierzehn lebende Angehörige gehören zum gemeinsamen Gestütshaushalt. Braunes Haar und grüne Augen prägen das Familienbild.\n\nZum Bestand gehören vielseitige Rhyfel, einige seltene reine Ceffyl und weitere geeignete Reitpferde. Verlässliche Bezugspersonen und feste Stallroutinen sind besonders für die anspruchsvollen Ceffyl wichtig. Der Dienst für Haus Wyrm begründet keinen anderen Wohnort: Die Familie lebt und arbeitet an ihrem Gestüt bei Gwynthor.",
+  "description": "Das Marchwern-Gestüt ist ein wichtiger Zuchtbetrieb im östlichen Bannkreis von Gwynthor. Die Marchwern sind unmittelbare Vasallen des Hauses Wyrm. Für ihren Lehnsherrn züchten sie Reitpferde und reiten sie ein. Gwrgi Marchwern leitet den Betrieb mit Unterstützung seines Bruders Gwynog und seiner Frau Mared. Vierzehn lebende Angehörige gehören zum gemeinsamen Gestütshaushalt. Braunes Haar und grüne Augen prägen das Familienbild.\n\nZum Bestand gehören vielseitige Rhyfel, einige seltene reine Ceffyl und weitere geeignete Reitpferde. Verlässliche Bezugspersonen und feste Stallroutinen sind besonders für die anspruchsvollen Ceffyl wichtig. Die Familie lebt und arbeitet auf ihrem Gestüt bei Gwynthor.",
   "quote": "",
   "quoteBy": "",
   "commentSequence": [],
@@ -35,7 +35,7 @@ export const HOUSE_BIOGRAPHY = {
     ],
     [
       "Lehnsherr",
-      "Haus Draig"
+      "Haus Wyrm"
     ],
     [
       "Ursprung",
@@ -48,7 +48,7 @@ export const HOUSE_BIOGRAPHY = {
     "connectionPortraitHeight": 80,
     "connectionTextOffset": 0,
     "biographyTitle": "Familie und Lebensgrundlage",
-    "biographyText": "Das Marchwern-Gestüt ist ein wichtiger Zuchtbetrieb im östlichen Bannkreis von Gwynthor. Die Familie steht unmittelbar im Dienst des Hauses Wyrm und stellt gute Reitpferde bereit. Gwrgi Marchwern leitet den Betrieb mit Unterstützung seines Bruders Gwynog und seiner Frau Mared. Vierzehn lebende Angehörige gehören zum gemeinsamen Gestütshaushalt. Braunes Haar und grüne Augen prägen das Familienbild.\n\nZum Bestand gehören vielseitige Rhyfel, einige seltene reine Ceffyl und weitere geeignete Reitpferde. Verlässliche Bezugspersonen und feste Stallroutinen sind besonders für die anspruchsvollen Ceffyl wichtig. Der Dienst für Haus Wyrm begründet keinen anderen Wohnort: Die Familie lebt und arbeitet an ihrem Gestüt bei Gwynthor.",
+    "biographyText": "Das Marchwern-Gestüt ist ein wichtiger Zuchtbetrieb im östlichen Bannkreis von Gwynthor. Die Marchwern sind unmittelbare Vasallen des Hauses Wyrm. Für ihren Lehnsherrn züchten sie Reitpferde und reiten sie ein. Gwrgi Marchwern leitet den Betrieb mit Unterstützung seines Bruders Gwynog und seiner Frau Mared. Vierzehn lebende Angehörige gehören zum gemeinsamen Gestütshaushalt. Braunes Haar und grüne Augen prägen das Familienbild.\n\nZum Bestand gehören vielseitige Rhyfel, einige seltene reine Ceffyl und weitere geeignete Reitpferde. Verlässliche Bezugspersonen und feste Stallroutinen sind besonders für die anspruchsvollen Ceffyl wichtig. Die Familie lebt und arbeitet auf ihrem Gestüt bei Gwynthor.",
     "abilitiesTitle": "Einfluss und Aufgaben",
     "abilities": [],
     "historyTitle": "Überlieferung und heutige Generationen",
@@ -72,13 +72,13 @@ export const HOUSE_BIOGRAPHY = {
         "position": "afterWorks",
         "mode": "text",
         "title": "Besitz und Lebensgrundlage",
-        "text": "Die Lebensgrundlage ist das bestehende Marchwern-Gestüt bei Gwynthor. Zucht, Aufzucht und Pflege geeigneter Reitpferde dienen dem unmittelbaren Dienst für Haus Wyrm. Exakte Bestandszahlen, Weideflächen und weitere Güter sind nicht festgelegt."
+        "text": "Die Lebensgrundlage ist das bestehende Marchwern-Gestüt bei Gwynthor. Die Familie zieht Reitpferde für Haus Wyrm auf und bildet sie aus. Exakte Bestandszahlen, Weideflächen und weitere Güter sind nicht festgelegt."
       },
       {
         "position": "afterWorks",
         "mode": "text",
         "title": "Verbindungen",
-        "text": "Die unmittelbare Dienstbindung an Haus Wyrm und die Versorgung Gwynthors mit guten Reitpferden bleiben bestehen. Sie begründen weder eine neue Herrschaftsebene noch einen anderen Familienwohnsitz. Verwandtschaften zu bestehenden Namensgleichen sind nicht ergänzt."
+        "text": "Haus Wyrm ist der unmittelbare Lehnsherr der Marchwern. Das Gestüt versorgt auch Gwynthor mit guten Reitpferden."
       }
     ],
     "triviaTitle": "Besonderheiten",

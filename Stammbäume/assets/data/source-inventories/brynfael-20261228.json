@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "reviewed": "2026-12-28",
+  "chronologyYear": 1740,
+  "familyId": "haus-brynfael",
+  "sourceNote": "Entwurf einer Gwynthorer Waffenknechtfamilie im Dienst der Draig. Die Verwandtschaften, Namen der neuen Angehörigen und Lebensjahre sind Entwurfsdaten. Edric behält seine bestehende Personenkennung und seine Aufgabe bei den Cochllamwyr. Ffraid behält ihre Identität, Geburtsjahr, Eltern und Geschwister aus Glynmor.",
+  "identitySources": [
+    {
+      "id": "edric-brynfael",
+      "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+      "source": "Charakter Archiv Exporte/Gwynthor Stadtwache/edric-brynfael.json",
+      "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png"
+    },
+    {
+      "id": "person-8615e1f2",
+      "worldPersonId": "person--glynmor--person-8615e1f2",
+      "source": "Stammbäume/assets/js/data/house-glynmor-family.js",
+      "portrait": "assets/images/portraits/haus-glynmor/person-8615e1f2.jpg",
+      "originFamily": "glynmor",
+      "originRevision": 4,
+      "originParentage": "parentage-215db6c3",
+      "sibling": "person-f1b4fd4f"
+    }
+  ],
+  "unknownFounders": ["haus-brynfael-gruender", "haus-brynfael-gruenderin"],
+  "firstGenerationAfterGap": ["cledwyn-brynfael", "brynmor-brynfael", "meilyr-brynfael"],
+  "people": [
+    { "id": "cledwyn-brynfael", "birth": 1675, "death": 1720, "title": "Waffenknecht des Hauses Draig" },
+    { "id": "brynmor-brynfael", "birth": 1678, "title": "Familienoberhaupt · Waffenknecht des Hauses Draig" },
+    { "id": "ehefrau-brynmor-brynfael", "birth": 1681, "anonymous": true, "title": "Zofe im Hause Draig" },
+    { "id": "meilyr-brynfael", "birth": 1682, "title": "Kammerdiener im Hause Draig" },
+    { "id": "ehefrau-meilyr-brynfael", "birth": 1685, "death": 1734, "anonymous": true },
+    { "id": "edric-brynfael", "birth": 1708, "title": "Leutnant der Cochllamwyr" },
+    { "id": "person-8615e1f2", "birth": 1712 },
+    { "id": "aled-brynfael", "birth": 1716, "title": "Stadtwache von Gwynthor · Cochllamwyr" },
+    { "id": "mabli-brynfael", "birth": 1717, "title": "Stadtwache von Gwynthor · Cochllamwyr" },
+    { "id": "gethin-brynfael", "birth": 1719, "title": "Waffenknecht des Hauses Draig" },
+    { "id": "nia-brynfael", "birth": 1723, "title": "Zofe im Hause Draig" },
+    { "id": "eira-brynfael", "birth": 1739 }
+  ],
+  "marriages": [
+    { "partners": ["brynmor-brynfael", "ehefrau-brynmor-brynfael"], "start": 1707, "children": ["edric-brynfael", "mabli-brynfael", "gethin-brynfael", "nia-brynfael"] },
+    { "partners": ["meilyr-brynfael", "ehefrau-meilyr-brynfael"], "start": 1712, "end": 1734, "children": ["aled-brynfael"] },
+    { "partners": ["edric-brynfael", "person-8615e1f2"], "start": 1738, "children": ["eira-brynfael"], "mirroredIn": "glynmor" }
+  ],
+  "portraitInventory": "Stammbäume/assets/images/portraits/haus-brynfael/portrait-sources.json",
+  "noPortrait": ["haus-brynfael-gruender", "haus-brynfael-gruenderin", "ehefrau-brynmor-brynfael", "ehefrau-meilyr-brynfael"]
+}

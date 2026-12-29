@@ -444,6 +444,15 @@
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-swyll"
           },
           {
+            "familyId": "haus-brynfael",
+            "name": "Haus Brynfael",
+            "rank": "Bürgerliches Haus",
+            "seat": "Gwynthor",
+            "liege": "Haus Draig",
+            "emblem": "/Stammb%C3%A4ume/assets/images/houses/Llamreis%20Ankunft/B%C3%BCrgerliche/Gwynthor/Brynfael/brynfael-emblem.png",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-brynfael"
+          },
+          {
             "familyId": "haus-aelmor",
             "name": "Haus Aelmor",
             "rank": "Bürgerliches Haus",
@@ -655,7 +664,7 @@
             "name": "Familie Marchwern",
             "rank": "Bürgerlich",
             "seat": "Marchwern-Gestüt",
-            "liege": "",
+            "liege": "Haus Wyrm",
             "emblem": "/Stammb%C3%A4ume/assets/images/placeholders/neutral-crest.png",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-marchwern"
           },
@@ -664,7 +673,7 @@
             "name": "Familie Tirfelyn",
             "rank": "Bürgerlich",
             "seat": "Tirfelyn-Hof",
-            "liege": "",
+            "liege": "Haus Draig",
             "emblem": "/Stammb%C3%A4ume/assets/images/placeholders/neutral-crest.png",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-tirfelyn"
           },
@@ -7288,6 +7297,18 @@
             "featuredLabel": ""
           },
           {
+            "id": "haus-brynfael",
+            "name": "Brynfael",
+            "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Brynfael/brynfael-emblem.png",
+            "imageAlt": "Wappen Haus Brynfael",
+            "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-brynfael",
+            "seat": "Gwynthor",
+            "liege": "Draig",
+            "rank": "Bürgerliches Haus",
+            "featured": false,
+            "featuredLabel": ""
+          },
+          {
             "id": "haus-cochdon",
             "name": "Cochdon",
             "imageSrc": "/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Cochdon.png",
@@ -7750,7 +7771,7 @@
             "imageAlt": "Wappen Haus Marchwern",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-marchwern",
             "seat": "Marchwern-Gestüt · Gwynthor",
-            "liege": "",
+            "liege": "Wyrm",
             "rank": "Bürgerliche Familie",
             "featured": false,
             "featuredLabel": ""
@@ -7762,7 +7783,7 @@
             "imageAlt": "Wappen Haus Tirfelyn",
             "href": "/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-tirfelyn",
             "seat": "Tirfelyn-Hof · Gwynthor",
-            "liege": "",
+            "liege": "Draig",
             "rank": "Bürgerliche Familie",
             "featured": false,
             "featuredLabel": ""

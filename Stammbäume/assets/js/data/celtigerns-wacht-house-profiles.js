@@ -140,6 +140,7 @@ function gwynthorCommonerProfile() {
 }
 
 export const GWYNTHOR_COMMONER_HOUSE_PROFILES = Object.freeze({
+  brynfael: gwynthorCommonerProfile(),
   brandyddyn: gwynthorCommonerProfile(),
   curiad: gwynthorCommonerProfile(),
   caelrith: gwynthorCommonerProfile(),

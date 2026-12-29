@@ -146,6 +146,17 @@
     "Charakter Archiv Exporte/Biographien/caralyn-chwedonol-2026-11-02/caralyn-lokaler-abgleich.json",
     "Charakter Archiv Exporte/Biographien/rheinallt-gafyr-2026-11-15/rheinallt-aktuell.json",
     "Charakter Archiv Exporte/Biographien/ysabel-bronnor-2026-11-21/ysabel-bronnor-aktuell.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/glynmor/person-8615e1f2.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-arwydd/idwalladr-arwydd.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/aled-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/brynmor-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/cledwyn-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/eira-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/gethin-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/mabli-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/meilyr-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/nia-brynfael.json",
+    "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-gafyr/ferydnand-gafyr.json",
     "Charakter Archiv Exporte/Caer Ysgellfor/abaelen.json",
     "Charakter Archiv Exporte/Caer Ysgellfor/abaelor.json",
     "Charakter Archiv Exporte/Caer Ysgellfor/aderys.json",
@@ -1509,7 +1520,7 @@
     "Charakter Archiv Exporte/zitteraale-schlickzahn-2026-10-21.json",
     "Charakter Archiv Exporte/zitteraale-schwarzer-zitteraal-2026-10-21.json"
   ],
-  "sourceExportedAt": "2026-12-28T19:07:23.302Z",
+  "sourceExportedAt": "2026-12-28T21:40:00.000Z",
   "characters": [
     {
       "id": "kCmUm4WvMZDYetqrSWQ0",
@@ -273877,15 +273888,24 @@
       "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
       "currentLocation": "",
       "origin": "",
-      "bio": "",
+      "bio": "Ffraid ist die Schwester des Stadtwächters Ilar Glynmor. Seit 1738 ist sie mit Edric Brynfael verheiratet. Ihre Tochter Eira kam 1739 zur Welt.",
       "aliases": [],
       "archived": false,
       "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-8615e1f2.jpg",
       "emotes": [],
       "emotesOverride": false,
-      "imageSetSchemaVersion": 0,
-      "imageSets": [],
-      "activeImageSetId": "",
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-8615e1f2.jpg",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
       "imageSetsOverride": false,
       "biography": {
         "schema": "aleria.biography-module",
@@ -273907,11 +273927,19 @@
           {
             "label": "Lebensstatus",
             "value": "Lebend"
+          },
+          {
+            "label": "Ehemann",
+            "value": "Edric Brynfael"
+          },
+          {
+            "label": "Tochter",
+            "value": "Eira Brynfael"
           }
         ],
         "biography": {
           "biographyTitle": "Ffraid Glynmor",
-          "biographyText": "<p>Ffraid Glynmor gehört zur Gwynthorer Bürgerfamilie Glynmor.</p>",
+          "biographyText": "<p>Ffraid Glynmor gehört zur Gwynthorer Bürgerfamilie Glynmor.</p><p>Ffraid ist die Schwester des Stadtwächters Ilar Glynmor. Seit 1738 ist sie mit Edric Brynfael verheiratet. Ihre Tochter Eira kam 1739 zur Welt.</p>",
           "footer": "Personenakte · Ffraid Glynmor",
           "portrait": "../Stammbäume/assets/images/portraits/haus-glynmor/person-8615e1f2.jpg",
           "crestImage": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Glynmor/glynmor-wappen-v1.png",
@@ -273964,9 +273992,19 @@
             "releaseId": "",
             "publishedAt": "",
             "importedAt": "2026-11-22T15:23:31.739Z",
-            "lastSyncedAt": "2026-11-22T15:23:31.739Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
             "url": "../Stammbäume/Stammbaum.html?family=glynmor&mode=view&person=person-8615e1f2",
-            "fingerprint": "{\"name\":\"Ffraid Glynmor\",\"title\":\"\",\"birth\":\"1712\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynmor/person-8615e1f2.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-2a5e7890\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-2a5e7890\",\"name\":\"Emlyn Glynmor\"},{\"personId\":\"person-64064dfd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-64064dfd\",\"name\":\"Eleri\"}],\"partners\":[],\"children\":[]}}"
+            "fingerprint": "{\"name\":\"Ffraid Glynmor\",\"title\":\"\",\"birth\":\"1712\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynmor/person-8615e1f2.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-2a5e7890\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-2a5e7890\",\"name\":\"Emlyn Glynmor\"},{\"personId\":\"person-64064dfd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-64064dfd\",\"name\":\"Eleri\"}],\"partners\":[{\"personId\":\"edric-brynfael\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwynthor-stadtwache--edric-brynfael\",\"name\":\"Edric Brynfael\"}],\"children\":[]}}"
+          },
+          {
+            "familyId": "haus-brynfael",
+            "personId": "person-8615e1f2",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=person-8615e1f2",
+            "fingerprint": "{\"name\":\"Ffraid Glynmor\",\"title\":\"\",\"birth\":\"1712\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynmor/person-8615e1f2.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"edric-brynfael\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwynthor-stadtwache--edric-brynfael\",\"name\":\"Edric Brynfael\"}],\"children\":[{\"personId\":\"eira-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--eira-brynfael\",\"name\":\"Eira Brynfael\"}]}}"
           }
         ],
         "relationships": {
@@ -273988,17 +274026,36 @@
               "name": "Eleri"
             }
           ],
-          "partners": [],
-          "children": []
+          "partners": [
+            {
+              "personId": "edric-brynfael",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+              "name": "Edric Brynfael"
+            }
+          ],
+          "children": [
+            {
+              "personId": "eira-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--eira-brynfael",
+              "name": "Eira Brynfael"
+            }
+          ]
         }
       },
       "id": "person--glynmor--person-8615e1f2",
       "age": 28,
+      "updatedAt": "2026-12-28T21:40:00.000Z",
       "localRecord": {
         "recordId": "character--person--glynmor--person-8615e1f2",
         "path": "records/familien/glynmor/ffraid-glynmor--person--glynmor--person-8615e1f2/character.json",
         "schemaVersion": 1,
-        "contentHash": "51b90ec63c7b71fd26a94aee08d9a0b385e069ec9794a468406cc021475fa183",
+        "contentHash": "1df6f4282611f8563e07eb3afe07b64976e96f7f6f96e69a8672e553cd8a1f15",
         "firestoreDocumentIds": [
           "person--glynmor--person-8615e1f2"
         ],
@@ -274025,8 +274082,27 @@
                 "Llamreis Ankunft",
                 "Gwynthor"
               ],
-              "url": "",
-              "fingerprint": "{\"name\":\"Ffraid Glynmor\",\"title\":\"\",\"birth\":\"1712\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynmor/person-8615e1f2.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-2a5e7890\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-2a5e7890\",\"name\":\"Emlyn Glynmor\"},{\"personId\":\"person-64064dfd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-64064dfd\",\"name\":\"Eleri\"}],\"partners\":[],\"children\":[]}}",
+              "url": "../Stammbäume/Stammbaum.html?family=glynmor&mode=view&person=person-8615e1f2",
+              "fingerprint": "{\"name\":\"Ffraid Glynmor\",\"title\":\"\",\"birth\":\"1712\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynmor/person-8615e1f2.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"person-2a5e7890\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-2a5e7890\",\"name\":\"Emlyn Glynmor\"},{\"personId\":\"person-64064dfd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-64064dfd\",\"name\":\"Eleri\"}],\"partners\":[{\"personId\":\"edric-brynfael\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwynthor-stadtwache--edric-brynfael\",\"name\":\"Edric Brynfael\"}],\"children\":[]}}",
+              "score": 1000
+            },
+            {
+              "familyId": "haus-brynfael",
+              "familyTitle": "Haus Brynfael",
+              "personId": "person-8615e1f2",
+              "worldPersonId": "person--glynmor--person-8615e1f2",
+              "houseId": "house-glynmor",
+              "houseName": "Glynmor",
+              "familyRole": "married",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=person-8615e1f2",
+              "fingerprint": "{\"name\":\"Ffraid Glynmor\",\"title\":\"\",\"birth\":\"1712\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-glynmor\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-glynmor/person-8615e1f2.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"edric-brynfael\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwynthor-stadtwache--edric-brynfael\",\"name\":\"Edric Brynfael\"}],\"children\":[{\"personId\":\"eira-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--eira-brynfael\",\"name\":\"Eira Brynfael\"}]}}",
               "score": 1000
             }
           ],
@@ -393251,18 +393327,74 @@
         "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
         "sex": "male",
         "status": "alive",
-        "birth": "",
+        "birth": "1708",
         "death": "",
-        "houseId": "",
-        "houseName": "",
-        "familyRole": "",
-        "portraitPlaceholder": "",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
         "tags": [],
-        "sources": [],
+        "sources": [
+          {
+            "familyId": "haus-brynfael",
+            "personId": "edric-brynfael",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=edric-brynfael",
+            "fingerprint": "{\"name\":\"Edric Brynfael\",\"title\":\"Leutnant der Cochllamwyr\",\"birth\":\"1708\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-8615e1f2\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-8615e1f2\",\"name\":\"Ffraid Glynmor\"}],\"children\":[{\"personId\":\"eira-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--eira-brynfael\",\"name\":\"Eira Brynfael\"}]}}"
+          },
+          {
+            "familyId": "glynmor",
+            "personId": "edric-brynfael",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=glynmor&mode=view&person=edric-brynfael",
+            "fingerprint": "{\"name\":\"Edric Brynfael\",\"title\":\"Leutnant der Cochllamwyr\",\"birth\":\"1708\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"person-8615e1f2\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-8615e1f2\",\"name\":\"Ffraid Glynmor\"}],\"children\":[]}}"
+          }
+        ],
         "relationships": {
-          "parents": [],
-          "partners": [],
-          "children": []
+          "parents": [
+            {
+              "personId": "brynmor-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+              "name": "Brynmor Brynfael"
+            },
+            {
+              "personId": "ehefrau-brynmor-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "person-8615e1f2",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--glynmor--person-8615e1f2",
+              "name": "Ffraid Glynmor"
+            }
+          ],
+          "children": [
+            {
+              "personId": "eira-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--eira-brynfael",
+              "name": "Eira Brynfael"
+            }
+          ]
         }
       },
       "title": "Leutnant der Cochllamwyr",
@@ -393271,11 +393403,11 @@
       "currentLocation": "Gwynthor",
       "fraktion": "Cochllamwyr",
       "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
-      "bio": "Edric Brynfael ist Leutnant der Cochllamwyr, der Stadtwache von Gwynthor. Er teilt die Wachen für den Tordienst ein und meldet besondere Vorkommnisse seinem Hauptmann.\n\nWenn zwei Reisende dieselbe Geschichte verschieden erzählen, lässt Edric sich von beiden den Weg durch die Stadt beschreiben. Oft genügt die Frage, an welchem Brunnen sie abgebogen sind. Dabei hebt er eine Braue und wartet, bis einer von ihnen die Stille bricht.",
+      "bio": "Edric Brynfael ist Leutnant der Cochllamwyr, der Stadtwache von Gwynthor. Er teilt die Wachen für den Tordienst ein und meldet besondere Vorkommnisse seinem Hauptmann.\n\nWenn zwei Reisende dieselbe Geschichte verschieden erzählen, lässt Edric sich von beiden den Weg durch die Stadt beschreiben. Oft genügt die Frage, an welchem Brunnen sie abgebogen sind. Dabei hebt er eine Braue und wartet, bis einer von ihnen die Stille bricht.\n\nEdric ist der älteste Sohn von Brynmor Brynfael. Er heiratete 1738 Ffraid Glynmor. Ihre Tochter Eira kam 1739 zur Welt.",
       "status": "active",
       "archived": false,
       "createdAt": "2026-12-28T19:06:10.333Z",
-      "updatedAt": "2026-12-28T19:07:23.302Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
       "imageSetSchemaVersion": 1,
       "imageSets": [
         {
@@ -393476,33 +393608,80 @@
           {
             "label": "Dienstort",
             "value": "Gwynthor"
+          },
+          {
+            "label": "Ehefrau",
+            "value": "Ffraid Glynmor"
+          },
+          {
+            "label": "Tochter",
+            "value": "Eira Brynfael"
           }
         ],
         "biography": {
           "portrait": "/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png",
           "portraitFit": "cover",
           "biographyTitle": "Im Dienst der Stadtwache",
-          "biographyText": "<p>Edric Brynfael ist Leutnant der Cochllamwyr, der Stadtwache von Gwynthor. Er teilt die Wachen für den Tordienst ein und meldet besondere Vorkommnisse seinem Hauptmann.</p><p>Wenn zwei Reisende dieselbe Geschichte verschieden erzählen, lässt Edric sich von beiden den Weg durch die Stadt beschreiben. Oft genügt die Frage, an welchem Brunnen sie abgebogen sind. Dabei hebt er eine Braue und wartet, bis einer von ihnen die Stille bricht.</p>"
+          "biographyText": "<p>Edric Brynfael ist Leutnant der Cochllamwyr, der Stadtwache von Gwynthor. Er teilt die Wachen für den Tordienst ein und meldet besondere Vorkommnisse seinem Hauptmann.</p><p>Wenn zwei Reisende dieselbe Geschichte verschieden erzählen, lässt Edric sich von beiden den Weg durch die Stadt beschreiben. Oft genügt die Frage, an welchem Brunnen sie abgebogen sind. Dabei hebt er eine Braue und wartet, bis einer von ihnen die Stille bricht.</p><p>Edric ist der älteste Sohn von Brynmor Brynfael. Er heiratete 1738 Ffraid Glynmor. Ihre Tochter Eira kam 1739 zur Welt.</p>"
         }
       },
       "aliases": [],
+      "age": 32,
       "localRecord": {
         "recordId": "character--person--gwynthor-stadtwache--edric-brynfael",
-        "path": "records/orte/gwynthor/edric-brynfael--person--gwynthor-stadtwache--edric-brynfael/character.json",
+        "path": "records/familien/haus-brynfael/edric-brynfael--person--gwynthor-stadtwache--edric-brynfael/character.json",
         "schemaVersion": 1,
-        "contentHash": "77e6dc4e6f488a41949e49519439203953ed0c76883aaccde18c6daefd35238c",
+        "contentHash": "1b88831853ac7b4f35fe496b9b7c8a4377f7411fb6c5614098016fcc6975c85b",
         "firestoreDocumentIds": [
           "person--gwynthor-stadtwache--edric-brynfael"
         ],
         "classification": {
           "primary": {
-            "kind": "place",
-            "id": "gwynthor",
-            "label": "Gwynthor",
-            "source": "archive-tab"
+            "kind": "family",
+            "id": "haus-brynfael",
+            "label": "Haus Brynfael"
           },
-          "familyStatus": "pending",
-          "families": [],
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-brynfael",
+              "familyTitle": "Haus Brynfael",
+              "personId": "edric-brynfael",
+              "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+              "houseId": "house-brynfael",
+              "houseName": "Haus Brynfael",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=edric-brynfael",
+              "fingerprint": "{\"name\":\"Edric Brynfael\",\"title\":\"Leutnant der Cochllamwyr\",\"birth\":\"1708\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[{\"personId\":\"person-8615e1f2\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-8615e1f2\",\"name\":\"Ffraid Glynmor\"}],\"children\":[{\"personId\":\"eira-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--eira-brynfael\",\"name\":\"Eira Brynfael\"}]}}",
+              "score": 1000
+            },
+            {
+              "familyId": "glynmor",
+              "familyTitle": "Familie Glynmor",
+              "personId": "edric-brynfael",
+              "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+              "houseId": "house-brynfael",
+              "houseName": "Haus Brynfael",
+              "familyRole": "married",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=glynmor&mode=view&person=edric-brynfael",
+              "fingerprint": "{\"name\":\"Edric Brynfael\",\"title\":\"Leutnant der Cochllamwyr\",\"birth\":\"1708\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"/AleriaAlmanach/assets/gwynthor-stadtwache/portraits/edric-brynfael.png\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"person-8615e1f2\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-8615e1f2\",\"name\":\"Ffraid Glynmor\"}],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
           "groups": [],
           "places": [
             {
@@ -395606,6 +395785,1735 @@
         },
         "authoredFeature": "gwynthor-waisenhaus"
       }
+    },
+    {
+      "name": "Cledwyn Brynfael",
+      "title": "Waffenknecht des Hauses Draig",
+      "fraktion": "Haus Draig",
+      "role": "Waffenknecht des Hauses Draig",
+      "status": "dead",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Ältester der drei Brüder. Er fiel 1720 im Großen Krieg.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-28T21:40:00.000Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/cledwyn-brynfael-v1.webp",
+      "emotes": [],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/cledwyn-brynfael-v1.webp",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Cledwyn Brynfael",
+        "stats": [
+          {
+            "label": "Haus",
+            "value": "Haus Brynfael"
+          },
+          {
+            "label": "Geboren",
+            "value": "1675"
+          },
+          {
+            "label": "Gestorben",
+            "value": "1720"
+          },
+          {
+            "label": "Rolle",
+            "value": "Waffenknecht des Hauses Draig"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/cledwyn-brynfael-v1.webp",
+          "portraitFit": "contain",
+          "biographyTitle": "Cledwyn Brynfael",
+          "biographyText": "<p>Ältester der drei Brüder. Er fiel 1720 im Großen Krieg.</p>"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-brynfael--cledwyn-brynfael"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-brynfael--cledwyn-brynfael",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1675",
+        "death": "1720",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-brynfael",
+            "personId": "cledwyn-brynfael",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=cledwyn-brynfael",
+            "fingerprint": "{\"name\":\"Cledwyn Brynfael\",\"title\":\"Waffenknecht des Hauses Draig\",\"birth\":\"1675\",\"death\":\"1720\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/cledwyn-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "haus-brynfael-gruender",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "unknown",
+              "worldPersonId": "person--haus-brynfael--haus-brynfael-gruender",
+              "name": "Unbekannter Gründer"
+            },
+            {
+              "personId": "haus-brynfael-gruenderin",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "unknown",
+              "worldPersonId": "person--haus-brynfael--haus-brynfael-gruenderin",
+              "name": "Unbekannte Gründerin"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-brynfael--cledwyn-brynfael",
+      "gender": "male",
+      "age": 45,
+      "race": "Mensch",
+      "localRecord": {
+        "recordId": "character--person--haus-brynfael--cledwyn-brynfael",
+        "path": "records/familien/haus-brynfael/cledwyn-brynfael--person--haus-brynfael--cledwyn-brynfael/character.json",
+        "schemaVersion": 1,
+        "contentHash": "03f21f2f171a950902ebcf7267a39c7b176ab2230a54ca59caea8b6ed30cfb94",
+        "firestoreDocumentIds": [
+          "person--haus-brynfael--cledwyn-brynfael"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-brynfael",
+            "label": "Haus Brynfael"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-brynfael",
+              "familyTitle": "Haus Brynfael",
+              "personId": "cledwyn-brynfael",
+              "worldPersonId": "person--haus-brynfael--cledwyn-brynfael",
+              "houseId": "house-brynfael",
+              "houseName": "Haus Brynfael",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=cledwyn-brynfael",
+              "fingerprint": "{\"name\":\"Cledwyn Brynfael\",\"title\":\"Waffenknecht des Hauses Draig\",\"birth\":\"1675\",\"death\":\"1720\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/cledwyn-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "brynfael"
+      }
+    },
+    {
+      "name": "Brynmor Brynfael",
+      "title": "Familienoberhaupt · Waffenknecht des Hauses Draig",
+      "fraktion": "Haus Draig",
+      "role": "Familienoberhaupt · Waffenknecht des Hauses Draig",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Vater von Edric, Mabli, Gethin und Nia. Gethin folgte ihm in den Waffendienst.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-28T21:40:00.000Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/brynmor-brynfael-v1.webp",
+      "emotes": [],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/brynmor-brynfael-v1.webp",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Brynmor Brynfael",
+        "stats": [
+          {
+            "label": "Haus",
+            "value": "Haus Brynfael"
+          },
+          {
+            "label": "Geboren",
+            "value": "1678"
+          },
+          {
+            "label": "Rolle",
+            "value": "Familienoberhaupt · Waffenknecht des Hauses Draig"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/brynmor-brynfael-v1.webp",
+          "portraitFit": "contain",
+          "biographyTitle": "Brynmor Brynfael",
+          "biographyText": "<p>Vater von Edric, Mabli, Gethin und Nia. Gethin folgte ihm in den Waffendienst.</p>"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-brynfael--brynmor-brynfael"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1678",
+        "death": "",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-brynfael",
+            "personId": "brynmor-brynfael",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=brynmor-brynfael",
+            "fingerprint": "{\"name\":\"Brynmor Brynfael\",\"title\":\"Familienoberhaupt · Waffenknecht des Hauses Draig\",\"birth\":\"1678\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/brynmor-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"edric-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwynthor-stadtwache--edric-brynfael\",\"name\":\"Edric Brynfael\"},{\"personId\":\"mabli-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--mabli-brynfael\",\"name\":\"Mabli Brynfael\"},{\"personId\":\"gethin-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--gethin-brynfael\",\"name\":\"Gethin Brynfael\"},{\"personId\":\"nia-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--nia-brynfael\",\"name\":\"Nia Brynfael\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "haus-brynfael-gruender",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "unknown",
+              "worldPersonId": "person--haus-brynfael--haus-brynfael-gruender",
+              "name": "Unbekannter Gründer"
+            },
+            {
+              "personId": "haus-brynfael-gruenderin",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "unknown",
+              "worldPersonId": "person--haus-brynfael--haus-brynfael-gruenderin",
+              "name": "Unbekannte Gründerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "ehefrau-brynmor-brynfael",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "children": [
+            {
+              "personId": "edric-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+              "name": "Edric Brynfael"
+            },
+            {
+              "personId": "mabli-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--mabli-brynfael",
+              "name": "Mabli Brynfael"
+            },
+            {
+              "personId": "gethin-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--gethin-brynfael",
+              "name": "Gethin Brynfael"
+            },
+            {
+              "personId": "nia-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--nia-brynfael",
+              "name": "Nia Brynfael"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-brynfael--brynmor-brynfael",
+      "gender": "male",
+      "age": 62,
+      "race": "Mensch",
+      "localRecord": {
+        "recordId": "character--person--haus-brynfael--brynmor-brynfael",
+        "path": "records/familien/haus-brynfael/brynmor-brynfael--person--haus-brynfael--brynmor-brynfael/character.json",
+        "schemaVersion": 1,
+        "contentHash": "a0bfb065e14f71ee21f11ec2900dfddb405cb52fe8d1d17417368a84f2d112bb",
+        "firestoreDocumentIds": [
+          "person--haus-brynfael--brynmor-brynfael"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-brynfael",
+            "label": "Haus Brynfael"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-brynfael",
+              "familyTitle": "Haus Brynfael",
+              "personId": "brynmor-brynfael",
+              "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+              "houseId": "house-brynfael",
+              "houseName": "Haus Brynfael",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=brynmor-brynfael",
+              "fingerprint": "{\"name\":\"Brynmor Brynfael\",\"title\":\"Familienoberhaupt · Waffenknecht des Hauses Draig\",\"birth\":\"1678\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/brynmor-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"edric-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwynthor-stadtwache--edric-brynfael\",\"name\":\"Edric Brynfael\"},{\"personId\":\"mabli-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--mabli-brynfael\",\"name\":\"Mabli Brynfael\"},{\"personId\":\"gethin-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--gethin-brynfael\",\"name\":\"Gethin Brynfael\"},{\"personId\":\"nia-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--nia-brynfael\",\"name\":\"Nia Brynfael\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "brynfael"
+      }
+    },
+    {
+      "name": "Meilyr Brynfael",
+      "title": "Kammerdiener im Hause Draig",
+      "fraktion": "Haus Draig",
+      "role": "Kammerdiener im Hause Draig",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Brynmors jüngerer Bruder und Vater von Aled. Er verlor seine Frau 1734.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-28T21:40:00.000Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp",
+      "emotes": [],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Meilyr Brynfael",
+        "stats": [
+          {
+            "label": "Haus",
+            "value": "Haus Brynfael"
+          },
+          {
+            "label": "Geboren",
+            "value": "1682"
+          },
+          {
+            "label": "Rolle",
+            "value": "Kammerdiener im Hause Draig"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp",
+          "portraitFit": "contain",
+          "biographyTitle": "Meilyr Brynfael",
+          "biographyText": "<p>Brynmors jüngerer Bruder und Vater von Aled. Er verlor seine Frau 1734.</p>"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-brynfael--meilyr-brynfael"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1682",
+        "death": "",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-brynfael",
+            "personId": "meilyr-brynfael",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=meilyr-brynfael",
+            "fingerprint": "{\"name\":\"Meilyr Brynfael\",\"title\":\"Kammerdiener im Hause Draig\",\"birth\":\"1682\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"ehefrau-meilyr-brynfael\",\"type\":\"marriage\",\"status\":\"widowed\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-meilyr-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"aled-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--aled-brynfael\",\"name\":\"Aled Brynfael\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "haus-brynfael-gruender",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "unknown",
+              "worldPersonId": "person--haus-brynfael--haus-brynfael-gruender",
+              "name": "Unbekannter Gründer"
+            },
+            {
+              "personId": "haus-brynfael-gruenderin",
+              "type": "claimed",
+              "legitimacy": "unknown",
+              "certainty": "unknown",
+              "worldPersonId": "person--haus-brynfael--haus-brynfael-gruenderin",
+              "name": "Unbekannte Gründerin"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "ehefrau-meilyr-brynfael",
+              "type": "marriage",
+              "status": "widowed",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--ehefrau-meilyr-brynfael",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "children": [
+            {
+              "personId": "aled-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--aled-brynfael",
+              "name": "Aled Brynfael"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-brynfael--meilyr-brynfael",
+      "gender": "male",
+      "age": 58,
+      "race": "Mensch",
+      "localRecord": {
+        "recordId": "character--person--haus-brynfael--meilyr-brynfael",
+        "path": "records/familien/haus-brynfael/meilyr-brynfael--person--haus-brynfael--meilyr-brynfael/character.json",
+        "schemaVersion": 1,
+        "contentHash": "f12f984957f441083a19d2127da565a6f26d2c63f8ad36625b0beddd062b779e",
+        "firestoreDocumentIds": [
+          "person--haus-brynfael--meilyr-brynfael"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-brynfael",
+            "label": "Haus Brynfael"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-brynfael",
+              "familyTitle": "Haus Brynfael",
+              "personId": "meilyr-brynfael",
+              "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+              "houseId": "house-brynfael",
+              "houseName": "Haus Brynfael",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=meilyr-brynfael",
+              "fingerprint": "{\"name\":\"Meilyr Brynfael\",\"title\":\"Kammerdiener im Hause Draig\",\"birth\":\"1682\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"ehefrau-meilyr-brynfael\",\"type\":\"marriage\",\"status\":\"widowed\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-meilyr-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"aled-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--aled-brynfael\",\"name\":\"Aled Brynfael\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "brynfael"
+      }
+    },
+    {
+      "name": "Aled Brynfael",
+      "title": "Stadtwache",
+      "fraktion": "Cochllamwyr",
+      "role": "Stadtwache",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Aled ist der Sohn des Kammerdieners Meilyr Brynfael und der Vetter von Edric und Mabli.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-28T21:40:00.000Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+      "emotes": [],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Aled Brynfael",
+        "stats": [
+          {
+            "label": "Haus",
+            "value": "Haus Brynfael"
+          },
+          {
+            "label": "Geboren",
+            "value": "1716"
+          },
+          {
+            "label": "Rolle",
+            "value": "Stadtwache"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp",
+          "portraitFit": "contain",
+          "biographyTitle": "Aled Brynfael",
+          "biographyText": "<p>Aled ist der Sohn des Kammerdieners Meilyr Brynfael und der Vetter von Edric und Mabli.</p>"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-brynfael--aled-brynfael"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-brynfael--aled-brynfael",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1716",
+        "death": "",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-brynfael",
+            "personId": "aled-brynfael",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=aled-brynfael",
+            "fingerprint": "{\"name\":\"Aled Brynfael\",\"title\":\"Stadtwache von Gwynthor · Cochllamwyr\",\"birth\":\"1716\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"meilyr-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--meilyr-brynfael\",\"name\":\"Meilyr Brynfael\"},{\"personId\":\"ehefrau-meilyr-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-meilyr-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "meilyr-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+              "name": "Meilyr Brynfael"
+            },
+            {
+              "personId": "ehefrau-meilyr-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--ehefrau-meilyr-brynfael",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-brynfael--aled-brynfael",
+      "gender": "male",
+      "age": 24,
+      "race": "Mensch",
+      "localRecord": {
+        "recordId": "character--person--haus-brynfael--aled-brynfael",
+        "path": "records/familien/haus-brynfael/aled-brynfael--person--haus-brynfael--aled-brynfael/character.json",
+        "schemaVersion": 1,
+        "contentHash": "4007f9645ad177812a31df8c59c2be75ebece29ebb97702d207a980dc14bf105",
+        "firestoreDocumentIds": [
+          "person--haus-brynfael--aled-brynfael"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-brynfael",
+            "label": "Haus Brynfael"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-brynfael",
+              "familyTitle": "Haus Brynfael",
+              "personId": "aled-brynfael",
+              "worldPersonId": "person--haus-brynfael--aled-brynfael",
+              "houseId": "house-brynfael",
+              "houseName": "Haus Brynfael",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=aled-brynfael",
+              "fingerprint": "{\"name\":\"Aled Brynfael\",\"title\":\"Stadtwache von Gwynthor · Cochllamwyr\",\"birth\":\"1716\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/aled-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"meilyr-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--meilyr-brynfael\",\"name\":\"Meilyr Brynfael\"},{\"personId\":\"ehefrau-meilyr-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-meilyr-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-stadtwache"
+      }
+    },
+    {
+      "name": "Mabli Brynfael",
+      "title": "Stadtwache",
+      "fraktion": "Cochllamwyr",
+      "role": "Stadtwache",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Mabli trägt wie ihr älterer Bruder Edric den roten Mantel der Stadtwache. Ihr Bruder Gethin dient als Waffenknecht im Haus Draig.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-28T21:40:00.000Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp",
+      "emotes": [],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Mabli Brynfael",
+        "stats": [
+          {
+            "label": "Haus",
+            "value": "Haus Brynfael"
+          },
+          {
+            "label": "Geboren",
+            "value": "1717"
+          },
+          {
+            "label": "Rolle",
+            "value": "Stadtwache"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp",
+          "portraitFit": "contain",
+          "biographyTitle": "Mabli Brynfael",
+          "biographyText": "<p>Mabli trägt wie ihr älterer Bruder Edric den roten Mantel der Stadtwache. Ihr Bruder Gethin dient als Waffenknecht im Haus Draig.</p>"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-brynfael--mabli-brynfael"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-brynfael--mabli-brynfael",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1717",
+        "death": "",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-brynfael",
+            "personId": "mabli-brynfael",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=mabli-brynfael",
+            "fingerprint": "{\"name\":\"Mabli Brynfael\",\"title\":\"Stadtwache von Gwynthor · Cochllamwyr\",\"birth\":\"1717\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "brynmor-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+              "name": "Brynmor Brynfael"
+            },
+            {
+              "personId": "ehefrau-brynmor-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-brynfael--mabli-brynfael",
+      "gender": "female",
+      "age": 23,
+      "race": "Mensch",
+      "localRecord": {
+        "recordId": "character--person--haus-brynfael--mabli-brynfael",
+        "path": "records/familien/haus-brynfael/mabli-brynfael--person--haus-brynfael--mabli-brynfael/character.json",
+        "schemaVersion": 1,
+        "contentHash": "898be60c7e8452a83bed6ebcf8064e53810254674146932ee7c3b4182ce82b5b",
+        "firestoreDocumentIds": [
+          "person--haus-brynfael--mabli-brynfael"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-brynfael",
+            "label": "Haus Brynfael"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-brynfael",
+              "familyTitle": "Haus Brynfael",
+              "personId": "mabli-brynfael",
+              "worldPersonId": "person--haus-brynfael--mabli-brynfael",
+              "houseId": "house-brynfael",
+              "houseName": "Haus Brynfael",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=mabli-brynfael",
+              "fingerprint": "{\"name\":\"Mabli Brynfael\",\"title\":\"Stadtwache von Gwynthor · Cochllamwyr\",\"birth\":\"1717\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-stadtwache"
+      }
+    },
+    {
+      "name": "Gethin Brynfael",
+      "title": "Waffenknecht des Hauses Draig",
+      "fraktion": "Haus Draig",
+      "role": "Waffenknecht des Hauses Draig",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Der jüngere Sohn von Brynmor steht im Waffendienst der Draig.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-28T21:40:00.000Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp",
+      "emotes": [],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Gethin Brynfael",
+        "stats": [
+          {
+            "label": "Haus",
+            "value": "Haus Brynfael"
+          },
+          {
+            "label": "Geboren",
+            "value": "1719"
+          },
+          {
+            "label": "Rolle",
+            "value": "Waffenknecht des Hauses Draig"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp",
+          "portraitFit": "contain",
+          "biographyTitle": "Gethin Brynfael",
+          "biographyText": "<p>Der jüngere Sohn von Brynmor steht im Waffendienst der Draig.</p>"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-brynfael--gethin-brynfael"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-brynfael--gethin-brynfael",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1719",
+        "death": "",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-brynfael",
+            "personId": "gethin-brynfael",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=gethin-brynfael",
+            "fingerprint": "{\"name\":\"Gethin Brynfael\",\"title\":\"Waffenknecht des Hauses Draig\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "brynmor-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+              "name": "Brynmor Brynfael"
+            },
+            {
+              "personId": "ehefrau-brynmor-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-brynfael--gethin-brynfael",
+      "gender": "male",
+      "age": 21,
+      "race": "Mensch",
+      "localRecord": {
+        "recordId": "character--person--haus-brynfael--gethin-brynfael",
+        "path": "records/familien/haus-brynfael/gethin-brynfael--person--haus-brynfael--gethin-brynfael/character.json",
+        "schemaVersion": 1,
+        "contentHash": "ee8bff6a6079bf449b419d26e47659d03dd03126dd155a62a56e799155645a1e",
+        "firestoreDocumentIds": [
+          "person--haus-brynfael--gethin-brynfael"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-brynfael",
+            "label": "Haus Brynfael"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-brynfael",
+              "familyTitle": "Haus Brynfael",
+              "personId": "gethin-brynfael",
+              "worldPersonId": "person--haus-brynfael--gethin-brynfael",
+              "houseId": "house-brynfael",
+              "houseName": "Haus Brynfael",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=gethin-brynfael",
+              "fingerprint": "{\"name\":\"Gethin Brynfael\",\"title\":\"Waffenknecht des Hauses Draig\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "brynfael"
+      }
+    },
+    {
+      "name": "Nia Brynfael",
+      "title": "Zofe im Hause Draig",
+      "fraktion": "Haus Draig",
+      "role": "Zofe im Hause Draig",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Als jüngste der vier Geschwister arbeitet Nia wie ihre Mutter im Haushalt der Draig.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-28T21:40:00.000Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp",
+      "emotes": [],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Nia Brynfael",
+        "stats": [
+          {
+            "label": "Haus",
+            "value": "Haus Brynfael"
+          },
+          {
+            "label": "Geboren",
+            "value": "1723"
+          },
+          {
+            "label": "Rolle",
+            "value": "Zofe im Hause Draig"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp",
+          "portraitFit": "contain",
+          "biographyTitle": "Nia Brynfael",
+          "biographyText": "<p>Als jüngste der vier Geschwister arbeitet Nia wie ihre Mutter im Haushalt der Draig.</p>"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-brynfael--nia-brynfael"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-brynfael--nia-brynfael",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1723",
+        "death": "",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-brynfael",
+            "personId": "nia-brynfael",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=nia-brynfael",
+            "fingerprint": "{\"name\":\"Nia Brynfael\",\"title\":\"Zofe im Hause Draig\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "brynmor-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+              "name": "Brynmor Brynfael"
+            },
+            {
+              "personId": "ehefrau-brynmor-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+              "name": "Unbekannte Ehefrau"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-brynfael--nia-brynfael",
+      "gender": "female",
+      "age": 17,
+      "race": "Mensch",
+      "localRecord": {
+        "recordId": "character--person--haus-brynfael--nia-brynfael",
+        "path": "records/familien/haus-brynfael/nia-brynfael--person--haus-brynfael--nia-brynfael/character.json",
+        "schemaVersion": 1,
+        "contentHash": "de817bdf4ef430e3ca0beafe45ba6479c7ae6eb485e616f94c94834f0de28dec",
+        "firestoreDocumentIds": [
+          "person--haus-brynfael--nia-brynfael"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-brynfael",
+            "label": "Haus Brynfael"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-brynfael",
+              "familyTitle": "Haus Brynfael",
+              "personId": "nia-brynfael",
+              "worldPersonId": "person--haus-brynfael--nia-brynfael",
+              "houseId": "house-brynfael",
+              "houseName": "Haus Brynfael",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=nia-brynfael",
+              "fingerprint": "{\"name\":\"Nia Brynfael\",\"title\":\"Zofe im Hause Draig\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "brynfael"
+      }
+    },
+    {
+      "name": "Eira Brynfael",
+      "title": "Tochter von Edric und Ffraid",
+      "fraktion": "Haus Brynfael",
+      "role": "Tochter von Edric und Ffraid",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Tochter von Edric und Ffraid, geboren 1739.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-28T21:40:00.000Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/eira-brynfael-v1.webp",
+      "emotes": [],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/eira-brynfael-v1.webp",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Eira Brynfael",
+        "stats": [
+          {
+            "label": "Haus",
+            "value": "Haus Brynfael"
+          },
+          {
+            "label": "Geboren",
+            "value": "1739"
+          },
+          {
+            "label": "Rolle",
+            "value": "Tochter von Edric und Ffraid"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/eira-brynfael-v1.webp",
+          "portraitFit": "contain",
+          "biographyTitle": "Eira Brynfael",
+          "biographyText": "<p>Tochter von Edric und Ffraid, geboren 1739.</p>"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-brynfael--eira-brynfael"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-brynfael--eira-brynfael",
+        "sex": "female",
+        "status": "alive",
+        "birth": "1739",
+        "death": "",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-brynfael",
+            "personId": "eira-brynfael",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=eira-brynfael",
+            "fingerprint": "{\"name\":\"Eira Brynfael\",\"title\":\"\",\"birth\":\"1739\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/eira-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"edric-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwynthor-stadtwache--edric-brynfael\",\"name\":\"Edric Brynfael\"},{\"personId\":\"person-8615e1f2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-8615e1f2\",\"name\":\"Ffraid Glynmor\"}],\"partners\":[],\"children\":[]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "edric-brynfael",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+              "name": "Edric Brynfael"
+            },
+            {
+              "personId": "person-8615e1f2",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--glynmor--person-8615e1f2",
+              "name": "Ffraid Glynmor"
+            }
+          ],
+          "partners": [],
+          "children": []
+        }
+      },
+      "id": "person--haus-brynfael--eira-brynfael",
+      "gender": "female",
+      "age": 1,
+      "race": "Mensch",
+      "localRecord": {
+        "recordId": "character--person--haus-brynfael--eira-brynfael",
+        "path": "records/familien/haus-brynfael/eira-brynfael--person--haus-brynfael--eira-brynfael/character.json",
+        "schemaVersion": 1,
+        "contentHash": "a95b57c9b817f0aae3449e2bc9abc8d637197602f7cfe0c9080e59916954701d",
+        "firestoreDocumentIds": [
+          "person--haus-brynfael--eira-brynfael"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-brynfael",
+            "label": "Haus Brynfael"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-brynfael",
+              "familyTitle": "Haus Brynfael",
+              "personId": "eira-brynfael",
+              "worldPersonId": "person--haus-brynfael--eira-brynfael",
+              "houseId": "house-brynfael",
+              "houseName": "Haus Brynfael",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=eira-brynfael",
+              "fingerprint": "{\"name\":\"Eira Brynfael\",\"title\":\"\",\"birth\":\"1739\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/eira-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"edric-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwynthor-stadtwache--edric-brynfael\",\"name\":\"Edric Brynfael\"},{\"personId\":\"person-8615e1f2\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--glynmor--person-8615e1f2\",\"name\":\"Ffraid Glynmor\"}],\"partners\":[],\"children\":[]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "brynfael"
+      }
+    },
+    {
+      "name": "Ferydnand Gafyr",
+      "title": "Kommandant",
+      "fraktion": "Cochllamwyr",
+      "role": "Kommandant",
+      "status": "active",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+      "currentLocation": "Gwynthor",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Ferydnand führt die Cochllamwyr und die Wache von Gwynthor innerhalb der Marschallstruktur der Grafschaft. Für die Cochllamwyr stehen ihm zwei Stellvertreter und vier Hauptmänner zur Seite.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-28T21:40:00.000Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+      "emotes": [],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Ferydnand Gafyr",
+        "stats": [
+          {
+            "label": "Haus",
+            "value": "Haus Gafyr"
+          },
+          {
+            "label": "Geboren",
+            "value": "1674"
+          },
+          {
+            "label": "Rolle",
+            "value": "Kommandant"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+          "portraitFit": "contain",
+          "biographyTitle": "Ferydnand Gafyr",
+          "biographyText": "<p>Ferydnand führt die Cochllamwyr und die Wache von Gwynthor innerhalb der Marschallstruktur der Grafschaft. Für die Cochllamwyr stehen ihm zwei Stellvertreter und vier Hauptmänner zur Seite.</p>"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-gafyr--ferydnand-gafyr"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-gafyr--ferydnand-gafyr",
+        "sex": "male",
+        "status": "alive",
+        "birth": "1674",
+        "death": "",
+        "houseId": "house-gafyr",
+        "houseName": "Haus Gafyr",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-gafyr",
+            "personId": "ferydnand-gafyr",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-gafyr&mode=view&person=ferydnand-gafyr",
+            "fingerprint": "{\"name\":\"Ferydnand Gafyr\",\"title\":\"\",\"birth\":\"1674\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gafyr\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gerwyn-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--gerwyn-gafyr\",\"name\":\"Gerwyn Gafyr\"},{\"personId\":\"siobhan-gallchobhair\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gallchobhair--siobhan-gallchobhair\",\"name\":\"Siobhan Gallchobhair\"}],\"partners\":[{\"personId\":\"niniel-mwyalchen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mwyalchen--niniel-mwyalchen\",\"name\":\"Niniel Mwyalchen\"}],\"children\":[{\"personId\":\"rheinallt-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--rheinallt-gafyr\",\"name\":\"Rheinallt Gafyr\"},{\"personId\":\"heledd-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--heledd-gafyr\",\"name\":\"Heledd Gafyr\"},{\"personId\":\"roderic-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--roderic-gafyr\",\"name\":\"Roderic Gafyr\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [
+            {
+              "personId": "gerwyn-gafyr",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-gafyr--gerwyn-gafyr",
+              "name": "Gerwyn Gafyr"
+            },
+            {
+              "personId": "siobhan-gallchobhair",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-gallchobhair--siobhan-gallchobhair",
+              "name": "Siobhan Gallchobhair"
+            }
+          ],
+          "partners": [
+            {
+              "personId": "niniel-mwyalchen",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-mwyalchen--niniel-mwyalchen",
+              "name": "Niniel Mwyalchen"
+            }
+          ],
+          "children": [
+            {
+              "personId": "rheinallt-gafyr",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-gafyr--rheinallt-gafyr",
+              "name": "Rheinallt Gafyr"
+            },
+            {
+              "personId": "heledd-gafyr",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-gafyr--heledd-gafyr",
+              "name": "Heledd Gafyr"
+            },
+            {
+              "personId": "roderic-gafyr",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-gafyr--roderic-gafyr",
+              "name": "Roderic Gafyr"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-gafyr--ferydnand-gafyr",
+      "gender": "male",
+      "age": 66,
+      "race": "Mensch",
+      "localRecord": {
+        "recordId": "character--person--haus-gafyr--ferydnand-gafyr",
+        "path": "records/familien/haus-gafyr/ferydnand-gafyr--person--haus-gafyr--ferydnand-gafyr/character.json",
+        "schemaVersion": 1,
+        "contentHash": "e452671cd2d4b840586bf339b0fe7bf54048786bff9a42263a64dc3a8e7e274b",
+        "firestoreDocumentIds": [
+          "person--haus-gafyr--ferydnand-gafyr"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-gafyr",
+            "label": "Haus Gafyr"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-gafyr",
+              "familyTitle": "Haus Gafyr",
+              "personId": "ferydnand-gafyr",
+              "worldPersonId": "person--haus-gafyr--ferydnand-gafyr",
+              "houseId": "house-gafyr",
+              "houseName": "Haus Gafyr",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Llamreis Ankunft",
+                "Gwynthor"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-gafyr&mode=view&person=ferydnand-gafyr",
+              "fingerprint": "{\"name\":\"Ferydnand Gafyr\",\"title\":\"\",\"birth\":\"1674\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gafyr\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gerwyn-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--gerwyn-gafyr\",\"name\":\"Gerwyn Gafyr\"},{\"personId\":\"siobhan-gallchobhair\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gallchobhair--siobhan-gallchobhair\",\"name\":\"Siobhan Gallchobhair\"}],\"partners\":[{\"personId\":\"niniel-mwyalchen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mwyalchen--niniel-mwyalchen\",\"name\":\"Niniel Mwyalchen\"}],\"children\":[{\"personId\":\"rheinallt-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--rheinallt-gafyr\",\"name\":\"Rheinallt Gafyr\"},{\"personId\":\"heledd-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--heledd-gafyr\",\"name\":\"Heledd Gafyr\"},{\"personId\":\"roderic-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--roderic-gafyr\",\"name\":\"Roderic Gafyr\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-stadtwache"
+      }
+    },
+    {
+      "name": "Idwalladr Arwydd",
+      "title": "Ehemaliger Stadtwächter",
+      "fraktion": "Haus Arwydd",
+      "role": "Ehemaliger Stadtwächter",
+      "status": "dead",
+      "relevance": "",
+      "taxonomyPath": "Cenyr > Celtigerns Wacht > Rhonwens Tränen > Castellbryn",
+      "currentLocation": "",
+      "origin": "",
+      "plotNode": "",
+      "profileLink": "",
+      "playerOwner": "",
+      "bio": "Idwalladr diente zunächst als Stadtwächter in Gwynthor, später am Hof. Er fiel 1720 in der Schlacht um Castellbryn und wurde postum zum Ritter geschlagen.",
+      "aliases": [],
+      "archived": false,
+      "createdAt": "2026-12-28T21:40:00.000Z",
+      "updatedAt": "2026-12-28T21:40:00.000Z",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg",
+      "emotes": [],
+      "emotesOverride": true,
+      "imageSetSchemaVersion": 1,
+      "imageSets": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "portrait": "../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg",
+          "emotes": [],
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ],
+      "activeImageSetId": "standard",
+      "imageSetsOverride": true,
+      "inventory": null,
+      "biography": {
+        "schema": "aleria.biography-module",
+        "schemaVersion": 1,
+        "pageTitle": "Idwalladr Arwydd",
+        "stats": [
+          {
+            "label": "Haus",
+            "value": "Haus Arwydd"
+          },
+          {
+            "label": "Geboren",
+            "value": "1653"
+          },
+          {
+            "label": "Gestorben",
+            "value": "1720"
+          },
+          {
+            "label": "Rolle",
+            "value": "Ehemaliger Stadtwächter"
+          }
+        ],
+        "biography": {
+          "portrait": "../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg",
+          "portraitFit": "contain",
+          "biographyTitle": "Idwalladr Arwydd",
+          "biographyText": "<p>Idwalladr diente zunächst als Stadtwächter in Gwynthor, später am Hof. Er fiel 1720 in der Schlacht um Castellbryn und wurde postum zum Ritter geschlagen.</p>"
+        }
+      },
+      "identity": {
+        "worldPersonId": "person--haus-arwydd--idwalladr-arwydd"
+      },
+      "genealogy": {
+        "worldPersonId": "person--haus-arwydd--idwalladr-arwydd",
+        "sex": "male",
+        "status": "dead",
+        "birth": "1653",
+        "death": "1720",
+        "houseId": "house-arwydd",
+        "houseName": "Haus Arwydd",
+        "familyRole": "core",
+        "portraitPlaceholder": "auto",
+        "tags": [],
+        "sources": [
+          {
+            "familyId": "haus-arwydd",
+            "personId": "idwalladr-arwydd",
+            "releaseId": "",
+            "publishedAt": "",
+            "importedAt": "2026-12-28T21:40:00.000Z",
+            "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+            "url": "../Stammbäume/Stammbaum.html?family=haus-arwydd&mode=view&person=idwalladr-arwydd",
+            "fingerprint": "{\"name\":\"Idwalladr Arwydd\",\"title\":\"\",\"birth\":\"1653\",\"death\":\"1720\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-arwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"carys\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--carys\",\"name\":\"Carys\"}],\"children\":[{\"personId\":\"imogen-arwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--imogen-arwydd\",\"name\":\"Imogen Arwydd\"},{\"personId\":\"idris-arwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--idris-arwydd\",\"name\":\"Idris Arwydd\"},{\"personId\":\"iseult-arwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--iseult-arwydd\",\"name\":\"Iseult Arwydd\"}]}}"
+          }
+        ],
+        "relationships": {
+          "parents": [],
+          "partners": [
+            {
+              "personId": "carys",
+              "type": "marriage",
+              "status": "active",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-arwydd--carys",
+              "name": "Carys"
+            }
+          ],
+          "children": [
+            {
+              "personId": "imogen-arwydd",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-arwydd--imogen-arwydd",
+              "name": "Imogen Arwydd"
+            },
+            {
+              "personId": "idris-arwydd",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-arwydd--idris-arwydd",
+              "name": "Idris Arwydd"
+            },
+            {
+              "personId": "iseult-arwydd",
+              "type": "biological",
+              "legitimacy": "legitimate",
+              "certainty": "confirmed",
+              "worldPersonId": "person--haus-arwydd--iseult-arwydd",
+              "name": "Iseult Arwydd"
+            }
+          ]
+        }
+      },
+      "id": "person--haus-arwydd--idwalladr-arwydd",
+      "gender": "male",
+      "age": 67,
+      "race": "Mensch",
+      "localRecord": {
+        "recordId": "character--person--haus-arwydd--idwalladr-arwydd",
+        "path": "records/familien/haus-arwydd/idwalladr-arwydd--person--haus-arwydd--idwalladr-arwydd/character.json",
+        "schemaVersion": 1,
+        "contentHash": "4463ea485abf97413c4143e1eaa83cfd39ac4c88cd13647e2821dea9cf0e9dda",
+        "firestoreDocumentIds": [
+          "person--haus-arwydd--idwalladr-arwydd"
+        ],
+        "classification": {
+          "primary": {
+            "kind": "family",
+            "id": "haus-arwydd",
+            "label": "Haus Arwydd"
+          },
+          "familyStatus": "linked",
+          "families": [
+            {
+              "familyId": "haus-arwydd",
+              "familyTitle": "Haus Arwydd",
+              "personId": "idwalladr-arwydd",
+              "worldPersonId": "person--haus-arwydd--idwalladr-arwydd",
+              "houseId": "house-arwydd",
+              "houseName": "Haus Arwydd",
+              "familyRole": "core",
+              "source": "project",
+              "folderPath": [
+                "Cenyr",
+                "Celtigerns Wacht",
+                "Rhonwens Tränen",
+                "Castellbryn"
+              ],
+              "url": "../Stammbäume/Stammbaum.html?family=haus-arwydd&mode=view&person=idwalladr-arwydd",
+              "fingerprint": "{\"name\":\"Idwalladr Arwydd\",\"title\":\"\",\"birth\":\"1653\",\"death\":\"1720\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-arwydd\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-arwydd/idwalladr-arwydd.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[],\"partners\":[{\"personId\":\"carys\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--carys\",\"name\":\"Carys\"}],\"children\":[{\"personId\":\"imogen-arwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--imogen-arwydd\",\"name\":\"Imogen Arwydd\"},{\"personId\":\"idris-arwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--idris-arwydd\",\"name\":\"Idris Arwydd\"},{\"personId\":\"iseult-arwydd\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-arwydd--iseult-arwydd\",\"name\":\"Iseult Arwydd\"}]}}",
+              "score": 1000
+            }
+          ],
+          "groups": [],
+          "places": [
+            {
+              "id": "gwynthor",
+              "label": "Gwynthor",
+              "source": "archive-tab"
+            }
+          ]
+        },
+        "authoredFeature": "gwynthor-stadtwache"
+      }
     }
   ],
   "charTabs": {
@@ -396143,7 +398051,17 @@
         "person--gwynthor-waisenhaus--leif",
         "person--gwynthor-waisenhaus--sairwen",
         "person--gwynthor-waisenhaus--irma",
-        "person--gwynthor-waisenhaus--cyror"
+        "person--gwynthor-waisenhaus--cyror",
+        "person--haus-brynfael--cledwyn-brynfael",
+        "person--haus-brynfael--brynmor-brynfael",
+        "person--haus-brynfael--meilyr-brynfael",
+        "person--haus-brynfael--aled-brynfael",
+        "person--haus-brynfael--mabli-brynfael",
+        "person--haus-brynfael--gethin-brynfael",
+        "person--haus-brynfael--nia-brynfael",
+        "person--haus-brynfael--eira-brynfael",
+        "person--haus-gafyr--ferydnand-gafyr",
+        "person--haus-arwydd--idwalladr-arwydd"
       ],
       "Dun Athar": [
         "2bCru7S3YGrzjFnYpnN9",

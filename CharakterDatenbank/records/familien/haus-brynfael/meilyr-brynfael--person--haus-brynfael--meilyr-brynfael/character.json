@@ -1,0 +1,367 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-brynfael--meilyr-brynfael",
+  "slug": "meilyr-brynfael",
+  "identity": {
+    "name": "Meilyr Brynfael",
+    "aliases": [],
+    "worldPersonId": "person--haus-brynfael--meilyr-brynfael"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-brynfael",
+      "label": "Haus Brynfael"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-brynfael",
+        "familyTitle": "Haus Brynfael",
+        "personId": "meilyr-brynfael",
+        "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=meilyr-brynfael",
+        "fingerprint": "{\"name\":\"Meilyr Brynfael\",\"title\":\"Kammerdiener im Hause Draig\",\"birth\":\"1682\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"ehefrau-meilyr-brynfael\",\"type\":\"marriage\",\"status\":\"widowed\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-meilyr-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"aled-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--aled-brynfael\",\"name\":\"Aled Brynfael\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-brynfael--meilyr-brynfael",
+      "documentIds": [
+        "person--haus-brynfael--meilyr-brynfael"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-brynfael--meilyr-brynfael",
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-brynfael",
+        "personId": "meilyr-brynfael",
+        "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=meilyr-brynfael"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/meilyr-brynfael.json",
+    "sourceExportedAt": "2026-12-28T21:40:00.000Z",
+    "sourceUpdatedAt": "2026-12-28T21:40:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-brynfael--meilyr-brynfael"
+    ],
+    "contentHash": "f12f984957f441083a19d2127da565a6f26d2c63f8ad36625b0beddd062b779e"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "brynfael"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Meilyr Brynfael",
+        "title": "Kammerdiener im Hause Draig",
+        "fraktion": "Haus Draig",
+        "role": "Kammerdiener im Hause Draig",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Gwynthor",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Brynmors jüngerer Bruder und Vater von Aled. Er verlor seine Frau 1734.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-12-28T21:40:00.000Z",
+            "updatedAt": "2026-12-28T21:40:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Meilyr Brynfael",
+          "stats": [
+            {
+              "label": "Haus",
+              "value": "Haus Brynfael"
+            },
+            {
+              "label": "Geboren",
+              "value": "1682"
+            },
+            {
+              "label": "Rolle",
+              "value": "Kammerdiener im Hause Draig"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp",
+            "portraitFit": "contain",
+            "biographyTitle": "Meilyr Brynfael",
+            "biographyText": "<p>Brynmors jüngerer Bruder und Vater von Aled. Er verlor seine Frau 1734.</p>"
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-brynfael--meilyr-brynfael"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1682",
+          "death": "",
+          "houseId": "house-brynfael",
+          "houseName": "Haus Brynfael",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-brynfael",
+              "personId": "meilyr-brynfael",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-28T21:40:00.000Z",
+              "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=meilyr-brynfael",
+              "fingerprint": "{\"name\":\"Meilyr Brynfael\",\"title\":\"Kammerdiener im Hause Draig\",\"birth\":\"1682\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"ehefrau-meilyr-brynfael\",\"type\":\"marriage\",\"status\":\"widowed\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-meilyr-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"aled-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--aled-brynfael\",\"name\":\"Aled Brynfael\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "haus-brynfael-gruender",
+                "type": "claimed",
+                "legitimacy": "unknown",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-brynfael--haus-brynfael-gruender",
+                "name": "Unbekannter Gründer"
+              },
+              {
+                "personId": "haus-brynfael-gruenderin",
+                "type": "claimed",
+                "legitimacy": "unknown",
+                "certainty": "unknown",
+                "worldPersonId": "person--haus-brynfael--haus-brynfael-gruenderin",
+                "name": "Unbekannte Gründerin"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "ehefrau-meilyr-brynfael",
+                "type": "marriage",
+                "status": "widowed",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-brynfael--ehefrau-meilyr-brynfael",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "children": [
+              {
+                "personId": "aled-brynfael",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-brynfael--aled-brynfael",
+                "name": "Aled Brynfael"
+              }
+            ]
+          }
+        },
+        "id": "person--haus-brynfael--meilyr-brynfael",
+        "gender": "male",
+        "age": 58,
+        "race": "Mensch"
+      }
+    ]
+  },
+  "character": {
+    "name": "Meilyr Brynfael",
+    "title": "Kammerdiener im Hause Draig",
+    "fraktion": "Haus Draig",
+    "role": "Kammerdiener im Hause Draig",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Brynmors jüngerer Bruder und Vater von Aled. Er verlor seine Frau 1734.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-28T21:40:00.000Z",
+    "updatedAt": "2026-12-28T21:40:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Meilyr Brynfael",
+      "stats": [
+        {
+          "label": "Haus",
+          "value": "Haus Brynfael"
+        },
+        {
+          "label": "Geboren",
+          "value": "1682"
+        },
+        {
+          "label": "Rolle",
+          "value": "Kammerdiener im Hause Draig"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp",
+        "portraitFit": "contain",
+        "biographyTitle": "Meilyr Brynfael",
+        "biographyText": "<p>Brynmors jüngerer Bruder und Vater von Aled. Er verlor seine Frau 1734.</p>"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-brynfael--meilyr-brynfael"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brynfael--meilyr-brynfael",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1682",
+      "death": "",
+      "houseId": "house-brynfael",
+      "houseName": "Haus Brynfael",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-brynfael",
+          "personId": "meilyr-brynfael",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-28T21:40:00.000Z",
+          "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=meilyr-brynfael",
+          "fingerprint": "{\"name\":\"Meilyr Brynfael\",\"title\":\"Kammerdiener im Hause Draig\",\"birth\":\"1682\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/meilyr-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"ehefrau-meilyr-brynfael\",\"type\":\"marriage\",\"status\":\"widowed\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-meilyr-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"aled-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--aled-brynfael\",\"name\":\"Aled Brynfael\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-brynfael-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-brynfael--haus-brynfael-gruender",
+            "name": "Unbekannter Gründer"
+          },
+          {
+            "personId": "haus-brynfael-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-brynfael--haus-brynfael-gruenderin",
+            "name": "Unbekannte Gründerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "ehefrau-meilyr-brynfael",
+            "type": "marriage",
+            "status": "widowed",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--ehefrau-meilyr-brynfael",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": [
+          {
+            "personId": "aled-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--aled-brynfael",
+            "name": "Aled Brynfael"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-brynfael--meilyr-brynfael",
+    "gender": "male",
+    "age": 58,
+    "race": "Mensch"
+  }
+}

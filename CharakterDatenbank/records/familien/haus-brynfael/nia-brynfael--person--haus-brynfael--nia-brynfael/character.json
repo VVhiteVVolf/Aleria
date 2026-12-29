@@ -1,0 +1,331 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-brynfael--nia-brynfael",
+  "slug": "nia-brynfael",
+  "identity": {
+    "name": "Nia Brynfael",
+    "aliases": [],
+    "worldPersonId": "person--haus-brynfael--nia-brynfael"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-brynfael",
+      "label": "Haus Brynfael"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-brynfael",
+        "familyTitle": "Haus Brynfael",
+        "personId": "nia-brynfael",
+        "worldPersonId": "person--haus-brynfael--nia-brynfael",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=nia-brynfael",
+        "fingerprint": "{\"name\":\"Nia Brynfael\",\"title\":\"Zofe im Hause Draig\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-brynfael--nia-brynfael",
+      "documentIds": [
+        "person--haus-brynfael--nia-brynfael"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-brynfael--nia-brynfael",
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-brynfael",
+        "personId": "nia-brynfael",
+        "worldPersonId": "person--haus-brynfael--nia-brynfael",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=nia-brynfael"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/nia-brynfael.json",
+    "sourceExportedAt": "2026-12-28T21:40:00.000Z",
+    "sourceUpdatedAt": "2026-12-28T21:40:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-brynfael--nia-brynfael"
+    ],
+    "contentHash": "de817bdf4ef430e3ca0beafe45ba6479c7ae6eb485e616f94c94834f0de28dec"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "brynfael"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Nia Brynfael",
+        "title": "Zofe im Hause Draig",
+        "fraktion": "Haus Draig",
+        "role": "Zofe im Hause Draig",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Gwynthor",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Als jüngste der vier Geschwister arbeitet Nia wie ihre Mutter im Haushalt der Draig.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-12-28T21:40:00.000Z",
+            "updatedAt": "2026-12-28T21:40:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Nia Brynfael",
+          "stats": [
+            {
+              "label": "Haus",
+              "value": "Haus Brynfael"
+            },
+            {
+              "label": "Geboren",
+              "value": "1723"
+            },
+            {
+              "label": "Rolle",
+              "value": "Zofe im Hause Draig"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp",
+            "portraitFit": "contain",
+            "biographyTitle": "Nia Brynfael",
+            "biographyText": "<p>Als jüngste der vier Geschwister arbeitet Nia wie ihre Mutter im Haushalt der Draig.</p>"
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-brynfael--nia-brynfael"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-brynfael--nia-brynfael",
+          "sex": "female",
+          "status": "alive",
+          "birth": "1723",
+          "death": "",
+          "houseId": "house-brynfael",
+          "houseName": "Haus Brynfael",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-brynfael",
+              "personId": "nia-brynfael",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-28T21:40:00.000Z",
+              "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=nia-brynfael",
+              "fingerprint": "{\"name\":\"Nia Brynfael\",\"title\":\"Zofe im Hause Draig\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "brynmor-brynfael",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+                "name": "Brynmor Brynfael"
+              },
+              {
+                "personId": "ehefrau-brynmor-brynfael",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-brynfael--nia-brynfael",
+        "gender": "female",
+        "age": 17,
+        "race": "Mensch"
+      }
+    ]
+  },
+  "character": {
+    "name": "Nia Brynfael",
+    "title": "Zofe im Hause Draig",
+    "fraktion": "Haus Draig",
+    "role": "Zofe im Hause Draig",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Als jüngste der vier Geschwister arbeitet Nia wie ihre Mutter im Haushalt der Draig.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-28T21:40:00.000Z",
+    "updatedAt": "2026-12-28T21:40:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Nia Brynfael",
+      "stats": [
+        {
+          "label": "Haus",
+          "value": "Haus Brynfael"
+        },
+        {
+          "label": "Geboren",
+          "value": "1723"
+        },
+        {
+          "label": "Rolle",
+          "value": "Zofe im Hause Draig"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp",
+        "portraitFit": "contain",
+        "biographyTitle": "Nia Brynfael",
+        "biographyText": "<p>Als jüngste der vier Geschwister arbeitet Nia wie ihre Mutter im Haushalt der Draig.</p>"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-brynfael--nia-brynfael"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brynfael--nia-brynfael",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1723",
+      "death": "",
+      "houseId": "house-brynfael",
+      "houseName": "Haus Brynfael",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-brynfael",
+          "personId": "nia-brynfael",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-28T21:40:00.000Z",
+          "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=nia-brynfael",
+          "fingerprint": "{\"name\":\"Nia Brynfael\",\"title\":\"Zofe im Hause Draig\",\"birth\":\"1723\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/nia-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "brynmor-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+            "name": "Brynmor Brynfael"
+          },
+          {
+            "personId": "ehefrau-brynmor-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-brynfael--nia-brynfael",
+    "gender": "female",
+    "age": 17,
+    "race": "Mensch"
+  }
+}

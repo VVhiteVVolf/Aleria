@@ -226,6 +226,7 @@ export const HOUSE_RANKS = Object.freeze({
   "haus-braglas": "Bürgerlich",
   "haus-brandyddyn": "Bürgerlich",
   "haus-branwydd": "Bürgerlich",
+  "haus-brynfael": "Bürgerlich",
   "haus-bwach": "Ausgestoßen",
   "haus-caeffyn": "Bürgerlich",
   "haus-caelrith": "Bürgerlich",

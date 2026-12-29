@@ -10,6 +10,6 @@ export const MARCHWERN_FAMILY = Object.freeze({ ...base,
     houseId: 'house-marchwern', title: victim.role,
     notes: `${victim.age} Jahre. ${victim.bio}`, extensions: { authoredSource: 'fleischsammler-familien-20261114' } })],
   parentages: [...base.parentages, ...createParentages(['ffraid-marchwern'], ['gwrgi-marchwern', 'mared-spouse-marchwern'], 'marriage-gwrgi-mared-marchwern')],
-  extensions: { ...base.extensions, sourceRevision: 3,
+  extensions: { ...base.extensions,
     sourceNote: `${base.extensions.sourceNote} Ergänzung vom 14. November 2026: Ffraid, 25, als eigenständige verstorbene Tochter ohne Porträt. Bestehende lebende Angehörige und Gegenakten bleiben erhalten.` }
 });

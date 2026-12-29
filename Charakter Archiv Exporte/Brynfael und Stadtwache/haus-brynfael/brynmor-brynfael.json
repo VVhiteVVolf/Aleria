@@ -1,0 +1,165 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-28T21:40:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/brynmor-brynfael.json",
+  "character": {
+    "name": "Brynmor Brynfael",
+    "title": "Familienoberhaupt · Waffenknecht des Hauses Draig",
+    "fraktion": "Haus Draig",
+    "role": "Familienoberhaupt · Waffenknecht des Hauses Draig",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Vater von Edric, Mabli, Gethin und Nia. Gethin folgte ihm in den Waffendienst.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-28T21:40:00.000Z",
+    "updatedAt": "2026-12-28T21:40:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/brynmor-brynfael-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/brynmor-brynfael-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Brynmor Brynfael",
+      "stats": [
+        {
+          "label": "Haus",
+          "value": "Haus Brynfael"
+        },
+        {
+          "label": "Geboren",
+          "value": "1678"
+        },
+        {
+          "label": "Rolle",
+          "value": "Familienoberhaupt · Waffenknecht des Hauses Draig"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/brynmor-brynfael-v1.webp",
+        "portraitFit": "contain",
+        "biographyTitle": "Brynmor Brynfael",
+        "biographyText": "<p>Vater von Edric, Mabli, Gethin und Nia. Gethin folgte ihm in den Waffendienst.</p>"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-brynfael--brynmor-brynfael"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1678",
+      "death": "",
+      "houseId": "house-brynfael",
+      "houseName": "Haus Brynfael",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-brynfael",
+          "personId": "brynmor-brynfael",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-28T21:40:00.000Z",
+          "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=brynmor-brynfael",
+          "fingerprint": "{\"name\":\"Brynmor Brynfael\",\"title\":\"Familienoberhaupt · Waffenknecht des Hauses Draig\",\"birth\":\"1678\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/brynmor-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"children\":[{\"personId\":\"edric-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--gwynthor-stadtwache--edric-brynfael\",\"name\":\"Edric Brynfael\"},{\"personId\":\"mabli-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--mabli-brynfael\",\"name\":\"Mabli Brynfael\"},{\"personId\":\"gethin-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--gethin-brynfael\",\"name\":\"Gethin Brynfael\"},{\"personId\":\"nia-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--nia-brynfael\",\"name\":\"Nia Brynfael\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-brynfael-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-brynfael--haus-brynfael-gruender",
+            "name": "Unbekannter Gründer"
+          },
+          {
+            "personId": "haus-brynfael-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-brynfael--haus-brynfael-gruenderin",
+            "name": "Unbekannte Gründerin"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "ehefrau-brynmor-brynfael",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "children": [
+          {
+            "personId": "edric-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--gwynthor-stadtwache--edric-brynfael",
+            "name": "Edric Brynfael"
+          },
+          {
+            "personId": "mabli-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--mabli-brynfael",
+            "name": "Mabli Brynfael"
+          },
+          {
+            "personId": "gethin-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--gethin-brynfael",
+            "name": "Gethin Brynfael"
+          },
+          {
+            "personId": "nia-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--nia-brynfael",
+            "name": "Nia Brynfael"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-brynfael--brynmor-brynfael",
+    "gender": "male",
+    "age": 62,
+    "race": "Mensch"
+  },
+  "sourceNote": "Familienentwurf Brynfael. Personenakte aus dem Stammbaum Haus Brynfael.",
+  "mergeStrategy": "replace-exported-fields",
+  "assignedTab": "Gwynthor"
+}

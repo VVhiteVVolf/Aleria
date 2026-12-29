@@ -92,7 +92,7 @@ test('Ritterfürsten zeigen die ihrer Herrschaft zugeordneten Häuser und Famili
   for (const [key, expected] of [
     ['gafyr', ['carn','caws','chamois','clogwyn','corn','craig','gafyr','gofal','gostyn','mur','tlawd']],
     ['saethwyr', ['chwedlonol','clawdd','eneiniog','hwylbren','macrell','penwaig','saethwyr']],
-    ['wyrm', ['argall','blevis','brogar','cludwyr','crewe','glyn','jernigan','loer','rhyddid','talfryn','tarw','tynged','wyrm']],
+    ['wyrm', ['argall','blevis','brogar','cludwyr','crewe','glyn','jernigan','loer','marchwern','rhyddid','talfryn','tarw','tynged','wyrm']],
   ]) {
     const cards = territories[key].filter(section => section.title !== 'Ausgestoßene Häuser').flatMap(section => section.cards);
     assert.deepEqual(ids(cards).filter(id => id.startsWith('haus-')), expected.map(id => 'haus-' + id), key);
@@ -134,7 +134,7 @@ test('Wyrms bürgerliche Familien behalten ihren Wohnort unabhängig von ihrer D
   }
 });
 
-test('all eight new rural families remain at their seven Gwynthor homes without creating a Wyrm territory placement', () => {
+test('the eight rural families retain their seven Gwynthor homes and only Marchwern also appears among Wyrm vassals', () => {
   assert.equal(FLEISCHSAMMLER_FAMILIES_INDEX.length, 8);
   const commoners = countySections[2].cards;
   for (const locality of FLEISCHSAMMLER_FAMILIES_INDEX) {
@@ -143,11 +143,17 @@ test('all eight new rural families remain at their seven Gwynthor homes without 
     assert.equal(matches.length, 1, locality.familyId);
     assert.equal(matches[0].seat, `${locality.placeName} · Gwynthor`);
     assert.equal(matches[0].rank, 'Bürgerliche Familie');
-    assert.equal(matches[0].liege, record.family.document.houseProfile.liegeHouseName || '');
+    assert.equal(matches[0].liege, record.family.document.houseProfile.liegeHouseName.replace(/^Haus /, ''), locality.familyId);
     assert.equal(decodeURI(matches[0].imageSrc), '/Stammbäume/assets/images/placeholders/neutral-crest.png');
     assert.deepEqual(record.folderPath, ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor']);
-    for (const sections of Object.values(territories)) {
-      assert(!sections.some(section => section.cards.some(card => card.id === locality.familyId)), locality.familyId);
+    for (const [territory, sections] of Object.entries(territories)) {
+      const cards = sections.flatMap(section => section.cards).filter(card => card.id === locality.familyId);
+      const isMarchwernVassal = territory === 'wyrm' && locality.familyId === 'haus-marchwern';
+      assert.equal(cards.length, isMarchwernVassal ? 1 : 0, locality.familyId);
+      if (isMarchwernVassal) {
+        assert.equal(cards[0].seat, matches[0].seat);
+        assert.equal(cards[0].liege, 'Wyrm');
+      }
     }
   }
 });

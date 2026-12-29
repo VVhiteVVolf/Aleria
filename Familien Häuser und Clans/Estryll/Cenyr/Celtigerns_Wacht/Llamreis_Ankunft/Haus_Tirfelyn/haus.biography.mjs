@@ -78,7 +78,7 @@ export const HOUSE_BIOGRAPHY = {
         "position": "afterWorks",
         "mode": "text",
         "title": "Verbindungen",
-        "text": "Die Familie beliefert Gwynthor. Ceridwens beendete Verlobung mit Gorwyn Helfaen verbindet ihre Geschichte mit dem Jagdhaus Helfaen. Eine Eheschließung hatte nicht stattgefunden. Weitere Verwandtschaften oder politische Bindungen sind nicht festgelegt."
+        "text": "Die Tirfelyn unterstehen unmittelbar dem Haus Draig. Ihr Hof versorgt Gwynthor mit Vieh, Getreide und Gemüse. Ceridwens beendete Verlobung mit Gorwyn Helfaen verbindet ihre Geschichte mit dem Jagdhaus Helfaen. Eine Eheschließung hatte nicht stattgefunden. Weitere Verwandtschaften oder politische Bindungen sind nicht festgelegt."
       }
     ],
     "triviaTitle": "Besonderheiten",
@@ -99,6 +99,12 @@ export const HOUSE_BIOGRAPHY = {
         "title": "Tirfelyn-Hof",
         "text": "Bedeutender familiengeführter Versorger Gwynthors mit Vieh, Getreide und Gemüse.",
         "link": "../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&pin=gwynthor-marking-107",
+        "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-tirfelyn.png"
+      },
+      {
+        "title": "Haus Draig",
+        "text": "Unmittelbarer Lehnsherr der Familie Tirfelyn.",
+        "link": "../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-draig",
         "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-tirfelyn.png"
       },
       {

@@ -70,7 +70,7 @@
           "imageTall": true,
           "imageFit": "cover",
           "imagePosition": "center",
-          "description": "<p>Der Tirfelyn-Hof liegt unmittelbar vor Gwynthor. Hier gehören Viehhaltung, Getreidefelder und Gemüsewirtschaft zu einem gemeinsamen Familienbetrieb. Die Arbeit reicht vom Futter am Morgen bis zur Vorbereitung der nächsten Lieferung in die Stadt.</p><p>Zwei Brüder führen den Hof miteinander. Ihre Angehörigen übernehmen eigene Aufgaben in Stall, Feld, Garten, Vorratshaltung und Hauswirtschaft. Die jüngeren Kinder helfen bei überschaubaren Handgriffen und lernen den Betrieb an der Seite der Erwachsenen kennen.</p><p>Seit wenigen Wochen fehlt eine der Töchter am Familientisch. Die zweiundzwanzigjährige Ceridwen wollte ihren Verlobten bei den Helfaen besuchen und kam am nächsten Morgen nicht zurück. Sie wurde 1740 Opfer des Fleischsammlers. Der Verlust begleitet die Familie auch während der nötigen täglichen Arbeit.</p><p>Zwölf weitere Bewohner unterstützen den Familienbetrieb. Die sechs Bedienstetenhütten und die beiden Holzfällerhäuser sind festen Haushalten zugeordnet. Ein Wachhund und zwei Herdenhunde gehören zum Hof.</p><p><a href=\"../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis-tirfelyn-hof\" target=\"_blank\" rel=\"noopener\">Die Ortskarte des Tirfelyn-Hofs öffnen</a></p><p>Die Orte des Hofes sind nach Haushalten und Arbeitsbereichen zusammengefasst.</p><ul><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof\">Familie Tirfelyn</a> · Die Familie, ihre Geschichte und ihre eigenen Wohn- und Arbeitsorte.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-holzfaeller\">Holzfäller und Waldhäuser</a> · Hallvard, Rannveig und Torleif am Holzfällerlager und in den beiden aneinandergebauten Wohnhäusern.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-muehle\">Mühle und Müllerhaus</a> · Meirigs Hofmühle und der gemeinsame Haushalt mit Gwenneth, Iorfin und Eifor.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-hufschmiede\">Hufschmiede und Schmiedehaus</a> · Cynfarchs Arbeitsplatz und seine Wohnhütte auf dem Hof.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-hofhelfer\">Hofhelfer und Hütten</a> · Die Wohnhütten von Nefydd, Rhufon, Maldwyn und Eiluned und ihre Aufgaben im Hofalltag.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-felder-weiden\">Felder und Weiden</a> · Die gemeinsam bewirtschafteten Äcker und Weiden des Tirfelyn-Hofs.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-wirtschaftshof\">Wirtschaftsgebäude und Vorräte</a> · Gemeinsame Speicher, Lager, Brunnen und das Schweinegehege rund um die Wirtschaftsgebäude.</li></ul>",
+          "description": "<p>Der Tirfelyn-Hof liegt unmittelbar vor Gwynthor. Hier gehören Viehhaltung, Getreidefelder und Gemüsewirtschaft zu einem gemeinsamen Familienbetrieb. Die Arbeit reicht vom Futter am Morgen bis zur Vorbereitung der nächsten Lieferung in die Stadt.</p><p>Die Tirfelyn unterstehen unmittelbar dem Haus Draig. Die Brüder Caradog und Eudaf führen den Hof gemeinsam. Ihre Angehörigen übernehmen eigene Aufgaben in Stall, Feld, Garten, Vorratshaltung und Hauswirtschaft. Die jüngeren Kinder helfen bei überschaubaren Handgriffen und lernen den Betrieb an der Seite der Erwachsenen kennen.</p><p>Seit wenigen Wochen fehlt eine der Töchter am Familientisch. Die zweiundzwanzigjährige Ceridwen wollte ihren Verlobten bei den Helfaen besuchen und kam am nächsten Morgen nicht zurück. Sie wurde 1740 Opfer des Fleischsammlers. Der Verlust begleitet die Familie auch während der nötigen täglichen Arbeit.</p><p>Zwölf weitere Bewohner unterstützen den Familienbetrieb. Die sechs Bedienstetenhütten und die beiden Holzfällerhäuser sind festen Haushalten zugeordnet. Ein Wachhund und zwei Herdenhunde gehören zum Hof.</p><p><a href=\"../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis-tirfelyn-hof\" target=\"_blank\" rel=\"noopener\">Die Ortskarte des Tirfelyn-Hofs öffnen</a></p><p>Die Orte des Hofes sind nach Haushalten und Arbeitsbereichen zusammengefasst.</p><ul><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof\">Familie Tirfelyn</a> · Die Familie, ihre Geschichte und ihre eigenen Wohn- und Arbeitsorte.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-holzfaeller\">Holzfäller und Waldhäuser</a> · Hallvard, Rannveig und Torleif am Holzfällerlager und in den beiden aneinandergebauten Wohnhäusern.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-muehle\">Mühle und Müllerhaus</a> · Meirigs Hofmühle und der gemeinsame Haushalt mit Gwenneth, Iorfin und Eifor.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-hufschmiede\">Hufschmiede und Schmiedehaus</a> · Cynfarchs Arbeitsplatz und seine Wohnhütte auf dem Hof.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-hofhelfer\">Hofhelfer und Hütten</a> · Die Wohnhütten von Nefydd, Rhufon, Maldwyn und Eiluned und ihre Aufgaben im Hofalltag.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-felder-weiden\">Felder und Weiden</a> · Die gemeinsam bewirtschafteten Äcker und Weiden des Tirfelyn-Hofs.</li><li><a href=\"../AleriaAlmanach/AleriaAlmanach.html?entry=tirfelyn-hof-wirtschaftshof\">Wirtschaftsgebäude und Vorräte</a> · Gemeinsame Speicher, Lager, Brunnen und das Schweinegehege rund um die Wirtschaftsgebäude.</li></ul>",
           "stats": [
             [
               "Ort",
@@ -456,6 +456,10 @@
               "Tirfelyn-Hof"
             ],
             [
+              "Lehnsherr",
+              "Haus Draig"
+            ],
+            [
               "Lebende Angehörige",
               "16"
             ],
@@ -523,6 +527,12 @@
                 "text": "Der bestehende Standort auf der Bannkreiskarte.",
                 "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-tirfelyn.png",
                 "link": "../Karten/karte.html?map=cenyr-celtigerns-wacht-llamrais-ankunft-gwynthor-bannkreis&pin=gwynthor-marking-107"
+              },
+              {
+                "title": "Haus Draig",
+                "text": "Unmittelbarer Lehnsherr der Familie Tirfelyn.",
+                "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-tirfelyn.png",
+                "link": "../Familien Häuser und Clans/haus.html?haus=haus-draig"
               },
               {
                 "title": "Familie Helfaen",
@@ -1153,7 +1163,7 @@
           "imageTall": true,
           "imageFit": "cover",
           "imagePosition": "center",
-          "description": "<p>Das Marchwern-Gestüt ist ein wichtiger Pferdezuchtbetrieb im Bannkreis Gwynthors. Vierzehn lebende Angehörige tragen den Familienbetrieb. Die Marchwern dienen Haus Wyrm unmittelbar und stellen gute Reitpferde bereit.</p><p>Zucht, Fohlenaufzucht, Stallpflege, Futterwirtschaft und die Vorbereitung geeigneter Tiere greifen ineinander. Der Alltag verlangt feste Routinen und verlässliche Bezugspersonen. Neben vielseitigen Rhyfel werden auch wenige anspruchsvolle Ceffyl sorgfältig betreut.</p><p>Hauswirtschaft und Wege nach Gwynthor gehören ebenso dazu wie die Arbeit am Pferd. Die jüngeren Angehörigen lernen unter Aufsicht; sie übernehmen keine selbständige Verantwortung für schwierige Tiere. Die Dienstbindung an Wyrm bleibt vom tatsächlichen Wohnort am Gestüt bei Gwynthor getrennt.</p>",
+          "description": "<p>Das Marchwern-Gestüt ist ein wichtiger Pferdezuchtbetrieb im Bannkreis Gwynthors. Vierzehn lebende Angehörige tragen den Familienbetrieb. Als unmittelbare Vasallen des Hauses Wyrm stellen die Marchwern ihrem Lehnsherrn gute Reitpferde bereit.</p><p>Zucht, Fohlenaufzucht, Stallpflege, Futterwirtschaft und die Vorbereitung geeigneter Tiere greifen ineinander. Der Alltag verlangt feste Routinen und verlässliche Bezugspersonen. Neben vielseitigen Rhyfel werden auch wenige anspruchsvolle Ceffyl sorgfältig betreut.</p><p>Hauswirtschaft und Wege nach Gwynthor gehören ebenso dazu wie die Arbeit am Pferd. Die jüngeren Angehörigen lernen unter Aufsicht; sie übernehmen keine selbständige Verantwortung für schwierige Tiere.</p>",
           "stats": [
             [
               "Ort",
@@ -1397,6 +1407,10 @@
               "Marchwern-Gestüt"
             ],
             [
+              "Lehnsherr",
+              "Haus Wyrm"
+            ],
+            [
               "Lebende Angehörige",
               "14"
             ]
@@ -1404,7 +1418,7 @@
           "biography": {
             "portraitFit": "contain",
             "biographyTitle": "Familie und Lebensgrundlage",
-            "biographyText": "Das Marchwern-Gestüt ist ein wichtiger Zuchtbetrieb im östlichen Bannkreis von Gwynthor. Die Familie steht unmittelbar im Dienst des Hauses Wyrm und stellt gute Reitpferde bereit. Gwrgi Marchwern leitet den Betrieb mit Unterstützung seines Bruders Gwynog und seiner Frau Mared. Vierzehn lebende Angehörige gehören zum gemeinsamen Gestütshaushalt. Braunes Haar und grüne Augen prägen das Familienbild.\n\nZum Bestand gehören vielseitige Rhyfel, einige seltene reine Ceffyl und weitere geeignete Reitpferde. Verlässliche Bezugspersonen und feste Stallroutinen sind besonders für die anspruchsvollen Ceffyl wichtig. Der Dienst für Haus Wyrm begründet keinen anderen Wohnort: Die Familie lebt und arbeitet an ihrem Gestüt bei Gwynthor.",
+            "biographyText": "Das Marchwern-Gestüt ist ein wichtiger Zuchtbetrieb im östlichen Bannkreis von Gwynthor. Die Marchwern sind unmittelbare Vasallen des Hauses Wyrm. Für ihren Lehnsherrn züchten sie Reitpferde und reiten sie ein. Gwrgi Marchwern leitet den Betrieb mit Unterstützung seines Bruders Gwynog und seiner Frau Mared. Vierzehn lebende Angehörige gehören zum gemeinsamen Gestütshaushalt. Braunes Haar und grüne Augen prägen das Familienbild.\n\nZum Bestand gehören vielseitige Rhyfel, einige seltene reine Ceffyl und weitere geeignete Reitpferde. Verlässliche Bezugspersonen und feste Stallroutinen sind besonders für die anspruchsvollen Ceffyl wichtig. Die Familie lebt und arbeitet auf ihrem Gestüt bei Gwynthor.",
             "historyTitle": "Überlieferung und heutige Generationen",
             "historyText": "Die Namen der älteren Gründer und der Generationen zwischen ihnen und der heutigen Familie sind nicht überliefert. Die näher bekannte Familie beginnt mit den Brüdern Gwrgi und Gwynog und führt über deren Kinder bis zu den kleinen Enkeln.\n\nGwrgi und Mared sind die Eltern Ffraids, Rhuns, Eluneds und Rhunedds. Ffraid wurde 1740 mit fünfundzwanzig Jahren Opfer des Fleischsammlers. Ihre lebenden Geschwister tragen ihre bisherigen Aufgaben weiter. Rhun und seine Frau Gwenlliw haben die Söhne Gwyndaf und Euron. Gwynog und Cynwen sind die Eltern Cynogs, Dwynwens, Eilfyws und Llywelas. Die Herkunftsfamilien der angeheirateten Frauen sind nicht benannt. Die Familie lebt und arbeitet im von der ungelösten Mordserie betroffenen Umland.",
             "worksTitle": "Arbeit und Lebensunterhalt",
@@ -1463,7 +1477,7 @@
               },
               {
                 "title": "Haus Wyrm",
-                "text": "Unmittelbarer Dienst und Bereitstellung guter Reitpferde.",
+                "text": "Unmittelbarer Lehnsherr der Familie Marchwern.",
                 "icon": "../Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/fleischsammler/haus-marchwern.png",
                 "link": "../Familien Häuser und Clans/haus.html?haus=haus-wyrm"
               }

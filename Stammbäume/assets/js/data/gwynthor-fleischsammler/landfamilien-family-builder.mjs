@@ -54,6 +54,7 @@ export function createLandfamilienFamily(slug, biography) {
     id: roster.familyId, title, emblem: locality.emblem,
     houseProfile: normalizeHouseProfile({ rankId: 'commoner', kingdom: 'Cenyr', county: 'Celtigerns Wacht',
       barony: 'Llamreis Ankunft', seat: locality.placeName,
+      liegeHouseId: roster.liege?.houseId, liegeHouseName: roster.liege?.name,
       folderPath: ['Cenyr', 'Celtigerns Wacht', 'Llamreis Ankunft', 'Gwynthor'] }),
     description: biography.description,
     toYear: String(Math.min(...roster.persons.filter(person => roster.lineageChildIds.includes(person.id)).map(person => Number(person.birth)))),
@@ -98,8 +99,14 @@ export function createLandfamilienFamily(slug, biography) {
       extensions: { ...base.timeJumps[0].extensions, preparedPlaceholder: false } }],
     lineage: { ...base.lineage, crestSubtitle: `${roster.livingCount} lebende Familienangehörige · ${locality.placeName}` },
     view: { ...base.view, focusPersonId: roster.lineageChildIds[0], limitGenerations: false },
-    extensions: { ...base.extensions, sourceRevision: 2, blankFamily: false, preparedTimeJump: false,
+    extensions: { ...base.extensions, sourceRevision: roster.liege?.revision ?? 2, blankFamily: false, preparedTimeJump: false,
       chartLayoutPolicy: 'strict-v1',
+      ...(roster.liege ? {
+        registryManagedEntitySourceRevision: 2,
+        registryManagedHouseProfileFields: ['liegeHouseId', 'liegeHouseName'],
+        registryManagedHouseProfileFieldRevisions: { liegeHouseId: roster.liege.revision, liegeHouseName: roster.liege.revision },
+        registryManagedHouseProfileFieldPreviousValues: { liegeHouseId: [''], liegeHouseName: [''] }
+      } : {}),
       ...(roster.lineageChildIds.length === 1 ? { chartAlignLineageOriginOverPersonId: roster.lineageChildIds[0] } : {}),
       registryManagedLineageFields: ['founderPartnershipId', 'crestSubtitle'],
       registryManagedLineageFieldRevisions: { founderPartnershipId: 2, crestSubtitle: 2 },

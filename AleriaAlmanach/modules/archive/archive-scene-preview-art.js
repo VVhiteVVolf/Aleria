@@ -40,6 +40,7 @@ const ARCHIVE_SCENE_PREVIEW_ART = (() => {
     'vorlage-freudenhaus': './assets/gestiefelte-muschi/scenes/salon.png',
     'modul-1781474092957': './assets/krumme-kanne/rooms/schankraum.png',
     'draig-leibgarde': publicArt('draig-leibgarde/steffan-burghof-v1.png'),
+    'gwynthor-stadtwache': publicArt('gwynthor-stadtorte/nordtor-bruecke-v1.webp'),
     'coeddu-schmiede': './assets/coeddu-schmiede/scenes/schmiedewerkstatt.webp',
     'selfaen-schmiede': './assets/selfaen-schmiede/scenes/ordensarbeit.webp',
     'nimuiten': '../Religionen/kulte/nimuiten/assets/nimuiten-kuestenwache-v1.png',

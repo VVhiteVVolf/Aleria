@@ -1,0 +1,399 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-gafyr--ferydnand-gafyr",
+  "slug": "ferydnand-gafyr",
+  "identity": {
+    "name": "Ferydnand Gafyr",
+    "aliases": [],
+    "worldPersonId": "person--haus-gafyr--ferydnand-gafyr"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-gafyr",
+      "label": "Haus Gafyr"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-gafyr",
+        "familyTitle": "Haus Gafyr",
+        "personId": "ferydnand-gafyr",
+        "worldPersonId": "person--haus-gafyr--ferydnand-gafyr",
+        "houseId": "house-gafyr",
+        "houseName": "Haus Gafyr",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-gafyr&mode=view&person=ferydnand-gafyr",
+        "fingerprint": "{\"name\":\"Ferydnand Gafyr\",\"title\":\"\",\"birth\":\"1674\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gafyr\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gerwyn-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--gerwyn-gafyr\",\"name\":\"Gerwyn Gafyr\"},{\"personId\":\"siobhan-gallchobhair\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gallchobhair--siobhan-gallchobhair\",\"name\":\"Siobhan Gallchobhair\"}],\"partners\":[{\"personId\":\"niniel-mwyalchen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mwyalchen--niniel-mwyalchen\",\"name\":\"Niniel Mwyalchen\"}],\"children\":[{\"personId\":\"rheinallt-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--rheinallt-gafyr\",\"name\":\"Rheinallt Gafyr\"},{\"personId\":\"heledd-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--heledd-gafyr\",\"name\":\"Heledd Gafyr\"},{\"personId\":\"roderic-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--roderic-gafyr\",\"name\":\"Roderic Gafyr\"}]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-gafyr--ferydnand-gafyr",
+      "documentIds": [
+        "person--haus-gafyr--ferydnand-gafyr"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-gafyr--ferydnand-gafyr",
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-gafyr",
+        "personId": "ferydnand-gafyr",
+        "worldPersonId": "person--haus-gafyr--ferydnand-gafyr",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-gafyr&mode=view&person=ferydnand-gafyr"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-gafyr/ferydnand-gafyr.json",
+    "sourceExportedAt": "2026-12-28T21:40:00.000Z",
+    "sourceUpdatedAt": "2026-12-28T21:40:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-gafyr--ferydnand-gafyr"
+    ],
+    "contentHash": "e452671cd2d4b840586bf339b0fe7bf54048786bff9a42263a64dc3a8e7e274b"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "gwynthor-stadtwache"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Ferydnand Gafyr",
+        "title": "Kommandant",
+        "fraktion": "Cochllamwyr",
+        "role": "Kommandant",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Gwynthor",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Ferydnand führt die Cochllamwyr und die Wache von Gwynthor innerhalb der Marschallstruktur der Grafschaft. Für die Cochllamwyr stehen ihm zwei Stellvertreter und vier Hauptmänner zur Seite.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+            "emotes": [],
+            "createdAt": "2026-12-28T21:40:00.000Z",
+            "updatedAt": "2026-12-28T21:40:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Ferydnand Gafyr",
+          "stats": [
+            {
+              "label": "Haus",
+              "value": "Haus Gafyr"
+            },
+            {
+              "label": "Geboren",
+              "value": "1674"
+            },
+            {
+              "label": "Rolle",
+              "value": "Kommandant"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+            "portraitFit": "contain",
+            "biographyTitle": "Ferydnand Gafyr",
+            "biographyText": "<p>Ferydnand führt die Cochllamwyr und die Wache von Gwynthor innerhalb der Marschallstruktur der Grafschaft. Für die Cochllamwyr stehen ihm zwei Stellvertreter und vier Hauptmänner zur Seite.</p>"
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-gafyr--ferydnand-gafyr"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-gafyr--ferydnand-gafyr",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1674",
+          "death": "",
+          "houseId": "house-gafyr",
+          "houseName": "Haus Gafyr",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-gafyr",
+              "personId": "ferydnand-gafyr",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-28T21:40:00.000Z",
+              "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-gafyr&mode=view&person=ferydnand-gafyr",
+              "fingerprint": "{\"name\":\"Ferydnand Gafyr\",\"title\":\"\",\"birth\":\"1674\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gafyr\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gerwyn-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--gerwyn-gafyr\",\"name\":\"Gerwyn Gafyr\"},{\"personId\":\"siobhan-gallchobhair\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gallchobhair--siobhan-gallchobhair\",\"name\":\"Siobhan Gallchobhair\"}],\"partners\":[{\"personId\":\"niniel-mwyalchen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mwyalchen--niniel-mwyalchen\",\"name\":\"Niniel Mwyalchen\"}],\"children\":[{\"personId\":\"rheinallt-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--rheinallt-gafyr\",\"name\":\"Rheinallt Gafyr\"},{\"personId\":\"heledd-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--heledd-gafyr\",\"name\":\"Heledd Gafyr\"},{\"personId\":\"roderic-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--roderic-gafyr\",\"name\":\"Roderic Gafyr\"}]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "gerwyn-gafyr",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-gafyr--gerwyn-gafyr",
+                "name": "Gerwyn Gafyr"
+              },
+              {
+                "personId": "siobhan-gallchobhair",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-gallchobhair--siobhan-gallchobhair",
+                "name": "Siobhan Gallchobhair"
+              }
+            ],
+            "partners": [
+              {
+                "personId": "niniel-mwyalchen",
+                "type": "marriage",
+                "status": "active",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-mwyalchen--niniel-mwyalchen",
+                "name": "Niniel Mwyalchen"
+              }
+            ],
+            "children": [
+              {
+                "personId": "rheinallt-gafyr",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-gafyr--rheinallt-gafyr",
+                "name": "Rheinallt Gafyr"
+              },
+              {
+                "personId": "heledd-gafyr",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-gafyr--heledd-gafyr",
+                "name": "Heledd Gafyr"
+              },
+              {
+                "personId": "roderic-gafyr",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-gafyr--roderic-gafyr",
+                "name": "Roderic Gafyr"
+              }
+            ]
+          }
+        },
+        "id": "person--haus-gafyr--ferydnand-gafyr",
+        "gender": "male",
+        "age": 66,
+        "race": "Mensch"
+      }
+    ]
+  },
+  "character": {
+    "name": "Ferydnand Gafyr",
+    "title": "Kommandant",
+    "fraktion": "Cochllamwyr",
+    "role": "Kommandant",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Ferydnand führt die Cochllamwyr und die Wache von Gwynthor innerhalb der Marschallstruktur der Grafschaft. Für die Cochllamwyr stehen ihm zwei Stellvertreter und vier Hauptmänner zur Seite.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-28T21:40:00.000Z",
+    "updatedAt": "2026-12-28T21:40:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+        "emotes": [],
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Ferydnand Gafyr",
+      "stats": [
+        {
+          "label": "Haus",
+          "value": "Haus Gafyr"
+        },
+        {
+          "label": "Geboren",
+          "value": "1674"
+        },
+        {
+          "label": "Rolle",
+          "value": "Kommandant"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg",
+        "portraitFit": "contain",
+        "biographyTitle": "Ferydnand Gafyr",
+        "biographyText": "<p>Ferydnand führt die Cochllamwyr und die Wache von Gwynthor innerhalb der Marschallstruktur der Grafschaft. Für die Cochllamwyr stehen ihm zwei Stellvertreter und vier Hauptmänner zur Seite.</p>"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-gafyr--ferydnand-gafyr"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-gafyr--ferydnand-gafyr",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1674",
+      "death": "",
+      "houseId": "house-gafyr",
+      "houseName": "Haus Gafyr",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-gafyr",
+          "personId": "ferydnand-gafyr",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-28T21:40:00.000Z",
+          "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-gafyr&mode=view&person=ferydnand-gafyr",
+          "fingerprint": "{\"name\":\"Ferydnand Gafyr\",\"title\":\"\",\"birth\":\"1674\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-gafyr\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-gafyr/ferydnand-gafyr.jpg\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"gerwyn-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--gerwyn-gafyr\",\"name\":\"Gerwyn Gafyr\"},{\"personId\":\"siobhan-gallchobhair\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gallchobhair--siobhan-gallchobhair\",\"name\":\"Siobhan Gallchobhair\"}],\"partners\":[{\"personId\":\"niniel-mwyalchen\",\"type\":\"marriage\",\"status\":\"active\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-mwyalchen--niniel-mwyalchen\",\"name\":\"Niniel Mwyalchen\"}],\"children\":[{\"personId\":\"rheinallt-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--rheinallt-gafyr\",\"name\":\"Rheinallt Gafyr\"},{\"personId\":\"heledd-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--heledd-gafyr\",\"name\":\"Heledd Gafyr\"},{\"personId\":\"roderic-gafyr\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-gafyr--roderic-gafyr\",\"name\":\"Roderic Gafyr\"}]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "gerwyn-gafyr",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gafyr--gerwyn-gafyr",
+            "name": "Gerwyn Gafyr"
+          },
+          {
+            "personId": "siobhan-gallchobhair",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gallchobhair--siobhan-gallchobhair",
+            "name": "Siobhan Gallchobhair"
+          }
+        ],
+        "partners": [
+          {
+            "personId": "niniel-mwyalchen",
+            "type": "marriage",
+            "status": "active",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-mwyalchen--niniel-mwyalchen",
+            "name": "Niniel Mwyalchen"
+          }
+        ],
+        "children": [
+          {
+            "personId": "rheinallt-gafyr",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gafyr--rheinallt-gafyr",
+            "name": "Rheinallt Gafyr"
+          },
+          {
+            "personId": "heledd-gafyr",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gafyr--heledd-gafyr",
+            "name": "Heledd Gafyr"
+          },
+          {
+            "personId": "roderic-gafyr",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-gafyr--roderic-gafyr",
+            "name": "Roderic Gafyr"
+          }
+        ]
+      }
+    },
+    "id": "person--haus-gafyr--ferydnand-gafyr",
+    "gender": "male",
+    "age": 66,
+    "race": "Mensch"
+  }
+}

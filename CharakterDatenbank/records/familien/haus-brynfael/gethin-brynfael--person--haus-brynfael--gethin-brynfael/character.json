@@ -1,0 +1,331 @@
+{
+  "schema": "aleria.character-record",
+  "schemaVersion": 1,
+  "recordId": "character--person--haus-brynfael--gethin-brynfael",
+  "slug": "gethin-brynfael",
+  "identity": {
+    "name": "Gethin Brynfael",
+    "aliases": [],
+    "worldPersonId": "person--haus-brynfael--gethin-brynfael"
+  },
+  "classification": {
+    "primary": {
+      "kind": "family",
+      "id": "haus-brynfael",
+      "label": "Haus Brynfael"
+    },
+    "familyStatus": "linked",
+    "families": [
+      {
+        "familyId": "haus-brynfael",
+        "familyTitle": "Haus Brynfael",
+        "personId": "gethin-brynfael",
+        "worldPersonId": "person--haus-brynfael--gethin-brynfael",
+        "houseId": "house-brynfael",
+        "houseName": "Haus Brynfael",
+        "familyRole": "core",
+        "source": "project",
+        "folderPath": [
+          "Cenyr",
+          "Celtigerns Wacht",
+          "Llamreis Ankunft",
+          "Gwynthor"
+        ],
+        "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=gethin-brynfael",
+        "fingerprint": "{\"name\":\"Gethin Brynfael\",\"title\":\"Waffenknecht des Hauses Draig\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}",
+        "score": 1000
+      }
+    ],
+    "familyAlternatives": [],
+    "groups": [],
+    "places": [
+      {
+        "id": "gwynthor",
+        "label": "Gwynthor",
+        "source": "archive-tab"
+      }
+    ],
+    "legacy": {
+      "tabs": [
+        "Gwynthor"
+      ],
+      "subtabs": []
+    }
+  },
+  "links": {
+    "firestore": {
+      "projectId": "aleriaprojekt",
+      "databaseId": "(default)",
+      "collection": "characters",
+      "documentId": "person--haus-brynfael--gethin-brynfael",
+      "documentIds": [
+        "person--haus-brynfael--gethin-brynfael"
+      ],
+      "documents": [
+        {
+          "documentId": "person--haus-brynfael--gethin-brynfael",
+          "createdAt": "2026-12-28T21:40:00.000Z",
+          "updatedAt": "2026-12-28T21:40:00.000Z"
+        }
+      ]
+    },
+    "familyTree": [
+      {
+        "familyId": "haus-brynfael",
+        "personId": "gethin-brynfael",
+        "worldPersonId": "person--haus-brynfael--gethin-brynfael",
+        "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=gethin-brynfael"
+      }
+    ],
+    "profile": ""
+  },
+  "sync": {
+    "strategy": "online-wins-runtime-local-wins-identity",
+    "sourceArchive": "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/gethin-brynfael.json",
+    "sourceExportedAt": "2026-12-28T21:40:00.000Z",
+    "sourceUpdatedAt": "2026-12-28T21:40:00.000Z",
+    "sourceDocumentIds": [
+      "person--haus-brynfael--gethin-brynfael"
+    ],
+    "contentHash": "ee8bff6a6079bf449b419d26e47659d03dd03126dd155a62a56e799155645a1e"
+  },
+  "local": {
+    "notes": "",
+    "tags": [],
+    "references": [],
+    "classificationOverride": null,
+    "authoredFeature": "brynfael"
+  },
+  "sources": {
+    "firestoreExports": [
+      {
+        "name": "Gethin Brynfael",
+        "title": "Waffenknecht des Hauses Draig",
+        "fraktion": "Haus Draig",
+        "role": "Waffenknecht des Hauses Draig",
+        "status": "active",
+        "relevance": "",
+        "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+        "currentLocation": "Gwynthor",
+        "origin": "",
+        "plotNode": "",
+        "profileLink": "",
+        "playerOwner": "",
+        "bio": "Der jüngere Sohn von Brynmor steht im Waffendienst der Draig.",
+        "aliases": [],
+        "archived": false,
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp",
+        "emotes": [],
+        "emotesOverride": true,
+        "imageSetSchemaVersion": 1,
+        "imageSets": [
+          {
+            "id": "standard",
+            "name": "Standard",
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp",
+            "emotes": [],
+            "createdAt": "2026-12-28T21:40:00.000Z",
+            "updatedAt": "2026-12-28T21:40:00.000Z"
+          }
+        ],
+        "activeImageSetId": "standard",
+        "imageSetsOverride": true,
+        "inventory": null,
+        "biography": {
+          "schema": "aleria.biography-module",
+          "schemaVersion": 1,
+          "pageTitle": "Gethin Brynfael",
+          "stats": [
+            {
+              "label": "Haus",
+              "value": "Haus Brynfael"
+            },
+            {
+              "label": "Geboren",
+              "value": "1719"
+            },
+            {
+              "label": "Rolle",
+              "value": "Waffenknecht des Hauses Draig"
+            }
+          ],
+          "biography": {
+            "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp",
+            "portraitFit": "contain",
+            "biographyTitle": "Gethin Brynfael",
+            "biographyText": "<p>Der jüngere Sohn von Brynmor steht im Waffendienst der Draig.</p>"
+          }
+        },
+        "identity": {
+          "worldPersonId": "person--haus-brynfael--gethin-brynfael"
+        },
+        "genealogy": {
+          "worldPersonId": "person--haus-brynfael--gethin-brynfael",
+          "sex": "male",
+          "status": "alive",
+          "birth": "1719",
+          "death": "",
+          "houseId": "house-brynfael",
+          "houseName": "Haus Brynfael",
+          "familyRole": "core",
+          "portraitPlaceholder": "auto",
+          "tags": [],
+          "sources": [
+            {
+              "familyId": "haus-brynfael",
+              "personId": "gethin-brynfael",
+              "releaseId": "",
+              "publishedAt": "",
+              "importedAt": "2026-12-28T21:40:00.000Z",
+              "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+              "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=gethin-brynfael",
+              "fingerprint": "{\"name\":\"Gethin Brynfael\",\"title\":\"Waffenknecht des Hauses Draig\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+            }
+          ],
+          "relationships": {
+            "parents": [
+              {
+                "personId": "brynmor-brynfael",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+                "name": "Brynmor Brynfael"
+              },
+              {
+                "personId": "ehefrau-brynmor-brynfael",
+                "type": "biological",
+                "legitimacy": "legitimate",
+                "certainty": "confirmed",
+                "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+                "name": "Unbekannte Ehefrau"
+              }
+            ],
+            "partners": [],
+            "children": []
+          }
+        },
+        "id": "person--haus-brynfael--gethin-brynfael",
+        "gender": "male",
+        "age": 21,
+        "race": "Mensch"
+      }
+    ]
+  },
+  "character": {
+    "name": "Gethin Brynfael",
+    "title": "Waffenknecht des Hauses Draig",
+    "fraktion": "Haus Draig",
+    "role": "Waffenknecht des Hauses Draig",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Der jüngere Sohn von Brynmor steht im Waffendienst der Draig.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-28T21:40:00.000Z",
+    "updatedAt": "2026-12-28T21:40:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Gethin Brynfael",
+      "stats": [
+        {
+          "label": "Haus",
+          "value": "Haus Brynfael"
+        },
+        {
+          "label": "Geboren",
+          "value": "1719"
+        },
+        {
+          "label": "Rolle",
+          "value": "Waffenknecht des Hauses Draig"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp",
+        "portraitFit": "contain",
+        "biographyTitle": "Gethin Brynfael",
+        "biographyText": "<p>Der jüngere Sohn von Brynmor steht im Waffendienst der Draig.</p>"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-brynfael--gethin-brynfael"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brynfael--gethin-brynfael",
+      "sex": "male",
+      "status": "alive",
+      "birth": "1719",
+      "death": "",
+      "houseId": "house-brynfael",
+      "houseName": "Haus Brynfael",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-brynfael",
+          "personId": "gethin-brynfael",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-28T21:40:00.000Z",
+          "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=gethin-brynfael",
+          "fingerprint": "{\"name\":\"Gethin Brynfael\",\"title\":\"Waffenknecht des Hauses Draig\",\"birth\":\"1719\",\"death\":\"\",\"sex\":\"male\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/gethin-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "brynmor-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+            "name": "Brynmor Brynfael"
+          },
+          {
+            "personId": "ehefrau-brynmor-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-brynfael--gethin-brynfael",
+    "gender": "male",
+    "age": 21,
+    "race": "Mensch"
+  }
+}

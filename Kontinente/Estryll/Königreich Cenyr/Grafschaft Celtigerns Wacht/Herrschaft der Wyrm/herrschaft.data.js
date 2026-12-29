@@ -40,6 +40,9 @@
         liege: "Wyrm",
       }),
     ]),
+    data.familySection("Bürgerliche Häuser · Gwynthor", [
+      data.family("Marchwern", { familyId: "haus-marchwern", housePage: "kleinehaeuser.html", imageSrc: neutralCrest, seat: "Marchwern-Gestüt · Gwynthor", liege: "Wyrm", rank: "Bürgerliche Familie" }),
+    ]),
     data.familySection("Bürgerliche Häuser · Llysfaen", [
       data.family("Jernigan", { familyId: "haus-jernigan", housePage: "kleinehaeuser.html", imageSrc: `${houseRoot}/Bürgerliche/Llysfaen/Jernigan.png`, seat: "Llysfaen", liege: "Wyrm" }),
       data.family("Glyn", { familyId: "haus-glyn", housePage: "kleinehaeuser.html", imageSrc: `${houseRoot}/Bürgerliche/Llysfaen/Glyn.png`, seat: "Llysfaen", liege: "Wyrm" }),

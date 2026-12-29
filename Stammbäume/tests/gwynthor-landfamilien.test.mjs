@@ -108,6 +108,61 @@ test('known source defaults upgrade while personal notes, ages and biographies s
   }
 });
 
+test('Tirfelyn gains a direct liege without reapplying household or edited biography defaults', () => {
+  const registered = FAMILY_REGISTRY.find(record => record.id === 'haus-tirfelyn').family;
+  const previous = JSON.parse(readFileSync(new URL(
+    '../assets/data/published-families/backups/haus-tirfelyn/r00000001-20261107T190943724Z.json', import.meta.url
+  ), 'utf8')).family;
+  const upgraded = resolveRegisteredFamilyUpgrade(registered, previous);
+  assert.deepEqual(upgraded.document.houseProfile, {
+    ...previous.document.houseProfile, liegeHouseId: 'house-draig', liegeHouseName: 'Haus Draig'
+  });
+  assert.deepEqual(upgraded.extensions.houseBiographyModule, registered.extensions.houseBiographyModule);
+  assert.deepEqual(upgraded.persons, previous.persons);
+  assert.deepEqual(upgraded.parentages, previous.parentages);
+  assert.deepEqual(resolveRegisteredFamilyUpgrade(registered, upgraded), upgraded);
+
+  const local = structuredClone(previous);
+  Object.assign(local.document.houseProfile, { liegeHouseId: 'house-local', liegeHouseName: 'Eigener Eintrag' });
+  local.extensions.houseBiographyModule.house.biographyText = 'Eigene Chronik';
+  const preserved = resolveRegisteredFamilyUpgrade(registered, local);
+  assert.deepEqual(preserved.document.houseProfile, local.document.houseProfile);
+  assert.equal(preserved.extensions.houseBiographyModule.house.biographyText, 'Eigene Chronik');
+  local.extensions.houseBiographyModule = null;
+  assert.equal(resolveRegisteredFamilyUpgrade(registered, local).extensions.houseBiographyModule, null);
+});
+
+test('Marchwern keeps the Gwynthor stud and its genealogy when gaining Wyrm as liege', () => {
+  const registered = FAMILY_REGISTRY.find(record => record.id === 'haus-marchwern').family;
+  assert.equal(registered.extensions.sourceRevision, 4);
+  const old = normalizeFamily(structuredClone(registered));
+  old.extensions.sourceRevision = 3;
+  old.extensions.houseBiographyModule = JSON.parse(readFileSync(new URL(
+    './fixtures/house-biography/marchwern-household-v2.json', import.meta.url
+  ), 'utf8'));
+  Object.assign(old.document.houseProfile, { liegeHouseId: '', liegeHouseName: '' });
+  old.persons.find(person => person.id === 'gwrgi-marchwern').notes = 'Notizen zum Gestüt';
+  const upgraded = resolveRegisteredFamilyUpgrade(registered, old);
+  assert.deepEqual(upgraded.document.houseProfile, {
+    ...old.document.houseProfile, liegeHouseId: 'haus-wyrm', liegeHouseName: 'Haus Wyrm'
+  });
+  assert.equal(upgraded.document.houseProfile.seat, 'Marchwern-Gestüt');
+  assert.deepEqual(upgraded.extensions.houseBiographyModule, registered.extensions.houseBiographyModule);
+  assert.equal(Object.fromEntries(upgraded.extensions.houseBiographyModule.stats).Lehnsherr, 'Haus Wyrm');
+  for (const key of ['persons', 'parentages', 'partnerships', 'timeJumps']) {
+    // The existing migration normalizes absent record extensions to empty objects.
+    assert.deepEqual(upgraded[key], old[key].map(record => ({ extensions: {}, ...record })));
+  }
+  assert.deepEqual(resolveRegisteredFamilyUpgrade(registered, upgraded), upgraded);
+
+  const local = structuredClone(old);
+  Object.assign(local.document.houseProfile, { liegeHouseId: 'house-local', liegeHouseName: 'Eigener Eintrag' });
+  local.extensions.houseBiographyModule.house.biographyText = 'Eigene Chronik';
+  const preserved = resolveRegisteredFamilyUpgrade(registered, local);
+  assert.deepEqual(preserved.document.houseProfile, local.document.houseProfile);
+  assert.deepEqual(preserved.extensions.houseBiographyModule, local.extensions.houseBiographyModule);
+});
+
 test('Ysgellfor gains its draft ancestry and official roles while keeping original identities and local research', () => {
   const family = current('ysgellfor');
   const before = baseline.find(record => record.document.id === family.document.id);

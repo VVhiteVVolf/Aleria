@@ -1,0 +1,123 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-28T21:40:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/mabli-brynfael.json",
+  "character": {
+    "name": "Mabli Brynfael",
+    "title": "Stadtwache",
+    "fraktion": "Cochllamwyr",
+    "role": "Stadtwache",
+    "status": "active",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "Gwynthor",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Mabli trägt wie ihr älterer Bruder Edric den roten Mantel der Stadtwache. Ihr Bruder Gethin dient als Waffenknecht im Haus Draig.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-28T21:40:00.000Z",
+    "updatedAt": "2026-12-28T21:40:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Mabli Brynfael",
+      "stats": [
+        {
+          "label": "Haus",
+          "value": "Haus Brynfael"
+        },
+        {
+          "label": "Geboren",
+          "value": "1717"
+        },
+        {
+          "label": "Rolle",
+          "value": "Stadtwache"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp",
+        "portraitFit": "contain",
+        "biographyTitle": "Mabli Brynfael",
+        "biographyText": "<p>Mabli trägt wie ihr älterer Bruder Edric den roten Mantel der Stadtwache. Ihr Bruder Gethin dient als Waffenknecht im Haus Draig.</p>"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-brynfael--mabli-brynfael"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brynfael--mabli-brynfael",
+      "sex": "female",
+      "status": "alive",
+      "birth": "1717",
+      "death": "",
+      "houseId": "house-brynfael",
+      "houseName": "Haus Brynfael",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-brynfael",
+          "personId": "mabli-brynfael",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-28T21:40:00.000Z",
+          "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=mabli-brynfael",
+          "fingerprint": "{\"name\":\"Mabli Brynfael\",\"title\":\"Stadtwache von Gwynthor · Cochllamwyr\",\"birth\":\"1717\",\"death\":\"\",\"sex\":\"female\",\"status\":\"alive\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/mabli-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--brynmor-brynfael\",\"name\":\"Brynmor Brynfael\"},{\"personId\":\"ehefrau-brynmor-brynfael\",\"type\":\"biological\",\"legitimacy\":\"legitimate\",\"certainty\":\"confirmed\",\"worldPersonId\":\"person--haus-brynfael--ehefrau-brynmor-brynfael\",\"name\":\"Unbekannte Ehefrau\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "brynmor-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--brynmor-brynfael",
+            "name": "Brynmor Brynfael"
+          },
+          {
+            "personId": "ehefrau-brynmor-brynfael",
+            "type": "biological",
+            "legitimacy": "legitimate",
+            "certainty": "confirmed",
+            "worldPersonId": "person--haus-brynfael--ehefrau-brynmor-brynfael",
+            "name": "Unbekannte Ehefrau"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-brynfael--mabli-brynfael",
+    "gender": "female",
+    "age": 23,
+    "race": "Mensch"
+  },
+  "sourceNote": "Familienentwurf Brynfael. Personenakte aus dem Stammbaum Haus Brynfael.",
+  "mergeStrategy": "replace-exported-fields",
+  "assignedTab": "Gwynthor"
+}

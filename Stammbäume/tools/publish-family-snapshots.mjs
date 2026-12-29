@@ -1,6 +1,7 @@
 // Public, versioned family snapshots. This never accesses live character data.
 import assert from 'node:assert/strict';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { correctSnapshotLiege } from './family-snapshot-liege-correction.mjs';
 import { FAMILY_REGISTRY } from '../assets/js/data/families.registry.js';
 import { reconcileFamilyWithProjectOrigin } from '../assets/js/modules/family-sync/project-origin-reconciliation.js';
 import { assertValidFamily } from '../assets/js/domain/family-schema.js';
@@ -28,10 +29,19 @@ export function assertSnapshotPersonIdentity(familyId, previous, current, correc
   return applied;
 }
 
-export async function publishFamilySnapshots(familyIds, { apply = false, refreshHouseProfiles = false, houseProfilesOnly = false, personFieldCorrections = [], reviewedIdentityCorrections = [] } = {}) {
+export async function publishFamilySnapshots(familyIds, {
+  apply = false, refreshHouseProfiles = false, houseProfilesOnly = false, reviewedLiegeCorrection = null,
+  personFieldCorrections = [], reviewedIdentityCorrections = []
+} = {}) {
+if (reviewedLiegeCorrection) {
+  assert(houseProfilesOnly && !refreshHouseProfiles, 'Lehnsherrkorrektur erfordert ausschließlich houseProfilesOnly.');
+  assert.deepEqual(familyIds, [reviewedLiegeCorrection.familyId], 'Genau die geprüfte Familie auswählen.');
+}
 assert(familyIds.length && new Set(familyIds).size === familyIds.length, 'Eindeutige Familienauswahl erforderlich.');
 const root = new URL('../assets/data/published-families/', import.meta.url);
-const registry = JSON.parse(await readFile(new URL('registry.json', root), 'utf8'));
+const registryUrl = new URL('registry.json', root);
+const registrySource = await readFile(registryUrl, 'utf8');
+const registry = JSON.parse(registrySource);
 const verifiedSourceHashes = await verifyIdentityCorrectionSources(reviewedIdentityCorrections,
   file => readFile(new URL('../../' + file, import.meta.url)));
 const now = new Date().toISOString();
@@ -45,9 +55,17 @@ for (const id of familyIds) {
     return null;
   });
   // A vassalage correction must not also reconcile unrelated lineage edits.
-  const family = houseProfilesOnly && previous ? structuredClone(previous.family)
+  const family = reviewedLiegeCorrection
+    ? correctSnapshotLiege(previous, registered.family.document.houseProfile, reviewedLiegeCorrection)
+    : houseProfilesOnly && previous ? structuredClone(previous.family)
     : assertValidFamily(previous ? reconcileFamilyWithProjectOrigin({family:previous.family,projectOriginFamily:registered.family}).family : registered.family).family;
-  if (refreshHouseProfiles || houseProfilesOnly) {
+  if (reviewedLiegeCorrection) {
+    const matches = registry.families.filter(item => item.id === id);
+    assert.equal(matches.length, 1, 'Eindeutiger Registereintrag erforderlich.');
+    assert.equal(matches[0].revision, previous.revision, 'Registerrevision weicht vom Snapshot ab.');
+    assert.deepEqual(matches[0].houseProfile, previous.family.document.houseProfile);
+    assertValidFamily(family);
+  } else if (refreshHouseProfiles || houseProfilesOnly) {
     family.document.houseProfile = structuredClone(registered.family.document.houseProfile);
     assertValidFamily(family);
   }
@@ -75,23 +93,39 @@ for (const record of records) for (const old of record.previous?.family.persons 
 assertMirroredCrossFamilyBatch(records);
 const changed = records.filter(record => record.changed);
 if(apply) {
+  if (reviewedLiegeCorrection && changed.length) {
+    const { previous } = changed[0];
+    const current = JSON.parse(await readFile(new URL(`${previous.familyId}.json`, root), 'utf8'));
+    assert.deepEqual(current, previous, 'Snapshot wurde zwischenzeitlich geändert.');
+    assert(await readFile(registryUrl, 'utf8') === registrySource, 'Familienregister wurde zwischenzeitlich geändert.');
+  }
   const saveBackup = async envelope => {
     const backup = new URL(`backups/${envelope.familyId}/r${String(envelope.revision).padStart(8,'0')}-${envelope.updatedAt.replace(/[^0-9A-Z]/gi,'')}.json`,root);
     await mkdir(new URL('./',backup),{recursive:true});
-    await writeFile(backup,JSON.stringify(envelope,null,2)+'\n');
+    const content = JSON.stringify(envelope,null,2)+'\n';
+    if (reviewedLiegeCorrection) {
+      try { await writeFile(backup, content, { flag: 'wx' }); }
+      catch (error) {
+        if (error.code !== 'EEXIST') throw error;
+        assert(await readFile(backup, 'utf8') === content, 'Bestehende Sicherung weicht ab.');
+      }
+    } else await writeFile(backup, content);
   };
   for(const {registered,previous,family} of changed) {
     if(previous) await saveBackup(previous);
     const envelope = {schemaVersion:1,familyId:family.document.id,revision:(previous?.revision || 0)+1,updatedAt:now,family};
+    if (reviewedLiegeCorrection) await saveBackup(envelope);
     await writeFile(new URL(`${envelope.familyId}.json`,root),JSON.stringify(envelope,null,2)+'\n');
-    await saveBackup(envelope);
+    if (!reviewedLiegeCorrection) await saveBackup(envelope);
     const item = {id:envelope.familyId,familyId:envelope.familyId,title:family.document.title,motto:family.document.motto || '',emblem:family.document.emblem,
       folderPath:registered.folderPath,houseProfile:family.document.houseProfile,personCount:family.persons.length,revision:envelope.revision,updatedAt:now,
       link:`Stammbaum.html?family=${envelope.familyId}&mode=view`,source:'github'};
     const index=registry.families.findIndex(entry=>entry.id===item.id);
-    if(index<0) registry.families.push(item); else registry.families[index]=item;
+    if (reviewedLiegeCorrection) {
+      Object.assign(registry.families[index], { houseProfile: item.houseProfile, revision: item.revision, updatedAt: now });
+    } else if(index<0) registry.families.push(item); else registry.families[index]=item;
   }
-  if(changed.length) await writeFile(new URL('registry.json',root),JSON.stringify(registry,null,2)+'\n');
+  if(changed.length) await writeFile(registryUrl,JSON.stringify(registry,null,2)+'\n');
 }
 return {applied:apply,changed:changed.map(record=>record.family.document.id),preservedExistingIdentities:true,
   ...(appliedPersonCorrections.length ? { personFieldCorrections: appliedPersonCorrections } : {})};

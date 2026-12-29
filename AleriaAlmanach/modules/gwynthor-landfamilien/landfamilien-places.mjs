@@ -11,7 +11,7 @@ export const LANDFAMILIEN_PLACES = Object.freeze([
     type: 'Bauernhof', summary: 'Zwei Brüder, ihre Familien und ein Hof für Gwynthors tägliche Versorgung.',
     description: [
       'Der Tirfelyn-Hof liegt unmittelbar vor Gwynthor. Hier gehören Viehhaltung, Getreidefelder und Gemüsewirtschaft zu einem gemeinsamen Familienbetrieb. Die Arbeit reicht vom Futter am Morgen bis zur Vorbereitung der nächsten Lieferung in die Stadt.',
-      'Zwei Brüder führen den Hof miteinander. Ihre Angehörigen übernehmen eigene Aufgaben in Stall, Feld, Garten, Vorratshaltung und Hauswirtschaft. Die jüngeren Kinder helfen bei überschaubaren Handgriffen und lernen den Betrieb an der Seite der Erwachsenen kennen.',
+      'Die Tirfelyn unterstehen unmittelbar dem Haus Draig. Die Brüder Caradog und Eudaf führen den Hof gemeinsam. Ihre Angehörigen übernehmen eigene Aufgaben in Stall, Feld, Garten, Vorratshaltung und Hauswirtschaft. Die jüngeren Kinder helfen bei überschaubaren Handgriffen und lernen den Betrieb an der Seite der Erwachsenen kennen.',
       'Seit wenigen Wochen fehlt eine der Töchter am Familientisch. Die zweiundzwanzigjährige Ceridwen wollte ihren Verlobten bei den Helfaen besuchen und kam am nächsten Morgen nicht zurück. Sie wurde 1740 Opfer des Fleischsammlers. Der Verlust begleitet die Familie auch während der nötigen täglichen Arbeit.'
     ],
     activities: ['Viehhaltung und Futterversorgung', 'Getreide- und Gemüseanbau', 'Vorräte und Lieferungen nach Gwynthor'],
@@ -47,9 +47,9 @@ export const LANDFAMILIEN_PLACES = Object.freeze([
     slug: 'marchwern', id: 'marchwern-gestuet', title: 'Marchwern-Gestüt', pinId: 'gwynthor-marking-092',
     type: 'Familiengestüt', summary: 'Vierzehn Angehörige und die tägliche Arbeit mit Gwynthors Reitpferden.',
     description: [
-      'Das Marchwern-Gestüt ist ein wichtiger Pferdezuchtbetrieb im Bannkreis Gwynthors. Vierzehn lebende Angehörige tragen den Familienbetrieb. Die Marchwern dienen Haus Wyrm unmittelbar und stellen gute Reitpferde bereit.',
+      'Das Marchwern-Gestüt ist ein wichtiger Pferdezuchtbetrieb im Bannkreis Gwynthors. Vierzehn lebende Angehörige tragen den Familienbetrieb. Als unmittelbare Vasallen des Hauses Wyrm stellen die Marchwern ihrem Lehnsherrn gute Reitpferde bereit.',
       'Zucht, Fohlenaufzucht, Stallpflege, Futterwirtschaft und die Vorbereitung geeigneter Tiere greifen ineinander. Der Alltag verlangt feste Routinen und verlässliche Bezugspersonen. Neben vielseitigen Rhyfel werden auch wenige anspruchsvolle Ceffyl sorgfältig betreut.',
-      'Hauswirtschaft und Wege nach Gwynthor gehören ebenso dazu wie die Arbeit am Pferd. Die jüngeren Angehörigen lernen unter Aufsicht; sie übernehmen keine selbständige Verantwortung für schwierige Tiere. Die Dienstbindung an Wyrm bleibt vom tatsächlichen Wohnort am Gestüt bei Gwynthor getrennt.'
+      'Hauswirtschaft und Wege nach Gwynthor gehören ebenso dazu wie die Arbeit am Pferd. Die jüngeren Angehörigen lernen unter Aufsicht; sie übernehmen keine selbständige Verantwortung für schwierige Tiere.'
     ],
     activities: ['Pferdezucht und Fohlenaufzucht', 'Stallpflege und Futterwirtschaft', 'Bereitung geeigneter Reitpferde für Haus Wyrm'],
     groups: [['leitung', 'Den Betrieb führen'], ['zucht', 'Zucht und Aufzucht'], ['stall', 'Stall und Futter'], ['bereitung', 'Bereitung und Wege'], ['haushalt', 'Haus und Vorräte'], ['nachwuchs', 'Unter Aufsicht lernen']],
@@ -58,7 +58,7 @@ export const LANDFAMILIEN_PLACES = Object.freeze([
     exterior: 'Ein offener Gestütshof liegt zwischen langgestreckten Ställen, Wohnhaus und umzäunten Ausläufen. Gepflegte Holzriegel und breite Wege halten Pferdebereiche und Hauszugang übersichtlich. Hinter den Gebäuden liegen Weiden und Futterflächen. Vom Hoftor aus kann ein Gespräch mit den Züchtern, ein Besuch bei der Familie oder die Vorstellung eines Pferdes beginnen.',
     room: 'Die Wohnstube der Marchwern ist geräumig und ordentlich. Ein langer Tisch, schwere Bänke und eine helle Herdstelle nehmen die Mitte ein; an der Wand stehen Truhen und ein einfaches Geschirrbrett. Saubere Mäntel hängen am Eingang, während Stallsachen draußen bleiben. Durch die Fenster sieht man den Hof und einen Teil der Einfriedung.',
     householdNote: 'Vierzehn lebende Angehörige im Familienbetrieb',
-    connections: [{ name: 'Haus Wyrm', detail: 'Unmittelbarer Dienst und Bereitstellung guter Reitpferde.', link: '../Familien Häuser und Clans/haus.html?haus=haus-wyrm' }]
+    connections: []
   }
 ]);
 

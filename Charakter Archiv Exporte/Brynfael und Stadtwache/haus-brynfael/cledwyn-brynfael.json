@@ -1,0 +1,127 @@
+{
+  "type": "aleria-character",
+  "version": 1,
+  "exportedAt": "2026-12-28T21:40:00.000Z",
+  "sourcePath": "Charakter Archiv Exporte/Brynfael und Stadtwache/haus-brynfael/cledwyn-brynfael.json",
+  "character": {
+    "name": "Cledwyn Brynfael",
+    "title": "Waffenknecht des Hauses Draig",
+    "fraktion": "Haus Draig",
+    "role": "Waffenknecht des Hauses Draig",
+    "status": "dead",
+    "relevance": "",
+    "taxonomyPath": "Cenyr > Celtigerns Wacht > Llamreis Ankunft > Gwynthor",
+    "currentLocation": "",
+    "origin": "",
+    "plotNode": "",
+    "profileLink": "",
+    "playerOwner": "",
+    "bio": "Ältester der drei Brüder. Er fiel 1720 im Großen Krieg.",
+    "aliases": [],
+    "archived": false,
+    "createdAt": "2026-12-28T21:40:00.000Z",
+    "updatedAt": "2026-12-28T21:40:00.000Z",
+    "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/cledwyn-brynfael-v1.webp",
+    "emotes": [],
+    "emotesOverride": true,
+    "imageSetSchemaVersion": 1,
+    "imageSets": [
+      {
+        "id": "standard",
+        "name": "Standard",
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/cledwyn-brynfael-v1.webp",
+        "emotes": [],
+        "createdAt": "2026-12-28T21:40:00.000Z",
+        "updatedAt": "2026-12-28T21:40:00.000Z"
+      }
+    ],
+    "activeImageSetId": "standard",
+    "imageSetsOverride": true,
+    "inventory": null,
+    "biography": {
+      "schema": "aleria.biography-module",
+      "schemaVersion": 1,
+      "pageTitle": "Cledwyn Brynfael",
+      "stats": [
+        {
+          "label": "Haus",
+          "value": "Haus Brynfael"
+        },
+        {
+          "label": "Geboren",
+          "value": "1675"
+        },
+        {
+          "label": "Gestorben",
+          "value": "1720"
+        },
+        {
+          "label": "Rolle",
+          "value": "Waffenknecht des Hauses Draig"
+        }
+      ],
+      "biography": {
+        "portrait": "../Stammbäume/assets/images/portraits/haus-brynfael/cledwyn-brynfael-v1.webp",
+        "portraitFit": "contain",
+        "biographyTitle": "Cledwyn Brynfael",
+        "biographyText": "<p>Ältester der drei Brüder. Er fiel 1720 im Großen Krieg.</p>"
+      }
+    },
+    "identity": {
+      "worldPersonId": "person--haus-brynfael--cledwyn-brynfael"
+    },
+    "genealogy": {
+      "worldPersonId": "person--haus-brynfael--cledwyn-brynfael",
+      "sex": "male",
+      "status": "dead",
+      "birth": "1675",
+      "death": "1720",
+      "houseId": "house-brynfael",
+      "houseName": "Haus Brynfael",
+      "familyRole": "core",
+      "portraitPlaceholder": "auto",
+      "tags": [],
+      "sources": [
+        {
+          "familyId": "haus-brynfael",
+          "personId": "cledwyn-brynfael",
+          "releaseId": "",
+          "publishedAt": "",
+          "importedAt": "2026-12-28T21:40:00.000Z",
+          "lastSyncedAt": "2026-12-28T21:40:00.000Z",
+          "url": "../Stammbäume/Stammbaum.html?family=haus-brynfael&mode=view&person=cledwyn-brynfael",
+          "fingerprint": "{\"name\":\"Cledwyn Brynfael\",\"title\":\"Waffenknecht des Hauses Draig\",\"birth\":\"1675\",\"death\":\"1720\",\"sex\":\"male\",\"status\":\"dead\",\"houseId\":\"house-brynfael\",\"portrait\":\"../Stammbäume/assets/images/portraits/haus-brynfael/cledwyn-brynfael-v1.webp\",\"portraitPlaceholder\":\"auto\",\"tags\":[],\"relationships\":{\"parents\":[{\"personId\":\"haus-brynfael-gruender\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruender\",\"name\":\"Unbekannter Gründer\"},{\"personId\":\"haus-brynfael-gruenderin\",\"type\":\"claimed\",\"legitimacy\":\"unknown\",\"certainty\":\"unknown\",\"worldPersonId\":\"person--haus-brynfael--haus-brynfael-gruenderin\",\"name\":\"Unbekannte Gründerin\"}],\"partners\":[],\"children\":[]}}"
+        }
+      ],
+      "relationships": {
+        "parents": [
+          {
+            "personId": "haus-brynfael-gruender",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-brynfael--haus-brynfael-gruender",
+            "name": "Unbekannter Gründer"
+          },
+          {
+            "personId": "haus-brynfael-gruenderin",
+            "type": "claimed",
+            "legitimacy": "unknown",
+            "certainty": "unknown",
+            "worldPersonId": "person--haus-brynfael--haus-brynfael-gruenderin",
+            "name": "Unbekannte Gründerin"
+          }
+        ],
+        "partners": [],
+        "children": []
+      }
+    },
+    "id": "person--haus-brynfael--cledwyn-brynfael",
+    "gender": "male",
+    "age": 45,
+    "race": "Mensch"
+  },
+  "sourceNote": "Familienentwurf Brynfael. Personenakte aus dem Stammbaum Haus Brynfael.",
+  "mergeStrategy": "replace-exported-fields",
+  "assignedTab": "Gwynthor"
+}
