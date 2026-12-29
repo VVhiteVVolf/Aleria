@@ -13,7 +13,7 @@ window.GOODS_DATA = {
     ["wasserschlauch","Wasserschlauch","Ausrüstung","1 Stück","Ziegenleder-Schlauch für ca. 2 L Wasser.",3,[8,6,9,8,10,10],["Wasser","Leder","Reise"]],
     ["bettrolle","Bettrolle","Ausrüstung","1 Stück","Wollene Decke und Leinenrolle für unterwegs.",8,[7,6,5,4,9,9],["Schlaf","Wolle","Lager"]],
     ['feuerstein-stahl', 'Feuerstein & Stahl', 'Werkzeug', '1 Set', 'Zum Entzünden von Feuer, langlebig und zuverlässig.', 2, [8, 9, 9, 6, 10, 10], ['Feuer', 'Werkzeug', 'Langlebig']],
-    ["fackel","Fackel","Lichtquelle","1 Stück","Holzfackel mit Pech, brennt etwa eine Stunde.",0.25,[6,3,8,4,8,10],["Licht","Verbrauch","Pech"]],
+    ["fackel","Fackel","Lichtquelle","1 Stück","Holzfackel mit Pech. Sie brennt, bis sie gelöscht wird.",0.25,[6,3,8,4,8,10],["Licht","Verbrauch","Pech"]],
     ['laterne', 'Laterne (einfach)', 'Lichtquelle', '1 Stück', 'Laterne aus Blech mit Glas, Brenndauer etwa sechs Stunden mit Öl.', 8, [8, 7, 5, 7, 8, 7], ['Licht', 'Blech', 'Glas']],
     ["lampenoel","Lampenöl (Flasche)","Verbrauchsgut","1 Flasche","Brennstoff für Laternen, reicht etwa sechs Stunden.",0.6,[7,4,7,7,7,8],["Öl","Brennstoff","Verbrauch"]],
     ["seil","Seil (Hanf, 15m)","Ausrüstung","1 Bündel","Stabiles Seil aus Hanffasern, belastbar und vielseitig.",6,[9,7,6,5,10,10],["Hanf","Klettern","Sichern"]],
