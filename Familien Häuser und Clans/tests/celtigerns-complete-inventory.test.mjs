@@ -44,7 +44,7 @@ for (const record of families) {
 const newGuardHouseIds = new Set(['haus-brandyddyn', 'haus-curiad', 'haus-caelrith', 'haus-myrgath', 'haus-aelgorn']);
 const serviceFamilyIds = new Set(['haus-caws', 'haus-gofal', 'haus-hwylbren', 'haus-macrell', 'haus-mur', 'haus-penwaig']);
 const coastalHouseIds = new Set(['angor', 'gorwel-1', 'tymestl']);
-const newCenyrHouseIds = new Set(['haus-branwydd', 'haus-gwlannor']);
+const newCenyrHouseIds = new Set(['haus-branwydd', 'haus-brynfael', 'haus-gwlannor']);
 const admittedGuardHouseRevisions = new Map([
   ['haus-brandyddyn', 6], ['haus-curiad', 6], ['haus-myrgath', 7],
   ['haus-caelrith', 5], ['haus-aelgorn', 5],
@@ -201,6 +201,17 @@ test('Grafschaft erhält ihre 65 historischen Hauskarten und führt die ergänzt
     imageSrc: '/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-branwydd.png',
     imageAlt: 'Wappen Haus Brânwydd',
     href: '/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-branwydd',
+    seat: 'Gwynthor',
+    liege: 'Draig',
+    rank: 'Bürgerliches Haus',
+    featured: false,
+    featuredLabel: ''
+  }, {
+    id: 'haus-brynfael',
+    name: 'Brynfael',
+    imageSrc: '/Stammbäume/assets/images/houses/Llamreis Ankunft/Bürgerliche/Gwynthor/Brynfael/brynfael-emblem.png',
+    imageAlt: 'Wappen Haus Brynfael',
+    href: '/Familien%20H%C3%A4user%20und%20Clans/kleinehaeuser.html?haus=haus-brynfael',
     seat: 'Gwynthor',
     liege: 'Draig',
     rank: 'Bürgerliches Haus',
