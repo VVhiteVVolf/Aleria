@@ -2,7 +2,8 @@
 // display numbers. Explicit before/after pairs prevent compounding or changing
 // later authored prices. Animals, horse breeds and magical effects are intact.
 const rule = (id, before, after, reason) => ({ id, before: Array.isArray(before) ? before : [before, before], after: Array.isArray(after) ? after : [after, after], reason });
-export const PRICE_REVIEW_VERSION = '2026-10-19-v1';
+export const OCTOBER_PRICE_REVIEW = '2026-10-19-v1';
+export const PRICE_REVIEW_VERSION = '2026-12-28-v2';
 export const MARKET_PRICE_REVIEW = {
   Taverne: [
     rule('hafergruetze', .1, .25, 'Auch eine billige warme Schale trägt Brennstoff, Bedienung und Grundzutaten.'),

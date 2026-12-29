@@ -1,5 +1,5 @@
 import { createGrantedItem } from '../item-register/item-register-model.js';
-import { resalePrice } from '../item-register/item-register-trade.js';
+import { resalePriceMinor } from '../item-register/item-register-trade.js';
 import { formatMoney, moneyStateFromMinor, toMinor } from '../item-register/item-register-money.js';
 import { walletMinor } from '../item-register/item-wallet.js';
 import { isInventoryPlaceholder } from '../character-inventory/inventory-placeholders.js';
@@ -45,11 +45,7 @@ export function sceneTradeLinePrice({ direction, product = {}, item = null, quan
   if (!['standard', 'agreed'].includes(priceMode)) throw Error('Unbekannte Preisvereinbarung.');
   let unitMinor = null;
   if (direction === 'buy' && product.priceRange?.minCopper != null) unitMinor = toMinor(product.priceRange.minCopper);
-  if (direction === 'sell') {
-    const resale = resalePrice(item, product);
-    if (resale != null) unitMinor = toMinor(resale);
-    else if (item?.valuation?.minCopper != null) unitMinor = Math.floor(toMinor(item.valuation.minCopper) / 2);
-  }
+  if (direction === 'sell') unitMinor = resalePriceMinor(item, product, { allowValuation: true });
   const baselineTotalMinor = unitMinor == null ? null : multiply(unitMinor, count);
   if (priceMode === 'standard' && baselineTotalMinor == null) {
     throw Error('Für diesen Gegenstand fehlt ein Standardpreis. Bitte einen Preis vereinbaren.');

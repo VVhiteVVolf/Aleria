@@ -34035,6 +34035,43 @@ export const ARCHIVED_ITEM_DEFINITIONS = [
   },
   {
     "schemaVersion": 1,
+    "id": "standard:viehmarkt:huhn",
+    "revision": "d23f72a2e2facfc836d7bbf8",
+    "kind": "shared",
+    "baseRef": null,
+    "title": "Huhn",
+    "category": "vieh",
+    "type": "Gewöhnlich",
+    "image": "https://i.imgur.com/GPRwyuZ.png",
+    "description": "Das Huhn ist das bescheidenste, aber verlässlichste Nutztier. Es liefert Eier, scharrt den Boden um und frisst Reste. Eine gute Henne legt meist 3-5 Eier pro Woche, während alte Tiere eher noch für den Eintopf taugen.",
+    "mechanicsStatus": "narrative",
+    "combatDefinition": null,
+    "inventoryUseMode": "use",
+    "useDefinition": {
+      "mode": "use",
+      "quantity": 1,
+      "target": "self",
+      "effects": [],
+      "chargesMaximum": 0,
+      "chargesPerUse": 0,
+      "costs": [],
+      "recovery": "none",
+      "narrative": ""
+    },
+    "stackable": false,
+    "weight": null,
+    "weightUnit": "kg",
+    "sourceRefs": [
+      {
+        "kind": "market-folder",
+        "market": "Viehmarkt",
+        "sourceId": "huhn",
+        "rowIndex": 1
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
     "id": "standard:viehmarkt:kaninchen",
     "revision": "278b256ac1dca962d49b9163",
     "kind": "shared",

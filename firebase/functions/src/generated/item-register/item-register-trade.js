@@ -1,6 +1,7 @@
 import { createOwnedItem } from './item-register-model.js?v=20261006-regional-equipment-v2';
 import { moneyStateFromMinor, toMinor, formatMoney } from './item-register-money.js?v=20260919-shop-v1';
 import { walletMinor } from './item-wallet.js?v=20260919-shop-v1';
+import { revisedResaleCeiling } from '../economy-pricing/resale-reference.mjs';
 import { synchronizeEquipmentFromInventory } from '../character-equipment/character-equipment-sync.js';
 
 import { attachInventoryEquipment } from '../character-equipment/character-equipment-registration.js';
@@ -13,11 +14,31 @@ const requireQuantity = value => {
   return quantity;
 };
 
+function resaleBasisMinor(item, allowValuation) {
+  const purchase = item?.purchase?.sourceKind === 'challenge-reward' ? null : item?.purchase;
+  if (purchase?.unitCopper != null) return toMinor(purchase.unitCopper);
+  if (!allowValuation) return null;
+  // Scene bundles can have a total that does not divide into whole Pfennige.
+  // Base each sale on the original quantity, even after a partial sale.
+  if (Number.isSafeInteger(purchase?.totalMinor) && purchase.totalMinor >= 0
+    && Number.isSafeInteger(purchase.quantity) && purchase.quantity > 1) {
+    return Math.floor(purchase.totalMinor / purchase.quantity);
+  }
+  return item?.valuation?.minCopper == null ? null : toMinor(item.valuation.minCopper);
+}
+
+export function resalePriceMinor(item, product = null, { allowValuation = false } = {}) {
+  if (product?.section === 'offer' && product.buybackCopper != null) return toMinor(product.buybackCopper);
+  const unitMinor = resaleBasisMinor(item, allowValuation);
+  if (unitMinor == null) return null;
+  // Apply the revision only to the automatic quote. Keep the original receipt intact.
+  const ceiling = revisedResaleCeiling(item);
+  return Math.floor((ceiling == null ? unitMinor : Math.min(unitMinor, toMinor(ceiling))) / 2);
+}
+
 export function resalePrice(item, product = null) {
-  if (product?.section === 'offer' && product.buybackCopper != null) return toMinor(product.buybackCopper) / 100;
-  if (item?.purchase?.sourceKind === 'challenge-reward') return null;
-  if (item?.purchase?.unitCopper == null) return null;
-  return Math.floor(toMinor(item.purchase.unitCopper) / 2) / 100;
+  const price = resalePriceMinor(item, product);
+  return price == null ? null : price / 100;
 }
 
 function setWallet(inventory, minor) {
@@ -60,9 +81,9 @@ export function applyRegisterTrade(character, product, input, { instanceId, now,
     if (item.offerId !== product.id && product.id !== templateId && !product.aliases?.includes(templateId) && (!product.templateId || product.templateId !== templateId)) {
       throw new Error('Der Gegenstand gehört nicht zu diesem Angebot.');
     }
-    const resale = resalePrice(item, product);
+    const resale = resalePriceMinor(item, product);
     if (resale == null) throw new Error('Für diesen Gegenstand ist kein Kaufpreis gespeichert. Bitte einen Ankaufspreis beim Anbieter festlegen.');
-    if (unitMinor !== toMinor(resale)) throw new Error('Der Ankaufspreis hat sich geändert. Bitte das Angebot neu öffnen.');
+    if (unitMinor !== resale) throw new Error('Der Ankaufspreis hat sich geändert. Bitte das Angebot neu öffnen.');
     const equipped = item.equipped || ['weapons', 'armorItems'].some(key => (combatProfile[key] || []).some(entry => entry.inventoryItemId === item.id && entry.equipped));
     if (equipped) throw new Error('Bitte den Gegenstand zuerst im Charakterbogen ablegen.');
     const available = Number(item.quantity ?? 1);
