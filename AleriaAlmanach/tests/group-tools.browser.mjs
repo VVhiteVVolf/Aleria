@@ -109,15 +109,28 @@ try {
     const openLoot = () => q('#local-test-tools [data-distribute-loot]').click();
     const find=name=>page.locator('[data-pick]').filter({hasText:name}).first();
     const give=id=>q('[data-target="'+id+'"] [data-give]');
+    // Director cannot take a ground find from the distributor in combat.
     await switchUser(director);
+    await openLoot();
+    await q('[data-reveal]').waitFor();
+    await q('[data-reveal]').check();
+    await find('Feder').waitFor();
+    assert.equal(await find('Ring').count(),0);
+    assert.match(await q('.loot-distribution').textContent(),/Bodenfunde im Kampf/);
+    await q('[data-ld=close]').click();
+    await q('.loot-distribution').waitFor({state:'detached'});
+    // After the encounter the director can inspect hidden finds, but distance still applies.
+    db.data.set('comments/end',{entryId,serverValidatedMechanics:true,orderKey:6,
+      combatEncounter:{operation:'end',encounterId:'fight'}});
     await openLoot();
     await q('[data-reveal]').waitFor();
     assert.equal(await q('[data-reveal]').isChecked(),false);
     assert.equal(await find('Ring').count(),0);
     await q('[data-reveal]').check();await find('Ring').waitFor();
     await preview.capture('spielleitung-'+width);
-    if(width>600)await find('Ring').dragTo(give('one'));
-    else {await find('Ring').click();await give('one').click();}
+    assert.ok(await find('Ring').isDisabled());
+    if(width>600)await find('Feder').dragTo(give('one'));
+    else {await find('Feder').click();await give('one').click();}
     await q('[data-return]').click();
     await q('[data-reveal]').uncheck();
     if (width===1440) {
@@ -135,8 +148,10 @@ try {
       await assertVisibleOnly();
     } else {
       await q('[data-reveal]').check();
-      await find('Ring').click(); await give('one').click();
-      assert.match(await q('[data-plan]').textContent(),/Ring/);
+      assert.ok(await find('Ring').isDisabled());
+      await find('Feder').click();
+      await give('one').click();
+      assert.match(await q('[data-plan]').textContent(),/Feder/);
     }
     if (width===390) {
       await switchUser({...auth,uid:director.uid});
