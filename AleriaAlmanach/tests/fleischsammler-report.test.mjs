@@ -7,7 +7,6 @@ import { GWYNTHOR_FLEISCHSAMMLER_FAMILIES as families } from '../../Stammbäume/
 import { assertValidFamily } from '../../Stammbäume/assets/js/domain/family-schema.js';
 import { auditFamilyChartLayoutPolicy } from '../../Stammbäume/assets/js/adapters/family-chart-layout-policy.js';
 import { resolveRegisteredFamilyUpgrade } from '../../Stammbäume/assets/js/services/family-registry-upgrade.js';
-import { createLandfamilienFamily } from '../../Stammbäume/assets/js/data/gwynthor-fleischsammler/landfamilien-family-builder.mjs';
 import { HOUSE_CONTENT as marchwernHouse } from '../../Familien Häuser und Clans/Estryll/Cenyr/Celtigerns_Wacht/Llamreis_Ankunft/Haus_Marchwern/haus.content.mjs';
 
 test('sixteen distinct cases contain eleven different organ findings and five honest unknowns', () => {
@@ -28,10 +27,16 @@ test('sixteen distinct cases contain eleven different organ findings and five ho
 
 test('Marchwerns revision-two default gains the victim and updated house history while personal chronicles survive', () => {
   const biography = JSON.parse(readFileSync(new URL('../../Stammbäume/tests/fixtures/house-biography/marchwern-household-v2.json', import.meta.url), 'utf8'));
-  const previous = createLandfamilienFamily('marchwern', biography);
+  // The current roster already knows the liege. Replay the actual pre-change family instead.
+  const { family: previous } = JSON.parse(readFileSync(new URL(
+    '../../Stammbäume/assets/data/published-families/backups/haus-marchwern/r00000001-20261107T190943724Z.json', import.meta.url
+  ), 'utf8'));
+  assert.equal(previous.extensions.sourceRevision, 2);
+  assert.deepEqual(previous.extensions.houseBiographyModule, biography);
   const current = families.find(family => family.document.id === 'haus-marchwern');
   const upgraded = resolveRegisteredFamilyUpgrade(current, previous);
   assert.deepEqual(upgraded.extensions.houseBiographyModule, current.extensions.houseBiographyModule);
+  assert.equal(upgraded.document.houseProfile.liegeHouseName, 'Haus Wyrm');
   assert.equal(upgraded.persons.find(person => person.id === 'ffraid-marchwern').status, 'dead');
   assert.equal(marchwernHouse.figures.length, 15);
   assert.equal(marchwernHouse.figures.find(person => person.id === 'ffraid-marchwern').image, '');
