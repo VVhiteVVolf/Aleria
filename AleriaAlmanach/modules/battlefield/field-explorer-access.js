@@ -58,9 +58,10 @@ export function explorerAccess(threadId, context = {}, segment) {
     },
     async start(actorId, revision) {
       const { history, map } = await enter(actorId, revision);
-      const actor = globalThis.AleriaCombat?.getProfile?.(actorId, { threadId });
+      const profileFor=id=>globalThis.AleriaCombat?.getProfile?.(id, {threadId});
+      const actor = profileFor(actorId);
       if (actor?.characterId !== actorId) throw Error('Das Profil der Figur konnte nicht geladen werden.');
-      exploreScene({ ...context, threadId }, history, map, actor, segment);
+      exploreScene({ ...context, threadId }, history, map, actor, segment,profileFor);
     }
   };
 }

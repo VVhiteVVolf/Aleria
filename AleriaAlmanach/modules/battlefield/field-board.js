@@ -36,7 +36,7 @@ export const itemName = item => item?.item?.name || item?.name || 'Gegenstand';
 // Public history cannot assume the reader shares a caster's darkvision.
 export function visibleFieldResults(map, rolls) {
   if (!map?.tokens) return rolls;
-  const seen = rolls.filter(r => visibleToken(tokenFor(map,r.targetId),r.actorId,false,map));
+  const seen = rolls.filter(r => !r.fieldAreaOnly && visibleToken(tokenFor(map,r.targetId),r.actorId,false,map));
   if (seen.length === rolls.length) return rolls;
   return seen.map((roll,index) => ({...roll, multiTargetIndex:index, multiTargetCount:seen.length}));
 }
@@ -85,7 +85,7 @@ export function renderRoster(map, ctx, selected, targetIds, shots) {
     const shot=shots?.target(t.id);
     const status = [t.extra ? ctx.exploration ? 'Erkundung' : 'Unbeteiligt' : actor?.partyName, t.concealed && 'Verborgen', ...actor?.conditionNames || []].filter(Boolean).join(' · ');
     const note = t === active ? 'Ausgewählt' : active ? metres(distance(active, t, map)) : positionLabel(map,t);
-    return `<button type="button" class="bf-person" data-bf-person="${esc(t.id)}" aria-pressed="${t === active || targetIds.includes(t.id)}">
+    return `<button type="button" class="bf-person" title="Profil ansehen · auf dem Touchscreen gedrückt halten" data-bf-person="${esc(t.id)}" aria-pressed="${t === active || targetIds.includes(t.id)}">
       ${face(t, ctx)}<span>${esc(t.name)}${status ? `<small>${esc(status)}</small>` : ''}${shot ? `<small class="bf-shot-label" data-shot="${shot.mode}">${esc(shot.label)}</small>` : ''}</span><b>${note}</b></button>`;
   }).join('');
 }
@@ -95,7 +95,7 @@ function imageStyle(map,p){
   return 'left:'+pos.x*100+'%;top:'+pos.y*100+'%';
 }
 
-export function paintBoard(host, map, ctx, { selected, targetIds, path, aim, area, paths, range, origin, surface = [], marks = [], pins = [] }) {
+export function paintBoard(host, map, ctx, { selected, targetIds:ids, indicated:targetIds=ids, path, aim, area, paths, range, origin, surface = [], marks = [], pins = [] }) {
   const heights = lookup(map.heights || []), tokens = lookup(map.tokens), terrain = lookup(map.ground), obstacles = lookup(map.objects);
   const reactions=lookup(surface),objects=lookup(ctx.nearby||[]);
   const visible = new Set(area.map(cellKey)), reachable = new Set(range.map(cellKey)), loot = lookup(map.loot);

@@ -1,12 +1,10 @@
 import { createHash } from 'node:crypto';
-import { fieldFromHistory } from '../generated/battlefield/field-state.js';
-import { canLoot } from '../generated/battlefield/field-fixtures.js';
-import { observerView } from '../generated/battlefield/field-fog.js';
+import { lootMapAccess } from './loot-map-access.js';
 import { deriveCombatEncounterState } from '../generated/combat/combat-encounter-model.js';
 import { collectClaimedLootActorIds } from '../generated/loot/loot-model.js';
 import { deriveSceneItems } from '../generated/scene-items/scene-items-model.js';
 import { walletMinor, WALLET_UNITS } from '../generated/item-register/item-wallet.js';
-import { isTrustedMechanicalComment, sortSceneHistory } from './trusted-scene-history.js';
+import { isTrustedMechanicalComment, isTrustedSceneContributionComment, sortSceneHistory } from './trusted-scene-history.js';
 import { sessionAccess } from '../scene-elements/field-session.js';
 
 export const lootHash = value => createHash('sha256').update(JSON.stringify(value)).digest('hex');
@@ -17,38 +15,6 @@ export function creatureRecordIdForPersistence(persistence = {}) {
   if (persistence.kind === 'scene-creature' && persistence.sourceCreatureId) return String(persistence.sourceCreatureId);
   if (persistence.kind === 'creature' && persistence.recordId) return String(persistence.recordId);
   return '';
-}
-
-// Only snapshots containing the actual find can establish that the party saw
-// it. Remembering the ground does not reveal an item placed there later.
-function mapFinds(history, heroes, enemies) {
-  const available = deriveSceneItems(history), finds = new Map(), spotted = new Set(), placed = new Set();
-  const current = fieldFromHistory(history);
-  const snapshots = history.filter(c => c.battlefield && c.serverValidatedMechanics).map(c => c.battlefield);
-  if (current) snapshots.push(current);
-  for (const map of snapshots) {
-    const tokens = map.tokens || [];
-    const observers = tokens.filter(t => heroes.has(t.id) || (!enemies.has(t.id) && t.extra && !t.concealed));
-    let views;
-    const restricted = map.fog === 'party' || map.fog === 'personal';
-    const visible = point => {
-      views ||= observers.map(t => observerView(map,t.id));
-      return views.some(v => v.find(point));
-    };
-    for (const token of tokens) if (enemies.has(token.id)) {
-      placed.add(token.id);
-      if (!token.concealed && !spotted.has(token.id) && (!restricted || visible(token))) spotted.add(token.id);
-    }
-    for (const point of map.loot || []) {
-      const entry = available.get(point.id);
-      if (!entry?.available) continue;
-      const seen = canLoot(map,point) && (finds.get(point.id)?.seen || visible(point));
-      finds.set(point.id,{ id:finds.get(point.id)?.id || lootHash(['scene',entry]), entry, name:entry.item?.name || 'Fund',
-        source:map.name || 'Karte', quantity:1, seen:!!seen, kind:'scene' });
-    }
-  }
-  // An unplaced actor in an announced encounter has already appeared in play.
-  return {finds, visibleActor:id => !placed.has(id) || spotted.has(id)};
 }
 
 function creatureRows(loot, actorName, warnings) {
@@ -83,7 +49,8 @@ export function remainingAfterSingleClaim(loot, items) {
 export async function lootSources(db, tx, entryId, auth) {
   const canReveal = await sessionAccess(db, tx, entryId, auth);
   const snapshot = await tx.get(db.collection('comments').where('entryId','==',entryId));
-  const history = sortSceneHistory(snapshot.docs.map(doc => ({...doc.data(),id:doc.id}))).filter(isTrustedMechanicalComment);
+  const thread = sortSceneHistory(snapshot.docs.map(doc => ({...doc.data(),id:doc.id}))).filter(isTrustedSceneContributionComment);
+  const history = thread.filter(isTrustedMechanicalComment);
   const heroes = new Set(), enemies = new Set(), defeated = [];
   for (const [encounterId, encounter] of deriveCombatEncounterState(history)) {
     const claimed = collectClaimedLootActorIds(history, encounterId);
@@ -95,10 +62,18 @@ export async function lootSources(db, tx, entryId, auth) {
         name:p.name, claimed:claimed.has(p.actorId) });
     }
   }
-  const {finds, visibleActor} = mapFinds(history,heroes,enemies);
-  const rows = [...finds.values()].filter(row => canReveal || row.seen), warnings = [], tables = new Map();
+  const access = await lootMapAccess(db,tx,thread,auth,heroes,enemies,canReveal);
+  const available = deriveSceneItems(history), rows = [], warnings = [], tables = new Map();
+  if (access.combat) warnings.push('Bodenfunde im Kampf über „Interagieren → Aufheben“ aufnehmen.');
+  for (const {point,source,seen,receivers} of access.points) {
+    const entry = available.get(point.id);
+    if (!entry?.available) continue;
+    rows.push({id:lootHash(['scene',entry]),entry,name:entry.item?.name || 'Fund',
+      source,quantity:1,seen,kind:'scene',receivers});
+  }
   // Never emit even a warning about a still hidden enemy's inventory.
-  const accessible = defeated.filter(enemy => canReveal || visibleActor(enemy.actorId));
+  const accessible = defeated.map(enemy=>({...enemy,...access.creature(enemy.actorId)}))
+    .filter(enemy => canReveal || enemy.seen);
   // Read claims concurrently, then load each required creature template once.
   const claims = await Promise.all(accessible.map(async enemy => {
     const ref = creatureClaimRef(db,entryId,enemy.encounterId,enemy.actorId);
@@ -110,17 +85,18 @@ export async function lootSources(db, tx, entryId, auth) {
     tables.set(id,(await tx.get(db.collection('creatures').doc(id))).data()?.loot);
   }));
   for (const {enemy,ref,prior} of pools) {
-    const seen = visibleActor(enemy.actorId);
+    const {seen,receivers} = enemy;
     const remaining = prior.data()?.remaining ?? creatureRows(tables.get(enemy.recordId),
       seen ? enemy.name : 'Ein verborgener Gegner',warnings);
     const pool = { ...enemy, ref, remaining, version:prior.data()?.version || 0 };
     remaining.forEach((value,i) => rows.push({ ...value, id:lootHash([ref.id,pool.version,i,value]), pool, index:i,
-      source:enemy.name, seen }));
+      source:enemy.name, seen, receivers }));
   }
   return { rows, history, warnings, participants:[...heroes], canReveal };
 }
 
 export function publicLoot({rows,warnings,participants,canReveal}) {
-  return { rows:rows.map(({id, name, source, quantity, seen, kind}) => ({id, name, source, quantity, seen, kind})),
+  return { rows:rows.map(({id, name, source, quantity, seen, kind, receivers}) =>
+      ({id, name, source, quantity, seen, kind, ...(receivers ? {receivers} : {})})),
     warnings, participants, canReveal };
 }

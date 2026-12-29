@@ -9,7 +9,7 @@ import { getAutofilledCenyrCombatProfile } from '../classes/cenyr/cenyr-combat-p
 import { reconcileClassDamageRevisions } from '../classes/class-damage-revisions.js';
 import { getEquipmentPreparationCosts, describeEquipmentPreparationCosts } from '../character-equipment/equipment-preparation-costs.js';
 
-export function prepareCombatEquipment(character, requested, { free = false, torchClock } = {}) {
+export function prepareCombatEquipment(character, requested, { free = false, torchScene } = {}) {
   // A creature's named attacks are validated against its authoritative sheet.
   // They are not the character inventory's left/right hand loadout.
   if (!usesCharacterWeaponLoadout(character)) return { character, preparation: null };
@@ -33,7 +33,7 @@ export function prepareCombatEquipment(character, requested, { free = false, tor
   const left = (profile.weapons || []).find(weapon => weapon.id === loadout.leftWeaponId);
   const pairError = left && !hasPairedCombatTraining(getAutofilledCenyrCombatProfile(reconcileClassDamageRevisions(profile)), right, left)
     ? 'Für den Kampf mit zwei Waffen fehlt eine passende erlernte Zweiwaffentechnik.' : '';
-  const torch = prepareTorchHand(character.inventory,loadout,left || shieldId || !canCarryCombatShield(right),torchClock);
+  const torch = prepareTorchHand(character.inventory,loadout,left || shieldId || !canCarryCombatShield(right),torchScene);
   const error = validateCombatLoadout(profile, loadout) || pairError || shieldError || mountError || torch.error;
   if (error) return { character, preparation: { error, costs: [] } };
   const supportChanged = support.shieldId !== shieldId || support.mountId !== mountId;

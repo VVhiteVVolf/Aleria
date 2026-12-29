@@ -21,7 +21,7 @@ function area(spec,a,b){
   if(sub?.side||sub?.strip){
     const fixed=!sub.directional&&!sub.strip;
     const origin=fixed?b:a;
-    const w=sub.strip?Math.hypot(b.x-a.x,b.y-a.y):sub.side;
+    const w=sub.wave?sub.length:sub.strip?Math.hypot(b.x-a.x,b.y-a.y):sub.side;
     const h=sub.width||sub.side;
     return `<path ${template} transform="translate(${origin.x} ${origin.y}) rotate(${fixed?0:theta})" d="M${fixed?-w/2:0} ${-h/2}h${w}v${h}h-${w}Z"/>`;
   }
@@ -76,8 +76,9 @@ export function freeInput(board,detail,state,options,cell){
     if(actor){
       const a=metricPoint(map,actor);
       if(spec){
-        const r=spec.rings?reachMetres(map,actor,{},spec.rings):spec.reach;
-        if(r>0&&Number.isFinite(r))shapes.push(circle(a,r,'class="bf-radius"'));
+        const wave=spec.pattern?.wave&&view.aim;
+        const r=wave?spec.pattern.length:spec.rings?reachMetres(map,actor,{},spec.rings):spec.reach;
+        if(r>0&&Number.isFinite(r))shapes.push(circle(wave?metricPoint(map,view.aim):a,r,'class="bf-radius"'));
       }
       if(state.tool==='walk'&&view.free){
         const preview=cursor&&journey(view,state,actor,cursor,options);

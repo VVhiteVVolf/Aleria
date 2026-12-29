@@ -1,12 +1,21 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { auth, entryId, game } from './fixtures/loot-game.js';
+import { advanceSceneConditionClock } from '../src/generated/scene-time/scene-condition-clock.js';
+import { torchItems } from '../src/generated/combat/combat-torch-inventory.js';
+import { auth, entryId, game as combatGame } from './fixtures/loot-game.js';
 import { distributeLoot } from '../src/mechanics/loot-distribution.js';
 import { creatureClaimRef, remainingAfterSingleClaim } from '../src/mechanics/loot-sources.js';
 import { fieldFromHistory } from '../src/generated/battlefield/field-state.js';
 import { walletMinor } from '../src/generated/item-register/item-wallet.js';
 import { manageSession } from '../src/scene-elements/field-session.js';
 
+function game() {
+  const db=combatGame();
+  db.data.set('comments/end',{entryId,serverValidatedMechanics:true,orderKey:6,
+    combatEncounter:{operation:'end',encounterId:'fight'}});
+  return db;
+}
+const board=db=>db.data.get('comments/map').battlefield;
 const director = {uid:'leitung', token:{aleriaRole:'moderator'}};
 const list = (db,who=auth) => distributeLoot(db,who,{entryId,action:'list-loot'});
 const give = (db,lines,operationId='plan',who=auth) => distributeLoot(db,who,{entryId,action:'distribute-loot',lines,operationId});
@@ -53,6 +62,8 @@ test('a session lock revokes disclosure and booking even for a director with a p
   await session('unlock',code);
   assert.equal((await list(db,director)).canReveal,true);
   assert.equal((await list(db)).canReveal,false);
+  await assert.rejects(submit(),/direkt am/);
+  Object.assign(board(db).tokens[0],{x:12,y:4});
   assert.equal((await submit()).count,1);
 });
 
@@ -61,6 +72,9 @@ test('distribute items, hidden map loot and coins together, retry exactly and pr
   const by = name=>rows.find(r=>r.name===name);
   const input = [line(by('Ring'),'one'),line(by('Feder'),'one',2),line(by('Feder'),'two',3),
     line(by('Silber'),'two',2),line(by('Kupfer'),'one',4)];
+  await assert.rejects(give(db,input,'plan',director),/direkt am/);
+  Object.assign(board(db).tokens[0],{x:12,y:4});
+  board(db).tokens.push({id:'two',extra:true,x:0,y:0});
   const result = await give(db,input,'plan',director);
   assert.deepEqual(await give(db,input,'plan',director),result);
   const one = db.data.get('characters/one').inventory, two = db.data.get('characters/two').inventory;
@@ -102,6 +116,9 @@ test('remembering the floor alone never reveals a find, while actual sightings p
   sighting.battlefield.tokens[0].y = ring.y;
   sighting.orderKey = 3;
   db.data.set('comments/sighting',sighting);
+  assert.equal(await findRing(),undefined,'A historical map alone carries no observation');
+  sighting.fieldExploration={participant:{actorId:'one'},perception:'normal'};
+  db.data.set('comments/sighting',sighting);
   assert.equal((await findRing()).seen,true);
   ring.container='chest';
   map.fixtures=[{id:'chest',kind:'chest',x:ring.x,y:ring.y,on:false}];
@@ -109,6 +126,9 @@ test('remembering the floor alone never reveals a find, while actual sightings p
   const hidden = await findRing(director);
   assert.equal(hidden.seen,false);
   await assert.rejects(give(db,[line(hidden,'one')]), {code:'aborted'});
+  Object.assign(board(db).tokens[0],{x:12,y:4});
+  await assert.rejects(give(db,[line(hidden,'one')],'chest',director),/direkt am/);
+  map.fixtures[0].on=true;
   await give(db,[line(hidden,'one')],'chest',director);
   assert.equal(await findRing(director),undefined);
 });
@@ -141,6 +161,7 @@ test('a dropped weapon moves from its holder with equipment and reports both aff
     operation:'drop', sceneItemId:'dropped:blade', sourceActorId:'one',weaponId:'sword',
     sourcePersistence:{kind:'character',recordId:'one'},item:blade
   }});
+  board(db).tokens.push({id:'two',extra:true,x:0,y:1});
   const sword = (await list(db)).rows.find(row=>row.name==='Schwert');
   const result = await give(db,[line(sword,'two')]);
   assert.deepEqual(result.changedCharacters.sort(),['one','two']);
@@ -166,11 +187,114 @@ test('a single claim leaves unclaimed quantities and coins and keeps its receipt
 });
 
 test('concurrent attempts cannot pick up a single map item twice', async () => {
-  const db=game(), {rows}=await list(db);
+  const db=game();
+  board(db).tokens.push({id:'two',extra:true,x:2,y:0});
+  const {rows}=await list(db);
   const torch=rows.find(row=>row.name==='Fackel');
   const results = await Promise.allSettled(['one','two'].map(id=>give(db,[line(torch,id)],id)));
   assert.equal(results.filter(r=>r.status==='fulfilled').length,1);
   assert.equal(['one','two'].flatMap(id=>db.data.get('characters/'+id).inventory.items).length,1);
+});
+
+test('Combat excludes floor finds even for a director and a plan prepared during exploration',async()=>{
+  const db=game();
+  const torch=(await list(db)).rows.find(r=>r.name==='Fackel');
+  db.data.delete('comments/end');
+  for(const who of [auth,director]){
+    const {rows,warnings}=await list(db,who);
+    assert.ok(rows.every(r=>r.kind!=='scene'));
+    assert.match(warnings.join(' '),/Interagieren/);
+    await assert.rejects(give(db,[line(torch,'one')],'stale',who),{code:'aborted'});
+  }
+  assert.equal(db.data.get('characters/one').inventory.items.length,0);
+});
+
+test('Night vision identifies a distant ring without permitting a remote pickup or reviving removed objects',async()=>{
+  const db=game(),map=board(db);
+  map.movement='free';
+  Object.assign(map.loot[1],{x:3,y:0});
+  db.data.get('characters/one').combatProfile={nightVision:true};
+  const ring=(await list(db)).rows.find(r=>r.name==='Ring');
+  assert.equal(ring.seen,true);
+  assert.deepEqual(ring.receivers,[]);
+  await assert.rejects(give(db,[line(ring,'one')]),/direkt am/);
+  const changed=structuredClone(db.data.get('comments/map'));
+  changed.orderKey=8;
+  changed.battlefield.loot=changed.battlefield.loot.slice(1);
+  changed.battlefield.tokens[0].x=2;
+  db.data.set('comments/changed',changed);
+  const {rows}=await list(db);
+  assert.equal(rows.some(r=>r.name==='Fackel'),false);
+  assert.deepEqual(rows.find(r=>r.name==='Ring').receivers,['one']);
+  await give(db,[line(ring,'one')]);
+});
+
+test('Gruppensicht teilt die Nachtsicht des Verbündeten, aber weder dessen Reichweite noch seine Figur',async()=>{
+  const db=game(),map=board(db);
+  const partner=db.data.get('characters/two');
+  partner.ownerUid='anderer-spieler';
+  partner.combatProfile={nightVision:true};
+  db.data.get('comments/start').combatEncounter.participants.push({
+    actorId:'two',partyId:'party',persistence:{kind:'character',recordId:'two'}
+  });
+  map.tokens.push({id:'two',x:3,y:0,partyId:'party'});
+  Object.assign(map.loot[1],{x:6,y:0});
+  const ring=async()=> (await list(db)).rows.find(row=>row.name==='Ring');
+  assert.equal(await ring(),undefined);
+  map.fog='party';
+  const shared=await ring();
+  assert.ok(shared?.seen);
+  assert.deepEqual(shared.receivers,[]);
+  map.tokens[1].x=5;
+  assert.deepEqual((await ring()).receivers,[]);
+  await assert.rejects(give(db,[line(shared,'one')],'party-far'),/direkt am/);
+  await assert.rejects(give(db,[line(shared,'two')],'party-foreign'),/direkt am/);
+  map.tokens[1].partyId='other';
+  assert.equal(await ring(),undefined);
+});
+
+test('Szenenbeiträge beenden ausgelaufene Nachtsicht im Verteiler, Verteilungsbelege bleiben zeitneutral',async()=>{
+  const db=game(),map=board(db);
+  map.visions=[{id:'one',seconds:10}];
+  const seesRing=async()=> (await list(db)).rows.some(row=>row.name==='Ring');
+  assert.equal(await seesRing(),true);
+  db.data.set('comments/neutral',{entryId,serverValidatedMechanics:true,orderKey:7,
+    commentMode:'loot-claim',text:'Feder erhalten',durationSeconds:30});
+  assert.equal(await seesRing(),true);
+  db.data.set('comments/story',{entryId,serverCommitted:true,orderKey:8,
+    commentSegments:[{characterId:'one',text:'Ich warte.',durationSeconds:10}]});
+  assert.equal(await seesRing(),false);
+});
+
+test('Placed creature loot requires access to the body, even if a different receiver can see it',async()=>{
+  const db=game(), map=board(db);
+  map.ambient='bright';
+  map.tokens.push({id:'wolf',active:false,x:4,y:0});
+  const feather=(await list(db)).rows.find(r=>r.name==='Feder');
+  assert.deepEqual(feather.receivers,[]);
+  await assert.rejects(give(db,[line(feather,'one')]),/direkt am/);
+  map.tokens[0].x=3;
+  await give(db,[line(feather,'one')]);
+});
+
+test('Distribution receipts consume no time and stow even old lit torches without a timer',async()=>{
+  const db=game();
+  const drop=db.data.get('comments/drop1').sceneItemEvent;
+  drop.item.itemState={torch:{scene:entryId,seconds:60,litAt:0,hand:''}};
+  drop.torchPoint={x:1,y:0};
+  board(db).lights=[{kind:'torch',x:1,y:0,owner:'torch',seconds:60}];
+  board(db).ground=[{kind:'fire',x:2,y:3,seconds:60}];
+  const rows=(await list(db)).rows.filter(r=>['Fackel','Feder'].includes(r.name));
+  await give(db,rows.map(r=>line(r,'one')));
+  const records=[...db.data].filter(([key,v])=>key.startsWith('comments/')&&v.entryId===entryId).map(([id,v])=>({...v,id}));
+  const receipts=records.filter(r=>r.mechanicalAudit);
+  assert.equal(receipts.length,2);
+  assert.equal(receipts.reduce((clock,c)=>advanceSceneConditionClock(clock,c),{cursor:0,seconds:0}).seconds,0);
+  const map=fieldFromHistory(records);
+  assert.equal(map.ground[0].seconds,60);
+  assert.equal(map.lights.length,0);
+  const [picked]=torchItems(db.data.get('characters/one').inventory);
+  assert.deepEqual(picked.item.itemState.torch,{hand:'',lit:false});
 });
 
 test('unreadable currency does not invent a value or expose a concealed opponent', async () => {

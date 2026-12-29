@@ -5,7 +5,7 @@ import {along,epsilon,exitPoint,length} from './field-clearance.js';
 
 const key=p=>p.x+','+p.y;
 const valid=(map,p)=>Number.isInteger(p?.x)&&Number.isInteger(p?.y)&&p.x>=0&&p.x<map.cols&&p.y>=0&&p.y<map.rows&&validPosition(map,p);
-function costAreas(map){
+export function costAreas(map){
   const {width,height}=metricSize(map),cells=new Map();
   function add(p,values){
     const id=key(p);

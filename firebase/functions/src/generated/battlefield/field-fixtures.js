@@ -1,6 +1,6 @@
 import {inBounds,point,sameCell,tokenAt,sight,tokenFor} from './field-geometry.js';
 import {lightShape} from './field-environment.js';
-import {LIGHT_SOURCES} from './field-light.js';
+import {LIGHT_SOURCES,lightDuration} from './field-light.js';
 import {contact} from './field-reach.js';
 
 export const fixtureTypes=Object.freeze({light:'Lichtquelle',chest:'Behälter',lock:'Schloss',door:'Tür',lever:'Hebel',plate:'Druckplatte',trap:'Untersuchung',event:'Ereignis',exit:'Übergang'});
@@ -16,7 +16,7 @@ export function readFixtures(input,map){
     const out={...point(o),kind:o.kind,id:o.id,on:o.on===true};
     if(o.kind==='light'){
       if(!Object.hasOwn(LIGHT_SOURCES,o.source)||!Number.isInteger(o.seconds)||o.seconds<0||o.seconds>86400)throw Error('Ungültige Objektbeleuchtung.');
-      Object.assign(out,{source:o.source,seconds:o.seconds,...lightShape(o.angle,o.bearing)});
+      Object.assign(out,{source:o.source,seconds:lightDuration(o.source,o.seconds),...lightShape(o.angle,o.bearing)});
       out.on=map.lights.some(s=>s.owner==='stamp:'+o.id);
     }
     if(o.trigger==='manual'||o.trigger==='enter')out.trigger=o.trigger;
@@ -79,7 +79,7 @@ export function setFixture(map,o,on,remaining=o.seconds){
     map.lights=map.lights.filter(s=>s.owner!==owner);
     if(on){
       if(map.lights.length>=128)throw Error('Zu viele aktive Lichtquellen.');
-      map.lights.push({...point(o),kind:o.source,owner,seconds:remaining,...lightShape(o.angle,o.bearing)});
+      map.lights.push({...point(o),kind:o.source,owner,seconds:lightDuration(o.source,remaining),...lightShape(o.angle,o.bearing)});
     }
   }
   o.on=on;

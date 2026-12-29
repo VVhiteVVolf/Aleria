@@ -1,7 +1,8 @@
 import {cellKey,freeCell,objectAt,routes,sameCell,sight} from '../../../AleriaAlmanach/modules/battlefield/field-geometry.js';
 import {fieldPoint,imagePoint,neighbours} from '../../../AleriaAlmanach/modules/battlefield/field-hex.js';
 import {projectField} from '../field.mjs';
-import {areaCells,measureAim} from '../../../AleriaAlmanach/modules/battlefield/field-actions.js';
+import {areaCells} from '../../../AleriaAlmanach/modules/battlefield/field-actions.js';
+import {trialAim} from './range.mjs';
 import {contact} from '../../../AleriaAlmanach/modules/battlefield/field-reach.js';
 import {weapons} from './options.mjs';
 import {hexOutline} from './world.mjs';
@@ -18,9 +19,7 @@ export function hexCourse(map,world,enemy,profile){
   function aim(from,target,config){
     const a=cell(from),b=cell(target),weapon=weapons[config.weapon];
     const {spec,cone,radius}=weapon;
-    const {ray,reach,required,cover,long,beyond}=measureAim(field,spec,a,b);
-    const error=cone?(sameCell(a,b)?'Richtung wählen':''):
-      ray.blocked?'Sichtlinie blockiert':beyond?'Außer Reichweite':'';
+    const {ray,reach,required,cover,long,error}=trialAim(field,a,b,spec);
     const cells=error?[]:cone||radius?areaCells(field,spec,a,b):[b];
     const hits=p=>cells.some(tile=>sameCell(tile,p));
     return {from,to:center(b),cone,radius,reach,distance:cone?reach:required,error,long,

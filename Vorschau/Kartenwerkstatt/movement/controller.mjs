@@ -42,6 +42,7 @@ export function movementProbe(root,session,stage,ui){
     root.querySelector('#summary').textContent='Laufprobe · ohne Buchung';
     box.scrollTop=0;show();
     const {world,start}=trial.state,focus=world.toImage(start);
+    ui.toast(world.warnings[0]||'');
     // Keep an entrance near the edge visible together with the route ahead.
     const mobile=canvas.clientWidth<600;
     const shift=(v,inset)=>Math.min(1-inset,Math.max(inset,v));

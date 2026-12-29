@@ -3,13 +3,13 @@ import {readGeometry,bodySize} from './field-metric.js';
 import {readExposure} from './field-hazards.js';
 import { cellKey, freeCell, inBounds, point, sameCell, tokenFor } from './field-geometry.js';
 import {readFixtures} from './field-fixtures.js';
-import {readFog,rememberSight,resizeMemory} from './field-fog.js';
+import {readFog,resizeMemory} from './field-fog.js';
 import {terrainTypes} from './field-travel.js';
 import {validGrid} from './field-hex.js';
 import { deployment,readEntrance } from './field-entrances.js';
 import { lightShape,readBarrier,readEnvironment } from './field-environment.js';
 import { tickGround, thawIce } from './field-surfaces.js';
-import { LIGHT_LEVELS, LIGHT_SOURCES } from './field-light.js';
+import { LIGHT_LEVELS, LIGHT_SOURCES, lightDuration } from './field-light.js';
 import { revealInLight } from './field-concealment.js';
 import { getSceneConditionClock, isConditionClockContribution, sceneSegmentSeconds } from '../scene-time/scene-condition-clock.js';
 import { sceneItemEvents } from '../scene-items/scene-items-model.js';
@@ -143,7 +143,7 @@ function readLighting(map,input,ids) {
     requireField(Number.isInteger(s.seconds) && s.seconds>=0 && s.seconds<=86400,'Ungültige Leuchtdauer.');
     requireField(s.carrier ? ids.has(s.carrier) && s.x==null && s.y==null : inBounds(map,s),'Die Lichtquelle braucht ein Feld oder eine Figur.');
     requireField(!s.owner || typeof s.owner==='string' && s.owner.length<=180);
-    return {kind:s.kind,seconds:s.seconds,...lightShape(s.angle,s.bearing),...(s.owner ? {owner:s.owner} : {}),...(s.carrier ? {carrier:s.carrier} : point(s))};
+    return {kind:s.kind,seconds:lightDuration(s.kind,s.seconds),...lightShape(s.angle,s.bearing),...(s.owner ? {owner:s.owner} : {}),...(s.carrier ? {carrier:s.carrier} : point(s))};
   });
 }
 
@@ -225,6 +225,6 @@ export function configureField(input, current, participants, items) {
   if (participants && map.enabled) assignRoster(map, participants);
   else if (!participants) map.tokens.forEach(t => { t.extra = true; });
   revealInLight(map);
-  for (const token of map.tokens) rememberSight(map,token.id);
+  // Layout editing has no verified character profiles and is not exploration.
   return map;
 }

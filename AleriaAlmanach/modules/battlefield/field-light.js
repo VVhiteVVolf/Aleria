@@ -6,7 +6,7 @@ import { isFree, precise, distance, rayCells, vector } from './field-hex.js';
 export const LIGHT_LEVELS = Object.freeze({ bright:'Licht', dim:'Halblicht', dark:'Dunkel' });
 // All distances are in metres. outer is the total radius including the penumbra.
 export const LIGHT_SOURCES = Object.freeze({
-  torch: { label:'Fackel', inner:3, outer:6, seconds:3600 },
+  torch: { label:'Fackel', inner:3, outer:6 },
   lantern: { label:'Laterne', inner:4, outer:8 },
   light: { label:'Licht', inner:6, outer:12, seconds:3600 },
   flame: { label:'Dauerhafte Flamme', inner:6, outer:12 },
@@ -15,6 +15,8 @@ export const LIGHT_SOURCES = Object.freeze({
   fire: { label:'Feuerschein', inner:1, outer:3 },
   lightning: { label:'Blitzlicht', inner:2, outer:4 },
 });
+// In field snapshots zero denotes persistent light. Old torch timers are ignored.
+export const lightDuration = (kind,seconds) => kind==='torch' ? 0 : seconds ?? LIGHT_SOURCES[kind].seconds ?? 0;
 export const sourcePosition = (map,source) => source.carrier ? tokenFor(map,source.carrier) : source;
 export const lightsAt = (map,p) => (map.lights || []).filter(s => sameCell(sourcePosition(map,s),p));
 
@@ -102,7 +104,11 @@ export function lightField(map) {
   }
   const at=p=>sample(p).level;
   const perceived=(p,eye)=>eye&&!sample(eye).veiled&&!sample(p).veiled&&transmission(eye,p,false,true)?'bright':at(p);
-  return {at,perceived,reaches,transmission,lamps,sources,active:sources.length>0||zones.size>0||map.ambient==='dark'||map.ambient==='dim'};
+  // Magical darkness blocks a spell's sight line, even from a neighbouring field.
+  const veiled=p=>sample(p).veiled;
+  const veiledBetween=(a,b)=>hasVeil&&(veiled(a)||veiled(b)||
+    rayCells(a,b).slice(0,-1).some(veiled)&&rayCells(a,b,-1e-6).slice(0,-1).some(veiled));
+  return {at,perceived,veiledBetween,reaches,transmission,lamps,sources,active:sources.length>0||zones.size>0||map.ambient==='dark'||map.ambient==='dim'};
 }
 
 function overlapsInSight(map,sun,veil) {
@@ -125,13 +131,12 @@ function overlapsInSight(map,sun,veil) {
 export function tickLights(map,seconds) {
   if(seconds>0&&map.visions?.length)map.visions=map.visions.filter(v=>(v.seconds-=seconds)>0);
   if (seconds > 0 && map.lights?.length)
-    map.lights = map.lights.filter(s=>!s.seconds || (s.seconds-=seconds)>0);
+    map.lights = map.lights.filter(s=>!lightDuration(s.kind,s.seconds) || (s.seconds-=seconds)>0);
   for(const o of map.fixtures||[])if(o.kind==='light')o.on=map.lights.some(s=>s.owner==='stamp:'+o.id);
 }
 
 export function setSource(map,kind,position,owner='') {
-  const def = LIGHT_SOURCES[kind];
-  const source = { kind, seconds:def.seconds || 0, ...position, ...(owner ? { owner } : {}) };
+  const source = { kind, ...position, seconds:lightDuration(kind,position.seconds), ...(owner ? { owner } : {}) };
   const existing = (map.lights || []).filter(s=>{
     if (s.kind!==kind) return true;
     if (owner && ['light','darkness','daylight'].includes(kind)) return s.owner!==owner;

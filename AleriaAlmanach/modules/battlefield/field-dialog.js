@@ -2,7 +2,7 @@ import { needsApproach } from './field-charge.js';
 import {nearbyFixtures} from './field-fixtures.js';
 import { chooseFieldInteraction, discoveryButtons } from './field-interaction-view.js';
 import {fixturePanel,discoveredLoot,useObject} from './field-session-view.js';
-import {observerView, personalSight} from './field-fog.js';
+import {observerView, personalSight, preparePartySight} from './field-fog.js';
 import { reactionControls } from './field-reaction-view.js';
 import { areaReceipt, selectionError } from './field-area-receipt.js';
 import { markerReach, inTrigger } from './field-triggers.js';
@@ -17,7 +17,7 @@ import { glyph } from './field-art.js';
 import { escapeCombatHtml as esc } from '../combat/ui/combat-presentation-markup.js';
 import { readField, GROUND, OBJECTS } from './field-state.js';
 import { cellKey, point, metres, positionLabel, tokenFor, tokenAt, groundAt, objectAt, distance } from './field-geometry.js';
-import { checkItemReach } from './field-actions.js';
+import { canPullLoot, itemReachError } from './field-pickup.js';
 import { itemName, paintBoard, renderRoster } from './field-board.js';
 import { editCell, editorTools, changeLayout, reviseLayout, applyScale, mapDimensions } from './field-editor.js';
 import { describeRange, planSnapshot, startPlan, planView, planCell, pickTarget } from './field-planner.js';
@@ -123,7 +123,7 @@ function readout(view, state, options) {
     ${movement.hazards.length ? `<strong class="bf-warn">${movement.hazards.join(' · ')}</strong>` : ''}
     ${reactions}${surface}
     ${state.action ? `<h4>${esc(state.action.name)}</h4><small>${esc(state.spec.raw)}</small>${state.action.fieldRule ? `<p>${esc(state.action.fieldRule)}</p>` : ''}` : ''}
-    ${info.map(i => `<p class="${i.error ? 'bf-warn' : ''}">${state.ranged && i.error && i.target ? esc(i.target.name)+' · ' : ''}${esc(describeRange(i,view.map,options.actor))}</p>`).join('')}
+    ${info.filter(i => !state.policy || view.indicated.includes(i.target?.id)).map(i => `<p class="${i.error ? 'bf-warn' : ''}">${state.ranged && i.error && i.target ? esc(i.target.name)+' · ' : ''}${esc(describeRange(i,view.map,options.actor))}</p>`).join('')}
     ${affected?.length ? `<small>Im Bereich · ${esc(affected.map(t => t.name).join(', '))}</small>` : ''}`;
 }
 
@@ -131,12 +131,12 @@ function lootList(view, ctx, options) {
   if (!view.map.loot.length) return '';
   return '<h4>Beute</h4>' + view.map.loot.map(item => {
     const name = itemName(ctx.items.get(item.id));
-    let near = !!options.onPickup;
-    try { if (near) checkItemReach(view.map, view.selected, item.id); } catch { near = false; }
+    const near = options.onPickup && !itemReachError(view.map,view.selected,item.id);
+    const pull = options.onPickup && !near && canPullLoot(view.map,options.actor,item,ctx.items.get(item.id)?.item);
     const obj=objectAt(view.map,item);
     const art=markerArt(lootMotif(obj,ctx.items.get(item.id)));
     return `<p class="bf-find" data-bf-find="${esc(item.id)}">${art}${positionLabel(view.map,item)} · ${['chest','urn'].includes(obj?.kind)?OBJECTS[obj.kind]+' · ':''}${esc(name)}
-      ${options.onPickup ? `<button type="button" data-bf-pickup="${esc(item.id)}" ${near ? '' : 'disabled'}>${near ? 'Aufheben' : 'Zu weit weg'}</button>` : ''}</p>`;
+      ${options.onPickup ? `<button type="button" data-bf-pickup="${esc(item.id)}" ${near ? '' : pull ? 'data-telekinesis' : 'disabled'}>${near ? 'Aufheben' : pull ? 'Telekinese · 1 Aktion' : 'Zu weit weg'}</button>` : ''}</p>`;
   }).join('');
 }
 
@@ -148,6 +148,7 @@ function planGuide({tool,ranged,policy,spec}) {
   }
   if (tool!=='aim') return '';
   const shape=spec?.pattern;
+  if (shape?.wave) return 'Wähle zuerst die Wasserquelle in höchstens '+metres(spec.reach)+', dann die Richtung der Welle ('+metres(shape.length)+' × '+metres(shape.width)+').';
   if (shape?.strip) return 'Wähle Anfang und Ende des Streifens. Länge bis '+metres(shape.length)+', Breite '+metres(shape.width)+'.';
   if (shape?.max>1) return shape.side ? 'Wähle bis zu sechs Würfel. Blau zeigt, wo ein weiterer Würfel anschließt.'
     : 'Wähle '+shape.max+' verschiedene Felder. Mit „Schritt zurück“ entfernst du das letzte.';
@@ -174,7 +175,7 @@ function updatePanels(root, state, view, ctx, options) {
     root.querySelector('[data-bf-items]').innerHTML = lootList(view, ctx, options);
     root.querySelector('[data-bf-places]').innerHTML = options.pick || options.edit ? '' : markerList(view.pins,view.map);
   }
-  root.querySelector('[data-bf-roster]').innerHTML = renderRoster(view.map, ctx, state.selected, state.targetIds, view.shots);
+  root.querySelector('[data-bf-roster]').innerHTML = renderRoster(view.map, ctx, state.selected, view.indicated || state.targetIds, view.shots);
   root.querySelectorAll('[data-bf-tool]').forEach(b => b.setAttribute('aria-pressed', b.dataset.bfTool === state.tool));
   root.querySelectorAll('[data-bf-choice]').forEach(s => { s.value = s.dataset.bfChoice === state.tool ? state.choice : ''; });
   root.querySelector('[data-bf-size]').textContent = mapDimensions(view.map);
@@ -383,7 +384,7 @@ export function openField(options) {
     finally { busy = false; root.removeAttribute('aria-busy'); }
   }
 
-  async function apply(itemId) {
+  async function apply(itemId,telekinesis=false) {
     busy = true;
     root.setAttribute('aria-busy', 'true');
     try {
@@ -401,6 +402,7 @@ export function openField(options) {
         const next = outcome.scene;
         for (const key of Object.keys(map)) if (!Object.hasOwn(next.map,key)) delete map[key];
         Object.assign(map, next.map);
+        preparePartySight(map,null,next.map);
         ctx.items = next.items;
         options.pins = next.pins;
         options.discoveries = next.discoveries;
@@ -408,7 +410,7 @@ export function openField(options) {
         redraw('Standort gespeichert.');
         return;
       }
-      if (itemId && !outcome?.interrupted) options.onPickup(itemId, itemName(ctx.items.get(itemId)));
+      if (itemId && !outcome?.interrupted) options.onPickup(itemId, itemName(ctx.items.get(itemId)),telekinesis);
       root.close();
       if (outcome?.reveal) globalThis.AleriaSceneElements?.openFromField?.(outcome.reveal,state.selected);
     } catch (error) { status.textContent = error.message; }
@@ -499,7 +501,7 @@ export function openField(options) {
     }
     if (b.dataset.bfPin) return showElement(b.dataset.bfPin);
     if (action === 'close') return root.close();
-    if (action === 'apply' || pickup) return void apply(pickup);
+    if (action === 'apply' || pickup) return void apply(pickup,b.hasAttribute('data-telekinesis'));
     try {
       if(options.edit&&['scan','scan-use','scan-clear'].includes(action)){
         scanWalls(root,board,map,state,action);

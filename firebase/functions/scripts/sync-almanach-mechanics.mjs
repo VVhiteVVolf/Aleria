@@ -16,6 +16,7 @@ for (let index = 2; index < process.argv.length; index += 2) {
 }
 const files = [
   'battlefield/field-state.js',
+  'battlefield/field-sight-memory.js',
   'battlefield/field-scene-templates.js',
   'battlefield/field-actions.js',
   'battlefield/field-targets.js',

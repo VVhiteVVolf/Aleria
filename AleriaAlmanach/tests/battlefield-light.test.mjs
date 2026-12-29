@@ -61,6 +61,17 @@ test('Scale, solid shadow, stronger light wins, no stacking of dim light, simult
   assert.equal(lit(m,p(4)),'dark');
 });
 
+test('Legacy and new torches remain lit indefinitely, timed light spells still expire',()=>{
+  const map=sample();
+  map.lights=[{kind:'torch',carrier:'a',seconds:42}];
+  setSource(map,'torch',p(8));
+  setSource(map,'light',p(6));
+  const result=readField(map);
+  tickGround(result,86400);
+  assert.deepEqual(result.lights.map(s=>[s.kind,s.seconds]),[['torch',0],['torch',0]]);
+  assert.equal(map.lights[0].seconds,42);
+});
+
 test('Fackel follows the carrier and reveals on a passing step even if both endpoints are dark',()=>{
   const map=sample(), [actor,other]=map.tokens;
   Object.assign(actor,p(0)); Object.assign(other,p(7,7));
@@ -153,7 +164,8 @@ test('A broken concentration ends only the corresponding magical darkness and re
 test('Lightning and fire illuminate empty ground briefly. Wet and oily ground keep their separate reactions.',()=>{
   for (const [id,terrain,kind] of [['elemente-feuerpfeil','oil','fire'],['elemente-blitzpfeil','wet','lightning']]) {
     const m=sample(),action=spell(id);
-    const info=assessAction(m,hero('a',action),'b');
+    // The target tile must start dark to measure the flash. Only the caster has night vision.
+    const info=assessAction(m,{...hero('a',action),nightVision:true},'b');
     assert.ifError(info.error);
     const hit={action,info,resolution:{attack:{hit:true}}};
     finishAction(m,[hit]);

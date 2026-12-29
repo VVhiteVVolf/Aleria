@@ -35,7 +35,7 @@ test('Draig · one metre hexes, actual melee after three metres and a shared bud
 
 test('a bubble starts after earlier timers, before its own route, including skipped narration', () => {
   const map = make();
-  map.lights = [{ x:8, y:6, kind:'torch', seconds:6 }];
+  map.lights = [{ x:8, y:6, kind:'light', seconds:6 }];
   map.ground.push({ x:9, y:6, kind:'fire', seconds:6 });
   const turn = beginFieldTurn(map, [
     { ...order([8]), durationSeconds:4 }, { kind:'action', durationSeconds:2 }, order([9])
@@ -141,6 +141,21 @@ test('catalogue projections for circle, cone and line respect their origin, wall
   assert.match(assessAction(map,cast('elemente-kettenblitz'),'c',{},['b','c']).error,/Sprung/);
   map.objects.push({x:9,y:6,kind:'wall'});
   assert.ok(!area(line).includes('11,6'));
+});
+
+test('Regen löscht eine geworfene Fackel im Wirkbereich, der Gegenstand bleibt liegen',()=>{
+  const map=make(), actor=cast('elemente-regen'), info=assessAction(map,actor,'b');
+  assert.ifError(info.error);
+  const target=tokenFor(map,'b');
+  map.loot.push({x:target.x,y:target.y,id:'torch:wet'});
+  map.lights=[
+    {x:target.x,y:target.y,kind:'torch',seconds:0,owner:'torch:wet'},
+    {x:1,y:1,kind:'torch',seconds:0,owner:'torch:dry'},
+    {x:target.x,y:target.y,kind:'light',seconds:20,owner:'magic'}
+  ];
+  finishAction(map,[{info,action:actor.selectedAction,resolution:{}}]);
+  assert.deepEqual(map.lights.map(s=>s.owner),['torch:dry','magic']);
+  assert.ok(map.loot.some(p=>p.id==='torch:wet'));
 });
 
 test('wet ground, fire, ice and oil interact without double-changing health profiles', () => {

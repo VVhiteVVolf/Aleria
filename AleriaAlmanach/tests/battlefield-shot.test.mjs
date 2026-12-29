@@ -22,6 +22,20 @@ function field() {
 const roll=map=>fieldRoll(map,actor,target,{},[],['b']);
 const obstacle={x:6,y:4};
 
+test('The ray for a sight-dependent attack spell requires the caster to see, an ordinary bow keeps its own rules',()=>{
+  const map=field();
+  map.ambient='dark';
+  const mage={...actor,selectedAction:{kind:'spell',resolutionMode:'spell-attack',range:'Sichtweite · 12 m'}};
+  const shots=shotPreview(map,mage);
+  assert.equal(shotPreview(map,actor).target('b').mode,'long');
+  assert.equal(shots.target('b').mode,'blocked');
+  assert.match(shots.cell({x:10,y:4}).label,/eigene Sicht/);
+  assert.match(assessAction(map,mage,'b').error,/sehen/);
+  map.lights=[{x:10,y:4,kind:'torch'}];
+  assert.equal(shotPreview(map,mage).target('b').mode,'clear');
+  assert.equal(assessAction(map,mage,'b').error,undefined);
+});
+
 test('A marked pillar survives serialization and stops sight, light, movement and the attack',()=>{
   const edited=field();
   editCell(edited,obstacle,{tool:'pillar'});

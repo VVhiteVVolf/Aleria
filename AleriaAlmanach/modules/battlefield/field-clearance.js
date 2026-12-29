@@ -6,7 +6,7 @@ export const around=(p,r,a)=>({x:p.x+r*Math.cos(a),y:p.y+r*Math.sin(a)});
 const cross=(a,b,p)=>(b.x-a.x)*(p.y-a.y)-(b.y-a.y)*(p.x-a.x);
 const square=(x,y)=>x*x+y*y;
 
-function projection(p,a,b){
+export function projection(p,a,b){
   const u=b.x-a.x,v=b.y-a.y;
   return Math.max(0,Math.min(1,((p.x-a.x)*u+(p.y-a.y)*v)/(u*u+v*v||1)));
 }

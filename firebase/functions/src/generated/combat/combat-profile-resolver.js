@@ -488,9 +488,9 @@ function applySpellCastLevel(action, profile, requestedLevel) {
 export function resolveCombatProfile(character = {}, options = {}) {
   const effectiveCharacter = withAutofilledCenyrProfile(character);
   const resolved = resolveCharacterCombatProfile(effectiveCharacter, { definitions: options.definitions });
-  const torch = heldTorch(effectiveCharacter.inventory,options.torchClock);
+  const torch = heldTorch(effectiveCharacter.inventory,options.torchScene);
   const profile = { ...resolved, resources: capCriticalResources(resolved.resources, resolved.conditions),
-    ...(torch ? {torchHand:torch.hand,torchClock:options.torchClock || {scene:'',seconds:0}} : {}) };
+    ...(torch ? {torchHand:torch.hand,torchScene:options.torchScene ?? ''} : {}) };
   const segmentKind = String(options.segmentKind || '');
   const actionsForProfile = buildCombatProfileActions(effectiveCharacter, profile, options);
   const allActions = options.fieldActive ? actionsForProfile.map(measuredManeuver) : actionsForProfile;

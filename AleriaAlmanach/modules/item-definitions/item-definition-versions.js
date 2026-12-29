@@ -26467,6 +26467,43 @@ export const ARCHIVED_ITEM_DEFINITIONS = [
   {
     "schemaVersion": 1,
     "id": "standard:gemischtwarenhandler:fackel",
+    "revision": "0a53ef0a795e805d7acf18a0",
+    "kind": "shared",
+    "baseRef": null,
+    "title": "Fackel",
+    "category": "werkzeuge",
+    "type": "Lichtquelle",
+    "image": "/AleriaAlmanach/assets/pendrwn-general-store/goods/fackel.png",
+    "description": "Holzfackel mit Pech, brennt etwa eine Stunde.",
+    "mechanicsStatus": "narrative",
+    "combatDefinition": null,
+    "inventoryUseMode": "use",
+    "useDefinition": {
+      "mode": "use",
+      "quantity": 1,
+      "target": "self",
+      "effects": [],
+      "chargesMaximum": 0,
+      "chargesPerUse": 0,
+      "costs": [],
+      "recovery": "none",
+      "narrative": ""
+    },
+    "stackable": true,
+    "weight": null,
+    "weightUnit": "kg",
+    "sourceRefs": [
+      {
+        "kind": "market-folder",
+        "market": "Gemischtwarenhändler",
+        "sourceId": "fackel",
+        "rowIndex": 4
+      }
+    ]
+  },
+  {
+    "schemaVersion": 1,
+    "id": "standard:gemischtwarenhandler:fackel",
     "revision": "0e71d29795859835c3914466",
     "kind": "shared",
     "baseRef": null,

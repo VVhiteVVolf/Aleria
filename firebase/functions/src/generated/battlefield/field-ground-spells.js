@@ -1,10 +1,21 @@
 import {groundAt} from './field-geometry.js';
 import {hostile} from './field-tactics.js';
+import {automaticArea,eligible} from './field-area-rules.js';
+import {visibleToken} from './field-concealment.js';
 
-// Only spells with a defined surface interaction can anchor payment at an unoccupied point.
-const permitted=new Set(['schwarze-magie-blutregen','elementarismus-eisgleit','elemente-erdbruch','elemente-feuerball','elementarismus-feuerball','elemente-regen','elemente-fossilienschlag',
-  'elemente-druckspitze','elemente-eisbluete','elemente-frostkugel','elemente-blitzbluete']);
-export const permitsGround=spec=>spec.magic&&permitted.has(spec.id);
+// Only location-based spells can resolve without a creature. A selected-target
+// spell still needs its target, even when its range mentions a radius.
+export const permitsGround = spec => spec.magic && spec.shape !== 'single' &&
+  !spec.templateOnly && !spec.pattern?.free && (automaticArea(spec) || spec.id === 'schwarze-magie-blutregen');
+
+export function areaCandidate(map,spec,from,token,actor) {
+  return eligible(spec,from,token) && !groundTargetError(map,spec,from,token) &&
+    (automaticArea(spec) || visibleToken(token,from.id,false,map,actor));
+}
+
+export function emptyArea(map,spec,from,actor,inside) {
+  return permitsGround(spec) && !map.tokens.some(t=>inside(t) && areaCandidate(map,spec,from,t,actor));
+}
 
 export function groundTargetError(map,spec,from,t) {
   if (spec.id==='schwarze-magie-griff-der-verhungerten') {
@@ -17,7 +28,7 @@ export function groundTargetError(map,spec,from,t) {
 
 export function terrainCaster(actor){
   const selectedAction={...actor.selectedAction,nonDamaging:true,formula:'',resolutionMode:'automatic',
-    effects:[{type:'narrative',target:'self',on:'always',notes:'Nur Gelände'}]};
-  return {...actor,selectedAction,actionResolutionMode:'automatic',nonDamaging:true,damageFormula:'',
+    effects:[{type:'narrative',target:'self',on:'always',notes:'Wirkungsfläche'}]};
+  return {...actor,fieldAreaOnly:true,selectedAction,actionResolutionMode:'automatic',nonDamaging:true,damageFormula:'',
     weapon:{...actor.weapon,damageFormula:''}};
 }

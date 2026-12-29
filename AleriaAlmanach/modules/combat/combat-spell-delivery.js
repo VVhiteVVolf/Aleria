@@ -16,6 +16,15 @@ const rules = new Map([
   ['verzauberung-licht', { mode:'location', point:'Leuchtender Gegenstand' }],
   ['verzauberung-dauerhafte-flamme', { mode:'location', point:'Leuchtender Gegenstand' }],
   ['illusion-dunkelheit', { mode:'location', point:'Dunkelheit' }],
+  // Named exceptions whose visible impact or target is only described in prose.
+  ...['elemente-feuerball','elementarismus-feuerball','elemente-blitzruf','elemente-blitzgriff',
+    'elemente-gegenknall','elemente-rueckentladung','elementarismus-magmabett','elemente-meteorschwarm',
+    'elemente-feuerregen','verzauberung-tanzende-geschosse','entzauberung-untote-stoeren',
+    'erkenntnis-luegen-erkennen','restitution-grosse-genesungswelle'].map(id=>[id,{mode:'sight'}]),
+  ['verzauberung-rune-der-erzuernung', {mode:'sight',point:'Fester Untergrund für die Rune'}],
+  ['elementarismus-donnerstoss',{mode:'cone',maxPush:1.5}],
+  ['elementarismus-flutstoss',{mode:'material',maxPush:3,
+    fact:'An der gewählten Quelle stehen mindestens 3 m³ zusammenhängendes Wasser bereit.'}],
   ['celestial-goettliches-wort', { mode:'voice', hearing:true }],
   ['infernal-rudelruf', { mode:'voice', hearing:true }],
   ['infernal-tierhetze', { mode:'sight', fact:'Das Ziel ist ein gewöhnliches Tier.' }],
@@ -30,7 +39,7 @@ const rules = new Map([
   ['elementarismus-erdgriff',{mode:'material',fact:'Alle Ziele stehen auf mindestens 20 cm lockerer Erde oder Lehm und sind höchstens groß.'}],
   ['elementarismus-schlammbrand',{mode:'material',fact:'Die gewählte Fläche besteht aus Schlamm.'}],
   ['elementarismus-stroemungsgriff',{mode:'material',fact:'Die gewählten Ziele befinden sich im selben Gewässerabschnitt.'}],
-  ['elemente-erdbruch',{mode:'material',fact:'Der Boden besteht aus Erde oder Fels und kann aufbrechen.'}],
+  ['elemente-erdbruch',{mode:'material',requiresSight:true,fact:'Der Boden besteht aus Erde oder Fels und kann aufbrechen.'}],
   ['schwarze-magie-klage-der-todesfee',{mode:'voice',hearing:true}],
   ['verwandlung-fabrizieren',{mode:'material',point:'Rohmaterial',fact:'Genügend unbelebtes, nichtmagisches Rohmaterial liegt am gewählten Ort bereit.'}],
   ['beschwoerung-elementarschwarm',{mode:'free',point:'Freie Felder'}],
@@ -112,7 +121,7 @@ function weaponSpell(action, actions, choice) {
       damageType,magical:true,bonusAttribute:action.weapon.attackAttribute}] };
 }
 
-// These two published spells already describe the displacement. Translate it at cast time so
+// The published spells already describe the displacement. Translate it at cast time so
 // that learning, archiving or comparing a character still uses the original edition verbatim.
 const shockwaves = new Map([
   ['toene-donnerwoge', {meters:3,note:'Lose Gegenstände und Hörweite beachten. Ohne Karte den Schub am ersten Hindernis beenden.'}],
@@ -123,8 +132,10 @@ function shockwaveAction(action,rule) {
   if (action.effects.some(e=>e.type==='move')) return action;
   const id=action.catalogReference.id;
   const failed={target:'selected',magical:true,on:'save-failure'};
+  const push={...failed,id:id+'-push',type:'move',movementKind:'push',movementMeters:rule.meters};
+  if (!rule.note) return {...action,effects:[...action.effects,push]};
   const effects=action.effects.filter(e=>e.type!=='narrative');
-  effects.push({...failed,id:id+'-push',type:'move',movementKind:'push',movementMeters:rule.meters});
+  effects.push(push);
   if (rule.prone) effects.push({...failed,id:id+'-fall',type:'apply-condition',
     condition:{name:'Liegend',statusKind:'debuff',presetId:'prone',tags:'liegend',blockedResource:'bonus-action',
       durationModel:{kind:'actor-comments',remainingActorComments:1}}});
@@ -136,6 +147,14 @@ export function resolveSpellDelivery(action, actions, choice) {
   const wave = action?.catalogReference?.revision===2 && shockwaves.get(action.catalogReference.id);
   if (wave) return shockwaveAction(action,wave);
   const rule = spellDelivery(action);
+  if (rule?.maxPush) {
+    // Choose once per cast. Only failed saves receive the move effect.
+    const meters = Number(choice || 0);
+    if (!Number.isFinite(meters) || meters<0 || meters>rule.maxPush)
+      return {...action,compatible:false,disabledReason:'Wähle einen Rückstoß zwischen 0 und '+String(rule.maxPush).replace('.',',')+' m.'};
+    const selected = {...action,choice:String(meters)};
+    return meters ? shockwaveAction(selected,{meters}) : selected;
+  }
   if (rule?.mode === 'shadow') return shadowAction(action,rule,actions,choice);
   if (rule?.mode === 'weapon') return weaponSpell(action,actions,choice);
   return action;

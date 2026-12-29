@@ -367,7 +367,10 @@ function renderCommentBubble(c, idx) {
         : (segment.combatResolution ? [segment.combatResolution] : []);
       const combatResolutions = window.AleriaCombat?.visibleFieldResults?.(c.battlefield, receipts) ?? receipts;
       const circumstance = String(segment.combatAction?.circumstance || '').trim().slice(0,320);
-      const label = segment.combatAction?.clarify === true ? 'Zusatzwirkung offen' : circumstance ? 'Absprache' : '';
+      const label = [
+        segment.combatAction?.intent === 'incapacitate' && 'Absicht · Kampfunfähig machen',
+        segment.combatAction?.clarify === true ? 'Zusatzwirkung offen' : circumstance && 'Absprache'
+      ].filter(Boolean).join(' · ');
       const note = label ? '<div class="bf-movement-note"><b>' + label + '</b>' + (circumstance ? ' · ' + escapeHtml(circumstance) : '') + '</div>' : '';
       const combatEvaluation = combatResolutions.map(combatResolution => (
         safeRenderCombatEvaluation({ ...segment, combatResolution })

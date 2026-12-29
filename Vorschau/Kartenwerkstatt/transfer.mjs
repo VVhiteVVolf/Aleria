@@ -1,5 +1,5 @@
 import { importPicture, linkedPicture, makeArchive, readArchive } from './project.mjs';
-import {checkedProjection} from './field.mjs';
+import {checkedProjection,projectField} from './field.mjs';
 import {picture} from './scene.mjs';
 import {dialogBody,ioMenu} from './workbench.mjs';
 import {btn,esc} from './icons.mjs';
@@ -110,7 +110,7 @@ export function transfers(ui,s){
       ${btn('resetBook','plus','Arbeitsfläche leeren','Leeres Projekt beginnen','class="wide primary"')}`)),
     resetBook:async()=>{await s.newProject();ui.close();ui.refresh(true)},
     add:()=>ui.dialog(ioMenu('add',true)),open:()=>ui.dialog(ioMenu('open',true)),
-    export:()=>ui.dialog(ioMenu('export',!!s.map)),download:exportZip,
+    export:()=>ui.dialog(ioMenu('export',!!s.map,s.map?projectField(s.map).warnings:[])),download:exportZip,
     photos:()=>{ui.close();files.click()},import:()=>{ui.close();archive.click()},replace:importZip,
     url:()=>ui.dialog(dialogBody('Bildlink laden',`<p>Das Bild wird einmalig abgerufen. Der Link und seine Zugangsparameter werden nicht gespeichert.</p><input type="url" aria-label="Bildlink" id="url" placeholder="https://…" autofocus>${btn('fetch','link','Bild holen','Karte laden','class="wide primary"')}`)),
     fetch:()=>{const url=document.querySelector('#url').value;return ui.busy('Bild wird geladen …',async()=>append([await linkedPicture(url)]))},

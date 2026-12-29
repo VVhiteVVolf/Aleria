@@ -74,7 +74,7 @@ export function chooseFieldInteraction({targets, map, threadId, actorId, segment
       leaveMap?.();
       if (action === 'inspect') return globalThis.AleriaSceneElements?.openFromField?.(target.id,actorId);
       const opened = await globalThis.openCommentFormForField?.({ threadId,actorId,segmentId,action,
-        challenge:choice.challenge, skillId:choice.skillId,
+        challenge:choice.challenge, skillId:choice.skillId, telekinesis:!!target.pull && !target.near,
         name:target.name,sceneItemId:target.kind === 'loot' ? target.id : undefined });
       if (!opened) globalThis.showAppStatus?.('Prüfe die gewählte Figur und deinen aktuellen Beitrag.','error');
     } catch (error) {

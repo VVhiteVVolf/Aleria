@@ -1,4 +1,6 @@
 import { randomUUID, createHash } from 'node:crypto';
+import { lootMapAccess } from './loot-map-access.js';
+import { sessionAccess } from '../scene-elements/field-session.js';
 import { distributeLoot } from './loot-distribution.js';
 import { creatureRecordIdForPersistence, creatureClaimRef, remainingAfterSingleClaim } from './loot-sources.js';
 import { prepareItemGrant } from '../items/item-grant-service.js';
@@ -8,7 +10,7 @@ import { FieldValue, getFirestore } from 'firebase-admin/firestore';
 import { HttpsError, onCall } from 'firebase-functions/v2/https';
 import { deriveCombatEncounterState } from '../generated/combat/combat-encounter-model.js';
 import { collectClaimedLootActorIds, normalizeLootClaimEvent } from '../generated/loot/loot-model.js';
-import { isTrustedMechanicalComment, sortSceneHistory } from './trusted-scene-history.js';
+import { isTrustedMechanicalComment, isTrustedSceneContributionComment, sortSceneHistory } from './trusted-scene-history.js';
 import { withItemInventoryRevisions } from '../items/item-inventory-update.js';
 
 function fail(code, message) {
@@ -107,8 +109,9 @@ export const commitLootClaim = onCall({
       return prior.data().result;
     }
     const threadSnapshot = await transaction.get(database.collection('comments').where('entryId', '==', entryId));
-    const history = sortSceneHistory(threadSnapshot.docs.map(doc => ({ id: doc.id, ...doc.data() })))
-      .filter(isTrustedMechanicalComment);
+    const thread = sortSceneHistory(threadSnapshot.docs.map(doc => ({ ...doc.data(), id: doc.id })))
+      .filter(isTrustedSceneContributionComment);
+    const history = thread.filter(isTrustedMechanicalComment);
     const encounter = deriveCombatEncounterState(history).get(encounterId);
     if (!encounter) fail('not-found', 'Dieser Kampf wurde nicht gefunden.');
     const participant = encounter.participants.get(actorId);
@@ -121,6 +124,16 @@ export const commitLootClaim = onCall({
     const creatureRecordId = creatureRecordIdForPersistence(participant.persistence || {});
     if (!creatureRecordId) fail('failed-precondition', `${participant.name || 'Diese Figur'} besitzt keine Beute.`);
 
+    const canReveal = await sessionAccess(database,transaction,entryId,request.auth);
+    const heroes = new Set(), enemies = new Set();
+    for (const p of encounter.participants.values()) {
+      (creatureRecordIdForPersistence(p.persistence) ? enemies : heroes).add(p.actorId);
+    }
+    const access = await lootMapAccess(database,transaction,thread,request.auth,heroes,enemies,canReveal);
+    const source = access.creature(actorId);
+    if (!source.seen && !canReveal || source.receivers && !source.receivers.includes(receiverId)) {
+      fail('failed-precondition','Zum Plündern muss die Figur direkt bei der sichtbaren Kreatur stehen.');
+    }
     const creatureRef = database.collection('creatures').doc(creatureRecordId);
     const receiverRef = database.collection('characters').doc(receiverId);
     const [creatureSnapshot, receiverSnapshot] = await Promise.all([

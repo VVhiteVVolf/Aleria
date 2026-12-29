@@ -1,7 +1,9 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {newMap,emptyBook,makeItem} from '../Kartenwerkstatt/catalog.mjs';
-import {projectField} from '../Kartenwerkstatt/field.mjs';
+import {checkedProjection,projectField} from '../Kartenwerkstatt/field.mjs';
+import {walkCost} from '../../AleriaAlmanach/modules/battlefield/field-walk.js';
+import {onMap} from '../../AleriaAlmanach/modules/battlefield/field-hex.js';
 import {checkBook} from '../Kartenwerkstatt/project.mjs';
 import {length,around,obstacle,traceShot,exitPoint} from '../Kartenwerkstatt/movement/clearance.mjs';
 import {buildWorld,imageCalibration} from '../Kartenwerkstatt/movement/world.mjs';
@@ -15,7 +17,7 @@ import {imagePoint,dimensions} from '../../AleriaAlmanach/modules/battlefield/fi
 
 const p=(x,y)=>({x,y});
 const approx=(a,b)=>assert.ok(Math.abs(a-b)<1e-6,a+' ≠ '+b);
-const board=()=>({...newMap('Halle','maps/halle.png',2050,1800),cols:20,rows:20,metresPerHex:1});
+const board=()=>({...newMap('Halle','maps/halle.png',2050,1800),ambient:'bright',cols:20,rows:20,metresPerHex:1});
 const room=(...obstacles)=>({width:20,height:20,obstacles,areas:[]});
 
 test('Gerade Strecken behalten in allen Richtungen Anfang, Ziel und metrische Länge',()=>{
@@ -52,6 +54,48 @@ test('Eine Linie mit beliebiger Orientierung stoppt den ganzen Körper, auch zwi
     const steps=nav.route(a,b);
     assert.ok(steps?.length>1);
     steps.forEach((v,i)=>assert.ok(nav.clear(i?steps[i-1]:a,v)));
+  }
+});
+
+test('Laufprobe meldet dieselbe Höhenkante und Giftwolke wie die Kampfkarte',()=>{
+  for(const kind of ['height','poison','clear']){
+    const map=board();
+    if(kind==='height')map.items=[makeItem('height',.5,.5,{size:4,z:3})];
+    if(kind==='poison')map.terrain=Array.from({length:20},(_,y)=>({x:10,y,kind:'poison'}));
+    const t=createTrial(map),a=p(4,9),b=p(16,9);
+    for(const [tool,point]of [['start',a],['enemy',b]]){t.set('tool',tool);t.place(point)}
+    t.set('weapon','bow');t.set('tool','aim');t.place(b);
+    assert.equal(t.state.aim.hit,kind==='clear');
+    assert.equal(t.state.aim.ray.obstacle?.kind,kind==='clear'?undefined:kind);
+    approx(t.state.aim.ray.end.y,a.y);
+    if(kind!=='clear')assert.match(t.state.aim.error,/Giftwolke|Geländekante/);
+  }
+});
+
+test('Schmale Flächen warnen beim Export, und die Probe rechnet mit der wirklich übernommenen Höhe',()=>{
+  for(const type of ['height','shadow','water']){
+    const map=board(),start=p(4,9),target=p(16,9);
+    map.items=[makeItem(type,.5,.5,{size:.65,z:4})];
+    const t=createTrial(map),{field,warnings}=checkedProjection(map);
+    assert.match(warnings.join(' '),/keine Feldmitte/);
+    t.set('tool','start');t.place(start);t.refresh(target);
+    const actor={id:'a',...onMap(field,start)};
+    assert.equal(t.state.plan.cost,walkCost(field,actor,[onMap(field,target)]));
+    assert.equal(t.state.plan.cost,12);
+  }
+});
+
+test('Arbeitslicht verleiht weder Nachtsicht noch ein Ziel im verdeckten Raum',()=>{
+  const map={...board(),ambient:'dark',fog:'party'};
+  for(const mode of ['hex','free']){
+    const t=createTrial(map),a=p(4,9),b=p(16,9);
+    t.set('mode',mode);
+    for(const [tool,point]of [['start',a],['enemy',b]]){t.set('tool',tool);t.place(point)}
+    for(const weapon of ['bow','fireball']){
+      t.set('weapon',weapon);t.set('tool','aim');t.place(b);
+      assert.equal(t.state.aim.hit,false);
+      assert.match(t.state.aim.error,/Sicht|sehen/);
+    }
   }
 });
 
@@ -101,18 +145,19 @@ test('Teilkosten folgen den Grenzen selbst sehr schmaler Zonen und den Reisefäh
 });
 
 test('Nahkampfschwelle, Einrasten und Reaktion beziehen sich auf die tatsächliche Austrittsposition',()=>{
-  const enemy=p(5,5),a=p(6,5),b=p(10,5),world=room();
+  const enemy=p(5,5),a=p(6,5),b=p(10,5),world=buildWorld(board());
   approx(exitPoint(a,b,enemy,1.5).x,6.5);
   assert.equal(reaction(world,[b,a],enemy,defaults),undefined);
   approx(reaction(world,[a,b],enemy,defaults).x,6.5);
   approx(reaction(world,[a,b],enemy,{...defaults,threat:'spear'}).x,8);
-  assert.equal(reaction(room(obstacle(p(5.5,2),p(5.5,9))),[a,b],enemy,defaults),undefined);
+  const wall=makeItem('wall',5.5/20.5,0,{x2:5.5/20.5,y2:1,barrier:'solid'});
+  assert.equal(reaction(buildWorld({...board(),items:[wall]}),[a,b],enemy,defaults),undefined);
   assert.ok(length(approach(b,enemy,enemy,defaults),enemy)<1.5);
   assert.deepEqual(approach(b,enemy,enemy,{...defaults,snap:false}),enemy);
 });
 
 test('Beim Vorbeilaufen zählt der Austritt auch innerhalb eines einzigen langen Wegsegments',()=>{
-  const enemy=p(5,5),world=room();
+  const enemy=p(5,5),world=buildWorld(board());
   const exit=y=>reaction(world,[p(2,y),p(8,y)],enemy,defaults);
   approx(exit(6.2).x,5.9);
   assert.equal(exit(6.5),undefined);
@@ -144,13 +189,15 @@ test('Nur Einzelziele rasten am Übungsgegner ein. Ein ungültiges Ende sperrt a
 });
 
 test('Zaubermitte, Eigentreffer, Kegelrichtung, Sicht und Fernreichweite bleiben frei wählbar',()=>{
-  const world=room(),center=p(6.8,5.1),a=p(5,5),enemy=p(8,5);
+  const map=board(),center=p(6.8,5.1),a=p(5,5),enemy=p(8,5);
+  let world=buildWorld(map);
   const aim=(weapon,to)=>aimAt(world,a,to,{...defaults,weapon},enemy);
   assert.ok(aim('fireball',center).hit&&aim('fireball',center).self);
   assert.ok(aim('hands',p(8,5.4)).hit&&!aim('hands',p(4,5)).hit);
   assert.ok(aim('bow',p(30,5)).long);
   assert.ok(aim('sword',enemy).error&&!aim('spear',enemy).error);
-  world.obstacles.push(obstacle(p(7,1),p(7,9)));
+  map.items=[makeItem('wall',7/20.5,0,{x2:7/20.5,y2:1,barrier:'solid'})];
+  world=buildWorld(map);
   assert.ok(aim('bow',enemy).ray.blocked);
   assert.ok(!aim('fireball',center).hit&&!aim('hands',enemy).hit);
 });

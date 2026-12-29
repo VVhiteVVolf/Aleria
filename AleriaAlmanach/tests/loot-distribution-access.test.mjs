@@ -1,7 +1,40 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { renderInventoryUseComposer } from '../modules/inventory-use/inventory-use-composer.js';
+import { renderFinds } from '../modules/loot/distribution-view.js';
 import { distributionService } from '../modules/loot/distribution-service.js';
 import { createDistributionPlan } from '../modules/loot/distribution-plan.js';
+
+test('Unsichtbar gewordene Waffe kehrt in der Interagieren-Blase nicht ins Inventar zurück',()=>{
+  const item={id:'blade',name:'Schwert',quantity:'1'};
+  const actor={id:'one',inventory:{items:[item]}};
+  const items=new Map([['lost',{sceneItemId:'lost',sourceActorId:'one',operation:'drop',available:true,item}]]);
+  const segment={kind:'interact',inventorySource:'scene',sceneItemId:'lost',inventoryPaymentResource:'action'};
+  assert.doesNotMatch(renderInventoryUseComposer(segment,actor,items,false,{hidden:new Set(['lost'])}),/Schwert/);
+  const html=renderInventoryUseComposer(segment,actor,items,false,{pull:true});
+  assert.match(html,/scene\|lost/);
+  assert.match(html,/Telekinese/);
+  assert.match(html,/value="action" selected/);
+  assert.doesNotMatch(html,/inventory\|blade/);
+});
+
+test('Geblockte Funde lassen sich nicht auswählen und der Plan prüft die jeweilige Empfängerfigur', () => {
+  const rows=[
+    {id:'coin',name:'Münze',seen:true,quantity:2,receivers:['nah']},
+    {id:'ring',name:'Ring',seen:true,quantity:1,receivers:[]},
+    {id:'free',name:'Wappen',seen:true,quantity:1}
+  ];
+  const plan=createDistributionPlan(rows);
+  const html=renderFinds(rows,plan,'',false,'');
+  assert.match(html,/data-pick="ring" disabled/);
+  assert.match(html,/data-pick="coin" draggable/);
+  assert.throws(()=>plan.assign('ring','nah',1),/versperrt/);
+  assert.throws(()=>plan.assign('coin','fern',1),/zu weit/);
+  plan.assign('coin','nah',1);
+  plan.assign('free','fern',1);
+  assert.equal(plan.remaining('coin'),1);
+  assert.equal(plan.remaining('free'),0);
+});
 
 test('Nur eine ausdrückliche Freigabe der Spielleitung gibt verborgene Funde für den Plan frei', async t => {
   const rows = [

@@ -6,6 +6,7 @@ import { openField } from './field-dialog.js';
 import { getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
 import { isScenePlan } from './field-scene-templates.js';
 import { fieldDiscoveries } from './field-discoveries.js';
+import { preparePartySight } from './field-fog.js';
 import { refreshFieldScene } from './field-scene-refresh.js';
 
 function explorationView(history, map, actor) {
@@ -24,11 +25,12 @@ function stopAtCombatStart(threadId, update) {
   return () => document.removeEventListener('aleria:comments-updated', receive);
 }
 
-export function exploreScene(context, history, map, actor, segment) {
+export function exploreScene(context, history, map, actor, segment, profileFor) {
   const {threadId} = context, id = actor.characterId;
   const pending=pendingFieldResponse(history,id);
   if (pending) return globalThis.AleriaSceneElements?.openFromField?.(pending.id,id);
   const current = () => threadId === globalThis.getCurrentCommentThreadId?.();
+  preparePartySight(map,profileFor);
   let last;
   return openField({ threadId, segmentId:segment?.id, onUpdate:()=>context.onFieldChange?.(),
     actor, exploration:true, fitPlan:isScenePlan(threadId,map), ...explorationView(history,map,actor),
@@ -53,6 +55,7 @@ export function exploreScene(context, history, map, actor, segment) {
       const reveal=updated.find(c=>c.herausforderungTransaction?.triggerCommentId===result.id);
       if (reveal || move?.stopped) return {interrupted:true,reveal:reveal?.id};
       const next = fieldFromHistory(updated);
+      preparePartySight(next,profileFor);
       if (getActiveCombatEncounter(updated)) return {interrupted:true};
       if (!move || !next?.enabled || !tokenFor(next,id)) throw Error(staleField);
       last = null;

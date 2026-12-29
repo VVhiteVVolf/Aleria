@@ -64,6 +64,21 @@ export function fieldMoveDescriptors(metadata, encounter, normalizePersistence) 
   return result;
 }
 
+// A stationary companion can share sight without spending a reaction. Read
+// their current profile only on a party map, using the confirmed roster.
+export function partySightDescriptors(history,encounter,actors,normalizePersistence){
+  if(!encounter||!actors.size)return [];
+  const saved=history.findLast(c=>c.battlefield&&c.serverValidatedMechanics&&!c.importedHistoricalMechanics)?.battlefield;
+  if(!saved?.enabled||saved.fog!=='party')return [];
+  const groups=new Set([...actors.keys()].map(id=>encounter.participants.get(id)?.partyId));
+  const observers=[];
+  for(const {actorId,partyId,status,persistence} of encounter.participants.values()){
+    if(!partyId||partyId==='neutral'||!groups.has(partyId)||actors.has(actorId)||status!=='active'||!persistence)continue;
+    observers.push({actorId,role:'observer',persistence:normalizePersistence(persistence,actorId)});
+  }
+  return observers;
+}
+
 export function fieldTransaction({ history, encounter, metadata, profileFor, states, entries = [], entryFields = [], onStop }) {
   const map = fieldFromHistory(history, encounter);
   const segments = metadata.commentSegments;
@@ -99,7 +114,9 @@ export function fieldTransaction({ history, encounter, metadata, profileFor, sta
         throw new HttpsError('failed-precondition',error.message);
       }
     },
-    pickup: (actorId, itemId) => validate(() => checkItemReach(map, actorId, itemId)),
+    pickup: (actorId,itemId,actor,entry,use,definitions) => validate(() => checkItemReach(map,actorId,itemId,{
+      actor,entry,history,encounter,definitions,operation:use?.operation,paymentResource:use?.paymentResource
+    })),
     roll(actor, target, segment, sources, ids) {
       return validate(() => {
         if (!group.length) {

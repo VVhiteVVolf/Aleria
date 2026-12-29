@@ -99,7 +99,7 @@ function handover(book,remarks){
     'Offene Aufgaben stehen in aufgaben.json. Vorschläge und freie Notizen sind Nutzerdaten. Vor der Umsetzung auf Widersprüche prüfen.',
     'Das Stamp-Motiv steht in stamps/catalog.json unter src. Bei on = true stattdessen litSrc verwenden, sofern vorhanden. litExtension verlängert die Grafik um diesen Anteil von size zur Spitze hin. Das untere Ende bleibt beim Drehen und Schalten am selben Ort.',
     'Für an- und ausschaltbares Licht gilt owner = stamp:<id>. Ein ausgeschaltetes Objekt bleibt im Manifest und in bindings, aber nicht in field.lights.',
-    'Die Regelradien stammen aus field-light.js. radius und power steuern das gerenderte Licht, flicker die Bewegung, seconds die Brenndauer. 0 Sekunden bedeutet dauerhaft.',
+    'Die Regelradien stammen aus field-light.js. radius und power steuern das gerenderte Licht, flicker die Bewegung, seconds die Brenndauer. 0 Sekunden bedeutet dauerhaft. Fackeln haben keine Brenndauer.',
     'Eigene Projektmotive sind unter tokens/ eingebettet. Für type token ist src die Bildquelle. Die Einträge in tokens des Manifests bilden die zusätzliche Palette.',
     'Die visuelle Berechnung erfolgt in Vorschau/Kartenwerkstatt/lighting.mjs und scene.mjs. darkness und mist sind Prozentwerte. Die Freisteller stehen in stamps/catalog.json.','preview/ zeigt die beleuchtete Karte ohne Hinweise als Momentaufnahme. Verwende für Änderungen die Ebenen und die Originalbilder. Die Notizen sind Planungen, keine ausgeführten Aktionen.',''];
   for(const m of book.maps){
@@ -113,7 +113,7 @@ function handover(book,remarks){
       if(i.trigger)text.push('  - '+triggers[i.trigger]+' · '+i.range+' m · '+(i.secret?'verborgen':'sichtbar')+' · '+(i.status==='open'?'umzusetzen':'erledigt'));
       if(i.type==='water')text.push(i.painted?'  - Gemaltes Wasser · nass, ohne zusätzliche Darstellung':'  - Wasser mit Wellen und Spiegelung');
       if(stamp.litSrc)text.push('  - Grafik · '+stampSrc(stamp,i.on));
-      if(i.source)text.push('  - '+i.source+' · '+(i.on?'an':'aus')+' · '+i.seconds+' s');
+      if(i.source)text.push('  - '+i.source+' · '+(i.on?'an':'aus')+(i.source==='torch'?'': ' · '+i.seconds+' s'));
       if(i.note)text.push('  - Notiz für Codex — '+i.note.replaceAll('\n','\n    '));
       for(const row of i.contents)text.push('  - '+row.quantity+' × '+row.title+' ['+row.id+']'+(row.custom?' · neu anzulegen':''));
     }
@@ -122,8 +122,13 @@ function handover(book,remarks){
   if(remarks.length)text.push('## Hinweise für die Übernahme',...remarks.map(r=>'- '+r),'');
   return text.join('\n');
 }
+function persistentTorches(book){
+  return {...book,maps:book.maps.map(m=>({...m,items:m.items.map(item=>
+    item.source==='torch' && item.seconds ? {...item,seconds:0} : item)}))};
+}
 export async function makeArchive(Zip,book,getData,preview,onProgress=()=>{}){
   checkBook(book);
+  book=persistentTorches(book);
   const zip=new Zip(),json=(name,v)=>zip.file(name,JSON.stringify(v,null,2));
   json('manifest.json',book);
   const remarks=[],tasks=[];
@@ -170,7 +175,7 @@ export async function readArchive(Zip,data){
     if(!file&&supplementalAssets.includes(name))continue;
     files.set(name,new Blob([await bytes(file,100e6)],{type:types[name.split('.').at(-1)]}));
   }
-  return {book,files};
+  return {book:persistentTorches(book),files};
 }
 export async function loadImage(blob){
   const url=URL.createObjectURL(blob);

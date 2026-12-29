@@ -1,5 +1,4 @@
 import {projectField} from '../field.mjs';
-import {freeProjection} from './export.mjs';
 import {weapons,models} from './options.mjs';
 import {charge} from './course.mjs';
 import {along,around,length,epsilon} from './clearance.mjs';
@@ -7,11 +6,11 @@ import {imagePoint,imagePosition,isFree,metricPoint,onMap,neighbours,unit} from 
 import {cellKey,distance,freeCell,inBounds,routes} from '../../../AleriaAlmanach/modules/battlefield/field-geometry.js';
 import {reachMetres,walkSpace,bodySize} from '../../../AleriaAlmanach/modules/battlefield/field-metric.js';
 import {freeRoutes,walkCost} from '../../../AleriaAlmanach/modules/battlefield/field-walk.js';
-import {measureAim} from '../../../AleriaAlmanach/modules/battlefield/field-actions.js';
+import {trialAim} from './range.mjs';
 
 function legalAim(field,from,to,spec){
-  const check=measureAim(field,spec,from,to);
-  if(!check.beyond&&!check.ray.blocked)return check;
+  const check=trialAim(field,from,to,spec);
+  if(!check.error)return check;
 }
 
 // Sample the rim facing the start first. Each candidate must pass both the
@@ -118,8 +117,7 @@ function pinch(field,points,diameter){
 export function inspectEncounter(map,state){
   const {world,config,skills,start,sentry}=state;
   if(!sentry)return {error:'Setze zuerst über „Gegner“ einen Übungsgegner.'};
-  const {field}=projectField(map);
-  if(config.mode!=='hex')freeProjection(field,map);
+  const field=config.mode==='hex'?projectField(map).field:{...world.field};
   const position=p=>imagePosition(field,p.x/world.width,p.y/world.height);
   const draw=p=>isFree(field)?metricPoint(field,p):world.toMetres(imagePoint(field,p));
   const enemy={...position(sentry),id:'gildas',diameter:1};

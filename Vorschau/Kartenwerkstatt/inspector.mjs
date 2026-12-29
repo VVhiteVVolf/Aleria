@@ -64,7 +64,7 @@ function lightPanel(item){
     <label class="switch">Lichtfarbe<input type="color" data-prop="color" value="${esc(item.color)}"></label>
     ${slider('power','Leuchtkraft',item.power,0,150)}
     ${slider('radius','Schein im Bild',item.radius,.5,Math.max(20,item.radius),' m',.25)}
-    ${number('seconds','Brenndauer in Sekunden',item.seconds,0,86400)}
+    ${item.source==='torch'?'<small>Die Fackel brennt, bis sie gelöscht wird.</small>':number('seconds','Brenndauer in Sekunden',item.seconds,0,86400)}
     <p class="muted">0 = dauerhaft · Kampfregel für ${rule.label} mit ${rule.inner} m Licht und bis ${rule.outer} m Halblicht.</p>
   </section>`;
 }

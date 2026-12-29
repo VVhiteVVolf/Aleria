@@ -1,3 +1,4 @@
+import {lightDuration} from '../../AleriaAlmanach/modules/battlefield/field-light.js';
 import {definition} from './catalog.mjs';
 import {bearing,lightShape} from '../../AleriaAlmanach/modules/battlefield/field-environment.js';
 import {eachHex,dimensions,fieldPoint,imagePoint,hexHeight,centre} from '../../AleriaAlmanach/modules/battlefield/field-hex.js';
@@ -15,7 +16,7 @@ export function fixtureOf(map,item,pos){
   if(!kind||kind==='none'||item.secret)return;
   const target=map.items.find(i=>i.id===item.link);
   return {...pos,kind,id:item.id,on:!!item.on,
-    ...(item.source?{source:item.source,seconds:item.seconds,...lightShape(item.angle,bearing(item.rotation+(item.bearing??0)))}:{}),
+    ...(item.source?{source:item.source,seconds:lightDuration(item.source,item.seconds),...lightShape(item.angle,bearing(item.rotation+(item.bearing??0)))}:{}),
     ...(item.trigger?{trigger:item.trigger}:{}),...(kind==='lock'?{dc:item.dc||12}:{}),
     ...(item.link&&!target?.secret?{link:item.link,level:item.level}:{})};
 }

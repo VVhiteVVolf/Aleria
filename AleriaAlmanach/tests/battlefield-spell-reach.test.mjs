@@ -10,6 +10,9 @@ import { trainingYard } from '../modules/battlefield/field-editor.js';
 import { surfacePreview, finishAction } from '../modules/battlefield/field-surfaces.js';
 import { canLoot, setFixture } from '../modules/battlefield/field-fixtures.js';
 import { groundAt } from '../modules/battlefield/field-geometry.js';
+import { distance, metricPoint, onMap } from '../modules/battlefield/field-hex.js';
+import { preparePartySight } from '../modules/battlefield/field-fog.js';
+import { shotPreview } from '../modules/battlefield/field-shot.js';
 import { planCell, startPlan, planView } from '../modules/battlefield/field-planner.js';
 import { beginFieldTurn } from '../modules/battlefield/field-turn.js';
 import { assignRoster, readField, fieldFromHistory } from '../modules/battlefield/field-state.js';
@@ -120,6 +123,15 @@ test('Known remote targets outside the board need no invented location or positi
 });
 
 test('Hearing and voice must be usable. A declaration belongs to the whole selected group',()=>{
+  const map=scene();
+  map.ambient='dark';
+  for (const id of ['toene-zwang','bezauberung-befehl']) {
+    const actor=caster(id);
+    assert.match(assessAction(map,actor,'b').error,/sehen/);
+    assert.throws(()=>checkSpellFacts(actor.selectedAction,factTargets(['b']),
+      {characterId:'b',conditions:[{presetId:'deafened'}]}, {},['b']),/nicht hören/);
+  }
+  assert.equal(assessAction(map,caster('toene-stimme-des-schreckens'),'b').error,undefined);
   const action=caster('bezauberung-masseneinfluesterung').selectedAction;
   const ids=['c','b'], key=factTargets(ids);
   const target={characterId:'b',name:'Beata'};
@@ -209,6 +221,110 @@ test('Donnerwoge begins at the caster, picks the nearest four and cannot push th
   const entry=finishAction(projected,hits);
   assert.deepEqual(entry.map(m=>[m.id,m.to.x,!!m.stopped]),[['c',10,true],['b',9,false]]);
   assert.equal(new Set(projected.tokens.map(t=>t.x)).size,4);
+});
+
+test('Sight spells require the caster to see the impact, regardless of party vision or hidden bystanders',()=>{
+  const fire='elemente-feuerball';
+  for (const actor of [caster(fire),caster('elementarismus-feuerball'),caster('elemente-blitzruf'),caster('elemente-hagelschauer'),
+      caster('illusion-schattenhervorrufung',[fire],'spell:'+fire)]) {
+    const map=scene(), point=order(12), policy=areaPolicy(actor.selectedAction);
+    Object.assign(map,{ambient:'dark',fog:'party'});
+    map.tokens[1].concealed=true;
+    map.tokens.push({...map.tokens[0],x:13,id:'friend'});
+    preparePartySight(map,id=>({characterId:id}));
+    const area=()=>projectArea(map,map.tokens[0],policy,point.aim,[],actor);
+    assert.match(area().error,/Einschlagsort sehen/);
+    assert.throws(()=>checkAreaSelection(map,actor,point,['b','friend']),/Einschlagsort sehen/);
+    map.lightZones=[{...point.aim,level:'bright'}];
+    assert.deepEqual(area().ids,['b','friend']);
+    checkAreaSelection(map,actor,point,area().ids);
+  }
+  const map=scene(), rune=caster('verzauberung-rune-der-erzuernung');
+  map.ambient='dark';
+  assert.throws(()=>checkAreaSelection(map,rune,order(12),['a']),/sehen/);
+  map.visions=[{id:'a',seconds:30}];
+  checkAreaSelection(map,rune,order(12),['a']);
+  assert.equal(areaPolicy(caster('erkenntnis-fallen-finden').selectedAction),null);
+});
+
+test('Sight rules apply on open boards, to every chosen impact and to the direct shot cursor',()=>{
+  const map=scene();
+  Object.assign(map,{ambient:'dark',fog:'open',objects:[]});
+  const lightning=caster('elemente-blitzpfeil');
+  assert.match(assessAction(map,lightning,'b').error,/sehen/);
+  assert.equal(shotPreview(map,lightning).target('b').mode,'blocked');
+  map.visions=[{id:'a',seconds:30}];
+  assert.equal(assessAction(map,lightning,'b').error,undefined);
+  assert.equal(shotPreview(map,lightning).target('b').mode,'clear');
+  map.visions=[];
+  const spell=caster('elemente-meteorschwarm');
+  const impacts=[8,9,10,11].map(x=>order(x).aim);
+  map.lightZones=impacts.slice(0,3).map(p=>({...p,level:'dim'}));
+  const area=()=>projectArea(map,map.tokens[0],areaPolicy(spell.selectedAction),impacts[0],impacts.slice(1),spell);
+  assert.match(area().error,/jedes gewählte Feld/);
+  map.lightZones.push({...impacts[3],level:'dim'});
+  assert.equal(area().error,'');
+  assert.equal(actionGeometry(caster('elemente-brennende-haende').selectedAction).requiresSight,false);
+  assert.equal(actionGeometry(caster('toene-verstaendigung').selectedAction).requiresSight,false);
+});
+
+test('Night vision, proximity and known ground never grant spell sight through a magical veil',()=>{
+  const map=scene(),fire=caster('elemente-feuerball');
+  Object.assign(map,{objects:[],cols:26,visions:[{id:'a',seconds:30}]});
+  map.lights=[{kind:'darkness',x:13,y:6,seconds:60}];
+  const cast=x=>projectArea(map,map.tokens[0],areaPolicy(fire.selectedAction),order(x).aim,[],fire);
+  assert.match(cast(19).error,/sehen/);
+  map.tokens[0].x=8;
+  assert.match(cast(9).error,/sehen/);
+  map.tokens[0].x=10;
+  assert.match(cast(6).error,/sehen/);
+  map.lights=[];
+  assert.equal(cast(6).error,'');
+});
+
+test('Großer Flutstoß starts at its declared water source and travels a fixed 12 × 6 m along the chosen heading',()=>{
+  const map=scene(), actor=caster('elementarismus-flutstoss'), policy=areaPolicy(actor.selectedAction);
+  Object.assign(map,{movement:'free',objects:[],cols:48});
+  const p=(x,y=5)=>onMap(map,{x,y});
+  const [a,b]=map.tokens;
+  Object.assign(a,p(3));
+  Object.assign(b,p(14,7));
+  map.tokens.push({...b,id:'before',...p(7)}, {...b,id:'beyond',...p(29)},
+    {...b,id:'corner',...p(22,8)}, {...b,id:'wide',...p(14,8.05)});
+  const plan={...order(10),aim:p(10),additionalAims:[p(11)]};
+  const area=(origin,marker)=>projectArea(map,a,policy,origin,[marker],actor);
+  assert.equal(policy.automatic,true);
+  assert.equal(policy.spec.reach,30);
+  assert.throws(()=>checkAreaSelection(map,actor,{...plan,additionalAims:[]},['b']),/Richtung/);
+  assert.deepEqual(area(plan.aim,p(11)).ids,['b','corner']);
+  assert.deepEqual(area(plan.aim,p(43)).ids,['b','corner']);
+  assert.throws(()=>checkSpellFacts(actor.selectedAction,'',{characterId:'b'},actor,['b','corner']),/3 m³/);
+  checkSpellFacts(actor.selectedAction,factTargets(['b','corner']),{characterId:'b'},actor,['b','corner']);
+  checkAreaSelection(map,actor,plan,['b','corner']);
+  assert.match(area(p(33.1),p(34)).error,/weit/);
+  assert.equal(area(p(33),p(45)).error,'');
+  map.objects=[{kind:'wall',...p(12,6)}];
+  assert.equal(area(plan.aim,p(11)).ids.includes('b'),false);
+});
+
+test('Optional push respects limits, saves, the wave heading and the choice to leave targets in place',async()=>{
+  for(const [id,max] of [['elementarismus-donnerstoss',1.5],['elementarismus-flutstoss',3]]){
+    const wave=max===3;
+    for (const choice of ['-1','abc',String(max+.1)]) assert.equal(caster(id,[],choice).selectedAction.compatible,false);
+    for (const [push,save] of [[undefined,1],[0,1],[max,20],[max,1],[1.25,1]]) {
+      const map=scene(), actor=caster(id,[],push==null?undefined:String(push));
+      Object.assign(map,{movement:'free',objects:[],cols:28});
+      const [a,b]=map.tokens,p=(x,y=5)=>onMap(map,{x,y});
+      Object.assign(a,p(3));
+      Object.assign(b,wave?p(14,7):p(5));
+      const plan={...order(5),aim:wave?p(10):p(5),...(wave?{additionalAims:[p(11)]}:{})};
+      checkAreaSelection(map,actor,plan,['b']);
+      const hit=await resolvedHit(map,actor,'b',plan,save),before={...b};
+      finishAction(map,[hit]);
+      assert.equal(distance(before,b,map),save===20?0:push||0);
+      assert.ok(Math.abs(metricPoint(map,b).y-metricPoint(map,before).y)<1e-8);
+    }
+  }
 });
 
 test('Unerbittliche Macht halves damage on success and prevents both fall and displacement',async()=>{
@@ -308,6 +424,7 @@ test('Scaled spell reach, pairwise target distances and personal sight are check
   map.ambient='dark';
   map.fog='party';
   map.tokens.push({...map.tokens[0],id:'ally',x:10});
+  preparePartySight(map,id=>({characterId:id}));
   const lock=caster('verwandlung-einfaches-schloss-oeffnen');
   map.fixtures=[{id:'door',x:12,y:6,kind:'lock',dc:10,on:false}];
   assert.throws(()=>checkAreaSelection(map,lock,order(12),['a']),/sehen/);

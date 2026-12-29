@@ -23,6 +23,7 @@ const strips = new Map([
   ['elementarismus-schotterpfad', {base:[9,3],3:[15,3],4:[18,6]}],
   ['elementarismus-eisgleit', {base:[6,3],3:[9,3],4:[12,3]}],
   ['elementarismus-stroemungsgriff', {base:[12,6],4:[18,9],selective:true}],
+  ['elementarismus-flutstoss', {base:[12,6],wave:true}],
   ['elementarismus-magmabett', {base:[6,3]}],
   ['elementarismus-flammenwall', {base:[12,1]}]
 ]);
@@ -31,6 +32,7 @@ export function spellPattern(id,level) {
   const options = strips.get(id);
   if (!options) return patterns.get(id);
   const [length,width] = options[level] || options.base;
+  if (options.wave) return {min:2,max:2,strip:true,wave:true,length,width,label:'Quelle und Richtung',automatic:true};
   return {min:2,max:2,strip:true,selective:!!options.selective,length,width,label:'Anfang und Ende',automatic:!options.selective};
 }
 
@@ -46,13 +48,17 @@ function nextCube(map, previous, p, side) {
   return Math.abs(along-width) <= tolerance && across <= tolerance && elevation(map,previous) === elevation(map,p);
 }
 
-export function patternError(map, from, spec, centres, p) {
+export function patternError(map, from, spec, centres, p, vision) {
   const pattern = spec.pattern;
   const same=q=>isFree(map)?distance(q,p,map)<1e-7:sameCell(q,p);
   if (!inBounds(map,p) || centres.some(same)) return 'Wähle ein weiteres, anderes Feld.';
+  // The second point just indicates a heading. Range applies to the source alone,
+  // and solid cover clips the wave from there even if the pointer is beyond it.
+  if (pattern.wave && centres.length) return '';
   if (pattern.directional && same(from)) return 'Wähle die Richtung außerhalb des eigenen Feldes.';
   if (distance(from,p,map) > spec.reach) return 'Das Feld ist zu weit entfernt.';
   if (!isFree(map)&&objectAt(map,p)?.kind === 'wall' || sight(map,from,p).blocked) return 'Die Sichtlinie zum Feld ist blockiert.';
+  if (spec.requiresSight && !vision?.visual(p)) return 'Du musst jedes gewählte Feld selbst sehen können.';
   if (pattern.strip && centres.length) {
     if (distance(centres[0],p,map)>pattern.length) return 'Der Streifen darf höchstens '+pattern.length+' m lang sein.';
     if (sight(map,centres[0],p).blocked) return 'Der Streifen ist unterbrochen.';
@@ -76,32 +82,36 @@ function covers(map, spec, c, p) {
 function orientedArea(map,from,aim,pattern) {
   const axis = vector(from,aim,map);
   const length = Math.hypot(axis.x,axis.y);
-  const depthLimit = pattern.strip ? length : pattern.side;
+  const depthLimit = pattern.wave ? pattern.length : pattern.strip ? length : pattern.side;
   const halfWidth = (pattern.strip ? pattern.width : pattern.side)/2;
+  const project=v=>(axis.x*v.x+axis.y*v.y)/length;
   const inside=p=>{
     const v = vector(from,p,map);
-    const depth = (axis.x*v.x+axis.y*v.y)/length;
+    const depth = project(v);
     const lateral = Math.abs(axis.x*v.y-axis.y*v.x)/length;
     return (pattern.strip ? depth>=-1e-8 : depth>1e-8) && depth<=depthLimit+1e-8 && lateral<=halfWidth+1e-8 &&
       (pattern.strip || Math.abs(elevation(map,from)-elevation(map,p))<=halfWidth) && !sight(map,from,p).blocked;
   };
-  return {inside,area:cellsIn(map,from,Math.hypot(depthLimit,halfWidth,halfWidth)+1e-8,inside)};
+  return {inside,area:cellsIn(map,from,Math.hypot(depthLimit,halfWidth,halfWidth)+1e-8,inside),
+    ...(pattern.wave ? {waveAxis:axis,depthAt:p=>project(vector(from,p,map))} : {})};
 }
 
-export function patternSelection(map, from, spec, aim, additional=[]) {
+export function patternSelection(map, from, spec, aim, additional=[], vision) {
   const { max, min, label, side, free } = spec.pattern;
   const centres = [], cells = new Map();
   if (!Array.isArray(additional) || additional.length >= max) return { error:'Zu viele Zielfelder.' };
   for (const p of [aim,...additional]) {
-    const error = patternError(map,from,spec,centres,p);
+    const error = patternError(map,from,spec,centres,p,vision);
     if (error) return {error};
     centres.push(p);
   }
-  if (spec.pattern.strip && centres.length<2) return {centres,area:[aim],cells,error:'Wähle das Ende des Streifens.'};
+  if (spec.pattern.strip && centres.length<2) return {centres,area:[aim],cells,
+    error:spec.pattern.wave?'Wähle die Richtung der Welle.':'Wähle das Ende des Streifens.'};
   if (spec.pattern.directional || spec.pattern.strip) {
-    const {area,inside} = spec.pattern.strip ? orientedArea(map,aim,centres[1],spec.pattern) : orientedArea(map,from,aim,spec.pattern);
+    const template = spec.pattern.strip ? orientedArea(map,aim,centres[1],spec.pattern) : orientedArea(map,from,aim,spec.pattern);
+    const {area} = template;
     for (const p of area) cells.set(cellKey(p),p);
-    return {centres,area,cells,inside,rank:t=>distance(from,t,map),error:''};
+    return {centres,...template,cells,rank:t=>distance(from,t,map),error:''};
   }
   for (const c of centres) {
     if (free) cells.set(cellKey(c),c);

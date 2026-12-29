@@ -1,6 +1,8 @@
 import {useObject} from '../battlefield/field-session-view.js';
 import {fieldFromHistory} from '../battlefield/field-state.js';
 import {canLoot} from '../battlefield/field-fixtures.js';
+import {canPullLoot,withdrawnFind} from '../battlefield/field-pickup.js';
+import {markerReach} from '../battlefield/field-triggers.js';
 import {personalSight} from '../battlefield/field-fog.js';
 import { beginCombatContribution } from '../combat/combat-contribution-start.js';
 import { projectSceneCreatureActors } from '../creatures/creature-scene-source.js';
@@ -50,11 +52,39 @@ function getSafeImageSource(value) {
     : String(value || '');
 }
 
+// The full item history still controls ownership (notably dropped weapons).
+// Only filter the ground choices, once for each contributing character.
+function sceneSelection(history) {
+  const items=deriveSceneItems(history);
+  const field=fieldFromHistory(history);
+  if (!field?.enabled) return () => ({items});
+  const states=deriveCombatStateFromComments(history);
+  const points=new Map(field.loot.map(p=>[p.id,p]));
+  const removed=[...items.keys()].filter(id=>!points.has(id) && withdrawnFind(history,id));
+  const views=new Map();
+  return (actor,segment) => {
+    const id=actor?.id;
+    if (!views.has(id)) {
+      const profile=actor && overlayCombatHitPointState(resolveCombatProfile(actor),states.get(id));
+      const vision=personalSight(field,id,profile);
+      const hidden=new Set(removed);
+      for (const drop of points.values()) if (!canLoot(field,drop)||!vision.find(drop)) hidden.add(drop.id);
+      views.set(id,{profile,hidden});
+    }
+    const {profile,hidden}=views.get(id);
+    const point=points.get(segment.sceneItemId);
+    const pull=point && id && !hidden.has(point.id) && markerReach(field,id,point)
+      && canPullLoot(field,profile,point,items.get(point.id)?.item);
+    return {items,hidden,pull};
+  };
+}
+
 function mountComposers(context = {}) {
   latestComposerContext = context;
   const segments = Array.isArray(context.segments) ? context.segments : [];
   const needsInventoryComposer = segments.some(segment => ['consume', 'interact'].includes(String(segment.kind || '')));
   const actors = needsInventoryComposer ? mergeActors(context.sceneActors || []) : [];
+  let selection;
   segments.forEach(segment => {
     const card = context.list?.querySelector?.(`[data-segment-id="${CSS.escape(String(segment.id || ''))}"]`);
     card?.querySelector?.('[data-inventory-use-composer]')?.remove();
@@ -64,15 +94,9 @@ function mountComposers(context = {}) {
     }
     if (!card || !['consume', 'interact'].includes(String(segment.kind || ''))) return;
     const actor = getActorForSegment(segment, context.selectedCharacterId, actors);
-    const history=globalThis.getCachedCommentsForThread?.(context.threadId) || [];
-    const items=deriveSceneItems(history);
-    const field=fieldFromHistory(history);
-    if(field?.enabled&&field.loot.length){
-      const profile=actor&&overlayCombatHitPointState(resolveCombatProfile(actor),deriveCombatStateFromComments(history).get(actor.id));
-      const vision=personalSight(field,actor?.id,profile);
-      for(const drop of field.loot)if(!canLoot(field,drop)||!vision.find(drop))items.delete(drop.id);
-    }
-    card.insertAdjacentHTML('beforeend', renderInventoryUseComposer(segment, actor, items, context.edit === true));
+    selection ??= sceneSelection(globalThis.getCachedCommentsForThread?.(context.threadId) || []);
+    const {items,hidden,pull}=selection(actor,segment);
+    card.insertAdjacentHTML('beforeend', renderInventoryUseComposer(segment,actor,items,context.edit===true,{pull,hidden}));
   });
 }
 
@@ -215,7 +239,7 @@ document.addEventListener('click', event => {
         segment.sceneActorId || segment.actorId || latestComposerContext.selectedCharacterId);
     } else {
       Object.assign(segment,{inventorySource:'scene',inventoryItemId:'',sceneItemId:nearby.dataset.nearbyLoot,
-        inventoryOperation:'pickup',inventoryPaymentResource:''});
+        inventoryOperation:'pickup',inventoryPaymentResource:nearby.hasAttribute('data-telekinesis')?'action':''});
       remount();
     }
     return;

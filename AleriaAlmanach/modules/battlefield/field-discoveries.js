@@ -1,7 +1,9 @@
+import { canPullLoot } from './field-pickup.js';
 import { personalSight } from './field-fog.js';
 import { canLoot, fixtureLabel, fixtureTypes, nearbyFixtures } from './field-fixtures.js';
 import { fieldPins } from './field-elements.js';
-import { objectAt, sameCell, tokenFor } from './field-geometry.js';
+import { objectAt, tokenFor } from './field-geometry.js';
+import { rememberedTargets } from './field-sight-memory.js';
 import { markerReach } from './field-triggers.js';
 import { lootMotif, markerArt, objectIcon } from './field-marker-art.js';
 import { inferInventoryUseMode } from '../inventory-use/inventory-use-model.js';
@@ -10,34 +12,6 @@ import { collectHerausforderungApproaches } from '../herausforderung/herausforde
 import { getChallengeCombatBindingError } from '../herausforderung/herausforderung-combat-context.js';
 import { getSceneElementCompletion } from '../scene-elements/scene-element-view.js';
 import { collectHerausforderungProgress } from '../herausforderung/herausforderung-progress.js';
-
-// A remembered floor tile cannot identify a new find. Only confirmed snapshots
-// containing this same object and this observer can contribute a memory.
-function remembered(history, map, actor, targets) {
-  const unknown = new Set(targets.filter(target => !target.visible));
-  for (let i = history.length - 1; i >= 0 && unknown.size; i--) {
-    const comment = history[i];
-    if (!comment.serverValidatedMechanics || comment.importedHistoricalMechanics) continue;
-    const past = comment.battlefield;
-    if (!past) continue;
-    if (!past.enabled || past.background !== map.background || past.levelId !== map.levelId ||
-        past.cols !== map.cols || past.rows !== map.rows || !tokenFor(past, actor.characterId)) break;
-    if (comment.fieldExploration?.participant?.actorId !== actor.characterId &&
-        comment.fieldFixture?.actorId !== actor.characterId) continue;
-    const vision = personalSight(past, actor.characterId, actor);
-    const nearby = nearbyFixtures(past, actor.characterId, vision);
-    for (const target of unknown) {
-      const match = p => p.id === target.id && sameCell(p, target.point);
-      const seen = target.kind === 'fixture' ? nearby.some(p => match(p) && p.kind === target.point.kind)
-        : target.kind === 'loot' ? past.loot.some(p => match(p) && canLoot(past,p) && vision.find(p))
-          : i >= target.since && vision.find(target.point);
-      if (seen) {
-        target.remembered = true;
-        unknown.delete(target);
-      }
-    }
-  }
-}
 
 export function fieldDiscoveries({ history, map, actor, items, includeMemory = false }) {
   const id = actor?.characterId;
@@ -50,7 +24,7 @@ export function fieldDiscoveries({ history, map, actor, items, includeMemory = f
     targets.push({ kind:'loot', id:point.id, point, visible:vision.find(point),
       icon:markerArt(lootMotif(objectAt(map,point),entry)), name:entry.item?.name || 'Gegenstand',
       operation:entry.operation === 'drop' ? '' : inferInventoryUseMode(entry.item),
-      near:!markerReach(map,id,point) });
+      near:!markerReach(map,id,point),pull:canPullLoot(map,actor,point,entry.item) });
   }
   const nearby = nearbyFixtures(map,id,vision);
   for (const point of map.fixtures || []) {
@@ -76,12 +50,15 @@ export function fieldDiscoveries({ history, map, actor, items, includeMemory = f
       actionLabel:closed ? 'Ergebnis ansehen' : 'Untersuchen',
       checks:available, plainItem:event?.elementType === 'item' && !checks.length });
   }
-  if (includeMemory) remembered(history,map,actor,targets);
+  if (includeMemory) rememberedTargets(history,map,id,targets);
   return targets.filter(target => target.visible || target.remembered);
 }
 
 export function interactionChoices(target) {
   const choices = [{ action:'speech', label:'Reden', detail:'Darüber sprechen · ohne Probe' }];
+  if (target.visible && !target.near && target.pull) {
+    choices.push({action:'pickup',label:'Mit Telekinese aufheben',detail:'Bis 9 m und 400 kg · 1 Aktion'});
+  }
   if (!target.visible || !target.near) return choices;
   if (target.kind !== 'inspect' || target.plainItem) {
     choices.push({ action:'interact', label:'Interagieren', detail:'Eine Handlung als Text beschreiben' });

@@ -36,13 +36,18 @@ try {
     list.style.cssText='position:fixed;inset:2%;padding:12px;overflow:auto;background:#fcf1d8;z-index:2000';
     list.innerHTML='<section class="comment-segment-card" data-segment-id="turn"><div data-segment-mechanics-host></div></section>';
     document.body.append(list);
-    const segment={id:'turn',kind:'combataction',mechanicMode:'combat',actorId:'a',
+    const segment={id:'turn',kind:'combataction',mechanicMode:'combat',actorId:'a',text:'Ich spanne den Bogen.',
       combatActionId:'weapon:bow',combatTargetId:'b',combatTargetIds:['b']};
     Object.assign(window,{getCachedCommentsForThread:()=>history,getAvailableCommentCharacters:()=>actors,
       getAvailableCommentCharacterById:id=>actors.find(t=>t.id===id)});
     function render() {
       window.AleriaCombat.mountComposer(list,{threadId,segments:[segment],selectedCharacterId:'a',sceneActors:actors,onFieldChange:render});
     }
+    window.changeField=()=>{
+      history.push({...history[0],id:'new',orderKey:2,combatEncounter:undefined});
+      render();
+      return segment.text;
+    };
     openField({map,edit:true,participants,actors,onApply:result=>{
       history[0].battlefield=result;
       render();
@@ -73,6 +78,10 @@ try {
   await q('.bf-scale').hover();
   await status('blocked');
   await button('zoom-out').click();
+  await person('c').hover();
+  await q('.bf-mini').waitFor({state:'visible'});
+  await q('.bf-scale').hover();
+  await q('.bf-mini').waitFor({state:'hidden'});
   await person('c').hover();
   await status('cover');
   assert.equal(await page.locator('.bf-shot-shield').count(),1);
@@ -112,6 +121,14 @@ try {
   await apply.click();
   assert.equal(await picker.inputValue(),'b');
   assert.match(await picker.innerText(),/Übungszombie · Freie Schussbahn/);
+  assert.equal(await page.evaluate(()=>changeField()),'Ich spanne den Bogen.');
+  assert.match(await q('.bf-segment').innerText(),/geändert.*jetzt 8 m.*Säule.*Text bleibt erhalten/s);
+  assert.match(await open.innerText(),/Position prüfen/);
+  await snap('neuer-stand');
+  await q('[data-bf-revise]').click();
+  assert.ok(await q('[data-combat-action-search]').evaluate(el=>el===document.activeElement));
+  await page.keyboard.press('Escape');
+  assert.equal(await q('[data-combat-details="action-picker"]').evaluate(el=>el.open),false);
   await q('[data-bf-discard]').click();
   await page.setViewportSize({width:390,height:844});
   await open.click();
@@ -127,21 +144,30 @@ try {
   assert.deepEqual(centres,[true,true]);
   const session=await page.context().newCDPSession(page);
   await session.send('Emulation.setTouchEmulationEnabled',{enabled:true});
-  async function tap(el) {
+  async function tap(el,hold=false) {
     await el.scrollIntoViewIfNeeded();
     const box=await el.boundingBox();
     const touchPoints=[{x:box.x+box.width/2,y:box.y+box.height/2}];
     await session.send('Input.dispatchTouchEvent',{type:'touchStart',touchPoints});
+    if (hold) await q('.bf-mini').waitFor({state:'visible'});
     await session.send('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});
   }
   await tap(cell(4,6));
   await q('.bf-shot[data-shot=clear]').waitFor();
   assert.equal(await person('d').getAttribute('aria-pressed'),'true');
+  // A tap is followed by a focus event on some mobile browsers. Wait past
+  // the profile delay so a regression cannot hide behind a fast second tap.
+  await page.waitForTimeout(420);
+  assert.ok(await q('.bf-mini').isHidden());
   await snap('mobil-frei');
   await tap(person('b'));
   await q('.bf-shot[data-shot=blocked]').waitFor();
   assert.ok(await apply.isDisabled());
   await snap('mobil-liste');
+  await tap(person('d'),true);
+  assert.ok(await q('.bf-mini').isVisible());
+  assert.equal(await person('b').getAttribute('aria-pressed'),'true');
+  await snap('mobil-profil');
   const overflow=await q('.bf-dialog').evaluate(el=>[el,el.querySelector('.bf-sidebar'),el.querySelector('.bf-stage')].map(e=>e.scrollWidth-e.clientWidth));
   assert.ok(overflow.every(n=>n<3),JSON.stringify(overflow));
   await button('close').click();

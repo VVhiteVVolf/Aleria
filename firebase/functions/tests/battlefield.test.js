@@ -6,6 +6,7 @@ import { advanceSceneConditionClock } from '../src/generated/scene-time/scene-co
 import { deriveCombatStateFromComments } from '../src/generated/combat/combat-state-model.js';
 import { getActiveCombatEncounter } from '../src/generated/combat/combat-encounter-model.js';
 import { SeededCombatDice } from '../../../AleriaAlmanach/tests/support/combat-seeded-dice.mjs';
+import {withCombatConditionRules} from '../src/generated/combat-status/combat-condition-rules.js';
 import { CombatResolutionService as BrowserCombatService } from '../../../AleriaAlmanach/modules/combat/combat-resolution-service.js';
 import { resolveCombatProfile as browserProfile } from '../../../AleriaAlmanach/modules/combat/combat-profile-resolver.js';
 import { checkAreaSelection as checkBrowserArea } from '../../../AleriaAlmanach/modules/battlefield/field-targets.js';
@@ -120,6 +121,30 @@ test('server accepts movement alone once, restores positions from the snapshot a
   assert.equal(db.data.get('characters/a').combatProfile.hitPoints.current, 40);
 });
 
+test('Incapacitation is a stated intent, never a free defeat or a forced death', async()=>{
+  for (const hp of [40,2]) {
+    const records=[];
+    for (const intent of [undefined,'incapacitate']) {
+      const db=fixture(), hit=attack();
+      db.data.get('characters/b').combatProfile.hitPoints.current=hp;
+      if (intent) hit.combatAction.intent=intent;
+      await assert.rejects(commit(db,[hit]),/Nicht nahe genug/);
+      const result=await commit(db,[move(),hit]);
+      const stored=db.data.get('comments/'+result.id).commentSegments[1];
+      assert.equal(stored.combatAction.intent,intent);
+      const {damage,defeat,resourceCosts,targetSnapshot}=stored.combatResolution;
+      assert.equal(!!defeat,hp===2);
+      if (defeat) {
+        assert.equal(defeat.status,'incapacitated');
+        assert.equal(defeat.dead,false);
+        assert.equal(defeat.requiresNarrativeDecision,true);
+      }
+      records.push({costs:resourceCosts,damage:damage.total,remaining:targetSnapshot.hitPointsAfter});
+    }
+    assert.deepEqual(records[0],records[1]);
+  }
+});
+
 test('the sword from four metres away fails despite a forged distance, moving three metres before it succeeds', async () => {
   const db = fixture();
   await assert.rejects(commit(db, [attack()]), /Nicht nahe genug an Gildas/);
@@ -144,6 +169,30 @@ function bowShot() {
   arrow.combatAction.profileActionId=arrow.combatResolution.profileActionId='weapon:bow';
   return {event,archer,arrow};
 }
+
+test('A remote bow shot relies on an actual sighted ally, even without movement or prepared reactions', async () => {
+  for(const mode of ['blind','normal','night','missing']){
+    const {event,archer,arrow}=bowShot(),map=event.battlefield;
+    Object.assign(map,{movement:'free',fog:'party',ambient:'dark'});
+    Object.assign(map.tokens[0],onMap(map,{x:2,y:5}));
+    Object.assign(map.tokens[1],onMap(map,{x:15.2,y:5}));
+    map.tokens.push({...map.tokens[0],id:'c',...onMap(map,{x:mode==='night'?10:14,y:5})});
+    event.combatEncounter.participants=[...roster,{actorId:'c',partyId:'a',name:'Begleiter',status:'active',persistence:persistence('c')}];
+    const db=fixture(event,archer),ally=sword('c');
+    if(mode==='blind')ally.combatProfile.conditions=[withCombatConditionRules({id:'sight',presetId:'blinded',active:true,
+      durationModel:{kind:'actor-comments',remainingActorComments:3}})];
+    if(mode==='night')ally.combatProfile.nightVision=true;
+    if(mode!=='missing')db.data.set('characters/c',ally);
+    const actor=browserProfile(archer,{actionId:'weapon:bow'}),target=browserProfile(sword('b'));
+    const input=browserFieldRoll({...map,fog:'open'},actor,target,arrow,[],['b'],new Map());
+    const receipt=await new BrowserCombatService(new SeededCombatDice(1,18)).resolveAttack(input,{distanceMeters:input.distance});
+    arrow.combatResolution={...receipt,actorPersistence:persistence('a'),targetPersistence:persistence('b')};
+    const blocked=mode==='blind'||mode==='missing';
+    if(blocked)await assert.rejects(commit(db,[arrow]),/verborgen/);
+    else await commit(db,[arrow]);
+    assert.equal(db.data.get('characters/b').combatProfile.hitPoints.current,blocked?40:34,mode);
+  }
+});
 
 test('Prepared sword counters measure the return direction and keep the stance beyond contact', async () => {
   for (const metres of [12, 4, 1.5]) {
@@ -573,12 +622,12 @@ async function lightTorch(db) {
   const map = timeline(db).at(-1).battlefield;
   assert.equal(map.lights.length,1);
   assert.equal(map.lights[0].carrier,'a');
-  assert.equal(map.lights[0].seconds,3595);
+  assert.equal(map.lights[0].seconds,0);
   assert.equal(db.data.get('characters/a').inventory.items[1].itemState.torch.hand,'left');
   return lit.id;
 }
 
-test('Fackel · Zuwurf übergibt genau eine brennende Fackel samt Licht und Restzeit',async()=>{
+test('Fackel · Zuwurf übergibt genau eine brennende Fackel mit dauerhaftem Licht',async()=>{
   const db = torchFixture();
   await lightTorch(db);
   const pass = attack();
@@ -587,14 +636,14 @@ test('Fackel · Zuwurf übergibt genau eine brennende Fackel samt Licht und Rest
   pass.combatAction.spellFactFor='b';
   await commit(db,[pass],'torch-pass');
   const {lights} = timeline(db).at(-1).battlefield;
-  assert.deepEqual(lights.map(s=>[s.carrier,s.seconds]),[['b',3590]]);
+  assert.deepEqual(lights.map(s=>[s.carrier,s.seconds]),[['b',0]]);
   const sent = db.data.get('characters/a').inventory.items[1];
   assert.equal(sent.quantity,'1');
   assert.equal(sent.itemState.torch.hand,'');
   const received = db.data.get('characters/b').inventory.items[1];
   assert.equal(received.quantity,'1');
   assert.equal(received.itemState.torch.hand,'left');
-  assert.equal(received.itemState.torch.seconds,3595);
+  assert.equal(received.itemState.torch.lit,true);
   assert.equal(resource(db,'a','action'),0);
 });
 
@@ -629,7 +678,7 @@ test('Fackel · Freifeld, Inventar, Reichweite, belegtes Feld und Licht werden z
   await commit(db,[toss],'torch-ground');
   const event = timeline(db).at(-1);
   const {lights,loot} = event.battlefield;
-  assert.deepEqual(lights.map(s=>[s.x,s.y,s.seconds]),[[9,6,3590]]);
+  assert.deepEqual(lights.map(s=>[s.x,s.y,s.seconds]),[[9,6,0]]);
   assert.deepEqual(loot,[{x:9,y:6,id:lights[0].owner}]);
   assert.equal(db.data.get('characters/a').inventory.items[1].quantity,'1');
   const entry = event.commentSegments[0].combatResolution.sceneItemEvents[0];
@@ -642,8 +691,22 @@ test('Fackel · Freifeld, Inventar, Reichweite, belegtes Feld und Licht werden z
   assert.deepEqual(collected.loot,[]);
   assert.deepEqual(collected.lights,[]);
   const recovered = db.data.get('characters/a').inventory.items.at(-1);
-  assert.deepEqual(recovered.itemState.torch,{hand:'',seconds:3585});
+  assert.deepEqual(recovered.itemState.torch,{hand:'',lit:false});
   await assert.rejects(commit(db,[pickup],'torch-duplicate'),/verfügbar/);
+});
+
+test('Fackel im Wasser landet an der gewählten Stelle und leuchtet dort nicht weiter',async()=>{
+  const db=torchFixture(),revision=await lightTorch(db);
+  const map=db.data.get('comments/'+revision).battlefield;
+  const toss=basicAction('torch:throw'),aim={x:9,y:6};
+  map.ground.push({...aim,kind:'wet',seconds:0,painted:true});
+  toss.battlefieldOrder={actorId:'a',revision,aim,path:[]};
+  const result=await commit(db,[toss],'wet-toss');
+  const final=db.data.get('comments/'+result.id).battlefield;
+  assert.equal(final.lights.length,0);
+  assert.equal(final.loot[0].x,aim.x);
+  const entry=db.data.get('comments/'+result.id).commentSegments[0].combatResolution.sceneItemEvents[0];
+  assert.deepEqual(entry.item.itemState.torch,{hand:'',lit:false});
 });
 
 test('Fackel · Keine zweite Hand für vielseitige Waffen, Löschen entfernt nur das getragene Licht',async()=>{
@@ -655,7 +718,7 @@ test('Fackel · Keine zweite Hand für vielseitige Waffen, Löschen entfernt nur
   await assert.rejects(commit(db,[strike],'torch-grip'),/zweite Hand|Fackel/);
   await commit(db,[basicAction('torch:snuff')],'torch-snuff');
   assert.deepEqual(timeline(db).at(-1).battlefield.lights,[]);
-  assert.equal(db.data.get('characters/a').inventory.items[1].itemState.torch.seconds,3595);
+  assert.equal(db.data.get('characters/a').inventory.items[1].itemState.torch.lit,false);
   const cold = attack();
   cold.combatAction.profileActionId = cold.combatResolution.profileActionId = 'torch:strike';
   await assert.rejects(commit(db,[cold],'torch-cold'),/Entzünde|nah/);
@@ -757,7 +820,7 @@ test('GOD applies to both sides of a reaction before movement, using the trusted
 });
 test('A lethal exit hit returns the unsent index privately and consumes no time for the cancelled strike',async()=>{
   const db=retreatFixture(1);
-  db.data.get('comments/start').battlefield.lights=[{x:3,y:6,kind:'torch',seconds:60}];
+  db.data.get('comments/start').battlefield.lights=[{x:3,y:6,kind:'light',seconds:60}];
   const sections=[move('start',[9,8]),{...attack(),durationSeconds:17}];
   const result=await commit(db,sections,'retreat-death',rollHit);
   const event=timeline(db).at(-1);
@@ -1036,7 +1099,7 @@ test('Ground-only fireball pays once, ignites oil and cannot harm its payment an
 });
 
 // The client submits actual rolls. A second calculation must derive the same field changes from the stored map.
-async function fieldSpellSubmission(id,x,targetId='a',die=2) {
+async function fieldSpellSubmission(id,x,targetId='a',die=2,{spellChoice,direction}={}) {
   const record=sword('a'), event=start(), spell=createCatalogSpell(id), actionId='spell:'+id;
   Object.assign(record.combatProfile,{progression:{level:20},magic:{enabled:true,casterTier:'full',
     castingAttribute:'charisma',spells:[spell]}});
@@ -1045,11 +1108,13 @@ async function fieldSpellSubmission(id,x,targetId='a',die=2) {
   if (id==='verwandlung-einfaches-schloss-oeffnen')
     map.fixtures=[{...aim,kind:'lock',dc:10,id:'box',on:false},{...aim,kind:'trap',id:'alarm',on:false}];
   if (id==='elemente-feuerball') map.ground=[{...aim,kind:'oil',seconds:60}];
-  const actor=browserProfile(record,{actionId,segmentKind:'spell',castLevel:spell.level});
+  const actor=browserProfile(record,{actionId,segmentKind:'spell',castLevel:spell.level,spellChoice});
   const target=targetId==='a'?actor:browserProfile(sword('b'));
   const segment={characterId:'a',actorId:'a',kind:'spell',commentKind:'spell',mechanicMode:'magic',text:'Wirkt den Spruch.',
     battlefieldOrder:{actorId:'a',revision:'start',aim,path:[]},
     combatAction:{actorId:'a',profileActionId:actionId,encounterId:'battle',targetIds:[targetId],castLevel:spell.level}};
+  if (spellChoice) segment.combatAction.spellChoice=spellChoice;
+  if (direction) segment.battlefieldOrder.additionalAims=[{x:direction,y:6}];
   const exposure=checkBrowserArea(map,actor,segment.battlefieldOrder,[targetId]);
   const spatial=browserFieldRoll(map,actor,target,segment,[],[targetId],new Map(),exposure);
   const dice=new SeededCombatDice(1,2);
@@ -1058,6 +1123,100 @@ async function fieldSpellSubmission(id,x,targetId='a',die=2) {
   segment.combatResolution={...receipt,actorPersistence:persistence('a'),targetPersistence:persistence(targetId)};
   return {db:fixture(event,record),segment};
 }
+
+test('Aufheben aus der Ferne verlangt eine tatsächlich bezahlte Telekinese, freie Sicht und eine reguläre Aktion',async()=>{
+  const {db,segment}=await fieldSpellSubmission('verwandlung-telekinese',7);
+  const event=db.data.get('comments/start');
+  const item={id:'ring-item',name:'Ring',quantity:'1'};
+  event.sceneItemEvent={operation:'place',sceneItemId:'ring',item};
+  event.battlefield.loot=[{x:14,y:6,id:'ring'}];
+  const pickup={commentKind:'interact',actorId:'a',text:'Ich ziehe den Ring zu mir.',inventoryUse:{
+    source:'scene',sceneItemId:'ring',item,operation:'pickup',actorId:'a',
+    actorPersistence:persistence('a'),paymentResource:'action'}};
+  await assert.rejects(commit(db,[pickup],'grip-unpaid'),/direkt neben/);
+  const confirmed=await commit(db,[segment],'grip-activate');
+  const after=db.data.get('comments/'+confirmed.id).battlefield;
+  const before=structuredClone(db.data.get('characters/a'));
+  pickup.inventoryUse.paymentResource='bonus-action';
+  await assert.rejects(commit(db,[pickup],'grip-cheap'),/reguläre Aktion/);
+  pickup.inventoryUse.paymentResource='action';
+  after.objects.push({kind:'wall',x:10,y:6});
+  await assert.rejects(commit(db,[pickup],'grip-wall'),/direkt neben/);
+  after.objects.pop();
+  after.ambient='dark';
+  await assert.rejects(commit(db,[pickup],'grip-dark'),/direkt neben/);
+  after.ambient='bright';
+  after.loot[0].x=17;
+  await assert.rejects(commit(db,[pickup],'grip-far'),/direkt neben/);
+  after.loot[0].x=14;
+  after.fixtures=[{kind:'lock',id:'box',x:14,y:6,on:false}];
+  await assert.rejects(commit(db,[pickup],'grip-box'),/Behälter/);
+  after.fixtures=[];
+  after.lights=[{kind:'darkness',x:10,y:10,seconds:600}];
+  await assert.rejects(commit(db,[pickup],'grip-veil'),/direkt neben/);
+  after.lights=[];
+  for(const [suffix,weight] of [['kg','400,1 kg'],['g','400001 g'],['t','0.401 t']]){
+    event.sceneItemEvent.item.weight=weight;
+    await assert.rejects(commit(db,[pickup],'grip-heavy-'+suffix),/direkt neben/);
+  }
+  event.sceneItemEvent.item.weight='400 kg';
+  assert.deepEqual(db.data.get('characters/a'),before);
+  const result=await commit(db,[pickup],'grip-good');
+  assert.equal(db.data.get('characters/a').inventory.items.at(-1).name,'Ring');
+  const use=db.data.get('comments/'+result.id).commentSegments[0].inventoryUse;
+  const actions=side=>use.resourceSnapshot[side].find(r=>r.id==='action').current;
+  assert.equal(use.paymentResource,'action');
+  assert.equal(actions('before')-actions('after'),1);
+  assert.equal(resource(db,'a','action'),actions('after'));
+});
+
+test('Eine Minute nach dem Wirken erlaubt Telekinese keinen Fernzugriff mehr',async()=>{
+  const {db,segment}=await fieldSpellSubmission('verwandlung-telekinese',7);
+  const event=db.data.get('comments/start');
+  const item={id:'ring-item',name:'Ring',quantity:'1'};
+  event.sceneItemEvent={operation:'place',sceneItemId:'ring',item};
+  event.battlefield.loot=[{x:14,y:6,id:'ring'}];
+  db.data.set('comments/time',{entryId,serverValidatedMechanics:true,orderKey:0,
+    commentMode:'scene-time',sceneTimeEvent:{anchorDay:1,anchorSeconds:100}});
+  await commit(db,[segment],'grip-start');
+  assert.equal(deriveCombatStateFromComments(timeline(db)).get('a').concentration?.actionId,'spell:verwandlung-telekinese');
+  db.data.set('comments/later',{entryId,serverCommitted:true,orderKey:100000,
+    text:'Ich warte.',commentSegments:[{characterId:'a',text:'Ich warte.',durationSeconds:61}]});
+  const pickup={commentKind:'interact',actorId:'a',text:'Ich ziehe den Ring zu mir.',inventoryUse:{
+    source:'scene',sceneItemId:'ring',item,operation:'pickup',actorId:'a',
+    actorPersistence:persistence('a'),paymentResource:'action'}};
+  assert.ok(!deriveCombatStateFromComments(timeline(db)).get('a').concentration);
+  await assert.rejects(commit(db,[pickup],'grip-after'),/direkt neben/);
+});
+
+test('A visible impact in the client cannot be replayed after its light is lost', async()=>{
+  for (const id of ['elemente-feuerball','elementarismus-feuerball','elemente-blitzruf']) {
+    const {db,segment}=await fieldSpellSubmission(id,12,'b');
+    db.data.get('comments/start').battlefield.ambient='dark';
+    const before=structuredClone(db.data.get('characters/a'));
+    await assert.rejects(commit(db,[segment],'dark-impact-'+id),/Einschlagsort sehen/);
+    assert.deepEqual(db.data.get('characters/a'),before);
+    assert.equal(db.data.get('characters/b').combatProfile.hitPoints.current,40);
+  }
+});
+
+test('Flutstoß validates the water, direction and push before committing displacement on failed saves only',async()=>{
+  for (const save of [2,20]) {
+    const {db,segment}=await fieldSpellSubmission('elementarismus-flutstoss',10,'b',save,{direction:12,spellChoice:'3'});
+    await assert.rejects(commit(db,[segment],'wave-water'),/3 m³/);
+    segment.combatAction.spellFactFor='b';
+    const missingHeading=structuredClone(segment);
+    delete missingHeading.battlefieldOrder.additionalAims;
+    await assert.rejects(commit(db,[missingHeading],'wave-heading'),/Richtung/);
+    const forged=structuredClone(segment);
+    forged.combatAction.spellChoice='4';
+    await assert.rejects(commit(db,[forged],'wave-over-limit'),/Rückstoß/);
+    const saved=await commit(db,[segment],'wave-cast');
+    const event=db.data.get('comments/'+saved.id);
+    assert.equal(event.battlefield.tokens.find(t=>t.id==='b').x,save===20?11:14);
+    assert.equal(db.data.get('characters/b').combatProfile.hitPoints.current,save===20?32:24);
+  }
+});
 
 test('Spell and fixture transactions share lock, trap and cost state. A forged aim does not spend anything',async()=>{
   const {db,segment}=await fieldSpellSubmission('verwandlung-einfaches-schloss-oeffnen',10);
@@ -1078,6 +1237,45 @@ test('A narrated oil pool is anchored on empty ground, survives server replay an
   const event=db.data.get('comments/'+saved.id);
   assert.ok(event.battlefield.ground.some(o=>o.kind==='oil' && o.x===5 && o.y===6 && o.oilOwner==='a'));
   assert.equal(db.data.get('characters/a').combatProfile.hitPoints.current,40);
+});
+
+test('Unoccupied area spells pay once, never target the caster and recheck all occupants on commit',async()=>{
+  for (const id of ['elemente-hagelschauer','elemente-feuerball']) {
+    const {db,segment}=await fieldSpellSubmission(id,2);
+    const mana=resources=>resources.find(r=>r.id==='mana-focus').current;
+    const before=mana(browserProfile(db.data.get('characters/a')).resources);
+    const replay=structuredClone(segment);
+    replay.battlefieldOrder.aim.x=12;
+    await assert.rejects(commit(db,[replay],'forged-empty-'+id),/Ziele|Figuren/);
+    const receipt=await commit(db,[segment],'empty-'+id);
+    const event=db.data.get('comments/'+receipt.id);
+    assert.equal(event.commentSegments[0].combatResolution.fieldAreaOnly,true);
+    const profile=db.data.get('characters/a').combatProfile;
+    assert.equal(profile.hitPoints.current,40);
+    assert.equal(db.data.get('characters/b').combatProfile.hitPoints.current,40);
+    assert.equal(mana(profile.resources),before-createCatalogSpell(id).manaCost);
+    if(id==='elemente-feuerball') assert.equal(event.battlefield.ground[0].kind,'fire');
+    assert.equal((await commit(db,[segment],'empty-'+id)).id,receipt.id);
+    assert.equal(mana(db.data.get('characters/a').combatProfile.resources),mana(profile.resources));
+  }
+});
+
+test('A visible impact can affect a still hidden target, an empty cone never turns into a self attack',async()=>{
+  const {db,segment}=await fieldSpellSubmission('elemente-hagelschauer',12,'b');
+  const field=db.data.get('comments/start').battlefield;
+  field.fog='personal';
+  field.ambient='dark';
+  field.lightZones=[{x:12,y:6,level:'bright'}];
+  field.tokens.find(t=>t.id==='b').concealed=true;
+  const receipt=await commit(db,[segment],'hail-hidden');
+  const event=db.data.get('comments/'+receipt.id);
+  assert.equal(event.battlefield.tokens.find(t=>t.id==='b').concealed,true);
+  assert.equal(db.data.get('characters/b').combatProfile.hitPoints.current,32);
+  const cone=await fieldSpellSubmission('elemente-brennende-haende',2);
+  const empty=await commit(cone.db,[cone.segment],'cone-empty');
+  const stored=cone.db.data.get('comments/'+empty.id);
+  assert.equal(stored.commentSegments[0].combatResolution.fieldAreaOnly,true);
+  assert.equal(cone.db.data.get('characters/a').combatProfile.hitPoints.current,40);
 });
 
 test('Successful saving throw still ignites the selected ground on server replay',async()=>{
@@ -1128,6 +1326,7 @@ test('Fixture retries, shared lock attempts and one-shot traps use committed rev
   const call=(id,revision,operationId,roll=17)=>commitSceneElementOperation({auth,data:{entryId,actorId:'a',action:'fixture',id,revision,operationId}},{database:db,now:200,rollDie:()=>roll});
   const first=await call('door','start','attempt-1',2);
   assert.equal(db.data.get('comments/'+first.id).fieldFixture.failed,true);
+  assert.equal(db.data.get('comments/'+first.id).fieldFixture.perception,'normal');
   const next=await call('door',first.id,'attempt-2');
   assert.equal(db.data.get('comments/'+next.id).battlefield.fixtures[0].on,true);
   assert.equal((await call('door',first.id,'attempt-2')).id,next.id);
@@ -1192,7 +1391,7 @@ test('Schalter und Handfackel werden getrennt von Figuren und nur auf Anweisung 
   assert.equal((await send(carry)).id,b.id);
   const final=db.data.get('comments/'+b.id);
   assert.deepEqual(final.battlefield.tokens.map(t=>t.x),[1]);
-  assert.equal(final.battlefield.lights[0].seconds,3300);
+  assert.equal(final.battlefield.lights[0].seconds,0);
   assert.equal(db.data.get('comments/'+b.id+'-out').battlefield.lights.length,0);
   assert.equal(db.data.get('characters/a').inventory.items.at(-1).itemState.torch.scene,entryId);
 });

@@ -44,8 +44,8 @@ function renderCommentSegmentList() {
       updateCommentFormPreview();
       persistCommentDraft();
     },
-    onFieldPickup(segment, actorId, sceneItemId, name) {
-      commentSectionEditor.insertFromField({ action: 'pickup', actorId, sceneItemId, name, segmentId: segment?.id });
+    onFieldPickup(segment, actorId, sceneItemId, name, telekinesis) {
+      commentSectionEditor.insertFromField({ action: 'pickup', actorId, sceneItemId, name, telekinesis, segmentId: segment?.id });
     },
     segments: _commentSegments,
     selectedCharacterId: _selectedCharId || '',
@@ -107,6 +107,7 @@ function setCommentSegmentKind(id, kind) {
     segment.combatCastLevel = 0;
     segment.combatRollMode = 'normal';
     segment.combatWeaponGrip = 'one-handed';
+    delete segment.combatIntent;
     segment.combatDistanceMeters = null;
     segment.combatRuleSelections = [];
     segment.combatPaymentMode = 'standard';

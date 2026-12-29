@@ -82,7 +82,11 @@ export function bindActionPicker(composer, actor = {}) {
   });
   // Let the clicked control complete before closing a panel that can change page height.
   composer.addEventListener('click', event => {
-    if (!picker.contains(event.target)) picker.open = false;
+    if (event.target.closest('[data-bf-revise]')) {
+      picker.open = true;
+      search.scrollIntoView({block:'center'});
+      search.focus({preventScroll:true});
+    } else if (!picker.contains(event.target)) picker.open = false;
   });
   picker.addEventListener('keydown', event => {
     if (event.key === 'Escape' && picker.open) {

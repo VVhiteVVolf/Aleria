@@ -4,9 +4,10 @@ import { measuredManeuver } from '../combat-styles/martial-field-effects.js';
 import {isFree} from './field-hex.js';
 import {reachMetres} from './field-metric.js';
 import {personalSight} from './field-fog.js';
-import {assessPlacement,targetSpreadError} from './field-spell-aim.js';
-import {canLoot} from './field-fixtures.js';
-import {groundTargetError,permitsGround,terrainCaster} from './field-ground-spells.js';
+import {assessPlacement,targetSpreadError,spellNeedsSight} from './field-spell-aim.js';
+import {itemReachError} from './field-pickup.js';
+export {checkItemReach} from './field-pickup.js';
+import {groundTargetError,emptyArea,terrainCaster} from './field-ground-spells.js';
 import { spellPattern } from './field-patterns.js';
 import { spellDelivery } from '../combat/combat-spell-delivery.js';
 import { getHealthTaskError } from '../character-health/health-trait-policy.js';
@@ -40,9 +41,10 @@ export function actionGeometry(input) {
   const hostileSweep = (action.kind==='technique' && /^\d+(?:[.,]\d+)?\s*m\s*Umkreis$/i.test(raw))
     || (action.kind==='ability' && action.sourceId==='urgr-prankenbogen');
   const self = hostileSweep || !!creatureArea || /^selbst|radius um dich\b/i.test(raw);
-  const requiresSight = magic && (delivery?.mode==='sight' || !self && /\bsicht(?:bar|weite|linie)/i.test(raw) || ref?.id==='beschwoerung-nebelschritt');
+  const targeting = action.imitation ? spellDelivery({catalogReference:action.imitation}) : delivery;
   const pattern = spellPattern(ref?.id,form?.level);
   const shape = pattern?.side ? 'cube' : pattern?.strip ? 'line' : delivery?.point ? 'single' : /kegel/i.test(raw) ? 'cone' : /linie|strahlbahn|streifen/i.test(raw) ? 'line' : radial ? 'circle' : 'single';
+  const requiresSight = magic && spellNeedsSight(targeting,entry,form,raw,self,shape,pattern);
   const reach = rangedWeapon ? spatialReach({kind:'weapon', weapon:rangedWeapon}, rangedWeapon.range || '', shape, false)
     : spatialReach(action, raw, shape, magic);
   const templateOnly = !!entry && magic && !pattern?.selective && (action.resolutionMode || action.resolutionType)==='automatic' && !action.imitation && shape!=='single' && action.maximumTargets===1 &&
@@ -55,7 +57,7 @@ export function actionGeometry(input) {
   if (pattern?.directional) reach.reach = pattern.side;
   if (delivery?.limit && action.imitation && reach.reach != null) reach.reach = Math.min(delivery.limit,reach.reach);
   return { raw, shape, hostileSweep, requiresSight, self:self || (templateOnly && reach.reach===0), pattern, templateOnly, ...reach, delivery, remote:['remote','world'].includes(delivery?.mode), jump: metresOf(jump),
-    radius: metresOf(radial), width: number(raw.match(/(\d+(?:[.,]\d+)?)\s*m\s*breit/i)?.[1]) || 1,
+    radius: metresOf(radial), width: pattern?.width || number(raw.match(/(\d+(?:[.,]\d+)?)\s*m\s*breit/i)?.[1]) || 1,
     id: ref?.id || '', magic };
 }
 
@@ -133,7 +135,8 @@ export function assessAction(map, actor, targetId, order, targetIds = [targetId]
     result.error = why + '. Abstand ' + metres(required) + ', Reichweite ' + metres(reach) +
       (spec.rings&&!isFree(map) ? ' (' + spec.rings + ' Hex)' : '') + '.';
   } else if (ray.blocked && !['line', 'cone'].includes(spec.shape)) result.error = 'Die Sichtlinie ist blockiert. ' + sightObstacle(ray.obstacle,map) + '.';
-  else if (from===target && permitsGround(spec) && order?.aim && !map.tokens.some(t=>!t.extra && !groundTargetError(map,spec,from,t) && inTemplate(spec,from,aim,t,map) && !sight(map,aim,t).blocked)) {
+  else if (from===target && order?.aim && emptyArea(map,spec,from,actor,t=>
+    inTemplate(spec,from,aim,t,map) && !sight(map,spec.shape === 'circle' ? aim : from,t).blocked)) {
     result.terrainOnly=true;
     result.surfaceAction=actor.selectedAction;
     result.area=areaCells(map,spec,from,aim);
@@ -150,11 +153,11 @@ export function assessAction(map, actor, targetId, order, targetIds = [targetId]
       result.error = 'Plane vor diesem Angriff mindestens 3 m geraden Anlauf in Richtung des ersten Ziels.';
     else result.charge = true;
   }
-  if (!result.error && spec.requiresSight && !personalSight(map,from.id,actor).find(aim))
+  if (!result.error && spec.requiresSight && !personalSight(map,from.id,actor).visual(aim))
     result.error='Für diesen Zauber musst du das Ziel sehen können.';
   if (spec.id === 'beschwoerung-nebelschritt') {
     if (!inBounds(map, order?.aim) || distance(from, order.aim, map) > 9 || sight(map, from, order.aim).blocked ||
-      !freeCell(map,order.aim,isFree(map)?from.id:undefined) || !personalSight(map,from.id,actor).find(order.aim)) result.error = 'Wähle für Nebelschritt ein freies sichtbares Feld in höchstens 9 m.';
+      !freeCell(map,order.aim,isFree(map)?from.id:undefined) || !personalSight(map,from.id,actor).visual(order.aim)) result.error = 'Wähle für Nebelschritt ein freies sichtbares Feld in höchstens 9 m.';
   }
   return result;
 }
@@ -196,7 +199,8 @@ function projectRoll(map, actor, target, sources, states, info, exposure) {
   const ground = groundAt(map, info.target);
   const position = positionEffects(map, info, actor, target, states);
   const self = actor.characterId === target.characterId;
-  const projected = { ...actor, selectedAction: measuredManeuver(actor.selectedAction), ...(actor.profileActionId === TORCH.toss ? {fieldAim:info.aim} : {}),
+  const projected = { ...actor, selectedAction: measuredManeuver(actor.selectedAction),
+    ...(actor.profileActionId === TORCH.toss ? {fieldAim:info.aim,torchDoused:groundAt(map,info.aim)==='wet'} : {}),
     fieldPosition:position, fieldCharge:info.charge === true, fieldConcealed:!visibleToken(info.from,info.target.id,false,map,target), fieldContact:contact(map,info.from,info.target),
     fieldAreaExposure:self && exposure?.casterId === actor.characterId && exposure.spellId === info.spec.id };
   if (info.long && position.length && (!actor.forcedRollMode || actor.forcedRollMode === 'normal')) projected.forcedRollMode = 'disadvantage';
@@ -209,19 +213,4 @@ function projectRoll(map, actor, target, sources, states, info, exposure) {
   if (self && template.damageAffinities) projected.damageAffinities = template.damageAffinities;
   return { info, actor: projected, target: template,
     sources: measuredSources(map, sources, info.from, info.target), distance: info.distance };
-}
-
-function itemReachError(map, actorId, itemId) {
-  const drop = map.loot.find(item => item.id === itemId);
-  if (!drop) return;
-  if (!canLoot(map, drop)) return 'Öffne zuerst den Behälter.';
-  const token = tokenFor(map, actorId);
-  if (!token || !contact(map,token,drop) || sight(map, token, drop).blocked) {
-    return 'Zum Aufheben musst du direkt neben dem Gegenstand oder seiner Truhe stehen.';
-  }
-}
-
-export function checkItemReach(map, actorId, itemId) {
-  const error = itemReachError(map, actorId, itemId);
-  if (error) throw new Error(error);
 }

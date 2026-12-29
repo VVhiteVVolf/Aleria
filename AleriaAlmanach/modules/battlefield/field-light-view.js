@@ -1,7 +1,7 @@
 import {nightEyes} from './field-vision.js';
 import { centre, dimensions, hexHeight, rowPitch } from './field-hex.js';
 import { cellKey } from './field-geometry.js';
-import { LIGHT_LEVELS, lightField } from './field-light.js';
+import { LIGHT_LEVELS, lightField, lightDuration } from './field-light.js';
 
 const pictures = {
   torch:'assets/pendrwn-general-store/goods/fackel.png', lantern:'assets/pendrwn-general-store/goods/laterne.png',
@@ -23,7 +23,7 @@ export function lightProjection(map,actor) {
   }
   for (const {source,pos,rule} of field.lamps) {
     const k=cellKey(pos), lamp=lamps.get(k) || {labels:[],icon:lightIcon(source.kind),kind:source.kind};
-    lamp.labels.push(rule.label+(source.angle?' · '+source.angle+'° nach '+source.bearing+'°':'') + (source.seconds ? ' · '+source.seconds+' s' : ''));
+    lamp.labels.push(rule.label+(source.angle?' · '+source.angle+'° nach '+source.bearing+'°':'') + (lightDuration(source.kind,source.seconds) ? ' · '+source.seconds+' s' : ''));
     lamps.set(k,lamp);
   }
   return {levels,lamps,field,eye};

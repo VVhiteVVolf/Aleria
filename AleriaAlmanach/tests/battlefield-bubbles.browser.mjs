@@ -9,10 +9,12 @@ const q=s=>page.locator(s).first();
 const button=key=>q('.bf-dialog [data-bf-action="'+key+'"]');
 const cell=(x,y)=>q('[data-bf-cell="'+x+','+y+'"]');
 const map={...createField(),ambient:'dark',
-  lights:[{kind:'torch',seconds:6,x:5,y:4}],
+  lights:[{kind:'lightning',seconds:6,x:5,y:4}],
+  lightZones:[{x:11,y:4,level:'dim'}],
   tokens:[{id:'a',name:'Wache',x:5,y:4,partyId:'a'}, {id:'b',name:'Schattenwolf',x:13,y:4,partyId:'b',concealed:true}],
   loot:[{id:'ring',x:9,y:4}]};
-const spells=['elemente-feuerball','verzauberung-licht','elemente-mitternachtsoel','erkenntnis-magie-entdecken','elemente-sturmwand','elementarismus-erdgriff'].map(id=>createCatalogSpell(id));
+const spells=['elemente-feuerball','verzauberung-licht','elemente-mitternachtsoel','erkenntnis-magie-entdecken',
+  'elemente-sturmwand','elementarismus-erdgriff','elementarismus-flutstoss','elementarismus-donnerstoss'].map(id=>createCatalogSpell(id));
 page.setDefaultTimeout(6400);
 console.log(preview.output);
 try {
@@ -48,6 +50,8 @@ try {
       getAvailableCommentCharacterById:id=>people.find(actor=>actor.id===id),
       testStart:()=>{history[0].combatEncounter=encounter;mount()},
       testAffected:()=>segments[3].combatTargetIds,
+      attackIntent:()=>segments[2].combatIntent,
+      moveWolf:y=>{map.tokens[1].y=y;mount()},
       testTemplate:id=>{
         const spell=spells.find(s=>s.id===id);
         segments.splice(0,segments.length,{id:'area',kind:'spell',mechanicMode:'magic',actorId:'a',
@@ -56,6 +60,7 @@ try {
       },
       circumstance:()=>segments[0].combatCircumstance,
       clarify:()=>segments[0].combatClarify,
+      selectedPush:()=>segments[0].combatSpellChoice,
       templateOrder:()=>({order:segments[0].battlefieldOrder,ids:segments[0].combatTargetIds}),
       testLight:()=>{
         segments.splice(2,2,{id:'light',kind:'spell',mechanicMode:'magic',actorId:'a',text:'Licht!',combatActionId:'spell:verzauberung-licht',combatCastLevel:0,combatTargetIds:[],durationSeconds:2},
@@ -87,8 +92,37 @@ try {
   console.log('Zeitablauf und Beute OK');
   const picker=q('[data-segment-id="three"] select[data-combat-input="targetId"]');
   assert.ok(await picker.count());
+  const intent=q('[data-segment-id="three"] select[data-combat-input="intent"]');
+  assert.equal(await intent.inputValue(),'regular');
+  await intent.selectOption('incapacitate');
+  assert.equal(await page.evaluate(()=>attackIntent()),'incapacitate');
+  await picker.selectOption('');
+  assert.equal(await intent.inputValue(),'incapacitate');
+  await intent.scrollIntoViewIfNeeded();
+  await preview.capture('absicht');
+  await page.evaluate(()=>moveWolf(9));
   await q('[data-segment-id="four"] [data-combat-controller-action="confirm-payment"]').click();
-  await cell(13,4).click();
+  // Same visible impact, an empty area first and an unseen creature next.
+  async function appearance() {
+    await cell(13,4).click();
+    assert.ok(await button('apply').isDisabled());
+    await cell(11,4).click();
+    assert.ok(await button('apply').isEnabled());
+    const aimed=await q('[data-bf-stats]').innerText();
+    const highlighted=await page.locator('.bf-cell.target').count();
+    await q('.bf-dialog [data-bf-tool="walk"]').click();
+    const walk=await q('[data-bf-stats]').innerText();
+    await button('apply').click();
+    return {aimed,highlighted,walk,card:await q('[data-segment-id="four"]').innerText()};
+  }
+  const empty=await appearance();
+  assert.deepEqual(await page.evaluate(()=>testAffected()),['a']);
+  await q('[data-segment-id="four"] [data-bf-discard]').click();
+  await page.evaluate(()=>moveWolf(4));
+  await q('[data-segment-id="four"] [data-bf-open]').click();
+  const hidden=await appearance();
+  assert.deepEqual(hidden,empty);
+  await q('[data-segment-id="four"] [data-bf-open]').click();
   await preview.capture('01-ziel');
   const aimed=await q('[data-bf-stats]').innerText();
   await q('.bf-dialog [data-bf-tool="walk"]').click();
@@ -114,7 +148,7 @@ try {
   for (const [id,xs,proof,mobile] of [
     ['elemente-mitternachtsoel',[9],'04-oel',false],
     ['erkenntnis-magie-entdecken',[8],'05-kegel',true],
-    ['elemente-sturmwand',[7,12],'06-streifen',false]
+    ['elemente-sturmwand',[7,11],'06-streifen',false]
   ]) {
     await page.setViewportSize(mobile?{width:390,height:844}:{width:1440,height:940});
     await page.evaluate(id=>testTemplate(id),id);
@@ -144,6 +178,33 @@ try {
     await preview.capture('erdgriff-'+width);
     await q('.combat-preview-values summary').click();
     assert.ok(await q('.combat-preview-values .combat-action-values').isVisible());
+    await page.evaluate(()=>testTemplate('elementarismus-flutstoss'));
+    const push=q('[data-combat-input="spellPush"]');
+    assert.equal(await push.inputValue(),'0');
+    assert.equal(await push.getAttribute('max'),'3');
+    await q('[data-segment-id="area"] [data-combat-controller-action="confirm-payment"]').click();
+    await cell(8,4).click();
+    assert.ok(await button('apply').isDisabled());
+    await cell(10,4).click();
+    assert.ok(await button('apply').isEnabled());
+    assert.doesNotMatch(await q('.bf-dialog').innerText(),/Schattenwolf/);
+    await preview.capture('flutstoss-karte-'+width);
+    await button('apply').click();
+    const fact=q('[data-combat-input="spellFact"]');
+    await fact.check();
+    await push.fill('2.5');
+    await push.blur();
+    assert.equal(await page.evaluate(()=>selectedPush()),'2.5');
+    assert.ok(await fact.isChecked());
+    const {ids,order}=await page.evaluate(()=>templateOrder());
+    assert.deepEqual(ids,['b']);
+    assert.deepEqual([order.aim.x,order.additionalAims[0].x],[8,10]);
+    assert.doesNotMatch(await q('[data-segment-id="area"]').innerText(),/Schattenwolf/);
+    await push.evaluate(el=>el.scrollIntoView({block:'center'}));
+    await preview.capture('flutstoss-beitrag-'+width);
+    await page.evaluate(()=>testTemplate('elementarismus-donnerstoss'));
+    assert.equal(await push.getAttribute('max'),'1.5');
+    assert.equal(await push.inputValue(),'0');
   }
   console.log('Öl, Sichtkegel und Streifen in der Zauberblase OK');
   for (const width of [1440,390]) {
@@ -159,13 +220,14 @@ try {
       const root=document.getElementById('result-preview') || document.querySelector('[data-segment-id="area"]').parentElement;
       root.id='result-preview';
       const segment={kind:'spell',commentKind:'spell',characterId:'a',charName:'Wache',text:'Ich werfe die Flammenkugel in den Gang.',
-        combatAction:{circumstance:'Steinerner Boden',clarify:true},combatResolution:hidden,
+        combatAction:{intent:'incapacitate',circumstance:'Steinerner Boden',clarify:true},combatResolution:hidden,
         combatResolutions:[hidden,visible],battlefieldOrder:{aim:{x:8,y:4}}};
       root.innerHTML=renderCommentBubble({id:'area-result',characterId:'a',charName:'Wache',
         serverValidatedMechanics:true,battlefield:map,battlefieldMoves:[],commentSegments:[segment]},0);
       root.scrollTop=0;
       return root.innerText;
     },map);
+    assert.match(report,/Absicht · Kampfunfähig machen/);
     assert.match(report,/Zusatzwirkung offen · Steinerner Boden/);
     assert.match(report,/Wächter · Treffer/);
     assert.match(report,/8 TP verloren/);

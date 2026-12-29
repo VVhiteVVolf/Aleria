@@ -7,8 +7,8 @@ import { canExploreAs } from '../modules/battlefield/field-explorer-access.js';
 const actor = {characterId:'enid'};
 const key = {id:'key',x:3,y:4};
 const items = new Map([['key',{available:true,item:{name:'Schlüssel'}}]]);
-const entry = (map, actorId='enid') => ({serverValidatedMechanics:true, battlefield:map,
-  fieldExploration:{validatedBy:'commitSceneElement',participant:{actorId}}});
+const entry = (map, actorId='enid',perception='normal') => ({serverValidatedMechanics:true, battlefield:map,
+  fieldExploration:{validatedBy:'commitSceneElement',participant:{actorId},perception}});
 const choices = target => interactionChoices(target).map(c => c.action);
 const options = {actor,items,includeMemory:true};
 function scene() {
@@ -75,6 +75,21 @@ test('No signal for hidden traps, closed contents, manual objects or a different
   assert.deepEqual(choices(results[0]),['speech','interact','fixture']);
   map.fixtures[0].on=true;
   assert.ok(fieldDiscoveries({...options,map,history}).some(t=>t.id==='key'));
+});
+
+test('Historical discoveries use the confirmed senses, never a later ability or an unknown profile',()=>{
+  const past={...scene(),ambient:'dark',fog:'party'};
+  past.loot[0].x=5;
+  const map=structuredClone(past);
+  map.tokens[0].x=9;
+  map.objects.push({kind:'wall',x:7,y:4});
+  const find=(perception,nightVision)=>fieldDiscoveries({...options,map,actor:{...actor,nightVision},
+    history:[entry(past,'enid',perception)]});
+  for(const sense of ['normal','blind',null])assert.deepEqual(find(sense,true),[]);
+  assert.equal(find('night',false)[0].remembered,true);
+  past.visions=[{id:'enid',seconds:5}];
+  assert.equal(find('normal',false)[0].remembered,true);
+  assert.deepEqual(find('blind',false),[]);
 });
 
 test('Plain items and an authored check offer different bubbles. Talking never carries a check.', () => {

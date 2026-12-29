@@ -95,7 +95,7 @@ const commentSectionEditor = (() => {
     return _selectedCharId === actorId;
   }
 
-  function fieldSection({ action, name, sceneItemId, challenge, skillId, actorId }) {
+  function fieldSection({ action, name, sceneItemId, challenge, skillId, actorId, telekinesis }) {
     if (action === 'challenge') {
       const settings = window.AleriaSkillChecks?.getChallengeAttemptSettings?.(challenge, skillId);
       if (!settings || settings.actorId && settings.actorId !== actorId) return null;
@@ -106,7 +106,7 @@ const commentSectionEditor = (() => {
     const text = { pickup: 'Hebt ' + name + ' auf.', use: 'Benutzt ' + name + '.', consume: 'Verbraucht ' + name + '.' };
     return Object.assign(createSegment(action === 'consume' ? 'consume' : 'interact'), {
       text: text[action], inventorySource: 'scene', sceneItemId,
-      inventoryOperation: action === 'pickup' ? 'pickup' : 'use', inventoryPaymentResource: ''
+      inventoryOperation: action === 'pickup' ? 'pickup' : 'use', inventoryPaymentResource: telekinesis ? 'action' : ''
     });
   }
 

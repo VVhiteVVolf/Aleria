@@ -91,6 +91,32 @@ async function check(width,height){
     assert.equal(await prop('metresPerHex'),scale);
     if(width>900){
       await click('planning');
+      await p.locator('#library [data-tool=height]').click();
+      await canvas.click({position:{x,y}});
+      await click('walk');
+      for(const [tool,offset] of [['start',-140],['enemy',140]]){
+        await act(tool);
+        await canvas.click({position:{x:start.x+offset,y:start.y}});
+      }
+      await p.locator('[data-walk-setting=weapon]').selectOption('bow');
+      await act('aim');
+      await canvas.click({position:{x:start.x+140,y:start.y}});
+      assert.match(await p.locator('[data-result]').innerText(),/Geländekante/);
+      await grab('hoehenkante');
+      await click('walk');
+      await p.locator('input[type=range][data-prop=size]').fill('0.1');
+      await click('walk');
+      assert.match(await p.locator('#toast').innerText(),/keine Feldmitte/);
+      await grab('warnung');
+      await click('walk');
+      await click('export');
+      assert.match(await p.locator('.export-warnings').innerText(),/keine Feldmitte/);
+      await grab('export');
+      const [download]=await Promise.all([p.waitForEvent('download'),click('terrainJson')]);
+      const data=[];
+      for await(const chunk of await download.createReadStream())data.push(chunk);
+      assert.deepEqual(JSON.parse(Buffer.concat(data)).heights,[]);
+      await click('delete');
       for(const [type,offset] of [['party',-80],['enemy',80],['occluder',0]]){
         await p.locator('#library [data-tool='+type+']').click();
         await canvas.click({position:{x:x+offset,y}});

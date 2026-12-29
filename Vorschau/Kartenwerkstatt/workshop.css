@@ -163,6 +163,9 @@ dialog .wide,dialog .columns,.custom{margin-top:14px}
 #results button{justify-content:space-between;border-width:0 0 1px}
 .custom{gap:6px}
 .custom button{background:#3e352c;color:var(--gold)}
+.export-warnings{margin-block:12px;padding:10px 12px;color:#ffdc9b;background:#382d23;border:1px solid #947249;border-radius:6px}
+.export-warnings summary{cursor:pointer;font-weight:600}
+.export-warnings ul{margin:8px 0 0;padding-inline-start:18px;max-height:18dvh;overflow:auto;line-height:1.45}
 #toast{position:fixed;pointer-events:none;bottom:54px;left:50%;transform:translateX(-50%);background:#242329;color:#ffe9bf;border:1px solid #947249;box-shadow:0 6px 20px #0007;padding:12px 18px;border-radius:8px;z-index:10;max-width:90vw}
 @media(max-width:1110px){
   .layout{grid-template-columns:227px minmax(0,1fr) 245px}

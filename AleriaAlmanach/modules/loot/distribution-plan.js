@@ -9,6 +9,10 @@ export function createDistributionPlan(rows) {
       if (!sources.has(id) || !receiverId || !Number.isSafeInteger(quantity) || quantity <= 0 || quantity > remaining(id)) {
         throw Error('Bitte eine verfügbare Menge und eine Figur wählen.');
       }
+      const receivers = sources.get(id).receivers;
+      if (receivers && !receivers.includes(receiverId)) {
+        throw Error('Diese Figur steht zu weit weg oder der Zugriff ist versperrt. Geh zum Fund und lade die Beute neu.');
+      }
       const line = lines.find(line => line.id === id && line.receiverId === receiverId);
       if (line) line.quantity += quantity;
       else lines.push({id,receiverId,quantity});

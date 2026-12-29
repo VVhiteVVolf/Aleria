@@ -179,7 +179,7 @@ test('Alle Hexmittelpunkte und die Kartenränder verwenden das Kampfraster',()=>
   assert.deepEqual(fieldPoint(m,{x:0,y:0}),{x:0,y:0});
 });
 test('Schalter, Brenndauer und Rohwerte gelten pro Quelle, auch auf demselben Hex',()=>{
-  const m={...fresh(),movement:'hex'},torch=makeItem('torch',.5,.5,{seconds:6,radius:14}),lantern=makeItem('lantern',.5,.5,{on:false});
+  const m={...fresh(),movement:'hex'},torch=makeItem('torch',.5,.5,{seconds:6,radius:14}),lantern=makeItem('lantern',.5,.5,{on:false,seconds:6});
   m.items.push(torch,lantern,makeItem('brazier',.5,.5,{hidden:true}));
   const {field,bindings}=checkedProjection(m);
   assert.equal(bindings.length,2);
@@ -193,8 +193,10 @@ test('Schalter, Brenndauer und Rohwerte gelten pro Quelle, auch auf demselben He
   assert.equal(field.lights.length,2);
   tickLights(field,6);
   assert.equal(field.lights.length,1);
-  assert.equal(field.lights[0].owner,'stamp:'+lantern.id);
-  placeFieldLight(field,lantern,false);
+  assert.equal(field.lights[0].owner,'stamp:'+torch.id);
+  assert.equal(field.lights[0].seconds,0);
+  assert.equal(bindings.find(b=>b.id===torch.id).seconds,0);
+  placeFieldLight(field,torch,false);
   assert.equal(lightField(field).at({x,y}),'dark');
 });
 test('Freie Karte prüft Fackellicht und Deckung an der genauen Position nach dem Übertragen',()=>{

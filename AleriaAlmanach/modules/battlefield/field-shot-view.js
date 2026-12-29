@@ -9,7 +9,7 @@ const shift=(p,delta,k)=>({ x:p.x+delta.x*k,y:p.y+delta.y*k });
 const move=p=>'translate('+p.x+' '+p.y+')';
 
 function marker(shot,end,map) {
-  if (shot.obstacle || shot.mode==='range') {
+  if (shot.mode==='blocked' || shot.mode==='range') {
     const key=shot.obstacle ? 'data-bf-obstacle="'+cellKey(shot.obstacle)+'"' : '';
     return `<g transform="${move(end)}" ${key} class="bf-shot-stop">
       <circle r=".235"/><path d="M-.095 -.095 .095 .095 M-.095 .095 .095 -.095"/></g>`;
@@ -33,7 +33,7 @@ function trajectory(shot,map) {
   const start=shift(a,delta,.42/length);
   const stop=shift(a,delta,Math.min(fraction,1-.48/length));
   const shaft=fraction*length>.42 ? line(start,stop,'bf-shot-rim')+line(start,stop,'bf-shot-ray') : '';
-  const pointed=!blocked && shot.mode!=='range' && length>1.3;
+  const pointed=shot.mode!=='blocked' && shot.mode!=='range' && length>1.3;
   const head=pointed ? `<path class="bf-shot-arrow" d="M0 0l-.26 -.115.07 .115-.07 .115Z" transform="${move(stop)} rotate(${Math.atan2(delta.y,delta.x)*180/Math.PI})"/>` : '';
   return shaft+head+`<g class="bf-shot-reticle" transform="${move(b)}">
     <path d="${reticle}" class="bf-shot-rim"/><path d="${reticle}" class="bf-shot-ray"/></g>`+marker(shot,mark,map);

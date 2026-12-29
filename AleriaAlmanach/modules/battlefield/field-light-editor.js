@@ -21,7 +21,7 @@ export const lightTools = map => `
     <h4>Lichtquellen</h4>${beamTools()}
     <div class="bf-tools">${lamps.map(k=>button('lamp-'+k,lightIcon(k)+LIGHT_SOURCES[k].label)).join('')}${button('lamp-erase','Quelle löschen')}</div>
     <label class="bf-anchor"><input type="checkbox" data-bf-edit="attach" checked> Mit der Figur bewegen</label>
-    <small>Figur oder Boden antippen. Die Fackel brennt eine Stunde. Quellen ändern kein Inventar.</small>
+    <small>Figur oder Boden antippen. Die Fackel brennt bis zum Löschen. Quellen ändern kein Inventar.</small>
     <h4>Versteck</h4>
     <div class="bf-tools">${button('hide','Verbergen')}${button('reveal','Aufdecken')}</div>
     <small>Nur auf dunklen Feldern. Als Spielleitung kannst du einen gelungenen Versuch hier nachtragen.</small>

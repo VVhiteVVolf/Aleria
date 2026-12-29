@@ -18,6 +18,7 @@ import { bindTargetPortraitFallback, optionLabel, renderSelectedTargetPortraits,
 import { renderCombatWeaponGrip } from './combat-weapon-grip-view.js';
 import { spellDelivery, factTargets } from '../combat-spell-delivery.js';
 import { isSelfTargetAction } from '../combat-action-targeting.js';
+import { needsImplicitCombatDamage } from '../combat-effect-model.js';
 import { renderCounterConsequences } from './combat-counter-view.js?v=20261218-oekonomie-v1';
 import { getStoredCriticalConsequences, getAttackSequenceOutcome } from '../combat-resolution-tree.js';
 import { summarizeRuleEffects } from './combat-rule-presentation.js';
@@ -48,7 +49,7 @@ function renderRuleOption(option, segmentId) {
   </div>`;
 }
 
-export function mountCombatComposer({ card, segment, actor, freeEquipment = false, fieldActive = false, fieldArea = false, rollModes = null, targets = [], ruleOptions = [], actorReady = false, actorProblem = '', payment = null, paymentOptions = [], paymentConfirmed = false, auraPaymentAvailable = false } = {}) {
+export function mountCombatComposer({ card, segment, actor, freeEquipment = false, fieldActive = false, fieldArea = false, indicated, rollModes = null, targets = [], ruleOptions = [], actorReady = false, actorProblem = '', payment = null, paymentOptions = [], paymentConfirmed = false, auraPaymentAvailable = false } = {}) {
   if (!card) return;
   const previousComposer = card.querySelector('[data-combat-composer]');
   const viewState = captureComposerViewState(previousComposer);
@@ -71,8 +72,9 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
 
   const selectedTargetId = String(segment?.combatTargetId || '');
   const selectedTargetIds = new Set((segment?.combatTargetIds || [selectedTargetId]).map(String).filter(Boolean));
-  const protectedTargets = targets.filter(t=>selectedTargetIds.has(t.characterId) && t.godMode);
-  const guaranteed = targets.some(t=>selectedTargetIds.has(t.characterId) && t.hitChance?.godModeHit);
+  const shown = fieldArea && indicated ? new Set(indicated) : selectedTargetIds;
+  const protectedTargets = targets.filter(t=>shown.has(t.characterId) && t.godMode);
+  const guaranteed = targets.some(t=>shown.has(t.characterId) && t.hitChance?.godModeHit);
   const selectedActionId = String(actor.selectedAction?.id || actor.profileActionId || segment?.combatActionId || '');
   const segmentKind = String(segment?.kind || 'combataction');
   const magic = isMagicSegmentKind(segmentKind);
@@ -103,6 +105,17 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
     return `<option value="${level}"${level === selectedCastLevel ? ' selected' : ''}${disabled ? ' disabled' : ''}>${escapeHtml(getSpellLevelLabel(level))}${level > Number(spellAction.spellLevel) ? ' · höherstufig' : ''}${disabled ? ' · nicht freigeschaltet' : ''}</option>`;
   }).join('') : '';
   const composerLabel = segmentKind === 'spell' ? 'Zauberhandlung' : (segmentKind === 'prayer' ? 'Gebetshandlung' : (segmentKind === 'song' ? 'Gesangshandlung' : 'Kampfhandlung'));
+  const action = actor.selectedAction;
+  const damaging = action && !isSelfTargetAction(action) && !action.nonDamaging && (
+    action.effects?.some(e=>e.type === 'damage' && e.target !== 'self') ||
+    action.formula && needsImplicitCombatDamage(action,action.kind));
+  const intent = damaging ? `<label>Absicht
+    <select data-combat-input="intent" aria-label="Absicht">
+      <option value="regular">Regulär</option>
+      <option value="incapacitate"${segment.combatIntent === 'incapacitate' ? ' selected' : ''}>Kampfunfähig machen</option>
+    </select>
+    <small>Gilt für diesen Angriff. Über die Folgen bei 0 TP entscheidet ihr.</small>
+  </label>` : '';
   const basic = ['base','torch'].includes(actor.selectedAction?.kind);
   const automatic = basic && actor.selectedAction?.nonDamaging;
   const actionFieldLabel = basic ? 'Handlung' : equipmentSwitch ? 'Waffenwechsel' : (segmentKind === 'spell' ? 'Zauber' : (segmentKind === 'prayer' ? 'Gebet' : (segmentKind === 'song' ? 'Gesang' : 'Angriff')));
@@ -122,6 +135,10 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
   });
   const delivery = spellDelivery(actor.selectedAction);
   const choices = actor.selectedAction?.choices || [];
+  const pushOption = delivery?.maxPush ? `<label>Rückstoß (m)
+    <input type="number" inputmode="decimal" min="0" max="${delivery.maxPush}" step="any"
+      data-combat-input="spellPush" value="${escapeHtml(segment.combatSpellChoice || '0')}">
+    <small>0 bis ${String(delivery.maxPush).replace('.',',')} m bei misslungener Rettung. Hindernisse bremsen den Schub.</small></label>` : '';
   const spellOptions = choices.length ? `<label>${delivery.mode === 'shadow' ? 'Nachgeahmter Angriff' : 'Schadensart'}
     <select data-combat-input="spellChoice">${choices.map(c=>'<option value="' + escapeHtml(c.value) + '"' +
       (actor.selectedAction.choice === c.value ? ' selected' : '') + '>' + escapeHtml(c.label) + '</option>').join('')}</select>
@@ -180,6 +197,8 @@ export function mountCombatComposer({ card, segment, actor, freeEquipment = fals
       ${equipmentSwitch || automatic || guaranteed ? '' : renderAutomaticRollMode(rollModes || [...getActiveRollModes(actor), actor.forcedRollMode], { resolutionMode: actor.actionResolutionMode })}
       ${fieldActive || isSelfTargetAction(actor.selectedAction) ? '' : `<label>Zielabstand (m)<input type="number" min="0" max="9999" step="any" placeholder="Unbekannt" data-combat-input="distanceMeters" value="${escapeHtml(segment.combatDistanceMeters ?? '')}"></label>`}
       ${!magic && !equipmentSwitch ? renderCombatWeaponGrip(actor) : ''}
+      ${pushOption}
+      ${intent}
       </div>
     </div>
     ${actor.selectedAction?.kind === 'wait' ? '<p class="combat-action-notice" data-combat-wait-guidance>Abwarten lässt den Beitrag verstreichen. Eine kurze Beschreibung des Zustands genügt; du musst keine bewusste Handlung erfinden.</p>' : ''}

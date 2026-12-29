@@ -26,20 +26,19 @@ function torchChoice(stock) {
   if (!stock.length) return '';
   const held = stock.find(t=>t.hand);
   const options = stock.flatMap(t => {
-    const status = t.lit ? 'brennt' : t.seconds ? 'aus' : 'abgebrannt';
+    const status = t.lit ? 'brennt' : 'aus';
     const name = (stock.length === 1 ? 'Fackel' : t.item.name || 'Fackel') + (t.quantity>1 ? ' × ' + t.quantity : '');
     return ['left','right'].map(hand => `<option value="${hand}:${escape(t.id)}"${t.hand===hand?' selected':''}>${hand==='left'?'Links':'Rechts'} · ${escape(name)} · ${status}</option>`);
   });
   const image = resolveCombatImageSource(characterIconThumbnail(combatActionArt('torch:hand')));
   const hint = !held ? 'In der anderen Hand kannst du eine Einhandwaffe führen.' :
-    held.seconds ? 'Restzeit ' + Math.floor(held.seconds/60) + ' min ' + held.seconds%60 + ' s · Verstauen löscht die Flamme.' :
-      held.quantity>1 ? 'Abgebrannt. Beim Entzünden nimmst du eine frische Fackel.' : 'Abgebrannt. Du kannst diese Fackel verstauen.';
+    held.lit ? 'Verstauen löscht die Flamme.' : 'Mit „Fackel entzünden“ kannst du sie anstecken.';
   return `<label class="combat-offhand-choice"><img src="${escape(image)}" width="32" height="32" alt="">Fackel<select data-combat-loadout="torch"><option value="">Verstaut</option>${options.join('')}</select></label>
     <small class="combat-loadout-hint">${hint}</small>`;
 }
 
 export function renderWeaponLoadout(actor = {}, { freeEquipment = false, requestedLoadout = null } = {}) {
-  const stock = torchItems(actor.inventory,actor.torchClock);
+  const stock = torchItems(actor.inventory,actor.torchScene);
   if (!stock.length && !(actor.actions || []).some(action => action.kind === 'equipment-switch')) return '';
   const loadout = actor.weaponLoadout || getCombatWeaponLoadout(actor);
   const weapons = (actor.weapons || []).filter(weapon => weapon.name);

@@ -51,7 +51,7 @@ export function sessionDialog(threadId,map){
       (eventButtons?'<h3>Ereignisse und Herausforderungen</h3><div class="bf-object-list">'+eventButtons+'</div>':'')+
       (state.allowed&&map?.enabled?'<h3>Objekte steuern</h3><div class="bf-object-list">'+(map.fixtures||[]).map(o=>command('fixture-'+o.id,positionLabel(map,o)+' · '+esc(fixtureLabel(o)))).join('')+'</div>'+
         '<label>Quellsitzung einer verbundenen Ebene<input type="text" data-from placeholder="Sitzungskennung"></label>'+command('receive','Offene Schaltungen übernehmen')+
-        (map.tokens.length?'<label>Nach dem Kartenwechsel im Modul<select data-carrier>'+map.tokens.map(t=>'<option value="'+esc(t.id)+'">'+esc(t.name)+'</option>').join('')+'</select></label>'+command('torch','Handfackel mit Restzeit übernehmen'):''):'');
+        (map.tokens.length?'<label>Nach dem Kartenwechsel im Modul<select data-carrier>'+map.tokens.map(t=>'<option value="'+esc(t.id)+'">'+esc(t.name)+'</option>').join('')+'</select></label>'+command('torch','Brennende Handfackel übernehmen'):''):'');
   }
   let busy=false;
   root.addEventListener('click',async e=>{

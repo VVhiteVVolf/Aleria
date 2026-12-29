@@ -1,5 +1,5 @@
 import {grantNightVision} from './field-vision.js';
-import { point, tokenAt, tokenFor } from './field-geometry.js';
+import { groundAt, point, tokenAt, tokenFor } from './field-geometry.js';
 import { LIGHT_SOURCES, setSource } from './field-light.js';
 import { isHideAction, hideInShadow, revealInLight } from './field-concealment.js';
 
@@ -29,9 +29,10 @@ export function placeSpellLight(map,info) {
 }
 
 // Item-backed lights move between carriers and hexes. Authored scenery stays independent.
-export function moveTorchLight(map,actorId,{owner,seconds,...position}) {
+export function moveTorchLight(map,actorId,{owner,...position}) {
   map.lights = map.lights.filter(s => s.kind !== 'torch' || s.carrier !== actorId || s.owner !== 'held-torch');
-  if (seconds > 0) setSource(map,'torch',{...position,seconds},owner || 'held-torch');
+  if (!position.carrier && (position.x == null || groundAt(map,position)==='wet')) return null;
+  setSource(map,'torch',position,owner || 'held-torch');
   return LIGHT_SOURCES.torch;
 }
 

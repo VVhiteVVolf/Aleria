@@ -110,6 +110,10 @@ function applyFixtures(map,info,action) {
   }
   if (!['elemente-regen','schwarze-magie-blutregen','elemente-druckspitze'].includes(info.spec.id)) return;
   const keys = new Set((info.area || areaCells(map,info.spec,info.from,info.aim)).map(cellKey));
+  // A thrown torch is a loose find, without a fixture. Dousing it removes
+  // only its light. The item stays available for a subsequent pickup.
+  if (map.lights?.length) map.lights=map.lights.filter(source =>
+    source.kind!=='torch' || source.carrier || !source.owner?.startsWith('torch:') || !keys.has(cellKey(source)));
   for (const o of map.fixtures || []) {
     if (o.kind==='light' && o.on && ['torch','fire'].includes(o.source) && keys.has(cellKey(o))) setFixture(map,o,false);
   }

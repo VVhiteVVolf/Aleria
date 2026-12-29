@@ -7,7 +7,8 @@ import { createHash } from 'node:crypto';
 import { HttpsError } from 'firebase-functions/v2/https';
 import { FieldValue } from 'firebase-admin/firestore';
 import {firstFixture,arrival} from '../generated/battlefield/field-fixtures.js';
-import {rememberSight,concealedStop} from '../generated/battlefield/field-fog.js';
+import {rememberSight,concealedStop,observers,preparePartySight} from '../generated/battlefield/field-fog.js';
+import {perception} from '../generated/battlefield/field-vision.js';
 import {sessionAccess} from './field-session.js';
 import { fieldFromHistory, staleField } from '../generated/battlefield/field-state.js';
 import { inBounds, tokenFor } from '../generated/battlefield/field-geometry.js';
@@ -48,11 +49,15 @@ async function readExplorer(database, transaction, history, map, actorId, enteri
     reject('Für den Eintritt benötigst du eine eigene Charakterakte.');
   }
   const needed = new Set([actorId]);
+  if (!entering && map.fog==='party') {
+    for (const token of observers(map,actorId)) if (!token.id.includes('/')) needed.add(token.id);
+  }
   if (map.movement === 'free' && !entering) {
     for (const token of map.tokens) if (!token.extra) needed.add(token.id);
   }
   const records = await readParticipantProfiles(database, transaction, history, [...needed].map(describe));
   const profiles = new Map(records.map(row => [row.actorId, row]));
+  preparePartySight(map,id=>profiles.get(id)?.profile);
   if (!entering) syncRiders(map, id => profiles.get(id)?.profile);
   const actor = profiles.get(actorId);
   if (!actor) reject('Der Figur fehlt eine gültige Akte.');
@@ -110,7 +115,7 @@ export async function recordExploration(database, entryId, actorId, input, auth,
     const {move, exposure} = entering ? {} : walk(map, actor, path, fields);
     const impact = exposure ? recordExposure(transaction,actor,move,exposure,ref.id,now) : {};
     transaction.create(ref,{entryId,...impact,battlefield,...(move ? {battlefieldMoves:[move]} : {}),
-      fieldExploration:{validatedBy:'commitSceneElement',fingerprint,participant:descriptor,...(entering ? {action:'enter-field'} : {})},
+      fieldExploration:{validatedBy:'commitSceneElement',fingerprint,participant:descriptor,perception:perception(actor.profile),...(entering ? {action:'enter-field'} : {})},
       charName:actor.name, characterId:'', narrator:true, text:actor.name+(entering ? ' betritt die Karte.' : ' erkundet die Umgebung.'),
       commentMode:'battlefield',commentKind:'battlefield',commentSegments:null,
       serverValidatedMechanics:true,mechanicalAudit:true,createdBy:auth.uid,

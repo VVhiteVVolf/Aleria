@@ -1,6 +1,9 @@
-import {epsilon,length,along,traceShot,exitPoint} from './clearance.mjs';
-import {surfaceAt} from './terrain.mjs';
+import {epsilon,length,along,exitPoint,projection} from './clearance.mjs';
 import {weapons} from './options.mjs';
+import {inTemplate,measureAim,areaAimError} from '../../../AleriaAlmanach/modules/battlefield/field-actions.js';
+import {metricPoint,onMap} from '../../../AleriaAlmanach/modules/battlefield/field-hex.js';
+import {sight,sightObstacle} from '../../../AleriaAlmanach/modules/battlefield/field-geometry.js';
+import {personalSight} from '../../../AleriaAlmanach/modules/battlefield/field-fog.js';
 
 export const enemyRadius=.5;
 export function contactRange(config,enemy=false){
@@ -26,29 +29,32 @@ export function reaction(world,points,enemy,config){
   const r=contactRange(config,true);
   for(let i=1;i<points.length;i++){
     const p=exitPoint(points[i-1],points[i],enemy,r);
-    if(p&&!traceShot(world.obstacles,enemy,p).blocked)return p;
+    if(p&&!sight(world.field,onMap(world.field,enemy),onMap(world.field,p)).blocked)return p;
   }
 }
 
+// The probe has no party and sees with ordinary eyes, even under work lights.
+export function trialAim(field,from,to,spec){
+  const check=measureAim(field,spec,from,to);
+  const {ray,beyond}=check;
+  const eyes=(spec.requiresSight||field.fog==='party'||field.fog==='personal')&&
+    personalSight({...field,tokens:[{...from,id:'probe'}]},'probe',{characterId:'probe'});
+  const error=spec.shape!=='single'?areaAimError(field,from,spec,to,eyes):
+    ray.blocked?'Sichtlinie blockiert · '+sightObstacle(ray.obstacle,field):
+      beyond?'Außer Reichweite':eyes&&!eyes.sees(to)?'Ziel außer Sicht':'';
+  return {...check,error};
+}
+
 export function aimAt(world,from,to,config,enemy){
-  const weapon=weapons[config.weapon];
-  const distance=length(from,to),radius=weapon.radius||0;
-  const reach=contactRange(config)||weapon.far||weapon.range;
-  const end=weapon.cone?along(from,to,reach/(distance||1)):to;
-  const ray=traceShot(world.obstacles,from,end);
-  const height=p=>surfaceAt(world.areas,p).z;
-  const measured=weapon.cone?reach:Math.hypot(distance,height(from)-height(to));
-  const tooFar=measured>reach+epsilon;
-  const error=weapon.cone?(distance<epsilon?'Richtung wählen':''):
-    ray.blocked?'Sichtlinie blockiert':tooFar?'Außer Reichweite':'';
+  const {field}=world;
+  const {spec,cone,radius}=weapons[config.weapon];
+  const a={...onMap(field,from),diameter:config.diameter},b=onMap(field,to);
+  const {ray,reach,required,cover,long,error}=trialAim(field,a,b,spec);
   const heading=Math.atan2(to.y-from.y,to.x-from.x);
-  const inCone=p=>{
-    const delta=Math.atan2(p.y-from.y,p.x-from.x)-heading;
-    return length(from,p)<=reach+epsilon&&Math.cos(delta)>=Math.cos(Math.atan(.5))&&
-      !traceShot(world.obstacles,from,p).blocked;
-  };
-  const inBlast=p=>length(to,p)<=radius+epsilon&&!traceShot(world.obstacles,to,p).blocked;
-  const hit=enemy&&!error&&(weapon.cone?inCone(enemy):radius?inBlast(enemy):length(enemy,to)<=enemyRadius);
-  return {from,to,end,reach,radius,ray,heading,distance:measured,hit,cone:weapon.cone,error,
-    long:!!weapon.far&&measured>weapon.range&&!tooFar,self:radius>0&&!error&&inBlast(from)};
+  const end=cone?along(from,to,reach/(length(from,to)||1)):to;
+  const affected=p=>inTemplate(spec,a,b,p,field)&&!sight(field,radius?b:a,p).blocked;
+  const hit=enemy&&!error&&(cone||radius?affected(onMap(field,enemy)):length(enemy,to)<=enemyRadius);
+  const stop=ray.blocked?along(from,to,projection(metricPoint(field,ray.obstacle),from,to)):to;
+  return {from,to,end,reach,radius,ray:{...ray,cover,end:stop},
+    heading,distance:cone?reach:required,hit,cone,error,long,self:!!radius&&!error&&affected(a)};
 }

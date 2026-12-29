@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createField,readField} from '../modules/battlefield/field-state.js';
 import {routes,stepCost,cellKey} from '../modules/battlefield/field-geometry.js';
-import {observerView,rememberSight} from '../modules/battlefield/field-fog.js';
+import {observerView,personalSight,preparePartySight,rememberSight} from '../modules/battlefield/field-fog.js';
 import {tickGround,paintSurface,spread,finishAction,surfacePreview} from '../modules/battlefield/field-surfaces.js';
 import {operateFixture,canLoot} from '../modules/battlefield/field-fixtures.js';
 import {preparedLayout,placeExplorer} from '../modules/battlefield/field-prepared.js';
@@ -19,6 +19,21 @@ test('Sight, remembered chambers, shared vision and a neutral viewer are separat
   assert.equal(observerView(map,null).sees(p(1)),false);
   map.fog='party';map.tokens[1].x=1;
   assert.equal(observerView(map,'a').sees(p(1)),true);
+});
+test('Party vision respects the actual observer and does not become personal sight or leak into storage',()=>{
+  const map={...initial(),fog:'party',ambient:'dark'};
+  const actor={characterId:'a'},ally={characterId:'b',nightVision:true};
+  const blind={...ally,temporaryConditions:[{presetId:'blinded',active:true}]};
+  const scene=JSON.stringify(map);
+  for(const [profile,visible] of [[ally,true],[blind,false],[{...ally,currentHitPoints:0},false],[null,false]]){
+    preparePartySight(map,id=>id==='a'?actor:profile);
+    assert.equal(observerView(map,'a',actor).sees(p(11)),visible);
+    assert.equal(personalSight(map,'a',actor).find(p(11)),false);
+    assert.equal(JSON.stringify(map),scene);
+  }
+  rememberSight(map,'b',blind,[p(6),p(7),p(8)]);
+  assert.equal(personalSight(map,'b',blind).known(p(6,5)),false);
+  assert.equal(personalSight(map,'b',blind).known(p(6)),true);
 });
 test('Permanent water survives electricity and frost, hits and misses differ',()=>{
   const map=initial();

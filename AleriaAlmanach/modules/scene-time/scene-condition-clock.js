@@ -9,7 +9,8 @@ import './scene-timeline-model.js';
 const { getArrivalTime } = globalThis.AleriaSceneTimelineModel;
 export const SCENE_CONTRIBUTION_SECONDS = 5;
 export function isConditionClockContribution(comment = {}) {
-  return !comment.sceneElementSignal && !comment.sceneElementInteraction && !comment.sceneElementDetection
+  return !['loot-claim','scene-item-event'].includes(comment.commentMode)
+    && !comment.sceneElementSignal && !comment.sceneElementInteraction && !comment.sceneElementDetection
     && !getCombatPhaseEvent(comment) && !comment.combatPhaseReveal
     && !(comment.herausforderung?.elementType && comment.herausforderung.elementType !== 'challenge')
     && !isSilentSceneRegeneration(comment) && comment.importedHistoricalMechanics !== true && (comment.serverValidatedMechanics === true || comment.serverCommitted === true);

@@ -6,7 +6,7 @@ import {isRegion,isEntrance,insideRegion} from './terrain.mjs';
 import { dimensions, eachHex, fieldPoint, imagePosition, rayCells, snapToHex } from '../../AleriaAlmanach/modules/battlefield/field-hex.js';
 import { coordinate } from '../../AleriaAlmanach/modules/battlefield/field-geometry.js';
 import { createField, readField, OBJECTS } from '../../AleriaAlmanach/modules/battlefield/field-state.js';
-import { lightField, LIGHT_LEVELS, LIGHT_SOURCES } from '../../AleriaAlmanach/modules/battlefield/field-light.js';
+import { lightField, LIGHT_LEVELS, LIGHT_SOURCES, lightDuration } from '../../AleriaAlmanach/modules/battlefield/field-light.js';
 import { clamp, definition, triggers } from './catalog.mjs';
 export { LIGHT_LEVELS, LIGHT_SOURCES, lightField };
 export const units = map=>dimensions(map).width*map.metresPerHex;
@@ -16,7 +16,7 @@ export function placeFieldLight(field,item,on){
   // Owner ID makes switching one fixture independent of other lights at the same hex.
   const owner='stamp:'+item.id;
   field.lights=field.lights.filter(light=>light.owner!==owner);
-  if(on&&!item.hidden)field.lights.push({...imagePosition(field,item.x,item.y),owner,kind:item.source,seconds:item.seconds,
+  if(on&&!item.hidden)field.lights.push({...imagePosition(field,item.x,item.y),owner,kind:item.source,seconds:lightDuration(item.source,item.seconds),
     ...lightShape(item.angle,bearing(item.rotation+(item.bearing??0)))});
 }
 export function projectField(map,background=''){
@@ -53,18 +53,24 @@ export function projectField(map,background=''){
     }
     if(item.source){
       placeFieldLight(field,item,item.on);
-      bindings.push({id:item.id,...point,kind:item.source,owner:'stamp:'+item.id,on:item.on,seconds:item.seconds,
+      bindings.push({id:item.id,...point,kind:item.source,owner:'stamp:'+item.id,on:item.on,seconds:lightDuration(item.source,item.seconds),
         visualRadius:item.radius,rule:LIGHT_SOURCES[item.source]});
     }
     if(isRegion(item)){
       const radius=item.size*pixelsPerMetre(map);
+      let covered=false;
       eachHex(map,(p,x,y)=>{
         const id=p.x+','+p.y;
         if(!insideRegion(item,radius,(x-item.x)*map.width,(y-item.y)*map.height))return;
+        covered=true;
         if(item.type==='shadow'&&item.power>0)zones.set(id,{...p,level:item.power<50?'dim':'dark'});
         if(item.type==='height')heights.set(id,{...p,z:item.z});
         if(item.type==='water')water.set(id,{...p,kind:'wet',seconds:0,...(item.painted?{painted:true}:{})});
       });
+      if(!covered){
+        const label={height:'Höhe',water:'Wasser',shadow:'Schatten'}[item.type];
+        warnings.push(label+' bei '+coordinate(point)+' erfasst keine Feldmitte und bleibt im Spiel wirkungslos. Fläche vergrößern oder Raster ausrichten.');
+      }
     }
     if(isEntrance(item)){
       const key=point.x+','+point.y;

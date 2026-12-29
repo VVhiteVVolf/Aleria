@@ -4,6 +4,7 @@ import { database } from './fixtures/combat-transaction-database.js';
 import { commitSceneElementOperation } from '../src/scene-elements/commit-scene-element.js';
 import { commitHerausforderungOperation } from '../src/mechanics/commit-herausforderung.js';
 import { createField, fieldFromHistory } from '../src/generated/battlefield/field-state.js';
+import { rememberedFinds } from '../src/generated/battlefield/field-sight-memory.js';
 import { distance, metricPoint, onMap } from '../src/generated/battlefield/field-hex.js';
 import { arenaSandThread, arenaPlan } from '../../../AleriaAlmanach/modules/gwynthor-arena/arena-map.js';
 import { createSceneField } from '../../../AleriaAlmanach/modules/battlefield/field-scene-templates.js';
@@ -93,6 +94,21 @@ test('The next explorer joins by the same gate without displacing an existing fi
   assert.deepEqual(map.tokens[0], saved(db, id).battlefield.tokens[0]);
   const gap = distance(map.tokens[0], map.tokens[1], map);
   assert.ok(gap >= 1 && gap <= 1.5);
+});
+
+test('A confirmed discovery is tied to actual night vision at the gate and the same placed object',async()=>{
+  for(const night of [true,false]){
+    const db=fixture({ambient:'dark',fog:'party',loot:[{id:'ring',x:5,y:6}]});
+    db.data.get('characters/a').combatProfile.nightVision=night;
+    const {id}=await enter(db,{revision:'saved',perception:'night'});
+    const receipt=saved(db,id);
+    assert.equal(receipt.fieldExploration.perception,night?'night':'normal');
+    db.data.get('characters/a').combatProfile.nightVision=!night;
+    const chart=structuredClone(receipt.battlefield);
+    assert.equal(rememberedFinds([receipt],chart,'a').has('ring'),night);
+    chart.loot[0].x++;
+    assert.equal(rememberedFinds([receipt],chart,'a').has('ring'),false);
+  }
 });
 
 test('Concurrent retries write one receipt and a stale second arrival must reload first', async () => {

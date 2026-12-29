@@ -3,11 +3,12 @@ import {freeRoutes} from './field-walk.js';
 import {isFree} from './field-hex.js';
 import {tokenAt} from './field-geometry.js';
 import {surfacePreview} from './field-surfaces.js';
-import {observerView,personalSight} from './field-fog.js';
+import {observerView,personalSight,preparePartySight} from './field-fog.js';
 import { directShot, shotPreview } from './field-shot.js';
 import { patternError } from './field-patterns.js';
 import { exitThreats } from './field-opportunity.js';
 import { areaPolicy, projectArea } from './field-targets.js';
+import { indicatedTargets } from './field-area-receipt.js';
 import { unit } from './field-hex.js';
 import { contact } from './field-reach.js';
 import { getCombatTargetSelection, combatTargetLimit, isSelfTargetAction } from '../combat/combat-action-targeting.js';
@@ -34,12 +35,13 @@ function keepConcealment(draft, current, viewer) {
 
 export function planSnapshot(map, viewer, current = map) {
   const snapshot = readField(map);
+  preparePartySight(snapshot,null,map);
   return viewer ? keepConcealment(snapshot, current, viewer) : snapshot;
 }
 
 export function describeRange(info,map,actor) {
   if (info.error) return info.error;
-  if (info.terrainOnly) return 'Nur Gelände · '+metres(info.required);
+  if (info.terrainOnly) return 'Wirkungsfläche';
   if (!visibleToken(info.target,info.from?.id,false,map,actor)) return 'Wirkungsfläche';
   const { spec, reach } = info;
   const remote = spec.delivery?.mode === 'world' ? 'In derselben Welt' : 'Unbegrenzte Entfernung';
@@ -83,11 +85,12 @@ function targetRange(map, from, state, actor) {
   const reach = spec.id === 'beschwoerung-nebelschritt' ? 9 : spec.rings ? spec.rings * unit(map) : spec.reach ?? Infinity;
   const existing = spec.pattern && aim && spec.pattern.max > 1 ? [aim,...additionalAims] : [];
   if (existing.length === spec.pattern?.max) return [];
+  if (spec.pattern?.wave && aim) return cellsIn(map,aim,spec.pattern.length,p=>!sameCell(p,aim) && !sight(map,aim,p).blocked);
   const vision = spec.requiresSight && personalSight(map,from.id,actor);
   return cellsIn(map,from,spec.rings?reach*Math.SQRT2:reach,p=>{
-    if (vision && !vision.find(p)) return false;
-    if (spec.pattern) return !patternError(map,from,spec,existing,p);
+    if (spec.pattern) return !patternError(map,from,spec,existing,p,vision);
     if (spec.delivery?.point) return !placementError(map,from,spec,p,vision);
+    if (vision && !vision.visual(p)) return false;
     return (!spec.rings || (unit(map)<=2||sameCell(from,p))&&contact(map,from,p,spec.rings)) && (spec.remote || !sight(map,from,p).blocked);
   });
 }
@@ -95,13 +98,14 @@ function targetRange(map, from, state, actor) {
 export function planView(map, state, { actor, measureFor, spent = 0, profileFor, priorTrail = [], priorDashes = 0, alreadySafe = false, exploration = false }) {
   const { selected, tool, path, aim, targetIds, spec } = state;
   const display = measureFor ? planSnapshot(map, selected) : readField(map);
+  preparePartySight(display,profileFor,map);
   if (actor) syncRiders(display,id=>id===selected ? actor : profileFor?.(id));
   const origin = tokenFor(map,selected);
   const view = { selected, actor, map: display, path, aim, targetIds, origin, area: [], range: [], paths: new Map(), info: [] };
   if (!actor) return view;
   // A preview must not publish the location of an unseen blocker by leaving a hole.
-  const vision=observerView(map,selected,actor);
-  const unobserved=display.tokens.filter(t=>t.id!==selected&&(!visibleToken(t,selected,false,map,actor)||!vision.sees(t)));
+  const vision=observerView(display,selected,actor);
+  const unobserved=display.tokens.filter(t=>t.id!==selected&&(!visibleToken(t,selected,false,display,actor)||!vision.sees(t)));
   display.tokens=display.tokens.filter(t=>!unobserved.includes(t));
   const order = { actorId: selected, revision: map.revision, path, ...(aim ? { aim } : {}) };
   if (exploration) {
@@ -132,6 +136,7 @@ export function planView(map, state, { actor, measureFor, spent = 0, profileFor,
       if (state.policy.automatic || selection.terrainOnly) state.targetIds = selection.ids;
       else state.targetIds = targetIds.filter(id=>selection.possible.some(t=>t.id===id));
       view.targetIds = state.targetIds;
+      view.indicated = indicatedTargets(display,actor,state.policy,selection,view.targetIds).map(t=>t.id);
     }
     if (state.ranged) view.shots=shotPreview(display,actor,spec);
     const approach = [...priorTrail,movement.from,...movement.path];
@@ -142,8 +147,8 @@ export function planView(map, state, { actor, measureFor, spent = 0, profileFor,
       view.surface=surfacePreview(display,first,state.action).filter(p=>seen.find(p));
       if ([TORCH.toss,TORCH.pass].includes(actor.profileActionId)) {
         const pos = actor.profileActionId === TORCH.toss ? point(order.aim) : {carrier:first.target.id};
-        const torch = heldTorch(actor.inventory,actor.torchClock);
-        if (torch?.lit) view.lightPreview=moveTorchLight(display,from.id,{...pos,seconds:torch.seconds});
+        const torch = heldTorch(actor.inventory,actor.torchScene);
+        if (torch?.lit) view.lightPreview=moveTorchLight(display,from.id,pos);
       } else if (state.policy?.point) view.lightPreview=placeSpellLight(display,first);
     }
     const centre = spec.self && spec.shape === 'circle' ? from : aim || tokenFor(display, targetIds[0]);
@@ -164,7 +169,8 @@ export function planCell(state, view, p) {
     if (spec?.pattern?.max > 1) {
       const centres = state.aim ? [state.aim,...state.additionalAims] : [];
       if (centres.length >= spec.pattern.max) throw Error('Alle Felder gewählt. Mit „Schritt zurück“ kannst du die Auswahl ändern.');
-      const error = patternError(view.map,tokenFor(view.map,state.selected),spec,centres,p);
+      const vision = spec.requiresSight && personalSight(view.map,state.selected,view.actor);
+      const error = patternError(view.map,tokenFor(view.map,state.selected),spec,centres,p,vision);
       if (error) throw Error(error);
       if (state.aim) state.additionalAims.push(point(p));
       else state.aim = point(p);

@@ -7,7 +7,7 @@ import { appendPickedUpEquipment, removeTransferredSceneEquipment } from './scen
 
 const clone = value => JSON.parse(JSON.stringify(value || {}));
 
-export function applySceneItemInteraction({ entry, actor, sourceActor, operation = 'use', paymentResource = '', usageId, definitions, recoveryDayKey = '', torchClock }) {
+export function applySceneItemInteraction({ entry, actor, sourceActor, operation = 'use', paymentResource = '', usageId, definitions, recoveryDayKey = '' }) {
   if (!entry?.available) throw new Error('Dieser Szenengegenstand ist nicht mehr verfügbar.');
   entry = { ...entry, item: materializeInventoryItem(entry.item, definitions) };
   if (!['pickup', 'use', 'consume'].includes(operation)) throw new Error('Unbekannte Gegenstandsaktion.');
@@ -20,7 +20,7 @@ export function applySceneItemInteraction({ entry, actor, sourceActor, operation
   const payment = applyCombatResourceCosts(actor.resources, costs);
   if (!payment.sufficient) throw new Error('Die Aktionskosten können nicht bezahlt werden.');
   const { inventory, sourceInventory, sourceCombatProfile, combatProfile } = operation === 'pickup'
-    ? transferScenePickup({entry, actor, sourceActor, definitions, torchClock})
+    ? transferScenePickup({entry, actor, sourceActor, definitions})
     : { inventory:clone(actor.inventory), sourceInventory:null, sourceCombatProfile:null, combatProfile:null };
   inventory.items ||= [];
   const used = operation !== 'pickup' && entry.item.definitionRef ? applyInventoryUseToInventory({ items: [storeInventoryItem(entry.item)] }, { item: entry.item, mode: operation, quantity: 1 }, { definitions, recoveryDayKey }) : null;
@@ -42,7 +42,7 @@ export function applySceneItemInteraction({ entry, actor, sourceActor, operation
 
 // Physical ownership is shared by the action-based pickup and the manual
 // distribution of a scene's remaining finds. Costs belong to the action.
-export function transferScenePickup({entry, actor, sourceActor, definitions, torchClock}) {
+export function transferScenePickup({entry, actor, sourceActor, definitions}) {
   if (!entry?.available) throw Error('Dieser Fund wurde bereits aufgenommen.');
   const inventory = clone(actor.inventory);
   inventory.items ||= [];
@@ -71,9 +71,9 @@ export function transferScenePickup({entry, actor, sourceActor, definitions, tor
     const item = { ...clone(entry.item), id: itemId, instanceId: entry.item.instanceId || itemId,
       quantity: '1', equipped: false, ownerCharacterId: actor.characterId, ownerCharacterName: actor.name };
     if (item.combatDefinition) item.equipmentLink = { kind: item.combatDefinition.kind, combatEntryId: itemId };
-    // Pickup puts an item in the pack. Extinguish it without resetting spent fuel.
-    const torch = entry.torchPoint && torchItems({items:[item]},torchClock)[0];
-    const stowed = torch ? withTorchState(item,'',torch.seconds) : item;
+    // Both pickup paths stow a torch with the flame extinguished.
+    const torch = torchItems({items:[item]})[0];
+    const stowed = torch ? withTorchState(item,'') : item;
     const picked = appendPickedUpEquipment(actor, stowed, definitions);
     inventory.items.push(picked.item);
     combatProfile = picked.combatProfile;

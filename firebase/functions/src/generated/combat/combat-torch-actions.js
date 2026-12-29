@@ -34,16 +34,14 @@ function torchAction(id,name,description,error,attackModifier = 0) {
 }
 
 export function torchActions(inventory, profile, attackModifier, fieldActive) {
-  const stock = torchItems(inventory,profile.torchClock);
+  const stock = torchItems(inventory,profile.torchScene);
   if (!stock.length) return [];
   const current = stock.find(t=>t.hand);
   const error = !current ? 'Nimm zuerst eine Fackel in die Hand.' : torchHandError(profile);
-  const spent = current && !current.seconds && current.quantity === 1;
-  const cold = error || (spent && 'Die Fackel ist abgebrannt.') || (!current.lit && 'Entzünde zuerst die Fackel.');
+  const cold = error || (!current.lit && 'Entzünde zuerst die Fackel.');
   return [
-    current?.lit ? torchAction(TORCH.snuff,'Fackel löschen','Lösche die Flamme. Die restliche Brenndauer bleibt erhalten.',error)
-      : torchAction(TORCH.light,'Fackel entzünden','3 m Licht und bis 6 m Halblicht. Eine frische Fackel brennt eine Stunde.',
-          error || (spent && 'Die Fackel ist abgebrannt.')),
+    current?.lit ? torchAction(TORCH.snuff,'Fackel löschen','Lösche die Flamme. Du kannst dieselbe Fackel wieder entzünden.',error)
+      : torchAction(TORCH.light,'Fackel entzünden','3 m Licht und bis 6 m Halblicht. Die Fackel brennt, bis sie gelöscht wird.',error),
     torchAction(TORCH.strike,'Fackelschlag','1W4 Wucht + 1W4 Feuer. Bei einem Treffer besteht eine Chance von 10 %, dass das Ziel zwei Runden lang brennt.',cold,attackModifier),
     torchAction(TORCH.toss,'Fackel werfen','Wähle ein freies Feld in höchstens 9 m Entfernung. Dort brennt die Fackel weiter und kann aufgehoben werden.',
       cold || (fieldActive === false && 'Zum Werfen auf ein Feld braucht die Szene eine aktive Kampfkarte.')),

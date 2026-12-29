@@ -5,8 +5,7 @@ import { readEntryFields, requireReadyToWalk } from '../scene-elements/scene-ele
 import { reactionDescriptors, reactionDice } from './battlefield-reactions.js';
 import { interruptedContribution } from './interrupted-contribution.js';
 import { combatTargetLimit } from '../generated/combat/combat-action-targeting.js';
-import { fieldMoveDescriptors, fieldTransaction } from './battlefield-transaction.js';
-import { torchClock } from '../generated/combat/combat-torch-inventory.js';
+import { fieldMoveDescriptors, fieldTransaction, partySightDescriptors } from './battlefield-transaction.js';
 import { prepareCombatEquipment, reserveCombatEquipment } from '../generated/combat/combat-equipment-preparation.js';
 import { normalizeCombatDistance } from '../generated/combat/combat-rule-distance.js';
 import { withClassPassivePeriods } from '../generated/classes/combat-passives/class-passive-periods.js';
@@ -15,7 +14,6 @@ import { advanceTimedCombatState } from '../generated/combat/combat-scene-effect
 import { readItemDefinitionIndex, hydrateItemRecord, prepareUniqueItemClaims } from '../items/item-definition-repository.js';
 import { transferredEquipmentProfile } from '../items/item-transfer-equipment.js';
 import { removeTransferredSceneEquipment } from '../generated/scene-items/scene-item-equipment.js';
-import { materializeInventoryItem } from '../generated/item-definitions/item-definition-resolver.js';
 import { prepareCriticalCommentLifecycle } from './critical-comment-lifecycle.js';
 import { getLatestCombatPhase, getCombatPhaseClock } from '../generated/combat-phase-counter/combat-phase-model.js';
 import { getActorsWithCombatPosts } from '../generated/combat/combat-weapon-loadout.js';
@@ -300,11 +298,16 @@ export async function commitCombatCommentOperation(request, {
     for(const entry of descriptors){
       if(['actor','target'].includes(entry.role)&&!fieldActors.has(entry.actorId))fieldActors.set(entry.actorId,entry);
     }
+    for (const observer of partySightDescriptors(trustedHistory,encounter,fieldActors,normalizePersistence)) {
+      descriptors.push(observer);
+      fieldActors.set(observer.actorId,observer);
+    }
     const uniqueRecords = new Map();
     descriptors.forEach(descriptor => {
       const key = `${descriptor.persistence.kind}:${descriptor.persistence.recordId}`;
       if (!uniqueRecords.has(key)) uniqueRecords.set(key, {
         ...descriptor.persistence,
+        observerOnly:descriptor.role==='observer',
         key,
         ref: database.collection(collectionFor(descriptor.persistence.kind)).doc(descriptor.persistence.recordId)
       });
@@ -313,24 +316,25 @@ export async function commitCombatCommentOperation(request, {
     const snapshots = await Promise.all(recordEntries.map(entry => transaction.get(entry.ref)));
     const records = new Map();
     recordEntries.forEach((entry, index) => {
+      if (entry.observerOnly && !snapshots[index].exists) return;
       if (!snapshots[index].exists) fail('not-found', `Das Profil ${entry.recordId} wurde nicht gefunden.`);
       records.set(entry.key, { ...(snapshots[index].data() || {}), id: entry.recordId, _itemHolderKind: collectionFor(entry.kind) });
     });
     const itemDefinitions = await readItemDefinitionIndex(database, transaction,
       [...records.values(), { items: [...sceneItems.values()].map(entry => entry.item) }]);
     const rawRecords = new Map(records);
-    for (const [key, record] of records) records.set(key, hydrateItemRecord(record, itemDefinitions, { requireEquipped: entries.length > 0, preserveLoadout: true }));
+    for (const [key, record] of records) records.set(key, hydrateItemRecord(record, itemDefinitions, { requireEquipped: entries.length > 0 && !uniqueRecords.get(key).observerOnly, preserveLoadout: true }));
 
     const workingStates = new Map(historyStates);
     const sceneHistory = allHistory.filter(isTrustedSceneContributionComment);
     const conditionClock = getSceneConditionClock(sceneHistory);
     const contribution = interruptedContribution(metadata.commentSegments, metadata.characterId);
-    const torchTime = torchClock(sceneHistory,entryId,contribution.segments);
     const workingInventories = new Map();
     const profileFor = actorId => {
       if (!fieldActors.has(actorId)) return null;
       const { persistence } = fieldActors.get(actorId);
       const record = records.get(`${persistence.kind}:${persistence.recordId}`);
+      if (!record) return null;
       const state = workingStates.get(actorId);
       const inventory = currentCombatInventory(record,persistence,state,workingInventories);
       const base=resolveCombatProfile(makeCharacterWithCombatState({ ...record,inventory },persistence,actorId,state),
@@ -409,11 +413,11 @@ export async function commitCombatCommentOperation(request, {
       const actorBase = resolveCombatProfile(makeCharacterWithCombatState({ ...record, inventory: currentInventory }, descriptor.persistence, descriptor.actorId, actorState), { definitions: itemDefinitions });
       const actorResources = getEffectiveCommentResources(actorBase.resources, actorState?.resources, recoveryDayKey);
       const actorProfile = applyStoredState(actorBase, { ...(actorState || {}), resources: actorResources });
+      const sceneItem = submittedUse.source === 'scene' ? sceneItems.get(submittedUse.sceneItemId) : null;
       if(field&&submittedUse.source==='scene'){
         if(record.ownerUid&&record.ownerUid!==request.auth.uid&&!fieldDirector)fail('permission-denied','Diese Figur wird von einer anderen Person geführt.');
-        field.pickup(descriptor.actorId,submittedUse.sceneItemId);
+        field.pickup(descriptor.actorId,submittedUse.sceneItemId,actorProfile,sceneItem,submittedUse,itemDefinitions);
       }
-      const sceneItem = submittedUse.source === 'scene' ? sceneItems.get(submittedUse.sceneItemId) : null;
       const sourceDescriptor = sceneItem?.sourceActorId ? descriptors.find(candidate => candidate.role === 'item-source' && candidate.actorId === sceneItem.sourceActorId) : null;
       const sourceKey = sourceDescriptor ? `${sourceDescriptor.persistence.kind}:${sourceDescriptor.persistence.recordId}` : '';
       const sourceRecord = sourceKey ? records.get(sourceKey) : null;
@@ -423,7 +427,7 @@ export async function commitCombatCommentOperation(request, {
         if (!descriptor.persistence.persistent) fail('failed-precondition', 'Aufheben benötigt einen gespeicherten Charakter.');
         if (submittedUse.operation === 'consume' && kind !== 'consume') fail('invalid-argument', 'Verbrauchsgüter gehören in die Konsumieren-Blase.');
         if (submittedUse.operation !== 'consume' && kind !== 'interact') fail('invalid-argument', 'Benutzen und Aufheben gehören in die Interagieren-Blase.');
-        applied = applySceneItemInteraction({ entry: sceneItem, actor: actorProfile, torchClock:torchTime(entry.index),
+        applied = applySceneItemInteraction({ entry: sceneItem, actor: actorProfile,
           sourceActor: sourceRecord ? { ...sourceRecord, id: sceneItem.sourceActorId,
             inventory: currentCombatInventory(sourceRecord, sourceDescriptor.persistence, workingStates.get(sceneItem.sourceActorId), workingInventories) } : null,
           operation: submittedUse.operation, paymentResource: submittedUse.paymentResource, usageId: submittedUse.usageId, definitions: itemDefinitions, recoveryDayKey });
@@ -567,12 +571,12 @@ export async function commitCombatCommentOperation(request, {
       const actorInventory = currentCombatInventory(actorRecord, actorPersistence, actorState, workingInventories);
       const targetInventoryBefore = currentCombatInventory(targetRecord, targetPersistence, targetState, workingInventories);
       const equippedCharacter = makeCharacterWithCombatState({ ...actorRecord, inventory: actorInventory }, actorPersistence, submitted.actorId, actorState);
-      const prepared = prepareCombatEquipment(equippedCharacter, primary ? segment.combatAction?.loadout : null, { free: !actorsWithPosts.has(String(submitted.actorId)),torchClock:torchTime(index) });
+      const prepared = prepareCombatEquipment(equippedCharacter, primary ? segment.combatAction?.loadout : null, { free: !actorsWithPosts.has(String(submitted.actorId)),torchScene:entryId });
       if (prepared.preparation?.error) fail('failed-precondition', prepared.preparation.error);
       const actionId = String(segment.combatAction?.profileActionId || submitted.profileActionId || '');
       const actorBase = resolveCombatProfile(prepared.character, {
         fieldActive: !!field && !!encounter,
-        torchClock:torchTime(index),
+        torchScene:entryId,
         definitions: itemDefinitions,
         actionId,
         segmentKind: getEffectiveCombatSegmentKind(segment),

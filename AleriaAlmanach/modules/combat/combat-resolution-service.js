@@ -347,7 +347,9 @@ export class CombatResolutionService {
     if (!actorCheck.ready) throw new Error(getCombatActorValidationMessage(actor, actorCheck));
     const targetCheck = validateCombatTargetProfile(target);
     if (!targetCheck.ready) throw new Error('Für das Ziel fehlt die Verteidigung in den Kampfdaten.');
-    validateSpellCatalogTarget(actor.selectedAction, target, actor);
+    // A verified, empty template has a payer but no creature to validate.
+    // The projected action has no target effects and still pays its full cost.
+    if (!actor.fieldAreaOnly) validateSpellCatalogTarget(actor.selectedAction, target, actor);
     const structuredEffects = normalizeCombatEffects(targetSpellEffects(actor.selectedAction,target))
       .map(effect => resolveCombatEffectFormula(effect, actor, target));
     const actionEffects = needsImplicitCombatDamage(actor.selectedAction, actor.profileActionKind) ? [...normalizeCombatEffects([{
@@ -1008,6 +1010,7 @@ export class CombatResolutionService {
         after: targetResources
       } : null,
       effectResults,
+      ...(actor.fieldAreaOnly ? {fieldAreaOnly:true} : {}),
       profileActionId: actor.profileActionId || '',
       ...(actor.selectedAction?.catalogReference ? { catalogReference: { ...actor.selectedAction.catalogReference } } : {}),
       profileActionKind: actor.profileActionKind || 'weapon',

@@ -6,9 +6,10 @@ import {HttpsError} from 'firebase-functions/v2/https';
 import {fieldFromHistory,staleField} from '../generated/battlefield/field-state.js';
 import {operateFixture,applyLink,fixtureLabel} from '../generated/battlefield/field-fixtures.js';
 import {rememberSight} from '../generated/battlefield/field-fog.js';
+import {perception} from '../generated/battlefield/field-vision.js';
 import {revealInLight} from '../generated/battlefield/field-concealment.js';
 import {getActiveCombatEncounter} from '../generated/combat/combat-encounter-model.js';
-import {torchClock,heldTorch} from '../generated/combat/combat-torch-inventory.js';
+import {heldTorch} from '../generated/combat/combat-torch-inventory.js';
 import {collectSceneElementParticipants} from '../generated/scene-elements/scene-element-conditions.js';
 import {nextMechanicalCommentOrderKey} from '../mechanics/mechanical-comment-order.js';
 import {sortSceneHistory,isTrustedSceneContributionComment} from '../mechanics/trusted-scene-history.js';
@@ -80,9 +81,9 @@ export async function recordFixture(db,entryId,auth,input,now,die=()=>randomInt(
     let result,text;
     if(gm&&from&&carrier){
       const source=await connected(db,tx,from,auth,now);
-      const {origin,seconds}=await carryLight(db,tx,source,{entryId,history,map},carrier,now,ref.id);
-      result={carrier,seconds};
-      text='Handfackel übernommen · '+seconds+' s Restzeit.';
+      const {origin}=await carryLight(db,tx,source,{entryId,history,map},carrier,now,ref.id);
+      result={carrier};
+      text='Brennende Handfackel übernommen.';
       tx.create(db.collection('comments').doc(ref.id+'-out'),{
         entryId:from,battlefield:origin,text:'Die Handfackel wurde auf eine andere Ebene mitgenommen.',
         characterId:'',charName:'Schauplatz',narrator:true,commentMode:'battlefield',commentKind:'battlefield',commentSegments:null,
@@ -96,14 +97,17 @@ export async function recordFixture(db,entryId,auth,input,now,die=()=>randomInt(
       const fixture=map.fixtures?.find(f=>f.id===id);
       if(!fixture)fail(staleField);
       const actor=gm?null:await inspectActor(db,tx,history,actorId,entryId,auth,now);
-      const fire=heldTorch(actor?.profile.inventory,torchClock(history,entryId,[])(0))?.lit===true;
+      const fire=heldTorch(actor?.profile.inventory,entryId)?.lit===true;
       const label=fixtureLabel(fixture);
       const roll=!gm&&fixture.kind==='lock'&&!fixture.on?(rollOnce??=die(20)):null;
       try{result=operateFixture(map,id,{actorId,gm,fire,roll})}catch(e){fail(e.message)}
       text=(actor?.name||'Spielleitung')+' · '+label+(roll==null?'':' · W20 '+roll+(result.failed?' · misslungen':' · gelungen'));
       if(result.transition)text+=' · Weiterreise über das Modul durch die Spielleitung.';
       if(result.remote||result.pending)text+=' · Schaltung für die Spielleitung vorgemerkt.';
-      if(actor)rememberSight(map,actorId,actor.profile);
+      if(actor){
+        rememberSight(map,actorId,actor.profile);
+        result.perception=perception(actor.profile);
+      }
     }
     revealInLight(map);
     tx.create(ref,{entryId,battlefield:map,fieldFixture:{...result,fingerprint,actorId,id:id||''},text,

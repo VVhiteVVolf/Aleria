@@ -94,10 +94,13 @@ export function layers(map,source,openOnly=false){
 export function dialogBody(title,body){
   return `<div class="dialog-title"><h2>${esc(title)}</h2>${btn('cancel','close','Zurück')}</div>${body}`;
 }
-export function ioMenu(mode,ready){
+export function ioMenu(mode,ready,warnings=[]){
   const actions=mode==='export'?
     [['download','export','Projekt für Codex','ZIP mit allen Karten, Originalbildern, Stamps, Beute, Lichtwerten, Notizen und Kampfregeln.'],['terrainJson','hex','Schlachtfeld · Regeldaten','JSON dieser Ebene für die Spielleitung. Ohne private Notizen, Gegner und Beute.'],['baseImage','map','Schlachtfeld · Grundbild','Karte und sichtbare Stamps ohne Beleuchtung, Wetter, Raster und Hinweise.'],['png','map','Aktuelle Karte als PNG','Ohne Spielleitungsmarker, Raster oder Auswahl. Ein einzelner beleuchteter Moment.']]:
     [['photos','map','Lokale Kartenbilder','Eine oder mehrere Bilddateien als weitere Karten einfügen.'],['url','link','Direkter Bildlink','Bild einmalig laden und eine lokale Kopie ins Projekt aufnehmen.'],['import','open','Projekt-ZIP öffnen','Vollständigen Arbeitsstand aus der Kartenwerkstatt übernehmen.'],['newProject','plus','Leeres Projekt beginnen','Ohne bisherige Karten, eigene Motive und Projektbeute starten.']];
   if(mode==='open'&&location.protocol!=='file:')actions.unshift(projectSwitch());
-  return dialogBody(mode==='export'?'Exportieren':'Karte oder Projekt öffnen',`<div class="choices">${actions.map(([key,s,title,desc])=>`<button data-action="${key}" ${mode==='export'&&!ready?'disabled':''}>${icon(s)}<span><strong>${title}</strong><small>${desc}</small></span></button>`).join('')}</div>`);
+  const notice=warnings.length?`<details class="export-warnings" open>
+    <summary>Hinweise zur aktuellen Ebene (${warnings.length})</summary>
+    <ul>${warnings.map(text=>'<li>'+esc(text)+'</li>').join('')}</ul></details>`:'';
+  return dialogBody(mode==='export'?'Exportieren':'Karte oder Projekt öffnen',notice+`<div class="choices">${actions.map(([key,s,title,desc])=>`<button data-action="${key}" ${mode==='export'&&!ready?'disabled':''}>${icon(s)}<span><strong>${title}</strong><small>${desc}</small></span></button>`).join('')}</div>`);
 }

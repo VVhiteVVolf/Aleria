@@ -7,7 +7,7 @@ import { BASE_ACTION } from '../combat/combat-base-actions.js';
 import { getCombatSegmentMode } from '../combat/combat-segment-model.js';
 import { groundAt, inBounds, point, relocate, stepCost, tokenFor } from './field-geometry.js';
 import { fieldActor, GROUND, staleField } from './field-state.js';
-import {rememberSight,concealedStop} from './field-fog.js';
+import {rememberSight,concealedStop,preparePartySight} from './field-fog.js';
 import { tickGround, thawIce } from './field-surfaces.js';
 import { sceneSegmentSeconds } from '../scene-time/scene-condition-clock.js';
 
@@ -77,6 +77,7 @@ export function beginFieldTurn(map, segments, fallback, profileFor, actionFor = 
       if (map?.enabled && cursor >= 0) tickGround(map, sceneSegmentSeconds(segments[cursor]));
       const segment = segments[++cursor];
       if (!segment) continue;
+      preparePartySight(map,profileFor);
       // The dialog replays the current order itself. Capture the start after elapsed
       // time and any intervening segments, before spending this segment's budget.
       if (cursor === index) onStart?.();

@@ -15,6 +15,9 @@ function resolvePlan(rows, lines) {
       || !Number.isSafeInteger(quantity) || quantity <= 0 || quantity > row.quantity) {
       throw new HttpsError('invalid-argument','Empfänger oder Menge ist ungültig.');
     }
+    if (row.receivers && !row.receivers.includes(receiverId)) {
+      throw new HttpsError('failed-precondition','Zum Plündern muss die Figur direkt am zugänglichen Fund stehen. Prüfe ihre Position.');
+    }
     const key = id + ':' + receiverId;
     row.quantity -= quantity;
     if (row.pool) row.pool.remaining[row.index].quantity -= quantity;
@@ -40,7 +43,7 @@ function writeReceipts(db, tx, plan, history, inventories, options) {
     const receiverName = inventories.name(receiverId);
     if (row.entry) {
       const text = `${receiverName} erhält ${row.name} aus der Beute.`;
-      comment(text,{commentMode:'narrator',commentKind:'scene-item-event',sceneItemEvent:{
+      comment(text,{commentMode:'scene-item-event',commentKind:'scene-item-event',sceneItemEvent:{
         operation:'pickup',sceneItemId:row.entry.sceneItemId,actorId:receiverId,sourceActorId:row.entry.sourceActorId || '',
         item:row.entry.item,text
       }});

@@ -18,36 +18,36 @@ export async function rollTorchIgnition(dice, actor, target, container) {
 
 // Browser preview and transaction both move exactly one instance. Never copy a stack or its old owner.
 export function resolveTorch(resolution,actor,target) {
-  const clock = actor.torchClock || {scene:'',seconds:0};
+  const scene = actor.torchScene ?? '';
   const action = actor.profileActionId;
-  const current = heldTorch(actor.inventory,clock);
+  const current = heldTorch(actor.inventory,scene);
   const before = actor.equipmentPreparation?.torchBefore;
   if (actor.selectedAction?.kind !== 'torch' && !before) return resolution;
   let after = resolution.actorInventorySnapshot?.after || actor.inventory;
   if ([TORCH.light,TORCH.snuff,TORCH.toss,TORCH.pass].includes(action)) {
-    if (!current || (action === TORCH.light ? current.lit || !current.seconds && current.quantity < 2 : !current.lit))
-      throw Error('Die gewählte Fackel ist nicht mehr verfügbar oder bereits abgebrannt.');
-    after = changeTorch(after,current,action,clock);
+    if (!current || (action === TORCH.light ? current.lit : !current.lit))
+      throw Error('Prüfe, welche Fackel du in der Hand hast und ob sie brennt.');
+    after = changeTorch(after,current,action,scene);
   }
   const changes = {};
   if (before || after !== actor.inventory && after !== resolution.actorInventorySnapshot?.after)
     changes.actorInventorySnapshot = {...resolution.actorInventorySnapshot,before:before || actor.inventory,after};
-  const torch = heldTorch(after,clock);
-  changes.torchLight = torch?.lit ? {carrier:actor.characterId,seconds:torch.seconds} : {};
+  const torch = heldTorch(after,scene);
+  changes.torchLight = torch?.lit ? {carrier:actor.characterId} : {};
   if (action === TORCH.pass || action === TORCH.toss) {
     const id = 'torch:' + resolution.resolutionId;
     const pass = action === TORCH.pass;
     const item = withTorchState({...current.item, id, instanceId:id, quantity:'1', equipped:false,
-      ownerCharacterId:pass?target.characterId:'',ownerCharacterName:pass?target.name:''},pass?'left':'',current.seconds,clock);
+      ownerCharacterId:pass?target.characterId:'',ownerCharacterName:pass?target.name:''},pass?'left':'',pass || !actor.torchDoused ? scene : undefined);
     if (pass) {
       const inventory = target.inventory || {items:[]};
       changes.targetInventorySnapshot = {before:inventory,after:{...inventory,items:[...(inventory.items || []),item]}};
-      changes.torchLight = {carrier:target.characterId,seconds:current.seconds};
+      changes.torchLight = {carrier:target.characterId};
     } else {
       const torchPoint = point(actor.fieldAim);
       changes.sceneItemEvents = [...(resolution.sceneItemEvents || []),{operation:'place',sceneItemId:id,item,torchPoint,
-        text:actor.name + ' wirft die brennende Fackel.'}];
-      changes.torchLight = {...torchPoint,seconds:current.seconds,owner:id};
+        text:actor.name + (actor.torchDoused ? ' wirft die Fackel ins Wasser. Sie erlischt.' : ' wirft die brennende Fackel.')}];
+      changes.torchLight = actor.torchDoused ? {} : {...torchPoint,owner:id};
     }
   }
   return {...resolution,...changes};
