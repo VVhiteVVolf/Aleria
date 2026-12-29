@@ -18,6 +18,7 @@ const json = async path => JSON.parse((await read(path)).toString().replace(/^\u
 const hash = buffer => createHash('sha256').update(buffer).digest('hex');
 const sources = 'Stammbäume/assets/data/source-inventories/glynmor-20261122';
 const [record] = FAMILY_REGISTRY.filter(row => row.id === GLYNMOR_FAMILY_ID);
+const edricId = 'person--gwynthor-stadtwache--edric-brynfael';
 const graphData = entities => entities.map(({ extensions = {}, ...entity }) => {
   const { registryManagedSourceRevision, registryManagedFieldRevisions, ...graphExtensions } = extensions;
   return { ...entity, extensions: graphExtensions };
@@ -29,7 +30,11 @@ test('Glynmor keeps the original family graph and upgrades the existing publishe
   assert.deepEqual(record.folderPath, GLYNMOR_FAMILY_PATH);
   assert.equal(record.houseProfile.liegeHouseId, 'house-draig');
   assert.equal(FAMILY_REGISTRY.filter(row => row.id === GLYNMOR_FAMILY_ID).length, 1);
-  assert.deepEqual(current.persons.map(person => [person.id, person.worldPersonId]), before.persons.map(person => [person.id, person.worldPersonId]));
+  const identities = family => family.persons.map(person => [person.id, person.worldPersonId]);
+  assert.deepEqual(identities(current), [...identities(before), ['edric-brynfael', edricId]]);
+  const marriage = current.partnerships.find(pair => pair.participantIds.includes('edric-brynfael'));
+  assert.deepEqual(marriage.participantIds, ['edric-brynfael', 'person-8615e1f2']);
+  assert.equal(marriage.start, '1738');
   assert.deepEqual(graphData(current.parentages), graphData(before.parentages));
   assert.deepEqual(graphData(current.timeJumps), graphData(before.timeJumps));
   assert.equal(current.partnerships.find(relation => relation.id === 'partnership-a99a2fa6').status, 'widowed');
@@ -40,8 +45,10 @@ test('Glynmor keeps the original family graph and upgrades the existing publishe
   localPortrait.portrait = 'assets/images/custom-meera.png';
   const upgraded = reconcileFamilyWithProjectOrigin({ family: before, projectOriginFamily: current });
   assert.equal(upgraded.upgraded, true);
-  assert.equal(upgraded.family.extensions.sourceRevision, 4);
-  assert.equal(upgraded.family.persons.filter(person => person.portrait).length, 25);
+  assert.equal(upgraded.family.extensions.sourceRevision, 5);
+  assert.equal(upgraded.family.persons.filter(person => person.portrait && person.worldPersonId !== edricId).length, 25);
+  assert.deepEqual(identities(upgraded.family), identities(current));
+  assert.ok(upgraded.family.persons.find(person => person.worldPersonId === edricId).portrait);
   const { bloodNames, unknownPartnerName } = await json(`${sources}/chart-names.json`);
   for (const [id, name] of Object.entries(bloodNames)) {
     assert.equal(upgraded.family.persons.find(person => person.id === id).name, name);
@@ -56,10 +63,15 @@ test('Glynmor keeps the original family graph and upgrades the existing publishe
   assert.equal(reconcileFamilyWithProjectOrigin({ family: upgraded.family, projectOriginFamily: current }).upgraded, false);
 });
 
-test('only the 21 named people enter the Gwynthor character register and Meera retains her character ID', async () => {
+test('Glynmor keeps 21 original dossiers and links Edric to the same Brynfael record', async () => {
   const snapshot = await json('CharakterDatenbank/generated/characters.snapshot.json');
   const ids = new Set(record.family.persons.filter(person => person.extensions.biographyModule).map(person => person.worldPersonId));
-  const glynmors = snapshot.characters.filter(person => person.genealogy?.sources?.some(source => source.familyId === GLYNMOR_FAMILY_ID));
+  const linked = snapshot.characters.filter(person => person.genealogy?.sources?.some(source => source.familyId === GLYNMOR_FAMILY_ID));
+  const spouses = linked.filter(person => person.id === edricId);
+  assert.equal(spouses.length, 1);
+  assert.equal(spouses[0].identity.worldPersonId, edricId);
+  assert.ok(spouses[0].genealogy.sources.some(source => source.familyId === 'haus-brynfael'));
+  const glynmors = linked.filter(person => person.id !== edricId);
   assert.equal(glynmors.length, 21);
   assert.deepEqual(new Set(glynmors.map(person => person.identity.worldPersonId)), ids);
   assert.equal(glynmors.filter(person => person.portrait).length, 11);
