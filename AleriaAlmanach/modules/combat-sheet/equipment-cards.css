@@ -1,0 +1,159 @@
+/* Existing inventory illustrations and item dialogue, with room for the
+   sheet's editable equipment fields when a card expands. */
+#cp-tab-combat {
+  .cs-gear-attribute > label {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem .8rem;
+    align-items: center;
+    margin-bottom: .85rem;
+    font: 600 .9rem/1.35 var(--handbook-text);
+  }
+  .cs-gear-attribute select { width: auto; max-width: 100%; }
+  .cs-gear-attribute small {
+    flex: 1 1 25rem;
+    font: italic .85rem/1.4 var(--handbook-text);
+    color: var(--handbook-muted);
+  }
+
+  .cs-gear-gallery {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+    gap: .65rem;
+  }
+  .cs-gear-card {
+    container: gear / inline-size;
+    scroll-margin-block: 4.5rem 1rem;
+    padding: 0;
+    border: 1px solid var(--handbook-page-rule);
+    box-shadow: 0 2px 4px #4f321417, inset 0 0 16px #a17d3314;
+  }
+  .cs-gear-card.equipped {
+    border-color: var(--handbook-rim);
+    box-shadow: 0 2px 5px #4f321423;
+  }
+  .cs-gear-card.equipped > summary {
+    background: var(--hb-cover);
+    border: 1px solid var(--handbook-rim);
+    border-image: var(--hb-tab-frame);
+    color: #f7e9d3;
+  }
+  .cs-gear-card.equipped > summary:hover { background: linear-gradient(#f3ba5c1f, #f3ba5c1f), var(--hb-cover); }
+  .cs-gear-card.equipped .cs-gear-description :is(strong, b),
+  .cs-gear-card.equipped .cs-gear-actions :is(.cs-gear-active, .cp-sheet-equipped) { color: #ffdf9a; }
+  .cs-gear-card.equipped .cs-gear-description small { color: #f7e9d3; }
+  .cs-gear-card.equipped > summary::after { color: #ffdf9a; }
+  .cs-gear-card > summary:focus-visible { outline: 2px solid var(--handbook-wine); outline-offset: 2px; }
+  .cs-gear-card[open] { grid-column: 1 / -1; }
+  .cs-gear-card > .cs-gear-summary {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr) auto;
+    align-items: center;
+    gap: .5rem .85rem;
+    min-height: 100%;
+    padding: .8rem;
+    list-style: none;
+    cursor: pointer;
+  }
+  .cs-gear-card[open] > summary { min-height: auto; }
+  .cs-gear-summary::-webkit-details-marker { display: none; }
+  .cs-gear-card > .cs-gear-summary > span { grid-column: auto; }
+  .cs-gear-summary::after {
+    content: "";
+    width: .5rem;
+    height: .5rem;
+    margin-inline: .15rem;
+    color: var(--handbook-rim);
+    border: solid currentColor;
+    border-width: 0 1.5px 1.5px 0;
+    transform: rotate(45deg);
+  }
+  .cs-gear-card[open] > summary::after { transform: rotate(225deg); }
+  .cs-gear-summary .cs-gear-art {
+    aspect-ratio: 1;
+    padding: .32rem;
+    overflow: hidden;
+    border: 1px solid var(--handbook-rim);
+    border-image: var(--hb-frame);
+    border-image-width: .8rem;
+    background: radial-gradient(ellipse, #fffdf6, #ebcea2);
+  }
+  .cs-gear-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(1px 2px 2px #56341442);
+  }
+  .cs-gear-summary .cs-gear-description {
+    display: grid;
+    gap: .27rem;
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+  .cs-gear-description strong { font: 700 1.25rem/1.1 var(--handbook-display); }
+  .cs-gear-description small { color: var(--handbook-muted); font: italic .88rem/1.25 var(--handbook-text); }
+  .cs-gear-facts {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: .18rem .75rem;
+    font: .9rem/1.35 var(--handbook-text);
+  }
+  .cs-gear-facts b { color: var(--handbook-wine); font-weight: 700; }
+  .cs-gear-facts img { width: 1.35rem; height: 1.35rem; vertical-align: middle; margin-right: .25rem; }
+  .cs-gear-card > .cs-gear-summary > .cs-gear-actions {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem;
+    padding-top: .5rem;
+    border-top: 1px solid var(--cs-rule);
+  }
+  .cs-gear-actions > :is(button:not([hidden]), .cs-gear-active, .cp-sheet-equipped) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .35rem;
+    padding: .4rem .8rem;
+    min-height: 2.2rem;
+    font: 600 .88rem/1.25 var(--handbook-text);
+  }
+  .cs-gear-actions button[hidden] { display: none; }
+  .cs-gear-actions [data-scene-item-action] { margin-left: auto; }
+  .cs-gear-actions .cp-sheet-equipped { cursor: pointer; }
+  .cs-gear-actions :is(.cs-gear-active, button)::before,
+  .cs-gear-card [data-combat-action="edit-action-rules"]::before {
+    content: "";
+    display: inline-block;
+    width: 1.15rem;
+    height: 1.15rem;
+    vertical-align: middle;
+    background: var(--gear-sign, var(--folio-combat)) center / contain no-repeat;
+  }
+  .cs-gear-actions .cs-gear-active { --gear-sign: var(--hb-icon-check); }
+  .cs-gear-actions [data-scene-item-action] { --gear-sign: var(--folio-inventory); }
+  .cs-gear-card [data-combat-action="edit-action-rules"]::before {
+    --gear-sign: var(--hb-icon-quill);
+    margin-right: .4rem;
+  }
+  .cs-gear-card .cs-weapon-body { border-color: var(--cs-rule); }
+  .cs-gear-card .cp-sheet-item-title > input { flex: 1 1 12rem; min-width: 0; font-family: var(--handbook-text); }
+
+  @container gear (width >= 40rem) {
+    .cs-gear-card > .cs-gear-summary { grid-template-columns: 6rem minmax(0, 1fr) auto auto; }
+    .cs-gear-card > .cs-gear-summary > .cs-gear-actions {
+      grid-area: auto;
+      border: 0;
+      padding-top: 0;
+    }
+  }
+  @container gear (width < 23rem) {
+    .cs-gear-card > .cs-gear-summary {
+      grid-template-columns: 4.5rem minmax(0, 1fr) auto;
+      padding: .7rem .5rem;
+      gap: .5rem;
+    }
+    .cs-gear-actions > :is(button:not([hidden]), .cs-gear-active, .cp-sheet-equipped) { padding-inline: .4rem; }
+  }
+}

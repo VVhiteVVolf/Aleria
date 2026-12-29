@@ -1,0 +1,339 @@
+/* Das Porträt, die Balken und die Aktionskarten teilen ihre Basis mit dem Szenenbogen. */
+#cp-tab-combat {
+  .cs-heading {
+    display: grid;
+    grid-template-columns: clamp(7.6rem, 11.6cqi, 10.7rem) minmax(0, 1fr) minmax(20rem, .96fr) auto;
+    grid-template-areas: "portrait name life tools" "portrait stats stats stats";
+    gap: .8rem 1.35cqi;
+    padding: clamp(.85rem, 1.25cqi, 1.25rem);
+    border: 2px solid transparent;
+    border-image: var(--hb-frame);
+    background: linear-gradient(110deg, #edb95224, #fff5da19), var(--hb-sheet);
+    overflow-wrap: anywhere;
+    box-shadow: 0 2px 6px #54250030;
+  }
+  .cs-heading .cs-owner { min-height: 9.6rem; }
+  .cs-owner .cs-owner-symbol {
+    background: var(--cs-shield) center / contain no-repeat;
+    width: 65%; height: auto; aspect-ratio: 1;
+    border: 0;
+  }
+  .cs-owner img { border: 0; }
+  .cs-heading-actions {
+    grid-area: tools;
+    display: grid;
+    justify-content: stretch;
+  }
+  .cs-heading-actions button { min-height: 2.45rem; }
+  .cs-heading .comment-combat-card-name h3 { font-size: clamp(1.75rem, 3.1cqi, 2.9rem); }
+  .cs-heading .comment-combat-card-name p { font-size: clamp(.9rem, 1.53cqi, 1.18rem); }
+  .cs-heading .comment-combat-card-name em { color: #80442a; }
+  .cs-heading .comment-combat-card-hp {
+    grid-template-columns: clamp(2.4rem, 4.3cqi, 4.2rem) minmax(0, 1fr);
+    gap: .22rem .58rem;
+  }
+  .cs-heading .comment-combat-card-hp > div { font-size: clamp(.9rem, 1.52cqi, 1.16rem); }
+  .cs-heading .comment-combat-card-hp b { font-size: 1.25em; }
+  .cs-heading .comment-combat-card-hp meter { height: .94rem; }
+  .cs-heading .speaker-profile-mana { margin: 0; }
+  .cs-heading .speaker-profile-mana[hidden], .cs-owner img[hidden], .cs-pools[hidden] { display: none; }
+  .cs-heading .speaker-profile-mana > img { max-height: 2.55rem; object-fit: contain; }
+  .cs-heading .speaker-profile-mana meter { height: .73rem; }
+  .cs-temporary {
+    grid-column: 2;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    font-size: .88rem;
+    color: #684128;
+  }
+  .cs-heading input[type="number"] {
+    width: 3.5em;
+    min-width: 0;
+    height: auto;
+    padding: 0 .1em;
+    color: inherit;
+    border: 1px solid #bb935f88;
+    border-bottom-color: #9c6438;
+    border-radius: 2px;
+    background: #fffaf0a3;
+    font: inherit;
+    text-align: center;
+    box-shadow: inset 0 1px 3px #71440012;
+    appearance: textfield;
+  }
+  .cs-heading input::placeholder { opacity: 1; color: inherit; }
+  .cs-heading input::-webkit-inner-spin-button,
+  .cp-sheet-attribute-score::-webkit-inner-spin-button { appearance: none; }
+  .cs-heading input:focus { background: #fffdf6; }
+  .cs-heading .comment-combat-card-stats {
+    grid-template-columns: 1.08fr 1.16fr .88fr 1.21fr .97fr 1.05fr;
+    padding-top: .8rem;
+  }
+  .cs-heading .comment-combat-card-stats > div {
+    grid-template-columns: clamp(2.2rem, 3.5cqi, 3.45rem) minmax(0, 1fr);
+    padding-inline: .75cqi;
+    font-size: clamp(.79rem, 1.12cqi, 1rem);
+    align-content: start;
+  }
+  .cs-heading .comment-combat-card-stats > div:first-child { padding-left: 0; }
+  .cs-heading .comment-combat-card-stats dt img { grid-row: 1 / 4; }
+  .cs-heading .comment-combat-card-stats dd { font-size: 1.38em; line-height: 1.26; }
+  .cs-heading .comment-combat-card-stats dd:last-child {
+    font: 400 .8rem/1.26 var(--handbook-text);
+    color: var(--handbook-muted);
+    grid-column: 2;
+    margin-top: .16rem;
+    text-wrap: pretty;
+  }
+  .cs-heading #cs-movement { width: 2.4em; }
+
+  /* Attributname, Grundwert und wirksamer Modifikator bleiben ein gemeinsamer Eintrag. */
+  .cp-sheet-attributes.cp-sheet-card {
+    border: 0;
+    padding: 0;
+    margin-top: .42rem;
+    background: none;
+    box-shadow: none;
+  }
+  .cp-sheet-attributes > h4,
+  .cs-pools h4 {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    margin: .25rem 0 .65rem;
+    font: 700 clamp(1.4rem, 2.25cqi, 1.95rem)/1.1 var(--handbook-display);
+    color: var(--card-wine);
+    text-transform: none;
+    letter-spacing: normal;
+  }
+  .cp-sheet-attributes h4::before, .cp-sheet-attributes h4::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #903e26;
+  }
+  .cp-sheet-attribute-layout { gap: .4rem; }
+  .cp-sheet-attribute-grid { align-items: start; gap: .65rem; }
+  .cp-sheet-attribute {
+    grid-template-columns: minmax(0, 1fr) auto auto minmax(0, 1fr);
+    align-items: center;
+    padding: .8rem .7rem .65rem;
+    gap: .18rem .48rem;
+    border: 0;
+    border-image: var(--hb-key-light-image) 32 fill / 1.55rem;
+    box-shadow: 0 2px 4px #642e1439;
+    min-width: 0;
+  }
+  .cp-sheet-attribute :is(img, .cp-sheet-attribute-name, details, small) { grid-column: 1/-1; }
+  .cp-sheet-attribute .cp-sheet-attribute-icon {
+    width: clamp(2.7rem, 4.5cqi, 4rem); height: auto;
+    filter: drop-shadow(0 2px 2px #4f220544);
+    margin-bottom: 0;
+  }
+  .cp-sheet-attribute input.cp-sheet-attribute-name {
+    font: 700 1.13rem/1.15 var(--handbook-text);
+    padding: .1rem;
+    width: 100%;
+    border-color: transparent;
+    background: transparent;
+  }
+  .cp-sheet-attribute input.cp-sheet-attribute-name:hover,
+  .cp-sheet-attribute input.cp-sheet-attribute-name:focus { background: #fff5df; border-color: var(--card-rule); }
+  .cp-sheet-attribute input.cp-sheet-attribute-score {
+    grid-column: 2;
+    color: #341a09;
+    background: #fffaf0b3;
+    border-color: #c09154;
+    text-align: center;
+    width: 2.45em;
+    height: 1.52em;
+    padding: 0;
+    font: 700 1.42rem/1.1 var(--handbook-text);
+    appearance: textfield;
+  }
+  .cp-sheet-attribute > strong {
+    grid-column: 3;
+    background: var(--hb-button-dark);
+    border: 1px solid #96511a;
+    border-radius: 2px;
+    width: 3.3rem;
+    padding: .2rem;
+    font-size: 1.04rem;
+    color: #ffedc8;
+  }
+  .cs-attribute-options { margin-top: .23rem; }
+  .cs-attribute-options > summary { color: var(--card-wine); }
+  .cs-attribute-options label { font-size: .85rem; }
+  .cp-sheet-radar-wrap {
+    border: 0; padding: 0; text-align: center;
+  }
+  .cp-sheet-radar-wrap > summary {
+    display: inline-flex; gap: .35rem; align-items: center;
+    color: #713214; padding: .35em .6em;
+  }
+  .cp-sheet-radar-wrap > summary::before { content: ''; width: 1.3rem; height: 1.3rem; background: var(--hb-icon-compass) center / contain no-repeat; }
+  .cp-sheet-radar-wrap > summary::after { content: '▾'; }
+  .cp-sheet-radar-wrap[open] > summary::after { transform: rotate(180deg); }
+  .cs-pools { margin: .6rem 0 1rem; }
+  .cs-pools .comment-combat-card-actions { --seal-size: clamp(2.6rem, 4cqi, 3.4rem); }
+  .cs-pools li { grid-template-columns: auto minmax(0, 1fr); grid-template-rows: 1fr auto; gap: .24rem .45rem; overflow-wrap: anywhere; }
+  .cs-pools li > :first-child { grid-row: 1/3; }
+  .cs-pools li > span:not(:first-child) { padding: .12em 0; }
+  .cs-pools li b { margin: 0; font-size: 1.05em; }
+  .cs-index {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.8rem), 1fr));
+    align-items: start;
+    gap: .8rem;
+  }
+  .cs-index-group {
+    border: 1px solid var(--handbook-page-rule);
+    box-shadow: 0 2px 5px #66310921;
+    background: var(--cs-wash);
+    min-width: 0;
+  }
+  .cs-index-group h4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0;
+    padding: .5rem .85rem;
+    background: var(--hb-cover);
+    color: var(--handbook-light);
+    font: 700 1.27rem/1.2 var(--handbook-display);
+    letter-spacing: normal;
+    text-transform: none;
+  }
+  .cs-index-group h4 small { color: #f7c875; }
+  .cs-index .cs-index-group h4 button {
+    background: var(--hb-button-dark);
+    color: #ffe0a2;
+    padding: .2rem .9rem;
+    min-height: 1.7rem;
+    border-color: #b48b54;
+    white-space: nowrap;
+  }
+  .cs-index .cs-index-group h4 button:hover { filter: brightness(1.3); }
+  .cs-index .cs-index-group > button {
+    display: flex;
+    align-items: center;
+    text-align: left;
+    gap: .6rem;
+    padding: .32rem .62rem;
+    width: 100%;
+    border: none;
+    border-bottom: 1px solid var(--cs-rule);
+    background: transparent;
+    font-size: 1rem;
+    overflow-wrap: anywhere;
+  }
+  .cs-index-group > button::after {
+    content: ""; flex: none;
+    width: .45rem; height: .45rem;
+    border: solid var(--handbook-rim); border-width: 1px 1px 0 0;
+    transform: rotate(45deg); margin: 0 .25rem 0 auto;
+  }
+  .cs-index-icon { width: 2.5rem; height: 2.5rem; flex: none; border: 0; background: none; }
+  [data-sheet-jump^="spell:"] .cs-index-icon { background: var(--hb-cover); border-radius: 50%; }
+  .cs-index-icon img { width: 100%; height: 100%; object-fit: contain; }
+  .cs-index .cs-index-group > button:enabled:hover { background: var(--hb-tab-selected); }
+  .cs-index button:hover img { filter: drop-shadow(0 1px 2px #5a250955); }
+  :is(.cs-drawer,.cp-combat-status) > summary {
+    display: flex;
+    align-items: center;
+    gap: .55rem;
+    font-size: 1.32rem;
+  }
+  :is(.cs-drawer,.cp-combat-status) > summary::before {
+    content: ''; flex: none; width: 2rem; height: 2rem;
+    background: var(--drawer-icon, var(--hb-icon-book)) center/contain no-repeat;
+  }
+  [data-sheet-disclosure="scene-status"] { --drawer-icon: var(--folio-images); }
+  [data-sheet-disclosure="armor"] { --drawer-icon: var(--cs-shield); }
+  :is(.cs-drawer,.cp-combat-status) > summary::after { content: '▾'; margin-left: auto; }
+  :is(.cs-drawer,.cp-combat-status)[open] > summary::after { transform: rotate(180deg); }
+
+  @container sheet (max-width: 77rem) {
+    .cs-heading .comment-combat-card-stats > div {
+      grid-template-columns: 2.15rem minmax(0, 1fr);
+      padding-inline: .5cqi;
+    }
+    .cs-heading .comment-combat-card-stats dd:last-child { font-size: .75rem; }
+    .cp-sheet-attribute input.cp-sheet-attribute-name { font-size: 1rem; }
+    .cs-pools .comment-combat-card-actions { --seal-size: 2.7rem; }
+    .cs-pools li { font-size: .9rem; }
+  }
+  @container sheet (max-width: 66rem) {
+    .cs-heading {
+      grid-template-columns: 6rem 1fr 1.3fr;
+      grid-template-areas: "portrait name life" "portrait tools life" "stats stats stats";
+      gap: .55rem .8rem;
+    }
+    .cs-heading .cs-owner { min-height: 7rem; }
+    .cs-heading-actions { display: flex; justify-content: flex-start; }
+    .cs-heading-actions button { padding: .3rem .6rem; font-size: .8rem; }
+    .cs-heading .comment-combat-card-stats {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      row-gap: .65rem;
+    }
+    .cs-heading .comment-combat-card-stats > div { padding: 0 .6rem; grid-template-columns: 2.65rem minmax(0, 1fr); font-size: .94rem; }
+    .cs-heading .comment-combat-card-stats > div:nth-child(4) { border-left: none; padding-left: 0; }
+    .cs-pools li { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; }
+    .cs-pools li > :first-child { grid-row: auto; }
+  }
+  @container sheet (max-width: 51rem) {
+    .cp-sheet-attribute-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+    .cs-heading {
+      grid-template-columns: 5.2rem 1fr 1.3fr;
+      grid-template-areas: "portrait name life" "tools tools tools" "stats stats stats";
+    }
+    .cs-heading .cs-owner { min-height: 6rem; }
+    .cs-heading-actions { display: grid; grid-template-columns: 1fr 1.18fr; }
+    .cs-heading .comment-combat-card-stats > div { grid-template-columns: 2.15rem minmax(0, 1fr); font-size: .84rem; }
+    .cs-pools .comment-combat-card-actions li { flex-basis: 27%; font-size: .85rem; }
+  }
+  @container sheet (max-width: 39rem) {
+    .cs-heading {
+      grid-template-columns: clamp(3.75rem, 18cqi, 5rem) minmax(0, 1fr);
+      grid-template-areas: "portrait name" "life life" "tools tools" "stats stats";
+      padding: .75rem;
+    }
+    .cs-heading .cs-owner { min-height: 4.65rem; }
+    .cs-heading .comment-combat-card-name h3 { font-size: clamp(1.35rem, 7.6cqi, 1.9rem); }
+    .cs-heading .comment-combat-card-hp {
+      min-height: 0;
+      padding-left: 0;
+      border-left: 0;
+      grid-template-columns: 2.15rem minmax(0,1fr);
+      gap: .17rem .4rem;
+    }
+    .cs-heading .comment-combat-card-hp > div,
+    .cs-heading .speaker-profile-mana { font-size: .88rem; }
+    .cs-heading .speaker-profile-mana > img { max-height: 2rem; }
+    .cs-heading .comment-combat-card-hp meter { height: .7rem; }
+    .cs-heading-actions { gap: .32rem; }
+    .cs-heading-actions button { line-height: 1.15; padding: .28rem; }
+    .cs-heading-actions button::before { width: 1rem; height: 1rem; margin-right: .18rem; }
+    .cs-heading .comment-combat-card-stats { row-gap: .45rem; padding-top: .48rem; }
+    .cs-heading .comment-combat-card-stats > div {
+      grid-template-columns: minmax(0, 1fr);
+      justify-items: center;
+      text-align: center;
+      padding: 0 .1rem;
+      font-size: clamp(.65rem, 3.32cqi, .87rem);
+    }
+    .cs-heading .comment-combat-card-stats dt img { grid-row: auto; max-width: 1.8rem; }
+    .cs-heading .comment-combat-card-stats dd:not([data-combat-derived="movement"]):last-child { display: none; }
+    .cs-heading:has(~ .cs-tabs [aria-selected="true"]:not([data-sheet-page="overview"])) .comment-combat-card-stats { display: none; }
+    .cs-heading .comment-combat-card-stats dd:last-child { grid-column: 1; font-size: .7rem; }
+    .cp-sheet-attribute-grid { gap: .45rem; grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .cp-sheet-attribute { padding: .55rem .35rem; gap: .14rem .35rem; }
+    .cp-sheet-attribute input.cp-sheet-attribute-name { font-size: .9rem; }
+    .cp-sheet-attribute input.cp-sheet-attribute-score { font-size: 1.25rem; }
+    .cp-sheet-attribute > strong { width: 2.8rem; height: 1.88rem; }
+    .cs-pools .comment-combat-card-actions li { flex-basis: 42%; }
+    :is(.cs-drawer,.cp-combat-status) > summary { font-size: 1.12rem; }
+    .cp-combat-status > summary small { display: none; }
+  }
+}

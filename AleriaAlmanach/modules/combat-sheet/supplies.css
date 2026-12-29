@@ -1,0 +1,105 @@
+/* Editierbare Vorräte und Fertigkeiten. Die Tabellen der Schadensarten bleiben separat. */
+#cp-tab-combat {
+  .cp-sheet-resource-list, .cs-skill-list {
+    display: grid;
+    gap: .75rem;
+    align-items: start;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.5rem), 1fr));
+  }
+  .cs-skill-list { grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); }
+  @container sheet (min-width: 85rem) {
+    .cp-sheet-resource-list { grid-template-columns: repeat(auto-fit, minmax(15.7rem, 1fr)); }
+  }
+  .cp-sheet-resource-list > div, .cs-skill {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr)) auto;
+    align-items: center;
+    min-width: 0;
+    gap: .48rem;
+    padding: .8rem 1rem;
+    border: 1px solid transparent;
+    border-image: var(--hb-frame);
+    background: linear-gradient(120deg, #edc57d48, #fffdf78c), var(--hb-sheet);
+    box-shadow: 0 2px 3px #4a280c29;
+  }
+  :is(.cp-sheet-resource-identity, .cp-sheet-skill-identity) {
+    grid-area: 1 / 1 / auto / -2;
+    gap: .2rem .55rem;
+  }
+  .cp-sheet-resource-identity { grid-template-columns: 2.85rem minmax(0,1fr); }
+  .cp-sheet-resource-icon-frame, .cp-sheet-resource-icon { width: 2.85rem; height: 2.85rem; }
+  .cs-page :is(.cp-sheet-resource-identity, .cp-sheet-skill-identity) > input[data-combat-property="name"] {
+    padding: .2em;
+    border: 1px solid transparent;
+    border-bottom-color: var(--cs-rule);
+    color: #522910;
+    background: transparent;
+    font: 700 1.15rem/1.1 var(--handbook-display);
+    text-overflow: ellipsis;
+  }
+  .cs-page :is(.cp-sheet-resource-identity, .cp-sheet-skill-identity) > input[data-combat-property="name"]:is(:hover,:focus) {
+    background: var(--cs-wash);
+    border-color: var(--card-rule);
+  }
+  .cp-sheet-resource-list label { min-width: 0; }
+  .cp-sheet-resource-list label:nth-child(3) { grid-column: 2 / -1; }
+  .cp-sheet-resource-list label input { font: 600 1.03rem var(--handbook-text); padding: .35rem; }
+  .cp-sheet-resource-list input[readonly] { background: #e7d0a640; }
+  .cs-page :is(.cp-sheet-resource-list,.cs-skill-list) button.cp-sheet-remove {
+    grid-column: -2 / -1; grid-row: 1;
+    justify-self: end; align-self: center;
+    background: var(--hb-icon-close) center / 48% no-repeat, var(--hb-key-light);
+    width: 2rem;
+    min-height: 2rem;
+    border: 0;
+  }
+  .cs-page :is(.cp-sheet-resource-list,.cs-skill-list) button.cp-sheet-remove:hover {
+    background: var(--hb-icon-close) center / 48% no-repeat, var(--hb-key-gold);
+  }
+  .cs-recovery {
+    grid-column: 1 / -1;
+    border-top: 1px solid var(--cs-rule);
+    padding-block: .16rem;
+    min-width: 0;
+  }
+  .cs-recovery summary {
+    cursor: pointer;
+    padding-top: .33rem;
+    font-weight: 600;
+    color: var(--card-wine);
+  }
+  .cs-recovery :is(select,input,small) { display: block; margin-top: .45rem; }
+  .cs-recovery small { color: var(--handbook-muted); font: italic .85rem/1.25 var(--handbook-text); }
+  .cs-skill { grid-template-columns: minmax(0,1fr) minmax(0,1fr) 4.2rem; }
+  .cs-skill > strong {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: start;
+    width: 100%;
+    padding: .15em;
+    font: 700 1.2rem/1.2 var(--handbook-text);
+    background: var(--hb-button-dark);
+    color: var(--handbook-light);
+    text-align: center;
+  }
+  .cs-page .cs-skill-list .cs-skill button.cp-sheet-remove { justify-self: center; align-self: end; }
+  .cs-skill > label { min-width: 0; color: var(--handbook-muted); font-size: .83rem; }
+  .cs-skill label :is(input, select) { margin-top: .2rem; width: 100%; padding: .4rem .25rem; font-size: .88rem; }
+  .cs-skill .cp-sheet-skill-identity input:last-child { padding: .25rem; font-size: .85rem; }
+  :is(.cp-sheet-identity, .cp-sheet-notes, .cp-sheet-skills, .cp-sheet-resources, .cp-sheet-saving-throws, #cs-page-rules .cp-sheet-card) > .cp-sheet-section-head > div:first-child {
+    padding-left: 3.2rem;
+    background: var(--cs-chapter, var(--hb-icon-quill)) left center / 2.65rem no-repeat;
+  }
+  .cp-sheet-skills { --cs-chapter: var(--hb-icon-book); }
+  .cp-sheet-resources { --cs-chapter: var(--folio-inventory); }
+  .cp-sheet-saving-throws { --cs-chapter: url("../../public/assets/combat-arsenal-icons/saving-throw.webp"); }
+  #cs-page-rules .cp-sheet-card:has([data-combat-derived="hit-point-breakdown"]) { --cs-chapter: url("../../public/assets/combat-arsenal-icons/hit-points.png"); }
+  #cs-page-rules .cp-sheet-card:has([data-combat-derived="armor-routine"]) { --cs-chapter: url("../../public/assets/combat-arsenal-icons/shield.png"); }
+  .cp-sheet-cheats { --cs-chapter: var(--hb-icon-star); }
+  @container sheet (max-width: 26rem) {
+    .cs-skill, .cp-sheet-resource-list > div { gap: .36rem; padding: .65rem; }
+    .cs-skill { grid-template-columns: repeat(2, minmax(0,1fr)) 3.3rem; }
+    .cs-skill label :is(input, select) { font-size: .8rem; }
+    .cp-sheet-skill-identity { gap: .36rem; }
+  }
+}

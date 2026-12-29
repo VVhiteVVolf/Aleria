@@ -1,0 +1,188 @@
+/* Das Zauberbuch teilt sich Zeichen und Gradsiegel mit dem kleinen Kampfbogen.
+   Der Vorbereitungsstatus folgt direkt dem Eingabefeld im offenen Eintrag. */
+#cp-tab-combat #cs-page-magic {
+  .cs-magic-values, .cs-magic-values > span, .cp-sheet-toggle, .cp-spell-card-actions .check {
+    display: flex;
+    align-items: center;
+    gap: .4rem;
+    color: var(--handbook-ink);
+    font: 600 .9rem/1.3 var(--handbook-text);
+    letter-spacing: normal;
+    text-transform: none;
+  }
+  .cs-magic-values { flex-wrap: wrap; column-gap: 1.2rem; }
+  .cs-magic-values b { font: 700 1.3rem var(--handbook-display); color: var(--handbook-wine); }
+  .cs-magic-values > span::before, .cp-spell-card-actions button[data-combat-action="edit-action-rules"]::before {
+    content: "";
+    width: 1.65rem;
+    height: 1.65rem;
+    background: var(--sign) center / contain no-repeat;
+  }
+  .cs-magic-values > span:first-child { --sign: url("../../../Magie/assets/zauberzeichen/zeichen/d20-v1.webp"); }
+  .cs-magic-values > span:nth-child(2) { --sign: url("../../../Magie/assets/zauberzeichen/zeichen/saving-throw-v1.webp"); }
+  .cp-sheet-toggle, .cp-spell-card-actions .check { cursor: pointer; min-height: 2rem; }
+  .cs-magic-settings, .cp-aura-component { padding: .15rem 0; border: 0; background: none; margin: 0; }
+  :is(.cs-magic-settings, .cp-aura-component, .cp-spell-technical) > summary {
+    color: var(--handbook-wine);
+    cursor: pointer;
+    padding: .45rem .25rem;
+    font: 600 .92rem/1.3 var(--handbook-text);
+    overflow-wrap: anywhere;
+  }
+  :is(.cs-magic-settings, .cp-aura-component, .cp-spell-technical) > summary:hover { background: #e7ce9561; }
+  .cp-aura-component { border-top: 1px solid var(--cs-rule); }
+  .cs-magic-settings .cp-sheet-fields { padding: .5rem 0; }
+  :is(.cp-sheet-magic, .cp-sheet-aura) > .cp-sheet-section-head > div:first-child {
+    padding-left: 3.25rem;
+    background: var(--sign) left center / 2.8rem no-repeat;
+  }
+  .cp-sheet-magic > .cp-sheet-section-head { --sign: url("../../../Magie/assets/zauberzeichen/schulen/magie-v1.webp"); }
+  .cp-sheet-aura > .cp-sheet-section-head { --sign: url("../../../Magie/assets/zauberzeichen/zeichen/aura-focus-v1.webp"); }
+
+  /* Freigeschaltete und gesperrte Grade als durchgehende Siegelleiste. */
+  .cp-sheet-spell-slots {
+    background: var(--hb-cover);
+    border-image: var(--hb-tab-frame);
+    margin: .25rem 0 .7rem;
+    padding: .6rem .9rem;
+  }
+  .cp-sheet-spell-slot-grid { grid-template-columns: minmax(12rem, 1fr) repeat(10, minmax(0, .48fr)); align-items: center; gap: .2rem; }
+  .cp-sheet-spell-slot-grid [data-spell-slot-level] {
+    background: none;
+    border: 0;
+    padding: 0;
+    grid-column: auto;
+  }
+  .cp-sheet-cantrip-slot { grid-template-columns: auto 1fr; gap: 0 .5rem; }
+  .cp-sheet-cantrip-slot .spell-grade-seal { grid-row: span 2; }
+  .cp-sheet-spell-slot-grid .cp-sheet-cantrip-slot > span:nth-child(2) { color: #ffdf9a; text-align: left; }
+  .cp-sheet-spell-slot-grid .cp-sheet-cantrip-slot > strong { color: #f7e9d3; font-size: .78rem; text-align: left; }
+  .cp-sheet-spell-slot-grid .cp-sheet-spell-grade > strong {
+    color: #ffdf9a;
+    font-size: .75rem;
+    text-align: center;
+  }
+  .cp-sheet-spell-grade[data-available="false"] { opacity: .76; }
+  .cp-sheet-spell-grade[data-available="false"] > strong { color: #f7e9d3; }
+  .cp-sheet-spell-slot-grid .spell-grade-seal {
+    width: 2.85rem;
+    height: 2.85rem;
+    color: #ffe2a6;
+    text-shadow: 0 1px 2px #190e07;
+  }
+  .cp-sheet-spell-grade .spell-grade-seal { font-size: 1.08rem; }
+  .spell-grade-seal:is([data-digits="3"],[data-digits="4"]) { font-size: .81rem; }
+
+  .cp-sheet-spell-list {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr));
+    gap: .8rem;
+  }
+  .cp-spell-card {
+    border: 1px solid var(--handbook-page-rule);
+    border-image: var(--hb-tab-frame);
+    background: linear-gradient(110deg, #f8d98d22, #fffdfa9c), var(--hb-sheet);
+    box-shadow: 0 2px 6px #603b121c;
+    overflow-wrap: anywhere;
+    scroll-margin-block: 4.5rem 1rem;
+  }
+  .cp-spell-card[open], .cp-sheet-spell-list > .cp-sheet-empty { grid-column: 1 / -1; }
+  .cp-spell-card > summary {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: .6rem .95rem;
+    min-height: 100%;
+    padding: 1rem 1.15rem;
+  }
+  .cp-spell-card[open] > summary { min-height: 0; background: #e7ce9552; }
+  .cp-spell-card > summary:focus-visible { outline: 2px solid var(--handbook-wine); outline-offset: -5px; }
+  .cs-spell-emblem { position: relative; width: 4.3rem; height: 4.3rem; }
+  .cp-spell-summary-icon {
+    width: 100%;
+    height: 100%;
+    border: 1px solid #a87c37;
+    border-radius: 50%;
+    background: radial-gradient(circle, #77533685, #29130cb0), var(--hb-cover);
+    box-shadow: 0 0 0 2px #f6db94, 0 0 0 3px #8e632b, 1px 3px 6px #5d351440;
+  }
+  .cs-spell-emblem .spell-grade-seal {
+    position: absolute;
+    bottom: -.38rem;
+    right: -.62rem;
+    width: 2rem;
+    height: 2rem;
+    font-size: .86rem;
+    filter: drop-shadow(0 1px 2px #4c27117a);
+  }
+  .cs-spell-emblem .spell-grade-seal:is([data-digits="3"],[data-digits="4"]) { font-size: .62rem; }
+  .cs-spell-emblem:has(:is(.is-missing, [hidden])) .spell-grade-seal {
+    position: static;
+    width: 100%;
+    height: 100%;
+    font-size: 1.4rem;
+  }
+  .cp-entry-card-heading > strong { font-size: 1.4rem; overflow-wrap: anywhere; }
+  .cp-entry-card-heading .cs-spell-cost { display: flex; align-items: center; gap: .32rem; margin-top: .15rem; }
+  .cs-spell-cost .cp-card-property-icon { filter: none; flex-shrink: 0; }
+  .cp-spell-card[open] .cs-spell-preview { display: none; }
+  .cs-spell-preview {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    grid-column: 1 / -1;
+    color: var(--handbook-muted);
+    font: .9rem/1.45 var(--handbook-text);
+  }
+  .cp-spell-ready-state {
+    display: flex;
+    align-items: center;
+    gap: .35rem;
+    grid-column: 1 / -1;
+    border: none;
+    color: #754134;
+    background: none;
+    padding: 0;
+    font: 600 .83rem/1.2 var(--handbook-text);
+    letter-spacing: normal;
+    text-transform: none;
+  }
+  .cp-spell-ready-state::before { content: ""; width: .5rem; height: .5rem; border: 1px solid; border-radius: 50%; }
+  .cp-spell-card:has([data-combat-property="prepared"]:checked) .cp-spell-ready-state { color: #37592c; }
+  .cp-spell-card:has([data-combat-property="prepared"]:checked) .cp-spell-ready-state::before { background: currentColor; }
+  .cp-spell-card:has([data-combat-property="prepared"]:checked) .cp-spell-ready-state span:last-child,
+  .cp-spell-card:has([data-combat-property="prepared"]:not(:checked)) .cp-spell-ready-state span:first-child { display: none; }
+
+  .cp-spell-card-body { padding: 1rem 1.15rem; }
+  .cp-spell-card-hero p { white-space: pre-line; }
+  .cp-spell-property-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .55rem; }
+  .cp-spell-property-grid .cp-card-property { border: none; grid-template-columns: auto minmax(0, 1fr); align-items: center; }
+  .cp-spell-property-grid .cp-card-property-icon { width: 2rem; height: 2rem; }
+  .cp-spell-property-grid .cp-card-property > div { display: grid; gap: .1rem; }
+  .cp-spell-property-grid .cp-card-property span::after { content: none; }
+  .cp-spell-card-actions button[data-combat-action="edit-action-rules"] {
+    --sign: var(--hb-icon-quill);
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+    border: 0;
+    background: var(--hb-button);
+    padding: .45rem 1.8rem;
+  }
+  .cp-spell-card-actions button[data-combat-action="edit-action-rules"]:hover { filter: brightness(1.08); }
+  @container sheet (max-width: 83rem) {
+    .cp-sheet-spell-slot-grid { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+    .cp-sheet-spell-slot-grid .cp-sheet-cantrip-slot { grid-column: 1 / -1; grid-template-columns: auto auto minmax(0, 1fr); justify-self: center; }
+    .cp-sheet-cantrip-slot .spell-grade-seal { grid-row: auto; }
+  }
+  @container sheet (max-width: 63rem) {
+    .cp-sheet-spell-slot-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .cp-sheet-spell-slot-grid .cp-sheet-spell-grade > strong { font-size: clamp(.65rem, 3.2vw, .75rem); }
+    .cp-sheet-spell-slots { padding-inline: .5rem; }
+  }
+  @container sheet (max-width: 24rem) {
+    .cp-spell-card > summary { padding: .8rem; }
+    .cs-spell-emblem { width: 3.3rem; height: 3.3rem; }
+    .cp-entry-card-heading > strong { font-size: 1.23rem; }
+    .cs-magic-values { column-gap: .6rem; }
+    .cp-sheet-spell-slot-grid .spell-grade-seal { width: 2.55rem; height: 2.55rem; }
+  }
+}

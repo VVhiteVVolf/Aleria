@@ -1,11 +1,14 @@
 import { maneuverDescription } from '../combat-styles/martial-motion-text.js';
-import { baseMetres, paceFromMetres, usesCreaturePace } from '../combat/combat-pace.js';
+import { conditionSearchText, refreshConditionEntry, renderEntryHead, renderEntrySummary } from '../combat-sheet/entry-cards.js';
+import { paceFromMetres, usesCreaturePace } from '../combat/combat-pace.js';
+import { escapeCombatHtml as escapeMarkup } from '../combat/ui/combat-presentation-markup.js';
 import { characterIconThumbnail } from '../combat/character-icon-art.js';
 import { refreshLearningBrowser } from '../character-development/learning-browser.js';
 import { renderAttributeIcon } from '../skill-checks/attribute-icon-registry.js?v=20261015-check-options-v1';
-import { renderCombatSheetHeader, renderCombatSheetPages } from '../combat-sheet/combat-sheet-pages.js?v=20261218-handbuch-v1';
+import { renderCombatSheetPages } from '../combat-sheet/combat-sheet-pages.js?v=20261229-kampfbogen';
+import { renderCombatSheetHeader, refreshCombatSheetHeader, renderRepertoire } from '../combat-sheet/overview.js?v=20261229-kampfbogen';
 import { renderCombatConditionPresetOptions, selectCombatConditionPreset } from '../combat-status/combat-condition-authoring.js';
-import { createCombatSheetWorkspace } from '../combat-sheet/combat-sheet-workspace.js?v=20261218-handbuch-v1';
+import { createCombatSheetWorkspace } from '../combat-sheet/combat-sheet-workspace.js?v=20261229-kampfbogen';
 import { getEarnedClassPassiveFeatures } from '../classes/combat-passives/class-passive-curriculum.js';
 import { getDerwynFocusWeapons } from '../classes/combat-passives/derwyn-passives.js';
 const sheetWorkspace = createCombatSheetWorkspace();
@@ -18,7 +21,6 @@ import { renderDevelopmentShop, refreshDevelopmentShop } from '../character-deve
 import { findDevelopmentArchiveDuplicate } from '../character-development/development-entry-reference.js';
 import { isCommittedDevelopmentInput, updateDevelopmentPlan } from '../character-development/development-plan-input.js?v=20261218-ausbildung-v1';
 import { renderDevelopmentOverview, handleDevelopmentAction } from '../character-development/development-overview.js?v=20261218-ausbildung-v1';
-import { describeConditionalEquipmentDefense } from '../character-equipment/equipment-stat-description.js';
 import {
   COMBAT_ATTRIBUTE_DEFINITIONS,
   COMBAT_WEAPON_TYPE_OPTIONS,
@@ -40,7 +42,7 @@ import {
 } from '../combat/combat-profile-model.js?v=20260928-equipment-art-v4';
 import { openCombatEntryEditor } from '../combat/ui/combat-entry-editor.js?v=20261215-handbuch-v2';
 import { getCharacterSpellPresentation } from './character-spell-presentation.js?v=20261220-zauberkarten-v1';
-import { renderEquipmentArtwork } from '../character-equipment/equipment-artwork-view.js?v=20260928-equipment-art-v4';
+import { mountEquipmentCardLinks, refreshEquipmentCards, renderEquipmentCard } from '../combat-sheet/equipment-cards.js';
 import { projectEquipmentArtwork } from '../character-equipment/equipment-artwork.js?v=20260928-equipment-art-v4';
 import { updateCharacterSpellPresentations } from './character-spell-view.js?v=20260928-equipment-art-v4';
 import {
@@ -50,6 +52,7 @@ import {
 } from '../combat/combat-level-up-model.js?v=20260928-equipment-art-v4';
 import { getCombatResourceIconPresentation } from '../combat/combat-resource-icons.js?v=20261218-oekonomie-v1';
 import { renderSpellGradeSeal } from '../combat-sheet/spell-grade-seal.js';
+import { getSpellManaCost } from '../combat/combat-resource-progression.js?v=20260905-resource-balance-v2';
 import { renderActionPoolProgression, renderLevelUpActionPools } from '../combat/ui/combat-action-progression-ui.js?v=20260905-resource-balance-v2';
 import { describeTechniqueDamage, resolveTechniqueDamageFormula } from '../combat/combat-technique-damage.js?v=20260905-party-combat-v1';
 import {
@@ -135,12 +138,6 @@ function renderSpellLevelOptions(value = 0) {
   return Array.from({ length: 11 }, (_entry, level) => (
     `<option value="${level}"${selected(value, level)}>${escapeMarkup(getSpellLevelLabel(level))}</option>`
   )).join('');
-}
-
-function escapeMarkup(value) {
-  const node = document.createElement('span');
-  node.textContent = String(value ?? '');
-  return node.innerHTML;
 }
 
 function selected(value, expected) {
@@ -429,7 +426,7 @@ function renderAttributeRadar(profile) {
   const calculation = createCombatProfileReadModel(profile);
   return `
     <section class="cp-sheet-card cp-sheet-attributes" aria-labelledby="cp-sheet-attributes-title">
-      <div class="cp-sheet-section-head"><div><span>Grundlagen</span><h4 id="cp-sheet-attributes-title">Attribute</h4></div><small>Wert 10 entspricht Modifikator +0</small></div>
+      <h4 id="cp-sheet-attributes-title" title="Wert 10 entspricht Modifikator +0">Attribute</h4>
       <div class="cp-sheet-attribute-layout">
         <details class="cp-sheet-radar-wrap" data-sheet-disclosure="attribute-diagram"><summary>Eigenschaftsdiagramm</summary>
           <svg class="cp-sheet-radar" viewBox="0 0 260 250" role="img" aria-label="Diagramm der sechs Attribute">
@@ -462,23 +459,11 @@ function renderAttributeRadar(profile) {
               <input class="cp-sheet-attribute-score" type="number" min="1" max="40" data-combat-collection="attributes" data-combat-item-id="${attribute.key}" data-combat-property="score" value="${attribute.score}" aria-label="${escapeMarkup(attribute.label)} Wert">
               <strong data-combat-attribute-modifier="${attribute.key}">${displayModifier(getAttributeModifier(effective))}</strong>
               <small class="cp-sheet-attribute-effect" data-combat-attribute-effective="${attribute.key}"${note ? '' : ' hidden'}>${escapeMarkup(note)}</small>
-              <details class="cs-attribute-options"><summary>Anpassen</summary><label>Kürzel<input data-combat-collection="attributes" data-combat-item-id="${attribute.key}" data-combat-property="shortLabel" value="${escapeMarkup(attribute.shortLabel)}" maxlength="8"></label>
+              <details class="cs-attribute-options" data-sheet-disclosure="attribute:${attribute.key}"><summary aria-label="${escapeMarkup(attribute.label)} anpassen">Anpassen</summary><label>Kürzel<input data-combat-collection="attributes" data-combat-item-id="${attribute.key}" data-combat-property="shortLabel" value="${escapeMarkup(attribute.shortLabel)}" maxlength="8"></label>
               <label>Modifikator frei<input type="number" min="-20" max="20" data-combat-collection="attributes" data-combat-item-id="${attribute.key}" data-combat-property="modifierOverride" value="${attribute.modifierOverride ?? ''}" placeholder="auto"></label></details>
             </article>`; }).join('')}
         </div>
       </div>
-    </section>`;
-}
-
-function renderDerivedStats(profile) {
-  return `
-    <section class="cp-sheet-derived" aria-label="Abgeleitete Kampfwerte">
-      <article><span>TP aktuell</span><strong><input type="number" min="0" max="9999" data-combat-path="hitPoints.current" value="${profile.hitPoints.current ?? ''}" placeholder="—"> <i>/</i> <b data-combat-derived="maximum-hit-points">—</b></strong><small>Temporär <input type="number" min="0" max="9999" data-combat-path="hitPoints.temporary" value="${profile.hitPoints.temporary}"></small></article>
-      <article><span>Rüstungsklasse</span><strong data-combat-derived="armor-class">10</strong><small data-combat-derived="armor-routine-short">Rüstung + Geschick + Effekte</small></article>
-      <article><span>Initiative</span><strong data-combat-derived="initiative">+0</strong><small>Geschick + Modifikatoren</small></article>
-      <article><span>Grundbewegung</span><strong><input type="number" min="0" max="${baseMetres(999, usesCreaturePace(activeCharacter || {}))}" data-combat-path="combat.movement" value="${baseMetres(profile.combat.movement, usesCreaturePace(activeCharacter || {}))}"> m</strong><small data-combat-derived="movement"></small></article>
-      <article><span>Kompetenz</span><strong data-combat-derived="proficiency">+2</strong><small>Stufe 1–30</small></article>
-      <article><span>Passive Wahrnehmung</span><strong data-combat-derived="passive-perception">10</strong><small>10 + Wahrnehmungs-Fertigkeit</small></article>
     </section>`;
 }
 
@@ -551,14 +536,13 @@ function renderProficiencies(profile) {
 function renderSkills(profile) {
   return `<article class="cp-sheet-card cp-sheet-skills">
     <div class="cp-sheet-section-head"><div><span>Frei ergänzbar</span><h4>Fertigkeiten</h4></div><button type="button" data-combat-action="add-item" data-combat-collection="skills">+ Fertigkeit</button></div>
-    <div class="cp-sheet-table" role="table">
-      <div class="cp-sheet-table-head" role="row"><span>Gesamt</span><span>Fertigkeit</span><span>Attribut</span><span>Kompetenz</span><span>Bonus</span><span></span></div>
-      ${profile.skills.map(skill => `<div class="cp-sheet-table-row" role="row">
+    <div class="cs-skill-list">
+      ${profile.skills.map(skill => `<div class="cs-skill">
         <strong data-combat-skill-total="${escapeMarkup(skill.id)}" title="Wirksame Kompetenz: ${SKILL_PROFICIENCY_LABELS[getEffectiveSkillProficiency(profile,skill)]}">${displayModifier(getSkillTotal(profile, skill))}</strong>
         <div class="cp-sheet-skill-identity">${renderCharacterSkillIcon(skill)}<input data-combat-collection="skills" data-combat-item-id="${escapeMarkup(skill.id)}" data-combat-property="name" value="${escapeMarkup(skill.name)}" maxlength="100" aria-label="Fertigkeit"><input data-combat-collection="skills" data-combat-item-id="${escapeMarkup(skill.id)}" data-combat-property="notes" value="${escapeMarkup(skill.notes)}" maxlength="500" placeholder="Notiz / Besonderheit" aria-label="Fertigkeitsnotiz"></div>
-        <select data-combat-collection="skills" data-combat-item-id="${escapeMarkup(skill.id)}" data-combat-property="attributeKey" aria-label="Attribut">${renderAttributeOptions(skill.attributeKey)}</select>
-        <select data-combat-collection="skills" data-combat-item-id="${escapeMarkup(skill.id)}" data-combat-property="proficiency" aria-label="Kompetenz"><option value="none"${selected(skill.proficiency, 'none')}>Keine</option><option value="trained"${selected(skill.proficiency, 'trained')}>Trainiert</option><option value="expertise"${selected(skill.proficiency, 'expertise')}>Expertise</option></select>
-        <input type="number" min="-99" max="99" data-combat-collection="skills" data-combat-item-id="${escapeMarkup(skill.id)}" data-combat-property="bonus" value="${skill.bonus}" aria-label="Freier Bonus">
+        <label>Attribut<select data-combat-collection="skills" data-combat-item-id="${escapeMarkup(skill.id)}" data-combat-property="attributeKey" aria-label="Attribut">${renderAttributeOptions(skill.attributeKey)}</select></label>
+        <label>Kompetenz<select data-combat-collection="skills" data-combat-item-id="${escapeMarkup(skill.id)}" data-combat-property="proficiency" aria-label="Kompetenz"><option value="none"${selected(skill.proficiency, 'none')}>Keine</option><option value="trained"${selected(skill.proficiency, 'trained')}>Trainiert</option><option value="expertise"${selected(skill.proficiency, 'expertise')}>Expertise</option></select></label>
+        <label>Bonus<input type="number" min="-99" max="99" data-combat-collection="skills" data-combat-item-id="${escapeMarkup(skill.id)}" data-combat-property="bonus" value="${skill.bonus}" aria-label="Freier Bonus"></label>
         <button type="button" class="cp-sheet-remove" data-combat-action="remove-item" data-combat-collection="skills" data-combat-item-id="${escapeMarkup(skill.id)}" aria-label="Fertigkeit entfernen">×</button>
       </div>`).join('')}
     </div>
@@ -570,9 +554,13 @@ function renderResourceRows(resources = []) {
       <div class="cp-sheet-resource-identity">${renderResourceIcon(resource)}<input class="name" data-combat-collection="resources" data-combat-item-id="${escapeMarkup(resource.id)}" data-combat-property="name" value="${escapeMarkup(resource.name)}" maxlength="100" aria-label="Ressource"></div>
       <label><span>Aktuell</span><input type="number" min="-9999" max="9999" data-combat-collection="resources" data-combat-item-id="${escapeMarkup(resource.id)}" data-combat-property="current" value="${resource.current}"></label>
       <label><span>Maximum</span><input type="number" min="0" max="9999" data-combat-collection="resources" data-combat-item-id="${escapeMarkup(resource.id)}" data-combat-property="maximum" value="${resource.maximum}"${["action", "bonus-action", "reaction", "special-action", "aura-focus"].includes(resource.id) ? ' readonly aria-readonly="true" title="Maximum aus Stufe und Poolwahl"' : ''}></label>
-      <select data-combat-collection="resources" data-combat-item-id="${escapeMarkup(resource.id)}" data-combat-property="recovery" aria-label="Erholung"><option value="manual"${selected(resource.recovery, 'manual')}>Manuell</option><option value="short-rest"${selected(resource.recovery, 'short-rest')}>Kurze Rast</option><option value="long-rest"${selected(resource.recovery, 'long-rest')}>Lange Rast</option><option value="scene"${selected(resource.recovery, 'scene')}>Kommentar / Szene</option><option value="day"${selected(resource.recovery, 'day')}>Tag</option><option value="none"${selected(resource.recovery, 'none')}>Keine</option></select>
       <button type="button" class="cp-sheet-remove" data-combat-action="remove-item" data-combat-collection="resources" data-combat-item-id="${escapeMarkup(resource.id)}" aria-label="Ressource entfernen">×</button>
-      <input class="cp-sheet-resource-notes" data-combat-collection="resources" data-combat-item-id="${escapeMarkup(resource.id)}" data-combat-property="notes" value="${escapeMarkup(resource.notes)}" maxlength="500" placeholder="Regeln, Grenzen oder Besonderheiten dieser Ressource"><small>${resource.scope === 'comment' ? 'Wird pro Gesamtkommentar aufgefüllt.' : (resource.recovery === 'day' ? 'Bleibt erhalten und wird erst am nächsten Aleria-Tag aufgefüllt.' : 'Bleibt zwischen Kommentaren erhalten.')}</small>
+      <details class="cs-recovery" data-sheet-disclosure="resource:${escapeMarkup(resource.id)}">
+        <summary>Erholung &amp; Notiz</summary>
+        <select data-combat-collection="resources" data-combat-item-id="${escapeMarkup(resource.id)}" data-combat-property="recovery" aria-label="Erholung"><option value="manual"${selected(resource.recovery, 'manual')}>Manuell</option><option value="short-rest"${selected(resource.recovery, 'short-rest')}>Kurze Rast</option><option value="long-rest"${selected(resource.recovery, 'long-rest')}>Lange Rast</option><option value="scene"${selected(resource.recovery, 'scene')}>Kommentar / Szene</option><option value="day"${selected(resource.recovery, 'day')}>Tag</option><option value="none"${selected(resource.recovery, 'none')}>Keine</option></select>
+        <input class="cp-sheet-resource-notes" aria-label="Ressourcennotiz" data-combat-collection="resources" data-combat-item-id="${escapeMarkup(resource.id)}" data-combat-property="notes" value="${escapeMarkup(resource.notes)}" maxlength="500" placeholder="Regeln, Grenzen oder Besonderheiten dieser Ressource">
+        <small>${resource.scope === 'comment' ? 'Wird pro Gesamtkommentar aufgefüllt.' : (resource.recovery === 'day' ? 'Bleibt erhalten und wird erst am nächsten Aleria-Tag aufgefüllt.' : 'Bleibt zwischen Kommentaren erhalten.')}</small>
+      </details>
     </div>`).join('');
 }
 
@@ -597,11 +585,10 @@ function getWeaponAttributeLabel(profile, weapon) {
 
 function renderWeapons(profile) {
   return `<section class="cp-sheet-card">
-    <div class="cp-sheet-section-head"><div><span>Inventar als Vorlage · danach frei</span><h4>Waffen</h4></div><div class="cp-sheet-head-actions"><select data-combat-inventory-picker="weapon">${renderInventoryOptions('weapon')}</select><button type="button" data-combat-action="copy-inventory" data-combat-kind="weapon">Übernehmen</button><button type="button" data-combat-action="add-item" data-combat-collection="weapons">+ Waffe</button></div></div>
-    <div class="cp-sheet-fields"><label class="wide"><span>Waffenattribut für diesen Charakter</span><select data-combat-path="combat.weaponAttributeOverride"><option value=""${selected(profile.combat.weaponAttributeOverride || '', '')}>Bisherige Regeln</option><option value="strength"${selected(profile.combat.weaponAttributeOverride, 'strength')}>Stärke</option><option value="dexterity"${selected(profile.combat.weaponAttributeOverride, 'dexterity')}>Geschicklichkeit</option></select><small>Stärke oder Geschicklichkeit ist frei wählbar und gilt für Angriff und Schaden aller Waffen. „Bisherige Regeln“ verwendet die jeweiligen Waffen- und persönlichen Regeln.</small></label></div>
-    <div class="cp-sheet-item-list">${profile.weapons.length ? profile.weapons.map(weapon => `<details class="cp-sheet-item ${weapon.equipped ? 'equipped' : ''}" data-sheet-entry="${escapeMarkup('weapon:' + weapon.id)}" data-sheet-search-text="${escapeMarkup([weapon.name,weapon.damageType,weapon.properties].join(' '))}"><summary class="cs-weapon-summary"><span><strong>${escapeMarkup(weapon.name || 'Unbenannte Waffe')}</strong><small>${escapeMarkup(weapon.damageType)} · ${escapeMarkup(weapon.range)}</small></span><b>${escapeMarkup(weapon.damageFormula.toUpperCase().replace(/D/g,'W'))}</b>${weapon.equipped ? '<em>Aktiv</em>' : `<button type="button" data-combat-action="equip-weapon" data-combat-item-id="${escapeMarkup(weapon.id)}">Auswählen</button>`}</summary><div class="cs-weapon-body">
-      <div class="cp-sheet-item-title"><label class="cp-sheet-equipped"><input type="radio" name="cp-equipped-weapon" data-combat-action="equip-weapon" data-combat-item-id="${escapeMarkup(weapon.id)}"${checked(weapon.equipped)}> aktiv</label><input data-combat-collection="weapons" data-combat-item-id="${escapeMarkup(weapon.id)}" data-combat-property="name" value="${escapeMarkup(weapon.name)}" maxlength="120" placeholder="Waffenname">${weapon.inventoryItemId ? '<span class="cp-sheet-equipment-link">Inventar verknüpft</span>' : '<span class="cp-sheet-equipment-link is-system">Grundangriff</span>'}<button type="button" data-combat-action="edit-action-rules" data-combat-collection="weapons" data-combat-item-id="${escapeMarkup(weapon.id)}" data-combat-entry-kind="weapon">Einsatz &amp; Kosten</button><button type="button" class="cp-sheet-remove" data-combat-action="remove-item" data-combat-collection="weapons" data-combat-item-id="${escapeMarkup(weapon.id)}">×</button></div>
-      ${renderEquipmentArtwork(weapon, { characterId: activeCharacter?.id })}
+    <div class="cp-sheet-section-head"><div><span>Ausrüstung &amp; Grundangriffe</span><h4>Waffen</h4></div><div class="cp-sheet-head-actions"><select aria-label="Inventarwaffe wählen" data-combat-inventory-picker="weapon">${renderInventoryOptions('weapon')}</select><button type="button" data-combat-action="copy-inventory" data-combat-kind="weapon">Übernehmen</button><button type="button" data-combat-action="add-item" data-combat-collection="weapons">+ Waffe</button></div></div>
+    <div class="cs-gear-attribute"><label><span>Waffenattribut</span><select data-combat-path="combat.weaponAttributeOverride"><option value=""${selected(profile.combat.weaponAttributeOverride || '', '')}>Bisherige Regeln</option><option value="strength"${selected(profile.combat.weaponAttributeOverride, 'strength')}>Stärke</option><option value="dexterity"${selected(profile.combat.weaponAttributeOverride, 'dexterity')}>Geschicklichkeit</option></select><small>Gilt für Angriff und Schaden aller Waffen. „Bisherige Regeln“ nutzt das jeweilige Attribut der Waffe und persönliche Regeln.</small></label></div>
+    <div class="cp-sheet-item-list cs-gear-gallery">${profile.weapons.length ? profile.weapons.map(weapon => renderEquipmentCard(weapon, 'weapon', `
+      <div class="cp-sheet-item-title"><label class="cp-sheet-equipped"><input type="radio" name="cp-equipped-weapon" data-combat-action="equip-weapon" data-combat-item-id="${escapeMarkup(weapon.id)}"${checked(weapon.equipped)}> aktiv</label><input data-combat-collection="weapons" data-combat-item-id="${escapeMarkup(weapon.id)}" data-combat-property="name" aria-label="Waffenname" value="${escapeMarkup(weapon.name)}" maxlength="120" placeholder="Waffenname">${weapon.inventoryItemId ? '<span class="cp-sheet-equipment-link">Inventar verknüpft</span>' : '<span class="cp-sheet-equipment-link is-system">Grundangriff</span>'}<button type="button" data-combat-action="edit-action-rules" data-combat-collection="weapons" data-combat-item-id="${escapeMarkup(weapon.id)}" data-combat-entry-kind="weapon">Einsatz &amp; Kosten</button><button type="button" class="cp-sheet-remove" aria-label="Waffe entfernen" data-combat-action="remove-item" data-combat-collection="weapons" data-combat-item-id="${escapeMarkup(weapon.id)}">×</button></div>
       <div class="cp-sheet-fields weapon">
         <label><span>Schadenswurf</span><input data-combat-collection="weapons" data-combat-item-id="${escapeMarkup(weapon.id)}" data-combat-property="damageFormula" value="${escapeMarkup(weapon.damageFormula.toUpperCase().replace(/D/g, 'W'))}" maxlength="40" placeholder="1W8"></label>
         <label><span>Zweihändig / vielseitig</span><input data-combat-collection="weapons" data-combat-item-id="${escapeMarkup(weapon.id)}" data-combat-property="versatileDamageFormula" value="${escapeMarkup(String(weapon.versatileDamageFormula || '').toUpperCase().replace(/D/g, 'W'))}" maxlength="40" placeholder="z. B. 1W10"></label>
@@ -616,18 +603,15 @@ function renderWeapons(profile) {
         <label class="wide"><span>Eigenschaften</span><input data-combat-collection="weapons" data-combat-item-id="${escapeMarkup(weapon.id)}" data-combat-property="properties" value="${escapeMarkup(weapon.properties)}" maxlength="500"></label>
         <label class="wide"><span>Notizen / besondere Regeln</span><textarea data-combat-collection="weapons" data-combat-item-id="${escapeMarkup(weapon.id)}" data-combat-property="notes" maxlength="800">${escapeMarkup(weapon.notes)}</textarea></label>
       </div>
-      <div class="cp-sheet-item-derived">Angriff <strong data-combat-weapon-attack="${escapeMarkup(weapon.id)}">${displayModifier(getWeaponAttackModifier(profile, weapon))}</strong> · Schaden <strong data-combat-weapon-damage="${escapeMarkup(weapon.id)}">${displayModifier(getWeaponDamageModifier(profile, weapon))}</strong></div>
-    </div></details>`).join('') : '<p class="cp-sheet-empty">Noch keine Waffe. Manuell hinzufügen oder aus dem Inventar übernehmen.</p>'}</div>
+    `)).join('') : '<p class="cp-sheet-empty">Noch keine Waffe. Manuell hinzufügen oder aus dem Inventar übernehmen.</p>'}</div>
   </section>`;
 }
 
 function renderArmor(profile) {
   return `<section class="cp-sheet-card">
-    <div class="cp-sheet-section-head"><div><span>Mehrere Schutzquellen kombinierbar</span><h4>Rüstung &amp; Schutz</h4></div><div class="cp-sheet-head-actions"><select data-combat-inventory-picker="armor">${renderInventoryOptions('armor')}</select><button type="button" data-combat-action="copy-inventory" data-combat-kind="armor">Übernehmen</button><button type="button" data-combat-action="add-item" data-combat-collection="armorItems">+ Schutz</button></div></div>
-    <div class="cp-sheet-item-list">${profile.armorItems.length ? profile.armorItems.map(armor => `<article class="cp-sheet-item ${armor.equipped ? 'equipped' : ''}">
-      <div class="cp-sheet-item-title"><label class="cp-sheet-equipped"><input type="checkbox" data-combat-collection="armorItems" data-combat-item-id="${escapeMarkup(armor.id)}" data-combat-property="equipped"${checked(armor.equipped)}> angelegt</label><input data-combat-collection="armorItems" data-combat-item-id="${escapeMarkup(armor.id)}" data-combat-property="name" value="${escapeMarkup(armor.name)}" maxlength="120" placeholder="Rüstung / Schild / Schutz">${armor.inventoryItemId ? '<span class="cp-sheet-equipment-link">Inventar verknüpft</span>' : ''}<button type="button" class="cp-sheet-remove" data-combat-action="remove-item" data-combat-collection="armorItems" data-combat-item-id="${escapeMarkup(armor.id)}">×</button></div>
-      ${renderEquipmentArtwork(armor, { characterId: activeCharacter?.id })}
-      ${describeConditionalEquipmentDefense(armor).map(label => `<p class="cp-sheet-item-derived">${escapeMarkup(label)}</p>`).join('')}
+    <div class="cp-sheet-section-head"><div><span>Mehrere Schutzquellen kombinierbar</span><h4>Rüstungen, Schilde &amp; Magie</h4></div><div class="cp-sheet-head-actions"><select aria-label="Inventarrüstung wählen" data-combat-inventory-picker="armor">${renderInventoryOptions('armor')}</select><button type="button" data-combat-action="copy-inventory" data-combat-kind="armor">Übernehmen</button><button type="button" data-combat-action="add-item" data-combat-collection="armorItems">+ Schutz</button></div></div>
+    <div class="cp-sheet-item-list cs-gear-gallery">${profile.armorItems.length ? profile.armorItems.map(armor => renderEquipmentCard(armor, 'armor', `
+      <div class="cp-sheet-item-title"><input data-combat-collection="armorItems" data-combat-item-id="${escapeMarkup(armor.id)}" data-combat-property="name" aria-label="Name des Schutzes" value="${escapeMarkup(armor.name)}" maxlength="120" placeholder="Rüstung / Schild / Schutz">${armor.inventoryItemId ? '<span class="cp-sheet-equipment-link">Inventar verknüpft</span>' : ''}<button type="button" class="cp-sheet-remove" aria-label="Schutz entfernen" data-combat-action="remove-item" data-combat-collection="armorItems" data-combat-item-id="${escapeMarkup(armor.id)}">×</button></div>
       <div class="cp-sheet-fields armor">
         <label><span>Art</span><select data-combat-collection="armorItems" data-combat-item-id="${escapeMarkup(armor.id)}" data-combat-property="kind"><option value="armor"${selected(armor.kind, 'armor')}>Rüstung</option><option value="shield"${selected(armor.kind, 'shield')}>Schild</option><option value="ward"${selected(armor.kind, 'ward')}>Schutz / Magie</option></select></label>
         <label><span>Basis-RK</span><input type="number" min="0" max="99" data-combat-collection="armorItems" data-combat-item-id="${escapeMarkup(armor.id)}" data-combat-property="baseArmorClass" value="${armor.baseArmorClass ?? ''}" placeholder="keine"></label>
@@ -638,7 +622,7 @@ function renderArmor(profile) {
         <label class="wide"><span>Eigenschaften</span><input data-combat-collection="armorItems" data-combat-item-id="${escapeMarkup(armor.id)}" data-combat-property="properties" value="${escapeMarkup(armor.properties)}" maxlength="500"></label>
         <label class="wide"><span>Notizen / besondere Regeln</span><textarea data-combat-collection="armorItems" data-combat-item-id="${escapeMarkup(armor.id)}" data-combat-property="notes" maxlength="800">${escapeMarkup(armor.notes)}</textarea></label>
       </div>
-    </article>`).join('') : '<p class="cp-sheet-empty">Noch kein Schutz eingetragen.</p>'}</div>
+    `)).join('') : '<p class="cp-sheet-empty">Noch kein Schutz eingetragen.</p>'}</div>
   </section>`;
 }
 
@@ -694,14 +678,11 @@ function renderCardProperty(iconSource, label, value, valueRole = '') {
 }
 
 function renderPresentationDetailCards(collection, title, kicker, kind, addLabel, items, defaultActivation = '') {
-  return `<article class="cp-sheet-card cp-sheet-detail-cards cp-sheet-presentation-cards">
-    <div class="cp-sheet-section-head"><div><span>${kicker}</span><h4>${title}</h4></div><button type="button" data-combat-action="add-detail-item" data-combat-collection="${collection}" data-combat-entry-kind="${kind}"${defaultActivation ? ` data-combat-default-activation="${defaultActivation}"` : ''}>+ ${addLabel}</button></div>
+  return `<article class="cp-sheet-card cp-sheet-detail-cards cp-sheet-presentation-cards" data-entry-group="${kind}">
+    ${renderEntryHead({ collection, kind, title, kicker, addLabel, count: items.length, defaultActivation })}
     <div class="cp-entry-card-list">${items.map(source => {
       const item = kind === 'technique' || kind === 'ability' ? maneuverDescription(source) : source;
-      const costs = (item.costs || []).map(cost => `${cost.amount} ${cost.name}`).join(' · ');
-      const meta = kind === 'quirk'
-        ? ['Eigenschaft', item.appliesWhen, item.target].filter(Boolean).join(' · ')
-        : [getActivationLabel(item.activationType), costs].filter(Boolean).join(' · ');
+      const target = item.target === 'self' ? 'Selbst' : item.target;
       const activeWeapon = draftProfile.weapons.find(weapon => weapon.equipped) || draftProfile.weapons[0];
       const compatible = kind !== 'technique' || isTechniqueCompatibleWithWeapon(item, activeWeapon);
       const damageContext = kind === 'technique' ? resolveCenyrTechniqueWeaponRules(draftProfile, item, activeWeapon || {}) : {};
@@ -712,22 +693,21 @@ function renderPresentationDetailCards(collection, title, kicker, kind, addLabel
         ? [
           renderCardProperty(getActivationIconSource(item.activationType), 'Aktivierung', getActivationLabel(item.activationType)),
           renderCardProperty(getRollIconSource(item.rollFormula, item.damageType), 'Wirkung', [String(item.rollFormula || '').toUpperCase().replace(/D/g, 'W'), item.damageType].filter(Boolean).join(' · ')),
-          renderCardProperty(getRangeIconSource(), 'Ziel & Reichweite', [item.target, item.range].filter(Boolean).join(' · '))
+          renderCardProperty(getRangeIconSource(), 'Ziel & Reichweite', [...new Set([target, item.range].filter(Boolean))].join(' · '))
         ].join('')
         : [
           renderCardProperty(getActivationIconSource('passive'), 'Gilt', item.appliesWhen || 'Dauerhaft'),
-          renderCardProperty(getRangeIconSource(), 'Betroffene', item.target || 'Selbst')
+          renderCardProperty(getRangeIconSource(), 'Betroffene', target || 'Selbst')
         ].join('');
-      return `<details class="cp-entry-card ${kind === 'technique' ? 'cp-sheet-detail-card' : ''} ${item.active && compatible ? 'active' : 'inactive'}" data-compatible="${compatible}" data-sheet-entry="${escapeMarkup(collection + ':' + item.id)}">
-        <summary>${renderEntryIcon(kind, item, 'cp-entry-card-icon')}<span class="cp-entry-card-heading"><small>${escapeMarkup(meta || (item.active ? 'Aktiv' : 'Inaktiv'))}</small><strong>${escapeMarkup(item.name || 'Unbenannter Eintrag')}</strong><span>${escapeMarkup(item.description || 'Noch keine Beschreibung.')}</span></span><i class="cp-card-disclosure" aria-hidden="true"></i></summary>
+      return `<details class="cp-entry-card ${item.active && compatible ? 'active' : 'inactive'}" data-compatible="${compatible}" data-sheet-entry="${escapeMarkup(collection + ':' + item.id)}">
+        ${renderEntrySummary({ kind, item, icon: renderEntryIcon(kind, item, 'cp-entry-card-icon'), compatible, damageRoll, activation: getActivationLabel(item.activationType) })}
         <div class="cp-entry-card-body">
-          <section><h5>Beschreibung</h5><p>${escapeMarkup(item.description || 'Noch keine Beschreibung eingetragen.')}</p></section>
           ${item.mapRule ? `<p class="cp-entry-mechanics-note"><strong>Kampfkarte</strong> ${escapeMarkup(item.mapRule)}</p>` : ''}
           ${item.maplessRule ? `<p class="cp-entry-mechanics-note"><strong>Ohne Karte</strong> ${escapeMarkup(item.maplessRule)}</p>` : ''}
           ${!compatible ? `<p class="cp-entry-limitations">Nicht mit ${escapeMarkup(activeWeapon?.name || 'der aktiven Waffe')} verfügbar.</p>` : ''}
           ${damage ? `<p class="cp-entry-mechanics-note"><strong>Schaden${damageRoll ? `: ${escapeMarkup(damageRoll)}` : ''}</strong> · ${escapeMarkup(damage)}</p>` : ''}
-          ${propertyRows ? `<section><h5>Eigenschaften</h5><div class="cp-card-property-grid">${propertyRows}</div></section>` : ''}
-          ${mechanics ? `<p class="cp-entry-mechanics-note"><strong>Strukturierte Wirkung:</strong> ${escapeMarkup(mechanics)}</p>` : ''}
+          ${propertyRows ? `<div class="cp-card-property-grid">${propertyRows}</div>` : ''}
+          ${mechanics ? `<p class="cp-entry-mechanics-note"><strong>Regelwirkung</strong> ${escapeMarkup(mechanics)}</p>` : ''}
           ${item.triggerRules?.some(rule => rule.enabled !== false) ? `<section><h5>Bedingte Regeln</h5><ul>${item.triggerRules.filter(rule => rule.enabled !== false).map(rule => `<li>${escapeMarkup(describeCombatTriggerRule(rule))}</li>`).join('')}</ul></section>` : ''}
           ${item.requirements || item.limitations ? `<p class="cp-entry-limitations"><strong>Grenzen:</strong> ${escapeMarkup(item.requirements || item.limitations)}</p>` : ''}
           <div class="cp-sheet-detail-actions"><button type="button" data-combat-action="edit-detail-item" data-combat-collection="${collection}" data-combat-item-id="${escapeMarkup(item.id)}" data-combat-entry-kind="${kind}">Bearbeiten</button><button type="button" class="cp-sheet-remove" data-combat-action="remove-item" data-combat-collection="${collection}" data-combat-item-id="${escapeMarkup(item.id)}" aria-label="${escapeMarkup(item.name || 'Eintrag')} entfernen">×</button></div>
@@ -744,12 +724,11 @@ function renderDetailCards(profile, collection, title, kicker, kind, addLabel, i
 
 function renderConditionCollection(profile, title, kicker, addLabel) {
   const collection = 'conditions';
-  return `<article class="cp-sheet-card cp-sheet-conditions">
-    <div class="cp-sheet-section-head"><div><span>${kicker}</span><h4>${title}</h4></div><button type="button" data-combat-action="add-item" data-combat-collection="${collection}">+ ${addLabel}</button></div>
+  return `<article class="cp-sheet-card cp-sheet-conditions" data-entry-group="condition">
+    ${renderEntryHead({ collection, kind: 'condition', title, kicker, addLabel, count: profile.conditions.length })}
     <div class="cp-condition-card-list">${profile.conditions.map(item => {
-      const meta = [item.duration, item.source].filter(Boolean).join(' · ') || (item.active ? 'Aktiver Zustand' : 'Inaktiv');
-      return `<details class="cp-condition-card ${item.active ? 'active' : 'inactive'}">
-        <summary>${renderEntryIcon('condition', item, 'cp-condition-card-icon')}<span class="cp-entry-card-heading"><small>${escapeMarkup(meta)}</small><strong>${escapeMarkup(item.name || 'Unbenannter Zustand')}</strong><span>${escapeMarkup(item.description || 'Noch keine Beschreibung.')}</span></span><i class="cp-card-disclosure" aria-hidden="true"></i></summary>
+      return `<details class="cp-condition-card ${item.active ? 'active' : 'inactive'}" data-sheet-entry="${escapeMarkup(collection + ':' + item.id)}" data-sheet-search-text="${escapeMarkup(conditionSearchText(item))}">
+        ${renderEntrySummary({ kind: 'condition', item, icon: renderEntryIcon('condition', item, 'cp-condition-card-icon') })}
         <div class="cp-condition-card-body">
           ${renderMechanicsSummary(item.mechanics) ? `<p class="cp-entry-mechanics-summary">${escapeMarkup(renderMechanicsSummary(item.mechanics))}</p>` : ''}
           <div class="cp-sheet-narrative-title"><label><input type="checkbox" data-combat-collection="conditions" data-combat-item-id="${escapeMarkup(item.id)}" data-combat-property="active"${checked(item.active)}> aktiv</label><input data-combat-collection="conditions" data-combat-item-id="${escapeMarkup(item.id)}" data-combat-property="name" value="${escapeMarkup(item.name)}" maxlength="100" placeholder="Name"><button type="button" class="cp-sheet-remove" data-combat-action="remove-item" data-combat-collection="conditions" data-combat-item-id="${escapeMarkup(item.id)}" aria-label="${escapeMarkup(item.name || 'Zustand')} entfernen">×</button></div>
@@ -763,7 +742,7 @@ function renderConditionCollection(profile, title, kicker, addLabel) {
 }
 
 function renderNarrativeCollection(profile, collection, title, kicker, addLabel) {
-  if (collection === 'quirks') return renderDetailCards(profile, collection, title, kicker, 'quirk', addLabel);
+  if (collection === 'quirks') return renderDetailCards(profile, collection, `${title} & Marotten`, kicker, 'quirk', addLabel);
   return renderConditionCollection(profile, title, kicker, addLabel);
 }
 
@@ -792,7 +771,7 @@ function renderAuraMechanics(path, title, mechanics = {}) {
 }
 
 function renderAuraComponent(component, path, title) {
-  return `<details class="cp-aura-component" open><summary>${title} · ${escapeMarkup(component.name || '')}</summary>
+  return `<details class="cp-aura-component" data-sheet-disclosure="${path}"><summary>${title}${component.name && component.name !== title ? ` · ${escapeMarkup(component.name)}` : ''}</summary>
     <div class="cp-sheet-fields compact">
       <label class="check"><input type="checkbox" data-combat-path="${path}.enabled"${checked(component.enabled)}> Vorhanden</label>
       <label class="check"><input type="checkbox" data-combat-path="${path}.active"${checked(component.active)}> Wirkt aktuell</label>
@@ -812,7 +791,8 @@ function renderAuraComponent(component, path, title) {
 function renderAura(profile) {
   const aura = profile.aura;
   return `<section class="cp-sheet-card cp-sheet-aura">
-    <div class="cp-sheet-section-head"><div><span>Wille, Ausstrahlung und beherrschter Einfluss</span><h4>Aura, Präsenz &amp; Domäne</h4></div><label class="cp-sheet-toggle"><input type="checkbox" data-combat-path="aura.enabled"${checked(aura.enabled)}> Aura aktiv</label></div>
+    <div class="cp-sheet-section-head"><div><span>Wille &amp; Ausstrahlung</span><h4>Aura, Präsenz &amp; Domäne</h4></div><label class="cp-sheet-toggle"><input type="checkbox" data-combat-path="aura.enabled"${checked(aura.enabled)}> Aura aktiv</label></div>
+    <details class="cs-magic-settings" data-sheet-disclosure="aura.settings"><summary>Domäne, Fokus &amp; Regeln</summary>
     <div class="cp-sheet-fields compact">
       <label><span>Name</span><input data-combat-path="aura.name" value="${escapeMarkup(aura.name)}"></label>
       <label><span>Domäne</span><input data-combat-path="aura.domain" value="${escapeMarkup(aura.domain)}" placeholder="Herrschaft, Sturm, Furcht, Schutz …"></label>
@@ -820,6 +800,7 @@ function renderAura(profile) {
       <label><span>Fokuskosten zum Umgehen</span><input type="number" min="1" max="999" data-combat-path="aura.focusBypassCost" value="${aura.focusBypassCost}"></label>
       <label class="wide"><span>Domänenregeln & Notizen</span><textarea data-combat-path="aura.notes" rows="4">${escapeMarkup(aura.notes)}</textarea></label>
     </div>
+    </details>
     ${renderAuraComponent(aura.activeForm, 'aura.activeForm', 'Aktive Form')}
     ${renderAuraComponent(aura.latentPresence, 'aura.latentPresence', 'Latente Präsenz')}
   </section>`;
@@ -836,20 +817,19 @@ function renderCheats(profile) {
 function renderSpellGrade(resource) {
   const level = getSpellSlotLevel(resource);
   const available = resource.maximum > 0;
-  return `<article class="cp-sheet-spell-grade" data-spell-slot-level="${level ?? ''}" data-available="${available}">
+  const status = available ? 'Frei' : 'Gesperrt';
+  return `<article class="cp-sheet-spell-grade" data-spell-slot-level="${level ?? ''}" data-available="${available}" title="${getSpellLevelLabel(level)} · ${status}">
     ${renderSpellGradeSeal(level)}
-    <strong>${available ? 'Freigeschaltet' : 'Noch gesperrt'}</strong>
+    <strong>${status}</strong>
   </article>`;
 }
 
-function renderSpellSlotProfile(profile) {
+function renderSpellSlotProfile(profile, manaName) {
   const slots = getOrderedSpellSlotResources(profile.resources, profile.magic.slotResourceIds);
-  const manaName = profile.resources.find(resource => resource.id === profile.magic.manaResourceId)?.name || 'Mana';
   return `<section class="cp-sheet-spell-slots" aria-label="Freigeschaltete Zaubergrade">
-    <div class="cp-sheet-subhead"><div><strong>Zaubergrade I–X</strong><small>Freischaltung durch die Charakterstufe · Anwendungen kosten ${escapeMarkup(manaName)}</small></div></div>
     <div class="cp-sheet-spell-slot-grid"><div class="cp-sheet-cantrip-slot" data-spell-slot-level="0">
       ${renderSpellGradeSeal(0)}
-      <span>Zaubertricks</span><strong>1 ${escapeMarkup(manaName)} je Anwendung</strong>
+      <span>Zaubertricks</span><strong>Basis · ${getSpellManaCost(0)} ${escapeMarkup(manaName)}</strong>
     </div>${slots.map(renderSpellGrade).join('')}</div>
   </section>`;
 }
@@ -867,15 +847,24 @@ function renderSpellCard(spell, manaName, profile) {
     Number(upcast.amountPerLevel) ? `+${upcast.amountPerLevel} je Grad` : '',
     upcast.maximumLevel ? `bis Grad ${upcast.maximumLevel}` : ''
   ].filter(Boolean);
-  return `<details class="cp-spell-card ${spell.prepared ? 'prepared' : 'unprepared'}" data-sheet-entry="${escapeMarkup('spell:' + spell.id)}" data-spell-id="${escapeMarkup(spell.id)}">
-    <summary>${renderEntryIcon('spell', spell, 'cp-spell-summary-icon')}<span class="cp-entry-card-heading"><small>${escapeMarkup([spell.school, presentationLabel, getSpellLevelLabel(spell.level)].filter(Boolean).join(' · '))}</small><strong>${escapeMarkup(spell.name || 'Unbenannter Zauber')}</strong><span>${escapeMarkup(spell.description || 'Noch keine Zauberbeschreibung.')}</span></span><span class="cp-spell-ready-state">${spell.prepared ? 'Bereit' : 'Nicht bereit'}</span><i class="cp-card-disclosure" aria-hidden="true"></i></summary>
+  return `<details class="cp-spell-card" data-sheet-entry="${escapeMarkup('spell:' + spell.id)}" data-spell-id="${escapeMarkup(spell.id)}">
+    <summary>
+      <span class="cs-spell-emblem">${renderEntryIcon('spell', spell, 'cp-spell-summary-icon')}${renderSpellGradeSeal(spell.level)}</span>
+      <span class="cp-entry-card-heading">
+        <small>${escapeMarkup([spell.school, presentationLabel].filter(Boolean).join(' · '))}</small>
+        <strong>${escapeMarkup(spell.name || 'Unbenannter Zauber')}</strong>
+        <span class="cs-spell-cost">${renderPropertyIcon(getActivationIconSource(spell.activationType))}<span data-role="spell-cost-value">${escapeMarkup(costLabel)}</span></span>
+      </span>
+      <i class="cp-card-disclosure" aria-hidden="true"></i>
+      <span class="cs-spell-preview">${escapeMarkup(spell.description || 'Noch keine Zauberbeschreibung.')}</span>
+      <span class="cp-spell-ready-state"><span>Vorbereitet</span><span>Nicht vorbereitet</span></span>
+    </summary>
     <div class="cp-spell-card-body">
       <section class="cp-spell-card-hero">
-        <div><p><strong>${escapeMarkup(spell.name || 'Dieser Zauber')}</strong> ist ${escapeMarkup(getSpellLevelLabel(spell.level).toLowerCase())}${spell.damageType ? ` und wirkt mit ${escapeMarkup(spell.damageType)}.` : '.'}</p><h5>Beschreibung</h5><p>${escapeMarkup(spell.description || 'Noch keine Wirkung beschrieben.')}</p></div>
+        <div><h5>Wirkung${spell.damageType ? ` · ${escapeMarkup(spell.damageType)}` : ''}</h5><p>${escapeMarkup(spell.description || 'Noch keine Wirkung beschrieben.')}</p></div>
         <img class="cp-spell-card-art" data-combat-entry-icon data-combat-entry-id="${escapeMarkup(spell.id || '')}" data-combat-entry-kind="spell" data-combat-entry-name="${escapeMarkup(spell.name || '')}"${iconSource ? ` src="${escapeMarkup(iconSource)}"` : ' hidden'} data-fallback-src="${escapeMarkup(fallbackSource)}" alt="" loading="lazy" decoding="async">
       </section>
       <section><h5>Eigenschaften</h5><div class="cp-card-property-grid cp-spell-property-grid">
-        ${renderCardProperty(getActivationIconSource(spell.activationType), 'Kosten', costLabel, 'spell-cost-value')}
         ${renderCardProperty(getRollIconSource(presentation.damage.formula, presentation.damage.damageType), 'Wirkung / Wurf', presentation.damage.label, 'spell-damage-value')}
         ${renderCardProperty(getResolutionIconSource(spell), 'Auflösung', presentation.resolution)}
         ${renderCardProperty(getRangeIconSource(), 'Reichweite', spell.range || 'Zauberreichweite')}
@@ -895,17 +884,26 @@ function renderMagic(profile) {
   const focusWeapons = getDerwynFocusWeapons(profile);
   const unavailableFocus = magic.channelingFocusWeaponId && !focusWeapons.some(weapon => weapon.id === magic.channelingFocusWeaponId);
   return `<article class="cp-sheet-card cp-sheet-magic">
-    <div class="cp-sheet-section-head"><div><span>Mana, Zauberwerte &amp; Repertoire</span><h4>Magie</h4></div><label class="cp-sheet-toggle"><input type="checkbox" data-combat-path="magic.enabled"${checked(magic.enabled)}> Magie aktiv</label></div>
+    <div class="cp-sheet-section-head"><div><span>Magie</span><h4>Zauberbuch</h4></div>
+      <div class="cs-magic-values">
+        <span>Zauberangriff <b data-combat-derived="spell-attack">+0</b></span>
+        <span>Zauber-SG <b data-combat-derived="spell-save-dc">10</b></span>
+        <label class="cp-sheet-toggle"><input type="checkbox" data-combat-path="magic.enabled"${checked(magic.enabled)}> Magie aktiv</label>
+      </div>
+    </div>
+    <details class="cs-magic-settings" data-sheet-disclosure="magic.settings">
+    <summary>Zauberwerte, Mana &amp; Tradition</summary>
     <div class="cp-sheet-fields compact">
       <label><span>Zauberattribut</span><select data-combat-path="magic.castingAttribute">${renderAttributeOptions(magic.castingAttribute)}</select></label>
-      <label><span>Zauberangriff</span><input type="number" min="-99" max="99" data-combat-path="magic.spellAttackOverride" value="${magic.spellAttackOverride ?? ''}" placeholder="automatisch"><small>Aktuell <b data-combat-derived="spell-attack">+0</b></small></label>
-      <label><span>Zauber-SG</span><input type="number" min="0" max="999" data-combat-path="magic.spellSaveDcOverride" value="${magic.spellSaveDcOverride ?? ''}" placeholder="automatisch"><small>Aktuell <b data-combat-derived="spell-save-dc">10</b></small></label>
+      <label><span>Zauberangriff</span><input type="number" min="-99" max="99" data-combat-path="magic.spellAttackOverride" value="${magic.spellAttackOverride ?? ''}" placeholder="automatisch"></label>
+      <label><span>Zauber-SG</span><input type="number" min="0" max="999" data-combat-path="magic.spellSaveDcOverride" value="${magic.spellSaveDcOverride ?? ''}" placeholder="automatisch"></label>
       <label><span>Mana-Ressource</span><select data-combat-path="magic.manaResourceId"><option value="">Keine Verknüpfung</option>${profile.resources.map(resource => `<option value="${escapeMarkup(resource.id)}"${selected(magic.manaResourceId, resource.id)}>${escapeMarkup(resource.name)}</option>`).join('')}</select></label>
       ${focusWeapons.length ? `<label><span>Kanalisator</span><select data-combat-path="magic.channelingFocusWeaponId"><option value="">Geführten Stab oder Dreizack verwenden</option>${unavailableFocus ? `<option value="${escapeMarkup(magic.channelingFocusWeaponId)}" selected>Gespeicherter Kanalisator fehlt</option>` : ''}${focusWeapons.map(weapon => `<option value="${escapeMarkup(weapon.id)}"${selected(magic.channelingFocusWeaponId, weapon.id)}>${escapeMarkup(weapon.name)}</option>`).join('')}</select></label>` : ''}
       <label class="wide"><span>Magische Regeln / Tradition</span><textarea data-combat-path="magic.notes" maxlength="1600" placeholder="Magiesystem, Grenzen, Fokus, Tradition …">${escapeMarkup(magic.notes)}</textarea></label>
     </div>
-    ${renderSpellSlotProfile(profile)}
-    <div class="cp-sheet-subhead"><div><strong>Zauber</strong><small>Ein Zauber öffnet seine vollständige Karte mit Wirkung, Kosten und Regeln.</small></div><button type="button" data-combat-action="add-detail-item" data-combat-collection="magic.spells" data-combat-entry-kind="spell">+ Zauber</button></div>
+    </details>
+    ${magic.enabled || magic.spells.length ? renderSpellSlotProfile(profile, manaName) : ''}
+    <div class="cp-sheet-subhead"><strong>Repertoire</strong><button type="button" data-combat-action="add-detail-item" data-combat-collection="magic.spells" data-combat-entry-kind="spell">+ Zauber</button></div>
     <div class="cp-sheet-spell-list">${magic.spells.map(spell => renderSpellCard(spell, manaName, profile)).join('') || '<p class="cp-sheet-empty">Noch keine Zauber eingetragen.</p>'}</div>
   </article>`;
 }
@@ -926,7 +924,7 @@ function renderSheet() {
   }).combatProfile;
   sheetWorkspace.capture(root);
   const pages = {
-    overview: `${renderDerivedStats(profile)}${renderAttributeRadar(profile)}
+    overview: `${renderAttributeRadar(profile)}${renderRepertoire(profile, renderEntryIcon)}
       <details class="cs-drawer" data-sheet-disclosure="progression"><summary>Ausbildung &amp; Fortschritt bearbeiten</summary>${renderIdentityAndProgression(profile)}${renderProficiencies(profile)}</details>
       <details class="cp-combat-status" data-sheet-disclosure="scene-status"><summary>Aktueller Szenenstand <small>TP, Ressourcen &amp; Zustände</small></summary><section data-character-combat-status aria-label="Aktueller Kampfstand"></section></details>${renderNotes(profile)}`,
     arsenal: `${renderWeapons(profile)}${renderTechniques(profile)}<details class="cs-drawer" data-sheet-disclosure="armor"><summary>Rüstung &amp; Schutz</summary>${renderArmor(profile)}${renderDamageAffinities(profile)}</details>`,
@@ -936,7 +934,7 @@ function renderSheet() {
     rules: `${renderRules(profile)}${renderCheats(profile)}`
   };
   root.innerHTML = `<div class="cp-combat-profile" data-rpg-sheet>
-    ${renderCombatSheetHeader({ name: activeCharacter?.name, portrait: getSafeImageSource(activeCharacter?.portrait), archetype: profile.identity.archetype, level: profile.progression.level + profile.progression.specialLevels })}
+    ${renderCombatSheetHeader({ name: activeCharacter?.name, portrait: getSafeImageSource(activeCharacter?.portrait), profile, creaturePace: usesCreaturePace(activeCharacter || {}) })}
     ${setupNotice ? `<p class="cp-level-up-notice" role="status">${escapeMarkup(setupNotice)}</p>` : ''}
     ${levelUpNotice ? `<p class="cp-level-up-notice" role="status">${escapeMarkup(levelUpNotice)}</p>` : ''}
     ${renderCombatSheetPages(pages)}
@@ -947,6 +945,7 @@ function renderSheet() {
   activateResourceIconFallbacks(root);
   mountCharacterCombatStatus(activeCharacter);
   activateEntryIconFallbacks(root);
+  mountEquipmentCardLinks(root, () => activeCharacter?.inventory?.items || []);
   updateDerivedView();
 }
 
@@ -1055,6 +1054,7 @@ function updateDraftField(target) {
   if (!item) return false;
   setAtPath(item, property, inputValue(target));
   if (collectionPath === 'skills' && property === 'name') updateCharacterSkillIcon(target);
+  if (collectionPath === 'conditions') refreshConditionEntry(target, item);
   if (collectionPath === 'magic.spells' && property === 'level') {
     const level = Math.max(0, Math.min(10, Number(target.value) || 0));
     item.level = level;
@@ -1099,6 +1099,9 @@ function updateDerivedView() {
   const profile = sanitizeCharacterCombatProfile(draftProfile);
   const calculation = createCombatProfileReadModel(profile);
   const resolved = resolveCharacterCombatProfile({ ...(activeCharacter || {}), combatProfile: profile });
+  const sheet = document.getElementById('cp-combat-sheet-root');
+  refreshEquipmentCards(sheet, profile, activeCharacter);
+  refreshCombatSheetHeader(sheet, resolved);
   setDerived('effective-level', resolved.effectiveLevel);
   setDerived('proficiency', displayModifier(resolved.proficiencyBonus));
   setDerived('maximum-hit-points', resolved.maximumHitPoints);
@@ -1147,7 +1150,7 @@ function updateDerivedView() {
   });
   const radar = document.querySelector('[data-combat-radar-polygon]');
   if (radar) radar.setAttribute('points', getRadarPoints(profile));
-  updateCharacterSpellPresentations(document.getElementById('cp-combat-sheet-root'), profile);
+  updateCharacterSpellPresentations(sheet, profile);
 }
 
 function createEmptyItem(collection) {

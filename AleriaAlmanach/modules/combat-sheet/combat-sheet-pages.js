@@ -1,15 +1,35 @@
+import { escapeCombatHtml as escape } from '../combat/ui/combat-presentation-markup.js';
+
 export const COMBAT_SHEET_PAGES = Object.freeze([
-  { id: 'overview', label: 'Übersicht', symbol: '◈' },
-  { id: 'arsenal', label: 'Waffen & Techniken', symbol: '⚔' },
-  { id: 'traits', label: 'Eigenschaften', symbol: '✦' },
-  { id: 'magic', label: 'Magie & Aura', symbol: '☾' },
-  { id: 'resources', label: 'Vorräte & Fertigkeiten', symbol: '▤' },
-  { id: 'rules', label: 'Regeln & Details', symbol: '⚙' }
+  { id: 'overview', label: 'Übersicht', short: 'Übersicht' },
+  { id: 'arsenal', label: 'Waffen & Techniken', short: 'Arsenal' },
+  { id: 'traits', label: 'Eigenschaften', short: 'Eigenschaften' },
+  { id: 'magic', label: 'Magie & Aura', short: 'Magie' },
+  { id: 'resources', label: 'Vorräte & Fertigkeiten', short: 'Vorräte' },
+  { id: 'rules', label: 'Regeln & Details', short: 'Regeln' }
 ]);
-const escape = value => String(value ?? '').replace(/[&<>"']/g, char => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[char]));
-export function renderCombatSheetHeader({ name, portrait, archetype, level }) {
-  return `<header class="cs-heading"><div class="cs-owner">${portrait ? `<img src="${escape(portrait)}" alt="" decoding="async">` : '<span class="cs-owner-symbol" aria-hidden="true">◈</span>'}<div><span class="cs-kicker">Kampf &amp; Abenteuer · Stufe <b data-combat-derived="effective-level">${level}</b></span><h3>${escape(name || 'Charakterbogen')}</h3><p>${escape(archetype || 'Individuelle Ausbildung')}</p></div></div><div class="cs-heading-actions"><button type="button" data-combat-action="open-level-up">Entwicklung</button><button type="button" data-combat-action="open-character-setup">Aufbau &amp; Ausbildung</button></div></header>`;
+
+function renderTab({ id, label, short }) {
+  const active = id === 'overview';
+  return `<button type="button" role="tab" id="cs-tab-${id}" data-sheet-page="${id}" aria-label="${escape(label)}"
+    aria-controls="cs-page-${id}" aria-selected="${active}" tabindex="${active ? 0 : -1}">
+    <span aria-hidden="true"></span><b class="cs-tab-long">${escape(label)}</b><b class="cs-tab-short">${escape(short)}</b>
+  </button>`;
 }
+
+function renderSearch({ id, label }) {
+  if (!['arsenal', 'traits', 'magic'].includes(id)) return '';
+  const prompt = escape(label) + ' durchsuchen';
+  return `<label class="cs-search"><span aria-hidden="true"></span>
+    <input type="search" data-sheet-search="${id}" placeholder="Einträge suchen …" aria-label="${prompt}">
+    <output data-sheet-results="${id}" aria-live="polite"></output></label>`;
+}
+
 export function renderCombatSheetPages(contents) {
-  return `<nav class="cs-tabs" role="tablist" aria-label="Bereiche des Kampfbogens">${COMBAT_SHEET_PAGES.map(page => `<button type="button" role="tab" id="cs-tab-${page.id}" aria-controls="cs-page-${page.id}" aria-selected="${page.id === 'overview'}" tabindex="${page.id === 'overview' ? 0 : -1}" data-sheet-page="${page.id}"><span aria-hidden="true">${page.symbol}</span>${page.label}</button>`).join('')}</nav>${COMBAT_SHEET_PAGES.map(page => `<section class="cs-page" id="cs-page-${page.id}" role="tabpanel" aria-labelledby="cs-tab-${page.id}"${page.id === 'overview' ? '' : ' hidden'}>${['arsenal', 'traits', 'magic'].includes(page.id) ? `<label class="cs-search"><span aria-hidden="true">⌕</span><input type="search" data-sheet-search="${page.id}" placeholder="${escape(page.label)} durchsuchen …" aria-label="${escape(page.label)} durchsuchen"><output data-sheet-results="${page.id}" aria-live="polite"></output></label>` : ''}${contents[page.id] || ''}<p class="cs-search-empty" data-sheet-empty="${page.id}" hidden>Keine passenden Einträge. Ändere den Suchbegriff.</p></section>`).join('')}`;
+  return `<nav class="cs-tabs" role="tablist" aria-label="Bereiche des Kampfbogens">${COMBAT_SHEET_PAGES.map(renderTab).join('')}</nav>
+    ${COMBAT_SHEET_PAGES.map(page => `<section class="cs-page" id="cs-page-${page.id}" role="tabpanel"
+      aria-labelledby="cs-tab-${page.id}"${page.id === 'overview' ? '' : ' hidden'}>
+      ${renderSearch(page)}${contents[page.id] || ''}
+      <p class="cs-search-empty" data-sheet-empty="${page.id}" hidden>Keine passenden Einträge. Ändere den Suchbegriff.</p>
+    </section>`).join('')}`;
 }

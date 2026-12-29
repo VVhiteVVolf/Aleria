@@ -11,6 +11,16 @@ keine Editoren erneut. Suchbegriffe, geöffnete Einträge und Scrollpositionen
 überleben die Navigation. Die bestehenden Charakter- und Kreaturmodule behalten
 Verantwortung für Entwürfe, Regeln und Speicherung.
 
+Der Kopf des Charakterbogens zeigt die berechneten **Profilwerte**. Für den
+aktuellen Szenenstand bleibt das gleichnamige Feld zuständig. `overview.js`
+verwendet die Porträt-, Balken- und Aktionsdarstellung des Mini-Bogens.
+Die Übersicht verlinkt bis zu drei Einträge je Gruppe über die vorhandenen
+`data-sheet-entry`-Schlüssel. Ein Direktsprung löst einen Suchfilter nur auf,
+wenn er sein Ziel verdeckt oder die gesamte Gruppe angefordert wurde.
+Die Karten für Waffen und Rüstungen, persönliche Einträge sowie Zauber
+verwenden die vorhandenen Bildregister und die Entwurfsfelder des Profils.
+Verknüpfte Itemkarten öffnen den gemeinsamen Inventardialog lesend.
+
 Lesender Inventarabgleich verwendet `definitionRulesOnly`: Verbindliche versionierte
 Definitionen werden aufgelöst, frei angepasste alte Waffenwerte bleiben erhalten.
 Ein ausdrücklicher Inventarimport darf die zugehörigen Werte weiterhin übernehmen.

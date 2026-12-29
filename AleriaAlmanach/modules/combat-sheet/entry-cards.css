@@ -1,0 +1,161 @@
+/* Persönliche Einträge. Die Zauberkarten und der Kreaturenbogen verwenden
+   dieselben Basisklassen, haben aber andere Felder und eigene Rahmen. */
+#cp-tab-combat [data-entry-group] {
+  .cs-entry-count {
+    display: inline-block;
+    min-width: 1.65rem;
+    vertical-align: .13em;
+    padding: .18rem .32rem;
+    border: 1px solid var(--handbook-page-rule);
+    border-radius: 50%;
+    text-align: center;
+    font: 600 .85rem/1.35 var(--handbook-text);
+    color: var(--handbook-wine);
+  }
+
+  .cp-entry-card-list, .cp-condition-card-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr));
+    gap: .65rem;
+    align-items: start;
+  }
+
+  :is(.cp-entry-card, .cp-condition-card) {
+    min-width: 0;
+    opacity: 1;
+    border: 1px solid var(--handbook-page-rule);
+    background: linear-gradient(110deg, #f8e6c6a8, #fffaf0ce 45%, #fff8e2b0);
+    box-shadow: inset 0 0 0 2px #fffbee90, 0 2px 4px #69350814;
+    scroll-margin-block: 4.5rem 1rem;
+    container-type: inline-size;
+  }
+
+  :is(.cp-entry-card, .cp-condition-card)[open] { border-color: var(--handbook-rim); }
+  :is(.cp-entry-card, .cp-condition-card) > summary {
+    display: grid;
+    grid-template-columns: 3.8rem minmax(0, 1fr) 1.6rem;
+    gap: .3rem .85rem;
+    padding: .8rem 1rem;
+    background: radial-gradient(ellipse at top left, #eac07448, transparent 60%);
+  }
+  details > summary:hover, details[open] > summary {
+    background: linear-gradient(100deg, #edc6806e, #fff3da70);
+  }
+  summary:focus-visible { outline: 2px solid var(--handbook-wine); outline-offset: -3px; }
+
+  .cp-entry-icon-frame {
+    grid-row: 1 / 3;
+    align-self: start;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    background: none;
+    border: 0;
+    filter: drop-shadow(0 2px 2px #5226094d);
+  }
+  .cp-entry-icon { object-fit: contain; }
+  .inactive .cp-entry-icon { filter: saturate(.5); }
+  .cp-entry-card-heading {
+    grid-area: 1 / 2;
+    gap: .15rem;
+  }
+  .cp-entry-card-heading strong {
+    font-size: 1.32rem;
+    line-height: 1.1;
+    overflow-wrap: anywhere;
+  }
+  .cp-entry-card-heading small {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .12rem .65rem;
+    font-size: .83rem;
+    color: var(--handbook-wine);
+    font-weight: 600;
+  }
+  .cp-entry-card-heading small b { font-style: italic; }
+  .cs-entry-cost, .cs-entry-roll {
+    display: inline-flex;
+    align-items: center;
+    gap: .22rem;
+    min-width: 0;
+  }
+  .cs-entry-cost [data-combat-resource-sign] { --sign-size: 1.4rem; }
+  .cs-entry-roll::before {
+    content: "";
+    flex: none;
+    width: 1.3rem;
+    height: 1.3rem;
+    background: var(--hb-icon-dice) center / contain no-repeat;
+  }
+  .cs-entry-text {
+    grid-area: 2 / 2 / 3 / -1;
+    color: var(--handbook-muted);
+    font: .9rem/1.42 var(--handbook-text);
+    overflow-wrap: anywhere;
+  }
+  .cs-entry-text:empty { display: none; }
+  details:not([open]) .cs-entry-text:not(:empty) {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+  .cp-card-disclosure { grid-area: 1 / 3; }
+  :is(.cp-entry-card-body, .cp-condition-card-body) {
+    padding: .8rem 1rem;
+    font: .9rem/1.45 var(--handbook-text);
+    overflow-wrap: anywhere;
+  }
+  .cp-entry-card-body :is(h5, p, ul) { margin: 0; }
+  .cp-entry-card-body ul { padding-inline-start: 1.2rem; }
+  .cp-card-property-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem 1.25rem;
+  }
+  .cp-card-property {
+    grid-template-columns: 1.8rem minmax(0, 1fr);
+    gap: .5rem;
+    padding: 0;
+    border-bottom: 0;
+  }
+  .cp-card-property-icon {
+    width: 1.8rem;
+    height: 1.8rem;
+    filter: drop-shadow(0 1px 1px #5f381f40);
+  }
+  .cp-card-property > div { display: grid; gap: .07rem; }
+  .cp-card-property > div > span { color: var(--handbook-wine); }
+  .cp-card-property > div > span::after { content: none; }
+  .cp-sheet-detail-actions {
+    border-top: 1px solid var(--cs-rule);
+    padding-top: .65rem;
+    align-items: center;
+  }
+  button[data-combat-action="edit-detail-item"] {
+    background: var(--hb-button);
+    padding: .45rem 1.8rem;
+    border-color: transparent;
+  }
+  button[data-combat-action="edit-detail-item"]::before {
+    content: "";
+    display: inline-block;
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-inline-end: .4rem;
+    vertical-align: middle;
+    background: var(--hb-icon-quill) center / contain no-repeat;
+  }
+  @container (max-width: 22rem) {
+    :is(.cp-entry-card, .cp-condition-card) > summary {
+      padding: .7rem;
+      grid-template-columns: 3rem minmax(0, 1fr) 1.5rem;
+      gap: .5rem;
+    }
+    .cp-entry-icon-frame { grid-row: 1; align-self: center; }
+    .cs-entry-text { grid-column: 1 / -1; }
+    .cp-entry-card-heading strong { font-size: 1.18rem; }
+    .cp-entry-card-body, .cp-condition-card-body { padding-inline: .7rem; }
+  }
+}
