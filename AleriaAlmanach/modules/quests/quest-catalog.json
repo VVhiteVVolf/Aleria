@@ -3321,6 +3321,30 @@
       "title": "Im Inneren der Hütte"
     },
     {
+      "id": "tiefenwyrm",
+      "title": "Tiefenwyrm · Schiffsbuch"
+    },
+    {
+      "id": "tiefenwyrm-hauptdeck",
+      "title": "Hauptdeck"
+    },
+    {
+      "id": "tiefenwyrm-vorderkastell",
+      "title": "Vorderkastell"
+    },
+    {
+      "id": "tiefenwyrm-achterkastell",
+      "title": "Achterkastell"
+    },
+    {
+      "id": "tiefenwyrm-zwischendeck",
+      "title": "Zwischendeck"
+    },
+    {
+      "id": "tiefenwyrm-unterraum",
+      "title": "Unterraum"
+    },
+    {
       "id": "gestuet-caerthwyn",
       "title": "Gestüt Caerthwyn"
     },
@@ -7231,6 +7255,121 @@
       "id": "uathneachs-heim-innen::session:schreibstube",
       "title": "Im Inneren der Hütte · Schreibstube",
       "moduleId": "uathneachs-heim-innen"
+    },
+    {
+      "id": "tiefenwyrm",
+      "title": "Tiefenwyrm · Schiffsbuch",
+      "moduleId": "tiefenwyrm"
+    },
+    {
+      "id": "tiefenwyrm-hauptdeck",
+      "title": "Hauptdeck",
+      "moduleId": "tiefenwyrm-hauptdeck"
+    },
+    {
+      "id": "tiefenwyrm-hauptdeck::session:hauptmast",
+      "title": "Hauptdeck · Am Hauptmast",
+      "moduleId": "tiefenwyrm-hauptdeck"
+    },
+    {
+      "id": "tiefenwyrm-hauptdeck::session:beiboot",
+      "title": "Hauptdeck · Fallreep und Beiboot",
+      "moduleId": "tiefenwyrm-hauptdeck"
+    },
+    {
+      "id": "tiefenwyrm-hauptdeck::session:kraehennest",
+      "title": "Hauptdeck · Krähennest",
+      "moduleId": "tiefenwyrm-hauptdeck"
+    },
+    {
+      "id": "tiefenwyrm-vorderkastell",
+      "title": "Vorderkastell",
+      "moduleId": "tiefenwyrm-vorderkastell"
+    },
+    {
+      "id": "tiefenwyrm-vorderkastell::session:bug",
+      "title": "Vorderkastell · Back und Ankerwinde",
+      "moduleId": "tiefenwyrm-vorderkastell"
+    },
+    {
+      "id": "tiefenwyrm-vorderkastell::session:waffenkammer",
+      "title": "Vorderkastell · Wachbank und Waffenkammer",
+      "moduleId": "tiefenwyrm-vorderkastell"
+    },
+    {
+      "id": "tiefenwyrm-achterkastell",
+      "title": "Achterkastell",
+      "moduleId": "tiefenwyrm-achterkastell"
+    },
+    {
+      "id": "tiefenwyrm-achterkastell::session:pinne",
+      "title": "Achterkastell · Ruderpinne und Schiffsglocke",
+      "moduleId": "tiefenwyrm-achterkastell"
+    },
+    {
+      "id": "tiefenwyrm-achterkastell::session:idwals-kajuete",
+      "title": "Achterkastell · Idwals Kajüte",
+      "moduleId": "tiefenwyrm-achterkastell"
+    },
+    {
+      "id": "tiefenwyrm-achterkastell::session:trevors-kammer",
+      "title": "Achterkastell · Trevors Kammer",
+      "moduleId": "tiefenwyrm-achterkastell"
+    },
+    {
+      "id": "tiefenwyrm-achterkastell::session:kartenstube",
+      "title": "Achterkastell · Kartenstube und Schiffskasse",
+      "moduleId": "tiefenwyrm-achterkastell"
+    },
+    {
+      "id": "tiefenwyrm-zwischendeck",
+      "title": "Zwischendeck",
+      "moduleId": "tiefenwyrm-zwischendeck"
+    },
+    {
+      "id": "tiefenwyrm-zwischendeck::session:logis",
+      "title": "Zwischendeck · Mannschaftslogis und Backen",
+      "moduleId": "tiefenwyrm-zwischendeck"
+    },
+    {
+      "id": "tiefenwyrm-zwischendeck::session:wachkammer",
+      "title": "Zwischendeck · Wachkammer",
+      "moduleId": "tiefenwyrm-zwischendeck"
+    },
+    {
+      "id": "tiefenwyrm-zwischendeck::session:bordwache",
+      "title": "Zwischendeck · Quartier der Bordwache",
+      "moduleId": "tiefenwyrm-zwischendeck"
+    },
+    {
+      "id": "tiefenwyrm-zwischendeck::session:kombuese",
+      "title": "Zwischendeck · Kombüse",
+      "moduleId": "tiefenwyrm-zwischendeck"
+    },
+    {
+      "id": "tiefenwyrm-zwischendeck::session:verbandsplatz",
+      "title": "Zwischendeck · Verbandsplatz",
+      "moduleId": "tiefenwyrm-zwischendeck"
+    },
+    {
+      "id": "tiefenwyrm-unterraum",
+      "title": "Unterraum",
+      "moduleId": "tiefenwyrm-unterraum"
+    },
+    {
+      "id": "tiefenwyrm-unterraum::session:proviant",
+      "title": "Unterraum · Wasser und Proviant",
+      "moduleId": "tiefenwyrm-unterraum"
+    },
+    {
+      "id": "tiefenwyrm-unterraum::session:segellast",
+      "title": "Unterraum · Segellast und Werkbank",
+      "moduleId": "tiefenwyrm-unterraum"
+    },
+    {
+      "id": "tiefenwyrm-unterraum::session:bilge",
+      "title": "Unterraum · Bilge und Lenzpumpe",
+      "moduleId": "tiefenwyrm-unterraum"
     },
     {
       "id": "gestuet-caerthwyn",
@@ -11151,6 +11290,7 @@
     "AleriaAlmanach/modules/skalli-retinue/retinue-data.js",
     "AleriaAlmanach/modules/stille-einkehr/kloster-data.js",
     "AleriaAlmanach/modules/theatre-program/theatre-program-data.js",
+    "AleriaAlmanach/modules/tiefenwyrm/tiefenwyrm-data.js",
     "AleriaAlmanach/modules/uisge-beatha-hueter/uisge-beatha-hueter-data.js",
     "AleriaAlmanach/modules/windreiter/windreiter-data.js",
     "AleriaAlmanach/modules/zum-honigtoertchen/honigtoertchen-data.js",
