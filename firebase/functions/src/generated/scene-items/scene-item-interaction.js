@@ -16,15 +16,38 @@ export function applySceneItemInteraction({ entry, actor, sourceActor, operation
   if (operation === 'use' && inferInventoryUseMode(entry.item) === 'consume') throw new Error('Verbrauchsgüter werden über Konsumieren verwendet.');
   if (entry.operation === 'drop' && operation !== 'pickup') throw new Error('Die fallengelassene Waffe muss zuerst aufgehoben werden.');
   const sameOwner = entry.sourceActorId === actor.characterId;
-  let inventory = clone(actor.inventory);
-  inventory.items ||= [];
-  let sourceInventory = null;
-  let sourceCombatProfile = null;
-  let combatProfile = null;
   const costs = operation === 'pickup' ? [{ resourceId: choosePickupResource(actor.resources, paymentResource), amount: 1 }] : [];
   const payment = applyCombatResourceCosts(actor.resources, costs);
   if (!payment.sufficient) throw new Error('Die Aktionskosten können nicht bezahlt werden.');
-  if (operation === 'pickup' && !sameOwner) {
+  const { inventory, sourceInventory, sourceCombatProfile, combatProfile } = operation === 'pickup'
+    ? transferScenePickup({entry, actor, sourceActor, definitions, torchClock})
+    : { inventory:clone(actor.inventory), sourceInventory:null, sourceCombatProfile:null, combatProfile:null };
+  inventory.items ||= [];
+  const used = operation !== 'pickup' && entry.item.definitionRef ? applyInventoryUseToInventory({ items: [storeInventoryItem(entry.item)] }, { item: entry.item, mode: operation, quantity: 1 }, { definitions, recoveryDayKey }) : null;
+  const event = { operation, sceneItemId: entry.sceneItemId, actorId: actor.characterId, sourceActorId: entry.sourceActorId || '',
+    ...(used?.inventory.items[0]?.itemState ? { itemState: used.inventory.items[0].itemState } : {}),
+    item: storeInventoryItem(clone(entry.item)), text: operation === 'pickup'
+      ? `${actor.name} hebt ${entry.item.name} auf.${entry.torchPoint ? ' Die Fackel ist gelöscht und verstaut.' : sameOwner ? ' Die Waffe liegt wieder sicher in der Hand.' : ' Der Gegenstand ist nun in seinem Besitz.'}`
+      : `${actor.name} ${operation === 'consume' ? 'verbraucht' : 'benutzt'} ${entry.item.name}.` };
+  const inventoryUse = normalizeInventoryUse({ usageId, actorId: actor.characterId, actorName: actor.name,
+    actorPersistence: actor.persistence, item: entry.item, quantity: 1, mode: operation === 'consume' ? 'consume' : 'use',
+    requestedMode: operation === 'consume' ? 'consume' : 'use', source: 'scene', sceneItemId: entry.sceneItemId,
+    operation, paymentResource: costs[0]?.resourceId || '', sceneItemEvent: event,
+    ...(used?.inventoryUse.chargeSnapshot ? { chargeSnapshot: used.inventoryUse.chargeSnapshot } : {}),
+    resourceSnapshot: costs.length ? { before: actor.resources, after: payment.after, changes: payment.changes } : null });
+  if (operation === 'pickup' && !sameOwner) inventoryUse.inventorySnapshot = { before: clone(actor.inventory), after: inventory };
+  return { inventory, inventoryUse, resources: payment.after, sourceInventory, sourceCombatProfile, combatProfile,
+    inventoryChanged: operation === 'pickup' && !sameOwner };
+}
+
+// Physical ownership is shared by the action-based pickup and the manual
+// distribution of a scene's remaining finds. Costs belong to the action.
+export function transferScenePickup({entry, actor, sourceActor, definitions, torchClock}) {
+  if (!entry?.available) throw Error('Dieser Fund wurde bereits aufgenommen.');
+  const inventory = clone(actor.inventory);
+  inventory.items ||= [];
+  let sourceInventory = null, sourceCombatProfile = null, combatProfile = null;
+  if (entry.sourceActorId !== actor.characterId) {
     if (entry.sourceActorId) {
       if (sourceActor?.id !== entry.sourceActorId) throw new Error('Die ursprüngliche Waffenquelle fehlt.');
       sourceInventory = clone(sourceActor.inventory);
@@ -55,19 +78,5 @@ export function applySceneItemInteraction({ entry, actor, sourceActor, operation
     inventory.items.push(picked.item);
     combatProfile = picked.combatProfile;
   }
-  const used = operation !== 'pickup' && entry.item.definitionRef ? applyInventoryUseToInventory({ items: [storeInventoryItem(entry.item)] }, { item: entry.item, mode: operation, quantity: 1 }, { definitions, recoveryDayKey }) : null;
-  const event = { operation, sceneItemId: entry.sceneItemId, actorId: actor.characterId, sourceActorId: entry.sourceActorId || '',
-    ...(used?.inventory.items[0]?.itemState ? { itemState: used.inventory.items[0].itemState } : {}),
-    item: storeInventoryItem(clone(entry.item)), text: operation === 'pickup'
-      ? `${actor.name} hebt ${entry.item.name} auf.${entry.torchPoint ? ' Die Fackel ist gelöscht und verstaut.' : sameOwner ? ' Die Waffe liegt wieder sicher in der Hand.' : ' Der Gegenstand ist nun in seinem Besitz.'}`
-      : `${actor.name} ${operation === 'consume' ? 'verbraucht' : 'benutzt'} ${entry.item.name}.` };
-  const inventoryUse = normalizeInventoryUse({ usageId, actorId: actor.characterId, actorName: actor.name,
-    actorPersistence: actor.persistence, item: entry.item, quantity: 1, mode: operation === 'consume' ? 'consume' : 'use',
-    requestedMode: operation === 'consume' ? 'consume' : 'use', source: 'scene', sceneItemId: entry.sceneItemId,
-    operation, paymentResource: costs[0]?.resourceId || '', sceneItemEvent: event,
-    ...(used?.inventoryUse.chargeSnapshot ? { chargeSnapshot: used.inventoryUse.chargeSnapshot } : {}),
-    resourceSnapshot: costs.length ? { before: actor.resources, after: payment.after, changes: payment.changes } : null });
-  if (operation === 'pickup' && !sameOwner) inventoryUse.inventorySnapshot = { before: clone(actor.inventory), after: inventory };
-  return { inventory, inventoryUse, resources: payment.after, sourceInventory, sourceCombatProfile, combatProfile,
-    inventoryChanged: operation === 'pickup' && !sameOwner };
+  return { inventory, sourceInventory, sourceCombatProfile, combatProfile };
 }

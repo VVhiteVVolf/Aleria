@@ -82,6 +82,74 @@ const commentSectionEditor = (() => {
     insert([allowed.includes(kind) ? kind : 'action'], _commentSegments.length);
   }
 
+  function chooseFieldActor(actorId, empty) {
+    if (_manualMode || _commentMode === 'narrator') return false;
+    if (_commentMode === 'creature' && window.AleriaCommentSceneCast?.getActor?.(actorId, false)) return true;
+    if (_selectedCharId && _selectedCharId !== actorId && !empty) return false;
+    const actor = getAvailableCommentCharacterById(actorId);
+    if (actor?.id !== actorId || !commentActorMatchesComposerMode(actor, _commentMode)
+      || !isCommentCharacterAllowedForActivePlayer(actor)) return false;
+    if (_selectedCharId !== actorId) {
+      selectCharForComment(actorId, { render: false, persist: false, preserveSegmentImageSets: true });
+    }
+    return _selectedCharId === actorId;
+  }
+
+  function fieldSection({ action, name, sceneItemId, challenge, skillId, actorId }) {
+    if (action === 'challenge') {
+      const settings = window.AleriaSkillChecks?.getChallengeAttemptSettings?.(challenge, skillId);
+      if (!settings || settings.actorId && settings.actorId !== actorId) return null;
+      return makeChallengeCommentSegment(challenge, settings);
+    }
+    if (action === 'speech' || action === 'interact') return createSegment(action);
+    if (!sceneItemId || !['pickup', 'use', 'consume'].includes(action)) return null;
+    const text = { pickup: 'Hebt ' + name + ' auf.', use: 'Benutzt ' + name + '.', consume: 'Verbraucht ' + name + '.' };
+    return Object.assign(createSegment(action === 'consume' ? 'consume' : 'interact'), {
+      text: text[action], inventorySource: 'scene', sceneItemId,
+      inventoryOperation: action === 'pickup' ? 'pickup' : 'use', inventoryPaymentResource: ''
+    });
+  }
+
+  function insertFromField(request, { deferRender = false } = {}) {
+    if (!canEdit()) return;
+    const { segmentId, actorId, action, name } = request;
+    const index = segmentId ? _commentSegments.findIndex(s => s.id === segmentId) : _commentSegments.length - 1;
+    if (index < 0) return;
+    const first = _commentSegments[0];
+    const empty = _commentSegments.length === 1 && isUntouchedCommentSpeech(first)
+      && !first.battlefieldOrder && !first.templateVoiceChoice && !first.actionIconId;
+    if (!chooseFieldActor(actorId, empty)) {
+      const error = document.getElementById('cf-error');
+      error.textContent = 'Die Figur auf der Karte passt nicht zum aktuellen Entwurf. Wähle im Beitrag dieselbe Figur.';
+      error.style.display = 'block';
+      return;
+    }
+    const section = fieldSection(request);
+    if (!section) return;
+    // Regular characters follow the active picker. A fixed id here would keep
+    // showing the previous character's field choices after a speaker switch.
+    if (_selectedCharId !== actorId) section.actorId = actorId;
+    const next = _commentSegments.slice();
+    if (empty) next.splice(0, 1, section);
+    else next.splice(index + 1, 0, section);
+    const focus = () => {
+      const field = document.getElementById(getCommentSegmentTextareaId(section));
+      if (!field) return;
+      // The visible object is a writing prompt, never posted as the player's words.
+      if (name && action === 'speech') field.placeholder = 'Was sagst du über „' + name + '“?';
+      if (name && action === 'interact') field.placeholder = 'Wie interagierst du mit „' + name + '“?';
+      focusText(section, section.text.length);
+    };
+    if (deferRender) {
+      _commentSegments = next;
+      persistCommentDraft();
+    } else {
+      apply(next);
+      focus();
+    }
+    return focus;
+  }
+
   function remove(id) {
     if (!canEdit()) return;
     const index = _commentSegments.findIndex(segment => segment.id === id);
@@ -288,5 +356,5 @@ const commentSectionEditor = (() => {
   });
   editor?.addEventListener('dragend', clearDrag);
 
-  return { append, remove, renderControls, renderGap, refresh, reset };
+  return { append, insertFromField, remove, renderControls, renderGap, refresh, reset };
 })();

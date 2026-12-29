@@ -86,7 +86,7 @@ async function checkArenaField(layout) {
 async function checkArenaPreview(layout, threadId) {
   await checkEmptyScene(threadId);
   await viewField.waitFor({ state: 'visible' });
-  assert.equal(await viewField.innerText(), 'Kampfkarte ansehen');
+  assert.equal(await viewField.textContent(), 'Kampfkarte ansehen');
   assert.equal(await viewField.getAttribute('data-thread-id'), threadId);
   assert.equal(await overlay.locator('[data-distribute-loot]').count(), 0);
   await preview.capture(layout + '-vorschau-einstieg');
@@ -100,7 +100,7 @@ async function checkArenaPreview(layout, threadId) {
   await dialog.locator('header [data-bf-action="close"]').click();
   await dialog.waitFor({ state: 'detached' });
   await checkEmptyScene(threadId);
-  assert.equal(await viewField.innerText(), 'Kampfkarte ansehen');
+  assert.equal(await viewField.textContent(), 'Kampfkarte ansehen');
 }
 
 // Use only the combat announcement's local draft, with the same participants

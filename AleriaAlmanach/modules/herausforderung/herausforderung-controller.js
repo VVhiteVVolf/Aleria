@@ -108,7 +108,7 @@ function importDraft(event, issues) {
   root.querySelector('[data-herausforderung-field="title"]').value = event.title;
   root.querySelector('[data-herausforderung-field="publicDescription"]').value = event.publicDescription;
   setChallengeSceneImage(root, event.sceneImage);
-  draftApproaches = event.approaches;
+  draftApproaches = event.approaches.length ? event.approaches : defaultApproaches();
   draftAudience = normalizeChallengeAudience(event.audience);
   draftTargetActor = normalizeChallengeTarget(event.targetActor);
   draftCombatBound = event.combatBound;
@@ -168,12 +168,13 @@ function openDialog(comment = null, { phase, elementType = 'challenge' } = {}) {
     const event = normalizeHerausforderungEvent(editingComment.herausforderung);
     title.value = event.title; description.value = event.publicDescription;
     setChallengeSceneImage(root, event.sceneImage);
-    draftApproaches = event.approaches; draftAudience = event.audience; draftCombatBound = event.combatBound;
+    draftApproaches = event.approaches.length ? event.approaches : defaultApproaches(); draftAudience = event.audience; draftCombatBound = event.combatBound;
     draftTargetActor = event.targetActor;
   }
   renderDialog();
-  setHerausforderungStatus(editingComment ? 'Änderungen gelten für neue Versuche. Bisherige Würfe und Folgen bleiben erhalten.' : 'Öffentliche Beschreibung sowie mindestens einen Ansatz mit Probe, Schwierigkeit und verdeckter Erkenntnis ausfüllen.');
+  if (editingComment) setHerausforderungStatus('Änderungen gelten für neue Versuche. Bisherige Würfe und Folgen bleiben erhalten.');
   globalThis.activateDialog?.('herausforderung-overlay', { initialFocus: '[data-herausforderung-field="title"]' });
+  root.querySelectorAll('.herausforderung-card, .herausforderung-body').forEach(panel => { panel.scrollTop = 0; });
 }
 
 function closeDialog() {
@@ -224,16 +225,17 @@ function buildDraft() {
   const root = document.getElementById('herausforderung-overlay');
   const element = authoringEditor?.read() || { elementType: 'challenge' };
   const narrative = element.elementType === 'narration';
+  const approaches = authoringEditor?.offersChecks() === false ? [] : draftApproaches;
   return {
     ...element,
     ...(editingComment?.herausforderung?.reaction ? { reaction: editingComment.herausforderung.reaction } : {}),
     title: root?.querySelector('[data-herausforderung-field="title"]')?.value || 'Herausforderung',
     publicDescription: root?.querySelector('[data-herausforderung-field="publicDescription"]')?.value || '',
     sceneImage: readChallengeSceneImage(root),
-    targetActor: narrative ? { mode: 'none' } : draftTargetActor,
+    targetActor: approaches.length ? draftTargetActor : { mode: 'none' },
     audience: narrative ? { mode: 'all', actorIds: [] } : draftAudience,
-    combatBound: !narrative && (draftCombatBound || draftAudience.mode === 'combatants' || challengeRequiresCombat(draftApproaches)),
-    approaches: narrative ? [] : draftApproaches
+    combatBound: !narrative && (draftCombatBound || draftAudience.mode === 'combatants' || challengeRequiresCombat(approaches)),
+    approaches
   };
 }
 
@@ -316,6 +318,7 @@ function getAvailableAttemptTarget(request) {
 }
 
 function attemptApproach(trigger) {
+  const actorId = trigger.closest('[data-scene-element-card]')?.dataset.fieldActorId;
   const request = { threadId: globalThis.getCurrentCommentThreadId?.() || '',
     commentId: trigger.dataset.commentId, approachId: trigger.dataset.approachId };
   const target = getAvailableAttemptTarget(request);
@@ -328,7 +331,7 @@ function attemptApproach(trigger) {
       globalThis.showAppStatus?.('Diese Fertigkeit ist für den Lösungsweg nicht mehr verfügbar.', 'error');
       return;
     }
-    globalThis.openCommentFormForSkillChallenge?.(latest, skillId);
+    globalThis.openCommentFormForSkillChallenge?.(latest, skillId, actorId);
   });
   if (!opened) globalThis.showAppStatus?.('Für diesen Lösungsweg ist keine passende Fertigkeit verfügbar.', 'error');
 }

@@ -2,6 +2,7 @@ import {escapeCombatHtml as esc} from '../combat/ui/combat-presentation-markup.j
 import {nearbyFixtures,fixtureLabel,canLoot} from './field-fixtures.js';
 import {positionLabel} from './field-geometry.js';
 import {fogModes} from './field-fog.js';
+import {refreshFieldScene} from './field-scene-refresh.js';
 
 async function send(entryId,action,data){
   if(entryId!==globalThis.getCurrentCommentThreadId?.())throw Error('Die Szene hat gewechselt.');
@@ -21,7 +22,8 @@ export async function mayOpenDirectorView(threadId,map){
 }
 export async function useObject(threadId,revision,id,actorId='',from='',carrier=''){
   const result=await send(threadId,'fixture',{revision,id,actorId,from,carrier,operationId:crypto.randomUUID()});
-  if(threadId===globalThis.getCurrentCommentThreadId?.())await globalThis.loadCommentsIntoPage?.(threadId,true,{page:'last'});
+  if(actorId && result.id) await refreshFieldScene(threadId,result.id);
+  else if(threadId===globalThis.getCurrentCommentThreadId?.())await globalThis.loadCommentsIntoPage?.(threadId,true,{page:'last'});
   return result;
 }
 const command=(op,label)=>'<button type="button" data-session-op="'+op+'">'+label+'</button>';

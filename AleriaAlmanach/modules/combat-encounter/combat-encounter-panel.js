@@ -1,4 +1,4 @@
-import { fieldButtons } from '../battlefield/field-encounter.js';
+import { fieldButtons, fieldControls } from '../battlefield/field-encounter.js';
 import { getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
 import { ENCOUNTER_STATUS_LABELS } from '../combat/combat-encounter-outcome.js';
 import { escapeCombatHtml as escape } from '../combat/ui/combat-presentation-markup.js';
@@ -14,13 +14,22 @@ export function renderEncounterActions(encounter, threadId) {
   </div>`;
 }
 
-// Owns only its adjacent panel. The comments renderer supplies the current host
-// and complete timeline, independently of comment pagination.
+// The scene owns one map entry, even when its artwork is hidden. Standalone comment surfaces
+// keep the complete control group in their adjacent panel.
+function renderFieldControls(host, comments, encounter, threadId) {
+  const slot = host.parentElement?.querySelector(':scope.session-page > [data-session-map]');
+  if (!slot) return fieldButtons(comments, encounter, threadId);
+  const { view, panel } = fieldControls(comments, encounter, threadId);
+  if (slot.innerHTML !== view) slot.innerHTML = view;
+  return panel ? `<div class="bf-controls">${panel}</div>` : '';
+}
+
+// The comments renderer supplies the complete timeline, independently of pagination.
 export function renderActiveEncounterPanel(scroll, threadId, comments) {
   if (!scroll?.parentElement) return;
   let panel = scroll.previousElementSibling?.matches('[data-combat-encounter-panel]') ? scroll.previousElementSibling : null;
   const encounter = getActiveCombatEncounter(comments);
-  const buttons = fieldButtons(comments, encounter, threadId);
+  const buttons = renderFieldControls(scroll.parentElement, comments, encounter, threadId);
   if (!encounter && !buttons) { panel?.remove(); return; }
   if (!panel) {
     panel = document.createElement('section');

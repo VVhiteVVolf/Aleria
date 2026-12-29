@@ -28,7 +28,7 @@ export function getHerausforderungValidationIssues(event = {}) {
   if (audienceError) issues.push({ field: 'audience', message: audienceError });
   if (!String(event.publicDescription || '').trim()) issues.push({ field: 'publicDescription', message: 'Eine öffentliche Beschreibung ist erforderlich.' });
   const approaches = Array.isArray(event.approaches) ? event.approaches : [];
-  if (!approaches.length && event.elementType !== 'narration') issues.push({ field: 'approaches', message: 'Mindestens ein Ansatz ist erforderlich.' });
+  if (!approaches.length && !['narration', 'item'].includes(event.elementType)) issues.push({ field: 'approaches', message: 'Mindestens ein Ansatz ist erforderlich.' });
   if (approaches.length > MAX_HERAUSFORDERUNG_APPROACHES) issues.push({ field: 'approaches', message: 'Höchstens sechs Ansätze sind erlaubt.' });
   const ids = new Set();
   approaches.forEach((approach, index) => {

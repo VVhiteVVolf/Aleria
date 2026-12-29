@@ -105,6 +105,7 @@ export function createSceneElementsController({ renderChallenge }) {
   }
   function describeInteraction(element) {
     if (element.elementType === 'narration') status('');
+    else if (element.elementType === 'item' && element.comment.herausforderung?.approaches?.length === 0) status('Für diesen Gegenstand ist keine Probe nötig.');
     else status(element.closed ? 'Die gespeicherte Auswertung bleibt erhalten.' : 'Wähle einen Lösungsweg oder eine bewusste Interaktion.');
   }
   function open(id, fromField = false, actorId = '') {
@@ -125,6 +126,7 @@ export function createSceneElementsController({ renderChallenge }) {
         : '<p class="scene-element-mystery">' + markerArt('inspect') + 'Etwas an diesem Ort erregt eure Aufmerksamkeit. Eine bewusste Untersuchung kann weitere Vorgänge auslösen.</p>';
     root.querySelector('[data-scene-element-content]').innerHTML = `<div data-scene-element-card>${card}</div>`
       + ((!element.comment.herausforderung || ['item', 'puzzle'].includes(element.elementType)) && !element.closed ? interactionControls(element.sourceId, fromField && !!(signal?.field || element.comment.herausforderung?.activation?.field), actorId) : '');
+    if (fromField && actorId) root.querySelector('[data-scene-element-card]').dataset.fieldActorId = actorId;
     const actor=root.querySelector('[data-scene-element-actor]');
     if (actorId && actor) actor.value=actorId;
     describeInteraction(element);

@@ -99,11 +99,43 @@ try {
   await section.scrollIntoViewIfNeeded();
   const lord = await featured.boundingBox();
   const container = await section.boundingBox();
-  const vassals = await section.locator('.kingdom-family-grid').boundingBox();
+  const regular = section.locator('.kingdom-family-grid .kingdom-family-card');
+  const firstVassal = await regular.first().boundingBox();
   assert.ok(Math.abs(lord.x + lord.width / 2 - container.x - container.width / 2) < 1, 'Draig centered');
-  assert.ok(lord.y + lord.height < vassals.y, 'Draig on a separate level');
-  assert.equal(await section.locator('.kingdom-family-grid .kingdom-family-card').count(), 6);
-  assert.ok((await section.locator('.kingdom-family-grid .kingdom-family-card').first().boundingBox()).height <= 105, 'Compact regular entries including rank');
+  assert.ok(lord.y + lord.height < firstVassal.y, 'Draig on a separate level');
+  assert.equal(await regular.count(), 6);
+  assert.ok(firstVassal.height <= 105, 'Compact regular entries including rank');
+
+  const houses = page.locator('.kingdom-family-card-view');
+  const knights = houses.locator('.kingdom-family-section').nth(1);
+  assert.equal(await houses.locator('.house-lineage:visible').count(), 0, 'No branch headings in the unfiltered list');
+  for (const [width, columns] of [[1845, 2], [1440, 2], [768, 1], [390, 1], [320, 1]]) {
+    await page.setViewportSize({ width, height: 1000 });
+    const cards = await knights.locator('.kingdom-family-card').evaluateAll(nodes => nodes.map(node => {
+      const { x, y } = node.getBoundingClientRect();
+      const fields = [...node.querySelectorAll('dd')].map(dd => Math.round(dd.getBoundingClientRect().x - x));
+      return { x, y, fields };
+    }));
+    assert.ok(cards.length > columns);
+    for (const [index, card] of cards.entries()) {
+      assert.equal(card.x, cards[index % columns].x, 'Continuous columns across branches at ' + width);
+      assert.equal(card.y, cards[index - index % columns].y, 'Paired cards share a row at ' + width);
+      if (card.fields.length === 3) {
+        assert.deepEqual(card.fields, cards[0].fields, 'Seat, liege and rank line up at ' + width);
+      } else if (card.fields.length === 1) {
+        assert.equal(card.fields[0], cards[0].fields[0], 'A lone rank uses the available width');
+      }
+    }
+    assert.equal(new Set(cards[0].fields).size, width < 500 ? 1 : 3, 'Metadata columns at ' + width);
+  }
+  await page.setViewportSize({ width: 1440, height: 1000 });
+  await houses.locator('[data-directory-query]').fill('gofrann');
+  assert.equal(await houses.locator('.house-lineage-chain:visible').count(), 1);
+  await houses.locator('[data-action="reset-directory"]').click();
+  assert.equal(await houses.locator('.house-lineage:visible').count(), 0);
+  await houses.locator('[data-view="cards"]').click();
+  assert.ok(await knights.locator('.house-lineage-chain:visible').count() > 1, 'Large cards retain the branches');
+  await houses.locator('[data-view="list"]').click();
 
   const tlawd = page.locator('[data-house-id="haus-tlawd"]');
   assert.equal(await tlawd.locator('.kingdom-family-meta-seat dd').innerText(), 'Gwynthor');

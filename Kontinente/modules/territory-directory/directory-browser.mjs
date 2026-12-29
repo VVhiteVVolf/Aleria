@@ -77,6 +77,7 @@ export function mountDirectoryBrowser(root, { kind = 'houses', state = {}, locat
   function filter() {
     const terms = normalize(input.value).split(' ').filter(Boolean);
     const group = select?.value || '';
+    if (kind === 'houses') root.classList.toggle('has-house-query', terms.length > 0);
     let visible = 0;
     for (const entry of entries) {
       const matchesGroup = !group || (kind === 'places'

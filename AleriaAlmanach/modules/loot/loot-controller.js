@@ -91,6 +91,18 @@ async function submitLootClaim() {
 }
 
 document.addEventListener('click', event => {
+  const distribute = event.target?.closest?.('[data-distribute-loot]');
+  if (distribute) {
+    const threadId = distribute.dataset.distributeLoot;
+    distribute.disabled = true;
+    void import('./distribution-dialog.js').then(({openDistribution}) => {
+      if (distribute.isConnected && threadId === globalThis.getCurrentCommentThreadId?.()) {
+        openDistribution(threadId, availableReceivers());
+      }
+    }).catch(() => globalThis.showAppStatus?.('Der Beuteverteiler konnte nicht geladen werden.', 'error'))
+      .finally(() => { distribute.disabled = false; });
+    return;
+  }
   const opener = event.target?.closest?.('[data-action="open-creature-loot"]');
   if (opener) {
     void openLootDialog(opener.dataset);

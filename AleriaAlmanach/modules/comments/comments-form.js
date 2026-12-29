@@ -22,7 +22,7 @@ function setCommentFormActorsLoading(loading) {
   if (status) status.hidden = !loading;
 }
 
-function scheduleCommentFormInitialRender(token) {
+function scheduleCommentFormInitialRender(token, focusSection) {
   const scheduleFrame = typeof requestAnimationFrame === 'function'
     ? requestAnimationFrame
     : callback => setTimeout(callback, 0);
@@ -32,7 +32,8 @@ function scheduleCommentFormInitialRender(token) {
     renderCommentSegmentList();
     setCommentFormCounter();
     updateCommentFormPreview();
-    document.querySelector('#cf-segment-list textarea, #cf-editor, #cf-text')?.focus?.({ preventScroll: true });
+    if (typeof focusSection === 'function') focusSection();
+    else document.querySelector('#cf-segment-list textarea, #cf-editor, #cf-text')?.focus?.({ preventScroll: true });
   }, 0));
 }
 
@@ -94,7 +95,8 @@ async function openCommentForm(options = {}) {
   document.getElementById('cf-preview')?.replaceChildren();
   setCommentFormCounter();
   setCommentFormActorsLoading(true);
-  if (!isCommentFormOpen()) activateDialog('comment-form-overlay', { initialFocus: '[data-action="close-comment-form"]' });
+  // Focus the loading shell before the first rendered section takes focus.
+  if (!isCommentFormOpen()) activateDialog('comment-form-overlay', { initialFocus: '[data-action="close-comment-form"]', delay: 0 });
   if (typeof initCommentPreviewSplitter === 'function') initCommentPreviewSplitter();
   if (typeof applyCommentPreviewLayout === 'function') applyCommentPreviewLayout();
   try {
@@ -102,11 +104,11 @@ async function openCommentForm(options = {}) {
     if (initialRenderToken !== _commentFormInitialRenderToken || !isCommentFormOpen() || threadId !== currentThreadId()) return false;
     restoreCommentDraft({ render: false, ...(options.draft ? { draft: options.draft } : {}) });
     // A normal opening explicitly opts out of challenge reply placement.
-    _commentSegments.forEach(segment => { segment.challengeReplyToCommentId = ''; });
+    if (!options.preserveReplies) _commentSegments.forEach(segment => { segment.challengeReplyToCommentId = ''; });
     setCommentFormActorsLoading(false);
-    options.afterReady?.();
+    const focusSection = options.afterReady?.();
     if (options.draft) persistCommentDraft(true);
-    scheduleCommentFormInitialRender(initialRenderToken);
+    scheduleCommentFormInitialRender(initialRenderToken, focusSection);
     return true;
   } catch (error) {
     if (initialRenderToken !== _commentFormInitialRenderToken || !isCommentFormOpen() || threadId !== currentThreadId()) return false;
@@ -129,27 +131,54 @@ function openCommentFormAfter(commentId, options = {}) {
   } });
 }
 
+// A map can be opened from an unsaved contribution or from the scene itself.
+// Only the latter should load the draft, and only after the actors are ready.
+async function openCommentFormForField(request) {
+  const { threadId, actorId } = request;
+  if (!threadId || !actorId || threadId !== getCurrentCommentThreadId() || _commentSubmitInFlight) return false;
+  if (isCommentFormOpen()) return !!commentSectionEditor.insertFromField(request);
+  if (request.segmentId) return false;
+  let inserted;
+  const opened = await openCommentForm({
+    preserveReplies: true,
+    afterReady() {
+      inserted = commentSectionEditor.insertFromField(request, { deferRender: true });
+      return inserted;
+    }
+  });
+  return !!(opened && inserted);
+}
+
 // The comment composer owns its draft. Challenge features hand over a target;
 // they do not reach into segment state or synthesize DOM change events.
-function openCommentFormForSkillChallenge(challenge, skillId = '') {
+function openCommentFormForSkillChallenge(challenge, skillId = '', fieldActorId = '') {
+  if (fieldActorId) return openCommentFormForField({
+    threadId: getCurrentCommentThreadId(), actorId: fieldActorId,
+    action: 'challenge', challenge, skillId
+  });
   const settings = window.AleriaSkillChecks?.getChallengeAttemptSettings?.(challenge, skillId);
   if (!settings) return;
   return openCommentForm({ afterReady() {
     setCommentMode('charakter', { render: false, persist: false });
-    const segment = makeCommentSegment(settings.kind, '', null, 'left', SCENE_TIME_DEFAULT_SEGMENT_SECONDS, COMMENT_LANGUAGE_DEFAULT, '', settings);
+    const segment = makeChallengeCommentSegment(challenge, settings);
     const emptyDefault = _commentSegments.length === 1 && !commentSegmentHasContent(_commentSegments[0]) && _commentSegments[0].mechanicMode === 'normal';
     if (settings.actorId && emptyDefault) selectCharForComment(settings.actorId, { render: false, persist: false, preserveSegmentImageSets: true });
     if (emptyDefault) _commentSegments = [segment];
     else _commentSegments.push(segment);
     _commentKind = settings.kind;
-    segment.challengeReplyToCommentId = window.AleriaSkillChecks?.getChallengeReactionInsertAfterId?.(
-      challenge, getCachedCommentsForThread(getCurrentCommentThreadId())
-    ) || '';
-    showCommentDraftNote(segment.challengeReplyToCommentId
-      ? 'Reaktion wird bei den bisherigen Antworten auf diese Herausforderung eingefügt.'
-      : 'Erste Reaktion auf diese Herausforderung.');
     persistCommentDraft();
   } });
+}
+
+function makeChallengeCommentSegment(challenge, settings) {
+  const segment = makeCommentSegment(settings.kind, '', null, 'left', SCENE_TIME_DEFAULT_SEGMENT_SECONDS, COMMENT_LANGUAGE_DEFAULT, '', settings);
+  segment.challengeReplyToCommentId = window.AleriaSkillChecks?.getChallengeReactionInsertAfterId?.(
+    challenge, getCachedCommentsForThread(getCurrentCommentThreadId())
+  ) || '';
+  showCommentDraftNote(segment.challengeReplyToCommentId
+    ? 'Reaktion wird bei den bisherigen Antworten auf diese Herausforderung eingefügt.'
+    : 'Erste Reaktion auf diese Herausforderung.');
+  return segment;
 }
 
 function closeCommentForm({ preserveDraft = true } = {}) {

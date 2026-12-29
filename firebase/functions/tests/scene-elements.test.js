@@ -36,6 +36,16 @@ test('an empty narrative is a valid event and preserves all character data', asy
   assert.equal([...db.data.keys()].filter(key => key.startsWith('scene_elements/')).length, 0);
 });
 
+test('A delayed item without approaches never rolls for discovery or assigns a mandatory reaction', async () => {
+  const db = database({ 'characters/reader': actor('reader') });
+  await prepare(db, hazard({ elementType:'item', title:'Glocke', approaches:[] }));
+  for (let i=1; i<=6; i++) post(db,i);
+  await evaluate(db, 0, { rollDie: () => assert.fail('Unexpected discovery check') });
+  assert.deepEqual(revealed(db).herausforderung.approaches, []);
+  assert.equal(revealed(db).herausforderung.reaction, undefined);
+  await assert.rejects(prepare(db, hazard({ approaches:[] })), /Ansatz/);
+});
+
 test('an armed danger keeps description, image, solution and trigger out of public comments', async () => {
   const db = database({ 'characters/reader': actor('reader') });
   const event = hazard({ sceneImage: { url: 'https://example.org/secret-trap.png', format: '16:9', fit: 'contain' } });

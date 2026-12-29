@@ -128,7 +128,9 @@ export function updateHerausforderungDraft(event, { actors = [] } = {}) {
   const delayed = event.activation?.enabled === true;
   root.querySelector('.herausforderung-public h3 small').textContent = delayed ? 'Erst bei Auslösung sichtbar' : 'Für alle sichtbar';
   root.querySelector('[data-herausforderung-field="publicDescription"]').closest('label').querySelector('span').textContent = delayed ? 'Beschreibung bei Auslösung' : 'Öffentliche Beschreibung';
-  root.querySelector('.herausforderung-preview > p').textContent = narrative ? 'So erscheint dein Moment im Szenenverlauf.'
+  const plainItem = event.elementType === 'item' && !event.approaches.length;
+  root.querySelector('.herausforderung-preview > p').textContent = plainItem ? 'Dieser Gegenstand lässt sich ohne Probe untersuchen.'
+    : narrative ? 'So erscheint dein Moment im Szenenverlauf.'
     : delayed ? 'Vorschau der späteren Freigabe. Bis zur Auslösung bleibt dieser Inhalt verborgen.' : 'Verdeckte Texte erscheinen hier erst nach einem gewürfelten Ergebnis.';
   refreshChallengeSceneImageEditor(root);
   refreshChallengeCheckPolicyEditor(root, event.approaches);
@@ -147,9 +149,10 @@ export function updateHerausforderungDraft(event, { actors = [] } = {}) {
   const issues = getHerausforderungValidationIssues(event);
   if (!issues.some(issue => issue.field === 'audience')) root.querySelector('[data-ha-field="mode"]')?.removeAttribute('aria-invalid');
   if (!issues.length) root.querySelectorAll('[aria-invalid="true"]').forEach(field => field.removeAttribute('aria-invalid'));
-  setHerausforderungStatus(issues.length ? narrative ? 'Titel und Beschreibung für den erzählerischen Moment vorbereiten.' : 'Situation, passende Proben und verdeckte Ergebnisse vorbereiten.'
+  setHerausforderungStatus(issues.length ? plainItem ? 'Titel und Beschreibung für den Gegenstand ausfüllen.' : narrative ? 'Titel und Beschreibung für den erzählerischen Moment vorbereiten.' : 'Situation, passende Proben und verdeckte Ergebnisse vorbereiten.'
     : root.dataset.editing === 'true' ? 'Änderungen können gespeichert werden. Bisherige Würfe und Folgen bleiben erhalten.'
       : narrative ? 'Bereit. Dieses Element verlangt keine Reaktion.' : delayed ? 'Bereit zum Scharfschalten. Neue Figurenbeiträge zählen ab jetzt.'
+        : plainItem ? 'Bereit zur Veröffentlichung ohne Probe.'
         : 'Bereit zur Veröffentlichung. Verdeckte Ergebnisse werden erst nach der Probe angezeigt.');
 }
 
@@ -222,7 +225,7 @@ export function renderHerausforderungComment(comment = {}, index = 0, { preview 
     </li>`;
   }).join('');
   const narrative = event.elementType === 'narration';
-  const progressLabel = narrative ? 'Zum Betrachten' : completion.closed
+  const progressLabel = narrative ? 'Zum Betrachten' : !event.approaches.length ? 'Ohne Probe' : completion.closed
     ? (completion.solved ? 'Abgeschlossen' : 'Reaktion abgeschlossen')
     : `${solvedCount}/${event.approaches.length} aufgedeckt`;
   const showProgress = !narrative && !completion.closed && event.approaches.length > 0;

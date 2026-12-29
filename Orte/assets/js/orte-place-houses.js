@@ -1,5 +1,5 @@
 import { renderFamilySections } from '../../../Kontinente/modules/territory-directory/house-directory.mjs?v=20261229';
-import { mountDirectoryBrowser, directoryState } from '../../../Kontinente/modules/territory-directory/directory-browser.mjs?v=20261229';
+import { mountDirectoryBrowser, directoryState } from '../../../Kontinente/modules/territory-directory/directory-browser.mjs?v=houses-20261229b';
 import { isHistorical } from '../../../shared/world-directory/house-history.mjs';
 
 const page = document.querySelector('[data-orte-static-template]');

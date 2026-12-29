@@ -83,7 +83,7 @@ export function renderRoster(map, ctx, selected, targetIds, shots) {
   return map.tokens.filter(t=>(!isFree(map)||!ctx.vision||ctx.vision.sees(t))&&visibleToken(t,ctx.viewer,ctx.edit,map,ctx.actor)).map(t => {
     const actor = ctx.actors.get(t.id);
     const shot=shots?.target(t.id);
-    const status = [t.extra ? 'Unbeteiligt' : actor?.partyName, t.concealed && 'Verborgen', ...actor?.conditionNames || []].filter(Boolean).join(' · ');
+    const status = [t.extra ? ctx.exploration ? 'Erkundung' : 'Unbeteiligt' : actor?.partyName, t.concealed && 'Verborgen', ...actor?.conditionNames || []].filter(Boolean).join(' · ');
     const note = t === active ? 'Ausgewählt' : active ? metres(distance(active, t, map)) : positionLabel(map,t);
     return `<button type="button" class="bf-person" data-bf-person="${esc(t.id)}" aria-pressed="${t === active || targetIds.includes(t.id)}">
       ${face(t, ctx)}<span>${esc(t.name)}${status ? `<small>${esc(status)}</small>` : ''}${shot ? `<small class="bf-shot-label" data-shot="${shot.mode}">${esc(shot.label)}</small>` : ''}</span><b>${note}</b></button>`;

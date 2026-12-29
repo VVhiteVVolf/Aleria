@@ -494,6 +494,11 @@
           items: Array.isArray(loot?.items) ? loot.items : []
         };
       },
+      async sceneLootDistribution(input, expectedUid) {
+        const user = await requireFirebaseUser();
+        if (user.uid !== expectedUid) throw Error('Die Anmeldung hat gewechselt. Bitte die Verteilung neu öffnen.');
+        return (await commitLootClaimCallable(cloneSerializableValue(input))).data;
+      },
       async claimCreatureLoot(entryId, encounterId, actorId, receiverId, items = []) {
         await requireFirebaseUser();
         const result = await commitLootClaimCallable({

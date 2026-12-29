@@ -45,7 +45,10 @@ const preview=await openVenueBrowserPreview('kampfkarte-checkup',{localOnly:true
 const {page,output}=preview;
 console.log(output);
 const q=selector=>page.locator(selector).first();
-const field=()=>q('[data-combat-encounter-action="view-field"]').click();
+const field=async()=>{
+  await q('[data-combat-encounter-action="view-field"]').click();
+  await q('.bf-dialog[open]').waitFor();
+};
 const cell=x=>q('[data-bf-cell="'+x+',6"]');
 const screenshot=name=>preview.capture(name);
 page.setDefaultTimeout(5000);

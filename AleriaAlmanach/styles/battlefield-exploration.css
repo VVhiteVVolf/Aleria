@@ -1,0 +1,86 @@
+/* Scene entry, object choices and the active character's comment hints. */
+[data-bf-entry-panel]:not(:empty) {
+  padding: .8rem;
+  margin-bottom: .85rem;
+  border: 5px solid transparent;
+  border-image: var(--hb-tab-frame);
+  background: var(--hb-tab-face, #f8edcf);
+}
+.bf-sidebar [data-bf-action=enter]:not(.bf-cell) {
+  width: 100%;
+  min-height: 42px;
+  background: var(--hb-button-dark,#452818);
+  color: #ffedc5;
+  font-weight: 700;
+}
+.bf-discoveries {
+  margin-block: .5rem;
+  padding: .5rem .7rem;
+  border-left: 3px solid #a47736;
+  background: #e3c18b30;
+  font: .94rem/1.35 var(--handbook-text,Georgia,serif);
+  color: var(--handbook-ink,#42260f);
+}
+.bf-discoveries summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #703419;
+}
+.bf-discoveries .bf-nearby { max-height: 12rem; overflow: auto }
+.bf-discoveries .bf-place { min-height: 42px; overflow-wrap: anywhere; max-width: 100% }
+.bf-sidebar [data-field-discovery] { flex-wrap: wrap }
+.bf-sidebar [data-field-discovery] span { flex-basis: 45% }
+.bf-sidebar [data-field-discovery] small { flex: 1 1 100% }
+.bf-interaction {
+  margin: auto;
+  width: min(27rem, 94vw);
+  box-sizing: border-box;
+  max-height: 88dvh;
+  padding: 0;
+  overflow: auto;
+  border: 2px solid #bc9553;
+  color: var(--handbook-ink,#38200f);
+  background: var(--hb-sheet,#f3e5c4);
+  font: 1rem/1.4 var(--handbook-text,Georgia,serif);
+  box-shadow: 0 16px 54px #10090580;
+}
+.bf-interaction::backdrop { background: #140c09a6 }
+.bf-interaction header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: .5rem 1rem;
+  color: #f9e6bc;
+  background: var(--hb-cover,#452818);
+  font: 1.12rem/1.3 var(--handbook-display,Georgia,serif);
+}
+.bf-interaction section { padding: .9rem 1.1rem; border-top: 1px solid #b8945f }
+.bf-interaction h3 { display: flex; align-items: center; gap: .6rem; margin: 0; overflow-wrap: anywhere }
+.bf-interaction p { font-size: .9rem; margin: .2rem 0 .65rem; color: #684728 }
+.bf-interaction button { cursor: pointer; color: inherit; font: inherit }
+.bf-interaction [data-dismiss] { border: none; background: transparent; font-size: 1.6rem; min-width: 40px; min-height: 40px }
+.bf-interaction [data-field-choice] {
+  display: flex;
+  gap: .75rem;
+  align-items: center;
+  width: 100%;
+  margin: .65rem 0;
+  padding: .55rem .85rem;
+  background: var(--hb-tab-face,#ffefd1);
+  border: 4px solid transparent;
+  border-image: var(--hb-tab-frame);
+  text-align: left;
+}
+.bf-interaction small { display: block; font-size: .88rem; margin-top: .12rem }
+.bf-choice-icon { width: 28px; height: 28px; object-fit: contain; flex: none }
+.bf-exploring [data-bf-objects]:not(:empty) { margin-top: 1rem }
+/* The portrait can be larger than its physical footprint on a fitted plan. */
+.bf-exploring .bf-board[data-movement=free] .bf-mobile-actor.selected {
+  min-width: 24px;
+  min-height: 28px;
+  font-size: max(9px,calc(.3 * var(--unit)));
+}
+.bf-exploring .bf-mobile-actor.selected .bf-label { max-width: max(100%, 50px) }
+.bf-interaction [role=status]:not(:empty) { padding: 0 1rem 1rem; color: #80251d }
+.bf-interaction button:is(:hover,:focus-visible),
+.bf-discoveries button:is(:hover,:focus-visible) { outline: 2px solid #967039; outline-offset: -2px }

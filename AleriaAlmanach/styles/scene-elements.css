@@ -1,4 +1,14 @@
 /* Scene-element authoring and runtime controls belong to this feature. */
+.scene-element-types [data-se-item-rule]:not([hidden]) {
+  display: block;
+  padding: .55rem .8rem;
+  color: var(--handbook-ink);
+  background: #d7b57230;
+  border-left: 3px solid #ac803c;
+  font: 600 .95rem/1.4 var(--handbook-text);
+  cursor: pointer;
+}
+.scene-element-types [data-se-item-rule] small { display: block; font-weight: 400; margin-left: 1.4rem }
 .scene-element-types { flex: 0 0 auto; padding: 16px 28px; background: var(--hb-sheet); border-bottom: 1px solid #b49b7377; }
 .scene-element-type-heading { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; color: #624d38; font: 12px var(--handbook-text); }
 .scene-element-type-heading button {
@@ -122,6 +132,13 @@
 }
 @media (max-width: 650px) {
   .scene-element-types { padding: 10px 12px; }
+  .scene-element-types [data-se-item-rule]:not([hidden]) {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 4px 8px;
+    margin-top: 8px;
+  }
+  .scene-element-types [data-se-item-rule] small { grid-column: 2; margin-left: 0; }
   .scene-element-type-heading { font-size: 11px; margin-bottom: 8px; }
   .scene-element-type-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px; }
   .scene-element-type-grid label { grid-column: span 2; }

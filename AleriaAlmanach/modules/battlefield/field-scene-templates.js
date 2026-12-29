@@ -1,6 +1,6 @@
 import { arenaPlan, arenaSandThread, arenaTerrain } from '../gwynthor-arena/arena-map.js';
 import { imagePosition } from './field-hex.js';
-import { createField } from './field-state.js';
+import { createField, fieldFromHistory, readField } from './field-state.js';
 
 const templates = new Map([
   [arenaSandThread, { build: arenaTerrain, image: arenaPlan }]
@@ -8,6 +8,14 @@ const templates = new Map([
 
 export function hasScenePlan(threadId) {
   return templates.has(threadId);
+}
+
+// Preview, authoring and first entry must agree even before a scene has a
+// saved board. Never substitute a template for an explicitly disabled map.
+export function preparedField(threadId, history, encounter) {
+  const saved = fieldFromHistory(history, encounter);
+  if (saved || encounter || !hasScenePlan(threadId)) return saved;
+  return readField(createSceneField(threadId));
 }
 
 export function isScenePlan(threadId, map) {

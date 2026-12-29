@@ -21,7 +21,11 @@ Die Hauschronik des [Hauses Draig](../../../Familien%20Häuser%20und%20Clans/Est
 
 ## Kampfkarte
 
-In **Die Arena · Sand und Tore** öffnet **Kampfkarte ansehen** das leere Feld als schreibfreie Vorschau. Die Spielleitung kann über **Karte einrichten** oder in einer Kampfankündigung einen Entwurf anlegen. Erst die Bestätigung übernimmt ihn in die Szene. Vorhandene und deaktivierte Felder behalten Vorrang.
+In **Die Arena · Sand und Tore** öffnet **Kampfkarte ansehen** oben links im Szenenbild die leere Arena. Auf dem Handy das Kartensymbol rechts im Bild antippen. Im Lesemodus steht es links in der oberen Leiste. Das Anschauen allein speichert nichts. Solange kein Kampf läuft, können angemeldete Spieler unter **Deine Figur** eine eigene Figur wählen und **Karte betreten** drücken. Beim ersten Eintritt übernimmt die Szene die vorbereitete Arena. Die Figur erscheint am rechten Tor oder auf einem freien Platz in der Nähe. Auf dem Sand ein Ziel antippen und **Jetzt bewegen** wählen. Die Karte bleibt für weitere Wege offen.
+
+Die aktive Karte öffnet sich über **Schlachtfeld**. **Weiter erkunden** führt zum letzten bestätigten Standort. Beim Kommentieren nach der Figurenwahl **Karte ansehen** oder bei bereits platzierter Figur **Karte erkunden** wählen. Der Beitragsentwurf bleibt erhalten. Die [Regeln für Erkundung und Entdeckungen](../battlefield/README.md#in-einer-interaktiven-szene) gelten auch in der Arena.
+
+Die Spielleitung kann über **Karte einrichten** oder in einer Kampfankündigung einen Entwurf anlegen. Vorhandene und deaktivierte Felder behalten Vorrang. Während eines Kampfes wird die Bewegung im Beitrag geplant.
 
 Der [Bildbeleg der Arena](../../docs/art/gwynthor-arena-20261228/generation-receipts.json) dokumentiert die [aktive zweite Fassung](../../assets/kampfkarte/gwynthor-arena-v2.webp). Der anfängliche Spielmaßstab beträgt zwei Meter pro Feldabstand. Der gesamte Ausschnitt misst etwa 79 × 52,67 m, die freie Sandfläche etwa 67 × 34 m. Die Bewegungsgrenzen folgen der Mauer und der Loge. Bei Änderungen des Bildausschnitts die Geometrie und die Tore in `arena-map.js` prüfen.
 

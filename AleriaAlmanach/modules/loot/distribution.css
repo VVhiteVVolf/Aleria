@@ -1,0 +1,60 @@
+.loot-distribution {
+  width:min(940px,96vw); max-width:none; height:min(850px,93dvh); max-height:96dvh;
+  background:#f9efd8; color:#39271a; margin:auto; padding:0; border:2px solid #aa8555;
+  border-radius:6px; box-shadow:0 12px 40px #25150055; overflow:hidden; box-sizing:border-box;
+}
+.loot-distribution[open] { display:flex; flex-direction:column; }
+.loot-distribution::backdrop { background:#21150db0; }
+.loot-distribution header { background:#755f4a; color:#fff1cf; display:flex; align-items:center; justify-content:space-between; padding:.75rem 1rem; }
+.loot-distribution :is(h2,h3) { color:inherit; margin:0; }
+.loot-distribution h2 { font-size:1.35rem; }
+.loot-distribution :is(input,button) { font:inherit; color:inherit; box-sizing:border-box; border:1px solid #bd9d6c; border-radius:4px; background:#fff8e9; min-height:40px; padding:.45rem .65rem; }
+.loot-distribution button { cursor:pointer; }
+.loot-distribution button:disabled { opacity:.58; cursor:default; }
+.loot-distribution :is(.ld-primary,header button) { background:#583f2b; color:#fff4d7; }
+.ld-instructions { padding:.65rem 1rem; border-bottom:1px solid #d5bc8b; }
+.ld-columns { flex:1; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; min-height:0; padding:1rem; }
+.ld-columns section { display:flex; min-height:0; flex-direction:column; gap:.5rem; }
+.ld-columns input[type=search] { width:100%; min-width:0; }
+.ld-reveal { display:flex; align-items:center; gap:.45rem; }
+.ld-reveal input[type=checkbox] { min-height:0; accent-color:#78512b; width:17px; height:17px; }
+.ld-list { overflow:auto; overscroll-behavior:contain; flex:1; min-height:0; }
+.ld-item, .ld-person { border:1px solid #dac495; border-radius:4px; background:#fff7e6; margin-bottom:.45rem; }
+.ld-item { display:flex; align-items:center; gap:.4rem; }
+.ld-item label { flex:0 0 5.2rem; font-size:.8rem; margin:.3rem; }
+.ld-item input { width:100%; }
+:is(.ld-item,.ld-person) > button { border:0; background:transparent; min-width:0; width:100%; display:flex; align-items:center; gap:.5rem; min-height:55px; text-align:left; overflow-wrap:anywhere; }
+.ld-item > button { flex-direction:column; align-items:flex-start; cursor:grab; gap:.3rem; }
+.ld-person img { width:40px; height:40px; object-fit:cover; object-position:50% 25%; border-radius:50%; }
+.ld-over, .ld-item > button[aria-pressed=true], .ld-person > button:hover { background:#f1daaa; box-shadow:inset 0 0 0 2px #a37a37; }
+.ld-picks { display:flex; flex-wrap:wrap; gap:.3rem; padding:.4rem; }
+.ld-picks button { background:#e9e9c8; font-size:.88rem; overflow-wrap:anywhere; }
+.loot-distribution footer { padding:.75rem 1rem; border-top:1px solid #c8ae7e; background:#f0e2c6; overflow:auto; max-height:30%; }
+.loot-distribution :is([data-plan],[role=status]) { overflow-wrap:anywhere; font-size:.92rem; }
+.loot-distribution [data-plan] { max-height:5rem; overflow:auto; font-weight:bold; }
+.ld-actions { display:flex; gap:.5rem; margin-top:.5rem; flex-wrap:wrap; }
+.ld-primary { margin-left:auto; }
+@media(min-width:651px) {
+  .loot-distribution.ld-compact { height:min(710px,93dvh); }
+}
+@media(max-width:650px), (max-height:520px) {
+  .ld-columns { grid-template-columns:minmax(0,1fr); grid-template-rows:1.15fr 1fr; gap:.5rem; padding:.55rem; }
+  .ld-columns section { display:grid; grid-template-columns:1fr auto; grid-template-rows:auto minmax(0,1fr); gap:.3rem; }
+  .ld-columns input[type=search] { grid-column:1; grid-row:1; }
+  .ld-columns .ld-list { grid-column:1/-1; }
+  .ld-columns h3 { font-size:.95rem; align-self:center; }
+  .ld-columns section:first-child h3 { position:absolute; clip-path:inset(50%); }
+  .loot-distribution header,.ld-instructions,.loot-distribution footer { padding:.4rem .6rem; }
+  .loot-distribution :is(small,.ld-instructions,.ld-actions,.ld-reveal) { font-size:.84rem; }
+  .ld-actions { gap:.3rem; }
+  .ld-actions button { padding:.3rem; flex:1; }
+}
+@media(max-height:520px) {
+  .loot-distribution header small,.ld-instructions,.ld-columns h3 { display:none; }
+  .ld-columns { grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-rows:minmax(0,1fr); }
+  .ld-columns section { grid-template-columns:minmax(0,1fr) auto; }
+  .ld-columns section:last-child { grid-template-columns:minmax(0,1fr); }
+  .loot-distribution [data-plan] { max-height:1.35rem; }
+  .loot-distribution footer { max-height:32%; padding-block:.2rem; }
+  .ld-actions { margin-top:.2rem; }
+}

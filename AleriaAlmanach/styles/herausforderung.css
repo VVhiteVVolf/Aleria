@@ -1,7 +1,7 @@
 @import url('../../shared/handbook/handbook-ornaments.css');
 
 @import url('./herausforderung-check-policy.css?v=20261016-check-policy-v1');
-@import url('./scene-elements.css?v=20261220-szenen-v2');
+@import url('./scene-elements.css?v=20261229-erkundung-v1');
 
 @import url("./herausforderung-outcomes.css?v=20261015-check-options-v1");
 @import url('./item-register-template-picker.css');
@@ -170,9 +170,36 @@
   .herausforderung-body { grid-template-columns: minmax(0, 1fr); }
   .herausforderung-sidebar { grid-template-columns: 1fr 1fr; position: static; }
 }
-@media (max-width: 600px) {
+/* Keep the tools, scene type and fields in one scroll area on small screens. */
+@media (max-width: 960px), (max-height: 800px) {
   .herausforderung-overlay { padding: 8px; }
-  .herausforderung-card { max-height: 97dvh; }
+  .herausforderung-card {
+    display: block;
+    max-height: calc(100dvh - 16px);
+    overflow: auto;
+    overscroll-behavior: contain;
+    scrollbar-color: #a27c42 #eadbc0;
+    scroll-padding-bottom: 8rem;
+  }
+  .herausforderung-body { overflow: visible; }
+  .herausforderung-card [data-director-option]:not([hidden]) {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 8px 16px 16px;
+    font: 13px/1.5 var(--handbook-text);
+    cursor: pointer;
+  }
+  .herausforderung-card :is([data-director-approval], [data-se-field="itemCheck"]) {
+    width: 1rem;
+    height: 1rem;
+    margin: 2px 0 0;
+    flex-shrink: 0;
+    accent-color: #8b3732;
+  }
+  .herausforderung-footer { position: sticky; bottom: 0; z-index: 1; }
+}
+@media (max-width: 600px) {
   .herausforderung-head { padding: 16px; gap: 10px; }
   .herausforderung-head .herausforderung-hero-icon { width: 42px; height: 42px; }
   .herausforderung-head h2 { font-size: 17px; }
@@ -185,7 +212,7 @@
   .herausforderung-approach-basics { grid-template-columns: minmax(0, 1fr) 84px; }
   .herausforderung-approach-content { padding: 12px; }
   .herausforderung-footer { align-items: stretch; flex-direction: column; gap: 8px; padding: 12px 16px; }
-  .herausforderung-footer > div { justify-content: flex-end; }
+  .herausforderung-footer > div { justify-content: flex-end; flex-wrap: wrap; }
   .herausforderung-reward-grid, .herausforderung-reward-modifiers { grid-template-columns: 1fr 1fr; }
 }
 

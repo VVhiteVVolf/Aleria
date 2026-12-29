@@ -22,58 +22,91 @@
   font-weight: 700;
 }
 
-/* A short list row has its own two-column typesetting. Row length depends
-   on the register's available width, including inside the old table frames. */
-[data-directory-view="list"] .kingdom-family-grid {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
-  gap: 0 1.65rem;
-  grid-auto-rows: auto;
-}
-[data-directory-view="list"] .kingdom-family-grid:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
-[data-directory-view="list"] .kingdom-family-grid .kingdom-family-card {
-  --crest: 3.25rem;
-  min-height: 5.2rem;
-  padding: .65rem .5rem;
-  border: 0;
-  border-bottom: 1px solid var(--directory-line);
-  background: transparent;
-}
-[data-directory-view="list"] .kingdom-family-grid .directory-entry-copy {
+/* The compact view flows continuously across branches. The branch containers
+   still own filtering and folding, and their headings return during a search. */
+[data-directory-view="list"] .kingdom-family-section {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  align-items: baseline;
-  gap: .25rem .75rem;
+  gap: .55rem .65rem;
 }
-[data-directory-view="list"] .kingdom-family-grid .kingdom-family-name {
-  margin: 0;
+[data-directory-view="list"] :is(.directory-section-header, .kingdom-family-featured) {
+  grid-column: 1 / -1;
 }
-[data-directory-view="list"] .kingdom-family-grid .directory-details {
-  display: contents;
+[data-directory-view="list"] .kingdom-family-grid { display: contents; }
+[data-directory-view="list"]:not(.has-house-query) .house-lineage { display: none; }
+[data-directory-view="list"] .kingdom-family-featured { margin: .25rem 0 0; }
+[data-directory-view="list"] .kingdom-family-featured:has(+ .kingdom-family-grid:not([hidden])) {
+  margin-bottom: .45rem;
 }
-[data-directory-view="list"] .kingdom-family-grid .kingdom-family-meta-rank {
-  grid-area: 1 / 2;
-  color: var(--directory-accent);
+[data-directory-view="list"] .kingdom-family-featured:has(+ .kingdom-family-grid:not([hidden]))::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  height: 1rem;
+  border-left: 1px solid var(--house-rule);
 }
-[data-directory-view="list"] .kingdom-family-grid .directory-details > div {
+[data-directory-view="list"] .kingdom-family-card {
+  --crest: clamp(3rem, 4.5cqi, 3.75rem);
+  min-height: 0;
+  padding: .6rem .8rem;
+  gap: .9rem;
+  align-items: start;
+}
+[data-directory-view="list"] .kingdom-family-crest { align-self: center; }
+[data-directory-view="list"] .kingdom-family-card.is-family-featured {
+  --crest: 4.5rem;
+  width: min(100%, 44rem);
+  padding: .8rem 1.15rem;
+  gap: 1.15rem;
+}
+[data-directory-view="list"] .kingdom-family-card.is-family-featured .kingdom-family-name {
+  font-size: 1.55rem;
+  margin-bottom: .3rem;
+}
+[data-directory-view="list"] .kingdom-family-meta {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr) minmax(0, 1fr);
+  column-gap: .6rem;
+}
+[data-directory-view="list"] .kingdom-family-meta > div {
   display: block;
   margin: 0;
-  min-width: 0;
+  font-size: .88rem;
+  line-height: 1.35;
 }
-[data-directory-view="list"] .kingdom-family-grid :is(dt,dd) {
-  display: inline;
+[data-directory-view="list"] .kingdom-family-meta dt {
+  font-size: .73rem;
+  font-weight: 700;
 }
-[data-directory-view="list"] .kingdom-family-grid dt {
-  margin-right: .38rem;
+[data-directory-view="list"] .kingdom-family-meta-rank { grid-column: 3; }
+[data-directory-view="list"] .kingdom-family-meta-liege { grid-column: 2; }
+[data-directory-view="list"] .kingdom-family-meta > :only-child { grid-column: 1 / -1; }
+
+@container houses (max-width: 62rem) {
+  [data-directory-view="list"] .kingdom-family-section { grid-template-columns: minmax(0, 1fr); }
 }
-[data-directory-view="list"] .kingdom-family-grid .kingdom-family-meta-rank dd {
-  color: var(--directory-accent);
-}
-@container houses (max-width: 31rem) {
-  [data-directory-view="list"] .kingdom-family-grid .directory-entry-copy { display: block; }
-  [data-directory-view="list"] .kingdom-family-grid .kingdom-family-name { margin-bottom: .35rem; }
-  [data-directory-view="list"] .kingdom-family-grid .kingdom-family-card {
-    --crest: 2.8rem;
-    padding-inline: .1rem;
-    gap: .6rem;
+@container houses (max-width: 32rem) {
+  [data-directory-view="list"] .kingdom-family-card,
+  [data-directory-view="list"] .kingdom-family-card.is-family-featured {
+    --crest: 2.85rem;
+    padding: .65rem;
+    gap: .65rem;
   }
+  [data-directory-view="list"] .kingdom-family-meta { display: block; }
+  [data-directory-view="list"] .kingdom-family-card .kingdom-family-meta > div {
+    display: grid;
+    grid-template-columns: 4.65rem minmax(0, 1fr);
+    gap: .3rem;
+    line-height: 1.45;
+  }
+}
+@container houses (max-width: 20rem) {
+  [data-directory-view="list"] .kingdom-family-card {
+    align-items: center;
+    row-gap: .35rem;
+  }
+  [data-directory-view="list"] .directory-entry-copy { display: contents; }
+  [data-directory-view="list"] .is-family-featured .kingdom-family-crest { grid-row: span 2; }
+  [data-directory-view="list"] .kingdom-family-name { margin: 0; }
+  [data-directory-view="list"] .kingdom-family-meta { grid-column: 1 / -1; }
 }

@@ -1,7 +1,8 @@
 import { needsApproach } from './field-charge.js';
 import {nearbyFixtures} from './field-fixtures.js';
+import { chooseFieldInteraction, discoveryButtons } from './field-interaction-view.js';
 import {fixturePanel,discoveredLoot,useObject} from './field-session-view.js';
-import {observerView} from './field-fog.js';
+import {observerView, personalSight} from './field-fog.js';
 import { reactionControls } from './field-reaction-view.js';
 import { areaReceipt, selectionError } from './field-area-receipt.js';
 import { markerReach, inTrigger } from './field-triggers.js';
@@ -42,7 +43,7 @@ function setupContext({ actors = [], participants = [], items = new Map(), newId
   return { actors: available, sides, items, roster,newIds };
 }
 
-function frame({ edit, actor, applyLabel, exploration }, map, state, ctx) {
+function frame({ edit, actor, applyLabel, exploration, threadId }, map, state, ctx) {
   const modes = actor ? `<div class="bf-tools"><button type="button" data-bf-tool="walk">${glyph('walk')}Bewegen</button>
     ${state.canTarget || state.policy?.centered ? '<button type="button" data-bf-tool="target">' + glyph('focus') + (state.policy?.centered ? 'Bereich' : 'Ziele') + '</button>' : ''}
     ${state.canAim ? '<button type="button" data-bf-tool="aim">' + glyph('aim') + (state.policy?.label || 'Zielpunkt') + '</button>' : ''}
@@ -63,9 +64,11 @@ function frame({ edit, actor, applyLabel, exploration }, map, state, ctx) {
       ${modes}
     </section>
     <aside class="bf-sidebar">
+      <div data-bf-entry-panel></div>
       <div data-bf-stats></div>
       ${edit ? '<div data-bf-layout>'+editorTools(map, ctx)+'</div>' : ''}
       <h4>Figuren</h4><div data-bf-roster></div>
+      ${threadId && map.revision && !edit ? `<button type="button" data-distribute-loot="${esc(threadId)}">Beute verteilen</button>` : ''}
       <div data-bf-objects></div><div data-bf-items></div><div data-bf-places></div>
       <details class="bf-guide"><summary>Regeln der Karte</summary>
       <p>Lichtquellen wirken in Metern. Mauern und Felsen werfen Schatten. Nur im Dunkeln können sich Figuren mit der passenden Fähigkeit verbergen. Halblicht, Angriffe und Zauber beenden das Versteck. Flächen treffen auch verborgene Figuren.</p>
@@ -163,9 +166,14 @@ function updatePanels(root, state, view, ctx, options) {
     const apply = root.querySelector('[data-bf-action="apply"]');
     apply.disabled = !view.order?.aim || !view.targetIds.length || !!view.error || view.info.some(i => i.error);
   }
-  root.querySelector('[data-bf-objects]').innerHTML=options.pick ? '' : fixturePanel(view.map,ctx);
-  root.querySelector('[data-bf-items]').innerHTML = lootList(view, ctx, options);
-  root.querySelector('[data-bf-places]').innerHTML = options.pick || options.edit ? '' : markerList(view.pins,view.map);
+  if (options.discoveries) {
+    root.querySelector('[data-bf-objects]').innerHTML = options.discoveries.length
+      ? '<h4>Im Raum entdeckt</h4>' + discoveryButtons(options.discoveries,view.map) : '';
+  } else {
+    root.querySelector('[data-bf-objects]').innerHTML=options.pick ? '' : fixturePanel(view.map,ctx);
+    root.querySelector('[data-bf-items]').innerHTML = lootList(view, ctx, options);
+    root.querySelector('[data-bf-places]').innerHTML = options.pick || options.edit ? '' : markerList(view.pins,view.map);
+  }
   root.querySelector('[data-bf-roster]').innerHTML = renderRoster(view.map, ctx, state.selected, state.targetIds, view.shots);
   root.querySelectorAll('[data-bf-tool]').forEach(b => b.setAttribute('aria-pressed', b.dataset.bfTool === state.tool));
   root.querySelectorAll('[data-bf-choice]').forEach(s => { s.value = s.dataset.bfChoice === state.tool ? state.choice : ''; });
@@ -229,20 +237,24 @@ export function openField(options) {
   const map = planSnapshot(options.map, viewerProfile?.characterId);
   const ctx = setupContext(options), state = startPlan(map, options);
   ctx.edit=options.edit;
+  ctx.exploration = options.exploration;
   ctx.viewer=viewerProfile?.characterId;
   ctx.actor=viewerProfile;
   const thread=globalThis.getCurrentCommentThreadId?.();
   state.attach=true;
   const root = document.createElement('dialog');
   root.className = 'bf-dialog';
+  root.classList.toggle('bf-exploring', !!options.exploration);
   root.setAttribute('aria-labelledby', 'bf-title');
   root.innerHTML = frame(options, map, state, ctx);
+  const entryPanel = root.querySelector('[data-bf-entry-panel]');
+  options.entry?.mount(entryPanel, options.entry, map);
   const board = root.querySelector('.bf-board'), status = root.querySelector('[role=status]');
   const refreshShot=state.ranged ? attachShotPreview(root,board,state) : null;
   state.height = 3;
   state.marks = [];
   let stopAnimation, hideProfile;
-  let view, measure, busy = false, zoom = 1;
+  let view, measure, interaction, busy = false, zoom = 1;
   const intensity = root.querySelector('[data-bf-intensity]');
   try { intensity.value = sessionStorage.getItem('aleria.fieldIntensity') ?? intensity.value; }
   catch { /* Without browser storage the preference applies to this view only. */ }
@@ -263,10 +275,17 @@ export function openField(options) {
     stopAnimation?.();
     view.marks = state.scan?.length?state.scan:state.spec?.pattern ? state.additionalAims : state.marks;
     const vision=observerView(map,ctx.viewer,ctx.actor,ctx.edit);
-    view.pins = (options.pins || []).filter(p=>vision.sees(p));
-    if(!options.edit)view.map.loot=discoveredLoot(view.map,vision);
+    const personal = ctx.viewer && !ctx.edit ? personalSight(map,ctx.viewer,ctx.actor) : null;
+    view.pins = (options.pins || []).filter(p => personal ? personal.find(p) : vision.sees(p));
+    if(!options.edit)view.map.loot=discoveredLoot(view.map,personal || vision);
     ctx.vision=vision;
-    ctx.nearby=nearbyFixtures(map,ctx.viewer,vision);
+    ctx.nearby=nearbyFixtures(map,ctx.viewer,personal || vision);
+    if (options.discoveries) {
+      const shown = kind => options.discoveries.filter(d => d.kind === kind).map(d => d.point);
+      view.pins = shown('inspect');
+      view.map.loot = shown('loot');
+      ctx.nearby = shown('fixture');
+    }
     paintBoard(board, view.map, ctx, view);
     stopAnimation = null;
     showIntensity();
@@ -300,12 +319,26 @@ export function openField(options) {
       'Wähle unter „Sitzung fortführen“ eine Figur, um den Gegenstand aufzuheben.';
   }
 
+  function interact(targets) {
+    if (state.path.length) {
+      status.textContent = 'Bestätige deinen Weg mit „Jetzt bewegen“ oder setze ihn zurück.';
+      return;
+    }
+    const walkable = !objectAt(map,targets[0].point) && !tokenAt(map,targets[0].point);
+    interaction = chooseFieldInteraction({targets,map,threadId:thread,actorId:ctx.viewer,segmentId:options.segmentId,
+      planWalk:walkable ? point => redraw(planCell(state, view, point)) : null,
+      leaveMap:() => root.close(),onChange:options.onUpdate});
+  }
+
   function cell(p, start) {
     if (busy) return;
     try {
       if (options.pick) { options.pick(point(p)); return root.close(); }
       const marker = selectMarker(view.pins,p);
-      if (!options.edit && !start && (!options.actor || state.tool==='walk')) {
+      if (options.discoveries && !start && !state.path.length) {
+        const found = options.discoveries.filter(d => d.point.x === p.x && d.point.y === p.y);
+        if (found.length) return interact(found);
+      } else if (!options.discoveries && !options.edit && !start && (!options.actor || state.tool==='walk')) {
         const item=view.map.loot.find(i=>i.x===p.x && i.y===p.y);
         const object=ctx.nearby.find(o=>o.x===p.x&&o.y===p.y);
         if(object&&!marker&&!item&&!state.path.length){
@@ -338,6 +371,18 @@ export function openField(options) {
     } catch (error) { status.textContent = error.message; }
   }
 
+  async function startExploring() {
+    const id = entryPanel.querySelector('[data-bf-explorer]')?.value;
+    if (!id || !options.entry) return;
+    busy = true;
+    root.setAttribute('aria-busy', 'true');
+    try {
+      await options.entry.start(id, map.revision);
+      root.close();
+    } catch (error) { status.textContent = error.message; }
+    finally { busy = false; root.removeAttribute('aria-busy'); }
+  }
+
   async function apply(itemId) {
     busy = true;
     root.setAttribute('aria-busy', 'true');
@@ -352,6 +397,17 @@ export function openField(options) {
       }
       const payload = options.edit ? readField(map) : { order: view.order, targetIds: state.targetIds };
       const outcome=await options.onApply(payload);
+      if (outcome?.scene && !itemId) {
+        const next = outcome.scene;
+        for (const key of Object.keys(map)) if (!Object.hasOwn(next.map,key)) delete map[key];
+        Object.assign(map, next.map);
+        ctx.items = next.items;
+        options.pins = next.pins;
+        options.discoveries = next.discoveries;
+        Object.assign(state, startPlan(map, options));
+        redraw('Standort gespeichert.');
+        return;
+      }
       if (itemId && !outcome?.interrupted) options.onPickup(itemId, itemName(ctx.items.get(itemId)));
       root.close();
       if (outcome?.reveal) globalThis.AleriaSceneElements?.openFromField?.(outcome.reveal,state.selected);
@@ -429,8 +485,10 @@ export function openField(options) {
   root.addEventListener('click', e => {
     const b = e.target.closest('button');
     // The cell handler may already have redrawn the board and detached this button.
-    if (!b || busy || e.composedPath().includes(board)) return;
+    if (!b || busy || b.hasAttribute('data-distribute-loot') || e.composedPath().includes(board)) return;
     const { bfAction: action, bfTool: tool, bfPerson: id, bfPickup: pickup } = b.dataset;
+    if (action === 'enter') return void startExploring();
+    if (b.hasAttribute('data-field-discovery')) return interact([options.discoveries[Number(b.dataset.fieldDiscovery)]]);
     if(b.dataset.fixture&&ctx.viewer){
       if(state.path.length){status.textContent='Bewegung zuerst bestätigen.';return}
       busy=true;
@@ -550,6 +608,10 @@ export function openField(options) {
     if (!root.open) return;
     Object.assign(map, next.map);
     Object.assign(ctx, setupContext(next));
+    if (options.entry && !busy) {
+      if (next.inCombat) entryPanel.replaceChildren();
+      else options.entry.mount(entryPanel, options.entry, map);
+    }
     options.pins = next.pins;
     const active=tokenFor(map,state.selected);
     if (!active || !visibleToken(active,ctx.viewer,ctx.edit,map,ctx.actor)) state.selected = map.tokens.find(t=>visibleToken(t,ctx.viewer,ctx.edit,map,ctx.actor))?.id || '';
@@ -557,6 +619,7 @@ export function openField(options) {
     redraw('Kartenstand aktualisiert.');
   });
   root.addEventListener('close', () => {
+    interaction?.close();
     observer.disconnect();
     unsubscribe?.();
   }, { once: true });

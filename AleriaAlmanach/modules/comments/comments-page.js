@@ -136,6 +136,7 @@ function buildSessionPage(page, entry, pageIndex, total) {
   return `
     ${nav}
     <div class="session-page${focusMode ? ' session-focus-mode' : ''}" data-animated-bubbles="${bubblePreference?.isEnabled() === true}">
+      <div class="session-map-access" data-session-map></div>
       ${buildSessionArtColumn(page, entry)}
       <div class="session-content">
         <div class="session-panel-switches" role="group" aria-label="Szenenleisten">

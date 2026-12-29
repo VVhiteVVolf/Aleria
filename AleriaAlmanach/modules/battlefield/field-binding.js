@@ -1,7 +1,7 @@
 import { deriveSceneItems } from '../scene-items/scene-items-model.js';
 import { MAX_TRIGGER_RADIUS } from './field-triggers.js';
 import { markerArt } from './field-marker-art.js';
-import { fieldFromHistory } from './field-state.js';
+import { isScenePlan, preparedField } from './field-scene-templates.js';
 import { getActiveCombatEncounter } from '../combat/combat-encounter-model.js?v=20260928-equipment-art-v4';
 import { openField } from './field-dialog.js';
 import { fieldPins, checkMarkerPlacement } from './field-elements.js';
@@ -12,8 +12,8 @@ export function bindingMap() {
   const id=globalThis.getCurrentCommentThreadId?.();
   const history=globalThis.getCachedCommentsForThread?.(id) || [];
   const encounter=getActiveCombatEncounter(history);
-  const map=fieldFromHistory(history,encounter);
-  return map?.enabled ? { map, items:deriveSceneItems(history), participants:encounter?.participants.values(), pins:fieldPins(history,map) } : null;
+  const map=preparedField(id,history,encounter);
+  return map?.enabled ? { map, fitPlan:isScenePlan(id,map), items:deriveSceneItems(history), participants:encounter?.participants.values(), pins:fieldPins(history,map) } : null;
 }
 
 export function bindingMarkup(field, published, offerTraps = false) {

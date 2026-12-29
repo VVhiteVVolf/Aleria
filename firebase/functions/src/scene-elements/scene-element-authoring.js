@@ -61,7 +61,7 @@ export async function commitArmedSceneElement({ database, request, metadata, eve
     if (!event.activation.enabled) throw new HttpsError('invalid-argument', 'Eine gespeicherte Vorbereitung benötigt weiterhin Auslösebedingungen.');
     const scene = await transaction.get(database.collection('comments').where('entryId', '==', entryId));
     const definitions = await transaction.get(database.collection('scene_elements').where('entryId', '==', entryId));
-    checkFieldBinding(request.auth,event,scene);
+    checkFieldBinding(request.auth,event,scene,entryId);
     if (event.activation.phase) assertFutureScenePhase(scene, event.activation.phase);
     if (!previous && definitions.size >= 50) throw new HttpsError('resource-exhausted', 'Diese Szene enthält bereits 50 vorbereitete Elemente.');
     // Validate a fixed future target now; it must additionally participate before activation.

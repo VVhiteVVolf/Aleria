@@ -21,8 +21,9 @@ export async function commitSceneElementOperation(request, { database = getFires
   const entryId = identifier(payload.entryId, 'Die Szene');
   if(payload.action==='fixture')return recordFixture(database,entryId,request.auth,payload,now,rollDie);
   if(payload.action==='fieldSession')return manageSession(database,entryId,request.auth,payload,now);
-  if (payload.action === 'move') {
+  if (payload.action === 'move' || payload.action === 'enter-field') {
     const id=await recordExploration(database,entryId,identifier(payload.actorId,'Die Figur'),payload,request.auth,now);
+    if (payload.action === 'enter-field') return {id};
     const results=await evaluateSceneElements(database,entryId,{now,rollDie,selectIndex});
     return {id,elements:results.filter(e=>e.state==='revealed')};
   }

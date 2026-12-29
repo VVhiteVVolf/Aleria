@@ -1,5 +1,6 @@
 import { HttpsError } from 'firebase-functions/v2/https';
 import { fieldFromHistory, isDirector } from '../generated/battlefield/field-state.js';
+import { preparedField } from '../generated/battlefield/field-scene-templates.js';
 import { firstEntry, markerReach } from '../generated/battlefield/field-triggers.js';
 import { inBounds, objectAt } from '../generated/battlefield/field-geometry.js';
 import { getActiveCombatEncounter } from '../generated/combat/combat-encounter-model.js';
@@ -9,11 +10,12 @@ export function requireFieldDirector(auth) {
   if (!isDirector(auth.token?.aleriaRole)) throw new HttpsError('permission-denied','Nur die Spielleitung setzt Szenenelemente auf die Karte.');
 }
 
-export function checkFieldBinding(auth,event,scene) {
+export function checkFieldBinding(auth,event,scene,entryId) {
   const pos=event.activation.field;
   if (!pos) return;
   requireFieldDirector(auth);
-  const map=fieldFromHistory(sortSceneHistory(scene.docs.map(doc=>({id:doc.id,...doc.data()}))));
+  const history=sortSceneHistory(scene.docs.map(doc=>({id:doc.id,...doc.data()})));
+  const map=preparedField(entryId,history,getActiveCombatEncounter(history));
   if (!map?.enabled || !inBounds(map,pos)) throw new HttpsError('failed-precondition','Wähle ein Feld auf der aktiven Karte.');
   if (pos.mode==='enter' && objectAt(map,pos)) throw new HttpsError('failed-precondition','Ein Auslöser beim Betreten benötigt ein begehbares Feld.');
 }

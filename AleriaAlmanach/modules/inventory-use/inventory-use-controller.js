@@ -1,7 +1,7 @@
 import {useObject} from '../battlefield/field-session-view.js';
 import {fieldFromHistory} from '../battlefield/field-state.js';
 import {canLoot} from '../battlefield/field-fixtures.js';
-import {observerView} from '../battlefield/field-fog.js';
+import {personalSight} from '../battlefield/field-fog.js';
 import { beginCombatContribution } from '../combat/combat-contribution-start.js';
 import { projectSceneCreatureActors } from '../creatures/creature-scene-source.js';
 import { renderInventoryUseComposer, inventoryUseSelection } from './inventory-use-composer.js';
@@ -69,7 +69,7 @@ function mountComposers(context = {}) {
     const field=fieldFromHistory(history);
     if(field?.enabled&&field.loot.length){
       const profile=actor&&overlayCombatHitPointState(resolveCombatProfile(actor),deriveCombatStateFromComments(history).get(actor.id));
-      const vision=observerView(field,actor?.id,profile);
+      const vision=personalSight(field,actor?.id,profile);
       for(const drop of field.loot)if(!canLoot(field,drop)||!vision.find(drop))items.delete(drop.id);
     }
     card.insertAdjacentHTML('beforeend', renderInventoryUseComposer(segment, actor, items, context.edit === true));

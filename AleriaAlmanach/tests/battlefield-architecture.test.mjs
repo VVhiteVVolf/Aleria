@@ -7,7 +7,7 @@ import { collectMechanicsGraph } from '../../firebase/functions/scripts/mechanic
 const client = new URL('../modules/', import.meta.url);
 const server = new URL('../../firebase/functions/src/generated/', import.meta.url);
 const roots = [
-  'battlefield/field-state.js', 'battlefield/field-actions.js', 'battlefield/field-turn.js',
+  'battlefield/field-state.js', 'battlefield/field-scene-templates.js', 'battlefield/field-actions.js', 'battlefield/field-turn.js',
   'battlefield/field-targets.js', 'combat/combat-profile-resolver.js', 'combat/combat-resolution-service.js',
   'combat/combat-encounter-model.js', 'scene-elements/scene-element-conditions.js', 'scene-elements/scene-element-model.js',
   'herausforderung/herausforderung-model.js', 'skill-checks/skill-check-model.js'

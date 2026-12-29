@@ -2,6 +2,7 @@
 @import url('./battlefield-shot.css?v=20261223-schuss-v1');
 @import url('./battlefield-light.css?v=20261222');
 @import url('./battlefield-scale.css');
+@import url('./battlefield-exploration.css');
 
 .bf-controls {
   display:flex;

@@ -49,7 +49,7 @@ export async function readParticipantProfiles(database, transaction, history, pa
 }
 
 export async function prepareSceneElementReaction({ event, evaluation, target, history, entryId, revealId, dice, now }) {
-  if (!target || !['danger', 'item'].includes(event.elementType)) return null;
+  if (!target || !['danger', 'item'].includes(event.elementType) || !event.approaches.length) return null;
   const detection = await resolveSceneElementDetection({ activation: event.activation, evaluation,
     target, history, entryId, revealId, dice, now });
   event.audience = { mode: 'selected', actorIds: [target.actorId] };

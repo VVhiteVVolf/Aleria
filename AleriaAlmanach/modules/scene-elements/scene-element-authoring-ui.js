@@ -14,12 +14,15 @@ const senses = current => Object.entries({ '': 'Passender Sinn / gemischt', visi
 export function renderSceneElementTypeEditor() {
   return `<section class="scene-element-types" aria-label="Elementart"><div class="scene-element-type-heading"><span>Was geschieht in der Szene?</span><button type="button" data-scene-element-action="manage">Vorbereitungen verwalten</button></div>
     <div class="scene-element-type-grid">${SCENE_ELEMENT_TYPES.map(type => `<label><input type="radio" name="scene-element-type" value="${type.id}" aria-label="${type.label}" data-se-field="elementType"${type.id === 'challenge' ? ' checked' : ''}><span>${renderSceneElementIcon(type.id, { className: 'scene-element-type-icon' })}<strong><span class="scene-element-type-full">${type.label}</span><span class="scene-element-type-short">${type.shortLabel || type.label}</span></strong><small>${type.description}</small></span></label>`).join('')}</div>
-    <p class="scene-element-type-help" data-se-type-help></p></section>`;
+    <p class="scene-element-type-help" data-se-type-help></p>
+    <label data-se-item-rule hidden><input type="checkbox" data-se-field="itemCheck"> Lösungswege mit Probe anbieten
+      <small>Wähle unten die erlaubten Proben, etwa Fingerfertigkeit. Ohne Haken kann die Figur direkt mit dem Gegenstand interagieren. Reden ist immer ohne Probe möglich.</small>
+    </label></section>`;
 }
 
 export function createSceneElementAuthoringEditor(root, { getActors = () => [], getSources = () => [], onChange = () => {} } = {}) {
   let elementType = 'challenge', completionMode = 'all', activation = normalizeSceneElementActivation(), sceneElementId = '';
-  let prepared = false, revealed = false, published = false;
+  let prepared = false, revealed = false, published = false, itemCheck = true;
   const binding = document.createElement('div');
   const host = root.querySelector('[data-scene-element-activation]');
   host.before(binding);
@@ -40,7 +43,7 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
     const mapped = isFieldTrigger(activation.field) && !published;
     const enabled = activation.enabled || mapped;
     const phaseBound = Object.hasOwn(activation, 'phase');
-    const hazardous = elementType === 'danger' || elementType === 'item';
+    const hazardous = elementType === 'danger' || elementType === 'item' && itemCheck;
     const actors = getActors();
     host.hidden = elementType === 'narration' || mapped && !hazardous;
     host.innerHTML = `<div class="scene-element-trigger-heading"><h3>03 <span>Auslösung & Entdeckung</span></h3><span class="scene-element-private-badge">Vorbereitung</span></div>
@@ -66,14 +69,20 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
       </div>` : ''}`;
   }
 
+  const offersChecks = () => elementType !== 'narration' && (elementType !== 'item' || itemCheck);
+
   function refreshType() {
     root.dataset.elementType = elementType;
     root.querySelectorAll('[data-se-field="elementType"]').forEach(input => { input.checked = input.value === elementType; });
     root.querySelector('[data-se-type-help]').textContent = getSceneElementType(elementType).description;
-    root.querySelectorAll('[data-se-reactions]').forEach(node => { node.hidden = elementType === 'narration'; });
+    const checks = offersChecks();
+    root.querySelector('[data-se-item-rule]').hidden = elementType !== 'item';
+    root.querySelector('[data-se-field="itemCheck"]').checked = itemCheck;
+    root.querySelectorAll('[data-se-reactions]').forEach(node => { node.hidden = !checks; });
+    root.querySelector('.herausforderung-rules').hidden = !checks;
     root.querySelector('[data-herausforderung-audience]').hidden = elementType === 'narration';
-    root.querySelector('[data-herausforderung-target]').hidden = elementType === 'narration';
-    root.querySelector('[data-se-completion]').hidden = !['puzzle', 'challenge', 'item'].includes(elementType);
+    root.querySelector('[data-herausforderung-target]').hidden = !checks;
+    root.querySelector('[data-se-completion]').hidden = !checks || !['puzzle', 'challenge', 'item'].includes(elementType);
     root.querySelector('[data-se-field="completionMode"]').value = completionMode;
     renderActivation();
   }
@@ -110,6 +119,9 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
           : value === 'interaction' ? { type: value, sourceId: '' } : { type: 'comments', minimum: 6 };
         rerender = true;
       } else condition[field] = field === 'minimum' ? Number(value) : value;
+    } else if (field === 'itemCheck') {
+      itemCheck = value;
+      refreshType();
     } else if (field === 'elementType') {
       if (revealed && value === 'danger') return;
       elementType = value; typeChanged = true;
@@ -172,6 +184,7 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
   return {
     set(event = {}, options = {}) {
       elementType = getSceneElementType(event.elementType).id;
+      itemCheck = elementType !== 'item' || Boolean(event.approaches?.length);
       completionMode = event.completionMode || (elementType === 'puzzle' ? 'any' : 'all');
       activation = normalizeSceneElementActivation(event.activation, elementType);
       sceneElementId = event.sceneElementId || '';
@@ -181,6 +194,14 @@ export function createSceneElementAuthoringEditor(root, { getActors = () => [], 
       root.querySelectorAll('[data-se-field="elementType"]').forEach(input => { input.disabled = prepared || revealed; });
       refreshType();
     },
-    read() { return { elementType, completionMode, activation: activationForBinding(activation,published), ...(sceneElementId ? { sceneElementId } : {}) }; }
+    read() {
+      const config = activationForBinding(activation,published);
+      if (elementType === 'item' && !itemCheck) {
+        config.target = { mode:'random' };
+        config.detection = { enabled:false };
+      }
+      return { elementType, completionMode, activation:config, ...(sceneElementId ? { sceneElementId } : {}) };
+    },
+    offersChecks
   };
 }

@@ -1,4 +1,6 @@
 import { randomUUID, createHash } from 'node:crypto';
+import { distributeLoot } from './loot-distribution.js';
+import { creatureRecordIdForPersistence, creatureClaimRef, remainingAfterSingleClaim } from './loot-sources.js';
 import { prepareItemGrant } from '../items/item-grant-service.js';
 import { resolveRegisterItemTemplate } from './item-register-template.js';
 import { canManageCharacter } from '../generated/item-register/item-register-model.js';
@@ -20,12 +22,6 @@ function clean(value, maximum = 240) {
 function clone(value) {
   if (!value || typeof value !== 'object') return {};
   return JSON.parse(JSON.stringify(value));
-}
-
-function creatureRecordIdForPersistence(persistence = {}) {
-  if (persistence.kind === 'scene-creature' && persistence.sourceCreatureId) return String(persistence.sourceCreatureId);
-  if (persistence.kind === 'creature' && persistence.recordId) return String(persistence.recordId);
-  return '';
 }
 
 function mergeRequestedItemQuantities(items = []) {
@@ -85,6 +81,9 @@ export const commitLootClaim = onCall({
   timeoutSeconds: 30
 }, async request => {
   if (!request.auth) fail('unauthenticated', 'Eine Firebase-Anmeldung ist erforderlich.');
+  if (['list-loot','distribute-loot'].includes(request.data?.action)) {
+    return distributeLoot(getFirestore(), request.auth, request.data);
+  }
   const entryId = clean(request.data?.entryId, 240);
   const encounterId = clean(request.data?.encounterId, 180);
   const actorId = clean(request.data?.actorId, 180);
@@ -98,7 +97,7 @@ export const commitLootClaim = onCall({
   const commentRef = database.collection('comments').doc();
   const now = new Date();
   let lootClaim;
-  const claimRef = database.collection('loot_claim_transactions').doc(createHash('sha256').update(JSON.stringify([entryId, encounterId, actorId])).digest('hex'));
+  const claimRef = creatureClaimRef(database, entryId, encounterId, actorId);
   const fingerprint = createHash('sha256').update(JSON.stringify([receiverId, requestedItems])).digest('hex');
 
   return database.runTransaction(async transaction => {
@@ -183,7 +182,8 @@ export const commitLootClaim = onCall({
       ts: FieldValue.serverTimestamp()
     });
     const result = { id: commentRef.id, lootClaim };
-    transaction.create(claimRef, { actorUid: request.auth.uid, fingerprint, entryId, encounterId, actorId, at: now.toISOString(), result });
+    transaction.create(claimRef, { actorUid: request.auth.uid, fingerprint, entryId, encounterId, actorId,
+      at: now.toISOString(), result, distribution: true, version: 1, remaining: remainingAfterSingleClaim(creature.loot, items) });
     return result;
   });
 });

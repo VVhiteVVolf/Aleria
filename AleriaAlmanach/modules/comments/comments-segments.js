@@ -45,14 +45,7 @@ function renderCommentSegmentList() {
       persistCommentDraft();
     },
     onFieldPickup(segment, actorId, sceneItemId, name) {
-      const index = _commentSegments.indexOf(segment);
-      if (index < 0 && segment) return;
-      const pickup = makeCommentSegment('interact', 'Hebt ' + name + ' auf.');
-      Object.assign(pickup, { actorId, inventorySource: 'scene', sceneItemId, inventoryOperation: 'pickup', inventoryPaymentResource: '' });
-      _commentSegments.splice(index < 0 ? _commentSegments.length : index + 1, 0, pickup);
-      renderCommentSegmentList();
-      updateCommentFormPreview();
-      persistCommentDraft();
+      commentSectionEditor.insertFromField({ action: 'pickup', actorId, sceneItemId, name, segmentId: segment?.id });
     },
     segments: _commentSegments,
     selectedCharacterId: _selectedCharId || '',

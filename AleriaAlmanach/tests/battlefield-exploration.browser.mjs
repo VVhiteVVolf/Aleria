@@ -51,17 +51,21 @@ try {
       _fbAuth:{getAccess:()=>({role:'user',uid:'spieler',canModerate:false})},
       getCommentBackend:async()=>({sceneElements:data=>testMove(data)}),
       loadCommentsIntoPage:async()=>{history=await testRead();renderCommentsToScroll(scroll,history)},
-      testState:()=>segment
+      openCommentFormForField:request=>{window.testFieldRequest=request;return true}
     });
     await loadCommentsIntoPage();mount();
   },{entryId,actor});
   const q=s=>page.locator(s).first();
-  const switchButton=q('[data-nearby-fixture="handle"]');
+  const switchButton=q('.bf-discoveries').getByRole('button',{name:/Hebel/});
   await switchButton.click();
-  await page.waitForFunction(()=>document.querySelector('[data-nearby-fixture=handle]')?.innerText.includes('Hebel aus'));
+  await q('[data-field-choice=fixture]').click();
+  await page.waitForFunction(()=>getCachedCommentsForThread().at(-1)?.fieldFixture?.id==='handle');
   assert.ok([...db.data.values()].some(e=>e.fieldFixture?.id==='handle'&&e.battlefield.fixtures[0].on));
-  const loot=q('[data-nearby-loot]');
-  assert.ok(await loot.isDisabled());
+  const loot=q('.bf-discoveries').getByRole('button',{name:/Silberring/});
+  await loot.click();
+  assert.equal(await page.locator('[data-field-choice=pickup]').count(),0);
+  await q('[data-field-choice=speech]').waitFor();
+  await q('.bf-interaction [data-dismiss]').click();
   await q('.bf-quick button').click();
   assert.match(await q('[data-bf-stats]').innerText(),/Freie Bewegung/);
   assert.equal(await page.locator('.bf-pin:not(.bf-object-pin)').count(),0);
@@ -78,8 +82,10 @@ try {
   await page.evaluate(()=>AleriaSceneElements.close());
   assert.equal(await loot.isEnabled(),true);
   await loot.click();
-  const picked=await page.evaluate(()=>testState());
-  assert.equal(picked.inventoryOperation,'pickup');
+  await q('[data-field-choice=pickup]').click();
+  const picked=await page.evaluate(()=>window.testFieldRequest);
+  assert.equal(picked.action,'pickup');
+  assert.equal(picked.actorId,actor.id);
   assert.equal(picked.sceneItemId,'find');
   await page.setViewportSize({width:390,height:844});
   await preview.capture('03-interagieren');

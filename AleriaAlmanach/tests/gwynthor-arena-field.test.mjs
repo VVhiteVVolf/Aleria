@@ -61,6 +61,7 @@ test('Spectators see only a preview on empty sand, while saved and disabled fiel
   const saved = { id: 'plan', serverValidatedMechanics: true, battlefield: createField() };
   const active = fieldButtons([saved], null, sand);
   assert.match(active, /Schlachtfeld/);
+  assert.match(active, /data-distribute-loot/);
   assert.doesNotMatch(active, /Kampfkarte ansehen/);
   const disabled = { ...saved, battlefield: { ...saved.battlefield, enabled: false } };
   assert.doesNotMatch(fieldButtons([disabled], null, sand), /view-field|Kampfkarte ansehen/);

@@ -53,7 +53,7 @@ async function updateHerausforderung({ database, request, metadata, event, entry
       && original.herausforderungFingerprint === fingerprint) return;
     if (revision !== expectedRevision) fail('aborted', 'Die Herausforderung wurde inzwischen geändert. Bitte erneut öffnen.');
     if (original.herausforderung.activation?.field) requireFieldDirector(request.auth);
-    if (event.activation.field) checkFieldBinding(request.auth,event,await transaction.get(database.collection('comments').where('entryId','==',entryId)));
+    if (event.activation.field) checkFieldBinding(request.auth,event,await transaction.get(database.collection('comments').where('entryId','==',entryId)),entryId);
     if (event.activation.enabled) fail('failed-precondition', 'Eine veröffentlichte Karte kann nicht nachträglich verborgen werden. Lege dafür ein neues Element an.');
     // Reactions are server-owned. Authored edits cannot change the chosen victim,
     // discovery receipt or the resulting advantage/disadvantage.
@@ -111,7 +111,7 @@ export async function commitHerausforderungOperation(request, { database = getFi
         return;
       }
     }
-    if (event.activation.field) checkFieldBinding(request.auth,event,await transaction.get(database.collection('comments').where('entryId','==',entryId)));
+    if (event.activation.field) checkFieldBinding(request.auth,event,await transaction.get(database.collection('comments').where('entryId','==',entryId)),entryId);
     await bindHerausforderungCombatContext(database, transaction, event, entryId);
     await bindHerausforderungTarget(database, transaction, event);
     await prepareHerausforderungRewards(database, transaction, event);

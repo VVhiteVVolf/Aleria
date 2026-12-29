@@ -7,7 +7,7 @@ Szenenleiste verwenden dieselben Symbole für die jeweilige Elementart.
 | --- | --- |
 | Herausforderung | Vorhandene Proben, Ergebnisstaffeln und Wirkungspakete; bisherige Daten bleiben verwendbar. |
 | Erzählelement | Titel, Bild und Flavortext ohne Probe, erforderliche Reaktion oder mechanische Folgen. |
-| Gegenstand | Öffentliche Präsentation mit Proben und bewusster Interaktion; optional verzögert freigegebene Reaktion. Die Präsentation überträgt keinen Besitz. |
+| Gegenstand | Gegenstand mit oder ohne vorbereitete Probe. Eine bewusste Interaktion kann eine weitere Reaktion auslösen. Die Präsentation überträgt keinen Besitz. |
 | Rätsel | Großes Fenster mit Bild/Text und mehreren erlaubten Fertigkeits-, Attributs- oder Rettungswürfen. Standardmäßig genügt ein erfolgreicher Lösungsweg. |
 | Gefahr | Verdeckte Vorbereitung, Auslöser, Entdeckungsbeleg und eine einmalige Reaktion der gewählten Figur. |
 
@@ -38,6 +38,38 @@ gespeicherte Interaktionen zurück und prüft vorhandene passive Beobachter sofo
 Bereits ausgelöste Elemente lassen sich nicht erneut scharfschalten. Ihre
 veröffentlichte Karte bleibt unter derselben Kommentar-ID bearbeitbar; gespeicherte
 Auswertungen und bereits angewandte Folgen werden dabei nicht neu berechnet.
+
+## Gegenstände auf der Karte
+
+Unter **Erzählerwerkstatt → Gegenstand** legt **Lösungswege mit Probe anbieten**
+vorab fest, wie die Figur mit dem Gegenstand umgehen kann.
+
+- Ohne Haken kann die Figur den Gegenstand ohne Probe untersuchen und eine
+  Handlung als Text beschreiben.
+- Mit Haken für jeden Lösungsweg die erlaubten Proben, Schwierigkeit und
+  Erkenntnis festlegen. Für ein verschlossenes Kästchen kann etwa nur
+  **Fingerfertigkeit** mit Schwierigkeit 15 zugelassen werden. Die Auswahl
+  bereitet den Versuch im Beitrag vor. Erst **Eintragen** wertet ihn aus.
+
+Unter **Kampfkarte** die Art der Verbindung wählen und die Position setzen.
+Die Spielleitung kann dafür schon vor dem ersten Eintritt die vorbereitete
+Modulkarte verwenden. Das Speichern eines Gegenstands platziert keine Figur.
+Eine bereits gespeicherte oder deaktivierte Karte behält Vorrang.
+**Fragezeichen · vor Ort untersuchen** lässt die Figur den
+Gegenstand vor Ort aufdecken. Verdeckte Auslöser bleiben bis zur Entdeckung
+verborgen.
+
+Bei der [freien Erkundung](../battlefield/README.md#in-einer-interaktiven-szene)
+öffnet ein Tipp auf den Fund die verfügbaren Sprechblasen. Beim Kommentieren
+zeigt **Im Raum entdeckt** die Funde, die diese Figur selbst sieht oder schon
+gesehen hat. **Reden** ist auch aus der Erinnerung und ohne Probe möglich.
+Das Gespräch löst weder einen Versuch noch eine Berührung aus. Zum Untersuchen
+braucht die Figur freie Sicht und einen bestätigten Standort in Reichweite
+(üblicherweise 1,5 m oder dasselbe bzw. ein benachbartes Hex).
+
+Das Formularfeld `itemCheck` steuert die Probenwahl in der Werkstatt.
+Ohne Haken speichert der Editor eine leere Liste `approaches`. Beim erneuten
+Öffnen bestimmt die Liste der gespeicherten Lösungswege den Zustand des Hakens.
 
 ## Bedingungen und Entdeckung
 

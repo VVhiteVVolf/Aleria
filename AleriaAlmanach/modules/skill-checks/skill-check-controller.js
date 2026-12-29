@@ -2,6 +2,7 @@ import { getChallengeCheckRule } from '../herausforderung/herausforderung-check-
 import { withClassPassivePeriods } from '../classes/combat-passives/class-passive-periods.js';
 import { withResolvedChallengeTarget } from '../herausforderung/herausforderung-target.js?v=20261016-check-policy-v1';
 import { renderSkillEvaluation } from './skill-evaluation-view.js';
+import { fieldChallengeAccess } from './skill-field-access.js';
 import { renderSkillAttemptHeader, renderSkillAttemptBreakdown } from './skill-attempt-view.js?v=20261016-check-policy-v1';
 import { renderSkillSaveContext } from './skill-save-context-view.js';
 import { collectSkillSupportOptions, selectSkillSupportDefaults, skillSupportOptionKey } from './skill-support-options.js?v=20261119-animal-speech-v1';
@@ -297,8 +298,23 @@ function renderSkillSupportOptions(segment, options) {
   </fieldset>`;
 }
 
-function renderSkillComposer(segment, actor, challenges, actors = [], sceneResolver = profileResolver) {
+function skillTargetChoices({ challenges, encounter, checkField }, profile) {
+  const actorId = profile?.characterId || '';
+  const available = [], unavailable = new Map();
+  for (const challenge of challenges) {
+    const blocked = checkField(challenge, profile);
+    if (blocked) unavailable.set(challenge.id, blocked);
+    if (blocked && !blocked.public) continue;
+    if (actorId && challenge.source !== 'herausforderung' && challenge.authorId === actorId) continue;
+    if (actorId && getChallengeCombatBindingError(challenge, encounter, actorId)) continue;
+    available.push(withResolvedChallengeTarget(challenge, { encounter, actorId }));
+  }
+  return { available, unavailable };
+}
+
+function renderSkillComposer(segment, actor, context) {
   if (normalizeMechanicMode(segment?.mechanicMode, segment) !== 'skill') return '';
+  const { actors, sceneResolver } = context;
   const kindSkills = getChecksForCommentKind(segment.kind);
   const settings = normalizeSkillCheckSettings({
     skillId: segment.skillId || kindSkills[0]?.id,
@@ -316,15 +332,20 @@ function renderSkillComposer(segment, actor, challenges, actors = [], sceneResol
   segment.skillRollMode = 'normal';
   segment.skillSaveContext = settings.saveContext;
   segment.skillTargetChallengeId = settings.targetChallengeId;
-  const actorKey = String(actor?.id || '');
-  const encounter = getActiveCombatEncounter(globalThis.getCachedCommentsForThread?.(latestComposerContext?.threadId || '') || []);
-  const availableChallenges = challenges.map(challenge => withResolvedChallengeTarget(challenge, { encounter, actorId: actorKey }))
-    .filter(challenge => !actorKey || ((challenge.source === 'herausforderung' || challenge.authorId !== actorKey) && !getChallengeCombatBindingError(challenge, encounter, actorKey)));
+  const actorProfile = actor && sceneResolver.resolve(actor);
+  const { available: availableChallenges, unavailable } = skillTargetChoices(context, actorProfile);
+  // An old draft must not silently become an unrelated free roll.
+  if (unavailable.has(settings.targetChallengeId)) {
+    return `<section class="skill-check-composer" data-skill-composer>
+      <p class="skill-check-warning" role="status">${escapeHtml(unavailable.get(settings.targetChallengeId).message)}</p>
+      <button type="button" class="segment-mechanic-option" data-skill-action="clear-field-target">Anderes Ziel wählen</button>
+    </section>`;
+  }
   const selectedTarget = availableChallenges.find(challenge => challenge.id === settings.targetChallengeId) || null;
   const selectedTargetActorKey = String(segment.skillTargetActorKey || selectedTarget?.authorKey || '');
   const targetActors = [...new Map(availableChallenges.map(challenge => [challenge.authorKey, {
     key: challenge.authorKey,
-    name: challenge.title || challenge.authorName
+    name: challenge.title || challenge.authorName, blocked: unavailable.has(challenge.id)
   }])).values()];
   const actorChallenges = selectedTargetActorKey
     ? availableChallenges.filter(challenge => challenge.authorKey === selectedTargetActorKey)
@@ -348,7 +369,6 @@ function renderSkillComposer(segment, actor, challenges, actors = [], sceneResol
   let permissionBlock = null;
   const supportOptions = prepareSkillSupport(segment, actor, settings, target, actors, sceneResolver);
   if (actor && segment.skillId) {
-    const actorProfile = sceneResolver.resolve(actor);
     const ruleContext = buildClientSkillRuleContext(segment, actor, actorProfile, target, actors, sceneResolver);
     const rollContext = getSkillRollContext({ actor, settings, challenge: target }, { actorProfile, commentKind: segment.commentKind || segment.kind, ruleSources: ruleContext.sources, targetProfile: ruleContext.targetProfile });
     settings.saveContext = rollContext.settings.saveContext;
@@ -375,13 +395,13 @@ function renderSkillComposer(segment, actor, challenges, actors = [], sceneResol
         <label class="${target ? 'skill-check-preset' : ''}">${target?.source === 'herausforderung' ? 'Herausforderung' : 'Ziel-Figur'}
           <select data-skill-input="targetActorKey">
             <option value="">Freier Versuch ohne verdecktes Ziel</option>
-            ${targetActors.map(targetActor => `<option value="${escapeHtml(targetActor.key)}"${targetActor.key === selectedTargetActorKey ? ' selected' : ''}>${escapeHtml(targetActor.name)}</option>`).join('')}
+            ${targetActors.map(targetActor => `<option value="${escapeHtml(targetActor.key)}"${targetActor.key === selectedTargetActorKey ? ' selected' : ''}${targetActor.blocked ? ' disabled' : ''}>${escapeHtml(targetActor.name)}${targetActor.blocked ? ' · nur vor Ort' : ''}</option>`).join('')}
           </select>
         </label>
         <label class="${target ? 'skill-check-preset' : ''}">${target?.source === 'herausforderung' ? 'Lösungsweg' : 'Beitrag dieser Figur'}
           <select data-skill-input="targetChallengeId">
             <option value="">${selectedTargetActorKey ? 'Beitrag wählen' : 'Zuerst eine Figur wählen'}</option>
-            ${actorChallenges.map(challenge => `<option value="${escapeHtml(challenge.id)}"${challenge.id === target?.id ? ' selected' : ''}>${escapeHtml(challenge.source === 'herausforderung' ? challenge.approachLabel || challenge.visibleText : `${getContributionRankLabel(challenge.contributionRank)} · ${challenge.visibleText.slice(0, 80) || 'Beitrag ohne Text'}`)}</option>`).join('')}
+            ${actorChallenges.map(challenge => `<option value="${escapeHtml(challenge.id)}"${challenge.id === target?.id ? ' selected' : ''}${unavailable.has(challenge.id) ? ' disabled' : ''}>${escapeHtml(challenge.source === 'herausforderung' ? challenge.approachLabel || challenge.visibleText : `${getContributionRankLabel(challenge.contributionRank)} · ${challenge.visibleText.slice(0, 80) || 'Beitrag ohne Text'}`)}</option>`).join('')}
           </select>
         </label>
         <label class="${target ? 'skill-check-preset' : ''}">Schwierigkeit
@@ -439,15 +459,18 @@ function mountComposers(context = {}) {
   const actors = needsSkillComposer ? mergeActors(context.sceneActors || []) : [];
   const challenges = needsSkillComposer ? getComposerChallenges(context.threadId || '') : [];
   const comments = globalThis.getCachedCommentsForThread?.(context.threadId || '') || [];
+  const encounter = needsSkillComposer && getActiveCombatEncounter(comments);
+  const checkField = needsSkillComposer && fieldChallengeAccess(comments, encounter);
   const sceneResolver = needsSkillComposer ? createSceneSkillProfileResolver(comments, {
     recoveryDayKey: getSceneRecoveryDayKey(context.threadId, comments)
   }) : profileResolver;
+  const scene = { actors, sceneResolver, challenges, encounter, checkField };
   segments.forEach(segment => {
     const card = context.list?.querySelector?.(`[data-segment-id="${CSS.escape(String(segment.id || ''))}"]`);
     const host = card?.querySelector?.('[data-segment-mechanics-host]');
     if (!host) return;
     const actor = needsSkillComposer ? getActorForSegment(segment, context.selectedCharacterId, actors) : null;
-    host.innerHTML = `${renderModeControl(segment)}${renderSkillComposer(segment, actor, challenges, actors, sceneResolver)}${renderChallengeComposer(segment)}`;
+    host.innerHTML = `${renderModeControl(segment)}${renderSkillComposer(segment, actor, scene)}${renderChallengeComposer(segment)}`;
   });
 }
 
@@ -613,11 +636,15 @@ async function resolveSegment(segment, submission, actors, challenges, index, to
   });
   if (!allowed.some(skill => skill.id === settings.skillId)) throw new Error('Wähle für jeden Fertigkeitsversuch eine zur Blase passende Fertigkeit.');
   segment.skillCustomModifier = 0;
-  const targetChallenge = withResolvedChallengeTarget(challenges.find(challenge => challenge.id === settings.targetChallengeId) || null, { encounter: getActiveCombatEncounter(resolutionContext.comments || []), actorId: actor.id });
+  const comments = resolutionContext.comments || [];
+  const encounter = getActiveCombatEncounter(comments);
+  const targetChallenge = withResolvedChallengeTarget(challenges.find(challenge => challenge.id === settings.targetChallengeId) || null, { encounter, actorId: actor.id });
   if (settings.targetChallengeId && !targetChallenge) throw new Error('Die gewählte verdeckte Herausforderung ist nicht mehr verfügbar.');
-  const eligibility = targetChallenge && getChallengeCombatBindingError(targetChallenge, getActiveCombatEncounter(resolutionContext.comments || []), actor.id);
+  const eligibility = targetChallenge && getChallengeCombatBindingError(targetChallenge, encounter, actor.id);
   if (eligibility) throw Error(eligibility);
   const profile = resolutionContext.profileResolver.resolve(actor);
+  const blocked = targetChallenge && fieldChallengeAccess(comments, encounter)(targetChallenge, profile);
+  if (blocked) throw Error(blocked.message);
   const ruleContext = buildClientSkillRuleContext(segment, actor, profile, targetChallenge, actors, resolutionContext.profileResolver);
   const stage = document.querySelector('[data-skill-dice-stage]');
   sceneDiceService.clear();
@@ -755,6 +782,15 @@ function renderChallengeStatus(segment = {}) {
 }
 
 document.addEventListener('click', event => {
+  const reset = event.target?.closest?.('[data-skill-action="clear-field-target"]');
+  if (reset) {
+    const segment = findComposerSegment(reset);
+    if (!segment) return;
+    segment.challengeReplyToCommentId = '';
+    updateSegmentField(segment, 'targetActorKey', '');
+    rerenderSegmentEditor();
+    return;
+  }
   const trigger = event.target?.closest?.('[data-skill-action="set-mode"]');
   if (!trigger) return;
   const reference = trigger.closest('[data-segment-id]')?.querySelector('[data-action-reference]')?.dataset.actionReference;
