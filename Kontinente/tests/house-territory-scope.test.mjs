@@ -38,17 +38,25 @@ const hasCurrentLlamreisPlacement = record => record.family.extensions?.historic
   && placements(record).some(placement => placement.folderPath.includes('Celtigerns Wacht')
     && placement.folderPath.includes('Llamreis Ankunft'));
 
-test('Grafschaft zeigt alle großen Häuser, ausschließlich örtliche kleinere Häuser und die drei historischen Ausnahmen', () => {
+test('Grafschaft enthält alle Häuser aus Llamreis und sämtliche Unterherrschaften in eigenen Gruppen', () => {
   assert.deepEqual(ids(countySections[0].cards), ['arwydd','draig','gafyr','gwefrydd','gwyvern','saethwyr','wyrm'].map(id => 'haus-' + id).sort());
-  const lesserCards = [...countySections[1].cards, ...countySections[2].cards];
+  const lesserCards = local.filter(card => !countySections[0].cards.includes(card)
+    && FAMILY_REGISTRY.some(record => record.id === card.id && hasCurrentLlamreisPlacement(record)));
   const expectedLesser = FAMILY_REGISTRY.filter(record => visible(record) && hasCurrentLlamreisPlacement(record)
     && !countySections[0].cards.some(card => card.id === record.id)).map(record => record.id).sort();
   assert.deepEqual(ids(lesserCards), expectedLesser);
-  for (const card of lesserCards) {
-    const record = FAMILY_REGISTRY.find(candidate => candidate.id === card.id);
-    assert.ok(record && hasCurrentLlamreisPlacement(record), card.id);
+  assert.equal(ids(local).length, new Set(ids(local)).size);
+  for (const groups of Object.values(territories)) {
+    for (const card of groups.flatMap(group => group.cards)) {
+      const matches = local.filter(candidate => card.id ? candidate.id === card.id :
+        candidate.name === card.name && candidate.seat === card.seat);
+      assert.equal(matches.length, 1, card.name);
+    }
   }
-  assert.deepEqual(ids(countySections[3].cards), ['haus-ard-conbhron','haus-illysywen','haus-ui-talamh']);
+  const historic = countySections.find(group => group.title === 'Ausgestorbene Häuser');
+  assert.deepEqual(ids(historic.cards), ['haus-ard-conbhron','haus-illysywen','haus-ui-talamh']);
+  assert.equal(countySections.at(-1).variant, 'extinct');
+  assert.deepEqual(ids(local.filter(card => card.featured)), ['haus-draig']);
   assert.ok(!local.some(card => card.id === 'haus-von-hochreuth'));
 });
 
@@ -67,7 +75,7 @@ test('Das Grafenhaus steht über seinen Vasallen und dient selbst Haus Pendrag',
   assert.equal(tlawd.liege, 'Gafyr');
 });
 
-test('Unterherrschaften führen alle eigenen registrierten Häuser, ohne ihre kleineren Häuser auf der Grafschaft zu duplizieren', () => {
+test('Unterherrschaften führen alle eigenen registrierten Häuser, auch im zugehörigen Abschnitt der Grafschaft', () => {
   for (const [key, folder, lord] of [
     ['gwendolyn','Gwendolyns Ufer','haus-gwyvern'],
     ['artus','Artus Streben','haus-gwefrydd'],
@@ -79,7 +87,8 @@ test('Unterherrschaften führen alle eigenen registrierten Häuser, ohne ihre kl
     const registered = ids(cards).filter(id => FAMILY_REGISTRY.some(record => record.id === id && record.folderPath.includes('Celtigerns Wacht')));
     assert.deepEqual(registered, expected, key);
     for (const id of expected.filter(id => ![lord,'haus-illysywen'].includes(id))) {
-      assert.ok(!local.some(card => card.id === id), id);
+      const area = folder === 'Artus Streben' ? 'Arthus Streben' : folder;
+      assert.ok(countySections.some(group => group.title.includes(area) && group.cards.some(card => card.id === id)), id);
     }
   }
   const extinct = territories.rhonwens.find(section => section.title === 'Ausgestorbene Häuser');
@@ -106,7 +115,7 @@ test('Haus Bwach erscheint als ausgestoßenes ehemaliges Haus von Gwaulwyn', () 
   const record = FAMILY_REGISTRY.find(candidate => candidate.id === bwach.id);
   assert.equal(record.family.extensions?.historicalStatus, 'outcast');
   assert.ok(placements(record).some(placement => placement.folderPath.at(-1) === 'Gwaulwyn'));
-  assert.ok(!local.some(card => card.id === bwach.id));
+  assert.deepEqual(ids(countySections.find(group => group.title === 'Ausgestoßene Häuser · Gafyr').cards), [bwach.id]);
   assert.equal(bwach.seat, 'Ehemals über Gwaulwyn');
   assert.equal(bwach.rank, 'Ausgestoßen');
   assert.ok(!bwach.liege);

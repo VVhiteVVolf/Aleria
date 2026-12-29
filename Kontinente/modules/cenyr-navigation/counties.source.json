@@ -1,11 +1,115 @@
 [
-  { "id": "grafschaft-weidebucht", "title": "Weidebucht", "banner": "weidebucht", "seat": "Cerrigarth" },
-  { "id": "grafschaft-sonnenkueste", "title": "Sonnenküste", "banner": "sonnenkueste", "seat": "Aberon" },
-  { "id": "grafschaft-vortigerns-ruh", "title": "Vortigerns Ruh", "banner": "vortigerns-ruh", "seat": "Mathragon" },
-  { "id": "grafschaft-aehrental", "title": "Ährental", "banner": "aehrental", "seat": "Glyndraith" },
-  { "id": "grafschaft-celtigerns-wacht", "title": "Celtigerns Wacht", "banner": "celtigerns-wacht", "seat": "Gwynthor" },
-  { "id": "grafschaft-silberinsel", "title": "Silberinsel", "banner": "silberinsel", "seat": "Llanvane" },
-  { "id": "grafschaft-graue-weite", "title": "Graue Weite", "banner": "graue-weite", "seat": "Tredegar" },
-  { "id": "grafschaft-klaueninsel", "title": "Klaueninsel", "banner": "klaueninsel", "seat": "Talgarth" },
-  { "id": "grafschaft-tal-der-milane", "title": "Tal der Milane", "banner": "tal-der-milane", "seat": "Penbryn" }
+  {
+    "id": "grafschaft-weidebucht",
+    "title": "Weidebucht",
+    "banner": "weidebucht",
+    "seat": "Cerrigarth",
+    "houses": [
+      {
+        "id": "haus-wylan",
+        "name": "Wylan O'Cerrigarth"
+      }
+    ]
+  },
+  {
+    "id": "grafschaft-sonnenkueste",
+    "title": "Sonnenküste",
+    "banner": "sonnenkueste",
+    "seat": "Aberon",
+    "houses": [
+      {
+        "id": "haus-illewod",
+        "name": "Illewod O'Aberon"
+      }
+    ]
+  },
+  {
+    "id": "grafschaft-vortigerns-ruh",
+    "title": "Vortigerns Ruh",
+    "banner": "vortigerns-ruh",
+    "seat": "Mathragon",
+    "houses": [
+      {
+        "id": "haus-pendrag",
+        "name": "Pendrag O'Mathragon"
+      }
+    ]
+  },
+  {
+    "id": "grafschaft-aehrental",
+    "title": "Ährental",
+    "banner": "aehrental",
+    "seat": "Glyndraith",
+    "houses": [
+      {
+        "id": "haus-grawn",
+        "name": "Grawn O'Glyndraith"
+      }
+    ]
+  },
+  {
+    "id": "grafschaft-celtigerns-wacht",
+    "title": "Celtigerns Wacht",
+    "banner": "celtigerns-wacht",
+    "seat": "Gwynthor",
+    "houses": [
+      {
+        "id": "haus-draig",
+        "name": "Draig O'Gwynthor"
+      }
+    ]
+  },
+  {
+    "id": "grafschaft-silberinsel",
+    "title": "Silberinsel",
+    "banner": "silberinsel",
+    "seat": "Llanvane",
+    "houses": [
+      {
+        "id": "haus-neidr",
+        "name": "Neidr O'Llanvane"
+      }
+    ]
+  },
+  {
+    "id": "grafschaft-graue-weite",
+    "title": "Graue Weite",
+    "banner": "graue-weite",
+    "seat": "Tredegar",
+    "houses": [
+      {
+        "id": "haus-pysgod",
+        "name": "Pysgod O'Tredegar"
+      }
+    ]
+  },
+  {
+    "id": "grafschaft-klaueninsel",
+    "title": "Klaueninsel",
+    "banner": "klaueninsel",
+    "seat": "Talgarth",
+    "houses": [
+      {
+        "id": "haus-arth",
+        "name": "Arth O'Talgarth"
+      },
+      {
+        "id": "haus-blodyn",
+        "name": "Blodyn O'Llyndor",
+        "minor": true
+      }
+    ]
+  },
+  {
+    "id": "grafschaft-tal-der-milane",
+    "title": "Tal der Milane",
+    "banner": "tal-der-milane",
+    "seat": "Penbryn",
+    "houses": [
+      {
+        "id": "haus-aderyn",
+        "name": "Aderyn O'Penbryn"
+      }
+    ]
+  }
 ]

@@ -8,8 +8,9 @@ const registryContext = { window: {} };
 vm.runInNewContext(await fs.readFile(new URL('../kontinente.registry.js', import.meta.url), 'utf8'), registryContext);
 const entries = registryContext.window.KONTINENTE_REGISTRY.filter(entry => entry.page.includes('Grafschaft Vortigerns Ruh/'));
 const sourceManifest = JSON.parse(await fs.readFile(new URL('../docs/vortigerns-ruh/sources.json', import.meta.url)));
-const expectedHouses = [16, 2, 1, 1, 3, 1, 1, 1];
-const browser = await chromium.launch({ headless: true });
+// The county includes the three additional families of its subterritories.
+const expectedHouses = [19, 2, 1, 1, 3, 1, 1, 1];
+const browser = await chromium.launch({ headless: true, executablePath: process.env.PLAYWRIGHT_EXECUTABLE });
 const artifacts = process.env.DIRECTORY_SCREENSHOTS || '.tmp/vortigerns-ruh';
 await fs.mkdir(artifacts, { recursive: true });
 try {
@@ -56,9 +57,14 @@ try {
     }
     await page.setViewportSize({ width: 1440, height: 1000 });
     if (index === 0) {
+      for (const id of ['haus-swynol', 'haus-creithiog', 'haus-fiachraoin']) {
+        assert.equal(await page.locator(`.kingdom-family-card[data-house-id="${id}"]`).count(), 1);
+      }
       assert.equal(await page.locator('[data-herrschaft-geography] [data-directory-entry]').count(), 47, 'Every coordinate appears once in the county register');
       assert.equal(await page.locator('.directory-place-description').count(), 42, 'All supplied descriptions are reachable in the place register');
       const place = page.locator('.kingdom-place-card').filter({hasText:'Mwyncarreg'});
+      const domain = page.locator('.kingdom-domain-card').filter({ has: place });
+      assert.match(decodeURI(await domain.locator('.kingdom-domain-crest img').getAttribute('src')), /\/Herrschaft der Penderyn\.png$/);
       await place.locator('summary').click();
       assert.ok((await place.locator('.directory-place-description p').textContent()).includes('Ton und Kalkstein'));
       assert.equal(await place.locator('a[href*="family=haus-penderyn"]').count(), 1);
@@ -78,7 +84,8 @@ try {
   await page.goto(origin + '/Kontinente/Estryll/Königreich Cenyr/Königreich von Cenyr.html', { waitUntil: 'networkidle' });
   assert.deepEqual(await readRoyalCouncil(page), countyCouncil, 'Kingdom and county have identical council names, offices, images and links');
   assert.equal(countyCouncil.length, 10);
-  assert.ok(await page.locator('a[href*="Grafschaft%20Vortigerns%20Ruh"]').count());
+  const countyLink = await page.locator('a[data-territory-id="grafschaft-vortigerns-ruh"]').getAttribute('href');
+  assert.equal(decodeURI(countyLink), base + 'Grafschaft Vortigerns Ruh.html');
 
   await page.goto(origin + '/Karten/karte.html?map=cenyr-vortigerns-ruh', { waitUntil: 'networkidle' });
   await page.waitForFunction(() => window.KartoRuntime?.state().pins.length === 47);
@@ -106,9 +113,10 @@ try {
   await page.evaluate(()=>window.KartoRuntime.openPin('vortigern-mwyncarreg','view'));
   assert.equal(await page.locator('#pin-detail-title').textContent(),'Mwyncarreg');
   assert.ok((await page.locator('#scroll-mo .sv-text').textContent()).includes('Ton und Kalkstein'));
-  const heraldry=await page.locator('#scroll-mo .sv-header img').evaluateAll(images=>images.map(image=>image.getAttribute('src')));
+  const heraldry=await page.locator('#scroll-mo .sv-emblems img').evaluateAll(images=>images.map(image=>image.getAttribute('src')));
   assert.ok(heraldry.some(src=>src.endsWith('/haus-penderyn.png')));
-  assert.ok(heraldry.some(src=>src.endsWith('/Herrschaft der Penderyn.png')));
+  // The regional banner is separate from the local lordship in the register.
+  assert.ok(heraldry.some(src=>src.endsWith('/vortigerns-ruh.png')));
   await page.locator('#scroll-mo .pin-card').screenshot({path:artifacts+'/mwyncarreg-details.png'});
   assert.deepEqual(errors, [], 'No browser exceptions');
   console.log('Shared royal council and all 47 map markers/layers passed');

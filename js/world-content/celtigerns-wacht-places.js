@@ -167,7 +167,7 @@
     defineInLlamreis("carregdrag", "Carregdrag", "Bergbausiedlung"),
     defineBannkreisPlace("twr-gwyntstorm", "Tŵr Gwyntstorm", "Turmsiedlung", "county", {
       folder: "Twr_Gwyntstorm",
-      aliases: ["Tŵr Gwynstorm"]
+      aliases: ["Tŵr Gwynstorm", "Tŵr Gwynthstorm", "Gwynthstorm"]
     }),
     define("twr-rhewgorn", "Tŵr Rhewgorn", "Turm", "county", mappedPlaceOptions("twr-rhewgorn", "Tŵr Rhewgorn", "Turm")),
     defineBannkreisPlace("twr-traethlan", "Tŵr Traethlan", "Turmsitz", "county", {

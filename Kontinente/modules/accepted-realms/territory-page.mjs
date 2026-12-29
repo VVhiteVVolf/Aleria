@@ -1,4 +1,4 @@
-import { realms, realmsById } from '../../../shared/accepted-realms/catalog.mjs';
+import { realms, realmsById, houseHref } from '../../../shared/accepted-realms/catalog.mjs';
 import { createTerritoryArticle } from '../../../shared/accepted-realms/territory-article.mjs';
 import { realmPlaces } from '../../../shared/accepted-realms/map-places.mjs';
 import { createPlaceRegister } from '../../../Karten/modules/territory-places/place-catalog.mjs';
@@ -10,7 +10,7 @@ const allPlaces = new Map(realms.flatMap(realm => {
 }));
 const catalogs = new Map(realms.map(realm => [realm.id, createTerritoryPageCatalog(
   realm.territories.map(t => createTerritoryArticle(realm, t)),
-  { territoriesById: realm.territoriesById, placesById: allPlaces, countyPath: `/Kontinente/${realm.continent}/${realm.name}/` },
+  { territoriesById: realm.territoriesById, placesById: allPlaces, houseHref, countyPath: `/Kontinente/${realm.continent}/${realm.name}/` },
 )]));
 export function createAcceptedTerritory(realmId, id, data) {
   if (!realmsById.has(realmId)) throw Error(`Unbekanntes Land ${realmId}`);

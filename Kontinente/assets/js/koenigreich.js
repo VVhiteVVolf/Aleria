@@ -4,16 +4,16 @@
   if (!page) return;
 
   const directoryBase = new URL('../../modules/territory-directory/', document.currentScript.src);
-  const [{ renderFamilySection: renderHouseDirectorySection }, { renderSettlementDomain }, { createLegacyCouncilController }, { enhanceInfoboxes }, { HOUSE_RANKS }, , { mountDirectoryBrowser, directoryState }, { refineReferenceTables }, { resolveRoyalCouncil }] = await Promise.all([
-    import(new URL('house-directory.mjs?v=register-20261018a', directoryBase)),
-    import(new URL('settlement-directory.mjs?v=places-20261018d', directoryBase)),
+  const [{ renderFamilySections }, { renderSettlementRegister }, { createLegacyCouncilController }, { enhanceInfoboxes }, { HOUSE_RANKS }, , { mountDirectoryBrowser, directoryState }, { refineReferenceTables }, { resolveRoyalCouncil }] = await Promise.all([
+    import(new URL('house-directory.mjs?v=20261229', directoryBase)),
+    import(new URL('settlement-directory.mjs?v=domains-20261229', directoryBase)),
     import(new URL('legacy-council.mjs?v=vortigern-20261018', directoryBase)),
     import(new URL('infobox.mjs?v=panels-20260911a', directoryBase)),
     import(new URL('modules/house-content/house-ranks.generated.mjs?v=panels-20260911a', housePageBase)),
     import(new URL('haeuser.registry.js?v=gwendolyn-20260911h', housePageBase)).catch((error) => {
       console.warn('Hausseitenregister konnte nicht geladen werden; vorhandene Familienlinks bleiben verfügbar.', error);
     }),
-    import(new URL('directory-browser.mjs?v=20261112a', directoryBase)),
+    import(new URL('directory-browser.mjs?v=domains-20261229', directoryBase)),
     import(new URL('reference-tables.mjs?v=20261018b', directoryBase)),
     import(new URL('../cenyr-court/royal-council.mjs?v=vortigern-20261018', directoryBase)),
   ]);
@@ -296,9 +296,13 @@
       view.append(mapPanel);
     }
 
-    data.domains
+    const domains = data.domains
       .filter((domain) => domain.title || domain.crestCell || domain.center || domain.places.length)
-      .forEach((domain) => view.append(renderDomainCard(domain)));
+      .map(prepareLegacyDomain);
+    if (domains.length) view.append(renderSettlementRegister(domains, {
+      pageId: window.KONTINENTE_DATA?.meta?.id, familySections: getConfiguredFamilySections(),
+      catalog: window.ALERIA_CELTIGERNS_PLACES,
+    }));
 
     return view.children.length ? view : null;
   }
@@ -341,7 +345,8 @@
 
     const view = buildCountyFamilyView(table);
     if (!view) return;
-    mountDirectoryBrowser(view, { state: directoryState(existing) });
+    const data = window.KONTINENTE_DATA;
+    mountDirectoryBrowser(view, { state: directoryState(existing), location: data?.hierarchy?.at(-1) });
 
     const wrapper = table.parentElement && table.parentElement.classList.contains('kingdom-table-scroll')
       ? table.parentElement
@@ -479,7 +484,7 @@
 
     const view = document.createElement('div');
     view.className = 'kingdom-family-card-view territory-directory';
-    filledSections.forEach((section) => view.append(renderFamilySection(section)));
+    appendHouseSections(view, filledSections);
     return view;
   }
 
@@ -492,14 +497,13 @@
     const view = document.createElement('div');
     view.className = 'kingdom-family-card-view territory-directory is-structured-family-view';
 
-    sections.forEach((section) => {
-      const cards = section.cards.map((card) => ({
+    appendHouseSections(view, sections.filter(section => section.cards.length).map(section => ({
+      ...section,
+      cards: section.cards.map((card) => ({
         ...card,
         image: createConfiguredImage(card.imageSrc, card.imageAlt || `Wappen Haus ${card.name || ''}`),
-      }));
-      if (!cards.length) return;
-      view.append(renderFamilySection({ ...section, cards }));
-    });
+      })),
+    })));
 
     return view.children.length ? view : null;
   }
@@ -514,9 +518,12 @@
     return image;
   }
 
-  function renderFamilySection(section) {
-    const cards = section.cards.map(card => ({ ...card, rank: card.rank || HOUSE_RANKS[resolveFamilyId(card)] || '' }));
-    return renderHouseDirectorySection({ ...section, cards }, { resolveHref: resolveFamilyPageHref });
+  function appendHouseSections(view, sections) {
+    const ranked = sections.map(section => ({
+      ...section,
+      cards: section.cards.map(card => ({ ...card, rank: card.rank || HOUSE_RANKS[resolveFamilyId(card)] || '' })),
+    }));
+    view.append(...renderFamilySections(ranked, { resolveHref: resolveFamilyPageHref }));
   }
 
   function resolveFamilyId(card) {
@@ -585,14 +592,21 @@
     return entry?.[1] || '';
   }
 
-  function renderDomainCard(domain) {
-    return renderSettlementDomain({
+  function prepareLegacyDomain(domain) {
+    let group = '';
+    const places = [];
+    for (const place of domain.places) {
+      if (place.kind === 'separator') group = place.title;
+      else places.push({ ...place, group, iconSrc: place.image?.getAttribute('src'), iconAlt: place.image?.alt });
+    }
+    return {
       ...domain,
+      places,
       href: getImageHref(domain.crestCell),
       crest: cloneLinkedImage(domain.crestCell),
       centerHref: getPlaceHref(domain.center),
       centerImage: cloneImage(domain.centerCell),
-    });
+    };
   }
 
   function extractPlaceCards(table, typeRow, imageRow, nameRow, groupLabel, rowSource) {

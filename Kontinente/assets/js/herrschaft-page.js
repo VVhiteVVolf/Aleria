@@ -3,17 +3,18 @@
 
   const page = document.querySelector("[data-herrschaft-page]");
   if (!page) return;
-  const directoryUrl = new URL('../../modules/territory-directory/settlement-directory.mjs?v=weidebucht-20261019', document.currentScript.src);
-  const { renderSettlementDomain } = await import(directoryUrl);
-  const { mountDirectoryBrowser, directoryState } = await import(new URL('directory-browser.mjs?v=20261112a', directoryUrl));
+  const directoryUrl = new URL('../../modules/territory-directory/settlement-directory.mjs?v=domains-20261229', document.currentScript.src);
+  const { renderSettlementRegister, renderSubterritories } = await import(directoryUrl);
+  const { mountDirectoryBrowser, directoryState } = await import(new URL('directory-browser.mjs?v=domains-20261229', directoryUrl));
   const { renderCouncilGroups } = await import(new URL('council-directory.mjs?v=vortigern-20261018', directoryUrl));
-  const { renderTerritoryNavigation } = await import(new URL('../territory-page/territory-navigation.mjs?v=20261112a', directoryUrl));
+  const { renderTerritoryNavigation } = await import(new URL('../territory-page/territory-navigation.mjs?v=20261229', directoryUrl));
 
   renderPageModules();
   window.addEventListener("aleria:kontinente:data-ready", renderPageModules);
 
   function renderPageModules() {
-    const view = window.KONTINENTE_DATA?.view;
+    const data = window.KONTINENTE_DATA;
+    const view = data?.view;
     if (!view) return;
 
     renderDataDrivenShell(page, view);
@@ -27,9 +28,13 @@
     renderAdministration(
       page.querySelector("[data-herrschaft-administration]"),
       view.administration,
-      window.KONTINENTE_DATA?.meta?.id || view.article?.id || "unbekannte-herrschaft"
+      data.meta?.id || view.article?.id || "unbekannte-herrschaft"
     );
-    renderGeography(page.querySelector("[data-herrschaft-geography]"), view.geography);
+    renderGeography(page.querySelector("[data-herrschaft-geography]"), view.geography, {
+      pageId: data.meta?.id || view.article?.id,
+      isRealm: data.hierarchy?.at(-2)?.type === "Kontinent",
+      familySections: view.familySections,
+    });
     // Notify the shared table adapter after an asynchronously loaded shell exists.
     window.dispatchEvent(new CustomEvent("aleria:kontinente:content-ready"));
   }
@@ -400,15 +405,20 @@
     document.dispatchEvent(new CustomEvent("aleria:administration-rendered"));
   }
 
-  function renderGeography(root, geography) {
+  function renderGeography(root, geography, navigation) {
     const domains = geography?.domains || (geography?.domain ? [geography.domain] : []);
     if (!root || (!domains.length && !geography?.links?.length && !geography?.map?.imageSrc)) return;
     const state = directoryState(root);
     const fragment = document.createDocumentFragment();
 
     if (geography.map?.imageSrc) fragment.append(renderMapPanel(geography.map));
-    if (geography.links?.length) fragment.append(renderTerritoryNavigation(geography.links));
-    domains.forEach(domain => fragment.append(renderDomain(domain)));
+    if (domains.length) fragment.append(renderSettlementRegister(domains.map(prepareDomain), {
+      ...navigation, ruler: geography.ruler, catalog: window.ALERIA_CELTIGERNS_PLACES,
+    }));
+    if (geography.links?.length) {
+      const links = renderTerritoryNavigation(geography.links, navigation);
+      fragment.append(navigation.isRealm || !geography.ruler ? links : renderSubterritories(links, geography.ruler));
+    }
     root.replaceChildren(fragment);
     root.classList.add('territory-directory');
     mountDirectoryBrowser(root, { kind: 'places', state });
@@ -435,25 +445,13 @@
     return panel;
   }
 
-  function renderDomain(domain) {
-    return renderSettlementDomain({
-      title: domain.title,
-      href: domain.href || '',
+  function prepareDomain(domain) {
+    return {
+      ...domain,
       crest: domain.crestSrc ? createImage(domain.crestSrc, domain.crestAlt || 'Banner der Herrschaft') : null,
-      center: domain.center,
-      centerHref: domain.centerHref || getPlaceHref(domain.center),
-      places: (domain.sections || []).flatMap((section) => [
-        { kind: 'separator', title: section.title || 'Orte' },
-        ...(section.places || []).map((place) => ({
-          ...place,
-          image: place.iconSrc ? createImage(place.iconSrc, place.iconAlt || `${place.type || 'Ort'}: ${place.name || ''}`) : null,
-        })),
-      ]),
-    });
-  }
-
-  function getPlaceHref(name) {
-    return window.ALERIA_CELTIGERNS_PLACES?.hrefFor(name) || "";
+      places: (domain.sections || []).flatMap(section =>
+        (section.places || []).map(place => ({ ...place, group: section.title }))),
+    };
   }
 
   function wrapFamilyLink(content, familyId, familyTreePage) {

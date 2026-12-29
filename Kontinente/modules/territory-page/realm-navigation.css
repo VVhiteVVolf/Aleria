@@ -1,0 +1,159 @@
+/* Atlas plates. A short last row stays centred, including pairs of jarldoms. */
+.territory-navigation.realm-navigation {
+  --realm-gap: 1.1rem;
+  --realm-ink: var(--codex-ink, #372617);
+  --realm-wine: var(--codex-rubric, #803b31);
+  --realm-gold: var(--codex-line, #b99763);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--realm-gap);
+  width: min(100%, 72rem);
+  margin: 1.25rem auto 1.75rem;
+  container-type: inline-size;
+}
+
+.realm-card-entry {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  flex: 0 0 100%;
+  min-width: 0;
+  padding: 0.6rem;
+  border: 1px solid var(--realm-gold);
+  border-image: var(--hb-frame);
+  border-image-width: 17px;
+  background: var(--hb-sheet, #fff5dc);
+  box-shadow: 0 3px 6px #5736141f;
+  text-align: center;
+  overflow-wrap: anywhere;
+  break-inside: avoid;
+}
+
+@container (min-width: 37rem) {
+  .realm-card-entry { flex-basis: calc((100% - var(--realm-gap)) / 2); }
+}
+
+@container (min-width: 57rem) {
+  .realm-card-entry { flex-basis: calc((100% - 2 * var(--realm-gap)) / 3); }
+
+  /* Keep the last four as two pairs instead of leaving a single plate. */
+  .realm-card-entry:nth-child(3n + 1):nth-last-child(4) {
+    margin-inline-start: 10%;
+  }
+  .realm-card-entry:nth-child(3n + 2):nth-last-child(3) {
+    margin-inline-end: 10%;
+  }
+}
+
+.realm-navigation .realm-card-entry a {
+  border: 0;
+  text-decoration: none;
+}
+
+.realm-navigation a:is(:hover, :focus-visible) {
+  background-color: #e3b75b26;
+}
+
+.realm-navigation a:focus-visible {
+  outline: 2px solid var(--realm-wine);
+  outline-offset: -2px;
+}
+
+.realm-territory {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(0.65rem, 1.6cqi, 1.25rem);
+  padding: 0.45rem 0.8rem;
+}
+
+.realm-territory img {
+  flex: none;
+  width: clamp(3.75rem, 11cqi, 5.125rem);
+  height: clamp(4.5rem, 13cqi, 6rem);
+  object-fit: contain;
+  filter: drop-shadow(1px 3px 2px #4e331632);
+}
+
+.realm-caption {
+  display: grid;
+  gap: 0.28rem;
+  min-width: 0;
+  text-wrap: balance;
+}
+
+.realm-caption strong {
+  color: var(--realm-wine);
+  font: 700 clamp(1.3rem, 2.3cqi, 1.6rem)/1.07 var(--codex-display, Georgia, serif);
+}
+
+.realm-seat, .realm-label {
+  color: var(--codex-muted, #60492f);
+  font: 0.9rem/1.35 var(--codex-serif, Georgia, serif);
+}
+
+.realm-label { font-size: 0.8rem; }
+
+.realm-houses {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  padding-top: 0.5rem;
+  margin-top: 0.5rem;
+  background: linear-gradient(transparent, #c7933d13);
+}
+
+.realm-houses::before {
+  content: '';
+  position: absolute;
+  inset: -0.75rem 3% auto;
+  height: 1.5rem;
+  pointer-events: none;
+  background:
+    var(--hb-icon-divider, none) center / 1.55rem no-repeat,
+    linear-gradient(90deg, transparent, var(--realm-gold) 44%, transparent 44% 56%, var(--realm-gold) 56%, transparent) center / 100% 1px no-repeat;
+}
+
+.realm-navigation .realm-house {
+  display: grid;
+  flex: 1 1 0;
+  min-width: 0;
+  justify-items: center;
+  align-items: center;
+  grid-template-rows: 4.75rem auto;
+  gap: 0.35rem;
+  padding: 0.35rem 0.25rem 0.55rem;
+  color: var(--realm-ink);
+  font: 700 1.22rem/1.1 var(--codex-display, Georgia, serif);
+  text-wrap: balance;
+}
+
+.realm-house img {
+  width: 4.75rem;
+  height: 4.75rem;
+  object-fit: contain;
+  filter: drop-shadow(1px 2px 2px #4e33163b);
+}
+
+.realm-house span { align-self: start; }
+.realm-navigation .realm-house--minor { font-size: 1.05rem; }
+.realm-house--minor img { width: 3.25rem; height: 3.25rem; }
+
+.realm-navigation .realm-map {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.6rem;
+  color: var(--realm-wine);
+  font: 600 0.9rem/1.25 var(--codex-serif, Georgia, serif);
+}
+
+.realm-map::before {
+  content: '';
+  width: 1.25rem;
+  height: 1.25rem;
+  background: var(--hb-icon-map) center / contain no-repeat;
+}

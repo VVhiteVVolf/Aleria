@@ -46,11 +46,16 @@ test('the kingdom follows Cenyr’s world codex layout rather than the court sub
   for(const css of ['assets/css/koenigreich.css','world-codex/world-codex.css']){
     assert.ok(main.includes(css));assert.ok(cenyr.includes(css));
   }
-  for(const name of ['world-codex','kingdom-frame','kingdom-title','kingdom-toc','kingdom-content-column','kingdom-sidebar-column','kingdom-infobox','kingdom-region-table','kingdom-guild-table']){
+  for(const name of ['world-codex','kingdom-frame','kingdom-title','kingdom-toc','kingdom-content-column','kingdom-sidebar-column','kingdom-infobox','realm-navigation','kingdom-guild-table']){
     assert.ok(main.includes(name),name);assert.ok(cenyr.includes(name),name);
   }
   assert.doesNotMatch(main,/court-book|court-sidebar|court-hero|aldrimar-organization-grid|aldrimar-fact-groups/);
   assert.equal([...main.matchAll(/<h2 /g)].length,11);
+  assert.doesNotMatch(main, /kingdom-region-table/);
+  for (const clan of kingdom.clans) {
+    const card = main.split('class="realm-card-entry"').find(entry => entry.includes(`href="${clan.territoryHref}"`));
+    assert.ok(card?.includes(`data-family-id="${clan.id}"`) && card.includes(`src="${clan.imageSrc}"`), clan.name);
+  }
 });
 
 test('all biographies and current royal links resolve existing canonical people',()=>{

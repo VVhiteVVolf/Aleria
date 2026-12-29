@@ -3,7 +3,7 @@ import fs from 'node:fs';
 
 const { chromium } = await import(process.env.PLAYWRIGHT_MODULE || 'playwright');
 const origin = process.env.DIRECTORY_TEST_ORIGIN || 'http://127.0.0.1:5500';
-const browser = await chromium.launch({headless:true});
+const browser = await chromium.launch({headless:true, executablePath:process.env.PLAYWRIGHT_EXECUTABLE});
 try {
   const page=await browser.newPage({viewport:{width:1440,height:1000}});
   await page.route('**/*',route=>new URL(route.request().url()).origin===origin?route.continue():route.abort());
@@ -44,7 +44,9 @@ try {
   await page.evaluate(()=>window.KartoPinDetailView.open('weidebucht-cerrigarth'));
   assert.equal(await dialog.locator('.sv-co-rulers').count(),0);
   assert.equal(await dialog.locator('.sv-crest img').count(),1);
-  assert.equal(await dialog.locator('.sv-banner img').count(),1);
+  // Cerrigarth inherits the regional banner, with no separate district banner.
+  assert.equal(await dialog.locator('.sv-banner .sv-emblem-empty').count(),1);
+  assert.match(await dialog.locator('.sv-authority img').getAttribute('src'), /Melwas(?: |%20)Au\.png$/);
   assert.equal(await dialog.locator('.sv-crest').getAttribute('hidden'),null);
   console.log('OK Erims Hof: both houses, four heraldic images, links, full description and responsive map dialog.');
 } finally { await browser.close(); }

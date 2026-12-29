@@ -56,9 +56,11 @@ try {
     await page.goto(`${server.origin}/Orte/grossstadt.html?ort=${encodeURIComponent(id)}`, { waitUntil: 'networkidle' });
     const root = page.locator('[data-orte-houses]');
     await page.waitForFunction(ids => JSON.stringify([...document.querySelectorAll('[data-orte-houses] [data-directory-entry]')].map(node => node.dataset.houseId || '').sort()) === JSON.stringify(ids), expectedIds);
-    const actual = await root.locator('.kingdom-family-name a').evaluateAll(links => links.map(a => a.getAttribute('href')));
-    const expectedLinks = expected.flatMap(group => group.items).map(card => card.href || (card.familyId ? `/Stammbäume/Stammbaum.html?family=${encodeURIComponent(card.familyId)}&mode=view` : '')).filter(Boolean);
-    assert.deepEqual(actual, expectedLinks, id + ': all direct links');
+    const actual = await root.locator('[data-directory-entry]').evaluateAll(nodes => nodes.map(node =>
+      [node.dataset.houseId || '', node.querySelector('.kingdom-family-name a')?.getAttribute('href') || '']));
+    const expectedLinks = expected.flatMap(group => group.items).map(card => [card.familyId || '',
+      card.href || (card.familyId ? `/Stammbäume/Stammbaum.html?family=${encodeURIComponent(card.familyId)}&mode=view` : '')]);
+    assert.deepEqual(actual.sort(), expectedLinks.sort(), id + ': direct links belong to the correct house across branches');
     const broken = await root.locator('img').evaluateAll(async images => {
       images.forEach(image => { image.loading = 'eager'; });
       return (await Promise.all(images.map(image => image.decode().then(() => null, () => image.getAttribute('src'))))).filter(Boolean);
@@ -75,6 +77,9 @@ try {
       }
     }
     if (id === 'gwynthor') {
+      assert.equal(await root.locator('[data-house-id="haus-bradrhith"]').count(), 1);
+      assert.equal(await root.locator('[data-house-id="haus-arwydd"]').count(), 0);
+      assert.equal(await root.locator('[data-house-id="haus-sonnenfels"]').count(), 1);
       const search = root.locator('[data-directory-query]');
       for (const name of ['Aurdden','Gwniwr','Tirfelyn','Marchwern']) {
         await search.fill(name);
@@ -89,6 +94,12 @@ try {
       await name.click();
       await page.waitForFunction(() => window.HAEUSER_DATA?.meta?.id === 'haus-aurdden');
       assert.equal(new URL(page.url()).searchParams.get('haus'), 'haus-aurdden');
+    }
+    if (id === 'castellbryn') {
+      assert.equal(await root.locator('[data-directory-entry]:visible').count(), 2);
+      assert.equal(await root.locator('[data-house-id="haus-skellor"]').count(), 0);
+      await root.locator('.house-local-history summary').click();
+      assert.equal(await root.locator('.house-local-history [data-house-id="haus-illysywen"]:visible').count(), 1);
     }
     results.push({ id, houses: expectedIds.length, kind: 'place', status: 'passed' });
     console.log(`OK place ${id}: ${expectedIds.length} entries, exact IDs/links, desktop/mobile`);

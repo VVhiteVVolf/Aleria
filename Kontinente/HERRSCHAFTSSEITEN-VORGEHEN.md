@@ -1,12 +1,12 @@
 # Hausübersichten auf Grafschafts- und Herrschaftsseiten
 
-Verbindliche Ergänzung vom 11. September 2026.
+Stand der Ortszuordnung vom 29. Dezember 2026.
 
 ## Familien vollständig zuordnen
 
-Vor dem Anlegen einer Herrschaftsseite die Familien im zugehörigen Stammbaumordner und dessen Unterordnern abgleichen. Der Abgleich dient der territorialen Zuordnung: Unterherrschaften werden **nicht als Gesamtliste auf der übergeordneten Seite zusammengeführt**.
+Die Grafschaft zeigt alle belegten Häuser und Clans im Gebiet einschließlich der Unterherrschaften und Orte. Die Herkunft der Einträge bleibt über die Gruppen und Sitze sichtbar. Das gilt auch für vergleichbare Verwaltungsebenen wie Jarltümer. In Celtigerns Wacht stehen die sieben großen Häuser über den örtlichen Gruppen aus Llamreis Ankunft und den weiteren Gebieten. Die frühere Beschränkung auf Llamreis Ankunft ist aufgehoben.
 
-Die obere Sektion zeigt die großen Häuser der betreffenden Verwaltungsebene, vom Grafen bis zum Ritterfürsten. Darunter stehen ausschließlich die örtlichen Ritter- und Bürgerhäuser. Jede untergeordnete Herrschaft führt ihr eigenes herrschendes Haus und ihre belegten Vasallen. Ausdrücklich gewünschte historische Häuser können zusätzlich auf der übergeordneten Seite erscheinen. Diese Regel gilt auch für alle künftigen Herrschaftsseiten.
+Jede untergeordnete Herrschaft behält ihre eigene Spitze. Bei der Übernahme in die Grafschaft wird ein dort bereits geführtes Haus nur einmal gezeigt. Maßgeblich für eine Stadt ist ein belegter Wohnsitz in der Stadt oder im eigenen Bannkreis, einschließlich lokaler Zweitsitze. Ein Amt oder ein Lehnsherr genügt dafür nicht. Frühere örtliche Häuser stehen in der gesonderten Ortsgeschichte. Die [gemeinsame Projektion](../shared/world-directory/README.md) erzeugt alle Register aus den jeweiligen Quellen.
 
 Die Sektion **„Ausgestorbene Häuser“ steht nach den bestehenden Haussektionen**, also auch unterhalb der Ritter- und Bürgerhäuser. Sie nutzt dieselben Wappenkarten und zeigt Wappen, Hausname und bekannten ehemaligen Sitz. Als Datenkennung wird `variant: "extinct"` verwendet. Nicht belegte Sitznamen oder Lehnsherren werden nicht ergänzt.
 
@@ -25,13 +25,13 @@ Nach Änderungen auch die Version der Grafschafts-/Herrschaftsdaten, des Inline-
 Alle bestehenden und künftigen Haus- und Siedlungsübersichten verwenden die gemeinsamen Komponenten unter [modules/territory-directory](modules/territory-directory/README.md). Die alten Tabellen bleiben bei Altseiten als Inhalts- und Bearbeitungsgrundlage erhalten; ihre sichtbare Registeransicht stammt aus denselben Renderern wie die neuen Seitendaten.
 
 - Links steht ein kleines Wappen oder Ortssymbol. Rechts folgen der Name und knapp gesetzte, ausdrücklich beschriftete Angaben: **Sitz**, **Lehnsherr**, **Rang** beziehungsweise **Einordnung** des Orts. Letztere bewahrt sowohl Ortsarten als auch überlieferte Zugehörigkeiten, etwa zu einem Orden. Keine unbeschrifteten dunkelbraunen/goldenen Namensbalken.
-- Reguläre Hauseinträge sind mit den drei Angaben ungefähr 100 Pixel hoch, Ortseinträge mindestens 76 Pixel. Einträge innerhalb eines Hausregisters haben gleiche Höhe; längere Namen und Angaben dürfen vollständig umbrechen. Das Register nutzt drei, zwei oder eine Spalte passend zur Fensterbreite.
+- Das Register passt die Spalten an die verfügbare Breite an. Die Einträge einer Zeile haben dieselbe Höhe. Lange Texte brechen vollständig um. Jede Hausgruppe lässt sich einzeln aufklappen. Die Lehnsfolge oberhalb eines Zweigs zeigt die lokal belegten Lehnsherren in ihrer Reihenfolge.
 - Das herrschende Haus wird mit `featured: true` **zentriert auf einer eigenen Ebene über den anderen Häusern** dargestellt. `featuredLabel` benennt gegebenenfalls den Rang. In Celtigerns Wacht steht dort ausschließlich **Draig · Grafenhaus**, mit **Haus Pendrag** als Lehnsherr. Darunter stehen die sechs großen Häuser mit **Haus Draig** als Lehnsherr. Die unmittelbaren Bindungen der Ritter- und Bürgerhäuser werden dadurch nicht geändert: Tlawd dient weiterhin Gafyr.
 - Fehlende Sitz- und Lehnsherrangaben werden ausgelassen. Ein unbelegter Rang wird ausdrücklich als „Offen“ gezeigt. Allgemeine Abschnittsbezeichnungen wie „Siedlung/Ort“ und „Nicht zugeteilt“ werden nicht als konkrete Ortsart ausgegeben.
 - Wappen und Namen bleiben direkte Links; auch die übrige Fläche verlinkter Einträge ist anklickbar. Namen sind mit der Tastatur erreichbar und erhalten eine sichtbare Fokusmarkierung.
 - Ruhiger heller Pergamentgrund, dünne Konturen und geringe Innenabstände. Vorhandene lokale Wappen, Herrschaftsbanner und Ortssymbole wiederverwenden. Unbekannte Inhalte nicht ergänzen, um eine Karte optisch zu füllen.
 
-Die gemeinsame Darstellung ändert keine territoriale Auswahl. Vererbte Datentabellen, Inline-Export-Bildnummern und die kurze Hausbio im Stammbaum behalten ihre Aufgaben.
+Vererbte Datentabellen, Inline-Export-Bildnummern und die kurze Hausbio im Stammbaum behalten ihre Aufgaben.
 
 ## Ränge aus den Hausakten
 

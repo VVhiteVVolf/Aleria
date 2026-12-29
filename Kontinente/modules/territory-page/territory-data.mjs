@@ -1,3 +1,12 @@
+// The territorial parent can differ from the personal liege of a family.
+function domainRuler(territory, context) {
+  const { id, name, type, parentId, house, familyId, crest, seat, coRulers } = territory;
+  const parent = context.territoriesById.get(parentId);
+  return { id, name, type, parentId, house, familyId, crest, seat, coRulers,
+    parentHouse: parent?.house, parentType: parent?.type, parentSeat: parent?.seat,
+    houseHref: familyId ? context.houseHref?.(territory) : '' };
+}
+
 // Regions own their selection, texts, heraldry and councils; this module owns
 // their common data shape for the shared territory UI.
 export function createTerritoryData(source, context, data = globalThis.ALERIA_HERRSCHAFT_DATA) {
@@ -17,7 +26,8 @@ export function createTerritoryData(source, context, data = globalThis.ALERIA_HE
     const territory = territoriesById.get(domain.territoryId);
     if (!territory) throw new Error(`Unbekanntes Gebiet: ${domain.territoryId}`);
     return {
-      ...domain, crestSrc: territory.banner, crestAlt: territory.bannerAlt || `Banner ${domain.title}`,
+      ...domain, ruler: domainRuler(territory, context),
+      crestSrc: territory.banner, crestAlt: territory.bannerAlt || `Banner ${domain.title}`,
       href: domain.href || (domain.page ? countyPath + domain.page : ''),
       sections: domain.sections.map(section => ({
         title: section.title,
@@ -35,7 +45,7 @@ export function createTerritoryData(source, context, data = globalThis.ALERIA_HE
     view: {
       familyTreePage: data.familyTreePage, familySections, councilGroups,
       vassalGroups: source.vassalGroups, administration: data.administration(),
-      geography: { map, domains, ...(source.territoryLinks?.length ? {
+      geography: { map, domains, ruler: domainRuler(heraldry, context), ...(source.territoryLinks?.length ? {
         links: source.territoryLinks.map(id => {
           const territory = territoriesById.get(id);
           if (!territory) throw new Error(`Unbekannte untergeordnete Herrschaft: ${id}`);
@@ -45,6 +55,8 @@ export function createTerritoryData(source, context, data = globalThis.ALERIA_HE
             bannerSrc: territory.banner || '',
             crestSrc: territory.crest || '',
             crestAlt: territory.crest ? `Wappen ${territory.house}` : '',
+            familyId: territory.familyId || '',
+            houseHref: territory.familyId ? context.houseHref?.(territory) || '' : '',
             house: territory.house, seat: territory.seat };
         }),
       } : {}) },

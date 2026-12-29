@@ -1,4 +1,6 @@
-@import url("./directory-view.css?v=20261112a");
+@import url("./directory-view.css?v=20261229");
+@import url("./house-register.css?v=20261229");
+@import url("./settlement-register.css?v=20261229");
 
 /* Shared parchment directories for legacy and data-driven territory pages. */
 .kingdom-family-card-view,
@@ -24,7 +26,7 @@
     width: 100%;
   }
 
-  .world-codex :is(.kingdom-family-grid, .kingdom-place-grid):not(:has(> :only-child)) {
+  .world-codex .kingdom-place-grid:not(:has(> :only-child)) {
     grid-template-columns: repeat(auto-fill, minmax(min(100%, 16rem), 1fr));
   }
 }
@@ -74,7 +76,6 @@
   gap: 0.55rem;
 }
 
-.kingdom-family-grid { grid-auto-rows: 1fr; }
 .kingdom-family-grid:has(> :only-child) { grid-template-columns: minmax(0, 350px); justify-content: center; }
 
 .kingdom-family-featured {
@@ -85,15 +86,6 @@
   gap: 0.55rem;
 }
 .kingdom-family-featured > .kingdom-family-card { width: min(100%, 350px); }
-.kingdom-family-featured.has-subordinate-houses { margin-bottom: 1.2rem; }
-.kingdom-family-featured.has-subordinate-houses::after {
-  content: '';
-  position: absolute;
-  top: 100%;
-  left: 50%;
-  height: 1.2rem;
-  border-left: 1px solid #b6a17c;
-}
 
 .kingdom-family-card,
 .kingdom-place-card {
@@ -213,8 +205,8 @@
 .territory-directory .kingdom-family-crest img,
 .territory-directory .kingdom-domain-crest img {
   display: block;
-  width: 64px;
-  height: 64px;
+  width: var(--crest, 64px);
+  height: var(--crest, 64px);
   object-fit: contain;
 }
 .kingdom-family-crest-placeholder {

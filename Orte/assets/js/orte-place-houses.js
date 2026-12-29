@@ -1,5 +1,6 @@
-import { renderFamilySection } from '../../../Kontinente/modules/territory-directory/house-directory.mjs?v=register-20261018a';
-import { mountDirectoryBrowser, directoryState } from '../../../Kontinente/modules/territory-directory/directory-browser.mjs?v=20261112a';
+import { renderFamilySections } from '../../../Kontinente/modules/territory-directory/house-directory.mjs?v=20261229';
+import { mountDirectoryBrowser, directoryState } from '../../../Kontinente/modules/territory-directory/directory-browser.mjs?v=20261229';
+import { isHistorical } from '../../../shared/world-directory/house-history.mjs';
 
 const page = document.querySelector('[data-orte-static-template]');
 const root = page?.querySelector('[data-orte-houses]');
@@ -12,7 +13,7 @@ if (root) {
 function renderHouseGroups(data) {
   const state = directoryState(root);
   const groups = (Array.isArray(data?.houses) ? data.houses : []).filter(group => Array.isArray(group?.items) && group.items.some(Boolean));
-  root.replaceChildren(...groups.map(group => renderFamilySection({
+  const sections = groups.map(group => ({
     title: String(group.title || 'Häuser'),
     variant: String(group.variant || ''),
     cards: group.items.filter(Boolean).map(house => ({
@@ -22,11 +23,26 @@ function renderHouseGroups(data) {
       image: houseImage(house),
       featured: house.featured === true,
     })),
-  })));
+  }));
+  const history = sections.filter(isHistorical);
+  root.replaceChildren(...renderFamilySections(sections.filter(section => !isHistorical(section))));
   root.className = 'kingdom-family-card-view territory-directory';
   const row = root.closest('tr');
   if (row) row.hidden = groups.length === 0;
-  mountDirectoryBrowser(root, { state });
+  const trail = data?.hierarchy || window.ORTE_CONFIG?.registryEntry?.hierarchy || [];
+  const location = trail.at(-1);
+  const includesDistrict = trail.at(-2)?.type === 'Bannkreis' && /stadt$/i.test(location?.type);
+  mountDirectoryBrowser(root, { state, location: includesDistrict ? { ...location, type: 'Stadt und Bannkreis' } : location });
+  // Former residents have a separate local record, outside the resident
+  // count, filters and active feudal hierarchy.
+  if (history.length) {
+    const archive = document.createElement('details');
+    archive.className = 'house-local-history';
+    const summary = document.createElement('summary');
+    summary.textContent = 'Ortsgeschichte · ' + (location?.name || 'Überlieferte Familien');
+    archive.append(summary, ...renderFamilySections(history));
+    root.append(archive);
+  }
 }
 
 function houseHref(house) {

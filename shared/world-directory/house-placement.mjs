@@ -3,7 +3,7 @@ import { geographicKey } from './geographic-key.mjs';
 export { geographicKey } from './geographic-key.mjs';
 
 // Geographic matching only: service and liege relationships never assign a residence.
-const namedKey = value => geographicKey(String(value || '').replace(/^(?:Haus|Familie|Clan|Sept)\s+/i, ''));
+export const namedKey = value => geographicKey(String(value || '').replace(/^(?:Haus|Familie|Clan|Sept)\s+/i, ''));
 const same = (a, b) => geographicKey(a) === geographicKey(b);
 
 export function familyAtPlace(family, place) {
@@ -33,8 +33,8 @@ export function familyAtScope(family, scope) {
 
 export const familyBelongsToScope = (family, scope) => Boolean(familyAtScope(family, scope));
 
-// Only a geographic leaf may infer its own scope. Counties and countries retain
-// their authored selection instead of flattening every subordinate jurisdiction.
+// The local scope identifies the register's original groups. The territory
+// projection adds subordinate jurisdictions separately for each county.
 export function territoryFamilyScope(territory) {
   if (territory.content?.view?.familyScope) return territory.content.view.familyScope;
   const trail = territory.hierarchy || [];
@@ -91,6 +91,13 @@ export function reconcileHouseGroups(groups, residents, { kind = 'places', known
     let group = output.find(group => !group.variant && (rankOpen ? group.title === title : (isCommoner ? /bürger/i : isKnight ? /ritterh[äa]user/i : /adelsh[äa]user/i).test(group.title)));
     if (!group) { group = { title, cards: [] }; output.push(group); }
     group.cards.push(canonicalHouseCard(family));
+  }
+  // An address can carry a liege ID without a display name. Resolve it only
+  // from the same register, respecting local wording and the selected seat.
+  const localNames = new Map(output.flatMap(group => group.cards.map(card => [card.id, card.name])));
+  for (const group of output) for (const card of group.cards) {
+    const liegeId = residentsById.get(card.id)?.profile.liegeHouseId;
+    if (!card.liege && liegeId && liegeId !== card.id && localNames.get(liegeId)) card.liege = localNames.get(liegeId);
   }
   return output.filter(group => group.cards.length).map(group => {
     if (kind === 'territories') return group;

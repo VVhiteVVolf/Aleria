@@ -82,7 +82,11 @@ test('the twelve entries preserve unknown facts, historical Ceitheach and Deithe
   assert.match(principalities.find(p => p.id === 'faelaorn').summary, /etwa zur Hälfte besetzt/);
   for (const p of principalities) {
     assert.ok(entries.includes(`data-principality="${p.id}"`));
-    assert.ok(main.includes(`data-alben-principality="${p.id}"`));
+    const card = main.split('class="realm-card-entry"').find(entry => entry.includes(`data-territory-id="${p.pageId}"`));
+    assert.ok(card, p.name);
+    if (p.familyId) assert.ok(card.includes(`data-family-id="${p.familyId}"`), p.name);
+    else assert.doesNotMatch(card, /data-family-id=/);
+    if (p.mapId) assert.ok(card.includes(`karte.html?map=${p.mapId}`), p.name);
     if (p.familyId) assert.ok(getRegisteredFamily(p.familyId), p.name);
     else assert.equal(p.familyName + p.seat + p.imageSrc, '', p.name);
     if (p.imageSrc) assert.ok(fs.existsSync(new URL('.' + p.imageSrc, root)), p.name);

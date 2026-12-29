@@ -22,53 +22,58 @@
   font-weight: 700;
 }
 
-.territory-directory[data-directory-view="list"] .kingdom-family-grid {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+/* A short list row has its own two-column typesetting. Row length depends
+   on the register's available width, including inside the old table frames. */
+[data-directory-view="list"] .kingdom-family-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  gap: 0 1.65rem;
   grid-auto-rows: auto;
-  gap: 0.3rem;
 }
-.territory-directory[data-directory-view="list"] .kingdom-family-featured > .kingdom-family-card {
-  width: min(100%, 700px);
+[data-directory-view="list"] .kingdom-family-grid:has(> :only-child) { grid-template-columns: minmax(0, 1fr); }
+[data-directory-view="list"] .kingdom-family-grid .kingdom-family-card {
+  --crest: 3.25rem;
+  min-height: 5.2rem;
+  padding: .65rem .5rem;
+  border: 0;
+  border-bottom: 1px solid var(--directory-line);
+  background: transparent;
 }
-.territory-directory[data-directory-view="list"] .kingdom-family-card {
-  grid-template-columns: 36px minmax(0, 1fr);
-  gap: 0.65rem;
-  min-height: 64px;
-  padding: 0.45rem 0.65rem;
-}
-.territory-directory[data-directory-view="list"] .kingdom-family-crest,
-.territory-directory[data-directory-view="list"] .kingdom-family-crest img,
-.territory-directory[data-directory-view="list"] .kingdom-family-crest-placeholder {
-  width: 36px;
-  height: 40px;
-}
-.territory-directory[data-directory-view="list"] .directory-entry-copy {
-  display: block;
-}
-.territory-directory[data-directory-view="list"] .kingdom-family-status { grid-column: 1 / -1; }
-.territory-directory[data-directory-view="list"] .kingdom-family-name { margin: 0 0 0.25rem; font-size: 1rem; }
-.territory-directory[data-directory-view="list"] .directory-details {
+[data-directory-view="list"] .kingdom-family-grid .directory-entry-copy {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.25rem 0.6rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: baseline;
+  gap: .25rem .75rem;
 }
-.territory-directory[data-directory-view="list"] .directory-details > div { display: block; margin: 0; }
-.territory-directory[data-directory-view="list"] .directory-details dt { font-size: 0.68rem; }
-.territory-directory[data-directory-view="list"] .kingdom-family-crest-placeholder { font-size: 0.5rem; }
-@media (max-width: 1100px) {
-  .territory-directory[data-directory-view="list"] .kingdom-family-grid { grid-template-columns: minmax(0, 1fr); }
-  .territory-directory[data-directory-view="list"] .directory-entry-copy {
-    display: grid;
-    grid-template-columns: minmax(8rem, 1fr) minmax(0, 3fr);
-    gap: 0.2rem 0.75rem;
-    align-items: center;
+[data-directory-view="list"] .kingdom-family-grid .kingdom-family-name {
+  margin: 0;
+}
+[data-directory-view="list"] .kingdom-family-grid .directory-details {
+  display: contents;
+}
+[data-directory-view="list"] .kingdom-family-grid .kingdom-family-meta-rank {
+  grid-area: 1 / 2;
+  color: var(--directory-accent);
+}
+[data-directory-view="list"] .kingdom-family-grid .directory-details > div {
+  display: block;
+  margin: 0;
+  min-width: 0;
+}
+[data-directory-view="list"] .kingdom-family-grid :is(dt,dd) {
+  display: inline;
+}
+[data-directory-view="list"] .kingdom-family-grid dt {
+  margin-right: .38rem;
+}
+[data-directory-view="list"] .kingdom-family-grid .kingdom-family-meta-rank dd {
+  color: var(--directory-accent);
+}
+@container houses (max-width: 31rem) {
+  [data-directory-view="list"] .kingdom-family-grid .directory-entry-copy { display: block; }
+  [data-directory-view="list"] .kingdom-family-grid .kingdom-family-name { margin-bottom: .35rem; }
+  [data-directory-view="list"] .kingdom-family-grid .kingdom-family-card {
+    --crest: 2.8rem;
+    padding-inline: .1rem;
+    gap: .6rem;
   }
-}
-@media (max-width: 760px) {
-  .territory-directory[data-directory-view="list"] .directory-entry-copy { display: block; }
-  .territory-directory[data-directory-view="list"] .kingdom-family-name { margin-bottom: 0.35rem; }
-  .territory-directory[data-directory-view="list"] .directory-details { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media print {
-  .territory-directory[data-directory-view="list"] .kingdom-family-card { break-inside: avoid; }
 }

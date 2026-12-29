@@ -1,6 +1,8 @@
 import { kingdom } from './kingdom-data.mjs';
 import { escapeHtml, kingdomPath, icons, extraHead } from './court-context.mjs';
 import { renderBlocks } from './content-template.mjs';
+import { realmNavigationMarkup } from '../territory-page/territory-navigation-template.mjs';
+import { realmHouse } from '../territory-page/realm-house-source.mjs';
 
 const officeForArea=Object.freeze({militaer:'kriegsherr',klerus:'ratspriester',gerichtsbarkeit:'justiziar',finanzen:'kastellan',spionage:'schatten',diplomatie:'herold',magie:'ratsskalde',unterhaltung:'hofskalde'});
 
@@ -23,16 +25,12 @@ function organizations() {
 }
 
 function jarltumOverview() {
-  const cells = render => kingdom.clans.map(clan => `<td>${render(clan)}</td>`).join('');
-  return `<div class="kingdom-table-scroll" tabindex="0" role="region" aria-label="Jarltümer im Überblick"><table class="kingdom-region-table kingdom-reference-table"><tbody>
-    <tr><th class="codex-table-section" colspan="5" scope="colgroup">Jarltümer</th></tr>
-    <tr>${kingdom.clans.map(clan => `<th scope="col">${clan.territoryHref ? `<a href="${escapeHtml(clan.territoryHref)}">${escapeHtml(clan.jarltum)}</a>` : escapeHtml(clan.jarltum)}</th>`).join('')}</tr>
-    <tr>${cells(clan => `<img src="${escapeHtml(clan.banner)}" width="110" height="110" loading="lazy" alt="Banner ${escapeHtml(clan.jarltum)}">`)}</tr>
-    <tr>${cells(clan => `<strong>${escapeHtml(clan.seat)}</strong>`)}</tr>
-    <tr><th class="codex-table-section" colspan="5" scope="colgroup">Herrschende Clans</th></tr>
-    <tr>${cells(clan => `<a href="${escapeHtml(clan.href)}">${escapeHtml(clan.name)}</a>`)}</tr>
-    <tr>${cells(clan => `<a href="${escapeHtml(clan.href)}"><img src="${escapeHtml(clan.imageSrc)}" width="110" height="110" loading="lazy" alt="Wappen ${escapeHtml(clan.name)}"></a>`)}</tr>
-  </tbody></table></div>`;
+  const entries = kingdom.clans.map(clan => ({
+    title: clan.jarltum, href: clan.territoryHref, seat: clan.seat,
+    imageSrc: clan.banner, imageAlt: `Banner ${clan.jarltum}`, houses: [realmHouse(clan)],
+  }));
+  const title = 'Jarltümer und herrschende Clans';
+  return `<h3>${title}</h3>${realmNavigationMarkup(entries, title)}`;
 }
 
 function infobox() {
@@ -63,6 +61,7 @@ export function renderKingdomPage(areas) {
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Das Königreich Aldrimar - Aleria</title>
   <link rel="stylesheet" href="/Kontinente/assets/css/koenigreich.css?v=20261018d">
+  <link rel="stylesheet" href="/Kontinente/modules/territory-page/realm-navigation.css?v=20261229">
   <link rel="stylesheet" href="/Kontinente/modules/kingdom-court/court-entry.css?v=20261020">
   <link rel="stylesheet" href="/Kontinente/modules/administration/administration.css?v=20261020">
   ${extraHead}

@@ -31,7 +31,7 @@ async function capture(name, locator) {
 async function fits(label) {
   const result = await page.evaluate(() => ({
     page: document.documentElement.scrollWidth > innerWidth + 1,
-    entries: [...document.querySelectorAll('[data-directory-entry], .directory-toolbar, .territory-navigation-card')].filter(node => {
+    entries: [...document.querySelectorAll('[data-directory-entry], .directory-toolbar, .territory-navigation-card, .realm-card-entry, .realm-house')].filter(node => {
       if (!node.checkVisibility()) return false;
       const rect = node.getBoundingClientRect();
       return rect.left < -1 || rect.right > innerWidth + 1 || node.scrollWidth > node.clientWidth + 1;
@@ -46,7 +46,9 @@ try {
   await staticContext.route('**/*', route => new URL(route.request().url()).origin === server.origin ? route.continue() : route.abort());
   const staticPage = await staticContext.newPage();
   await staticPage.goto(server.origin + cenyr);
-  assert.equal(await staticPage.locator('.cenyr-counties a').count(), 9);
+  assert.equal(await staticPage.locator('.cenyr-counties a[data-territory-id]').count(), 9);
+  assert.equal(await staticPage.locator('.cenyr-counties a[data-family-id]').count(), 10);
+  assert.equal(await staticPage.locator('.kingdom-region-table:visible').count(), 0);
   await staticPage.locator('[data-territory-id="grafschaft-tal-der-milane"] img').click();
   assert.ok(decodeURI(staticPage.url()).includes('/Grafschaft Tal der Milane/Grafschaft Tal der Milane.html'));
   await staticContext.close();
@@ -65,7 +67,26 @@ try {
     await goto(cenyr);
     cases.push(`${item.id}: banner and name clicks`);
   }
-  const badImages = await page.locator('.territory-navigation img').evaluateAll(async images => {
+  for (const { id, houses } of counties) {
+    const card = page.locator('.realm-card-entry').filter({ has: page.locator(`[data-territory-id="${id}"]`) });
+    const ids = await card.locator('a.realm-house').evaluateAll(nodes => nodes.map(node => node.dataset.familyId));
+    assert.deepEqual(ids, houses.map(house => house.id));
+    for (const house of houses) {
+      const link = card.locator(`[data-family-id="${house.id}"]`);
+      if (house.minor) {
+        await link.focus();
+        await page.keyboard.press('Enter');
+        await page.waitForURL(url => url.searchParams.get('family') === house.id);
+        await page.locator('#family-title').filter({ hasText: 'Blodyn' }).waitFor();
+      } else {
+        await link.locator('img').click();
+        await page.waitForFunction(id => window.HAEUSER_CONFIG?.registryEntry?.id === id && window.HAEUSER_DATA, house.id);
+      }
+      await goto(cenyr);
+    }
+  }
+  cases.push('All ten house destinations including keyboard activation for Blodyn');
+  const badImages = await page.locator('.cenyr-counties img').evaluateAll(async images => {
     images.forEach(image => { image.loading = 'eager'; });
     return (await Promise.all(images.map(image => image.decode().then(() => null, () => image.src)))).filter(Boolean);
   });
@@ -73,6 +94,10 @@ try {
   for (const width of [1440, 768, 390, 320]) {
     await page.setViewportSize({ width, height: 1000 });
     await fits(`Cenyr/${width}`);
+    const arth = await page.locator('.realm-house[data-family-id="haus-arth"] img').boundingBox();
+    const blodyn = await page.locator('.realm-house[data-family-id="haus-blodyn"] img').boundingBox();
+    assert.ok(blodyn.width < arth.width && blodyn.x >= arth.x + arth.width);
+    assert.ok(blodyn.y >= arth.y && blodyn.y + blodyn.height <= arth.y + arth.height);
     if ([1440, 390].includes(width)) await capture(`cenyr-${width}`, page.locator('.cenyr-counties nav'));
   }
   await goto('/Kontinente/index.html');
@@ -106,7 +131,23 @@ try {
     if (count > 10) assert.ok(sizes['1440/list'] < sizes['1440/cards'], `${id}: list reduces the register height`);
     const search = houses.locator('[data-directory-query]');
     if (await search.count()) {
-      await search.fill(id === 'celtigerns' ? 'rhyddid' : 'falchdyn');
+      if (id !== 'gafyr') {
+        await houses.getByRole('button', { name: 'Alle einklappen' }).click();
+        assert.equal(await houses.locator('[data-directory-entry]:visible').count(), 0);
+        await houses.locator('.house-fold').first().press('Enter');
+        assert.equal(await houses.locator('.kingdom-family-featured [data-house-id="haus-draig"]:visible').count(), 1);
+        await search.fill('gofrann');
+        const path = houses.locator('.house-lineage-chain:visible');
+        assert.deepEqual(await path.locator('li').evaluateAll(items => items.map(item => item.textContent.replace(/^Haus /, ''))),
+          ['Draig', 'Gafyr', 'Tlawd']);
+        assert.equal(await houses.locator('[data-directory-entry]:visible').count(), 1);
+        await search.fill('');
+        await houses.getByRole('button', { name: 'Alle einklappen' }).click();
+        await houses.getByRole('button', { name: 'Alle ausklappen' }).click();
+        assert.equal(await houses.locator('[data-directory-entry]:visible').count(), count);
+      }
+      const queries = { celtigerns: 'rhyddid', gwynthor: 'falchdyn', gafyr: 'gostyn' };
+      await search.fill(queries[id]);
       assert.equal(await houses.locator('[data-directory-entry]:visible').count(), 1);
       await houses.locator('[data-view="list"]').click();
       const previous = await houses.locator('.directory-toolbar').elementHandle();
@@ -134,7 +175,7 @@ try {
 
   const boundary = await page.evaluate(async () => {
     const { renderFamilySection } = await import('/Kontinente/modules/territory-directory/house-directory.mjs');
-    const { mountDirectoryBrowser, directoryState } = await import('/Kontinente/modules/territory-directory/directory-browser.mjs?v=20261112a');
+    const { mountDirectoryBrowser, directoryState } = await import('/Kontinente/modules/territory-directory/directory-browser.mjs?v=20261229');
     const results = [];
     function render(count, state) {
       const root = document.createElement('div');

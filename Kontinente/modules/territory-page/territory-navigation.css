@@ -1,3 +1,5 @@
+@import url('./realm-navigation.css?v=20261229');
+
 .territory-navigation {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));

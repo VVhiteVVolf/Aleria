@@ -1,29 +1,62 @@
-import { element, detailList, directoryLink, entryHeading } from './directory-elements.mjs?v=panels-20260911a';
+import { element, detailList, directoryLink, entryHeading, houseCount } from './directory-elements.mjs?v=20261229';
 import { houseRankLabel } from './house-rank.mjs?v=panels-20260911a';
+import { createHouseLineage } from './house-lineage.mjs';
+
+// Resolve across local sections only. A reference never imports a house into a place.
+export function renderFamilySections(sections, options = {}) {
+  const lineage = createHouseLineage(sections);
+  return sections.map(section => renderFamilySection(section, { ...options, branches: lineage(section) }));
+}
 
 // Receives normalized cards from either saved legacy tables or structured data.
 // Link resolution stays with the calling application; no registry or global state here.
-export function renderFamilySection(section, { resolveHref = card => card.href } = {}) {
+export function renderFamilySection(section, { resolveHref = card => card.href, branches } = {}) {
   const block = element('section', 'kingdom-family-section territory-directory');
   block.dataset.directorySection = section.title || 'Häuser';
   if (section.variant) block.dataset.familyVariant = section.variant;
   const header = element('header', 'directory-section-header');
   header.append(element('h3', '', section.title || 'Häuser'));
-  header.append(element('span', 'kingdom-family-count', `${section.cards.length} ${section.cards.length === 1 ? 'Haus' : 'Häuser'}`));
+  header.append(element('span', 'kingdom-family-count', houseCount(section.title, section.cards.length)));
   block.append(header);
   const featured = section.cards.filter(card => card.featured);
-  const regular = section.cards.filter(card => !card.featured);
+  const groups = branches || [{ ancestors: [], cards: section.cards.filter(card => !card.featured) }];
   if (featured.length) {
-    const top = element('div', `kingdom-family-featured${regular.length ? ' has-subordinate-houses' : ''}`);
+    const top = element('div', 'kingdom-family-featured');
     for (const card of featured) top.append(renderFamilyCard(card, resolveHref(card)));
     block.append(top);
   }
-  if (regular.length) {
+  for (const { ancestors, cards } of groups) {
+    if (!cards.length) continue;
     const grid = element('div', 'kingdom-family-grid');
-    for (const card of regular) grid.append(renderFamilyCard(card, resolveHref(card)));
+    if (ancestors.length || groups.length > 1) grid.append(renderLineage(ancestors));
+    for (const card of cards) grid.append(renderFamilyCard(card, resolveHref(card)));
     block.append(grid);
   }
   return block;
+}
+
+function renderLineage(ancestors) {
+  const path = element('div', 'house-lineage');
+  if (!ancestors.length) {
+    path.append(element('span', 'house-lineage-label', 'Weitere Familien'));
+    return path;
+  }
+  path.append(element('span', 'house-lineage-label', 'Lehnsfolge'));
+  const chain = element('ol', 'house-lineage-chain');
+  for (const card of ancestors) {
+    const item = element('li');
+    if (card.image?.matches('img')) {
+      const crest = element('img');
+      crest.alt = '';
+      crest.loading = 'lazy';
+      crest.src = card.image.src;
+      item.append(crest);
+    }
+    item.append(element('span', '', card.name));
+    chain.append(item);
+  }
+  path.append(chain);
+  return path;
 }
 
 function renderFamilyCard(card, href) {

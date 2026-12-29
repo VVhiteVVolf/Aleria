@@ -9,9 +9,9 @@ export function principalityHref(principality, registry = []) {
 }
 
 export function upgradePrincipalityLinks(root, principalities, registry) {
-  const byId = new Map(principalities.map(p => [p.id, p]));
-  for (const link of root.querySelectorAll('a[data-alben-principality]')) {
-    const principality = byId.get(link.dataset.albenPrincipality);
+  const byId = new Map(principalities.flatMap(p => [[p.id, p], [p.pageId, p]]));
+  for (const link of root.querySelectorAll('a[data-alben-principality], .realm-navigation a[data-territory-id]')) {
+    const principality = byId.get(link.dataset.albenPrincipality || link.dataset.territoryId);
     if (principality) link.href = principalityHref(principality, registry);
   }
 }

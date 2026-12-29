@@ -1,4 +1,10 @@
 // Local DOM primitives for the house and settlement directories.
+export function houseCount(title, total, matches = total) {
+  const clan = /clan/i.test(title);
+  const [one, many] = !clan ? ['Haus', 'Häuser'] : /häuser|haus\b/i.test(title) ? ['Eintrag', 'Einträge'] : ['Clan', 'Clans'];
+  return matches === total ? `${total} ${total === 1 ? one : many}` : `${matches} von ${total}`;
+}
+
 export function element(tag, className = '', text = '') {
   const node = document.createElement(tag);
   node.className = className;

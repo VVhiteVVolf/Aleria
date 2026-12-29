@@ -1,11 +1,17 @@
 import { escapeHtml as esc, paragraphs } from '../kingdom-court/page-template.mjs';
 import { albenHome, principalityHref } from './principality-links.mjs';
+import { realmNavigationMarkup } from '../territory-page/territory-navigation-template.mjs';
+import { realmHouse } from '../territory-page/realm-house-source.mjs';
 
 export function principalityCards(principalities, registry) {
-  return `<div class="alben-principalities">${principalities.map(p => `<article class="alben-principality-card${p.historical ? ' is-historical' : ''}">
-    ${p.imageSrc ? `<a data-alben-principality="${p.id}" href="${esc(principalityHref(p,registry))}" aria-label="Zum Eintrag ${esc(p.name)}"><img src="${esc(p.imageSrc)}" width="88" height="88" alt="Wappen ${esc(p.name)}" loading="lazy"></a>` : '<span class="alben-open-crest">Wappen offen</span>'}
-    <div><p class="alben-label">${p.historical ? 'Historisches Fürstentum' : p.type}</p><h3><a data-alben-principality="${p.id}" href="${esc(principalityHref(p,registry))}">${esc(p.name)}</a></h3><p>${esc(p.seat ? 'Sitz: '+p.seat : 'Angaben im Aufbau')}</p><a class="alben-entry-link" data-alben-principality="${p.id}" href="${esc(principalityHref(p,registry))}">Zum Eintrag →</a>${p.mapId ? ` · <a class="alben-entry-link" href="/Karten/karte.html?map=${encodeURIComponent(p.mapId)}">Karte →</a>` : ''}</div>
-  </article>`).join('')}</div>`;
+  const entries = principalities.map(p => ({
+    id: p.pageId, title: p.name, seat: p.seat,
+    label: p.historical ? 'Historisches Fürstentum' : p.seat ? p.type : `${p.type} · im Aufbau`,
+    imageSrc: p.imageSrc, imageAlt: `Wappen ${p.name}`, href: principalityHref(p, registry),
+    houses: p.familyId ? [realmHouse({ id: p.familyId, name: p.familyName })] : [],
+    mapHref: p.mapId ? `/Karten/karte.html?map=${encodeURIComponent(p.mapId)}` : '',
+  }));
+  return realmNavigationMarkup(entries, principalities[0]?.historical ? 'Historische Fürstentümer' : 'Fürstentümer und Haine');
 }
 
 export function cultureContents(culture) {

@@ -1,33 +1,36 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import { readWorldDirectorySources } from './source-reader.mjs';
-import { familyAtPlace, familyAtScope, territoryFamilyScope, reconcileHouseGroups } from './house-placement.mjs';
+import { reconcileHouseGroups } from './house-placement.mjs';
+import { createPlaceResidents } from './place-residents.mjs';
+import { createTerritoryResidents } from './territory-residents.mjs';
 import { pathToFileURL } from 'node:url';
 
 function signature(groups) {
   return JSON.stringify(groups.map(group => ({ title: group.title, variant: group.variant || '',
     entries: (group.cards || group.items || []).map(card => ({ id: card.id || card.familyId || '',
-      href: decodeURI(card.href || ''), liege: card.liege || '' })) })));
+      name: card.name, seat: card.seat, rank: card.rank, featured: card.featured,
+      href: decodeURI(card.href || ''), liege: card.liege || '', image: card.imageSrc || card.emblem || '' })) })));
 }
 
 export async function createHouseDirectoryCatalog() {
-  const { families, places, territories } = await readWorldDirectorySources();
+  const sources = await readWorldDirectorySources();
+  const { families, places, territories } = sources;
   const catalog = { version: 1, places: {}, territories: {} };
-  const mappedFamilies = new Set(families.filter(family => places.some(place => familyAtPlace(family, place))).map(family => family.id));
+  const selectPlace = createPlaceResidents(sources);
+  const selectTerritory = createTerritoryResidents({ ...sources, selectPlace });
   for (const place of places) {
     if (place.status === 'template' || /einrichtung|standort/i.test(place.hierarchy?.at(-1)?.type || '')) continue;
-    const residents = families.map(family => familyAtPlace(family, place)).filter(Boolean);
-    const residentIds = new Set(residents.map(family => family.id));
-    const misplacedIds = new Set([...mappedFamilies].filter(id => !residentIds.has(id)));
-    const groups = place.content?.houses || [];
+    const original = place.content?.houses || [];
+    const { residents, misplacedIds, groups = original } = selectPlace(place);
     const projection = reconcileHouseGroups(groups, residents, { knownFamilies: families, misplacedIds });
-    if (signature(projection) !== signature(groups)) catalog.places[place.id] = projection;
+    if (signature(projection) !== signature(original)) catalog.places[place.id] = projection;
   }
   for (const territory of territories) {
-    const groups = territory.content?.view?.familySections;
-    if (!groups?.length) continue;
-    const residents = families.map(family => familyAtScope(family, territoryFamilyScope(territory))).filter(Boolean);
-    const projection = reconcileHouseGroups(groups, residents, { kind: 'territories', knownFamilies: families });
-    if (signature(projection) !== signature(groups)) catalog.territories[territory.id] = projection;
+    if (!territory.content?.view) continue;
+    const original = territory.content.view.familySections || [];
+    const { groups, residents, misplacedIds } = selectTerritory(territory);
+    const projection = reconcileHouseGroups(groups, residents, { kind: 'territories', knownFamilies: families, misplacedIds });
+    if (signature(projection) !== signature(original)) catalog.territories[territory.id] = projection;
   }
   return catalog;
 }

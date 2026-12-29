@@ -172,6 +172,9 @@ export function isAuthoringArchive(file) {
     || file === 'shared/world-directory/source-reader.mjs'
     || file === 'shared/world-directory/build-house-directories.mjs'
     || file === 'shared/world-directory/house-placement.mjs'
+    || file === 'shared/world-directory/place-residents.mjs'
+    || file === 'shared/world-directory/territory-residents.mjs'
+    || file === 'Kontinente/modules/territory-page/realm-house-source.mjs'
     || isHouseSourceArchive(file)
     || isLanguagePackageArchive(file)
     || isLanguageSceneSource(file)

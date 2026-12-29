@@ -9,14 +9,16 @@ Die sichtbaren Hausregister für Städte, Ortschaften und Herrschaften werden be
 
 Die Sichtbarkeitsgrenze stammt aus dem bestehenden sichtbaren Bestand: aktive Hausseiten und ausdrücklich bereits verwendete Registerverweise. Eine gemischte lokale Familienregistry allein erlaubt keine zusätzliche öffentliche Listung. Verknüpfte Ursprungsakten werden nicht pauschal an aktuelle Exilorte kopiert. Ein Haushalt ohne gesicherten Ortsbezug erhält keinen erfundenen Wohnort.
 
-Städte zeigen ihre Einwohnerhäuser und belegten Zweitsitze. Geografische Baronie-/Herrschaftsseiten können ihre eigene, genau passende Region ergänzen. Länder und Grafschaften werden nicht mit sämtlichen kleineren Häusern ihrer Unterherrschaften aufgefüllt. Ein abweichender redaktioneller Geltungsbereich steht ausdrücklich in den verantwortlichen Seitendaten als `view.familyScope`; Celtigerns Wacht benennt dort Llamreis Ankunft und behält seine großen und historischen Häuser.
+- `place-residents.mjs` wertet Sitz, Zweitsitze und weitere Platzierungen für die Stadt und ihren Bannkreis aus. Örtliche Höfe können über die Ortsregistrierung oder belegte Standortnamen wie in Gwynthor zugeordnet werden. Bei einem Ort mit eigenem Bannkreis endet der Bereich. Historische örtliche Gruppen erscheinen auf Stadtseiten getrennt von den Einwohnern.
+- `territory-residents.mjs` ergänzt die Grafschaft und vergleichbare Gebiete um die Einträge der Unterherrschaften, örtliche Wohnsitze und weitere zum Gebiet gehörende Familienplatzierungen. `view.familyScope` ordnet die ursprünglichen Gruppen einem Teilgebiet zu, etwa Llamreis Ankunft in Celtigerns Wacht. Die Grafschaft umfasst zusätzlich alle anderen zugehörigen Teilgebiete. Die großen Häuser der jeweiligen Seite behalten ihre Position. Ein Haus wird pro Register einmal geführt. Länder behalten ihre eigene Auswahl.
+- `house-history.mjs` unterscheidet historische und heutige Abschnitte sowohl beim Erstellen des Katalogs als auch in der Oberfläche.
 
 Die kanonische Ortskennung `mwyncreig` besitzt im zuständigen Celtigerns-Katalog den belegten früheren Schreibalias `mwyncraig`. Ortslinks und Zweitsitzzuordnung verwenden dadurch denselben Auflöser, ohne Familienprofile oder historische Texte umzuschreiben.
 
 ```powershell
 node shared/world-directory/build-house-directories.mjs
 node shared/world-directory/build-house-directories.mjs --check
-node --test --experimental-test-isolation=none shared/world-directory/tests/house-placement.test.mjs shared/world-directory/tests/catalog-coverage.test.mjs
+node --test --experimental-test-isolation=none shared/world-directory/tests/*.test.mjs Kontinente/tests/house-lineage.test.mjs Kontinente/tests/house-territory-scope.test.mjs
 node shared/world-directory/tests/directories.browser.mjs
 ```
 

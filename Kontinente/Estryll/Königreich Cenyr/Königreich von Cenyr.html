@@ -10,8 +10,8 @@
   <script src="../../assets/js/kontinente-loader.js?v=vortigern-20261018" data-default-id="koenigreich-cenyr"></script>
   <link rel="stylesheet" href="../../../modules/world-codex/world-codex.css?v=20261018c">
   <script type="module" src="../../../modules/world-codex/codex-navigation.mjs?v=20261018c"></script>
-  <link rel="stylesheet" href="../../modules/territory-page/territory-navigation.css?v=20261112a">
-  <link rel="stylesheet" href="../../modules/cenyr-navigation/counties.css?v=20261112a">
+  <link rel="stylesheet" href="../../modules/territory-page/realm-navigation.css?v=20261229">
+  <link rel="stylesheet" href="../../modules/cenyr-navigation/counties.css?v=20261229">
 </head>
 <body class="world-codex">
   <main class="kingdom-page" data-page-type="kingdom" data-kingdom="Cenyr" data-kontinent-root data-orte-static-template data-default-id="koenigreich-cenyr">
@@ -622,58 +622,114 @@
 <p style="vertical-align:top;"><b>8.b) Grafschaften</b></p>
 <!-- cenyr-counties:start -->
 <section class="cenyr-counties" aria-labelledby="cenyr-counties-title">
-  <h3 id="cenyr-counties-title">Die neun Grafschaften Cenyrs</h3>
-  <img class="cenyr-counties-crest" src="https://i.imgur.com/sGtUOpK.png" alt="Abbildung des Königreichs Cenyr" width="365" height="569" loading="lazy">
-  <nav class="territory-navigation" aria-label="Grafschaften Cenyrs">
-  <a class="territory-navigation-card" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Weidebucht/Grafschaft Weidebucht.html" data-territory-id="grafschaft-weidebucht">
-    <img class="territory-navigation-banner" src="/Stammbäume/assets/images/regions/weidebucht.png" alt="Banner der Grafschaft Weidebucht" width="80" height="96" loading="lazy">
-    <span><strong>Weidebucht</strong>
-      <span>Sitz: Cerrigarth</span></span>
-  </a>
-  <a class="territory-navigation-card" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Sonnenküste/Grafschaft Sonnenküste.html" data-territory-id="grafschaft-sonnenkueste">
-    <img class="territory-navigation-banner" src="/Stammbäume/assets/images/regions/sonnenkueste.png" alt="Banner der Grafschaft Sonnenküste" width="80" height="96" loading="lazy">
-    <span><strong>Sonnenküste</strong>
-      <span>Sitz: Aberon</span></span>
-  </a>
-  <a class="territory-navigation-card" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Vortigerns Ruh/Grafschaft Vortigerns Ruh.html" data-territory-id="grafschaft-vortigerns-ruh">
-    <img class="territory-navigation-banner" src="/Stammbäume/assets/images/regions/vortigerns-ruh.png" alt="Banner der Grafschaft Vortigerns Ruh" width="80" height="96" loading="lazy">
-    <span><strong>Vortigerns Ruh</strong>
-      <span>Sitz: Mathragon</span></span>
-  </a>
-  <a class="territory-navigation-card" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Ährental/Grafschaft Ährental.html" data-territory-id="grafschaft-aehrental">
-    <img class="territory-navigation-banner" src="/Stammbäume/assets/images/regions/aehrental.png" alt="Banner der Grafschaft Ährental" width="80" height="96" loading="lazy">
-    <span><strong>Ährental</strong>
-      <span>Sitz: Glyndraith</span></span>
-  </a>
-  <a class="territory-navigation-card" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html" data-territory-id="grafschaft-celtigerns-wacht">
-    <img class="territory-navigation-banner" src="/Stammbäume/assets/images/regions/celtigerns-wacht.png" alt="Banner der Grafschaft Celtigerns Wacht" width="80" height="96" loading="lazy">
-    <span><strong>Celtigerns Wacht</strong>
-      <span>Sitz: Gwynthor</span></span>
-  </a>
-  <a class="territory-navigation-card" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Silberinsel/Grafschaft Silberinsel.html" data-territory-id="grafschaft-silberinsel">
-    <img class="territory-navigation-banner" src="/Stammbäume/assets/images/regions/silberinsel.png" alt="Banner der Grafschaft Silberinsel" width="80" height="96" loading="lazy">
-    <span><strong>Silberinsel</strong>
-      <span>Sitz: Llanvane</span></span>
-  </a>
-  <a class="territory-navigation-card" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Graue Weite/Grafschaft Graue Weite.html" data-territory-id="grafschaft-graue-weite">
-    <img class="territory-navigation-banner" src="/Stammbäume/assets/images/regions/graue-weite.png" alt="Banner der Grafschaft Graue Weite" width="80" height="96" loading="lazy">
-    <span><strong>Graue Weite</strong>
-      <span>Sitz: Tredegar</span></span>
-  </a>
-  <a class="territory-navigation-card" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Klaueninsel/Grafschaft Klaueninsel.html" data-territory-id="grafschaft-klaueninsel">
-    <img class="territory-navigation-banner" src="/Stammbäume/assets/images/regions/klaueninsel.png" alt="Banner der Grafschaft Klaueninsel" width="80" height="96" loading="lazy">
-    <span><strong>Klaueninsel</strong>
-      <span>Sitz: Talgarth</span></span>
-  </a>
-  <a class="territory-navigation-card" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Tal der Milane/Grafschaft Tal der Milane.html" data-territory-id="grafschaft-tal-der-milane">
-    <img class="territory-navigation-banner" src="/Stammbäume/assets/images/regions/tal-der-milane.png" alt="Banner der Grafschaft Tal der Milane" width="80" height="96" loading="lazy">
-    <span><strong>Tal der Milane</strong>
-      <span>Sitz: Penbryn</span></span>
-  </a>
+  <img class="cenyr-counties-crest" src="/Stammbäume/assets/images/regions/koenigreich-cenyr.png" alt="Wappen des Königreichs Cenyr" width="60" height="60" loading="lazy">
+  <h3 id="cenyr-counties-title">Die neun Grafschaften Cenyrs und ihre Adelshäuser</h3>
+  <nav class="territory-navigation realm-navigation" aria-label="Grafschaften und Adelshäuser Cenyrs">
+  <div class="realm-card-entry" role="group" aria-label="Weidebucht">
+    <a class="realm-territory" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Weidebucht/Grafschaft Weidebucht.html" data-territory-id="grafschaft-weidebucht">
+      <img src="/Stammbäume/assets/images/regions/weidebucht.png" alt="Banner der Grafschaft Weidebucht" width="82" height="96" loading="lazy"><span class="realm-caption">
+        <strong>Weidebucht</strong>
+        <span class="realm-seat">Sitz: Cerrigarth</span>
+      </span>
+    </a>
+    <div class="realm-houses" data-kontinente-generated-view><a class="realm-house" href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-wylan" data-family-id="haus-wylan">
+    <img src="/Stammbäume/assets/images/houses/Weidebucht/haus-wylan.png" alt="Wappen Wylan O&#39;Cerrigarth" width="76" height="76" loading="lazy"><span>Wylan O&#39;Cerrigarth</span>
+  </a></div>
+  </div>
+  <div class="realm-card-entry" role="group" aria-label="Sonnenküste">
+    <a class="realm-territory" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Sonnenküste/Grafschaft Sonnenküste.html" data-territory-id="grafschaft-sonnenkueste">
+      <img src="/Stammbäume/assets/images/regions/sonnenkueste.png" alt="Banner der Grafschaft Sonnenküste" width="82" height="96" loading="lazy"><span class="realm-caption">
+        <strong>Sonnenküste</strong>
+        <span class="realm-seat">Sitz: Aberon</span>
+      </span>
+    </a>
+    <div class="realm-houses" data-kontinente-generated-view><a class="realm-house" href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-illewod" data-family-id="haus-illewod">
+    <img src="/Stammbäume/assets/images/houses/Sonnenküste/haus-illewod.png" alt="Wappen Illewod O&#39;Aberon" width="76" height="76" loading="lazy"><span>Illewod O&#39;Aberon</span>
+  </a></div>
+  </div>
+  <div class="realm-card-entry" role="group" aria-label="Vortigerns Ruh">
+    <a class="realm-territory" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Vortigerns Ruh/Grafschaft Vortigerns Ruh.html" data-territory-id="grafschaft-vortigerns-ruh">
+      <img src="/Stammbäume/assets/images/regions/vortigerns-ruh.png" alt="Banner der Grafschaft Vortigerns Ruh" width="82" height="96" loading="lazy"><span class="realm-caption">
+        <strong>Vortigerns Ruh</strong>
+        <span class="realm-seat">Sitz: Mathragon</span>
+      </span>
+    </a>
+    <div class="realm-houses" data-kontinente-generated-view><a class="realm-house" href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-pendrag" data-family-id="haus-pendrag">
+    <img src="/Stammbäume/assets/images/houses/Vortigerns Ruh/haus-pendrag.png" alt="Wappen Pendrag O&#39;Mathragon" width="76" height="76" loading="lazy"><span>Pendrag O&#39;Mathragon</span>
+  </a></div>
+  </div>
+  <div class="realm-card-entry" role="group" aria-label="Ährental">
+    <a class="realm-territory" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Ährental/Grafschaft Ährental.html" data-territory-id="grafschaft-aehrental">
+      <img src="/Stammbäume/assets/images/regions/aehrental.png" alt="Banner der Grafschaft Ährental" width="82" height="96" loading="lazy"><span class="realm-caption">
+        <strong>Ährental</strong>
+        <span class="realm-seat">Sitz: Glyndraith</span>
+      </span>
+    </a>
+    <div class="realm-houses" data-kontinente-generated-view><a class="realm-house" href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-grawn" data-family-id="haus-grawn">
+    <img src="/Stammbäume/assets/images/houses/Ährental/haus-grawn.png" alt="Wappen Grawn O&#39;Glyndraith" width="76" height="76" loading="lazy"><span>Grawn O&#39;Glyndraith</span>
+  </a></div>
+  </div>
+  <div class="realm-card-entry" role="group" aria-label="Celtigerns Wacht">
+    <a class="realm-territory" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Celtigerns Wacht/Grafschaft Celtigerns Wacht.html" data-territory-id="grafschaft-celtigerns-wacht">
+      <img src="/Stammbäume/assets/images/regions/celtigerns-wacht.png" alt="Banner der Grafschaft Celtigerns Wacht" width="82" height="96" loading="lazy"><span class="realm-caption">
+        <strong>Celtigerns Wacht</strong>
+        <span class="realm-seat">Sitz: Gwynthor</span>
+      </span>
+    </a>
+    <div class="realm-houses" data-kontinente-generated-view><a class="realm-house" href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-draig" data-family-id="haus-draig">
+    <img src="/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-draig.png" alt="Wappen Draig O&#39;Gwynthor" width="76" height="76" loading="lazy"><span>Draig O&#39;Gwynthor</span>
+  </a></div>
+  </div>
+  <div class="realm-card-entry" role="group" aria-label="Silberinsel">
+    <a class="realm-territory" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Silberinsel/Grafschaft Silberinsel.html" data-territory-id="grafschaft-silberinsel">
+      <img src="/Stammbäume/assets/images/regions/silberinsel.png" alt="Banner der Grafschaft Silberinsel" width="82" height="96" loading="lazy"><span class="realm-caption">
+        <strong>Silberinsel</strong>
+        <span class="realm-seat">Sitz: Llanvane</span>
+      </span>
+    </a>
+    <div class="realm-houses" data-kontinente-generated-view><a class="realm-house" href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-neidr" data-family-id="haus-neidr">
+    <img src="/Stammbäume/assets/images/houses/Silberinsel/haus-neidr.png" alt="Wappen Neidr O&#39;Llanvane" width="76" height="76" loading="lazy"><span>Neidr O&#39;Llanvane</span>
+  </a></div>
+  </div>
+  <div class="realm-card-entry" role="group" aria-label="Graue Weite">
+    <a class="realm-territory" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Graue Weite/Grafschaft Graue Weite.html" data-territory-id="grafschaft-graue-weite">
+      <img src="/Stammbäume/assets/images/regions/graue-weite.png" alt="Banner der Grafschaft Graue Weite" width="82" height="96" loading="lazy"><span class="realm-caption">
+        <strong>Graue Weite</strong>
+        <span class="realm-seat">Sitz: Tredegar</span>
+      </span>
+    </a>
+    <div class="realm-houses" data-kontinente-generated-view><a class="realm-house" href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-pysgod" data-family-id="haus-pysgod">
+    <img src="/Stammbäume/assets/images/houses/Graue Weite/haus-pysgod.png" alt="Wappen Pysgod O&#39;Tredegar" width="76" height="76" loading="lazy"><span>Pysgod O&#39;Tredegar</span>
+  </a></div>
+  </div>
+  <div class="realm-card-entry" role="group" aria-label="Klaueninsel">
+    <a class="realm-territory" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Klaueninsel/Grafschaft Klaueninsel.html" data-territory-id="grafschaft-klaueninsel">
+      <img src="/Stammbäume/assets/images/regions/klaueninsel.png" alt="Banner der Grafschaft Klaueninsel" width="82" height="96" loading="lazy"><span class="realm-caption">
+        <strong>Klaueninsel</strong>
+        <span class="realm-seat">Sitz: Talgarth</span>
+      </span>
+    </a>
+    <div class="realm-houses" data-kontinente-generated-view><a class="realm-house" href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-arth" data-family-id="haus-arth">
+    <img src="/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png" alt="Wappen Arth O&#39;Talgarth" width="76" height="76" loading="lazy"><span>Arth O&#39;Talgarth</span>
+  </a><a class="realm-house realm-house--minor" href="/Stammbäume/Stammbaum.html?family=haus-blodyn&amp;mode=view" data-family-id="haus-blodyn">
+    <img src="/Stammbäume/assets/images/houses/Blütenland/haus-blodyn.png" alt="Wappen Blodyn O&#39;Llyndor" width="52" height="52" loading="lazy"><span>Blodyn O&#39;Llyndor</span>
+  </a></div>
+  </div>
+  <div class="realm-card-entry" role="group" aria-label="Tal der Milane">
+    <a class="realm-territory" href="/Kontinente/Estryll/Königreich Cenyr/Grafschaft Tal der Milane/Grafschaft Tal der Milane.html" data-territory-id="grafschaft-tal-der-milane">
+      <img src="/Stammbäume/assets/images/regions/tal-der-milane.png" alt="Banner der Grafschaft Tal der Milane" width="82" height="96" loading="lazy"><span class="realm-caption">
+        <strong>Tal der Milane</strong>
+        <span class="realm-seat">Sitz: Penbryn</span>
+      </span>
+    </a>
+    <div class="realm-houses" data-kontinente-generated-view><a class="realm-house" href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-aderyn" data-family-id="haus-aderyn">
+    <img src="/Stammbäume/assets/images/houses/Tal der Milane/haus-aderyn.png" alt="Wappen Aderyn O&#39;Penbryn" width="76" height="76" loading="lazy"><span>Aderyn O&#39;Penbryn</span>
+  </a></div>
+  </div>
 </nav>
 </section>
 <!-- cenyr-counties:end -->
-<table class="kingdom-region-table kingdom-reference-table"><tbody>
+<table class="kingdom-region-table kingdom-reference-table" hidden><tbody>
 <tr>
 						<td colspan="5" style="vertical-align:top;text-align:center;background-color:rgb(0,0,0);"><span style="color:#fff0f5"><span style="font-size:14px"><b>Adelsh&auml;user</b></span></span></td>
 					</tr>
@@ -703,11 +759,11 @@
 						</td>
 					</tr>
 					<tr>
-						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><img alt="OxguXlS.png" src="https://i.imgur.com/OxguXlS.png" style="height:120px; width:119px" /></td>
-						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><img alt="LwBZNme.png" src="https://i.imgur.com/LwBZNme.png" style="height:119px; width:120px" /></td>
-						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><img alt="00DWDQW.png" src="https://i.imgur.com/00DWDQW.png" style="height:119px; width:119px" /></td>
-						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><img alt="4dMwbOF.png" src="https://i.imgur.com/4dMwbOF.png" style="height:119px; width:119px" /></td>
-						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><img alt="cKlmV9x.png" src="https://i.imgur.com/cKlmV9x.png" style="height:119px; width:120px" /></td>
+						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><a href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-wylan"><img alt="Wappen Wylan O'Cerrigarth" src="/Stammbäume/assets/images/houses/Weidebucht/haus-wylan.png" style="height:120px; width:119px" loading="lazy" /></a></td>
+						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><a href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-neidr"><img alt="Wappen Neidr O'Llanvane" src="/Stammbäume/assets/images/houses/Silberinsel/haus-neidr.png" style="height:119px; width:120px" loading="lazy" /></a></td>
+						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><a href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-pendrag"><img alt="Wappen Pendrag O'Mathragon" src="/Stammbäume/assets/images/houses/Vortigerns Ruh/haus-pendrag.png" style="height:119px; width:119px" loading="lazy" /></a></td>
+						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><a href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-aderyn"><img alt="Wappen Aderyn O'Penbryn" src="/Stammbäume/assets/images/houses/Tal der Milane/haus-aderyn.png" style="height:119px; width:119px" loading="lazy" /></a></td>
+						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><a href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-pysgod"><img alt="Wappen Pysgod O'Tredegar" src="/Stammbäume/assets/images/houses/Graue Weite/haus-pysgod.png" style="height:119px; width:120px" loading="lazy" /></a></td>
 					</tr>
 					<tr class="is-reference-spacer">
 						<td colspan="5" style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);">&nbsp;</td>
@@ -735,11 +791,11 @@
 						</td>
 					</tr>
 					<tr>
-						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><img alt="GsiRHtP.png" src="https://i.imgur.com/GsiRHtP.png" style="height:119px; width:120px" /></td>
-						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><img alt="1aLE3y9.png" src="https://i.imgur.com/1aLE3y9.png" style="height:119px; width:118px" /></td>
-						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><img alt="7iXv7If.png" src="https://i.imgur.com/7iXv7If.png" style="height:119px; width:118px" /></td>
+						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><a href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-grawn"><img alt="Wappen Grawn O'Glyndraith" src="/Stammbäume/assets/images/houses/Ährental/haus-grawn.png" style="height:119px; width:120px" loading="lazy" /></a></td>
+						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><a href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-illewod"><img alt="Wappen Illewod O'Aberon" src="/Stammbäume/assets/images/houses/Sonnenküste/haus-illewod.png" style="height:119px; width:118px" loading="lazy" /></a></td>
+						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><a href="/Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-arth"><img alt="Wappen Arth O'Talgarth" src="/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png" style="height:119px; width:118px" loading="lazy" /></a></td>
 						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><a href="../../../Familien%20H%C3%A4user%20und%20Clans/haus.html?haus=haus-draig" aria-label="Haus Draig O'Gwynthor öffnen"><img alt="Wappen von Haus Draig" src="../../../Stammb%C3%A4ume/assets/images/houses/Llamreis%20Ankunft/haus-draig.png" style="height:119px; width:117px" /></a></td>
-						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><img alt="T8e0EqY.png" src="https://i.imgur.com/T8e0EqY.png" style="height:119px; width:121px" /></td>
+						<td style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);"><a href="/Stammbäume/Stammbaum.html?family=haus-blodyn&amp;mode=view"><img alt="Wappen Blodyn O'Llyndor" src="/Stammbäume/assets/images/houses/Blütenland/haus-blodyn.png" style="height:119px; width:121px" loading="lazy" /></a></td>
 					</tr>
 					<tr class="is-reference-spacer">
 						<td colspan="5" style="vertical-align:top;text-align:center;background-color:rgb(153,0,0);">&nbsp;</td>

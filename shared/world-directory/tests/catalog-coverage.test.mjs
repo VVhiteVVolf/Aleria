@@ -3,7 +3,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import vm from 'node:vm';
 import { readWorldDirectorySources } from '../source-reader.mjs';
-import { familyAtPlace, familyAtScope, territoryFamilyScope } from '../house-placement.mjs';
+import { familyAtPlace, familyAtScope, geographicKey, territoryFamilyScope } from '../house-placement.mjs';
+import { isHistorical } from '../house-history.mjs';
 import { projectHouseDirectories } from '../house-projection.mjs';
 import { getRegisteredFamily } from '../../../Stammbäume/assets/js/data/families.registry.js';
 const root = new URL('../../../', import.meta.url);
@@ -32,6 +33,45 @@ test('all territory projections preserve their article, council and map ownershi
       assert.ok(ids.includes(family.id), `${territory.id}/${family.id}: every local house`);
     }
     for (const field of ['article','councilGroups','vassalGroups','geography','administration']) assert.equal(next.view[field], old.view[field], `${territory.id}/${field}`);
+  }
+});
+
+test('county-level registers contain the local houses of every subordinate territory and town', () => {
+  const trail = page => page.hierarchy.filter(part => !['Sammlung', 'Kontinent'].includes(part.type));
+  const entries = page => projectHouseDirectories(page.content, page.id, 'territories')?.view?.familySections || [];
+  const regions = territories.filter(t => t.content?.view && trail(t).length === 2);
+  assert.ok(regions.length >= 100);
+  for (const region of regions) {
+    const groups = entries(region);
+    const ids = new Set(listed(groups));
+    const leading = sections => Array.from(sections).flatMap(group => group.cards.filter(card => card.featured).map(card => card.id || card.name));
+    assert.deepEqual(leading(groups), leading(region.content.view.familySections || []), region.id);
+    const within = page => trail(page).length > 2 && trail(region).every((part, index) =>
+      geographicKey(part.name) === geographicKey(trail(page)[index].name));
+    for (const child of territories.filter(within)) {
+      for (const id of listed(entries(child))) assert.ok(ids.has(id), `${region.id}/${child.id}/${id}`);
+    }
+    for (const place of places.filter(within)) {
+      if (place.status === 'template' || /einrichtung|standort/i.test(place.hierarchy.at(-1).type)) continue;
+      const groups = projectHouseDirectories(place.content, place.id, 'places')?.houses || [];
+      for (const id of listed(groups.filter(group => !isHistorical(group)))) {
+        assert.ok(ids.has(id), `${region.id}/${place.id}/${id}`);
+      }
+    }
+  }
+});
+
+test('Gwynthor includes the district farms and documented households but excludes seats in other districts', () => {
+  const city = places.find(place => place.id === 'gwynthor');
+  const groups = projectHouseDirectories(city.content, city.id, 'places').houses;
+  const residents = listed(groups);
+  const cards = groups.flatMap(group => group.items);
+  assert.equal(cards.find(card => card.familyId === 'haus-gwlannor').liege, 'Haus Saethwyr');
+  for (const id of ['afelwyn','gwerfil','caehelyg','cyffiniau','bradrhith','sonnenfels']) {
+    assert.ok(residents.includes('haus-' + id), id);
+  }
+  for (const id of ['arwydd','gwyvern','blevis','brogar','glyn','tarw','tynged']) {
+    assert.ok(!residents.includes('haus-' + id), id);
   }
 });
 
