@@ -132,11 +132,22 @@ function applyCommentCharacterFilter({ edit = false } = {}) {
   const input = document.getElementById(`${prefix}-char-search`);
   const empty = document.getElementById(`${prefix}-char-search-empty`);
   const needle = normalizeSearchText(input?.value || '');
+  const grouped = picker.dataset?.sessionGuests === 'true';
+  let heading;
   let visible = 0;
-  picker.querySelectorAll('.cf-char-option').forEach(option => {
+  picker.querySelectorAll(grouped ? '.cf-char-picker-group, .cf-char-option' : '.cf-char-option').forEach(option => {
+    if (grouped && option.classList.contains('cf-char-picker-group')) {
+      heading = option;
+      heading.hidden = true;
+      return;
+    }
     const show = !needle || option.dataset.searchText.includes(needle);
     const display = show ? '' : 'none';
     if (option.style.display !== display) option.style.display = display;
+    if (show && heading) {
+      heading.hidden = false;
+      heading = null;
+    }
     if (show) visible++;
   });
   if (empty) empty.style.display = visible ? 'none' : 'block';

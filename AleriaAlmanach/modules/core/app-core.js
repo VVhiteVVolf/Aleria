@@ -326,6 +326,10 @@ function sanitizeModulePage(page, fallbackTitle = '') {
 
   if (page.sessionPage) {
     if (page.sessionAnimatedBubbles === true) next.sessionAnimatedBubbles = true;
+    if (page.sessionGuests?.length) {
+      const guests = sanitizeModuleSessionGuests(page.sessionGuests);
+      if (guests.length) next.sessionGuests = guests;
+    }
     if (page.sessionLocation != null) next.sessionLocation = String(page.sessionLocation).trim();
     if (page.sessionPhase != null) next.sessionPhase = String(page.sessionPhase).trim();
     if (page.sessionParticipants != null) next.sessionParticipants = normalizeSessionStatusParticipants(page.sessionParticipants);
@@ -535,6 +539,8 @@ function normalizeEntryForEditor(entry) {
     ...(String(clone.economyPriceReview || '').trim() ? { economyPriceReview: String(clone.economyPriceReview).slice(0, 40) } : {}),
     ...(clone.economyCalculationDeferred === true ? { economyCalculationDeferred: true } : {}),
     ...(clone.zitteraaleRevision ? { zitteraaleRevision: String(clone.zitteraaleRevision) } : {}),
+    ...(Number.isSafeInteger(clone.groupAdventureContentVersion) && clone.groupAdventureContentVersion > 0
+      ? { groupAdventureContentVersion: clone.groupAdventureContentVersion } : {}),
     moduleWidth: clampModuleSizeValue(clone.moduleWidth, MODULE_SIZE_DEFAULT),
     moduleHeight: clampModuleSizeValue(clone.moduleHeight, MODULE_SIZE_DEFAULT),
     image: String(clone.image || (shouldUsePageImageAsEntryImage(pages) ? pages[0]?.image : '') || '').trim(),

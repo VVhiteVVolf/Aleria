@@ -13,6 +13,37 @@ function getCommentCharacterOptionSearchText(character) {
   ].filter(Boolean).join(' '));
 }
 
+function getCommentSessionGuests(mode) {
+  if (mode !== 'charakter' || typeof getCurrentCommentThread !== 'function') return [];
+  const thread = getCurrentCommentThread();
+  if (thread?.kind !== 'session' || !thread.page?.sessionGuests?.length) return [];
+
+  // Also exclude aliases and records hidden by the current player filter.
+  const nameKey = key => window.AleriaLandingModel?.groupNameKey?.(key) ?? key;
+  const known = new Set();
+  for (const actor of getAllCharacterRecords()) {
+    for (const name of getCharacterNameKeys(actor)) known.add(nameKey(name));
+  }
+  return sanitizeModuleSessionGuests(thread.page.sessionGuests).filter(guest => {
+    const key = nameKey(normalizeSearchText(guest.name));
+    if (!key || known.has(key) || !isCommentCharacterAllowedForActivePlayer(guest)) return false;
+    known.add(key);
+    return true;
+  });
+}
+
+function selectGuestForComment(name) {
+  if (!isCommentFormOpen() || !isCommentFormActorsReady() || _commentSubmitInFlight) return;
+  // Resolve against the live scene again, never trust an old button's portrait or role.
+  const guest = getCommentSessionGuests(_commentMode).find(item => item.name === name);
+  if (!guest) return;
+  if (!_manualMode) toggleManualMode({ render: false, persist: false });
+  document.getElementById('cf-name').value = guest.name;
+  document.getElementById('cf-title').value = guest.role;
+  if (typeof renderCommentSegmentList === 'function') renderCommentSegmentList();
+  setCommentPortraitUrl(guest.portrait);
+}
+
 function renderCharPickerInForm() {
   const picker = document.getElementById('cf-char-picker');
   if (!picker) return;
@@ -51,7 +82,16 @@ function renderCharPickerInForm() {
     ].filter(group => group.chars.length);
   }
 
-  const addCharacterOption = c => {
+  const guests = getCommentSessionGuests(mode);
+  if (guests.length) {
+    picker.dataset.sessionGuests = 'true';
+    if (grouped.length && !grouped[0].label) grouped[0].label = 'Weitere Charaktere';
+    grouped.unshift({ label: 'Gäste dieser Szene · manuell', chars: guests, kind: 'guests' });
+  } else {
+    delete picker.dataset.sessionGuests;
+  }
+
+  const addCharacterOption = (c, isGuest) => {
     const safeName = escapeHtml(c.name);
     const portraitSrc = sanitizeImageSrc(c.portrait);
     const hasCommented = activeCharacters.has(c);
@@ -62,14 +102,22 @@ function renderCharPickerInForm() {
       : false;
     const opt = document.createElement('button');
     opt.type = 'button';
-    opt.setAttribute('aria-pressed', String(_selectedCharId === c.id));
+    const selected = !isGuest && _selectedCharId === c.id;
+    opt.setAttribute('aria-pressed', String(selected));
     opt.className = 'cf-char-option'
-      + (_selectedCharId === c.id ? ' selected' : '')
+      + (selected ? ' selected' : '')
       + (hasCommented ? ' has-commented' : '')
       + (isPlayerBlocked ? ' player-blocked' : '');
-    opt.dataset.id = c.id;
-    opt.dataset.action = 'select-comment-character';
-    opt.dataset.searchText = getCommentCharacterOptionSearchText(c);
+    if (isGuest) {
+      opt.dataset.guestName = c.name;
+      opt.dataset.action = 'select-comment-guest';
+      opt.dataset.searchText = normalizeSearchText(`${c.name} ${c.role}`);
+      opt.title = [c.name, c.role].filter(Boolean).join(' · ');
+    } else {
+      opt.dataset.id = c.id;
+      opt.dataset.action = 'select-comment-character';
+      opt.dataset.searchText = getCommentCharacterOptionSearchText(c);
+    }
     if (isPlayerBlocked) {
       opt.disabled = true;
       opt.setAttribute('aria-disabled', 'true');
@@ -92,7 +140,7 @@ function renderCharPickerInForm() {
       label.textContent = group.label;
       fragment.appendChild(label);
     }
-    group.chars.forEach(addCharacterOption);
+    group.chars.forEach(c => addCharacterOption(c, group.kind === 'guests'));
   });
   picker.replaceChildren(fragment);
   applyCommentCharacterFilter();
@@ -143,7 +191,7 @@ function selectCharForComment(id, options = {}) {
     el.classList.toggle('selected', el.dataset.id === selectedId);
     el.setAttribute('aria-pressed', String(el.dataset.id === selectedId));
   });
-  document.getElementById('cf-manual-fields').style.display = 'none';
+  updateCommentManualFields();
   document.getElementById('cf-selected-name').textContent = c ? `Als ${c.name} kommentieren` : '';
 
   if (options.render !== false) {
@@ -165,6 +213,12 @@ function selectEmote(idx, options = {}) {
   if (options.persist !== false) persistCommentDraft();
 }
 
+function updateCommentManualFields() {
+  document.getElementById('cf-manual-fields').style.display = _manualMode ? 'block' : 'none';
+  const toggle = document.getElementById('cf-manual-toggle');
+  if (toggle) toggle.textContent = _manualMode ? '<- Charakter auswählen' : '+ Manuell eingeben';
+}
+
 function toggleManualMode(options = {}) {
   if (_commentMode === 'creature') return;
   _manualMode = !_manualMode;
@@ -175,11 +229,8 @@ function toggleManualMode(options = {}) {
     el.classList.remove('selected');
     el.setAttribute('aria-pressed', 'false');
   });
-  document.getElementById('cf-manual-fields').style.display = _manualMode ? 'block' : 'none';
-  document.getElementById('cf-selected-name').textContent = _manualMode ? '' : '';
-  document.getElementById('cf-manual-toggle').textContent = _manualMode
-    ? '<- Charakter auswählen'
-    : '+ Manuell eingeben';
+  updateCommentManualFields();
+  document.getElementById('cf-selected-name').textContent = '';
   if (options.render !== false) {
     if (typeof renderCommentSegmentList === 'function') renderCommentSegmentList();
     updateCommentFormPreview();

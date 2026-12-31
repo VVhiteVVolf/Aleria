@@ -101,11 +101,29 @@ test('beide Moduleditoren zeigen den persönlichen Haken ohne das frühere Daten
   const fields=c.buildSessionModuleEditorFields({sessionAnimatedBubbles:true});
   assert.match(fields,/data-comment-bubble-toggle/);
   assert.doesNotMatch(fields,/me-page-session-animated-bubbles|data-page-field="sessionAnimatedBubbles"/);
-  const page=c.collectSessionModuleEditorPage({querySelector:()=>({value:''})},{sessionAnimatedBubbles:true});
+  const page=c.collectSessionModuleEditorPage({querySelector:()=>null},{sessionAnimatedBubbles:true});
   assert.equal(page.sessionAnimatedBubbles,true);
   assert.doesNotMatch(read('AleriaAlmanach/modules/inline-editor/inline-module-editor.js'),/data-page-field="sessionAnimatedBubbles"/);
   assert.match(read('AleriaAlmanach/modules/inline-editor/inline-module-editor.js'),/AleriaCommentBubbles\?\.renderControl/);
 });
+test('der Szeneneditor erhält vorhandene Bildreiter, einzelne Bilder behalten ihr bisheriges Formular', () => {
+  const { context } = runtime();
+  vm.runInContext(read('AleriaAlmanach/modules/module-editor/module-editor-pages.js'), context);
+  const original = { imageTabLabel: 'Hafen', imageTabs: [{ label: 'Kai', image: './kai.png' }] };
+  assert.doesNotMatch(context.buildSessionModuleEditorFields({}), /module-image-tabs/);
+  const html = context.buildSessionModuleEditorFields(original);
+  assert.match(html, /class="me-image-tab-main-label" value="Hafen"/);
+  assert.match(html, /class="inline-edit-input me-image-tab-url"[^>]+value="\.\/kai.png"/);
+  const row = { querySelector: key => ({ value: key === '.me-image-tab-label' ? 'Kai' : './kai.png' }) };
+  const card = {
+    querySelector: key => key === '.module-image-tabs' ? row : key === '.me-image-tab-main-label' ? { value: 'Hafen' } : null,
+    querySelectorAll: key => key === '.module-image-tab-row' ? [row] : []
+  };
+  const page = context.collectSessionModuleEditorPage(card, {});
+  assert.equal(page.imageTabLabel, original.imageTabLabel);
+  assert.deepEqual(JSON.parse(JSON.stringify(page.imageTabs)), original.imageTabs);
+});
+
 test('zwölf Rahmen sind transparente bytegleiche Generatororiginale mit gebundenem Manifest',()=>{
   const manifest=JSON.parse(read('AleriaAlmanach/assets/speech-frame-lab/manifest.json'));
   assert.equal(manifest.frames.length,12);

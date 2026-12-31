@@ -1,0 +1,683 @@
+{
+  "schemaVersion": 1,
+  "images": [
+    {
+      "key": "arians-schiff",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-v1.png",
+      "sha256": "951659abbcbafea3f110e44d2fac7cd57ef331813f76c12934cfa8224912af6c",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "arians-schiff-oberdeck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-oberdeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-oberdeck-v1.png",
+      "sha256": "91a8a1a93db48f36eb0acec2f7e08d4a273d75b65aa78ca22c41bcd9014a2c57",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "arians-schiff-ausguck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-ausguck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-ausguck-v1.png",
+      "sha256": "5ca005a8d11b33774e920a7928c59ba752a5afb8ee1926a5e966927561b39441",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "arians-schiff-fallreep",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-fallreep-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-fallreep-v1.png",
+      "sha256": "fa0689e1296216cb7131cf497d90eb3762e06aae133cc63bc334f49163bc827b",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "arians-schiff-kajuete",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-kajuete-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-kajuete-v1.png",
+      "sha256": "16138fc3822b98a946136a68afac513dfd02a27fb1e5d5b3b7b3831b0d7e5512",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "arians-schiff-kartenstube",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-kartenstube-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-kartenstube-v1.png",
+      "sha256": "1886cb6f2d9a729fe442dfdd17e69bfe53a3c510cdde37f54289d84a4b4969ff",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "arians-schiff-logis",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-logis-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-logis-v1.png",
+      "sha256": "7cb5480968db70c1660e41aac32d85962a8383efcab179fe9c4e8c065e889b92",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "arians-schiff-kammer",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-kammer-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-kammer-v1.png",
+      "sha256": "174c7d423190b9890c5a411469e35224dbb9418d8c74650343d817d0f6afa849",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "arians-schiff-kombuese",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-kombuese-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-kombuese-v1.png",
+      "sha256": "357b8f15cae5487733e71031004273bf3145f22d177f33ecf771a44b3d278ae5",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "arians-schiff-proviant",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-proviant-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-proviant-v1.png",
+      "sha256": "a6d1ab54fd026754d61e10791f576c596f54d8ad13f2a669d726aeccab619a64",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "arians-schiff-bilge",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-bilge-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/arians-schiff-bilge-v1.png",
+      "sha256": "b9b218fc77b01b5540b21cc56e3c2f52913f6c8d0677f5eee1b5dba4f7af473a",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche",
+      "version": 2,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-v2.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-v2.png",
+      "sha256": "1fc9f4bd811698552b545ac030a8a677df4d2cddf8ad94579602fb45443e424f",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-oberdeck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-oberdeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-oberdeck-v1.png",
+      "sha256": "d99410c4673e4ac9666af94019e00c84c4b6d6a7f720540a4e9e6da6a58ec6fe",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-ausguck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-ausguck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-ausguck-v1.png",
+      "sha256": "2f12f726d27b4904c06f7b385126bc8414839db63f52610af600d8de064b2095",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-kajuete",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-kajuete-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-kajuete-v1.png",
+      "sha256": "fa8566aade4fd99574f077a277d777699f15af03693d64f89ef3e2b9d7f736ff",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-fallreep",
+      "version": 2,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-fallreep-v2.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-fallreep-v2.png",
+      "sha256": "8c87f624a83b3834d394acbbad514d34adf9d6f4bc11819e8f70878ac57f4721",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-maate",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-maate-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-maate-v1.png",
+      "sha256": "29bdf78ca3b4db87f27d598b170067bc0feaedfba2fc35383a52ea45df155542",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-kartenstube",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-kartenstube-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-kartenstube-v1.png",
+      "sha256": "d63394a4a6489cc75e911715d8818b5fe452f0ff6a3088c9991af6c8844216c1",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-logis",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-logis-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-logis-v1.png",
+      "sha256": "f4ccc4b12a6e8f9f3381181c8b49f741362c3d2ad23913c2778e2b89f5aa2442",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-kammer",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-kammer-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-kammer-v1.png",
+      "sha256": "5f1acac5d23f4e51b227857e9511d8555ff1f3fe05039cca371862777b60e070",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-kombuese",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-kombuese-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-kombuese-v1.png",
+      "sha256": "460cf9c6b020488be46e07ff86b180a6a028e5f62294adbf2c75c94916a7c7e8",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-heilkammer",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-heilkammer-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-heilkammer-v1.png",
+      "sha256": "fc53dda0cd9a09228bdfb930ce257427948d05183db9f59972be293517513037",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-proviant",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-proviant-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-proviant-v1.png",
+      "sha256": "c79a2a1ac59b52834c0c22f309b8a726f62501d17d9e19decaf36f8b804c7607",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "leere-flasche-bilge",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-bilge-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/leere-flasche-bilge-v1.png",
+      "sha256": "0a425a559774a89f2fc442682e149acb09f026f9917ace04f7478d33fb522440",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-v1.png",
+      "sha256": "fe296a035cccb3baeb8137b606aca93bc53ebba2163081c498c6144b39418c47",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-oberdeck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-oberdeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-oberdeck-v1.png",
+      "sha256": "3a3e1b1dfdfc69b90d60ee25e7443faed34b5f3669ea2c8ab1838832ca6abe3c",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-ausguck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-ausguck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-ausguck-v1.png",
+      "sha256": "5128673fe5d5d828272c36c1dbc3de59f091e337e01709dc93a1c53b5dc55790",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-kajuete",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-kajuete-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-kajuete-v1.png",
+      "sha256": "aded9f51689ca142c3d23ddbe6902f161aeafe46935d533e73b6b1311ac7cf48",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-maate",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-maate-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-maate-v1.png",
+      "sha256": "dfd7cd259549f184276c09b1ed8072a52984c78c123b33373dc601a1e0404311",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-kartenstube",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-kartenstube-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-kartenstube-v1.png",
+      "sha256": "e9106c76bb038d06a432e15e5dce203157ed7029935f84f9046daa412a743eae",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-steuerstand",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-steuerstand-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-steuerstand-v1.png",
+      "sha256": "1ffe00fa1a8d4772f384bbdf8be53adf3fcd21e84a7281f3652ea8e6a1920e8e",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-logis",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-logis-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-logis-v1.png",
+      "sha256": "6a29ac959b66edd40982b6a331257c255d7d61a03d8afc0331af012bc9736e9c",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-kammer",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-kammer-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-kammer-v1.png",
+      "sha256": "d2a99ccb793cdc61f4ab30ee0971d21d851de6eb19e06676b631cb4eb3d7ea4e",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-kombuese",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-kombuese-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-kombuese-v1.png",
+      "sha256": "aec9fd899e91170111609479e64468a26a0cbb47af7e994dfd4cafb77dc3535f",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-lazarett",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-lazarett-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-lazarett-v1.png",
+      "sha256": "5b34961c614f2b1c964bc625e4b1af3b690dc89a6baedee0d07f70ba5cd2f317",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-proviant",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-proviant-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-proviant-v1.png",
+      "sha256": "6d305cd59eddfbddb7540016305a84dfee1caeb521c51ee9ac8ed3c059387f3f",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "seebaer-bilge",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-bilge-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/scenes/seebaer-bilge-v1.png",
+      "sha256": "f915b0e8225df83dd082fd85f8638f17a0c30d1fddb10b5ce37047f792ed9ee5",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "key": "sidebar-leere-flasche-schiffsbuch",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-leere-flasche-schiffsbuch-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-leere-flasche-schiffsbuch-v1.png",
+      "sha256": "cf965f21f164de938452eafc9b49f34e616e8718a22f8aad4d72bd1567b3c078",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-leere-flasche-oberdeck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-leere-flasche-oberdeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-leere-flasche-oberdeck-v1.png",
+      "sha256": "067bb8e7d7e6c975dd502976208b75449cbacb963ef6cd2af5bafa48e8fce838",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-leere-flasche-kajueten",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-leere-flasche-kajueten-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-leere-flasche-kajueten-v1.png",
+      "sha256": "19ce5383884843835e5339dcf08e25978dc7177741b013aacbb0348f0e6a9df2",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-leere-flasche-zwischendeck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-leere-flasche-zwischendeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-leere-flasche-zwischendeck-v1.png",
+      "sha256": "9bbb68ba0965a12425346d070cdacd641d196c9a30a7ee50aeb205e308c2f1e8",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-leere-flasche-unterraum",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-leere-flasche-unterraum-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-leere-flasche-unterraum-v1.png",
+      "sha256": "ab6a28e246852ee44e568631066a9703d5e274835bc336e8874a06a6476bb501",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-seebaer-schiffsbuch",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-seebaer-schiffsbuch-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-seebaer-schiffsbuch-v1.png",
+      "sha256": "8534abc79c26663bc1ab2df4a6e1a7287771d6904cfb51cbbab18ff1b330e64e",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-seebaer-oberdeck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-seebaer-oberdeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-seebaer-oberdeck-v1.png",
+      "sha256": "9186e42925f628c6521851ca8659aa7663d52dd174d894f5e83aeabb49d68b24",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-seebaer-kajueten",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-seebaer-kajueten-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-seebaer-kajueten-v1.png",
+      "sha256": "cd08a00f2df30671d4c474499569979444413b277c093180782c489ea3372513",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-seebaer-zwischendeck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-seebaer-zwischendeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-seebaer-zwischendeck-v1.png",
+      "sha256": "63dd243cbf6114bfab404459f472546e1143f3589aa7982949083e20e5728f39",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-seebaer-unterraum",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-seebaer-unterraum-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-seebaer-unterraum-v1.png",
+      "sha256": "4ad844b8adaebf0a2ca229f888987788dcd6102bb618f6f4ba6cdfea9af1ec65",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-arians-schiff-schiffsbuch",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-arians-schiff-schiffsbuch-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-arians-schiff-schiffsbuch-v1.png",
+      "sha256": "1ed320884cf1dda0894bea7c02f700901c18039d3c0f8505748646188b30441f",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-arians-schiff-oberdeck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-arians-schiff-oberdeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-arians-schiff-oberdeck-v1.png",
+      "sha256": "28c650014220df3c2aca20bf039fa40fb2ca3e4a0d9902285056c2a90af327e9",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-arians-schiff-kajueten",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-arians-schiff-kajueten-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-arians-schiff-kajueten-v1.png",
+      "sha256": "aa8d776e87caa04bb3ba1f8875a085ff700af4b6affe4495095fadda9af91b47",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-arians-schiff-zwischendeck",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-arians-schiff-zwischendeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-arians-schiff-zwischendeck-v1.png",
+      "sha256": "b2fb3ec0e12798e9322bf070459510ea2dca74bb0df95e7216820b8d299abe5b",
+      "width": 1254,
+      "height": 1254
+    },
+    {
+      "key": "sidebar-arians-schiff-unterraum",
+      "version": 1,
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-arians-schiff-unterraum-v1.png",
+      "original": "AleriaAlmanach/docs/art/bordorte-20261230/originals/icons/sidebar-arians-schiff-unterraum-v1.png",
+      "sha256": "e578360bb8e057e36f76ae07f1a67d3713cc55b42cafc64f2cb424cef95faa30",
+      "width": 1254,
+      "height": 1254
+    }
+  ],
+  "active": [
+    {
+      "key": "arians-schiff",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-v1.png"
+    },
+    {
+      "key": "arians-schiff-oberdeck",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-oberdeck-v1.png"
+    },
+    {
+      "key": "arians-schiff-ausguck",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-ausguck-v1.png"
+    },
+    {
+      "key": "arians-schiff-fallreep",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-fallreep-v1.png"
+    },
+    {
+      "key": "arians-schiff-kajuete",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-kajuete-v1.png"
+    },
+    {
+      "key": "arians-schiff-kartenstube",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-kartenstube-v1.png"
+    },
+    {
+      "key": "arians-schiff-logis",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-logis-v1.png"
+    },
+    {
+      "key": "arians-schiff-kammer",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-kammer-v1.png"
+    },
+    {
+      "key": "arians-schiff-kombuese",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-kombuese-v1.png"
+    },
+    {
+      "key": "arians-schiff-proviant",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-proviant-v1.png"
+    },
+    {
+      "key": "arians-schiff-bilge",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-bilge-v1.png"
+    },
+    {
+      "key": "leere-flasche",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-v2.png"
+    },
+    {
+      "key": "leere-flasche-oberdeck",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-oberdeck-v1.png"
+    },
+    {
+      "key": "leere-flasche-ausguck",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-ausguck-v1.png"
+    },
+    {
+      "key": "leere-flasche-kajuete",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-kajuete-v1.png"
+    },
+    {
+      "key": "leere-flasche-fallreep",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-fallreep-v2.png"
+    },
+    {
+      "key": "leere-flasche-maate",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-maate-v1.png"
+    },
+    {
+      "key": "leere-flasche-kartenstube",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-kartenstube-v1.png"
+    },
+    {
+      "key": "leere-flasche-logis",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-logis-v1.png"
+    },
+    {
+      "key": "leere-flasche-kammer",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-kammer-v1.png"
+    },
+    {
+      "key": "leere-flasche-kombuese",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-kombuese-v1.png"
+    },
+    {
+      "key": "leere-flasche-heilkammer",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-heilkammer-v1.png"
+    },
+    {
+      "key": "leere-flasche-proviant",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-proviant-v1.png"
+    },
+    {
+      "key": "leere-flasche-bilge",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-bilge-v1.png"
+    },
+    {
+      "key": "seebaer",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-v1.png"
+    },
+    {
+      "key": "seebaer-oberdeck",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-oberdeck-v1.png"
+    },
+    {
+      "key": "seebaer-ausguck",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-ausguck-v1.png"
+    },
+    {
+      "key": "seebaer-kajuete",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-kajuete-v1.png"
+    },
+    {
+      "key": "seebaer-maate",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-maate-v1.png"
+    },
+    {
+      "key": "seebaer-kartenstube",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-kartenstube-v1.png"
+    },
+    {
+      "key": "seebaer-steuerstand",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-steuerstand-v1.png"
+    },
+    {
+      "key": "seebaer-logis",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-logis-v1.png"
+    },
+    {
+      "key": "seebaer-kammer",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-kammer-v1.png"
+    },
+    {
+      "key": "seebaer-kombuese",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-kombuese-v1.png"
+    },
+    {
+      "key": "seebaer-lazarett",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-lazarett-v1.png"
+    },
+    {
+      "key": "seebaer-proviant",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-proviant-v1.png"
+    },
+    {
+      "key": "seebaer-bilge",
+      "path": "AleriaAlmanach/assets/bordorte/scenes/seebaer-bilge-v1.png"
+    },
+    {
+      "key": "sidebar-leere-flasche-schiffsbuch",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-leere-flasche-schiffsbuch-v1.png"
+    },
+    {
+      "key": "sidebar-leere-flasche-oberdeck",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-leere-flasche-oberdeck-v1.png"
+    },
+    {
+      "key": "sidebar-leere-flasche-kajueten",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-leere-flasche-kajueten-v1.png"
+    },
+    {
+      "key": "sidebar-leere-flasche-zwischendeck",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-leere-flasche-zwischendeck-v1.png"
+    },
+    {
+      "key": "sidebar-leere-flasche-unterraum",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-leere-flasche-unterraum-v1.png"
+    },
+    {
+      "key": "sidebar-seebaer-schiffsbuch",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-seebaer-schiffsbuch-v1.png"
+    },
+    {
+      "key": "sidebar-seebaer-oberdeck",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-seebaer-oberdeck-v1.png"
+    },
+    {
+      "key": "sidebar-seebaer-kajueten",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-seebaer-kajueten-v1.png"
+    },
+    {
+      "key": "sidebar-seebaer-zwischendeck",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-seebaer-zwischendeck-v1.png"
+    },
+    {
+      "key": "sidebar-seebaer-unterraum",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-seebaer-unterraum-v1.png"
+    },
+    {
+      "key": "sidebar-arians-schiff-schiffsbuch",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-arians-schiff-schiffsbuch-v1.png"
+    },
+    {
+      "key": "sidebar-arians-schiff-oberdeck",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-arians-schiff-oberdeck-v1.png"
+    },
+    {
+      "key": "sidebar-arians-schiff-kajueten",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-arians-schiff-kajueten-v1.png"
+    },
+    {
+      "key": "sidebar-arians-schiff-zwischendeck",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-arians-schiff-zwischendeck-v1.png"
+    },
+    {
+      "key": "sidebar-arians-schiff-unterraum",
+      "path": "AleriaAlmanach/assets/bordorte/icons/sidebar-arians-schiff-unterraum-v1.png"
+    }
+  ]
+}

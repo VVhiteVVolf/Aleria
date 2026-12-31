@@ -37,6 +37,36 @@ test('only registered local tile sources use the web previews', () => {
   }
 });
 
+test('Schiffsordner zeigen ihre eigenen Wappen auch beim direkten Öffnen der HTML-Datei', async () => {
+  const context = createContext();
+  const thumbnails = JSON.parse(await readFile(new URL('modules/archive/thumbnails/manifest.json', root), 'utf8'));
+  const sections = [];
+  for (const key of ['tiefenwyrm', 'bordorte']) {
+    const script = await readFile(new URL(`modules/${key}/${key}-data.js`, root), 'utf8');
+    vm.runInNewContext(script, { SECTIONS: sections });
+  }
+  const ships = sections.filter(({ path }) => path.length === 3 && path[1] === 'Schiff');
+  assert.equal(ships.length, 4);
+  const page = new URL('file:///G:/Projekt/AleriaAlmanach/AleriaAlmanach.html');
+  const urls = new Set();
+  for (const section of ships) {
+    const [src] = imageAttributes(context.renderArchiveHierarchyRowIcon({ section, label: section.key }));
+    const url = new URL(src, page);
+    assert.ok(url.href.startsWith(new URL('../', page).href), section.key);
+    if (section.key === 'Tiefenwyrm') {
+      assert.equal(src, section.iconUrl);
+    } else {
+      const path = src.split('?')[0].replace(/^\.\/modules\/archive\//, '');
+      const thumb = thumbnails[path];
+      assert.equal('/' + thumb.path, section.iconUrl);
+      assert.equal(url.searchParams.get('v'), thumb.thumbnail.slice(0, 12));
+      assert.ok((await readFile(new URL('modules/archive/' + path, root))).length);
+    }
+    urls.add(url.href);
+  }
+  assert.equal(urls.size, 4);
+});
+
 test('Firebase image query parameters survive the scene card and navigation renderers', () => {
   const context = createContext();
   for (const suffix of ['scenes%2Fcover.png', 'scenes%2Froom%2Fentrance.png']) {

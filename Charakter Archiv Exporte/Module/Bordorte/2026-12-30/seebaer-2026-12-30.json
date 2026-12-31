@@ -1,0 +1,972 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-30T19:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Der Seebär",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Der Seebär"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/der-seebaer-wappen.png",
+      "desc": "Rhydian Arths Kriegskogge mit dem Bären auf dem Fischschwanz.",
+      "entries": []
+    },
+    "entry": {
+      "schemaVersion": 1,
+      "id": "seebaer",
+      "title": "Der Seebär · Schiffsbuch",
+      "subtitle": "Deckplan, Quartiere und Mannschaft",
+      "type": "Schiff",
+      "category": "Kriegskogge",
+      "stamp": "Haus Arth · Klaueninseln",
+      "image": "./assets/bordorte/scenes/seebaer-v1.png",
+      "symbol": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/der-seebaer-wappen.png",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": false,
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Deckplan",
+          "commentThreadKey": "deckplan",
+          "enableComments": false,
+          "image": "./assets/bordorte/scenes/seebaer-v1.png",
+          "imageWidth": 41,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center 30%",
+          "description": "Über der Gischt leuchtet auf dem Großsegel ein roter Bär mit einem Fischschwanz. Eigentlich wollte Rhydian seine Kogge <em>Nimues Streiter</em> nennen. Beim Umtrunk mit Ianto Pawen und Gwylim Arth geriet die geplante Meerjungfer dem Bären des Hauses Arth immer ähnlicher. Als Rhydian wieder nüchtern war, hatte sein Erster Maat die Taufe des <strong>Seebären</strong> bereits in die Wege geleitet.",
+          "stats": [
+            [
+              "Kapitän",
+              "Rhydian Arth"
+            ],
+            [
+              "Feste Kojen",
+              "60"
+            ],
+            [
+              "Reserve",
+              "10 Hängematten"
+            ]
+          ],
+          "sceneBlocks": [
+            {
+              "type": "intro",
+              "text": "<strong>Oberdeck</strong><p>Leif kann aus dem Mastkorb bis zur Pinne rufen. Am Fuß der Wanten führt eine Treppe ins Logis, die Ladeluke hinunter zu den Fässern.</p><p><a href=\"./AleriaAlmanach.html?entry=seebaer-oberdeck&amp;thread=seebaer-oberdeck%3A%3Asession%3Aoberdeck\">Unter dem Seebären</a></p>"
+            },
+            {
+              "type": "intro",
+              "text": "<strong>Kajüten und Kartenstube</strong><p>Der Gang unter dem Steuerstand führt an der Tür der Maate vorbei zu Rhydian und zur verschlossenen Schiffskasse.</p><p><a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Akajuete\">Rhydians Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Amaate\">Kammer der Maate</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a></p>"
+            },
+            {
+              "type": "intro",
+              "text": "<strong>Zwischendeck</strong><p>Links vom Niedergang liegt Ellors Kombüse. Wer über die Bänke hinweg nach vorn schaut, sieht die Türen zum Lazarett und zum Wachquartier.</p><p><a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Akammer\">Wachquartier und Waffen</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Akombuese\">Ellors Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Alazarett\">Neddwyns Lazarett</a></p>"
+            },
+            {
+              "type": "intro",
+              "text": "<strong>Unterraum</strong><p>Der Gang zwischen den Fässern endet an einem weiteren Abstieg. Unter dem Boden der Last arbeiten die Handwerker am Kiel.</p><p><a href=\"./AleriaAlmanach.html?entry=seebaer-unterraum&amp;thread=seebaer-unterraum%3A%3Asession%3Aproviant\">Fässer und Vorräte</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-unterraum&amp;thread=seebaer-unterraum%3A%3Asession%3Abilge\">Bilge und Kielgang</a></p>"
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kojenplan",
+          "commentThreadKey": "kojenplan",
+          "enableComments": false,
+          "image": "./assets/bordorte/scenes/seebaer-logis-v1.png",
+          "imageWidth": 32,
+          "imageTall": true,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "description": "Die vordere Wache schläft bei der Waffenkammer. Im Logis liegen die Kojen der übrigen Seeleute in zwei Reihen an der Bordwand. Bei voller Stärke werden zehn Hängematten eingehängt. Iantos Bär Bootsmops schläft am liebsten mitten im Weg, die orange Schiffskatze Admiral Krümel auf dem weichsten Kissen.",
+          "stats": [
+            [
+              "Feste Kojen",
+              "60"
+            ],
+            [
+              "Reserve",
+              "10 Hängematten"
+            ],
+            [
+              "Plätze insgesamt",
+              "70"
+            ]
+          ],
+          "sceneBlocks": [
+            {
+              "type": "intro",
+              "text": "<strong><a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Akajuete\">Rhydians Kajüte</a> · 1 Koje</strong><p>Rhydian Arth</p><p>Rhydian erreicht die Pinne über den kurzen Aufgang am Heck. Sein Knappe schläft vorn bei der Wache.</p>"
+            },
+            {
+              "type": "intro",
+              "text": "<strong><a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Amaate\">Kammer der Maate</a> · 2 Kojen</strong><p>Ianto Pawen, Gwylim Arth</p><p>Die Maate teilen sich eine Kammer neben der Kajüte. Der Riegel sitzt gerade hoch genug, dass Bootsmops ihn in Ruhe lässt.</p>"
+            },
+            {
+              "type": "intro",
+              "text": "<strong><a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Akammer\">Wachquartier und Waffen</a> · 12 Kojen</strong><p>Gwaeden Beryn, Håkon Graufels, Llew Dyfrgi, Unig Unigol, Padrig Eirth, Barry Dianc, Clinoch Cwingod, Cadyn Morgwynt</p><p>Die vordere Kammer hat Platz für die Ritter, den Knappen, die beiden Meister und vier weitere Wachleute. Unter jeder Koje liegt eine niedrige Truhe.</p>"
+            },
+            {
+              "type": "intro",
+              "text": "<strong><a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · 45 Kojen und 10 Hängematten</strong><p>Uwchric Mathgraig, Oenric Prys, Helban Morgwynt, Saithric Derynwal, Saithar Morglan, Thalan Bowen, Neddwyn Bevan, Perwyn Neddeth, Iwrban Dyger, Leif Nebelkind, Bjarne Rotsträhne, Maelban Penry, Ellor Parry, Ketil Rabenzorn, Gwaedric Gwernhelyd, Cyror Cledrann, Pereth Halenwych</p><p>Der Steuermann und die Ablösung für den Ausguck liegen am Niedergang. Die zusätzlichen Hängematten hängen mittschiffs über den Backen.</p>"
+            }
+          ]
+        },
+        {
+          "schemaVersion": 1,
+          "commentThreadKey": "mannschaft",
+          "image": "/Stammbäume/assets/images/portraits/haus-arth/rhydian-arth.jpg",
+          "pageTitle": "Hierarchie der Mannschaft",
+          "hierarchyPage": true,
+          "hierarchy": {
+            "layoutMode": "vertical",
+            "treeDisplayMode": "tabs",
+            "cardFontScale": 92,
+            "portraitScale": 100,
+            "chartScale": 83,
+            "eyebrow": "Hierarchie",
+            "subtitle": "Der Seebär",
+            "centerLabel": "Aufbau der Besatzung",
+            "emblem": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/der-seebaer-wappen.png",
+            "sideImage": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/feier-2026-10-05/gruppenbild-03.png",
+            "organizationTitle": "Die Mannschaft des Seebären",
+            "motto": "Haus Arth · Klaueninseln",
+            "description": "Rhydian Arth führt die Kriegskogge. Ianto Pawen ist Erster, Gwylim Arth Zweiter Maat. Gemeinsam halten Seeleute, Ritter und Handwerker das Schiff auf Kurs.",
+            "detailsTitle": "Schiff und Mannschaft",
+            "details": [
+              {
+                "icon": "",
+                "label": "Schiffsname",
+                "value": "Der Seebär"
+              },
+              {
+                "icon": "",
+                "label": "Schiffstyp",
+                "value": "Kriegskogge"
+              },
+              {
+                "icon": "",
+                "label": "Zugehörigkeit",
+                "value": "Haus Arth"
+              },
+              {
+                "icon": "",
+                "label": "Besatzungsstärke",
+                "value": "60–70 Mann"
+              },
+              {
+                "icon": "",
+                "label": "Besetzung",
+                "value": "28 von 66 Posten ausgearbeitet"
+              },
+              {
+                "icon": "",
+                "label": "Bordtiere",
+                "value": "Bootsmops · Admiral Krümel"
+              }
+            ],
+            "quoteLabel": "Zur Schiffstaufe",
+            "quote": "Oben Bär, unten Fisch. Den Dreizack werfen wir über Bord!",
+            "chartTitle": "Posten an Bord",
+            "chartIntro": "28 namentlich ausgearbeitete Mitglieder in einer Besatzung von 66 Mann. Die weiteren Posten bleiben für spätere Ergänzungen offen. Bordtiere und Familien stehen in eigenen Registern.",
+            "trees": [
+              {
+                "id": "aufbau",
+                "parentTreeId": "",
+                "label": "Führung",
+                "levels": [
+                  {
+                    "label": "Kommando",
+                    "nodes": [
+                      {
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-arth/rhydian-arth.jpg",
+                        "title": "Schiffskapitän",
+                        "subtitle": "Rhydian Arth",
+                        "text": "Kapitän des Seebären. Zwillingsbruder von Lady Lynne Arth."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Maate",
+                    "nodes": [
+                      {
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-pawen/ianto-pawen.jpg",
+                        "title": "Erster Maat",
+                        "subtitle": "Ianto Pawen",
+                        "text": "Geboren 1717. Erster Maat des Seebären."
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-arth/gwylim-arth.jpg",
+                        "title": "Zweiter Maat",
+                        "subtitle": "Gwylim Arth",
+                        "text": "Zweiter Maat. Sohn von Gwrhyr Arth und Findabair Mata."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Kurs und Seelsorge",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/uwchric-mathgraig-v2.png",
+                        "title": "Steuermann",
+                        "subtitle": "Uwchric Mathgraig",
+                        "text": "54 Jahre · Talgarth. Erfahrener Steuermann; kennt Strömungen und Untiefen, bleibt bei schwerer See ruhig am Ruder."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/oenric-prys.png",
+                        "title": "Schiffskaplan",
+                        "subtitle": "Oenric Prys",
+                        "text": "24 Jahre · Talgarth. Junger Geistlicher Baldrans; kameradschaftlich, mit Sinn für Seemannsbräuche."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Deck, Navigation, Vorräte und Waffen",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/helban-morgwynt.png",
+                        "title": "Bootsmann",
+                        "subtitle": "Helban Morgwynt",
+                        "text": "36 Jahre · Talgarth. Erfahrener Decksführer; rauer Ton, klare Befehle und verlässlicher Drill."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/saithric-derynwal.png",
+                        "title": "Navigator",
+                        "subtitle": "Saithric Derynwal",
+                        "text": "20 Jahre · Vennyr. Navigator; berechnet Kurse und verbindet Seekarten mit der Beobachtung von Küste und Sternen."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/saithar-morglan-v2.png",
+                        "title": "Quartiermeister",
+                        "subtitle": "Saithar Morglan",
+                        "text": "25 Jahre · Talgarth. Organisiert Stauplätze, Ausrüstung und die Ausgabe an die Mannschaft."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/hakon-graufels.png",
+                        "title": "Waffenmeister",
+                        "subtitle": "Håkon Graufels",
+                        "text": "56 Jahre · Aldrimar. Erfahrener Waffenmeister; sorgfältig mit Waffenbestand und Pflege, leitet die Waffenübungen an Bord."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Meister",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/thalan-bowen-v2.png",
+                        "title": "Schiffszimmermann",
+                        "subtitle": "Thalan Bowen",
+                        "text": "24 Jahre · Talgarth. Schiffszimmermann aus einer Werftfamilie; kümmert sich um Rumpf, Spanten und Lecks."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/neddwyn-bevan.png",
+                        "title": "Feldscher",
+                        "subtitle": "Neddwyn Bevan",
+                        "text": "26 Jahre · Talgarth. Ruhiger und sorgfältiger Feldscher; versorgt Wunden und Brüche und kennt Heilkräuter."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/perwyn-neddeth-v3.png",
+                        "title": "Schiffsmeier",
+                        "subtitle": "Perwyn Neddeth",
+                        "text": "22 Jahre · Vennyr. Verwaltet Kasse, Sold und Rechnungen; nüchtern und zahlenfest."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/iwrban-dyger.png",
+                        "title": "Schiffsmusikant",
+                        "subtitle": "Iwrban Dyger",
+                        "text": "23 Jahre · Talgarth. Fiedel, Seemannslieder und Arbeitstakt; Musikant, kein ausgebildeter Barddwyr."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Ausguck",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/leif-nebelkind.png",
+                        "title": "Ausguck",
+                        "subtitle": "Leif Nebelkind",
+                        "text": "18 Jahre · Aldrimar. Leichtfüßig und scharfsichtig; erkennt Segel und Küstenzeichen früh."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Segel und Bordwache",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/bjarne-rotstraehne.png",
+                        "title": "Segelmeister",
+                        "subtitle": "Bjarne Rotsträhne",
+                        "text": "23 Jahre · Aldrimar. Kräftiger und seefester Segelmeister; verantwortet Segeltrimm, Takelage und Decksmanöver."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/gwaeden-beryn.png",
+                        "title": "Wachmeister",
+                        "subtitle": "Gwaeden Beryn",
+                        "text": "26 Jahre · Talgarth. Teilt Wachen ein; diszipliniert und aufmerksam an Deck und im Hafen."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "ausbildung",
+                "parentTreeId": "",
+                "label": "Kämpfer",
+                "levels": [
+                  {
+                    "label": "Ritter zur See",
+                    "nodes": [
+                      {
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-dyfrgi/llew-dyfrgi.jpg",
+                        "title": "Ritter zur See",
+                        "subtitle": "Llew Dyfrgi",
+                        "text": "Geboren 1722."
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-unigol/unig-unigol.jpg",
+                        "title": "Ritter zur See",
+                        "subtitle": "Unig Unigol",
+                        "text": "Geboren 1718."
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-eirth/padrig-eirth.jpg",
+                        "title": "Ritter zur See",
+                        "subtitle": "Padrig Eirth",
+                        "text": "Geboren 1722."
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-dianc/barry-dianc.png",
+                        "title": "Ritter zur See",
+                        "subtitle": "Barry Dianc",
+                        "text": "Geboren 1722."
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-cwingod/clinoch-cwingod.jpg",
+                        "title": "Ritter zur See",
+                        "subtitle": "Clinoch Cwingod",
+                        "text": "Geboren 1722."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Waffenknechte",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Waffenknecht zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Waffenknecht zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Waffenknecht zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Waffenknecht zur See",
+                        "subtitle": "",
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Waffenknechte · Fortsetzung",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Waffenknecht zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Waffenknecht zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Waffenknecht zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Waffenknecht zur See",
+                        "subtitle": "",
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Knappen zur See",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/cadyn-morgwynt-v2.png",
+                        "title": "Knappe zur See",
+                        "subtitle": "Cadyn Morgwynt",
+                        "text": "Rhydian Arths persönlicher Knappe; 14 Jahre (geboren 1726). Jüngerer Bruder Mabli Morgwynts. Frech, mit braunem Pferdeschwanz und graublauen Augen."
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Knappe zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Knappe zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Knappe zur See",
+                        "subtitle": "",
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Pagen zur See",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Page zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Page zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Page zur See",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Page zur See",
+                        "subtitle": "",
+                        "text": ""
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "besatzung",
+                "parentTreeId": "",
+                "label": "Besatzung",
+                "levels": [
+                  {
+                    "label": "Verwaltung",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/maelban-penry.png",
+                        "title": "Schreiber / Adjutant",
+                        "subtitle": "Maelban Penry",
+                        "text": "27 Jahre · Talgarth. Organisiert Logbuch, Mannschaftslisten und Korrespondenz; unterstützt Rhydian als Schreiber und Adjutant."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Versorgung",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/ellor-parry.png",
+                        "title": "Schiffskoch",
+                        "subtitle": "Ellor Parry",
+                        "text": "21 Jahre · Talgarth. Schiffskoch; erfindungsreich mit knappen Vorräten und erfahren im Haltbarmachen."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/ketil-rabenzorn.png",
+                        "title": "Proviantmeister",
+                        "subtitle": "Ketil Rabenzorn",
+                        "text": "22 Jahre · Aldrimar. Proviantmeister; prüft Lebensmittel, Trinkwasser, Haltbarkeit und Nachschub."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Handwerk",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/gwaedric-gwernhelyd.png",
+                        "title": "Kalfaterer",
+                        "subtitle": "Gwaedric Gwernhelyd",
+                        "text": "25 Jahre · Talgarth. Kennt Holz, Fugen und Pech; arbeitet bei Lecks eng mit Thalan zusammen."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/cyror-cledrann.png",
+                        "title": "Reepschläger / Seiler",
+                        "subtitle": "Cyror Cledrann",
+                        "text": "23 Jahre · Talgarth. Fertigt und repariert Tauwerk; unterstützt Bjarne bei der Takelage."
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Seiler & Handwerker",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Seiler & Handwerker",
+                        "subtitle": "",
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Gehilfen",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/pereth-halenwych.png",
+                        "title": "Vorratsgehilfe",
+                        "subtitle": "Pereth Halenwych",
+                        "text": "19 Jahre · Talgarth. Prüft Pökelfässer und Wasservorräte; unterstützt Ketil und Ellor."
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Gehilfe",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Gehilfe",
+                        "subtitle": "",
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Altmatrosen",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Altmatrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Altmatrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Altmatrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Altmatrose",
+                        "subtitle": "",
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Decksmannschaft",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Matrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Matrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Matrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Matrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Matrose",
+                        "subtitle": "",
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Decksmannschaft · Fortsetzung",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Matrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Matrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Matrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Matrose",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Matrose",
+                        "subtitle": "",
+                        "text": ""
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Schiffsjungen",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Schiffsjunge",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Schiffsjunge",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Schiffsjunge",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Schiffsjunge",
+                        "subtitle": "",
+                        "text": ""
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Schiffsjunge",
+                        "subtitle": "",
+                        "text": ""
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "bordtiere",
+                "parentTreeId": "",
+                "label": "Bordtiere",
+                "levels": [
+                  {
+                    "label": "Die heimlichen Herren an Bord",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/schiffsbaer-schlafend-2026-10-05.png",
+                        "title": "Schiffsbär",
+                        "subtitle": "Bootsmops",
+                        "text": "Iantos rotbrauner Arth-Bär. Beherrscht vor allem die Kunst, sich dort zum Schlafen niederzulassen, wo jemand vorbei möchte."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/schiffskatze-orange-2026-10-05.png",
+                        "title": "Schiffskatze",
+                        "subtitle": "Admiral Krümel",
+                        "text": "Verwöhnte orange Tigerkatze mit festen Ansprüchen auf das weichste Kissen. Der Admiralsrang ist selbst verliehen."
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "haeuser",
+                "parentTreeId": "",
+                "label": "Häuser",
+                "levels": [
+                  {
+                    "label": "Talgarther Familien",
+                    "nodes": [
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-mathgraig.png",
+                        "title": "Haus Mathgraig",
+                        "subtitle": "Familie aus Talgarth",
+                        "text": "Bürgerhaus der Klaueninseln mit engen Verbindungen zum Hafen.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-mathgraig&amp;mode=view\">Familienakte öffnen</a>"
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-morgwynt.png",
+                        "title": "Haus Morgwynt",
+                        "subtitle": "Niederes Ritterhaus",
+                        "text": "Niederes Ritterhaus der Klaueninseln. Mabli Morgwynt dient als Bootsfrau auf Lynne Arths Schiff.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-morgwynt&amp;mode=view\">Familienakte öffnen</a>"
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-bevan.png",
+                        "title": "Haus Bevan",
+                        "subtitle": "Familie aus Talgarth",
+                        "text": "Familie Nerys Bevans aus Talgarth in Sturmklaue auf den Klaueninseln. Der Hausrang ist noch nicht belegt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-bevan&amp;mode=view\">Familienakte öffnen</a>"
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-prys.png",
+                        "title": "Haus Prys",
+                        "subtitle": "Familie aus Talgarth",
+                        "text": "Bürgerfamilie aus Talgarth, die eine große Taverne betreibt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-prys&amp;mode=view\">Familienakte öffnen</a>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Talgarther Familien · Fortsetzung",
+                    "nodes": [
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-morglan.png",
+                        "title": "Haus Morglan",
+                        "subtitle": "Familie aus Talgarth",
+                        "text": "Alte Fischerfamilie der Klaueninseln. Als bürgerliche Fischerfamilie geführt; ein Adelstitel ist nicht überliefert.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-morglan&amp;mode=view\">Familienakte öffnen</a>"
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-penry.png",
+                        "title": "Haus Penry",
+                        "subtitle": "Familie aus Talgarth",
+                        "text": "Bürgerhaus aus Talgarth in Sturmklaue auf den Klaueninseln. Meleri Penry ist eine Enkelin des Vogtes der Arth; der Vogt und Meleris Eltern sind noch nicht namentlich belegt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-penry&amp;mode=view\">Familienakte öffnen</a>"
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Talgarth/Klaueninseln/haus-dyger.png",
+                        "title": "Haus Dyger",
+                        "subtitle": "Niederes Ritterhaus",
+                        "text": "Niederes Rittergeschlecht aus Talgarth auf den Klaueninseln und direkte Rittervasallen des Hauses Arth. Musikanten und Seefahrer mit einer einfachen Musikantenschule in Talgarth. Angesehene Bardenhäuser wie die Ceirwyn belächeln sie als Säufer und Tavernenschläger. Die Dyger bilden keine Barddwyr aus.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-dyger&amp;mode=view\">Familienakte öffnen</a>"
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-bowen.png",
+                        "title": "Haus Bowen",
+                        "subtitle": "Familie aus Talgarth",
+                        "text": "Bürgerfamilie aus Talgarth in Sturmklaue mit einer eigenen Werft, in der die Leere Flasche gebaut wurde.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-bowen&amp;mode=view\">Familienakte öffnen</a>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Talgarther Familien · Fortsetzung",
+                    "nodes": [
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/haus-beryn.png",
+                        "title": "Haus Beryn",
+                        "subtitle": "Niederes Ritterhaus",
+                        "text": "Kleines niederes Ritterherrenhaus aus Talgarth. Der Stammbaum reicht von Ifor Beryn bis zu seinem Urgroßvater Caradog und gliedert sich unter Madog Beryn in genau drei fortgeführte Männerlinien. Die jüngste Generation der Hauptlinie vertritt Eira Beryn, Tochter Owains und Mareds, Ifors Nichte und Lynne Arths Knappin zur See.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-beryn&amp;mode=view\">Familienakte öffnen</a>"
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-parry.png",
+                        "title": "Haus Parry",
+                        "subtitle": "Familie aus Talgarth",
+                        "text": "Familie Tesni Parrys aus Talgarth in Sturmklaue auf den Klaueninseln. Ihre Mutter ist Köchin im Dienst des Hauses Arth. Hausrang und der Name der Mutter sind noch nicht belegt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-parry&amp;mode=view\">Familienakte öffnen</a>"
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/rhydian-new-families-2026-10-05/haus-gwernhelyd.png",
+                        "title": "Haus Gwernhelyd",
+                        "subtitle": "Familie aus Talgarth",
+                        "text": "Bürgerfamilie aus Talgarth mit einer Tradition als Lotsen und Fahrwasserkenner. Ihr Handwerk ist die sichere Führung von Schiffen durch Untiefen und Hafeneinfahrten. Hausoberhaupt, weitere Angehörige und Abstammung sind noch offen.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-gwernhelyd&amp;mode=view\">Familienakte öffnen</a>"
+                      },
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/rhydian-new-families-2026-10-05/haus-cledrann.png",
+                        "title": "Haus Cledrann",
+                        "subtitle": "Niederes Ritterhaus",
+                        "text": "Niederes Ritterhaus aus Talgarth mit einer Tradition im Küstenwachtdienst und in der Waffenpflege an Bord. Hausoberhaupt, Besitz, Lehensverhältnis und Abstammung sind noch offen.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-cledrann&amp;mode=view\">Familienakte öffnen</a>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Talgarther Familien · Fortsetzung",
+                    "nodes": [
+                      {
+                        "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/rhydian-new-families-2026-10-05/haus-halenwych.png",
+                        "title": "Haus Halenwych",
+                        "subtitle": "Familie aus Talgarth",
+                        "text": "Bürgerfamilie aus Talgarth, spezialisiert auf Salzhandel, Vorratslagerung und haltbaren Schiffsproviant. Hausoberhaupt, weitere Angehörige und Abstammung sind noch offen.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-halenwych&amp;mode=view\">Familienakte öffnen</a>"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "levels": [
+              {
+                "label": "Kommando",
+                "nodes": [
+                  {
+                    "portrait": "/Stammbäume/assets/images/portraits/haus-arth/rhydian-arth.jpg",
+                    "title": "Schiffskapitän",
+                    "subtitle": "Rhydian Arth",
+                    "text": "Kapitän des Seebären. Zwillingsbruder von Lady Lynne Arth."
+                  }
+                ]
+              },
+              {
+                "label": "Maate",
+                "nodes": [
+                  {
+                    "portrait": "/Stammbäume/assets/images/portraits/haus-pawen/ianto-pawen.jpg",
+                    "title": "Erster Maat",
+                    "subtitle": "Ianto Pawen",
+                    "text": "Geboren 1717. Erster Maat des Seebären."
+                  },
+                  {
+                    "portrait": "/Stammbäume/assets/images/portraits/haus-arth/gwylim-arth.jpg",
+                    "title": "Zweiter Maat",
+                    "subtitle": "Gwylim Arth",
+                    "text": "Zweiter Maat. Sohn von Gwrhyr Arth und Findabair Mata."
+                  }
+                ]
+              },
+              {
+                "label": "Kurs und Seelsorge",
+                "nodes": [
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/uwchric-mathgraig-v2.png",
+                    "title": "Steuermann",
+                    "subtitle": "Uwchric Mathgraig",
+                    "text": "54 Jahre · Talgarth. Erfahrener Steuermann; kennt Strömungen und Untiefen, bleibt bei schwerer See ruhig am Ruder."
+                  },
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/oenric-prys.png",
+                    "title": "Schiffskaplan",
+                    "subtitle": "Oenric Prys",
+                    "text": "24 Jahre · Talgarth. Junger Geistlicher Baldrans; kameradschaftlich, mit Sinn für Seemannsbräuche."
+                  }
+                ]
+              },
+              {
+                "label": "Deck, Navigation, Vorräte und Waffen",
+                "nodes": [
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/helban-morgwynt.png",
+                    "title": "Bootsmann",
+                    "subtitle": "Helban Morgwynt",
+                    "text": "36 Jahre · Talgarth. Erfahrener Decksführer; rauer Ton, klare Befehle und verlässlicher Drill."
+                  },
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/saithric-derynwal.png",
+                    "title": "Navigator",
+                    "subtitle": "Saithric Derynwal",
+                    "text": "20 Jahre · Vennyr. Navigator; berechnet Kurse und verbindet Seekarten mit der Beobachtung von Küste und Sternen."
+                  },
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/saithar-morglan-v2.png",
+                    "title": "Quartiermeister",
+                    "subtitle": "Saithar Morglan",
+                    "text": "25 Jahre · Talgarth. Organisiert Stauplätze, Ausrüstung und die Ausgabe an die Mannschaft."
+                  },
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/hakon-graufels.png",
+                    "title": "Waffenmeister",
+                    "subtitle": "Håkon Graufels",
+                    "text": "56 Jahre · Aldrimar. Erfahrener Waffenmeister; sorgfältig mit Waffenbestand und Pflege, leitet die Waffenübungen an Bord."
+                  }
+                ]
+              },
+              {
+                "label": "Meister",
+                "nodes": [
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/thalan-bowen-v2.png",
+                    "title": "Schiffszimmermann",
+                    "subtitle": "Thalan Bowen",
+                    "text": "24 Jahre · Talgarth. Schiffszimmermann aus einer Werftfamilie; kümmert sich um Rumpf, Spanten und Lecks."
+                  },
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/neddwyn-bevan.png",
+                    "title": "Feldscher",
+                    "subtitle": "Neddwyn Bevan",
+                    "text": "26 Jahre · Talgarth. Ruhiger und sorgfältiger Feldscher; versorgt Wunden und Brüche und kennt Heilkräuter."
+                  },
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/perwyn-neddeth-v3.png",
+                    "title": "Schiffsmeier",
+                    "subtitle": "Perwyn Neddeth",
+                    "text": "22 Jahre · Vennyr. Verwaltet Kasse, Sold und Rechnungen; nüchtern und zahlenfest."
+                  },
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/iwrban-dyger.png",
+                    "title": "Schiffsmusikant",
+                    "subtitle": "Iwrban Dyger",
+                    "text": "23 Jahre · Talgarth. Fiedel, Seemannslieder und Arbeitstakt; Musikant, kein ausgebildeter Barddwyr."
+                  }
+                ]
+              },
+              {
+                "label": "Ausguck",
+                "nodes": [
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/leif-nebelkind.png",
+                    "title": "Ausguck",
+                    "subtitle": "Leif Nebelkind",
+                    "text": "18 Jahre · Aldrimar. Leichtfüßig und scharfsichtig; erkennt Segel und Küstenzeichen früh."
+                  }
+                ]
+              },
+              {
+                "label": "Segel und Bordwache",
+                "nodes": [
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/bjarne-rotstraehne.png",
+                    "title": "Segelmeister",
+                    "subtitle": "Bjarne Rotsträhne",
+                    "text": "23 Jahre · Aldrimar. Kräftiger und seefester Segelmeister; verantwortet Segeltrimm, Takelage und Decksmanöver."
+                  },
+                  {
+                    "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/gwaeden-beryn.png",
+                    "title": "Wachmeister",
+                    "subtitle": "Gwaeden Beryn",
+                    "text": "26 Jahre · Talgarth. Teilt Wachen ein; diszipliniert und aufmerksam an Deck und im Hafen."
+                  }
+                ]
+              }
+            ],
+            "footerNote": "66 Mannschaftsposten · 28 namentlich besetzt · 38 noch offen. Bootsmops und Admiral Krümel zählen nicht zur Mannschaftsstärke.",
+            "backLabel": "Zurück zur Übersicht",
+            "printLabel": "Akte drucken"
+          },
+          "enableComments": false
+        }
+      ],
+      "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-seebaer-schiffsbuch-v1.webp"
+    }
+  }
+}

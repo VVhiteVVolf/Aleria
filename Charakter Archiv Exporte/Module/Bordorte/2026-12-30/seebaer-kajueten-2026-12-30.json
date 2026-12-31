@@ -1,0 +1,185 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-30T19:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Der Seebär",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Der Seebär"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/der-seebaer-wappen.png",
+      "desc": "Rhydian Arths Kriegskogge mit dem Bären auf dem Fischschwanz.",
+      "entries": []
+    },
+    "entry": {
+      "id": "seebaer-kajueten",
+      "title": "Kajüten und Kartenstube",
+      "subtitle": "Hinter der Tür mit der Bärentatze",
+      "type": "Schiff",
+      "category": "Der Seebär",
+      "image": "./assets/bordorte/scenes/seebaer-kajuete-v1.png",
+      "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-seebaer-kajueten-v1.webp",
+      "symbol": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/der-seebaer-wappen.png",
+      "stamp": "Der Seebär",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Rhydians Kajüte",
+          "commentThreadKey": "kajuete",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/seebaer-kajuete-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Eine schwere Bärentatze aus Messing hält den Klopfring. Wenn der Wind von achtern kommt, schlägt er gegen die Tür. Cadyn hat sich angewöhnt, ein Stück Stoff dahinterzuklemmen.</p><p>Auf dem Pult liegt ein Entwurf für eine Bestellung bei einem Segelmacher. Maelban hat genau dort eine Lücke gelassen, wo die Farbe des neuen Tuchs stehen soll.</p><p><strong>Hier anzutreffen</strong> · Rhydian Arth, Ianto Pawen, Gwylim Arth, Cadyn Morgwynt, Maelban Penry</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=seebaer-oberdeck&amp;thread=seebaer-oberdeck%3A%3Asession%3Aoberdeck\">Unter dem Seebären</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Amaate\">Kammer der Maate</a></p><p><a href=\"./AleriaAlmanach.html?entry=seebaer\">Zum Deckplan</a></p>",
+          "sessionLocation": "Der Seebär · Kajüten und Kartenstube · Rhydians Kajüte",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Rhydians Kajüte",
+          "sessionEmptyText": "Wie viel vom alten Seebären soll der Segelmacher übernehmen?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Rhydian Arth",
+              "role": "Schiffskapitän",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-arth/rhydian-arth.jpg"
+            },
+            {
+              "name": "Ianto Pawen",
+              "role": "Erster Maat",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-pawen/ianto-pawen.jpg"
+            },
+            {
+              "name": "Gwylim Arth",
+              "role": "Zweiter Maat",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-arth/gwylim-arth.jpg"
+            },
+            {
+              "name": "Cadyn Morgwynt",
+              "role": "Knappe zur See",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/cadyn-morgwynt-v2.png"
+            },
+            {
+              "name": "Maelban Penry",
+              "role": "Schreiber / Adjutant",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/maelban-penry.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wie viel vom alten Seebären soll der Segelmacher übernehmen?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kammer der Maate",
+          "commentThreadKey": "maate",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/seebaer-maate-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Ein feuchter roter Mantel tropft neben der Koje auf die Dielen. Auf dem Truhendeckel liegen zwei Schlüssel und ein paar lange rotbraune Haare.</p><p>Wenn Bootsmops sich vor die Tür legt, geht sie nur eine Handbreit auf. Heute lässt sich der Riegel heben, doch auf der anderen Seite atmet etwas tief und zufrieden.</p><p><strong>Hier anzutreffen</strong> · Ianto Pawen, Gwylim Arth, Gwaeden Beryn</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=seebaer-oberdeck&amp;thread=seebaer-oberdeck%3A%3Asession%3Aoberdeck\">Unter dem Seebären</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Akajuete\">Rhydians Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=seebaer\">Zum Deckplan</a></p>",
+          "sessionLocation": "Der Seebär · Kajüten und Kartenstube · Kammer der Maate",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Kammer der Maate",
+          "sessionEmptyText": "Womit lässt sich Iantos Bär für einen Platz weiter hinten gewinnen?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Ianto Pawen",
+              "role": "Erster Maat",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-pawen/ianto-pawen.jpg"
+            },
+            {
+              "name": "Gwylim Arth",
+              "role": "Zweiter Maat",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-arth/gwylim-arth.jpg"
+            },
+            {
+              "name": "Gwaeden Beryn",
+              "role": "Wachmeister",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/gwaeden-beryn.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Womit lässt sich Iantos Bär für einen Platz weiter hinten gewinnen?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kartenstube und Schiffskasse",
+          "commentThreadKey": "kartenstube",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/seebaer-kartenstube-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 60%",
+          "imageTall": true,
+          "sessionIntro": "<p>Neben der Kompassschale hält Perwyn die Kasse unter Verschluss. Wer den Tisch zum Rechnen braucht, muss warten, bis Saithric mit der Karte fertig ist.</p><p>Der Abstand zwischen zwei Buchten passt auf der Karte bequem unter den Daumen. Uwchric erinnert sich noch an die letzte Fahrt, auf der sie den ganzen Tag für diese Strecke gebraucht haben.</p><p><strong>Hier anzutreffen</strong> · Saithric Derynwal, Uwchric Mathgraig, Perwyn Neddeth, Maelban Penry, Rhydian Arth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=seebaer-oberdeck&amp;thread=seebaer-oberdeck%3A%3Asession%3Aoberdeck\">Unter dem Seebären</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Akajuete\">Rhydians Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=seebaer\">Zum Deckplan</a></p>",
+          "sessionLocation": "Der Seebär · Kajüten und Kartenstube · Kartenstube und Schiffskasse",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Kartenstube und Schiffskasse",
+          "sessionEmptyText": "Welche Strömung hat Uwchric damals so viel Zeit gekostet?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Saithric Derynwal",
+              "role": "Navigator",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/saithric-derynwal.png"
+            },
+            {
+              "name": "Uwchric Mathgraig",
+              "role": "Steuermann",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/uwchric-mathgraig-v2.png"
+            },
+            {
+              "name": "Perwyn Neddeth",
+              "role": "Schiffsmeier",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/perwyn-neddeth-v3.png"
+            },
+            {
+              "name": "Maelban Penry",
+              "role": "Schreiber / Adjutant",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/maelban-penry.png"
+            },
+            {
+              "name": "Rhydian Arth",
+              "role": "Schiffskapitän",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-arth/rhydian-arth.jpg"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Welche Strömung hat Uwchric damals so viel Zeit gekostet?"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "sources": [
+    {
+      "id": "lynnes-schiffsmannschaft",
+      "path": "AleriaAlmanach/modules/group-adventures/source/lynnes-schiffsmannschaft-2026-11-01.json",
+      "sha256": "468a30cbbd61d6f37b3f5015f6b2d5538e6a1c41c775a2a798d2e6b856844f6b",
+      "publicDocument": "module_store_entries/lynnes-schiffsmannschaft",
+      "updateTime": "2026-10-16T16:31:10.372155Z",
+      "entryEqual": true,
+      "projectedHierarchyEqual": true
+    },
+    {
+      "id": "rhydians-schiffsmannschaft",
+      "path": "AleriaAlmanach/modules/group-adventures/source/rhydians-schiffsmannschaft-2026-11-01.json",
+      "sha256": "3d64b6f5d521f588b341edfdb7aad3d35071d820bc27df07c08adcc1866b3d7b",
+      "publicDocument": "module_store_entries/rhydians-schiffsmannschaft",
+      "updateTime": "2026-10-16T16:31:10.305707Z",
+      "entryEqual": true,
+      "projectedHierarchyEqual": true
+    },
+    {
+      "id": "modul-1782120382311",
+      "path": "AleriaAlmanach/modules/group-adventures/source/modul-1782120382311-2026-11-01.json",
+      "sha256": "c3a1c1a4f507e8c7cc1c66df7cd996c586618b4e6e10e0e87fb9ec60aa4b7098",
+      "publicDocument": "module_store_entries/modul-1782120382311",
+      "updateTime": "2026-10-16T16:31:10.211541Z",
+      "entryEqual": true,
+      "projectedHierarchyEqual": true
+    }
+  ],
+  "publicReadback": {
+    "method": "Read-only field masks on public module_store_entries and characters, no login, no write. Compared parsed entries and projected charts via withGroupAdventureContent.",
+    "independentArianCrewDocument": {
+      "id": "arians-schiffsmannschaft",
+      "status": 404
+    },
+    "archiveIdCheck": {
+      "readTime": "2026-12-30T18:49:33.366998Z",
+      "ids": [
+        "leere-flasche",
+        "leere-flasche-oberdeck",
+        "leere-flasche-kajueten",
+        "leere-flasche-zwischendeck",
+        "leere-flasche-unterraum",
+        "seebaer",
+        "seebaer-oberdeck",
+        "seebaer-kajueten",
+        "seebaer-zwischendeck",
+        "seebaer-unterraum",
+        "arians-schiff",
+        "arians-schiff-oberdeck",
+        "arians-schiff-kajueten",
+        "arians-schiff-zwischendeck",
+        "arians-schiff-unterraum"
+      ],
+      "matches": 0
+    },
+    "characterMatches": {
+      "readTimes": [
+        "2026-12-30T18:49:33.514845Z",
+        "2026-12-30T18:50:22.823714Z"
+      ],
+      "names": 50,
+      "titleVariants": 5,
+      "familyIdentities": 30,
+      "fields": [
+        "name",
+        "identity.worldPersonId",
+        "genealogy.worldPersonId",
+        "archived"
+      ],
+      "online": [
+        "bFUmD1snc4TSIGLRPuSx"
+      ],
+      "localRegistry": [
+        "bFUmD1snc4TSIGLRPuSx",
+        "person--haus-macrell--nerys-macrell"
+      ],
+      "localSource": "CharakterDatenbank/registry.json",
+      "meaning": "A blank characterId means no verified Almanach record. A family-tree ID alone never becomes a characterId."
+    }
+  },
+  "identityNotes": {
+    "arian": "Kapitänin, geb. 1721. Eigenes Kommando im Gefolge Anarauts. Die drei weiteren Namen folgen den neueren Familienakten. Elidyr bleibt Navigator, der Steuermann ist ein eigener Posten. Gethin besetzt die Ritterstelle. Nerys fährt mit, ihr genauer Posten ist offen.",
+    "lynne": "Die Gruppenakte führt inzwischen 18 namentliche Menschen einschließlich Arianrhod Cwingod. Eira Beryn ist die 1726 geborene Knappin mit der historischen Kennung eirlys-beryn. Lowri Arian gehört zur Leeren Flasche.",
+    "rhydian": "Rhydian Arth, geb. 1718, ist Lynnes Zwilling. Die Maatposten führen Ianto Pawen und Gwylim Arth. Die Tiere beider Schiffe bleiben in der Hierarchie und erhalten keine Kojen."
+  },
+  "arianProjection": {
+    "builder": "AleriaAlmanach/modules/group-adventures/anaraut-content.mjs",
+    "page": "anaraut-arian-ship-hierarchy",
+    "records": [
+      {
+        "path": "Stammbäume/assets/data/published-families/haus-saethwyr.json",
+        "revision": 5,
+        "id": "arian-saethwyr",
+        "worldPersonId": "person--haus-saethwyr--arian-saethwyr"
+      },
+      {
+        "path": "Stammbäume/assets/data/published-families/gorwel-1.json",
+        "revision": 5,
+        "id": "person-8487aaa7",
+        "worldPersonId": "person--gorwel-1--person-8487aaa7"
+      },
+      {
+        "path": "Stammbäume/assets/data/published-families/tymestl.json",
+        "revision": 4,
+        "id": "person-a0ba4c7d",
+        "worldPersonId": "person--tymestl--person-a0ba4c7d"
+      },
+      {
+        "path": "Stammbäume/assets/data/published-families/haus-macrell.json",
+        "revision": 1,
+        "id": "nerys-macrell",
+        "worldPersonId": "person--haus-macrell--nerys-macrell"
+      }
+    ]
+  },
+  "arianrhodPortrait": {
+    "source": "Stammbäume/assets/data/source-inventories/cwingod-portraits-2026-10-08.json",
+    "url": "https://i.imgur.com/OeayK8h.jpeg",
+    "sha256": "c900bf9cc33dd98a80cc5349ff484171c13bd338fe139103d1c6877d00d807d9"
+  },
+  "ships": [
+    {
+      "id": "leere-flasche",
+      "source": "lynnes-schiffsmannschaft",
+      "animals": [
+        "Nuppi",
+        "Sir Schmusefuß"
+      ],
+      "members": [
+        {
+          "name": "Lady Lynne Arth",
+          "role": "Schiffskapitänin",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/lynne-arth.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Cerys Blodyn",
+          "role": "Erster Maat",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/cerys-blodyn.png",
+          "characterId": ""
+        },
+        {
+          "name": "Telyn Diafol",
+          "role": "Zweiter Maat",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/telyn-diafol.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Nest Mathgraig",
+          "role": "Steuerfrau",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/nest-mathgraig.png",
+          "characterId": ""
+        },
+        {
+          "name": "Bethan Prys",
+          "role": "Schiffskaplanin",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/bethan-prys.png",
+          "characterId": ""
+        },
+        {
+          "name": "Mabli Morgwynt",
+          "role": "Bootsfrau",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png",
+          "characterId": ""
+        },
+        {
+          "name": "Jenya Eirth",
+          "role": "Navigatorin",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/jenya-eirth.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Angharad Morglan",
+          "role": "Quartiermeisterin",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/angharad-morglan.png",
+          "characterId": ""
+        },
+        {
+          "name": "Ffion Bowen",
+          "role": "Schiffszimmerfrau",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/ffion-bowen.png",
+          "characterId": ""
+        },
+        {
+          "name": "Nerys Bevan",
+          "role": "Feldscherin",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/nerys-bevan.png",
+          "characterId": ""
+        },
+        {
+          "name": "Lowri Arian",
+          "role": "Schiffsmeierin",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/lowri-arian.png",
+          "characterId": ""
+        },
+        {
+          "name": "Awen Dyger",
+          "role": "Schiffsbardin",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/awen-dyger.png",
+          "characterId": ""
+        },
+        {
+          "name": "Sigrid Hirschhorn",
+          "role": "Wachmeisterin",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/sigrid-hirschhorn.png",
+          "characterId": ""
+        },
+        {
+          "name": "Arianrhod Cwingod",
+          "role": "Ritter zur See",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-cwingod/updated-2026-10-08/arianrhod-cwingod.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Eira Beryn",
+          "role": "Knappin zur See",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/eirlys-beryn.png",
+          "characterId": ""
+        },
+        {
+          "name": "Una Dyfrgi",
+          "role": "Knappin zur See",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/una-dyfrgi.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Meleri Penry",
+          "role": "Schreiberin & Adjutantin",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/meleri-penry.png",
+          "characterId": ""
+        },
+        {
+          "name": "Tesni Parry",
+          "role": "Schiffsköchin",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/tesni-parry.png",
+          "characterId": ""
+        }
+      ]
+    },
+    {
+      "id": "seebaer",
+      "source": "rhydians-schiffsmannschaft",
+      "animals": [
+        "Bootsmops",
+        "Admiral Krümel"
+      ],
+      "members": [
+        {
+          "name": "Rhydian Arth",
+          "role": "Schiffskapitän",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-arth/rhydian-arth.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Ianto Pawen",
+          "role": "Erster Maat",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-pawen/ianto-pawen.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Gwylim Arth",
+          "role": "Zweiter Maat",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-arth/gwylim-arth.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Uwchric Mathgraig",
+          "role": "Steuermann",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/uwchric-mathgraig-v2.png",
+          "characterId": ""
+        },
+        {
+          "name": "Oenric Prys",
+          "role": "Schiffskaplan",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/oenric-prys.png",
+          "characterId": ""
+        },
+        {
+          "name": "Helban Morgwynt",
+          "role": "Bootsmann",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/helban-morgwynt.png",
+          "characterId": ""
+        },
+        {
+          "name": "Saithric Derynwal",
+          "role": "Navigator",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/saithric-derynwal.png",
+          "characterId": ""
+        },
+        {
+          "name": "Saithar Morglan",
+          "role": "Quartiermeister",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/saithar-morglan-v2.png",
+          "characterId": ""
+        },
+        {
+          "name": "Håkon Graufels",
+          "role": "Waffenmeister",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/hakon-graufels.png",
+          "characterId": ""
+        },
+        {
+          "name": "Thalan Bowen",
+          "role": "Schiffszimmermann",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/thalan-bowen-v2.png",
+          "characterId": ""
+        },
+        {
+          "name": "Neddwyn Bevan",
+          "role": "Feldscher",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/neddwyn-bevan.png",
+          "characterId": ""
+        },
+        {
+          "name": "Perwyn Neddeth",
+          "role": "Schiffsmeier",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/perwyn-neddeth-v3.png",
+          "characterId": ""
+        },
+        {
+          "name": "Iwrban Dyger",
+          "role": "Schiffsmusikant",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/iwrban-dyger.png",
+          "characterId": ""
+        },
+        {
+          "name": "Leif Nebelkind",
+          "role": "Ausguck",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/leif-nebelkind.png",
+          "characterId": ""
+        },
+        {
+          "name": "Bjarne Rotsträhne",
+          "role": "Segelmeister",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/bjarne-rotstraehne.png",
+          "characterId": ""
+        },
+        {
+          "name": "Gwaeden Beryn",
+          "role": "Wachmeister",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/gwaeden-beryn.png",
+          "characterId": ""
+        },
+        {
+          "name": "Llew Dyfrgi",
+          "role": "Ritter zur See",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-dyfrgi/llew-dyfrgi.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Unig Unigol",
+          "role": "Ritter zur See",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-unigol/unig-unigol.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Padrig Eirth",
+          "role": "Ritter zur See",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-eirth/padrig-eirth.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Barry Dianc",
+          "role": "Ritter zur See",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-dianc/barry-dianc.png",
+          "characterId": ""
+        },
+        {
+          "name": "Clinoch Cwingod",
+          "role": "Ritter zur See",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-cwingod/clinoch-cwingod.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Cadyn Morgwynt",
+          "role": "Knappe zur See",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/cadyn-morgwynt-v2.png",
+          "characterId": ""
+        },
+        {
+          "name": "Maelban Penry",
+          "role": "Schreiber / Adjutant",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/maelban-penry.png",
+          "characterId": ""
+        },
+        {
+          "name": "Ellor Parry",
+          "role": "Schiffskoch",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/ellor-parry.png",
+          "characterId": ""
+        },
+        {
+          "name": "Ketil Rabenzorn",
+          "role": "Proviantmeister",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/ketil-rabenzorn.png",
+          "characterId": ""
+        },
+        {
+          "name": "Gwaedric Gwernhelyd",
+          "role": "Kalfaterer",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/gwaedric-gwernhelyd.png",
+          "characterId": ""
+        },
+        {
+          "name": "Cyror Cledrann",
+          "role": "Reepschläger / Seiler",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/cyror-cledrann.png",
+          "characterId": ""
+        },
+        {
+          "name": "Pereth Halenwych",
+          "role": "Vorratsgehilfe",
+          "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/pereth-halenwych.png",
+          "characterId": ""
+        }
+      ]
+    },
+    {
+      "id": "arians-schiff",
+      "source": "modul-1782120382311",
+      "animals": [],
+      "members": [
+        {
+          "name": "Arian Saethwyr",
+          "role": "Schiffskapitänin",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-saethwyr/arian-saethwyr.jpg",
+          "characterId": "bFUmD1snc4TSIGLRPuSx"
+        },
+        {
+          "name": "Elidyr Gorwel",
+          "role": "Ritter und Navigator",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Gethin Tymestl",
+          "role": "Ritter zur See",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg",
+          "characterId": ""
+        },
+        {
+          "name": "Nerys Macrell",
+          "role": "Bordposten offen",
+          "portrait": "/Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg",
+          "characterId": "person--haus-macrell--nerys-macrell"
+        }
+      ]
+    }
+  ]
+}

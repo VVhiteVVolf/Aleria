@@ -162,6 +162,16 @@ document.addEventListener('keydown', event => {
   }
 
   if (isModalTypingTarget(event.target) || event.target?.closest?.('[data-modal-menu], [role="separator"]')) return;
+  if (event.target?.matches?.('.session-art-gallery [data-portrait-tab]') && ['ArrowRight', 'ArrowLeft'].includes(event.key)) {
+    event.preventDefault();
+    const tab = event.target;
+    const next = event.key === 'ArrowRight'
+      ? tab.nextElementSibling || tab.parentElement.firstElementChild
+      : tab.previousElementSibling || tab.parentElement.lastElementChild;
+    next.focus();
+    next.click();
+    return;
+  }
   if (event.key === 'ArrowRight') flipPage(1);
   if (event.key === 'ArrowLeft') flipPage(-1);
 });

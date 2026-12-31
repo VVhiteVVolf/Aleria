@@ -18,7 +18,7 @@ const AleriaArchiveSectionIcons = (() => {
     const geographyTab = AleriaArchiveRegisterSplit.getGeographyTab(tab);
     const area = sanitizeImageSrc(globalThis.AleriaGwynthorGeography?.sidebarSectionIcon?.(node?.path, geographyTab));
     if (area) return area;
-    const explicit = sanitizeImageSrc(node?.section?.iconUrl || '');
+    const explicit = sanitizeImageSrc(archiveThumbnailUrl(node?.section?.iconUrl || ''));
     if (explicit) return explicit;
     const context = byContext.find(([pattern]) => pattern.test(label));
     if (context) return sanitizeImageSrc(pin(context[1]));

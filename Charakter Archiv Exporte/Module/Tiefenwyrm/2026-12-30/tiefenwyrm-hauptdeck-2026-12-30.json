@@ -1,0 +1,151 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-30T18:30:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Tiefenwyrm",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Tiefenwyrm"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "desc": "Sir Idwal Draigs schwere Kriegskogge aus Gwynthor.",
+      "entries": []
+    },
+    "entry": {
+      "id": "tiefenwyrm-hauptdeck",
+      "title": "Oberdeck",
+      "subtitle": "Vom Fallreep bis ins Krähennest",
+      "type": "Schiff",
+      "category": "Tiefenwyrm",
+      "image": "./assets/tiefenwyrm/scenes/hauptmast-v2.png",
+      "previewImage": "./modules/archive/thumbnails/tiefenwyrm-icons-sidebar-hauptdeck-v1.webp",
+      "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+      "stamp": "Tiefenwyrm",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Auf dem offenen Deck",
+          "commentThreadKey": "hauptmast",
+          "sessionPage": true,
+          "image": "./assets/tiefenwyrm/scenes/hauptmast-v2.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Vom Krähennest aus ist vor den Klippen ein heller Fleck zu sehen. Mal verschwindet er in der Gischt, mal scheint er sich gegen den Wind zu bewegen. Unten am Großmast sieht man von alledem noch nichts.</p><p>Ein Ruf von oben erreicht die Wache an der Ankerwinde ebenso gut wie den Steuermann an der Pinne. Am Fallreep schlägt die Leiter gegen die Bordwand. Wer von dort in die Jolle steigen will, braucht beide Hände frei.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Trevor Gwyvern, Talon Trydar, Cederic Chwedonol, Rhodri Aelmor, Cenric Scandyn, Ifor Beryn, Idwal Draig</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Atrevors-kammer\">Trevors Kammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awachkammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Verbandsplatz</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Proviant und Segellast</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+          "sessionLocation": "Tiefenwyrm · Oberdeck · Auf dem offenen Deck",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Auf dem offenen Deck",
+          "sessionEmptyText": "Was ruft der Ausguck, und wer antwortet ihm vom Deck?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "imageTabLabel": "Großmast",
+          "imageTabs": [
+            {
+              "label": "Krähennest",
+              "image": "./assets/tiefenwyrm/scenes/kraehennest-v2.png"
+            },
+            {
+              "label": "Steuerstand",
+              "image": "./assets/tiefenwyrm/scenes/pinne-v2.png"
+            },
+            {
+              "label": "Fallreep",
+              "image": "./assets/tiefenwyrm/scenes/beiboot-v2.png"
+            }
+          ],
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "tiefenwyrm--sindre-brandstolz",
+              "role": "Bootsmann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "0Sku8euk5jhlWebdsskI",
+              "role": "Erster Maat"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "UGyqVN0iIIHlrLeQaMT6",
+              "role": "Knappe zur See"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "03d4RFlsrtZmobcmryW5",
+              "role": "Zweiter Maat"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-aelmor--rhodri-aelmor",
+              "role": "Wachmeister"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "Dud4fyF7ds8veV555aq3",
+              "role": "Ausguck auf dem Krähennest"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-beryn--ifor-beryn",
+              "role": "Steuermann"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "kJss0DGF1RLuVrrVCBQT",
+              "role": "Schiffskapitän"
+            }
+          ],
+          "sessionCast": [
+            "tiefenwyrm--sindre-brandstolz",
+            "0Sku8euk5jhlWebdsskI",
+            "UGyqVN0iIIHlrLeQaMT6",
+            "03d4RFlsrtZmobcmryW5",
+            "person--haus-aelmor--rhodri-aelmor",
+            "Dud4fyF7ds8veV555aq3",
+            "person--haus-beryn--ifor-beryn",
+            "kJss0DGF1RLuVrrVCBQT"
+          ],
+          "enableComments": true,
+          "sessionHint": "Was ruft der Ausguck, und wer antwortet ihm vom Deck?"
+        }
+      ],
+      "commentThreadAliases": [
+        {
+          "from": "tiefenwyrm-hauptdeck::session:beiboot",
+          "to": "tiefenwyrm-hauptdeck::session:hauptmast"
+        },
+        {
+          "from": "tiefenwyrm-hauptdeck::session:kraehennest",
+          "to": "tiefenwyrm-hauptdeck::session:hauptmast"
+        },
+        {
+          "from": "tiefenwyrm-vorderkastell::session:bug",
+          "to": "tiefenwyrm-hauptdeck::session:hauptmast"
+        },
+        {
+          "from": "tiefenwyrm-achterkastell::session:pinne",
+          "to": "tiefenwyrm-hauptdeck::session:hauptmast"
+        }
+      ]
+    }
+  }
+}

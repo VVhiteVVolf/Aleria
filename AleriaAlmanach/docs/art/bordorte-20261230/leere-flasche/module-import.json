@@ -1,0 +1,1429 @@
+{
+  "type": "aleria-module-store",
+  "version": 1,
+  "customSections": [
+    {
+      "key": "Mobile Orte",
+      "path": [
+        "Mobile Orte"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "./modules/archive/thumbnails/tiefenwyrm-icons-mobile-orte-v1.webp",
+      "desc": "Schauplätze, die mit ihren Bewohnern reisen.",
+      "entries": []
+    },
+    {
+      "key": "Schiff",
+      "path": [
+        "Mobile Orte",
+        "Schiff"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "./modules/archive/thumbnails/weltpfade-schiffe.webp",
+      "desc": "An Bord der Schiffe Alerias.",
+      "entries": []
+    },
+    {
+      "key": "Die Leere Flasche",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Die Leere Flasche"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+      "desc": "Lady Lynne Arths schwere Kriegskogge aus Talgarth.",
+      "entries": [
+        {
+          "schemaVersion": 1,
+          "id": "leere-flasche",
+          "title": "Die Leere Flasche · Schiffsbuch",
+          "subtitle": "Deckplan, Quartiere und Mannschaft",
+          "type": "Schiff",
+          "category": "Schwere Kriegskogge",
+          "stamp": "Haus Arth · Heimathafen Talgarth",
+          "image": "./assets/bordorte/scenes/leere-flasche-v2.png",
+          "symbol": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": false,
+          "pages": [
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Deckplan",
+              "commentThreadKey": "deckplan",
+              "enableComments": false,
+              "image": "./assets/bordorte/scenes/leere-flasche-v2.png",
+              "imageWidth": 41,
+              "imageTall": true,
+              "imageFit": "cover",
+              "imagePosition": "center 62%",
+              "description": "Über den hellen Segeln der <strong>Leeren Flasche</strong> flattert ein grüner Wimpel. Die Kogge lief in der Werft der Familie Bowen vom Stapel. Von Talgarth aus begleitet Lynne Gesandte durch die Klaueninseln und jagt die Plünderer, die sich zwischen den Felsen verstecken. Zur Taufe hatte ihr Zwillingsbruder Rhydian bereits den ganzen Whisky ausgetrunken. Als Lynne die Flasche über der Reling umdrehte, hörte der halbe Hafen, wie das Schiff fortan heißen sollte.",
+              "stats": [
+                [
+                  "Kapitänin",
+                  "Lady Lynne Arth"
+                ],
+                [
+                  "Feste Kojen",
+                  "50"
+                ],
+                [
+                  "Reserve",
+                  "10 Hängematten"
+                ]
+              ],
+              "sceneBlocks": [
+                {
+                  "type": "intro",
+                  "text": "<strong>Oberdeck</strong><p>An der Pforte zur Jolle hört man die Rufe aus dem Krähennest. Am Großmast öffnen sich die Luken zu Logis und Stauraum.</p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a></p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong>Kajüten und Kartenstube</strong><p>Unter dem Achterkastell liegen drei Türen nebeneinander. In der Kartenstube kann eine Gesandtschaft ungestört warten.</p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akajuete\">Lynnes Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Amaate\">Kammer der Maate</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akartenstube\">Kartenstube und Gesandtenzimmer</a></p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong>Zwischendeck</strong><p>Vom Logis gehen Türen zur Wache, zur Kombüse und zu Nerys’ Heilkammer ab. Die vordere Treppe mündet unter der Back.</p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Aheilkammer\">Nerys’ Heilkammer</a></p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong>Unterraum</strong><p>Unter der großen Luke liegen die Vorräte und Ffions Werkzeug. Eine kurze Leiter führt tiefer zum Pumpenstock.</p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche-unterraum&amp;thread=leere-flasche-unterraum%3A%3Asession%3Aproviant\">Vorräte und Werkbank</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-unterraum&amp;thread=leere-flasche-unterraum%3A%3Asession%3Abilge\">Bilge und Lenzpumpe</a></p>"
+                }
+              ]
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Kojenplan",
+              "commentThreadKey": "kojenplan",
+              "enableComments": false,
+              "image": "./assets/bordorte/scenes/leere-flasche-logis-v1.png",
+              "imageWidth": 32,
+              "imageTall": true,
+              "imageFit": "cover",
+              "imagePosition": "center",
+              "description": "Cerys und Telyn wechseln sich mit der Wache ab. Wer von Deck herunterkommt, lässt die nassen Sachen am Niedergang. Beim Essen bleibt der Weg zur Heilkammer frei, selbst wenn Nuppi ihn für einen guten Schlafplatz hält. Sir Schmusefuß findet auch bei voller Besetzung noch einen weichen Platz.",
+              "stats": [
+                [
+                  "Feste Kojen",
+                  "50"
+                ],
+                [
+                  "Reserve",
+                  "10 Hängematten"
+                ],
+                [
+                  "Plätze insgesamt",
+                  "60"
+                ]
+              ],
+              "sceneBlocks": [
+                {
+                  "type": "intro",
+                  "text": "<strong><a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akajuete\">Lynnes Kajüte</a> · 1 Koje</strong><p>Lady Lynne Arth</p><p>Die Tür lässt sich von innen verriegeln. Für eine vertrauliche Unterredung mit Gästen genügt der Platz am Fenster.</p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong><a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Amaate\">Kammer der Maate</a> · 2 Kojen</strong><p>Cerys Blodyn, Telyn Diafol</p><p>Die beiden Maate teilen sich die Kammer neben Lynne. Die untere Koje liegt gleich am Aufgang.</p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong><a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akammer\">Wachkammer</a> · 8 Kojen</strong><p>Sigrid Hirschhorn, Arianrhod Cwingod, Eira Beryn, Una Dyfrgi, Mabli Morgwynt, Nest Mathgraig</p><p>Die Wache und die beiden Knappinnen sind von hier aus mit wenigen Schritten bei den Waffen. Zwei Kojen bleiben für weitere Wachleute.</p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong><a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · 39 Kojen und 10 Hängematten</strong><p>Bethan Prys, Jenya Eirth, Angharad Morglan, Ffion Bowen, Nerys Bevan, Lowri Arian, Awen Dyger, Meleri Penry, Tesni Parry</p><p>Im Logis teilen sich Cenyri und Vennyri die Backen. Bei voller Fahrt hängen nach dem Abräumen zehn weitere Hängematten über den Tischen.</p>"
+                }
+              ]
+            },
+            {
+              "schemaVersion": 1,
+              "commentThreadKey": "mannschaft",
+              "image": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/leere-flasche.png",
+              "pageTitle": "Hierarchie der Mannschaft",
+              "hierarchyPage": true,
+              "hierarchy": {
+                "layoutMode": "vertical",
+                "treeDisplayMode": "tabs",
+                "cardFontScale": 92,
+                "portraitScale": 100,
+                "chartScale": 83,
+                "eyebrow": "Hierarchie",
+                "subtitle": "Die Schiffsmannschaft",
+                "centerLabel": "Aufbau der Besatzung",
+                "emblem": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+                "sideImage": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/leere-flasche.png",
+                "organizationTitle": "Die Besatzung der Leeren Flasche",
+                "motto": "Talgarth · Klaueninseln",
+                "description": "Sämtliche leitenden Posten werden von Frauen bekleidet. Lynne wählte ihre Offizierinnen und Meisterinnen nach Befähigung und Vertrauen. Die übrige Mannschaft ist gemischt, mit einer deutlichen Mehrheit an Frauen; Cenyri und Vennyri dienen Seite an Seite.",
+                "detailsTitle": "Schiff und Mannschaft",
+                "details": [
+                  {
+                    "icon": "",
+                    "label": "Heimathafen",
+                    "value": "Talgarth, Klaueninseln"
+                  },
+                  {
+                    "icon": "",
+                    "label": "Zugehörigkeit",
+                    "value": "Haus Arth"
+                  },
+                  {
+                    "icon": "",
+                    "label": "Besatzung",
+                    "value": "50–60 Personen"
+                  }
+                ],
+                "quoteLabel": "Bei der Schiffstaufe",
+                "quote": "„Leere Flasche!“",
+                "chartTitle": "Hierarchie der Leeren Flasche",
+                "chartIntro": "Lady Lynne Arth führt das Schiff. Cerys Blodyn und Telyn Diafol setzen als Maate ihre Befehle um; die Meisterinnen verantworten ihre jeweiligen Fachbereiche. Die Register zeigen Führung, Kämpfer und Ausbildung sowie die weitere Besatzung mit Bordtieren und Hauswappen.",
+                "trees": [
+                  {
+                    "id": "aufbau",
+                    "parentTreeId": "",
+                    "label": "Führung",
+                    "levels": [
+                      {
+                        "label": "Kommando",
+                        "nodes": [
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/lynne-arth.jpg",
+                            "title": "Schiffskapitänin",
+                            "subtitle": "Lady Lynne Arth",
+                            "text": "Führt die Leere Flasche und trägt die Verantwortung für Schiff, Besatzung und Auftrag. Sie wählt ihre Offizierinnen und Meisterinnen nach Befähigung und Vertrauen."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Maate",
+                        "nodes": [
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/cerys-blodyn.png",
+                            "title": "Erster Maat",
+                            "subtitle": "Cerys Blodyn",
+                            "text": "Lynnes Stellvertreterin; setzt ihre Befehle im täglichen Schiffsbetrieb um. Gebürtige Vennyri, deren Familie nach dem Untergang Vennyrs auf den Klaueninseln eine neue Heimat fand."
+                          },
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/telyn-diafol.jpg",
+                            "title": "Zweiter Maat",
+                            "subtitle": "Telyn Diafol",
+                            "text": "Unterstützt den Ersten Maat, beaufsichtigt die Wachen und übernimmt dessen Aufgaben bei Bedarf. Gebürtige Vennyri, deren Familie nach dem Untergang Vennyrs auf den Klaueninseln eine neue Heimat fand."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Kurs und Seelsorge",
+                        "nodes": [
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/nest-mathgraig.png",
+                            "title": "Steuerfrau",
+                            "subtitle": "Nest Mathgraig",
+                            "text": "<strong>35–38 Jahre.</strong> Stammt aus dem Bürgerhaus Mathgraig, das eng mit dem Hafen verbunden ist. Sehr erfahrene Seefahrerin und Waffenknecht; besonders bei schwerer See souverän am Ruder. Seit ihrer Jugend mit dem maritimen Umfeld vertraut.<br><br><a href=\"/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-mathgraig.png\">Wappen Haus Mathgraig</a><br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-mathgraig&amp;person=nest-mathgraig&amp;mode=view\">Familienakte: Haus Mathgraig</a>"
+                          },
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/bethan-prys.png",
+                            "title": "Schiffskaplanin",
+                            "subtitle": "Bethan Prys",
+                            "text": "<strong>39 Jahre.</strong> Geistliche Baldrans; fröhlich, trinkfest und mit einer Narbe über einem Auge. Ihre Bürgerfamilie Prys führt eine große Taverne in Talgarth. Sie lernte an der dortigen Kathedrale Baldrans und übernimmt an Bord die Seelsorge sowie celestiale und infernale Themen.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-prys&amp;person=bethan-prys&amp;mode=view\">Familienakte: Haus Prys</a>"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Deck, Navigation, Vorräte und Waffen",
+                        "nodes": [
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png",
+                            "title": "Bootsfrau",
+                            "subtitle": "Mabli Morgwynt",
+                            "text": "<strong>28–29 Jahre.</strong> Patent, seefest und energisch; aus dem Ritterhaus Morgwynt. Leitet die Decksmannschaft und sorgt für Schiff, Takelage und Ausrüstung. Ihre Knappin Una Dyfrgi ist ebenfalls an Bord.<br><br><a href=\"/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-morgwynt.png\">Wappen Haus Morgwynt</a><br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-morgwynt&amp;person=mabli-morgwynt&amp;mode=view\">Familienakte: Haus Morgwynt</a>"
+                          },
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/jenya-eirth.jpg",
+                            "title": "Navigatorin",
+                            "subtitle": "Jenya Eirth",
+                            "text": "<strong>18 Jahre.</strong> Bestimmt anhand von Karten, Sternen und Landmarken den sichersten Kurs. Faszinierend gut in ihrem Beruf. Ihr Eisbär Nuppi begleitet sie an Bord."
+                          },
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/angharad-morglan.png",
+                            "title": "Quartiermeisterin",
+                            "subtitle": "Angharad Morglan",
+                            "text": "<strong>58 Jahre.</strong> Verwaltet Vorräte, Ausrüstung und Lagerbestände. Gehört zur alten Fischerfamilie Morglan und diente bereits unter Run. Mag es nicht, wenn man sie „Großmütterchen“ nennt – was an Bord trotzdem alle tun.<br><br><a href=\"/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-morglan.png\">Wappen Haus Morglan</a><br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-morglan&amp;person=angharad-morglan&amp;mode=view\">Familienakte: Haus Morglan</a>"
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Waffenmeisterin",
+                            "subtitle": "Nicht benannt",
+                            "text": "Verantwortet Waffen, Rüstungen und die Ausbildung der Waffenknechte im Kampf."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Meisterinnen",
+                        "nodes": [
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/ffion-bowen.png",
+                            "title": "Schiffszimmerfrau",
+                            "subtitle": "Ffion Bowen",
+                            "text": "<strong>25 Jahre.</strong> Handwerkerin aus der bürgerlichen Familienwerft, in der die Leere Flasche gebaut wurde. Patent, kräftig und durchaus in der Lage, sich zu prügeln. Repariert Schäden und hält Rumpf, Masten und Deck seetüchtig.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-bowen&amp;person=ffion-bowen&amp;mode=view\">Familienakte: Haus Bowen</a>"
+                          },
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/nerys-bevan.png",
+                            "title": "Feldscherin",
+                            "subtitle": "Nerys Bevan",
+                            "text": "<strong>30 Jahre.</strong> Braunhaarig mit grünen Augen. Versorgt Verwundete und Kranke, mischt Arzneien und wacht über die Gesundheit der Besatzung. Ihre alkoholische „Medizin“ hat sie praktischerweise immer dabei.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-bevan&amp;person=nerys-bevan&amp;mode=view\">Familienakte: Haus Bevan</a>"
+                          },
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/lowri-arian.png",
+                            "title": "Schiffsmeierin",
+                            "subtitle": "Lowri Arian",
+                            "text": "<strong>30 Jahre.</strong> Verwaltet Schiffskasse, Sold und wertvolle Güter sowie die wirtschaftlichen Belange des Schiffes. Kontrolliert und zuverlässig – bis Alkohol ins Spiel kommt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-arian&amp;person=lowri-arian&amp;mode=view\">Familienakte: Haus Arian</a>"
+                          },
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/awen-dyger.png",
+                            "title": "Schiffsbardin",
+                            "subtitle": "Awen Dyger",
+                            "text": "<strong>25 Jahre.</strong> Rothaarig, lebenslustig und ständig etwas blau. Kümmert sich stark um die Mannschaft und sorgt mit Satire, Musik, Lyrik und Schabernack für Stimmung. Spielt Schifferklavier statt Laute.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-dyger&amp;person=awen-dyger&amp;mode=view\">Familienakte: Haus Dyger</a>"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Ausguck",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Ausguck auf dem Krähennest",
+                            "subtitle": "Nicht benannt",
+                            "text": "Der Ausguck auf dem Krähennest ist die exponierte Position des ersten Spähers im höchsten Mastkorb eines Schiffes, der als wichtigstes Frühwarnsystem Gefahren, Land oder andere Boote rechtzeitig am Horizont erspäht"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Segel und Bordwache",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Segelmeisterin",
+                            "subtitle": "Nicht benannt",
+                            "text": "Beaufsichtigt Segel und Takelage und führt die Matrosen bei allen Segelmanövern.<br>"
+                          },
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/sigrid-hirschhorn.png",
+                            "title": "Wachmeisterin",
+                            "subtitle": "Sigrid Hirschhorn",
+                            "text": "<strong>28 Jahre.</strong> Stammt aus Ivarsheim. Kräftig, wachsam und im Dienst diszipliniert; außerhalb des Dienstes dem Alkohol zugetan. Befehligt die Bordwachen und verantwortet Sicherheit, Ordnung und Verteidigung an Bord.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-hirschhorn&amp;person=sigrid-hirschhorn&amp;mode=view\">Familienakte: Haus Hirschhorn</a>"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "ausbildung",
+                    "parentTreeId": "",
+                    "label": "Kämpfer",
+                    "levels": [
+                      {
+                        "label": "Ritter zur See",
+                        "nodes": [
+                          {
+                            "portrait": "/Stammbäume/assets/images/portraits/haus-cwingod/updated-2026-10-08/arianrhod-cwingod.jpg",
+                            "title": "Ritter zur See",
+                            "subtitle": "Arianrhod Cwingod",
+                            "text": "Frischgebackene Ritterin. Sie ist seit kurzem an Bord."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Ritter zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erfahrene Seekrieger adliger Herkunft, die Offiziersaufgaben übernehmen und im Kampf als Vorbilder der Besatzung dienen."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Ritter zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erfahrene Seekrieger adliger Herkunft, die Offiziersaufgaben übernehmen und im Kampf als Vorbilder der Besatzung dienen."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Ritter zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erfahrene Seekrieger adliger Herkunft, die Offiziersaufgaben übernehmen und im Kampf als Vorbilder der Besatzung dienen."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Waffenknechte",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Waffenknecht zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Bewaffnete Berufskrieger, die Bordwachen stellen, Entergefechte führen und den Rittern im Kampf zur Seite stehen.<br><br><br>Die bewaffnete Besatzung untersteht im Wachdienst Sigrid Hirschhorn. Bei einer Schlacht werden Pagen und Verwaltungsarbeiter durch Waffenknechte ersetzt."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Waffenknecht zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Bewaffnete Berufskrieger, die Bordwachen stellen, Entergefechte führen und den Rittern im Kampf zur Seite stehen.<br>"
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Waffenknecht zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Bewaffnete Berufskrieger, die Bordwachen stellen, Entergefechte führen und den Rittern im Kampf zur Seite stehen.<br>"
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Waffenknecht zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Bewaffnete Berufskrieger, die Bordwachen stellen, Entergefechte führen und den Rittern im Kampf zur Seite stehen.<br>"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Knappinnen zur See",
+                        "nodes": [
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/eirlys-beryn.png",
+                            "title": "Knappin zur See",
+                            "subtitle": "Eira Beryn",
+                            "text": "<strong>14 Jahre.</strong> Lynnes persönliche Knappin, noch recht frisch im Knappendienst. Wild, frech und neugierig; dunkelbraunes Haar und ein rotes Piratenkopftuch.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-beryn&amp;person=eirlys-beryn&amp;mode=view\">Familienakte: Haus Beryn</a><br><br>Tochter von Owain Beryn und Mared; Nichte Ifor Beryns."
+                          },
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/una-dyfrgi.jpg",
+                            "title": "Knappin zur See",
+                            "subtitle": "Una Dyfrgi",
+                            "text": "<strong>16 Jahre.</strong> Knappin von Mabli Morgwynt. Frech, temperamentvoll und selbstbewusst; in ihrer Ausbildung bereits etwas weiter als Eira, die sie gern zu Blödsinn anstiftet."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Knappin zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Junge Adlige oder angehende Ritter, die einem Ritter zur See dienen und auf See wie im Kampf auf ihre spätere Erhebung vorbereitet werden."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Knappin zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Junge Adlige oder angehende Ritter, die einem Ritter zur See dienen und auf See wie im Kampf auf ihre spätere Erhebung vorbereitet werden."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Page zur See",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Page zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Die jüngsten Angehörigen der Schiffsmannschaft, die grundlegende seemännische, höfische und ritterliche Fertigkeiten erlernen und den Knappen und Rittern zu Diensten stehen.<br><br>Gehören außerhalb einer Schlacht zur Besatzung. Insgesamt dient auf der Leeren Flasche eine Mannschaft von 50 bis 60 Personen."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Page zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Die jüngsten Angehörigen der Schiffsmannschaft, die grundlegende seemännische, höfische und ritterliche Fertigkeiten erlernen und den Knappen und Rittern zu Diensten stehen."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Page zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Die jüngsten Angehörigen der Schiffsmannschaft, die grundlegende seemännische, höfische und ritterliche Fertigkeiten erlernen und den Knappen und Rittern zu Diensten stehen."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Page zur See",
+                            "subtitle": "Nicht benannt",
+                            "text": "Die jüngsten Angehörigen der Schiffsmannschaft, die grundlegende seemännische, höfische und ritterliche Fertigkeiten erlernen und den Knappen und Rittern zu Diensten stehen."
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "besatzung",
+                    "parentTreeId": "",
+                    "label": "Besatzung",
+                    "levels": [
+                      {
+                        "label": "Verwaltung",
+                        "nodes": [
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/meleri-penry.png",
+                            "title": "Schreiberin & Adjutantin",
+                            "subtitle": "Meleri Penry",
+                            "text": "<strong>28 Jahre.</strong> Enkelin des Vogtes der Arth aus dem Bürgerhaus Penry und Lynnes persönliche Zofe. Hellbraunes, schulterlanges Haar; höfisch, organisiert und trocken-humorig. Führt Logbücher, Karten, Berichte und Korrespondenz und verwaltet praktisch Lynnes Leben.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-penry&amp;person=meleri-penry&amp;mode=view\">Familienakte: Haus Penry</a>"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Versorgung",
+                        "nodes": [
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/tesni-parry.png",
+                            "title": "Schiffsköchin",
+                            "subtitle": "Tesni Parry",
+                            "text": "<strong>29 Jahre.</strong> Tochter der Köchin von Haus Arth. Hervorragende Köchin; frech, kokett, selbstbewusst und bewusst freizügig. Bereitet die Mahlzeiten zu und versorgt die Besatzung auch auf langen Fahrten.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-parry&amp;person=tesni-parry&amp;mode=view\">Familienakte: Haus Parry</a>"
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Proviantmeisterin",
+                            "subtitle": "Nicht benannt",
+                            "text": "Verwaltet Lebensmittel, Trinkwasser und Verbrauchsgüter und überwacht deren Ausgabe."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Handwerk",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Seiler & Handwerker",
+                            "subtitle": "Nicht benannt",
+                            "text": "Kümmern sich um Tauwerk, Segel, Beschläge und sämtliche handwerklichen Arbeiten an Bord.<br>"
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Seiler & Handwerker",
+                            "subtitle": "Nicht benannt",
+                            "text": "Kümmern sich um Tauwerk, Segel, Beschläge und sämtliche handwerklichen Arbeiten an Bord.<br>"
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Seiler & Handwerker",
+                            "subtitle": "Nicht benannt",
+                            "text": "Kümmern sich um Tauwerk, Segel, Beschläge und sämtliche handwerklichen Arbeiten an Bord.<br>"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Gehilfen",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Gehilfe",
+                            "subtitle": "Nicht benannt",
+                            "text": "Unterstützt die Handwerker bei Reparaturen, Wartung und allen anfallenden Arbeiten.<br>"
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Gehilfe",
+                            "subtitle": "Nicht benannt",
+                            "text": "Unterstützt die Handwerker bei Reparaturen, Wartung und allen anfallenden Arbeiten.<br>"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Matrosen",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Altmatrose",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erfahrener Seemann, der Arbeitsgruppen führt und sein Wissen an jüngere Matrosen weitergibt.<br>"
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Altmatrose",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erfahrener Seemann, der Arbeitsgruppen führt und sein Wissen an jüngere Matrosen weitergibt.<br>"
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Altmatrose",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erfahrener Seemann, der Arbeitsgruppen führt und sein Wissen an jüngere Matrosen weitergibt.<br>"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Decksmannschaft",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Matrose",
+                            "subtitle": "Nicht benannt",
+                            "text": "Bildet das Rückgrat der Besatzung und übernimmt alle seemännischen Arbeiten an Deck und in der Takelage.<br><br>Cenyri und Vennyri dienen Seite an Seite. Die übrige Mannschaft ist gemischt, mit einer deutlichen Mehrheit an Frauen. Erfahrene Seeleute und Meisterinnen fuhren bereits unter Sir Parzifal Arth und teilweise unter dessen Vorgängern zur See."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Matrose",
+                            "subtitle": "Nicht benannt",
+                            "text": "Bildet das Rückgrat der Besatzung und übernimmt alle seemännischen Arbeiten an Deck und in der Takelage."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Matrose",
+                            "subtitle": "Nicht benannt",
+                            "text": "Bildet das Rückgrat der Besatzung und übernimmt alle seemännischen Arbeiten an Deck und in der Takelage."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Matrose",
+                            "subtitle": "Nicht benannt",
+                            "text": "Bildet das Rückgrat der Besatzung und übernimmt alle seemännischen Arbeiten an Deck und in der Takelage."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Matrose",
+                            "subtitle": "Nicht benannt",
+                            "text": "Bildet das Rückgrat der Besatzung und übernimmt alle seemännischen Arbeiten an Deck und in der Takelage."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Matrose",
+                            "subtitle": "Nicht benannt",
+                            "text": "Bildet das Rückgrat der Besatzung und übernimmt alle seemännischen Arbeiten an Deck und in der Takelage."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Schiffsjungen",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Schiffsjunge",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erledigt einfache Arbeiten, Botengänge und lernt unter den erfahrenen Seeleuten das Handwerk zur See."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Schiffsjunge",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erledigt einfache Arbeiten, Botengänge und lernt unter den erfahrenen Seeleuten das Handwerk zur See."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Schiffsjunge",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erledigt einfache Arbeiten, Botengänge und lernt unter den erfahrenen Seeleuten das Handwerk zur See."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Schiffsjunge",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erledigt einfache Arbeiten, Botengänge und lernt unter den erfahrenen Seeleuten das Handwerk zur See."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Schiffsjunge",
+                            "subtitle": "Nicht benannt",
+                            "text": "Erledigt einfache Arbeiten, Botengänge und lernt unter den erfahrenen Seeleuten das Handwerk zur See."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Tierische Gesellschaft",
+                        "nodes": [
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/nuppi.jpg",
+                            "title": "Jenyas Eisbär",
+                            "subtitle": "Nuppi",
+                            "text": "Bewacht vor allem die Kombüse und lässt oftmals niemanden hinein, bevor er gefüttert wurde. Hängt viel mit Sir Schmusefuß ab."
+                          },
+                          {
+                            "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/sir-schmusefuss.jpg",
+                            "title": "Bordtier",
+                            "subtitle": "Sir Schmusefuß",
+                            "text": "Wem Sir Schmusefuß gehört, ist nicht ganz klar. Angeblich war er schon von Anfang an auf dem Schiff, weshalb manche ihn Ffions Familie zurechnen. Ffion weiß davon nichts. Vermutlich gehören aber alle Sir Schmusefuß – und nicht umgekehrt."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Häuser an Bord",
+                        "nodes": [
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-mathgraig.png",
+                            "title": "Haus Mathgraig",
+                            "subtitle": "",
+                            "text": "Bürgerhaus der Klaueninseln mit engen Verbindungen zum Hafen.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-mathgraig&amp;mode=view\">Familienakte öffnen</a>"
+                          },
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-prys.png",
+                            "title": "Haus Prys",
+                            "subtitle": "",
+                            "text": "Bürgerfamilie aus Talgarth, die eine große Taverne betreibt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-prys&amp;mode=view\">Familienakte öffnen</a>"
+                          },
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-morgwynt.png",
+                            "title": "Haus Morgwynt",
+                            "subtitle": "",
+                            "text": "Niederes Ritterhaus der Klaueninseln. Mabli Morgwynt dient als Bootsfrau auf Lynne Arths Schiff.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-morgwynt&amp;mode=view\">Familienakte öffnen</a>"
+                          },
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-morglan.png",
+                            "title": "Haus Morglan",
+                            "subtitle": "",
+                            "text": "Alte Fischerfamilie der Klaueninseln. Als bürgerliche Fischerfamilie geführt; ein Adelstitel ist nicht überliefert.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-morglan&amp;mode=view\">Familienakte öffnen</a>"
+                          },
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-bowen.png",
+                            "title": "Haus Bowen",
+                            "subtitle": "",
+                            "text": "Bürgerfamilie aus Talgarth in Sturmklaue mit einer eigenen Werft, in der die Leere Flasche gebaut wurde.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-bowen&amp;mode=view\">Familienakte öffnen</a>"
+                          },
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-bevan.png",
+                            "title": "Haus Bevan",
+                            "subtitle": "",
+                            "text": "Familie Nerys Bevans aus Talgarth in Sturmklaue auf den Klaueninseln. Der Hausrang ist noch nicht belegt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-bevan&amp;mode=view\">Familienakte öffnen</a>"
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Weitere Häuser an Bord",
+                        "nodes": [
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-arian.png",
+                            "title": "Haus Arian",
+                            "subtitle": "",
+                            "text": "Familie Lowri Arians aus Talgarth in Sturmklaue auf den Klaueninseln. Der Hausrang ist noch nicht belegt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-arian&amp;mode=view\">Familienakte öffnen</a>"
+                          },
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Talgarth/Klaueninseln/haus-dyger.png",
+                            "title": "Haus Dyger",
+                            "subtitle": "",
+                            "text": "Niederes Rittergeschlecht aus Talgarth auf den Klaueninseln und direkte Rittervasallen des Hauses Arth. Musikanten und Seefahrer mit einer einfachen Musikantenschule in Talgarth. Angesehene Bardenhäuser wie die Ceirwyn belächeln sie als Säufer und Tavernenschläger. Die Dyger bilden keine Barddwyr aus.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-dyger&amp;mode=view\">Familienakte öffnen</a>"
+                          },
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-hirschhorn.png",
+                            "title": "Haus Hirschhorn",
+                            "subtitle": "",
+                            "text": "Familie Sigrid Hirschhorns, auf Nutzervorgabe Talgarth in Sturmklaue auf den Klaueninseln zugeordnet. Sigrid selbst stammt aus Ivarsheim. Hausrang und eine Umsiedlungsgeschichte sind nicht belegt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-hirschhorn&amp;mode=view\">Familienakte öffnen</a>"
+                          },
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/haus-beryn.png",
+                            "title": "Haus Beryn",
+                            "subtitle": "",
+                            "text": "Kleines niederes Ritterherrenhaus aus Talgarth. Der Stammbaum reicht von Ifor Beryn bis zu seinem Urgroßvater Caradog und gliedert sich unter Madog Beryn in genau drei fortgeführte Männerlinien. Die jüngste Generation der Hauptlinie vertritt Eira Beryn, Tochter Owains und Mareds, Ifors Nichte und Lynne Arths Knappin zur See.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-beryn&amp;person=eirlys-beryn&amp;mode=view\">Eira im Stammbaum öffnen</a>"
+                          },
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-penry.png",
+                            "title": "Haus Penry",
+                            "subtitle": "",
+                            "text": "Bürgerhaus aus Talgarth in Sturmklaue auf den Klaueninseln. Meleri Penry ist eine Enkelin des Vogtes der Arth; der Vogt und Meleris Eltern sind noch nicht namentlich belegt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-penry&amp;mode=view\">Familienakte öffnen</a>"
+                          },
+                          {
+                            "portrait": "/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/revised-2026-10-05/haus-parry.png",
+                            "title": "Haus Parry",
+                            "subtitle": "",
+                            "text": "Familie Tesni Parrys aus Talgarth in Sturmklaue auf den Klaueninseln. Ihre Mutter ist Köchin im Dienst des Hauses Arth. Hausrang und der Name der Mutter sind noch nicht belegt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-parry&amp;mode=view\">Familienakte öffnen</a>"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "levels": [
+                  {
+                    "label": "Kommando",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/lynne-arth.jpg",
+                        "title": "Schiffskapitänin",
+                        "subtitle": "Lady Lynne Arth",
+                        "text": "Führt die Leere Flasche und trägt die Verantwortung für Schiff, Besatzung und Auftrag. Sie wählt ihre Offizierinnen und Meisterinnen nach Befähigung und Vertrauen."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Maate",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/cerys-blodyn.png",
+                        "title": "Erster Maat",
+                        "subtitle": "Cerys Blodyn",
+                        "text": "Lynnes Stellvertreterin; setzt ihre Befehle im täglichen Schiffsbetrieb um. Gebürtige Vennyri, deren Familie nach dem Untergang Vennyrs auf den Klaueninseln eine neue Heimat fand."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/telyn-diafol.jpg",
+                        "title": "Zweiter Maat",
+                        "subtitle": "Telyn Diafol",
+                        "text": "Unterstützt den Ersten Maat, beaufsichtigt die Wachen und übernimmt dessen Aufgaben bei Bedarf. Gebürtige Vennyri, deren Familie nach dem Untergang Vennyrs auf den Klaueninseln eine neue Heimat fand."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Kurs und Seelsorge",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/nest-mathgraig.png",
+                        "title": "Steuerfrau",
+                        "subtitle": "Nest Mathgraig",
+                        "text": "<strong>35–38 Jahre.</strong> Stammt aus dem Bürgerhaus Mathgraig, das eng mit dem Hafen verbunden ist. Sehr erfahrene Seefahrerin und Waffenknecht; besonders bei schwerer See souverän am Ruder. Seit ihrer Jugend mit dem maritimen Umfeld vertraut.<br><br><a href=\"/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-mathgraig.png\">Wappen Haus Mathgraig</a><br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-mathgraig&amp;person=nest-mathgraig&amp;mode=view\">Familienakte: Haus Mathgraig</a>"
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/bethan-prys.png",
+                        "title": "Schiffskaplanin",
+                        "subtitle": "Bethan Prys",
+                        "text": "<strong>39 Jahre.</strong> Geistliche Baldrans; fröhlich, trinkfest und mit einer Narbe über einem Auge. Ihre Bürgerfamilie Prys führt eine große Taverne in Talgarth. Sie lernte an der dortigen Kathedrale Baldrans und übernimmt an Bord die Seelsorge sowie celestiale und infernale Themen.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-prys&amp;person=bethan-prys&amp;mode=view\">Familienakte: Haus Prys</a>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Deck, Navigation, Vorräte und Waffen",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png",
+                        "title": "Bootsfrau",
+                        "subtitle": "Mabli Morgwynt",
+                        "text": "<strong>28–29 Jahre.</strong> Patent, seefest und energisch; aus dem Ritterhaus Morgwynt. Leitet die Decksmannschaft und sorgt für Schiff, Takelage und Ausrüstung. Ihre Knappin Una Dyfrgi ist ebenfalls an Bord.<br><br><a href=\"/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-morgwynt.png\">Wappen Haus Morgwynt</a><br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-morgwynt&amp;person=mabli-morgwynt&amp;mode=view\">Familienakte: Haus Morgwynt</a>"
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/jenya-eirth.jpg",
+                        "title": "Navigatorin",
+                        "subtitle": "Jenya Eirth",
+                        "text": "<strong>18 Jahre.</strong> Bestimmt anhand von Karten, Sternen und Landmarken den sichersten Kurs. Faszinierend gut in ihrem Beruf. Ihr Eisbär Nuppi begleitet sie an Bord."
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/angharad-morglan.png",
+                        "title": "Quartiermeisterin",
+                        "subtitle": "Angharad Morglan",
+                        "text": "<strong>58 Jahre.</strong> Verwaltet Vorräte, Ausrüstung und Lagerbestände. Gehört zur alten Fischerfamilie Morglan und diente bereits unter Run. Mag es nicht, wenn man sie „Großmütterchen“ nennt – was an Bord trotzdem alle tun.<br><br><a href=\"/Stammbäume/assets/images/houses/Klaueninsel/lynne-crew/haus-morglan.png\">Wappen Haus Morglan</a><br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-morglan&amp;person=angharad-morglan&amp;mode=view\">Familienakte: Haus Morglan</a>"
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Waffenmeisterin",
+                        "subtitle": "Nicht benannt",
+                        "text": "Verantwortet Waffen, Rüstungen und die Ausbildung der Waffenknechte im Kampf."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Meisterinnen",
+                    "nodes": [
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/ffion-bowen.png",
+                        "title": "Schiffszimmerfrau",
+                        "subtitle": "Ffion Bowen",
+                        "text": "<strong>25 Jahre.</strong> Handwerkerin aus der bürgerlichen Familienwerft, in der die Leere Flasche gebaut wurde. Patent, kräftig und durchaus in der Lage, sich zu prügeln. Repariert Schäden und hält Rumpf, Masten und Deck seetüchtig.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-bowen&amp;person=ffion-bowen&amp;mode=view\">Familienakte: Haus Bowen</a>"
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/nerys-bevan.png",
+                        "title": "Feldscherin",
+                        "subtitle": "Nerys Bevan",
+                        "text": "<strong>30 Jahre.</strong> Braunhaarig mit grünen Augen. Versorgt Verwundete und Kranke, mischt Arzneien und wacht über die Gesundheit der Besatzung. Ihre alkoholische „Medizin“ hat sie praktischerweise immer dabei.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-bevan&amp;person=nerys-bevan&amp;mode=view\">Familienakte: Haus Bevan</a>"
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/lowri-arian.png",
+                        "title": "Schiffsmeierin",
+                        "subtitle": "Lowri Arian",
+                        "text": "<strong>30 Jahre.</strong> Verwaltet Schiffskasse, Sold und wertvolle Güter sowie die wirtschaftlichen Belange des Schiffes. Kontrolliert und zuverlässig – bis Alkohol ins Spiel kommt.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-arian&amp;person=lowri-arian&amp;mode=view\">Familienakte: Haus Arian</a>"
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/awen-dyger.png",
+                        "title": "Schiffsbardin",
+                        "subtitle": "Awen Dyger",
+                        "text": "<strong>25 Jahre.</strong> Rothaarig, lebenslustig und ständig etwas blau. Kümmert sich stark um die Mannschaft und sorgt mit Satire, Musik, Lyrik und Schabernack für Stimmung. Spielt Schifferklavier statt Laute.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-dyger&amp;person=awen-dyger&amp;mode=view\">Familienakte: Haus Dyger</a>"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Ausguck",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Ausguck auf dem Krähennest",
+                        "subtitle": "Nicht benannt",
+                        "text": "Der Ausguck auf dem Krähennest ist die exponierte Position des ersten Spähers im höchsten Mastkorb eines Schiffes, der als wichtigstes Frühwarnsystem Gefahren, Land oder andere Boote rechtzeitig am Horizont erspäht"
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Segel und Bordwache",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Segelmeisterin",
+                        "subtitle": "Nicht benannt",
+                        "text": "Beaufsichtigt Segel und Takelage und führt die Matrosen bei allen Segelmanövern.<br>"
+                      },
+                      {
+                        "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/sigrid-hirschhorn.png",
+                        "title": "Wachmeisterin",
+                        "subtitle": "Sigrid Hirschhorn",
+                        "text": "<strong>28 Jahre.</strong> Stammt aus Ivarsheim. Kräftig, wachsam und im Dienst diszipliniert; außerhalb des Dienstes dem Alkohol zugetan. Befehligt die Bordwachen und verantwortet Sicherheit, Ordnung und Verteidigung an Bord.<br><br><a href=\"/Stammb%C3%A4ume/Stammbaum.html?family=haus-hirschhorn&amp;person=sigrid-hirschhorn&amp;mode=view\">Familienakte: Haus Hirschhorn</a>"
+                      }
+                    ]
+                  }
+                ],
+                "footerNote": "Die Übersicht umfasst 54 menschliche Stellen; noch nicht namentlich zugeordnete Stellen sind mit „Nicht benannt“ gekennzeichnet. Bei einer Schlacht werden Pagen und Verwaltungsarbeiter durch Waffenknechte ersetzt.",
+                "backLabel": "Zurück zur Übersicht",
+                "printLabel": "Akte drucken"
+              },
+              "enableComments": false
+            }
+          ],
+          "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-leere-flasche-schiffsbuch-v1.webp"
+        },
+        {
+          "id": "leere-flasche-oberdeck",
+          "title": "Oberdeck",
+          "subtitle": "Die Klippen von Talgarth",
+          "type": "Schiff",
+          "category": "Die Leere Flasche",
+          "image": "./assets/bordorte/scenes/leere-flasche-oberdeck-v1.png",
+          "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-leere-flasche-oberdeck-v1.webp",
+          "symbol": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+          "stamp": "Die Leere Flasche",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "schemaVersion": 1,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": true,
+          "sessionCast": [],
+          "sessionCastDetails": [],
+          "pages": [
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Zwischen den Felsnadeln",
+              "commentThreadKey": "oberdeck",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/leere-flasche-oberdeck-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center",
+              "imageTall": true,
+              "sessionIntro": "<p>Der Wind drückt das weiße Segel so weit nach Lee, dass am Steuerstand die letzte Felsnadel dahinter verschwindet. Zwischen zwei Wellen ist vom Krähennest aus eine zweite Brandungslinie zu erkennen.</p><p>Mabli hält die Jolle am Fallreep. Vom Bug bis zur Pinne wartet die Wache auf die nächste Peilung. In dem Augenblick, in dem das Tuch wieder straff steht, hört man über das Wasser einen Pfiff.</p><p><strong>Hier anzutreffen</strong> · Lady Lynne Arth, Cerys Blodyn, Telyn Diafol, Nest Mathgraig, Mabli Morgwynt, Jenya Eirth, Sigrid Hirschhorn, Una Dyfrgi</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akajuete\">Lynnes Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akartenstube\">Kartenstube und Gesandtenzimmer</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-unterraum&amp;thread=leere-flasche-unterraum%3A%3Asession%3Aproviant\">Vorräte und Werkbank</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Amaate\">Kammer der Maate</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+              "sessionLocation": "Die Leere Flasche · Oberdeck · Zwischen den Felsnadeln",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Zwischen den Felsnadeln",
+              "sessionEmptyText": "Wem gilt der Pfiff, und wer kann von oben die Durchfahrt sehen?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "imageTabLabel": "An der Reling",
+              "imageTabs": [
+                {
+                  "label": "Krähennest",
+                  "image": "./assets/bordorte/scenes/leere-flasche-ausguck-v1.png"
+                },
+                {
+                  "label": "Fallreep",
+                  "image": "./assets/bordorte/scenes/leere-flasche-fallreep-v2.png"
+                }
+              ],
+              "sessionGuests": [
+                {
+                  "name": "Lady Lynne Arth",
+                  "role": "Schiffskapitänin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/lynne-arth.jpg"
+                },
+                {
+                  "name": "Cerys Blodyn",
+                  "role": "Erster Maat",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/cerys-blodyn.png"
+                },
+                {
+                  "name": "Telyn Diafol",
+                  "role": "Zweiter Maat",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/telyn-diafol.jpg"
+                },
+                {
+                  "name": "Nest Mathgraig",
+                  "role": "Steuerfrau",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/nest-mathgraig.png"
+                },
+                {
+                  "name": "Mabli Morgwynt",
+                  "role": "Bootsfrau",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png"
+                },
+                {
+                  "name": "Jenya Eirth",
+                  "role": "Navigatorin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/jenya-eirth.jpg"
+                },
+                {
+                  "name": "Sigrid Hirschhorn",
+                  "role": "Wachmeisterin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/sigrid-hirschhorn.png"
+                },
+                {
+                  "name": "Una Dyfrgi",
+                  "role": "Knappin zur See",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/una-dyfrgi.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Wem gilt der Pfiff, und wer kann von oben die Durchfahrt sehen?"
+            }
+          ]
+        },
+        {
+          "id": "leere-flasche-kajueten",
+          "title": "Kajüten und Kartenstube",
+          "subtitle": "Lynne, ihre Maate und die Gesandten",
+          "type": "Schiff",
+          "category": "Die Leere Flasche",
+          "image": "./assets/bordorte/scenes/leere-flasche-kajuete-v1.png",
+          "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-leere-flasche-kajueten-v1.webp",
+          "symbol": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+          "stamp": "Die Leere Flasche",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "schemaVersion": 1,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": true,
+          "sessionCast": [],
+          "sessionCastDetails": [],
+          "pages": [
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Lynnes Kajüte",
+              "commentThreadKey": "kajuete",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/leere-flasche-kajuete-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 39%",
+              "imageTall": true,
+              "sessionIntro": "<p>Die Sonne fällt durch grünes Glas auf Lynnes Schreibbrett. Wenn jemand fragt, was bei der Taufe aus dem Whisky geworden ist, zeigt Meleri wortlos auf die leere Flasche.</p><p>Auf der letzten Seite des Buchs ist noch Platz für eine Zeile. Draußen klopft jemand zweimal, wartet und klopft ein drittes Mal.</p><p><strong>Hier anzutreffen</strong> · Lady Lynne Arth, Meleri Penry, Cerys Blodyn, Eira Beryn</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akartenstube\">Kartenstube und Gesandtenzimmer</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Amaate\">Kammer der Maate</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+              "sessionLocation": "Die Leere Flasche · Kajüten und Kartenstube · Lynnes Kajüte",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Lynnes Kajüte",
+              "sessionEmptyText": "Wer wartet vor der Tür, und darf Meleri beim Gespräch bleiben?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionGuests": [
+                {
+                  "name": "Lady Lynne Arth",
+                  "role": "Schiffskapitänin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/lynne-arth.jpg"
+                },
+                {
+                  "name": "Meleri Penry",
+                  "role": "Schreiberin & Adjutantin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/meleri-penry.png"
+                },
+                {
+                  "name": "Cerys Blodyn",
+                  "role": "Erster Maat",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/cerys-blodyn.png"
+                },
+                {
+                  "name": "Eira Beryn",
+                  "role": "Knappin zur See",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/eirlys-beryn.png"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Wer wartet vor der Tür, und darf Meleri beim Gespräch bleiben?"
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Kammer der Maate",
+              "commentThreadKey": "maate",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/leere-flasche-maate-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center",
+              "imageTall": true,
+              "sessionIntro": "<p>Zwischen zwei übereinanderliegenden Kojen und der verriegelten Tür bleibt gerade genug Platz für den Wachwechsel. Der grüne Gurt am Pfosten schwingt mit jeder Welle gegen die Wand.</p><p>Cerys und Telyn können die meisten Leute am Schritt über ihren Köpfen erkennen. Heute bleibt ein Paar Stiefel genau über der Kammer stehen.</p><p><strong>Hier anzutreffen</strong> · Cerys Blodyn, Telyn Diafol, Mabli Morgwynt</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akajuete\">Lynnes Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+              "sessionLocation": "Die Leere Flasche · Kajüten und Kartenstube · Kammer der Maate",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Kammer der Maate",
+              "sessionEmptyText": "Wessen Schritte fehlen bei der Ablösung?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionGuests": [
+                {
+                  "name": "Cerys Blodyn",
+                  "role": "Erster Maat",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/cerys-blodyn.png"
+                },
+                {
+                  "name": "Telyn Diafol",
+                  "role": "Zweiter Maat",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/telyn-diafol.jpg"
+                },
+                {
+                  "name": "Mabli Morgwynt",
+                  "role": "Bootsfrau",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Wessen Schritte fehlen bei der Ablösung?"
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Kartenstube und Gesandtenzimmer",
+              "commentThreadKey": "kartenstube",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/leere-flasche-kartenstube-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center",
+              "imageTall": true,
+              "sessionIntro": "<p>Ein Glasgewicht hält die Seekarte flach. Je nachdem, wie Jenya es dreht, verschiebt sich der grüne Lichtfleck von einer Bucht in die nächste.</p><p>Auf der Karte liegt ein versiegelter Brief. Die Bucht unter dem Siegel ist der einzige Ort auf der ganzen Insel, an dem die Kogge bei ablaufendem Wasser nicht wenden kann.</p><p><strong>Hier anzutreffen</strong> · Jenya Eirth, Meleri Penry, Lowri Arian, Lady Lynne Arth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akajuete\">Lynnes Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+              "sessionLocation": "Die Leere Flasche · Kajüten und Kartenstube · Kartenstube und Gesandtenzimmer",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Kartenstube und Gesandtenzimmer",
+              "sessionEmptyText": "Wer hat die Bucht als Treffpunkt vorgeschlagen?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionGuests": [
+                {
+                  "name": "Jenya Eirth",
+                  "role": "Navigatorin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/jenya-eirth.jpg"
+                },
+                {
+                  "name": "Meleri Penry",
+                  "role": "Schreiberin & Adjutantin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/meleri-penry.png"
+                },
+                {
+                  "name": "Lowri Arian",
+                  "role": "Schiffsmeierin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/lowri-arian.png"
+                },
+                {
+                  "name": "Lady Lynne Arth",
+                  "role": "Schiffskapitänin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/lynne-arth.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Wer hat die Bucht als Treffpunkt vorgeschlagen?"
+            }
+          ]
+        },
+        {
+          "id": "leere-flasche-zwischendeck",
+          "title": "Zwischendeck",
+          "subtitle": "Backen, Wachkammer, Herd und Heilkammer",
+          "type": "Schiff",
+          "category": "Die Leere Flasche",
+          "image": "./assets/bordorte/scenes/leere-flasche-logis-v1.png",
+          "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-leere-flasche-zwischendeck-v1.webp",
+          "symbol": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+          "stamp": "Die Leere Flasche",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "schemaVersion": 1,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": true,
+          "sessionCast": [],
+          "sessionCastDetails": [],
+          "pages": [
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Mannschaftslogis",
+              "commentThreadKey": "logis",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/leere-flasche-logis-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 61%",
+              "imageTall": true,
+              "sessionIntro": "<p>Die Bänke sind blank gescheuert. Unter dem Lukengitter wandert ein Muster aus hellem Licht über die Back, im gleichen Takt klopft draußen eine lose Leine gegen den Mast.</p><p>Awen hat für den Refrain ihres Lieds genau eine Pause gelassen. Wer seine Tasse zu spät auf den Tisch setzt, darf die nächste Strophe dichten.</p><p><strong>Hier anzutreffen</strong> · Awen Dyger, Bethan Prys, Ffion Bowen, Tesni Parry, Meleri Penry</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Aheilkammer\">Nerys’ Heilkammer</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+              "sessionLocation": "Die Leere Flasche · Zwischendeck · Mannschaftslogis",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Mannschaftslogis",
+              "sessionEmptyText": "Welche Geschichte aus Talgarth fehlt dem Lied noch?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionGuests": [
+                {
+                  "name": "Awen Dyger",
+                  "role": "Schiffsbardin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/awen-dyger.png"
+                },
+                {
+                  "name": "Bethan Prys",
+                  "role": "Schiffskaplanin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/bethan-prys.png"
+                },
+                {
+                  "name": "Ffion Bowen",
+                  "role": "Schiffszimmerfrau",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/ffion-bowen.png"
+                },
+                {
+                  "name": "Tesni Parry",
+                  "role": "Schiffsköchin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/tesni-parry.png"
+                },
+                {
+                  "name": "Meleri Penry",
+                  "role": "Schreiberin & Adjutantin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/meleri-penry.png"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Welche Geschichte aus Talgarth fehlt dem Lied noch?"
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Wachkammer",
+              "commentThreadKey": "kammer",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/leere-flasche-kammer-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 68%",
+              "imageTall": true,
+              "sessionIntro": "<p>Unter der Back sitzen die Waffengurte auf Haken über den Kojen. Eine Schnalle schlägt im Seegang so laut ans Brett, dass man auch hinter der geschlossenen Tür kein Auge zubekommt.</p><p>Am Fuß der Treppe liegen zwei fast gleiche Gürtel. Nur einer davon hat innen eine frische Kerbe.</p><p><strong>Hier anzutreffen</strong> · Sigrid Hirschhorn, Arianrhod Cwingod, Eira Beryn, Una Dyfrgi, Mabli Morgwynt</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+              "sessionLocation": "Die Leere Flasche · Zwischendeck · Wachkammer",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Wachkammer",
+              "sessionEmptyText": "Welche der beiden Knappinnen erkennt die Kerbe?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionGuests": [
+                {
+                  "name": "Sigrid Hirschhorn",
+                  "role": "Wachmeisterin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/sigrid-hirschhorn.png"
+                },
+                {
+                  "name": "Arianrhod Cwingod",
+                  "role": "Ritter zur See",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-cwingod/updated-2026-10-08/arianrhod-cwingod.jpg"
+                },
+                {
+                  "name": "Eira Beryn",
+                  "role": "Knappin zur See",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/eirlys-beryn.png"
+                },
+                {
+                  "name": "Una Dyfrgi",
+                  "role": "Knappin zur See",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/una-dyfrgi.jpg"
+                },
+                {
+                  "name": "Mabli Morgwynt",
+                  "role": "Bootsfrau",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Welche der beiden Knappinnen erkennt die Kerbe?"
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Kombüse",
+              "commentThreadKey": "kombuese",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/leere-flasche-kombuese-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 68%",
+              "imageTall": true,
+              "sessionIntro": "<p>Sobald Tesni die Tür öffnet, zieht der Duft von Brot durchs Logis. Auf dem Brett liegt schon ein dicker Kanten für die Steuerfrau.</p><p>Die Schale daneben rutscht bei jeder Welle ein Stück näher zum Rand. Von der Vorratsluke darunter klopft jemand mit dem Stiel eines Löffels.</p><p><strong>Hier anzutreffen</strong> · Tesni Parry, Angharad Morglan, Bethan Prys</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-unterraum&amp;thread=leere-flasche-unterraum%3A%3Asession%3Aproviant\">Vorräte und Werkbank</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+              "sessionLocation": "Die Leere Flasche · Zwischendeck · Kombüse",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Kombüse",
+              "sessionEmptyText": "Wer bekommt die erste warme Schale der neuen Wache?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionGuests": [
+                {
+                  "name": "Tesni Parry",
+                  "role": "Schiffsköchin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/tesni-parry.png"
+                },
+                {
+                  "name": "Angharad Morglan",
+                  "role": "Quartiermeisterin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/angharad-morglan.png"
+                },
+                {
+                  "name": "Bethan Prys",
+                  "role": "Schiffskaplanin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/bethan-prys.png"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Wer bekommt die erste warme Schale der neuen Wache?"
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Nerys’ Heilkammer",
+              "commentThreadKey": "heilkammer",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/leere-flasche-heilkammer-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 61%",
+              "imageTall": true,
+              "sessionIntro": "<p>Nerys kann die Tür schließen und die Liege von beiden Seiten erreichen. Im Fenster trocknet ein Zweig Schafgarbe, darunter stehen Fläschchen mit unterschiedlich geknoteten Schnüren.</p><p>Eines davon riecht verdächtig nach Talgarther Whisky. Bethan kennt den Geruch aus der Taverne ihrer Familie.</p><p><strong>Hier anzutreffen</strong> · Nerys Bevan, Bethan Prys, Jenya Eirth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+              "sessionLocation": "Die Leere Flasche · Zwischendeck · Nerys’ Heilkammer",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Nerys’ Heilkammer",
+              "sessionEmptyText": "Welche Medizin hat Nerys für diesen Besuch vorgesehen?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionGuests": [
+                {
+                  "name": "Nerys Bevan",
+                  "role": "Feldscherin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/nerys-bevan.png"
+                },
+                {
+                  "name": "Bethan Prys",
+                  "role": "Schiffskaplanin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/bethan-prys.png"
+                },
+                {
+                  "name": "Jenya Eirth",
+                  "role": "Navigatorin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/jenya-eirth.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Welche Medizin hat Nerys für diesen Besuch vorgesehen?"
+            }
+          ]
+        },
+        {
+          "id": "leere-flasche-unterraum",
+          "title": "Unterraum",
+          "subtitle": "Angharads Vorräte und die Lenzpumpe",
+          "type": "Schiff",
+          "category": "Die Leere Flasche",
+          "image": "./assets/bordorte/scenes/leere-flasche-proviant-v1.png",
+          "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-leere-flasche-unterraum-v1.webp",
+          "symbol": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+          "stamp": "Die Leere Flasche",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "schemaVersion": 1,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": true,
+          "sessionCast": [],
+          "sessionCastDetails": [],
+          "pages": [
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Vorräte und Werkbank",
+              "commentThreadKey": "proviant",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/leere-flasche-proviant-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 64%",
+              "imageTall": true,
+              "sessionIntro": "<p>Am Rand des Lichtschachts stehen die Säcke auf trockenen Holzrosten. Gegenüber hat Ffion das Brett für die nächste Reparatur zwischen zwei Böcke geklemmt.</p><p>Eine feine Spur Hafer führt bis unter die Werkbank. Beim letzten Sack hält die Naht noch, doch die Schnur ist sauber durchtrennt.</p><p><strong>Hier anzutreffen</strong> · Angharad Morglan, Ffion Bowen, Lowri Arian, Tesni Parry</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-unterraum&amp;thread=leere-flasche-unterraum%3A%3Asession%3Abilge\">Bilge und Lenzpumpe</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+              "sessionLocation": "Die Leere Flasche · Unterraum · Vorräte und Werkbank",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Vorräte und Werkbank",
+              "sessionEmptyText": "Wer war zuletzt mit einem Messer an den Säcken?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionGuests": [
+                {
+                  "name": "Angharad Morglan",
+                  "role": "Quartiermeisterin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/angharad-morglan.png"
+                },
+                {
+                  "name": "Ffion Bowen",
+                  "role": "Schiffszimmerfrau",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/ffion-bowen.png"
+                },
+                {
+                  "name": "Lowri Arian",
+                  "role": "Schiffsmeierin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/lowri-arian.png"
+                },
+                {
+                  "name": "Tesni Parry",
+                  "role": "Schiffsköchin",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/tesni-parry.png"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Wer war zuletzt mit einem Messer an den Säcken?"
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Bilge und Lenzpumpe",
+              "commentThreadKey": "bilge",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/leere-flasche-bilge-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 65%",
+              "imageTall": true,
+              "sessionIntro": "<p>Die Leiter endet zwischen den Ballaststeinen. Wer am Pumpenstock kniet, hört das Wasser am Kiel rauschen und spürt das Stampfen der Kogge in den Handflächen.</p><p>Ffion kennt die Spanten aus der Werft ihrer Familie. Dicht neben dem Pumpenfuß glänzt eine frische Spur auf dem Holz.</p><p><strong>Hier anzutreffen</strong> · Ffion Bowen, Mabli Morgwynt, Una Dyfrgi</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-unterraum&amp;thread=leere-flasche-unterraum%3A%3Asession%3Aproviant\">Vorräte und Werkbank</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+              "sessionLocation": "Die Leere Flasche · Unterraum · Bilge und Lenzpumpe",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Bilge und Lenzpumpe",
+              "sessionEmptyText": "Wohin führt die Spur, wenn die Kogge sich nach Backbord neigt?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionGuests": [
+                {
+                  "name": "Ffion Bowen",
+                  "role": "Schiffszimmerfrau",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/ffion-bowen.png"
+                },
+                {
+                  "name": "Mabli Morgwynt",
+                  "role": "Bootsfrau",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png"
+                },
+                {
+                  "name": "Una Dyfrgi",
+                  "role": "Knappin zur See",
+                  "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/una-dyfrgi.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Wohin führt die Spur, wenn die Kogge sich nach Backbord neigt?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

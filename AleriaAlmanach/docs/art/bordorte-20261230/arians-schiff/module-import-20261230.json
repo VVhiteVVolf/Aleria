@@ -1,0 +1,854 @@
+{
+  "type": "aleria-module-store",
+  "version": 1,
+  "customSections": [
+    {
+      "key": "Mobile Orte",
+      "path": [
+        "Mobile Orte"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "./modules/archive/thumbnails/tiefenwyrm-icons-mobile-orte-v1.webp",
+      "desc": "Schauplätze, die mit ihren Bewohnern reisen.",
+      "entries": []
+    },
+    {
+      "key": "Schiff",
+      "path": [
+        "Mobile Orte",
+        "Schiff"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "./modules/archive/thumbnails/weltpfade-schiffe.webp",
+      "desc": "An Bord der Schiffe Alerias.",
+      "entries": []
+    },
+    {
+      "key": "Arians Schiff",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Arians Schiff"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+      "desc": "Arian Saethwyr führt das Schiff im Gefolge Anaraut Draigs.",
+      "entries": [
+        {
+          "schemaVersion": 1,
+          "id": "arians-schiff",
+          "title": "Arians Schiff · Schiffsbuch",
+          "subtitle": "Deckplan, Quartiere und Mannschaft",
+          "type": "Schiff",
+          "category": "Schiffskommando",
+          "stamp": "Haus Saethwyr · Celtigerns Wacht",
+          "image": "./assets/bordorte/scenes/arians-schiff-v1.png",
+          "symbol": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": false,
+          "pages": [
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Deckplan",
+              "commentThreadKey": "deckplan",
+              "enableComments": false,
+              "image": "./assets/bordorte/scenes/arians-schiff-v1.png",
+              "imageWidth": 41,
+              "imageTall": true,
+              "imageFit": "cover",
+              "imagePosition": "center 30%",
+              "description": "Zuerst tauchen die goldenen Segelsäume aus dem Nebel auf. Dann sieht man den schwarzen Drachen auf dem Großsegel. Zur See führt <strong>Arian Saethwyr</strong> das Kommando. Mit Anaraut Draig stimmt sie ab, wo sein Gefolge an Land geht. Elidyr hat die Untiefen vor der Küste bereits auf der Karte markiert.",
+              "stats": [
+                [
+                  "Kapitänin",
+                  "Arian Saethwyr"
+                ],
+                [
+                  "Navigation",
+                  "Elidyr Gorwel"
+                ],
+                [
+                  "Ritter zur See",
+                  "Gethin Tymestl"
+                ]
+              ],
+              "sceneBlocks": [
+                {
+                  "type": "intro",
+                  "text": "<strong>Oberdeck</strong><p>An der Reling hört man die Rufe aus dem Krähennest. Achtern führt eine Treppe zu Arians Kajüte, unter der Back geht es zur Waffenkammer.</p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff-oberdeck&amp;thread=arians-schiff-oberdeck%3A%3Asession%3Aoberdeck\">Im Schutz der Klippen</a></p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong>Kajüte und Kartenstube</strong><p>Die Kajüte und die Kartenstube haben eigene Türen zum Aufgang. Eine schmale Verbindungstür liegt zwischen den beiden Räumen.</p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff-kajueten&amp;thread=arians-schiff-kajueten%3A%3Asession%3Akajuete\">Arians Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-kajueten&amp;thread=arians-schiff-kajueten%3A%3Asession%3Akartenstube\">Elidyrs Kartenstube</a></p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong>Zwischendeck</strong><p>Vom Logis aus geht es durch eine schwere Tür nach vorn zu den Waffen. Auf der anderen Seite der Backen liegt die Kombüse.</p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Akammer\">Waffenkammer</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a></p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong>Unterraum</strong><p>Die Ladeluke öffnet sich über den Segelballen. Hinter dem letzten Gestell führt eine Leiter zur Bilge.</p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff-unterraum&amp;thread=arians-schiff-unterraum%3A%3Asession%3Aproviant\">Segellast und Vorräte</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-unterraum&amp;thread=arians-schiff-unterraum%3A%3Asession%3Abilge\">Bilge</a></p>"
+                }
+              ]
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Kojenplan",
+              "commentThreadKey": "kojenplan",
+              "enableComments": false,
+              "image": "./assets/bordorte/scenes/arians-schiff-logis-v1.png",
+              "imageWidth": 32,
+              "imageTall": true,
+              "imageFit": "cover",
+              "imagePosition": "center",
+              "description": "Arian schläft unter dem Achterdeck. Wer sie bei Nacht wecken muss, klopft erst an die Tür der Kartenstube. Im Logis liegen die Kojen der Wache dicht am Aufgang, die Hängematten der Freiwache weiter im Schiffsinneren.",
+              "stats": [
+                [
+                  "Navigation",
+                  "Elidyr Gorwel"
+                ],
+                [
+                  "Ritter zur See",
+                  "Gethin Tymestl"
+                ]
+              ],
+              "sceneBlocks": [
+                {
+                  "type": "intro",
+                  "text": "<strong><a href=\"./AleriaAlmanach.html?entry=arians-schiff-kajueten&amp;thread=arians-schiff-kajueten%3A%3Asession%3Akajuete\">Arians Kajüte</a></strong><p>Arian Saethwyr</p><p>Die Koje liegt hinter einem schweren Vorhang. Vom Schreibtisch aus hat Arian die Tür im Blick.</p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong><a href=\"./AleriaAlmanach.html?entry=arians-schiff-kajueten&amp;thread=arians-schiff-kajueten%3A%3Asession%3Akartenstube\">Elidyrs Kartenstube</a></strong><p>Elidyr Gorwel</p><p>Elidyrs schmale Klappkoje sitzt über den Kartenfächern. Zum Ausbreiten der großen Küstenkarte klappt er sie hoch.</p>"
+                },
+                {
+                  "type": "intro",
+                  "text": "<strong><a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a></strong><p>Gethin Tymestl, Nerys Macrell</p><p>Gethin hat es vom Niedergang aus nur eine Tür weit bis zu den Waffen. Nerys hat ihre Truhe an die Bordwand gerückt.</p>"
+                }
+              ]
+            },
+            {
+              "schemaVersion": 1,
+              "hierarchyPage": true,
+              "pageTitle": "Arians Schiffskommando",
+              "commentThreadKey": "mannschaft",
+              "hierarchy": {
+                "layoutMode": "vertical",
+                "treeDisplayMode": "tabs",
+                "portraitScale": 100,
+                "chartScale": 83,
+                "eyebrow": "Anarauts Gefolge · Dienst zur See",
+                "organizationTitle": "Arians Schiffskommando",
+                "centerLabel": "Schiffskommando",
+                "subtitle": "Arian Saethwyr · Kapitänin",
+                "emblem": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+                "description": "Zur See führt Arian Saethwyr das Kommando. Unter ihrer Verantwortung stehen Kurs, Mannschaft und die sichere Ausführung des Auftrags. Anarauts Landgefolge folgt seinem eigenen Dienstweg; gemeinsame Unternehmungen verlangen eine klare Absprache zwischen beiden Führungen.",
+                "chartTitle": "Kommando, Schutz und Besatzung",
+                "chartIntro": "Arian entscheidet über den Kurs. Elidyr steht ihr als Navigator zur Seite. Gethin dient als Ritter an Bord. Auch Nerys gehört zur Mannschaft.",
+                "trees": [
+                  {
+                    "id": "arian-command",
+                    "label": "Führung",
+                    "levels": [
+                      {
+                        "label": "Kommando",
+                        "nodes": [
+                          {
+                            "title": "Schiffskapitänin",
+                            "subtitle": "Arian Saethwyr",
+                            "portrait": "/Stammbäume/assets/images/portraits/haus-saethwyr/arian-saethwyr.jpg",
+                            "text": "Führt das Schiff und trägt die Verantwortung für Kurs, Besatzung und den erteilten Auftrag. Stimmt den Einsatz mit Anaraut ab; die Führung seines Landgefolges wird dadurch nicht ersetzt."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Deck und Kurs",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Erster Maat",
+                            "subtitle": "VAKANT",
+                            "text": "Vertritt die Kapitänin nach ihrer Weisung, koordiniert Wachen und hält den Borddienst zusammen."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Steuermann",
+                            "subtitle": "VAKANT",
+                            "text": "Hält den befohlenen Kurs und arbeitet bei Wetter, Strömung und Ansteuerung mit der Kapitänin zusammen."
+                          },
+                          {
+                            "title": "Ritter und Navigator",
+                            "subtitle": "Elidyr Gorwel",
+                            "portrait": "/Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg",
+                            "text": "Elidyr verzeichnet den Kurs auf der Karte und berät die Kapitänin bei der Ansteuerung."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Ordnung und Vorräte",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Bootsmann",
+                            "subtitle": "VAKANT",
+                            "text": "Leitet Arbeiten an Deck und an der Takelage und achtet auf sichere Manöver."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Quartiermeister",
+                            "subtitle": "VAKANT",
+                            "text": "Führt den Überblick über Vorräte und Bordausrüstung. Verteilung und Verbrauch werden nachvollziehbar aufgezeichnet."
+                          }
+                        ]
+                      }
+                    ],
+                    "parentTreeId": ""
+                  },
+                  {
+                    "id": "arian-defense",
+                    "label": "Schutz zur See",
+                    "levels": [
+                      {
+                        "label": "Bewaffneter Dienst",
+                        "nodes": [
+                          {
+                            "portrait": "/Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg",
+                            "title": "Ritter zur See",
+                            "subtitle": "Gethin Tymestl",
+                            "text": "Gethin, ein Sohn Gwilym Tymestls, dient als Ritter an Bord von Arians Schiff."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Waffenknecht zur See",
+                            "subtitle": "VAKANT",
+                            "text": "Stellt Bordwachen, schützt Mannschaft und Ladung und unterstützt beim Abwehren von Enterern."
+                          }
+                        ]
+                      }
+                    ],
+                    "parentTreeId": ""
+                  },
+                  {
+                    "id": "arian-crew",
+                    "label": "Besatzung",
+                    "levels": [
+                      {
+                        "label": "Versorgung und Instandhaltung",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Schiffskoch",
+                            "subtitle": "VAKANT",
+                            "text": "Bereitet die Verpflegung zu und stimmt den Bedarf mit der Vorratshaltung ab."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Schiffszimmermann",
+                            "subtitle": "VAKANT",
+                            "text": "Prüft Rumpf, Deck und Masten und führt notwendige Reparaturen aus."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Feldscher",
+                            "subtitle": "VAKANT",
+                            "text": "Versorgt Kranke und Verwundete und meldet, wenn eine Person nicht dienstfähig ist."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Decksdienst",
+                        "nodes": [
+                          {
+                            "portrait": "",
+                            "title": "Matrose",
+                            "subtitle": "VAKANT",
+                            "text": "Arbeitet an Segeln und Leinen, hält Deckswache und unterstützt die täglichen Manöver."
+                          },
+                          {
+                            "portrait": "",
+                            "title": "Matrose",
+                            "subtitle": "VAKANT",
+                            "text": "Arbeitet an Segeln und Leinen, hält Deckswache und unterstützt die täglichen Manöver."
+                          }
+                        ]
+                      },
+                      {
+                        "label": "Weitere Mannschaft",
+                        "nodes": [
+                          {
+                            "title": "Bordposten offen",
+                            "subtitle": "Nerys Macrell",
+                            "portrait": "/Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg",
+                            "text": "Nerys ist Madocs Tochter und Morcants Enkelin. Sie fährt mit Arian zur See."
+                          }
+                        ]
+                      }
+                    ],
+                    "parentTreeId": ""
+                  }
+                ],
+                "footerNote": "Ein Mitglied des Landgefolges kann zugleich einen Bordposten übernehmen. Für jede Fahrt muss feststehen, in wessen Auftrag und unter welchem Kommando es handelt.",
+                "cardFontScale": 92,
+                "sideImage": "/Stammbäume/assets/images/portraits/haus-saethwyr/arian-saethwyr.jpg",
+                "motto": "Im Dienst von Celtigerns Wacht",
+                "detailsTitle": "Dienst an Bord",
+                "details": [
+                  {
+                    "icon": "",
+                    "label": "Kapitänin",
+                    "value": "Arian Saethwyr"
+                  },
+                  {
+                    "icon": "",
+                    "label": "Navigation",
+                    "value": "Elidyr Gorwel"
+                  },
+                  {
+                    "icon": "",
+                    "label": "Schutz zur See",
+                    "value": "Gethin Tymestl"
+                  }
+                ],
+                "quoteLabel": "Wahrspruch",
+                "quote": "",
+                "levels": [
+                  {
+                    "label": "Kommando",
+                    "nodes": [
+                      {
+                        "title": "Schiffskapitänin",
+                        "subtitle": "Arian Saethwyr",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-saethwyr/arian-saethwyr.jpg",
+                        "text": "Führt das Schiff und trägt die Verantwortung für Kurs, Besatzung und den erteilten Auftrag. Stimmt den Einsatz mit Anaraut ab; die Führung seines Landgefolges wird dadurch nicht ersetzt."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Deck und Kurs",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Erster Maat",
+                        "subtitle": "VAKANT",
+                        "text": "Vertritt die Kapitänin nach ihrer Weisung, koordiniert Wachen und hält den Borddienst zusammen."
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Steuermann",
+                        "subtitle": "VAKANT",
+                        "text": "Hält den befohlenen Kurs und arbeitet bei Wetter, Strömung und Ansteuerung mit der Kapitänin zusammen."
+                      },
+                      {
+                        "title": "Ritter und Navigator",
+                        "subtitle": "Elidyr Gorwel",
+                        "portrait": "/Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg",
+                        "text": "Elidyr verzeichnet den Kurs auf der Karte und berät die Kapitänin bei der Ansteuerung."
+                      }
+                    ]
+                  },
+                  {
+                    "label": "Ordnung und Vorräte",
+                    "nodes": [
+                      {
+                        "portrait": "",
+                        "title": "Bootsmann",
+                        "subtitle": "VAKANT",
+                        "text": "Leitet Arbeiten an Deck und an der Takelage und achtet auf sichere Manöver."
+                      },
+                      {
+                        "portrait": "",
+                        "title": "Quartiermeister",
+                        "subtitle": "VAKANT",
+                        "text": "Führt den Überblick über Vorräte und Bordausrüstung. Verteilung und Verbrauch werden nachvollziehbar aufgezeichnet."
+                      }
+                    ]
+                  }
+                ],
+                "backLabel": "Zurück zur Übersicht",
+                "printLabel": "Akte drucken"
+              },
+              "image": "/Stammbäume/assets/images/portraits/haus-saethwyr/arian-saethwyr.jpg",
+              "enableComments": false
+            }
+          ],
+          "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-arians-schiff-schiffsbuch-v1.webp"
+        },
+        {
+          "id": "arians-schiff-oberdeck",
+          "title": "Oberdeck",
+          "subtitle": "Eine Durchfahrt im Morgennebel",
+          "type": "Schiff",
+          "category": "Arians Schiff",
+          "image": "./assets/bordorte/scenes/arians-schiff-oberdeck-v1.png",
+          "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-arians-schiff-oberdeck-v1.webp",
+          "symbol": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+          "stamp": "Arians Schiff",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "schemaVersion": 1,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": true,
+          "sessionCast": [],
+          "sessionCastDetails": [],
+          "pages": [
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Im Schutz der Klippen",
+              "commentThreadKey": "oberdeck",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/arians-schiff-oberdeck-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center",
+              "imageTall": true,
+              "sessionIntro": "<p>Nebel zieht über den Poller am Fallreep. Gleich unter der Strickleiter knarrt ein Riemen in der Dolle. Weiter draußen antwortet das Echo von der Klippe.</p><p>Oben im Mastkorb hat die Sonne den Dunst schon durchbrochen. Der Ausguck meldet eine Lücke zwischen den Felsen, gerade als die Leute in der Jolle die Leine loswerfen wollen.</p><p><strong>Hier anzutreffen</strong> · Arian Saethwyr, Elidyr Gorwel, Gethin Tymestl, Nerys Macrell</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-kajueten&amp;thread=arians-schiff-kajueten%3A%3Asession%3Akajuete\">Arians Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-kajueten&amp;thread=arians-schiff-kajueten%3A%3Asession%3Akartenstube\">Elidyrs Kartenstube</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Akammer\">Waffenkammer</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-unterraum&amp;thread=arians-schiff-unterraum%3A%3Asession%3Aproviant\">Segellast und Vorräte</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+              "sessionLocation": "Arians Schiff · Oberdeck · Im Schutz der Klippen",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Im Schutz der Klippen",
+              "sessionEmptyText": "Welches Zeichen gibt Arian der Jolle, und was sieht der Ausguck jenseits der Felsen?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "imageTabLabel": "An der Reling",
+              "imageTabs": [
+                {
+                  "label": "Krähennest",
+                  "image": "./assets/bordorte/scenes/arians-schiff-ausguck-v1.png"
+                },
+                {
+                  "label": "Fallreep",
+                  "image": "./assets/bordorte/scenes/arians-schiff-fallreep-v1.png"
+                }
+              ],
+              "sessionCastDetails": [
+                {
+                  "schemaVersion": 1,
+                  "id": "bFUmD1snc4TSIGLRPuSx",
+                  "role": "Schiffskapitänin"
+                },
+                {
+                  "schemaVersion": 1,
+                  "id": "person--haus-macrell--nerys-macrell",
+                  "role": "Bordposten offen"
+                }
+              ],
+              "sessionCast": [
+                "bFUmD1snc4TSIGLRPuSx",
+                "person--haus-macrell--nerys-macrell"
+              ],
+              "sessionGuests": [
+                {
+                  "name": "Elidyr Gorwel",
+                  "role": "Ritter und Navigator",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg"
+                },
+                {
+                  "name": "Gethin Tymestl",
+                  "role": "Ritter zur See",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Welches Zeichen gibt Arian der Jolle, und was sieht der Ausguck jenseits der Felsen?"
+            }
+          ]
+        },
+        {
+          "id": "arians-schiff-kajueten",
+          "title": "Kajüte und Kartenstube",
+          "subtitle": "Arians Schreibtisch und Elidyrs Karten",
+          "type": "Schiff",
+          "category": "Arians Schiff",
+          "image": "./assets/bordorte/scenes/arians-schiff-kajuete-v1.png",
+          "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-arians-schiff-kajueten-v1.webp",
+          "symbol": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+          "stamp": "Arians Schiff",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "schemaVersion": 1,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": true,
+          "sessionCast": [],
+          "sessionCastDetails": [],
+          "pages": [
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Arians Kajüte",
+              "commentThreadKey": "kajuete",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/arians-schiff-kajuete-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 61%",
+              "imageTall": true,
+              "sessionIntro": "<p>Auf dem Tisch liegt ein gefalteter Brief. Eine schwarze Schnur verschwindet unter dem Siegel. Das Licht aus dem Heckfenster fällt auf den goldenen Flügel im Wachs.</p><p>Der Bote hat um eine mündliche Antwort gebeten. Durch die geschlossene Tür ist zu hören, wie er auf dem Aufgang Platz für jemanden macht.</p><p><strong>Hier anzutreffen</strong> · Arian Saethwyr, Elidyr Gorwel, Gethin Tymestl</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-oberdeck&amp;thread=arians-schiff-oberdeck%3A%3Asession%3Aoberdeck\">Im Schutz der Klippen</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-kajueten&amp;thread=arians-schiff-kajueten%3A%3Asession%3Akartenstube\">Elidyrs Kartenstube</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+              "sessionLocation": "Arians Schiff · Kajüte und Kartenstube · Arians Kajüte",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Arians Kajüte",
+              "sessionEmptyText": "Wem will Arian den Brief zeigen, ehe sie den Boten zurückruft?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionCastDetails": [
+                {
+                  "schemaVersion": 1,
+                  "id": "bFUmD1snc4TSIGLRPuSx",
+                  "role": "Schiffskapitänin"
+                }
+              ],
+              "sessionCast": [
+                "bFUmD1snc4TSIGLRPuSx"
+              ],
+              "sessionGuests": [
+                {
+                  "name": "Elidyr Gorwel",
+                  "role": "Ritter und Navigator",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg"
+                },
+                {
+                  "name": "Gethin Tymestl",
+                  "role": "Ritter zur See",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Wem will Arian den Brief zeigen, ehe sie den Boten zurückruft?"
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Elidyrs Kartenstube",
+              "commentThreadKey": "kartenstube",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/arians-schiff-kartenstube-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 44%",
+              "imageTall": true,
+              "sessionIntro": "<p>Neben dem Stundenglas hat Elidyr den Zirkel in die Küstenkarte gestochen. Seine beiden letzten Peilungen passen genau auf den Abstand zwischen zwei Landspitzen.</p><p>Jetzt fällt der letzte Sand durchs Glas. Von draußen kommt das Brandungsgeräusch inzwischen von der anderen Seite.</p><p><strong>Hier anzutreffen</strong> · Elidyr Gorwel, Arian Saethwyr, Nerys Macrell</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-oberdeck&amp;thread=arians-schiff-oberdeck%3A%3Asession%3Aoberdeck\">Im Schutz der Klippen</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-kajueten&amp;thread=arians-schiff-kajueten%3A%3Asession%3Akajuete\">Arians Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+              "sessionLocation": "Arians Schiff · Kajüte und Kartenstube · Elidyrs Kartenstube",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Elidyrs Kartenstube",
+              "sessionEmptyText": "Welchen Punkt auf der Karte will Elidyr ein zweites Mal peilen lassen?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionCastDetails": [
+                {
+                  "schemaVersion": 1,
+                  "id": "bFUmD1snc4TSIGLRPuSx",
+                  "role": "Schiffskapitänin"
+                },
+                {
+                  "schemaVersion": 1,
+                  "id": "person--haus-macrell--nerys-macrell",
+                  "role": "Bordposten offen"
+                }
+              ],
+              "sessionCast": [
+                "bFUmD1snc4TSIGLRPuSx",
+                "person--haus-macrell--nerys-macrell"
+              ],
+              "sessionGuests": [
+                {
+                  "name": "Elidyr Gorwel",
+                  "role": "Ritter und Navigator",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Welchen Punkt auf der Karte will Elidyr ein zweites Mal peilen lassen?"
+            }
+          ]
+        },
+        {
+          "id": "arians-schiff-zwischendeck",
+          "title": "Zwischendeck",
+          "subtitle": "Logis, Waffenkammer und Kombüse",
+          "type": "Schiff",
+          "category": "Arians Schiff",
+          "image": "./assets/bordorte/scenes/arians-schiff-logis-v1.png",
+          "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-arians-schiff-zwischendeck-v1.webp",
+          "symbol": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+          "stamp": "Arians Schiff",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "schemaVersion": 1,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": true,
+          "sessionCast": [],
+          "sessionCastDetails": [],
+          "pages": [
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Mannschaftslogis",
+              "commentThreadKey": "logis",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/arians-schiff-logis-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 60%",
+              "imageTall": true,
+              "sessionIntro": "<p>Eine leere Hängematte schwingt langsam über den Kisten. Das blaue Kissen darin ist noch warm. Vom Niedergang her tropft Wasser auf die unterste Stufe.</p><p>Nerys hat eben die Stimme eines Kameraden an der Luke erkannt. Die Freiwache sollte eigentlich noch eine Stunde schlafen können.</p><p><strong>Hier anzutreffen</strong> · Nerys Macrell, Gethin Tymestl, Elidyr Gorwel</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-oberdeck&amp;thread=arians-schiff-oberdeck%3A%3Asession%3Aoberdeck\">Im Schutz der Klippen</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Akammer\">Waffenkammer</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+              "sessionLocation": "Arians Schiff · Zwischendeck · Mannschaftslogis",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Mannschaftslogis",
+              "sessionEmptyText": "Wen sucht die Wache zu dieser Stunde im Logis?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionCastDetails": [
+                {
+                  "schemaVersion": 1,
+                  "id": "person--haus-macrell--nerys-macrell",
+                  "role": "Bordposten offen"
+                }
+              ],
+              "sessionCast": [
+                "person--haus-macrell--nerys-macrell"
+              ],
+              "sessionGuests": [
+                {
+                  "name": "Gethin Tymestl",
+                  "role": "Ritter zur See",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+                },
+                {
+                  "name": "Elidyr Gorwel",
+                  "role": "Ritter und Navigator",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Wen sucht die Wache zu dieser Stunde im Logis?"
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Waffenkammer",
+              "commentThreadKey": "kammer",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/arians-schiff-kammer-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 24%",
+              "imageTall": true,
+              "sessionIntro": "<p>Hier vorn ist jeder Stoß gegen die Wellen zu spüren. Gethin hebt den Schild aus der Halterung. Hinter dem Rand kommen zwei Speerschäfte zum Vorschein.</p><p>Am Griff des einen klebt noch nasser Sand. Seit gestern Abend liegt die Küste außer Sicht.</p><p><strong>Hier anzutreffen</strong> · Gethin Tymestl, Arian Saethwyr, Elidyr Gorwel</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-oberdeck&amp;thread=arians-schiff-oberdeck%3A%3Asession%3Aoberdeck\">Im Schutz der Klippen</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+              "sessionLocation": "Arians Schiff · Zwischendeck · Waffenkammer",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Waffenkammer",
+              "sessionEmptyText": "Wer hat den Speer zurückgebracht?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionCastDetails": [
+                {
+                  "schemaVersion": 1,
+                  "id": "bFUmD1snc4TSIGLRPuSx",
+                  "role": "Schiffskapitänin"
+                }
+              ],
+              "sessionCast": [
+                "bFUmD1snc4TSIGLRPuSx"
+              ],
+              "sessionGuests": [
+                {
+                  "name": "Gethin Tymestl",
+                  "role": "Ritter zur See",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+                },
+                {
+                  "name": "Elidyr Gorwel",
+                  "role": "Ritter und Navigator",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Wer hat den Speer zurückgebracht?"
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Kombüse",
+              "commentThreadKey": "kombuese",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/arians-schiff-kombuese-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 59%",
+              "imageTall": true,
+              "sessionIntro": "<p>In der geschlossenen Kombüse ist der Nebel bloß ein heller Fleck im Fenster. Über einem dunklen Becher steigt der Dampf in schmalen Fäden auf.</p><p>Nerys schiebt den Becher über das Brett. Die Geschichte von der letzten Überfahrt würde sie gern noch einmal von Anfang an hören.</p><p><strong>Hier anzutreffen</strong> · Nerys Macrell, Gethin Tymestl, Arian Saethwyr</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-unterraum&amp;thread=arians-schiff-unterraum%3A%3Asession%3Aproviant\">Segellast und Vorräte</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+              "sessionLocation": "Arians Schiff · Zwischendeck · Kombüse",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Kombüse",
+              "sessionEmptyText": "Weshalb hat sich damals niemand getraut, die Kapitänin zu wecken?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionCastDetails": [
+                {
+                  "schemaVersion": 1,
+                  "id": "person--haus-macrell--nerys-macrell",
+                  "role": "Bordposten offen"
+                },
+                {
+                  "schemaVersion": 1,
+                  "id": "bFUmD1snc4TSIGLRPuSx",
+                  "role": "Schiffskapitänin"
+                }
+              ],
+              "sessionCast": [
+                "person--haus-macrell--nerys-macrell",
+                "bFUmD1snc4TSIGLRPuSx"
+              ],
+              "sessionGuests": [
+                {
+                  "name": "Gethin Tymestl",
+                  "role": "Ritter zur See",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Weshalb hat sich damals niemand getraut, die Kapitänin zu wecken?"
+            }
+          ]
+        },
+        {
+          "id": "arians-schiff-unterraum",
+          "title": "Unterraum",
+          "subtitle": "Ersatzsegel und der Weg zum Kiel",
+          "type": "Schiff",
+          "category": "Arians Schiff",
+          "image": "./assets/bordorte/scenes/arians-schiff-proviant-v1.png",
+          "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-arians-schiff-unterraum-v1.webp",
+          "symbol": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+          "stamp": "Arians Schiff",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "schemaVersion": 1,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": true,
+          "sessionCast": [],
+          "sessionCastDetails": [],
+          "pages": [
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Segellast und Vorräte",
+              "commentThreadKey": "proviant",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/arians-schiff-proviant-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 63%",
+              "imageTall": true,
+              "sessionIntro": "<p>Auf dem zusammengelegten Segel liegt eine Rolle gelbes Garn. Eine einzelne Schlaufe zieht sich bis zu dem schmalen Gang hinter den Ballen.</p><p>Beim nächsten Rollen des Schiffes spannt sich der Faden. Jenseits des Gestells ist ein dumpfer Schlag zu hören.</p><p><strong>Hier anzutreffen</strong> · Nerys Macrell, Elidyr Gorwel, Gethin Tymestl</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-oberdeck&amp;thread=arians-schiff-oberdeck%3A%3Asession%3Aoberdeck\">Im Schutz der Klippen</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-unterraum&amp;thread=arians-schiff-unterraum%3A%3Asession%3Abilge\">Bilge</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+              "sessionLocation": "Arians Schiff · Unterraum · Segellast und Vorräte",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Segellast und Vorräte",
+              "sessionEmptyText": "Was hat sich hinter dem Ersatzsegel losgerissen?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionCastDetails": [
+                {
+                  "schemaVersion": 1,
+                  "id": "person--haus-macrell--nerys-macrell",
+                  "role": "Bordposten offen"
+                }
+              ],
+              "sessionCast": [
+                "person--haus-macrell--nerys-macrell"
+              ],
+              "sessionGuests": [
+                {
+                  "name": "Elidyr Gorwel",
+                  "role": "Ritter und Navigator",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg"
+                },
+                {
+                  "name": "Gethin Tymestl",
+                  "role": "Ritter zur See",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Was hat sich hinter dem Ersatzsegel losgerissen?"
+            },
+            {
+              "schemaVersion": 1,
+              "pageTitle": "Bilge",
+              "commentThreadKey": "bilge",
+              "sessionPage": true,
+              "image": "./assets/bordorte/scenes/arians-schiff-bilge-v1.png",
+              "imageWidth": 32,
+              "imageFit": "cover",
+              "imagePosition": "center 72%",
+              "imageTall": true,
+              "sessionIntro": "<p>Unter der letzten Sprosse steht ein Fingerbreit Wasser. Im Licht der Laterne lässt sich ein schmales Rinnsal bis zum nächsten Spant verfolgen.</p><p>Hoch über dem Kiel geht die Ladeluke zu. Für einen Moment kann man jeden Tropfen einzeln hören.</p><p><strong>Hier anzutreffen</strong> · Gethin Tymestl, Nerys Macrell, Arian Saethwyr</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-unterraum&amp;thread=arians-schiff-unterraum%3A%3Asession%3Aproviant\">Segellast und Vorräte</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+              "sessionLocation": "Arians Schiff · Unterraum · Bilge",
+              "sessionStatus": "active",
+              "sessionParticipants": [],
+              "sessionEmptyTitle": "Bilge",
+              "sessionEmptyText": "Woher kommt das Wasser, und wer holt die Laterne näher heran?",
+              "sessionDateAleria": {
+                "year": null,
+                "month": null,
+                "day": null
+              },
+              "sessionCastDetails": [
+                {
+                  "schemaVersion": 1,
+                  "id": "person--haus-macrell--nerys-macrell",
+                  "role": "Bordposten offen"
+                },
+                {
+                  "schemaVersion": 1,
+                  "id": "bFUmD1snc4TSIGLRPuSx",
+                  "role": "Schiffskapitänin"
+                }
+              ],
+              "sessionCast": [
+                "person--haus-macrell--nerys-macrell",
+                "bFUmD1snc4TSIGLRPuSx"
+              ],
+              "sessionGuests": [
+                {
+                  "name": "Gethin Tymestl",
+                  "role": "Ritter zur See",
+                  "portrait": "/Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+                }
+              ],
+              "enableComments": true,
+              "sessionHint": "Woher kommt das Wasser, und wer holt die Laterne näher heran?"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

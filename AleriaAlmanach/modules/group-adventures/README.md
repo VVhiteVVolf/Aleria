@@ -21,10 +21,17 @@ Einfügen einer Landingseite durch die bestehende Gruppenmigration verankert.
 `anaraut-content.mjs` ergänzt den belegten Kontext als Erbe von Celtigerns Wacht
 und Adjutant des Marschalls. Die bisherige Gefolgehierarchie behält sämtliche
 Rangplätze, Titel, Namen und Porträts; nur leere Beschreibungen bekommen ihren
-Dienstzweck. Die zusätzliche Seite `anaraut-arian-ship-hierarchy` führt Arian
-Saethwyr als einzige benannte Kapitänin. Alle anderen Bordstellen sind vakant
-und verwenden die vorhandenen CSS-Silhouetten. Ein Schiffsname, weitere
-Personen oder ein bereits laufender Auftrag werden nicht erfunden.
+Dienstzweck. Die Seite `anaraut-arian-ship-hierarchy` verwendet dieselbe
+[Schiffshierarchie](../bordorte/arians-mannschaft.mjs) wie das Schiffsbuch der **Adroddwr straeon**.
+In der Führung stehen Arian Saethwyr, Nerys Macrell und Gethin Tymestl
+sowie Saithyr Penwaig und Elidyr Gorwel. Die
+[Belegung vom 31.12.2026](../../docs/art/bordorte-20261230/arians-schiff/besatzung-20261231.json)
+unterscheidet die bestätigten Posten von den 49 Vakanzen. Wie bei Idwal sind
+16 Karten für die Führung, 16 für die Kämpfer und 22 für die Besatzung reserviert.
+In die Gruppenliste gelangen nur die fünf benannten Personen. Die Gruppenansicht
+behält ihren eigenen Seitenschlüssel. Die vorhandene Versionsprüfung schützt
+gespeicherte Nutzerauswahlen. Der Builder übernimmt nur die fertige
+Hierarchieseite aus den Stammbaumquellen in die Browserdatei.
 
 Idwals fertige Inhaltsseiten und Schiffskatzenbaum bleiben unangetastet.
 Auch bei Skalli und den drei Arth-Mannschaften wird ausschließlich die
@@ -41,9 +48,9 @@ weshalb ausschließlich die lokale authored Quelle aufgenommen wurde.
 Private Dossiers und Browserentwürfe wurden nicht eingelesen.
 
 Arians bestehende Identität ist `bFUmD1snc4TSIGLRPuSx`
-(`person--haus-saethwyr--arian-saethwyr`). Ihr bestehendes Porträt stammt aus
-dem lokalen öffentlichen Charakterdatensatz. Die neue Kapitänsrolle ist durch
-den aktuellen Nutzerauftrag festgelegt.
+(`person--haus-saethwyr--arian-saethwyr`). Die fünf Porträts folgen den
+zugeordneten Stammbaumeinträgen. Die Browserprüfung
+zeigt beide Aufrufwege.
 
 Der eigene Build verändert nur `group-adventures.global.js`:
 

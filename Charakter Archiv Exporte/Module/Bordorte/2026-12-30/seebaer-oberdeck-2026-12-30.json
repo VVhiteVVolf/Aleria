@@ -1,0 +1,129 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-30T19:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Der Seebär",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Der Seebär"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/der-seebaer-wappen.png",
+      "desc": "Rhydian Arths Kriegskogge mit dem Bären auf dem Fischschwanz.",
+      "entries": []
+    },
+    "entry": {
+      "id": "seebaer-oberdeck",
+      "title": "Oberdeck",
+      "subtitle": "Die Wache unter dem roten Segel",
+      "type": "Schiff",
+      "category": "Der Seebär",
+      "image": "./assets/bordorte/scenes/seebaer-oberdeck-v1.png",
+      "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-seebaer-oberdeck-v1.webp",
+      "symbol": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/der-seebaer-wappen.png",
+      "stamp": "Der Seebär",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Unter dem Seebären",
+          "commentThreadKey": "oberdeck",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/seebaer-oberdeck-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Regen tropft aus den Wanten. Unter dem roten Segel streckt der Wind die letzten Falten glatt. Am Steuerstand schaukelt die Laterne und schickt mit jeder Rollbewegung einen Lichtfleck über die Pinne.</p><p>Durch die nächste Regenwand dringt ein Licht. Von der Back aus sieht es aus, als stünde es still. Leif hat aus dem Krähennest einen besseren Blick.</p><p><strong>Hier anzutreffen</strong> · Rhydian Arth, Ianto Pawen, Gwylim Arth, Leif Nebelkind, Uwchric Mathgraig, Bjarne Rotsträhne, Helban Morgwynt, Cyror Cledrann, Gwaeden Beryn, Cadyn Morgwynt</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Akajuete\">Rhydians Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Akammer\">Wachquartier und Waffen</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-unterraum&amp;thread=seebaer-unterraum%3A%3Asession%3Aproviant\">Fässer und Vorräte</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-kajueten&amp;thread=seebaer-kajueten%3A%3Asession%3Amaate\">Kammer der Maate</a></p><p><a href=\"./AleriaAlmanach.html?entry=seebaer\">Zum Deckplan</a></p>",
+          "sessionLocation": "Der Seebär · Oberdeck · Unter dem Seebären",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Unter dem Seebären",
+          "sessionEmptyText": "Wandert das Licht mit der Dünung, und welchen Kurs ruft die Wache nach achtern?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "imageTabLabel": "Wanten",
+          "imageTabs": [
+            {
+              "label": "Krähennest",
+              "image": "./assets/bordorte/scenes/seebaer-ausguck-v1.png"
+            },
+            {
+              "label": "Steuerstand",
+              "image": "./assets/bordorte/scenes/seebaer-steuerstand-v1.png"
+            }
+          ],
+          "sessionGuests": [
+            {
+              "name": "Rhydian Arth",
+              "role": "Schiffskapitän",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-arth/rhydian-arth.jpg"
+            },
+            {
+              "name": "Ianto Pawen",
+              "role": "Erster Maat",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-pawen/ianto-pawen.jpg"
+            },
+            {
+              "name": "Gwylim Arth",
+              "role": "Zweiter Maat",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-arth/gwylim-arth.jpg"
+            },
+            {
+              "name": "Leif Nebelkind",
+              "role": "Ausguck",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/leif-nebelkind.png"
+            },
+            {
+              "name": "Uwchric Mathgraig",
+              "role": "Steuermann",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/uwchric-mathgraig-v2.png"
+            },
+            {
+              "name": "Bjarne Rotsträhne",
+              "role": "Segelmeister",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/bjarne-rotstraehne.png"
+            },
+            {
+              "name": "Helban Morgwynt",
+              "role": "Bootsmann",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/helban-morgwynt.png"
+            },
+            {
+              "name": "Cyror Cledrann",
+              "role": "Reepschläger / Seiler",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/cyror-cledrann.png"
+            },
+            {
+              "name": "Gwaeden Beryn",
+              "role": "Wachmeister",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/gwaeden-beryn.png"
+            },
+            {
+              "name": "Cadyn Morgwynt",
+              "role": "Knappe zur See",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/cadyn-morgwynt-v2.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wandert das Licht mit der Dünung, und welchen Kurs ruft die Wache nach achtern?"
+        }
+      ]
+    }
+  }
+}

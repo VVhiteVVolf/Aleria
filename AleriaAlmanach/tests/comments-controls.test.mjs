@@ -42,8 +42,9 @@ test('visibility controls sit below scene clock actions and remain outside both 
   assert.equal((markup.match(/data-comment-tools-toggle/g) || []).length, 1);
 });
 
-test('scene artwork uses validated page positioning while unconfigured scenes retain stylesheet defaults', () => {
+function sceneArtworkContext() {
   const { context } = createContext({}, {
+    location: { pathname: '/local/AleriaAlmanach/index.html' },
     buildNav: () => '', isSessionFocusModeEnabled: () => false,
     getSessionThreadId: () => 'scene::session:0', getPageCommentThreadKey: () => '0',
     buildSceneClockControl: () => '', buildSceneInventoryControl: () => '',
@@ -52,6 +53,11 @@ test('scene artwork uses validated page positioning while unconfigured scenes re
   for (const path of ['core/content-safety', 'rendering/module-renderer', 'comments/comments-page']) {
     vm.runInContext(fs.readFileSync(new URL(`../modules/${path}.js`, import.meta.url), 'utf8'), context);
   }
+  return context;
+}
+
+test('scene artwork uses validated page positioning while unconfigured scenes retain stylesheet defaults', () => {
+  const context = sceneArtworkContext();
   const entry = { id: 'scene', title: 'Szene' };
   const render = page => context.buildSessionPage(page, entry, 0, 1);
   const artwork = settings => render({ image: './assets/scene.webp', ...settings })
@@ -68,6 +74,23 @@ test('scene artwork uses validated page positioning while unconfigured scenes re
     assert.doesNotMatch(artwork({ imagePosition: invalid }), /101%|-1%|color:red|example\.test/);
   }
   assert.equal(context.sanitizeModulePageImagePosition('center 75%'), 'center 75%');
+});
+
+test('scene image tabs use the shared gallery and retain the single image for invalid alternatives', () => {
+  const context = sceneArtworkContext();
+  const page = { image: '/AleriaAlmanach/a.png', imagePosition: 'center', imageTabLabel: 'A & B' };
+  const render = imageTabs => context.buildSessionArtColumn({ ...page, imageTabs }, { title: 'Szene' });
+  const invalid = { label: 'Ungültig', image: 'javascript:invalid' };
+  assert.equal(render([invalid]), render([]));
+  assert.doesNotMatch(render([]), /data-portrait-tabs/);
+  const html = render([invalid, { label: '<B>', image: '/AleriaAlmanach/b.png?x=1&y=2' }]);
+  assert.match(html, /data-portrait-tabs/);
+  assert.equal(html.match(/data-portrait-tab="/g).length, 2);
+  assert.equal(html.match(/data-portrait-pane="/g).length, 2);
+  assert.equal(html.match(/object-position:center center/g).length, 2);
+  assert.match(html, /data-portrait-pane="0" src="\.\/a.png" alt="A &amp; B" loading="eager"/);
+  assert.match(html, /data-portrait-pane="1" src="\.\/b.png\?x=1&amp;y=2" alt="&lt;B&gt;" loading="lazy"/);
+  assert.doesNotMatch(html, /javascript:|Ungültig|<B>/);
 });
 
 test('persisted visibility states render accurately and toggles remain usable with both rows hidden', () => {

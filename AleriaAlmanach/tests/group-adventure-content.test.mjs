@@ -12,6 +12,8 @@ const source = async id => JSON.parse(await readFile(new URL(`../modules/group-a
 test('browser folios match the source modules without embedding the spell and trait catalogues', async () => {
   const bundle = await readFile(new URL('../modules/group-adventures/group-adventures.global.js', import.meta.url), 'utf8');
   assert.doesNotMatch(bundle, /modules\/(spell-catalog|character-development)\//);
+  assert.doesNotMatch(bundle, /family-pedigrees|published-families|planung-penwaig-rhydens-aeltester-sohn/);
+  assert.doesNotMatch(bundle, /Nebel zieht über den Poller|previousTitle: "Arians Schiff"/);
   const api = runInNewContext(bundle + '\nAleriaGroupAdventures', { structuredClone });
   const training = new URL('../modules/gawain-duncan/source/gawain-duncan-online-2026-11-01.json', import.meta.url);
   const entries = await Promise.all(Object.keys(GROUP_ADVENTURE_MODULES).map(source));
@@ -63,19 +65,40 @@ test('Anarauts original retinue keeps every rank, portrait and name while empty 
   assert.doesNotMatch(next.pages[0].description, /Erzählerischer Einstieg/);
 });
 
-test('Arians second ship hierarchy assigns only the requested captain and preserves vacant silhouette slots', async () => {
+test('Arians Schiffskommando zeigt die fünf belegten Bordposten und erhält offene Stellen', async () => {
   const next = withGroupAdventureContent(await source('modul-1782120382311'));
   assert.equal(next.pages.filter(page => page.hierarchyPage).length, 2);
   const ship = next.pages.find(page => page.commentThreadKey === ARIAN_HIERARCHY_KEY);
   assert.ok(ship);
-  assert.deepEqual(collectGroupRoster({ pages: [ship] }).map(person => person.name), ['Arian Saethwyr']);
+  assert.match(ship.hierarchy.description, /Adroddwr straeon/);
+  assert.ok(next.pages[0].stats.some(([label, value]) => label === 'Zur See' && value.includes('Adroddwr straeon')));
+  const people = collectGroupRoster({ pages: [ship] });
+  assert.deepEqual(people.map(({ name, role }) => [name, role]), [
+    ['Arian Saethwyr', 'Schiffskapitänin'], ['Nerys Macrell', 'Erster Maat'],
+    ['Gethin Tymestl', 'Zweiter Maat'], ['Saithyr Penwaig', 'Quartiermeister'], ['Elidyr Gorwel', 'Navigator']
+  ]);
+  assert.ok(people.every(person => person.positions.length === 1));
+  assert.deepEqual(ship.hierarchy.levels.slice(0, 3).map(level => level.nodes.map(node => node.subtitle)),
+    [['Arian Saethwyr'], ['Nerys Macrell', 'Gethin Tymestl'], ['Saithyr Penwaig', 'Elidyr Gorwel']]);
   const nodes = ship.hierarchy.trees.flatMap(tree => tree.levels.flatMap(level => level.nodes));
   const vacant = nodes.filter(node => node.subtitle === 'VAKANT');
-  assert.ok(vacant.length > 0);
+  assert.equal(vacant.length, 49);
   assert.ok(vacant.every(node => node.portrait === '' && node.text.length > 25));
   assert.equal(nodes.filter(node => node.subtitle === 'Arian Saethwyr').length, 1);
   assert.equal(ship.hierarchy.trees.length, 3);
   assert.equal(next.pages.filter(page => page.landingPage).length, 1);
+});
+
+test('A legacy copy of Anarauts group keeps its introduction once when the version marker is missing', async () => {
+  const original = await source('modul-1782120382311');
+  original.pages[0].description = '<p>Eigene Einleitung</p>';
+  const first = withGroupAdventureContent(original);
+  const legacy = structuredClone(first);
+  delete legacy.groupAdventureContentVersion;
+  const refreshed = withGroupAdventureContent(legacy);
+  assert.match(refreshed.pages[0].description, /^<p>Eigene Einleitung<\/p><p>Anaraut Draig/);
+  assert.equal(refreshed.pages[0].description, first.pages[0].description);
+  assert.equal(refreshed.pages.filter(page => page.commentThreadKey === ARIAN_HIERARCHY_KEY).length, 1);
 });
 
 test('Idwals completed pages and crew cats remain exactly as authored outside the landing page', async () => {

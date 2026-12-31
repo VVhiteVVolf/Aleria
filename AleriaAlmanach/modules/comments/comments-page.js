@@ -100,21 +100,34 @@ function buildCommentsPage(entry, pageIndex, total) {
 
 function buildSessionArtColumn(page, entry) {
   // Keep site-root paths usable in a locally mounted Almanach.
-  const path = String(page.image || '').trim();
-  const src = sanitizeImageSrc(globalThis.location?.pathname?.includes('/AleriaAlmanach/')
-    ? path.replace(/^\/AleriaAlmanach\//, './') : path);
+  const mounted = globalThis.location?.pathname?.includes('/AleriaAlmanach/');
+  const localPath = path => mounted ? path.replace(/^\/AleriaAlmanach\//, './') : path;
+  const src = sanitizeImageSrc(localPath(String(page.image || '').trim()));
   if (!src) return '';
 
   const width = page.imageWidth != null && page.imageWidth !== ''
     ? `${Math.max(20, Math.min(70, Number(page.imageWidth) || 38))}%`
     : 'clamp(380px, 36vw, 560px)';
-  const settings = page.imageFit || page.imagePosition
-    ? buildModuleImageElementAttrs(page, 'cover', 'center center') : '';
+  const overlay = `<div class="session-art-overlay"></div>
+    <div class="session-art-stamp">${escapeHtml(entry.stamp)}</div>`;
+  const tabs = page.imageTabs?.length ? getModulePortraitTabs(page) : [];
+  let artwork;
+  if (tabs.length > 1) {
+    const panes = tabs.map((tab, index) =>
+      buildModulePortraitPaneImage(page, { ...tab, image: localPath(tab.image) }, index));
+    artwork = `<div class="module-portrait-tabs session-art-gallery" data-portrait-tabs>
+      <div class="session-art-view">${panes.join('')}${overlay}</div>
+      ${buildModulePortraitTabBar(tabs)}
+    </div>`;
+  } else {
+    const settings = page.imageFit || page.imagePosition
+      ? buildModuleImageElementAttrs(page, 'cover', 'center center') : '';
+    artwork = `<img src="${src}" alt="${escapeHtml(entry.title)}" loading="eager" decoding="async" fetchpriority="high"${settings}>
+      ${overlay}`;
+  }
   return `
     <div class="session-art-col" id="modal-img-col-el" style="width:${width};">
-      <img src="${src}" alt="${escapeHtml(entry.title)}" loading="eager" decoding="async" fetchpriority="high"${settings}>
-      <div class="session-art-overlay"></div>
-      <div class="session-art-stamp">${escapeHtml(entry.stamp)}</div>
+      ${artwork}
     </div>
     <div class="modal-resizer" id="modal-resizer"></div>`;
 }

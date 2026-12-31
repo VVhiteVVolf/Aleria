@@ -1,0 +1,119 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-30T19:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Die Leere Flasche",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Die Leere Flasche"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+      "desc": "Lady Lynne Arths schwere Kriegskogge aus Talgarth.",
+      "entries": []
+    },
+    "entry": {
+      "id": "leere-flasche-oberdeck",
+      "title": "Oberdeck",
+      "subtitle": "Die Klippen von Talgarth",
+      "type": "Schiff",
+      "category": "Die Leere Flasche",
+      "image": "./assets/bordorte/scenes/leere-flasche-oberdeck-v1.png",
+      "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-leere-flasche-oberdeck-v1.webp",
+      "symbol": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+      "stamp": "Die Leere Flasche",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Zwischen den Felsnadeln",
+          "commentThreadKey": "oberdeck",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/leere-flasche-oberdeck-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Der Wind drückt das weiße Segel so weit nach Lee, dass am Steuerstand die letzte Felsnadel dahinter verschwindet. Zwischen zwei Wellen ist vom Krähennest aus eine zweite Brandungslinie zu erkennen.</p><p>Mabli hält die Jolle am Fallreep. Vom Bug bis zur Pinne wartet die Wache auf die nächste Peilung. In dem Augenblick, in dem das Tuch wieder straff steht, hört man über das Wasser einen Pfiff.</p><p><strong>Hier anzutreffen</strong> · Lady Lynne Arth, Cerys Blodyn, Telyn Diafol, Nest Mathgraig, Mabli Morgwynt, Jenya Eirth, Sigrid Hirschhorn, Una Dyfrgi</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akajuete\">Lynnes Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akartenstube\">Kartenstube und Gesandtenzimmer</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-unterraum&amp;thread=leere-flasche-unterraum%3A%3Asession%3Aproviant\">Vorräte und Werkbank</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Amaate\">Kammer der Maate</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+          "sessionLocation": "Die Leere Flasche · Oberdeck · Zwischen den Felsnadeln",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Zwischen den Felsnadeln",
+          "sessionEmptyText": "Wem gilt der Pfiff, und wer kann von oben die Durchfahrt sehen?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "imageTabLabel": "An der Reling",
+          "imageTabs": [
+            {
+              "label": "Krähennest",
+              "image": "./assets/bordorte/scenes/leere-flasche-ausguck-v1.png"
+            },
+            {
+              "label": "Fallreep",
+              "image": "./assets/bordorte/scenes/leere-flasche-fallreep-v2.png"
+            }
+          ],
+          "sessionGuests": [
+            {
+              "name": "Lady Lynne Arth",
+              "role": "Schiffskapitänin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/lynne-arth.jpg"
+            },
+            {
+              "name": "Cerys Blodyn",
+              "role": "Erster Maat",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/cerys-blodyn.png"
+            },
+            {
+              "name": "Telyn Diafol",
+              "role": "Zweiter Maat",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/telyn-diafol.jpg"
+            },
+            {
+              "name": "Nest Mathgraig",
+              "role": "Steuerfrau",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/nest-mathgraig.png"
+            },
+            {
+              "name": "Mabli Morgwynt",
+              "role": "Bootsfrau",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png"
+            },
+            {
+              "name": "Jenya Eirth",
+              "role": "Navigatorin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/jenya-eirth.jpg"
+            },
+            {
+              "name": "Sigrid Hirschhorn",
+              "role": "Wachmeisterin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/sigrid-hirschhorn.png"
+            },
+            {
+              "name": "Una Dyfrgi",
+              "role": "Knappin zur See",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/una-dyfrgi.jpg"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wem gilt der Pfiff, und wer kann von oben die Durchfahrt sehen?"
+        }
+      ]
+    }
+  }
+}

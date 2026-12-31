@@ -1,0 +1,226 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-30T19:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Die Leere Flasche",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Die Leere Flasche"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+      "desc": "Lady Lynne Arths schwere Kriegskogge aus Talgarth.",
+      "entries": []
+    },
+    "entry": {
+      "id": "leere-flasche-zwischendeck",
+      "title": "Zwischendeck",
+      "subtitle": "Backen, Wachkammer, Herd und Heilkammer",
+      "type": "Schiff",
+      "category": "Die Leere Flasche",
+      "image": "./assets/bordorte/scenes/leere-flasche-logis-v1.png",
+      "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-leere-flasche-zwischendeck-v1.webp",
+      "symbol": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+      "stamp": "Die Leere Flasche",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Mannschaftslogis",
+          "commentThreadKey": "logis",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/leere-flasche-logis-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 61%",
+          "imageTall": true,
+          "sessionIntro": "<p>Die Bänke sind blank gescheuert. Unter dem Lukengitter wandert ein Muster aus hellem Licht über die Back, im gleichen Takt klopft draußen eine lose Leine gegen den Mast.</p><p>Awen hat für den Refrain ihres Lieds genau eine Pause gelassen. Wer seine Tasse zu spät auf den Tisch setzt, darf die nächste Strophe dichten.</p><p><strong>Hier anzutreffen</strong> · Awen Dyger, Bethan Prys, Ffion Bowen, Tesni Parry, Meleri Penry</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Aheilkammer\">Nerys’ Heilkammer</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+          "sessionLocation": "Die Leere Flasche · Zwischendeck · Mannschaftslogis",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Mannschaftslogis",
+          "sessionEmptyText": "Welche Geschichte aus Talgarth fehlt dem Lied noch?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Awen Dyger",
+              "role": "Schiffsbardin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/awen-dyger.png"
+            },
+            {
+              "name": "Bethan Prys",
+              "role": "Schiffskaplanin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/bethan-prys.png"
+            },
+            {
+              "name": "Ffion Bowen",
+              "role": "Schiffszimmerfrau",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/ffion-bowen.png"
+            },
+            {
+              "name": "Tesni Parry",
+              "role": "Schiffsköchin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/tesni-parry.png"
+            },
+            {
+              "name": "Meleri Penry",
+              "role": "Schreiberin & Adjutantin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/meleri-penry.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Welche Geschichte aus Talgarth fehlt dem Lied noch?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Wachkammer",
+          "commentThreadKey": "kammer",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/leere-flasche-kammer-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 68%",
+          "imageTall": true,
+          "sessionIntro": "<p>Unter der Back sitzen die Waffengurte auf Haken über den Kojen. Eine Schnalle schlägt im Seegang so laut ans Brett, dass man auch hinter der geschlossenen Tür kein Auge zubekommt.</p><p>Am Fuß der Treppe liegen zwei fast gleiche Gürtel. Nur einer davon hat innen eine frische Kerbe.</p><p><strong>Hier anzutreffen</strong> · Sigrid Hirschhorn, Arianrhod Cwingod, Eira Beryn, Una Dyfrgi, Mabli Morgwynt</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+          "sessionLocation": "Die Leere Flasche · Zwischendeck · Wachkammer",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Wachkammer",
+          "sessionEmptyText": "Welche der beiden Knappinnen erkennt die Kerbe?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Sigrid Hirschhorn",
+              "role": "Wachmeisterin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/sigrid-hirschhorn.png"
+            },
+            {
+              "name": "Arianrhod Cwingod",
+              "role": "Ritter zur See",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-cwingod/updated-2026-10-08/arianrhod-cwingod.jpg"
+            },
+            {
+              "name": "Eira Beryn",
+              "role": "Knappin zur See",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/eirlys-beryn.png"
+            },
+            {
+              "name": "Una Dyfrgi",
+              "role": "Knappin zur See",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/una-dyfrgi.jpg"
+            },
+            {
+              "name": "Mabli Morgwynt",
+              "role": "Bootsfrau",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Welche der beiden Knappinnen erkennt die Kerbe?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kombüse",
+          "commentThreadKey": "kombuese",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/leere-flasche-kombuese-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 68%",
+          "imageTall": true,
+          "sessionIntro": "<p>Sobald Tesni die Tür öffnet, zieht der Duft von Brot durchs Logis. Auf dem Brett liegt schon ein dicker Kanten für die Steuerfrau.</p><p>Die Schale daneben rutscht bei jeder Welle ein Stück näher zum Rand. Von der Vorratsluke darunter klopft jemand mit dem Stiel eines Löffels.</p><p><strong>Hier anzutreffen</strong> · Tesni Parry, Angharad Morglan, Bethan Prys</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-unterraum&amp;thread=leere-flasche-unterraum%3A%3Asession%3Aproviant\">Vorräte und Werkbank</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+          "sessionLocation": "Die Leere Flasche · Zwischendeck · Kombüse",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Kombüse",
+          "sessionEmptyText": "Wer bekommt die erste warme Schale der neuen Wache?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Tesni Parry",
+              "role": "Schiffsköchin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/tesni-parry.png"
+            },
+            {
+              "name": "Angharad Morglan",
+              "role": "Quartiermeisterin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/angharad-morglan.png"
+            },
+            {
+              "name": "Bethan Prys",
+              "role": "Schiffskaplanin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/bethan-prys.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wer bekommt die erste warme Schale der neuen Wache?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Nerys’ Heilkammer",
+          "commentThreadKey": "heilkammer",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/leere-flasche-heilkammer-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 61%",
+          "imageTall": true,
+          "sessionIntro": "<p>Nerys kann die Tür schließen und die Liege von beiden Seiten erreichen. Im Fenster trocknet ein Zweig Schafgarbe, darunter stehen Fläschchen mit unterschiedlich geknoteten Schnüren.</p><p>Eines davon riecht verdächtig nach Talgarther Whisky. Bethan kennt den Geruch aus der Taverne ihrer Familie.</p><p><strong>Hier anzutreffen</strong> · Nerys Bevan, Bethan Prys, Jenya Eirth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+          "sessionLocation": "Die Leere Flasche · Zwischendeck · Nerys’ Heilkammer",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Nerys’ Heilkammer",
+          "sessionEmptyText": "Welche Medizin hat Nerys für diesen Besuch vorgesehen?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Nerys Bevan",
+              "role": "Feldscherin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/nerys-bevan.png"
+            },
+            {
+              "name": "Bethan Prys",
+              "role": "Schiffskaplanin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/bethan-prys.png"
+            },
+            {
+              "name": "Jenya Eirth",
+              "role": "Navigatorin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/jenya-eirth.jpg"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Welche Medizin hat Nerys für diesen Besuch vorgesehen?"
+        }
+      ]
+    }
+  }
+}

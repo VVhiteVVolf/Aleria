@@ -6,6 +6,37 @@
 .session-page :is(.session-stage-bar, .comments-form-bar, .comment-pagination, .comment-turn-bar) { background: var(--hb-sheet); }
 .session-page .session-stage-title { font-family: var(--handbook-display); font-weight: 700; color: var(--handbook-ink); }
 .session-page .session-art-col { border: 5px solid transparent; border-image: var(--hb-frame); box-sizing: border-box; }
+/* The map and stamp stay over the illustration. The switcher has its own row. */
+.session-art-col:has(.session-art-gallery) { --scene-tab-height: 44px; }
+.session-art-gallery { height: 100%; }
+.session-focus-mode .session-art-gallery { display: none; }
+.session-art-view { position: relative; flex: 1; min-height: 0; overflow: hidden; }
+.session-art-gallery .module-portrait-tab-bar {
+  flex: 0 0 var(--scene-tab-height);
+  flex-wrap: nowrap;
+  justify-content: start;
+  gap: 2px;
+  padding: 2px;
+  box-sizing: border-box;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  background: var(--hb-sheet);
+}
+.session-art-gallery .module-portrait-tab {
+  flex: 1 0 auto;
+  padding: 3px;
+  font: 600 .82rem/1.2 var(--handbook-text);
+  letter-spacing: normal;
+  text-transform: none;
+  transition: none;
+  background: var(--hb-tab-face);
+  color: var(--handbook-ink);
+}
+.session-art-gallery .module-portrait-tab.active {
+  background: var(--hb-tab-dark);
+  color: var(--handbook-light);
+}
+.session-art-gallery .module-portrait-tab:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; }
 .session-page .session-art-stamp:not(:empty) {
   width: fit-content;
   max-width: calc(100% - 1.6rem);
@@ -89,7 +120,11 @@
 }
 @container module-content (max-width:860px) {
   .session-page { --scene-art-height: clamp(64px,10dvh,90px); }
+  .session-page:has(.session-art-gallery) { --scene-art-height: clamp(96px,16dvh,148px); }
   .session-page:not(.session-focus-mode) .session-art-col { height:var(--scene-art-height); }
+  .session-page:not(.session-focus-mode) .session-art-col:has(.session-art-gallery) {
+    height: calc(var(--scene-art-height) + var(--scene-tab-height));
+  }
 }
 
 /* Controls have the colour of the paper. Keep illustration and actor colours intact. */

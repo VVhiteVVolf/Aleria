@@ -1,0 +1,246 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-30T19:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Der Seebär",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Der Seebär"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/der-seebaer-wappen.png",
+      "desc": "Rhydian Arths Kriegskogge mit dem Bären auf dem Fischschwanz.",
+      "entries": []
+    },
+    "entry": {
+      "id": "seebaer-zwischendeck",
+      "title": "Zwischendeck",
+      "subtitle": "Iwrbans Fiedel und die vordere Wache",
+      "type": "Schiff",
+      "category": "Der Seebär",
+      "image": "./assets/bordorte/scenes/seebaer-logis-v1.png",
+      "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-seebaer-zwischendeck-v1.webp",
+      "symbol": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/der-seebaer-wappen.png",
+      "stamp": "Der Seebär",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Mannschaftslogis",
+          "commentThreadKey": "logis",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/seebaer-logis-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Iwrbans Fiedel hängt an einer Lederschlaufe über der Back. Wenn alle zusammen am Fall ziehen müssen, gibt er ihnen oben den Takt. Hier unten kann er ein Lied zu Ende spielen.</p><p>Jemand hat die Melodie der letzten Wache mit einer neuen Strophe versehen. Beim Wort „Meerjungfer“ sehen plötzlich alle zur Tür.</p><p><strong>Hier anzutreffen</strong> · Iwrban Dyger, Oenric Prys, Bjarne Rotsträhne, Leif Nebelkind, Cyror Cledrann, Gwylim Arth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=seebaer-oberdeck&amp;thread=seebaer-oberdeck%3A%3Asession%3Aoberdeck\">Unter dem Seebären</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Akammer\">Wachquartier und Waffen</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Akombuese\">Ellors Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Alazarett\">Neddwyns Lazarett</a></p><p><a href=\"./AleriaAlmanach.html?entry=seebaer\">Zum Deckplan</a></p>",
+          "sessionLocation": "Der Seebär · Zwischendeck · Mannschaftslogis",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Mannschaftslogis",
+          "sessionEmptyText": "Wer singt weiter, wenn die Maate hereinkommen?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Iwrban Dyger",
+              "role": "Schiffsmusikant",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/iwrban-dyger.png"
+            },
+            {
+              "name": "Oenric Prys",
+              "role": "Schiffskaplan",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/oenric-prys.png"
+            },
+            {
+              "name": "Bjarne Rotsträhne",
+              "role": "Segelmeister",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/bjarne-rotstraehne.png"
+            },
+            {
+              "name": "Leif Nebelkind",
+              "role": "Ausguck",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/leif-nebelkind.png"
+            },
+            {
+              "name": "Cyror Cledrann",
+              "role": "Reepschläger / Seiler",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/cyror-cledrann.png"
+            },
+            {
+              "name": "Gwylim Arth",
+              "role": "Zweiter Maat",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-arth/gwylim-arth.jpg"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wer singt weiter, wenn die Maate hereinkommen?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Wachquartier und Waffen",
+          "commentThreadKey": "kammer",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/seebaer-kammer-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 67%",
+          "imageTall": true,
+          "sessionIntro": "<p>Die Kojen der Ritter liegen an der vorderen Bordwand. Gegenüber hängen Schwerter und Schilde griffbereit an einer langen Leiste. Gwaeden kann den Raum zum Appell von innen schließen.</p><p>Unter einem Schild tritt langsam Wasser hervor. Die Lederschlaufen darüber sind trocken. Håkon hat den ersten Rostfleck schon mit dem Daumen blank gerieben.</p><p><strong>Hier anzutreffen</strong> · Gwaeden Beryn, Håkon Graufels, Llew Dyfrgi, Unig Unigol, Padrig Eirth, Barry Dianc, Clinoch Cwingod, Cadyn Morgwynt</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=seebaer-oberdeck&amp;thread=seebaer-oberdeck%3A%3Asession%3Aoberdeck\">Unter dem Seebären</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a></p><p><a href=\"./AleriaAlmanach.html?entry=seebaer\">Zum Deckplan</a></p>",
+          "sessionLocation": "Der Seebär · Zwischendeck · Wachquartier und Waffen",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Wachquartier und Waffen",
+          "sessionEmptyText": "Wer hat den Schild nach der letzten Wache hier abgestellt?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Gwaeden Beryn",
+              "role": "Wachmeister",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/gwaeden-beryn.png"
+            },
+            {
+              "name": "Håkon Graufels",
+              "role": "Waffenmeister",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/hakon-graufels.png"
+            },
+            {
+              "name": "Llew Dyfrgi",
+              "role": "Ritter zur See",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-dyfrgi/llew-dyfrgi.jpg"
+            },
+            {
+              "name": "Unig Unigol",
+              "role": "Ritter zur See",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-unigol/unig-unigol.jpg"
+            },
+            {
+              "name": "Padrig Eirth",
+              "role": "Ritter zur See",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-eirth/padrig-eirth.jpg"
+            },
+            {
+              "name": "Barry Dianc",
+              "role": "Ritter zur See",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-dianc/barry-dianc.png"
+            },
+            {
+              "name": "Clinoch Cwingod",
+              "role": "Ritter zur See",
+              "portrait": "/Stammbäume/assets/images/portraits/haus-cwingod/clinoch-cwingod.jpg"
+            },
+            {
+              "name": "Cadyn Morgwynt",
+              "role": "Knappe zur See",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/cadyn-morgwynt-v2.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wer hat den Schild nach der letzten Wache hier abgestellt?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Ellors Kombüse",
+          "commentThreadKey": "kombuese",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/seebaer-kombuese-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 65%",
+          "imageTall": true,
+          "sessionIntro": "<p>Ellor hat den schweren Kupfertopf in die Herdstelle gesetzt. Der Dampf zieht zur Luke hoch und vom Deck fällt ein dünner Regen aus Salztropfen herein.</p><p>Für die Nachtwache reicht der Eintopf noch, solange niemand ein zweites Mal kommt. Am Haken neben der Tür hängt bereits ein leerer Napf.</p><p><strong>Hier anzutreffen</strong> · Ellor Parry, Ketil Rabenzorn, Pereth Halenwych</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=seebaer-unterraum&amp;thread=seebaer-unterraum%3A%3Asession%3Aproviant\">Fässer und Vorräte</a></p><p><a href=\"./AleriaAlmanach.html?entry=seebaer\">Zum Deckplan</a></p>",
+          "sessionLocation": "Der Seebär · Zwischendeck · Ellors Kombüse",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Ellors Kombüse",
+          "sessionEmptyText": "Wer schickt den Napf zurück, und woher kommt noch eine Portion?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Ellor Parry",
+              "role": "Schiffskoch",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/ellor-parry.png"
+            },
+            {
+              "name": "Ketil Rabenzorn",
+              "role": "Proviantmeister",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/ketil-rabenzorn.png"
+            },
+            {
+              "name": "Pereth Halenwych",
+              "role": "Vorratsgehilfe",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/pereth-halenwych.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wer schickt den Napf zurück, und woher kommt noch eine Portion?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Neddwyns Lazarett",
+          "commentThreadKey": "lazarett",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/seebaer-lazarett-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 65%",
+          "imageTall": true,
+          "sessionIntro": "<p>Hinter der schweren Tür wird der Lärm aus dem Logis dumpf. Neddwyn hält die Schienen nach Länge geordnet und wärmt die Binden vor dem Anlegen in der Hand.</p><p>Eine der schmalen Schienen ist frisch mit dem Messer geglättet. Daran klebt ein einzelnes orangefarbenes Haar.</p><p><strong>Hier anzutreffen</strong> · Neddwyn Bevan, Oenric Prys, Cadyn Morgwynt</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=seebaer-zwischendeck&amp;thread=seebaer-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a></p><p><a href=\"./AleriaAlmanach.html?entry=seebaer\">Zum Deckplan</a></p>",
+          "sessionLocation": "Der Seebär · Zwischendeck · Neddwyns Lazarett",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Neddwyns Lazarett",
+          "sessionEmptyText": "Für wessen Bein hat Neddwyn eine so kurze Schiene gebraucht?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Neddwyn Bevan",
+              "role": "Feldscher",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/neddwyn-bevan.png"
+            },
+            {
+              "name": "Oenric Prys",
+              "role": "Schiffskaplan",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/oenric-prys.png"
+            },
+            {
+              "name": "Cadyn Morgwynt",
+              "role": "Knappe zur See",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/rhydians-schiffsmannschaft/portraits-2026-10-05/cadyn-morgwynt-v2.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Für wessen Bein hat Neddwyn eine so kurze Schiene gebraucht?"
+        }
+      ]
+    }
+  }
+}

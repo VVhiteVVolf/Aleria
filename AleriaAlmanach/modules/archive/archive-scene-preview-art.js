@@ -1,7 +1,7 @@
 // Reviewed scene art for modules with legacy covers, opaque URLs, or no scene page.
 const ARCHIVE_SCENE_PREVIEW_ART = (() => {
   const publicArt = path => `./public/assets/${path}`;
-  const previewArt = id => `/AleriaAlmanach/assets/archive-scene-previews/${id}-v1.webp`;
+  const previewArt = id => `./assets/archive-scene-previews/${id}-v1.webp`;
   const coastalArt = name => `../Ereignisse/assets/coastal-history/${name}.webp`;
   const sixUnnamedGroups = ['iii', 'iv', 'v', 'vi', 'vii', 'viii'].map(group => `zitteraale-gruppe-${group}`);
   const maritimePreviews = [
@@ -14,6 +14,9 @@ const ARCHIVE_SCENE_PREVIEW_ART = (() => {
     'roter-drache', 'arkanistenfieber', 'theriantrophie', 'ruinenpforte-merent-trevyrn', 'sanktoren',
     'totenkult-lokan', 'koenigsball', 'celtigerns-wacht-anhoerung', 'herberge-bei-owains-anwesen',
     'owains-anwesen', 'modul-1781813764249', 'zum-roten-drachen-taverne',
+    'tiefenwyrm', 'tiefenwyrm-hauptdeck', 'tiefenwyrm-achterkastell', 'tiefenwyrm-zwischendeck', 'tiefenwyrm-unterraum',
+    ...['leere-flasche', 'arians-schiff', 'seebaer'].flatMap(ship =>
+      [ship, ...['oberdeck', 'kajueten', 'zwischendeck', 'unterraum'].map(area => ship + '-' + area)]),
     ...sixUnnamedGroups, ...maritimePreviews
   ];
 

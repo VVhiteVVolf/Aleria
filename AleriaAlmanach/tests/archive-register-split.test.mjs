@@ -135,6 +135,8 @@ test('relocated places preserve old links and stored entries without duplicate e
   const projected = api.projectSections(stored).filter(item => item.tab === 'Spielbereich');
   assert.deepEqual(Array.from(projected, item => Array.from(item.path)), [newPath, [...newPath, 'Torhaus'], unrelated.path]);
   assert.equal(projected[0].placeHref, moved.placeHref);
+  assert.equal(projected[1].nodeId, undefined);
+  assert.equal(api.getStoredSection(projected[1]).nodeId, 'node:torhaus');
   assert.equal(api.getStoredSection(projected[1]), oldChild);
   assert.equal(resolveThread('rhoswen-gespraech::session:abend', projected).entry, saved);
   assert.deepEqual(Array.from(api.resolvePath('Spielbereich', oldPath)), newPath);

@@ -1,0 +1,191 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-31T16:17:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Adroddwr straeon",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Adroddwr straeon"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+      "desc": "Arian Saethwyr führt die Adroddwr straeon im Gefolge Anaraut Draigs.",
+      "entries": []
+    },
+    "entry": {
+      "id": "arians-schiff-zwischendeck",
+      "title": "Zwischendeck",
+      "subtitle": "Logis, Waffenkammer und Kombüse",
+      "type": "Schiff",
+      "category": "Adroddwr straeon",
+      "image": "./assets/bordorte/scenes/arians-schiff-logis-v1.png",
+      "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-arians-schiff-zwischendeck-v1.webp",
+      "symbol": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+      "stamp": "Adroddwr straeon",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Mannschaftslogis",
+          "commentThreadKey": "logis",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/arians-schiff-logis-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 60%",
+          "imageTall": true,
+          "sessionIntro": "<p>Eine leere Hängematte schwingt langsam über den Kisten. Das blaue Kissen darin ist noch warm. Vom Niedergang her tropft Wasser auf die unterste Stufe.</p><p>Nerys hat eben die Stimme eines Kameraden an der Luke erkannt. Die Freiwache sollte eigentlich noch eine Stunde schlafen können.</p><p><strong>Hier anzutreffen</strong> · Nerys Macrell, Gethin Tymestl, Saithyr Penwaig, Elidyr Gorwel</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-oberdeck&amp;thread=arians-schiff-oberdeck%3A%3Asession%3Aoberdeck\">Im Schutz der Klippen</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Akammer\">Waffenkammer</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+          "sessionLocation": "Adroddwr straeon · Zwischendeck · Mannschaftslogis",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Mannschaftslogis",
+          "sessionEmptyText": "Wen sucht die Wache zu dieser Stunde im Logis?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-macrell--nerys-macrell",
+              "role": "Erster Maat"
+            }
+          ],
+          "sessionCast": [
+            "person--haus-macrell--nerys-macrell"
+          ],
+          "sessionGuests": [
+            {
+              "name": "Gethin Tymestl",
+              "role": "Zweiter Maat",
+              "portrait": "../Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+            },
+            {
+              "name": "Saithyr Penwaig",
+              "role": "Quartiermeister",
+              "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/saithyr-penwaig-v2.webp"
+            },
+            {
+              "name": "Elidyr Gorwel",
+              "role": "Navigator",
+              "portrait": "../Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wen sucht die Wache zu dieser Stunde im Logis?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Waffenkammer",
+          "commentThreadKey": "kammer",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/arians-schiff-kammer-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 24%",
+          "imageTall": true,
+          "sessionIntro": "<p>Hier vorn ist jeder Stoß gegen die Wellen zu spüren. Gethin hebt den Schild aus der Halterung. Hinter dem Rand kommen zwei Speerschäfte zum Vorschein.</p><p>Am Griff des einen klebt noch nasser Sand. Seit gestern Abend liegt die Küste außer Sicht.</p><p><strong>Hier anzutreffen</strong> · Gethin Tymestl, Arian Saethwyr, Elidyr Gorwel</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-oberdeck&amp;thread=arians-schiff-oberdeck%3A%3Asession%3Aoberdeck\">Im Schutz der Klippen</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+          "sessionLocation": "Adroddwr straeon · Zwischendeck · Waffenkammer",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Waffenkammer",
+          "sessionEmptyText": "Wer hat den Speer zurückgebracht?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "bFUmD1snc4TSIGLRPuSx",
+              "role": "Schiffskapitänin"
+            }
+          ],
+          "sessionCast": [
+            "bFUmD1snc4TSIGLRPuSx"
+          ],
+          "sessionGuests": [
+            {
+              "name": "Gethin Tymestl",
+              "role": "Zweiter Maat",
+              "portrait": "../Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+            },
+            {
+              "name": "Elidyr Gorwel",
+              "role": "Navigator",
+              "portrait": "../Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wer hat den Speer zurückgebracht?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kombüse",
+          "commentThreadKey": "kombuese",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/arians-schiff-kombuese-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 59%",
+          "imageTall": true,
+          "sessionIntro": "<p>In der geschlossenen Kombüse ist der Nebel bloß ein heller Fleck im Fenster. Über einem dunklen Becher steigt der Dampf in schmalen Fäden auf.</p><p>Nerys schiebt den Becher über das Brett. Die Geschichte von der letzten Überfahrt würde sie gern noch einmal von Anfang an hören.</p><p><strong>Hier anzutreffen</strong> · Nerys Macrell, Gethin Tymestl, Arian Saethwyr, Saithyr Penwaig</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-zwischendeck&amp;thread=arians-schiff-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-unterraum&amp;thread=arians-schiff-unterraum%3A%3Asession%3Aproviant\">Segellast und Vorräte</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+          "sessionLocation": "Adroddwr straeon · Zwischendeck · Kombüse",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Kombüse",
+          "sessionEmptyText": "Weshalb hat sich damals niemand getraut, die Kapitänin zu wecken?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-macrell--nerys-macrell",
+              "role": "Erster Maat"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "bFUmD1snc4TSIGLRPuSx",
+              "role": "Schiffskapitänin"
+            }
+          ],
+          "sessionCast": [
+            "person--haus-macrell--nerys-macrell",
+            "bFUmD1snc4TSIGLRPuSx"
+          ],
+          "sessionGuests": [
+            {
+              "name": "Gethin Tymestl",
+              "role": "Zweiter Maat",
+              "portrait": "../Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+            },
+            {
+              "name": "Saithyr Penwaig",
+              "role": "Quartiermeister",
+              "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/saithyr-penwaig-v2.webp"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Weshalb hat sich damals niemand getraut, die Kapitänin zu wecken?"
+        }
+      ]
+    }
+  }
+}

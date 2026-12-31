@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "feature": "tiefenwyrm",
+  "generator": "built-in image_gen",
+  "images": [
+    {
+      "key": "sidebar-schiffsbuch",
+      "version": 1,
+      "kind": "icons",
+      "source": "AleriaAlmanach/docs/art/tiefenwyrm-20261228/originals/icons/sidebar-schiffsbuch-v1.png",
+      "original": "AleriaAlmanach/docs/art/tiefenwyrm-20261228/originals/icons/sidebar-schiffsbuch-v1.png",
+      "active": "AleriaAlmanach/assets/tiefenwyrm/icons/sidebar-schiffsbuch-v1.png",
+      "referenced_image_paths": [
+        "AleriaAlmanach/public/assets/archive-handbook/kapitelzeichen-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/book-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/clock-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/crown-v1.webp"
+      ],
+      "prompt": "Create original Aleria illustrated field handbook interface artwork, collectible fine 19th-century expedition book craft. Use attached chapter marks only as style reference for bold dark sepia contours, chased warm antique gold engraving and delicate hatching. No letters, no words, no numbers, no symbols from existing games, no UI screenshot, only the requested standalone artwork at high production quality.\n\nDraw exactly ONE hand-engraved chapter mark on a genuinely transparent square canvas. A single bold cut-out symbol specifically for a tiny sidebar entry. Solid warm old-gold metal, rich sepia contours and engraved hatching inside bright distinct silhouettes quickly legible at 24px, same light as reference, no enclosing plates or badges. First image: the archive chapter marks set for the brass material, engraved highlights and flat silhouette. Second image: the book for the strength of the outer contour, ivory and selective hatching. Third image: the watch for legibility and the broad, simple shapes. Fourth image: the crown for warm gold with a controlled garnet-red detail. Continue this same family with ONE original motif only, no sheet, no grid.\n\nFor the ship’s log, a compact CLOSED medieval ship's journal in a gentle three-quarter view. The deep russet leather cover has ONE prominent raised old-gold anchor stamp filling its face, two stout brass corner guards and a short red bookmark peeking from thick cream page edges. Make the face nearly frontal to read the bold golden anchor from across the room. One volume only, no quill.\n\nCentered and isolated, maximum dimension 81% of canvas, clear equal air on all sides. Flat high contrast emblem, confident bold nearly-black brown keyline flowing around the entire object, clean silhouette, a few precise etched cuts, ivory glints, broad high-value shapes, readable from far away. The whole inner object must be SOLID OPAQUE except actual empty holes through it. True transparent alpha zero beyond its outer contour and through openings. No cast shadows, glow, floor, surroundings, figures, frames, backing disc, paper background, lettering, shading outside the object, gray haze or painted checkerboard.",
+      "transparent_background": true,
+      "styleSource": "AleriaAlmanach/docs/art/almanach-handbuch-20261215/generation-prompts.json#sinnbilder"
+    },
+    {
+      "key": "sidebar-hauptdeck",
+      "version": 1,
+      "kind": "icons",
+      "source": "AleriaAlmanach/docs/art/tiefenwyrm-20261228/originals/icons/sidebar-hauptdeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/tiefenwyrm-20261228/originals/icons/sidebar-hauptdeck-v1.png",
+      "active": "AleriaAlmanach/assets/tiefenwyrm/icons/sidebar-hauptdeck-v1.png",
+      "referenced_image_paths": [
+        "AleriaAlmanach/public/assets/archive-handbook/kapitelzeichen-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/book-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/clock-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/crown-v1.webp"
+      ],
+      "prompt": "Create original Aleria illustrated field handbook interface artwork, collectible fine 19th-century expedition book craft. Use attached chapter marks only as style reference for bold dark sepia contours, chased warm antique gold engraving and delicate hatching. No letters, no words, no numbers, no symbols from existing games, no UI screenshot, only the requested standalone artwork at high production quality.\n\nDraw exactly ONE hand-engraved chapter mark on a genuinely transparent square canvas. A single bold cut-out symbol specifically for a tiny sidebar entry. Solid warm old-gold metal, rich sepia contours and engraved hatching inside bright distinct silhouettes quickly legible at 24px, same light as reference, no enclosing plates or badges. First image: the archive chapter marks set for the brass material, engraved highlights and flat silhouette. Second image: the book for the strength of the outer contour, ivory and selective hatching. Third image: the watch for legibility and the broad, simple shapes. Fourth image: the crown for warm gold with a controlled garnet-red detail. Continue this same family with ONE original motif only, no sheet, no grid.\n\nFor the main deck, ONE striking billowed medieval square sail on its single upright golden mast with a single straight horizontal golden yard. The big nearly square sail has three very broad vertical alternating panels of deep garnet red, charcoal black and garnet red cloth. Two thin ivory glints on its curved creases. The mast extends a little above and below the cloth. The rounded wind-filled lower hem curves up at the corners. A clean simple silhouette of just that lone square sail, mast and yard. No hull, flag, second sail, ropes or water.\n\nCentered and isolated, maximum dimension 81% of canvas, clear equal air on all sides. Flat high contrast emblem, confident bold nearly-black brown keyline flowing around the entire object, clean silhouette, a few precise etched cuts, ivory glints, broad high-value shapes, readable from far away. The whole inner object must be SOLID OPAQUE except actual empty holes through it. True transparent alpha zero beyond its outer contour and through openings. No cast shadows, glow, floor, surroundings, figures, frames, backing disc, paper background, lettering, shading outside the object, gray haze or painted checkerboard.",
+      "transparent_background": true,
+      "styleSource": "AleriaAlmanach/docs/art/almanach-handbuch-20261215/generation-prompts.json#sinnbilder"
+    },
+    {
+      "key": "sidebar-achterkastell",
+      "version": 1,
+      "kind": "icons",
+      "source": "AleriaAlmanach/docs/art/tiefenwyrm-20261228/originals/icons/sidebar-achterkastell-v1.png",
+      "original": "AleriaAlmanach/docs/art/tiefenwyrm-20261228/originals/icons/sidebar-achterkastell-v1.png",
+      "active": "AleriaAlmanach/assets/tiefenwyrm/icons/sidebar-achterkastell-v1.png",
+      "referenced_image_paths": [
+        "AleriaAlmanach/public/assets/archive-handbook/kapitelzeichen-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/book-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/clock-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/crown-v1.webp"
+      ],
+      "prompt": "Create original Aleria illustrated field handbook interface artwork, collectible fine 19th-century expedition book craft. Use attached chapter marks only as style reference for bold dark sepia contours, chased warm antique gold engraving and delicate hatching. No letters, no words, no numbers, no symbols from existing games, no UI screenshot, only the requested standalone artwork at high production quality.\n\nDraw exactly ONE hand-engraved chapter mark on a genuinely transparent square canvas. A single bold cut-out symbol specifically for a tiny sidebar entry. Solid warm old-gold metal, rich sepia contours and engraved hatching inside bright distinct silhouettes quickly legible at 24px, same light as reference, no enclosing plates or badges. First image: the archive chapter marks set for the brass material, engraved highlights and flat silhouette. Second image: the book for the strength of the outer contour, ivory and selective hatching. Third image: the watch for legibility and the broad, simple shapes. Fourth image: the crown for warm gold with a controlled garnet-red detail. Continue this same family with ONE original motif only, no sheet, no grid.\n\nFor steering and navigation at the stern, ONE powerful compass rose in a circular antique brass compass ring. A star with four big pointed cardinal rays and four shorter intercardinal rays faces straight forward. The long star tips should project slightly through its thin brass ring. Half golden and half darker amber faces, with just the upper, north point in garnet red and a small bright brass central pivot. Transparent open gaps between the star and the ring. No compass letters or tick marks and no hands. Bold unmistakable nautical wind rose, no steering wheel or watch.\n\nCentered and isolated, maximum dimension 81% of canvas, clear equal air on all sides. Flat high contrast emblem, confident bold nearly-black brown keyline flowing around the entire object, clean silhouette, a few precise etched cuts, ivory glints, broad high-value shapes, readable from far away. The whole inner object must be SOLID OPAQUE except actual empty holes through it. True transparent alpha zero beyond its outer contour and through openings. No cast shadows, glow, floor, surroundings, figures, frames, backing disc, paper background, lettering, shading outside the object, gray haze or painted checkerboard.",
+      "transparent_background": true,
+      "styleSource": "AleriaAlmanach/docs/art/almanach-handbuch-20261215/generation-prompts.json#sinnbilder"
+    },
+    {
+      "key": "sidebar-zwischendeck",
+      "version": 1,
+      "kind": "icons",
+      "source": "AleriaAlmanach/docs/art/tiefenwyrm-20261228/originals/icons/sidebar-zwischendeck-v1.png",
+      "original": "AleriaAlmanach/docs/art/tiefenwyrm-20261228/originals/icons/sidebar-zwischendeck-v1.png",
+      "active": "AleriaAlmanach/assets/tiefenwyrm/icons/sidebar-zwischendeck-v1.png",
+      "referenced_image_paths": [
+        "AleriaAlmanach/public/assets/archive-handbook/kapitelzeichen-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/book-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/clock-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/crown-v1.webp"
+      ],
+      "prompt": "Create original Aleria illustrated field handbook interface artwork, collectible fine 19th-century expedition book craft. Use attached chapter marks only as style reference for bold dark sepia contours, chased warm antique gold engraving and delicate hatching. No letters, no words, no numbers, no symbols from existing games, no UI screenshot, only the requested standalone artwork at high production quality.\n\nDraw exactly ONE hand-engraved chapter mark on a genuinely transparent square canvas. A single bold cut-out symbol specifically for a tiny sidebar entry. Solid warm old-gold metal, rich sepia contours and engraved hatching inside bright distinct silhouettes quickly legible at 24px, same light as reference, no enclosing plates or badges. First image: the archive chapter marks set for the brass material, engraved highlights and flat silhouette. Second image: the book for the strength of the outer contour, ivory and selective hatching. Third image: the watch for legibility and the broad, simple shapes. Fourth image: the crown for warm gold with a controlled garnet-red detail. Continue this same family with ONE original motif only, no sheet, no grid.\n\nFor the ship's inhabited deck, ONE hand-carried medieval ship's lantern. Compact, broad old-brass oil lantern with a strong arched carrying loop, a shallow dome cap, stout angular frame, amber-ivory horn panes with one deep orange-red flame clearly visible at the center. Simple frontal silhouette recognizable even in miniature. Give it a maritime character with a single stout protective brass crossbar near the base. No light escaping the silhouette, no rays or halo, no chains.\n\nCentered and isolated, maximum dimension 81% of canvas, clear equal air on all sides. Flat high contrast emblem, confident bold nearly-black brown keyline flowing around the entire object, clean silhouette, a few precise etched cuts, ivory glints, broad high-value shapes, readable from far away. The whole inner object must be SOLID OPAQUE except actual empty holes through it. True transparent alpha zero beyond its outer contour and through openings. No cast shadows, glow, floor, surroundings, figures, frames, backing disc, paper background, lettering, shading outside the object, gray haze or painted checkerboard.",
+      "transparent_background": true,
+      "styleSource": "AleriaAlmanach/docs/art/almanach-handbuch-20261215/generation-prompts.json#sinnbilder"
+    },
+    {
+      "key": "sidebar-unterraum",
+      "version": 1,
+      "kind": "icons",
+      "source": "AleriaAlmanach/docs/art/tiefenwyrm-20261228/originals/icons/sidebar-unterraum-v1.png",
+      "original": "AleriaAlmanach/docs/art/tiefenwyrm-20261228/originals/icons/sidebar-unterraum-v1.png",
+      "active": "AleriaAlmanach/assets/tiefenwyrm/icons/sidebar-unterraum-v1.png",
+      "referenced_image_paths": [
+        "AleriaAlmanach/public/assets/archive-handbook/kapitelzeichen-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/book-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/clock-v1.webp",
+        "AleriaAlmanach/public/assets/archive-handbook/werkzeuge/crown-v1.webp"
+      ],
+      "prompt": "Create original Aleria illustrated field handbook interface artwork, collectible fine 19th-century expedition book craft. Use attached chapter marks only as style reference for bold dark sepia contours, chased warm antique gold engraving and delicate hatching. No letters, no words, no numbers, no symbols from existing games, no UI screenshot, only the requested standalone artwork at high production quality.\n\nDraw exactly ONE hand-engraved chapter mark on a genuinely transparent square canvas. A single bold cut-out symbol specifically for a tiny sidebar entry. Solid warm old-gold metal, rich sepia contours and engraved hatching inside bright distinct silhouettes quickly legible at 24px, same light as reference, no enclosing plates or badges. First image: the archive chapter marks set for the brass material, engraved highlights and flat silhouette. Second image: the book for the strength of the outer contour, ivory and selective hatching. Third image: the watch for legibility and the broad, simple shapes. Fourth image: the crown for warm gold with a controlled garnet-red detail. Continue this same family with ONE original motif only, no sheet, no grid.\n\nFor the lower cargo hold, ONE sturdy sealed maritime provision barrel seen from slightly above, leaning just a little to the right. Rounded warm oak staves, dark lines, two substantial bright antique brass hoops, three large highlights, a thick round wooden lid. A single small garnet-red wax seal near the upper hoop. Strong bowed sides, wide and stout, classic cask silhouette. No stand, spill, spigot, surrounding objects or ground.\n\nCentered and isolated, maximum dimension 81% of canvas, clear equal air on all sides. Flat high contrast emblem, confident bold nearly-black brown keyline flowing around the entire object, clean silhouette, a few precise etched cuts, ivory glints, broad high-value shapes, readable from far away. The whole inner object must be SOLID OPAQUE except actual empty holes through it. True transparent alpha zero beyond its outer contour and through openings. No cast shadows, glow, floor, surroundings, figures, frames, backing disc, paper background, lettering, shading outside the object, gray haze or painted checkerboard.",
+      "transparent_background": true,
+      "styleSource": "AleriaAlmanach/docs/art/almanach-handbuch-20261215/generation-prompts.json#sinnbilder"
+    }
+  ]
+}

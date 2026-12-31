@@ -1,7 +1,7 @@
 import { WORLD_CONTENT_TASKS } from './world-content-tasks.mjs';
 import { COMMENT_PRESENTATION_TASKS } from './comment-presentation-tasks.mjs';
 import { DRAIG_GARDE_TASKS } from './draig-garde-tasks.mjs';
-import { ADVENTURE_SYSTEM_TASKS } from './adventure-system-tasks.mjs';
+import { ADVENTURE_SYSTEM_TASKS, ARIAN_SHIP_INPUTS } from './adventure-system-tasks.mjs';
 import { CHARACTER_REFERENCE_TASKS } from './character-reference-tasks.mjs';
 import { PATRICK_BIOGRAPHY_TASKS } from './patrick-biography-tasks.mjs';
 import { readFileSync } from 'node:fs';
@@ -55,16 +55,23 @@ const economySourceInputs = [
 // which deliberately blocks image requests, but CSS, vendor code and family data do.
 export const SITE_BUILD_TASKS = [
   {
-    id: 'tiefenwyrm', label: 'Tiefenwyrm deck modules, crew, artwork and archive paths',
+    id: 'tiefenwyrm', label: 'Ship decks, crews, artwork and archive paths',
     inputs: ['AleriaAlmanach/modules/tiefenwyrm/', 'AleriaAlmanach/assets/tiefenwyrm/',
+      'AleriaAlmanach/modules/bordorte/', 'AleriaAlmanach/assets/bordorte/', 'AleriaAlmanach/docs/art/bordorte-20261230/',
+      'AleriaAlmanach/scripts/build-bordorte.mjs', 'AleriaAlmanach/scripts/ship-catalog.mjs', 'Charakter Archiv Exporte/Module/Bordorte/',
+      'AleriaAlmanach/assets/archive-scene-previews/', 'AleriaAlmanach/modules/archive/archive-scene-preview-art.js',
+      'AleriaAlmanach/modules/archive/archive-register-split.js', 'AleriaAlmanach/modules/core/app-core.js',
+      'AleriaAlmanach/modules/module-editor/module-editor-data.js', 'AleriaAlmanach/modules/group-adventures/anaraut-content.mjs',
+      'AleriaAlmanach/modules/group-adventures/source/', 'AleriaAlmanach/assets/ship-crews/', almanach('bordorte'),
+      'Stammbäume/assets/js/data/', ...ARIAN_SHIP_INPUTS,
       'AleriaAlmanach/docs/art/tiefenwyrm-20261228/', 'AleriaAlmanach/modules/archive/archive-section-registration.mjs',
       'AleriaAlmanach/modules/archive/thumbnails/', 'AleriaAlmanach/modules/cenyr-play-regions/location-scene-modules.mjs',
-      'AleriaAlmanach/modules/group-adventures/source/idwals-schiffsmannschaft-2026-11-01.json',
       'AleriaAlmanach/modules/landing/group-landing-roster.js', 'AleriaAlmanach/AleriaAlmanach.html',
       'AleriaAlmanach/scripts/build-tiefenwyrm.mjs', 'AleriaAlmanach/scripts/artwork/admit-authored-raster-art.mjs',
       'Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png', 'Charakter Archiv Exporte/Module/Tiefenwyrm/',
       'CharakterDatenbank/registry.json', 'netlify/build/publication-policy.mjs', almanach('tiefenwyrm')],
-    commands: [['AleriaAlmanach/scripts/build-tiefenwyrm.mjs', '--check'], testCommand(almanach('tiefenwyrm'))]
+    commands: [['AleriaAlmanach/scripts/build-tiefenwyrm.mjs', '--check'], ['AleriaAlmanach/scripts/build-bordorte.mjs', '--check'],
+      testCommand(almanach('tiefenwyrm'), almanach('bordorte'))]
   },
   {
     id: 'goldene-fassung', label: 'Ffals jewellery shop, catalogues, staffing and four rooms', parallelValidation: true,

@@ -72,6 +72,23 @@ function sanitizeModuleCastDetails(details, fallbackIds = []) {
     .filter(Boolean);
 }
 
+// Guests are manual comment templates. Never import an actor ID or player assignment.
+function sanitizeModuleSessionGuests(source) {
+  const guests = [];
+  const seen = new Set();
+  for (const guest of Array.isArray(source) ? source : []) {
+    if (typeof guest?.name !== 'string') continue;
+    const name = guest.name.trim().replace(/\s+/g, ' ').slice(0, 60).trim();
+    const key = name.toLocaleLowerCase('de');
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    const role = typeof guest.role === 'string' ? guest.role.trim().replace(/\s+/g, ' ').slice(0, 80).trim() : '';
+    const portrait = typeof guest.portrait === 'string' ? sanitizeHref(guest.portrait, { encodeForHtml: false }) : '';
+    guests.push({ name, role, portrait });
+  }
+  return guests;
+}
+
 function getModuleCastIdsFromSource(source) {
   const ids = Array.isArray(source?.sessionCast) ? source.sessionCast.map(item => String(item || '').trim()).filter(Boolean) : [];
   if (ids.length) return ids;

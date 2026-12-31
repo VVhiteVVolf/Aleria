@@ -1,0 +1,175 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-30T19:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Die Leere Flasche",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Die Leere Flasche"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+      "desc": "Lady Lynne Arths schwere Kriegskogge aus Talgarth.",
+      "entries": []
+    },
+    "entry": {
+      "id": "leere-flasche-kajueten",
+      "title": "Kajüten und Kartenstube",
+      "subtitle": "Lynne, ihre Maate und die Gesandten",
+      "type": "Schiff",
+      "category": "Die Leere Flasche",
+      "image": "./assets/bordorte/scenes/leere-flasche-kajuete-v1.png",
+      "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-leere-flasche-kajueten-v1.webp",
+      "symbol": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+      "stamp": "Die Leere Flasche",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Lynnes Kajüte",
+          "commentThreadKey": "kajuete",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/leere-flasche-kajuete-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 39%",
+          "imageTall": true,
+          "sessionIntro": "<p>Die Sonne fällt durch grünes Glas auf Lynnes Schreibbrett. Wenn jemand fragt, was bei der Taufe aus dem Whisky geworden ist, zeigt Meleri wortlos auf die leere Flasche.</p><p>Auf der letzten Seite des Buchs ist noch Platz für eine Zeile. Draußen klopft jemand zweimal, wartet und klopft ein drittes Mal.</p><p><strong>Hier anzutreffen</strong> · Lady Lynne Arth, Meleri Penry, Cerys Blodyn, Eira Beryn</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akartenstube\">Kartenstube und Gesandtenzimmer</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Amaate\">Kammer der Maate</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+          "sessionLocation": "Die Leere Flasche · Kajüten und Kartenstube · Lynnes Kajüte",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Lynnes Kajüte",
+          "sessionEmptyText": "Wer wartet vor der Tür, und darf Meleri beim Gespräch bleiben?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Lady Lynne Arth",
+              "role": "Schiffskapitänin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/lynne-arth.jpg"
+            },
+            {
+              "name": "Meleri Penry",
+              "role": "Schreiberin & Adjutantin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/meleri-penry.png"
+            },
+            {
+              "name": "Cerys Blodyn",
+              "role": "Erster Maat",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/cerys-blodyn.png"
+            },
+            {
+              "name": "Eira Beryn",
+              "role": "Knappin zur See",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/eirlys-beryn.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wer wartet vor der Tür, und darf Meleri beim Gespräch bleiben?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kammer der Maate",
+          "commentThreadKey": "maate",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/leere-flasche-maate-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Zwischen zwei übereinanderliegenden Kojen und der verriegelten Tür bleibt gerade genug Platz für den Wachwechsel. Der grüne Gurt am Pfosten schwingt mit jeder Welle gegen die Wand.</p><p>Cerys und Telyn können die meisten Leute am Schritt über ihren Köpfen erkennen. Heute bleibt ein Paar Stiefel genau über der Kammer stehen.</p><p><strong>Hier anzutreffen</strong> · Cerys Blodyn, Telyn Diafol, Mabli Morgwynt</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akajuete\">Lynnes Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+          "sessionLocation": "Die Leere Flasche · Kajüten und Kartenstube · Kammer der Maate",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Kammer der Maate",
+          "sessionEmptyText": "Wessen Schritte fehlen bei der Ablösung?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Cerys Blodyn",
+              "role": "Erster Maat",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/cerys-blodyn.png"
+            },
+            {
+              "name": "Telyn Diafol",
+              "role": "Zweiter Maat",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/telyn-diafol.jpg"
+            },
+            {
+              "name": "Mabli Morgwynt",
+              "role": "Bootsfrau",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wessen Schritte fehlen bei der Ablösung?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Kartenstube und Gesandtenzimmer",
+          "commentThreadKey": "kartenstube",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/leere-flasche-kartenstube-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center",
+          "imageTall": true,
+          "sessionIntro": "<p>Ein Glasgewicht hält die Seekarte flach. Je nachdem, wie Jenya es dreht, verschiebt sich der grüne Lichtfleck von einer Bucht in die nächste.</p><p>Auf der Karte liegt ein versiegelter Brief. Die Bucht unter dem Siegel ist der einzige Ort auf der ganzen Insel, an dem die Kogge bei ablaufendem Wasser nicht wenden kann.</p><p><strong>Hier anzutreffen</strong> · Jenya Eirth, Meleri Penry, Lowri Arian, Lady Lynne Arth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-kajueten&amp;thread=leere-flasche-kajueten%3A%3Asession%3Akajuete\">Lynnes Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+          "sessionLocation": "Die Leere Flasche · Kajüten und Kartenstube · Kartenstube und Gesandtenzimmer",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Kartenstube und Gesandtenzimmer",
+          "sessionEmptyText": "Wer hat die Bucht als Treffpunkt vorgeschlagen?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Jenya Eirth",
+              "role": "Navigatorin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/jenya-eirth.jpg"
+            },
+            {
+              "name": "Meleri Penry",
+              "role": "Schreiberin & Adjutantin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/meleri-penry.png"
+            },
+            {
+              "name": "Lowri Arian",
+              "role": "Schiffsmeierin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/lowri-arian.png"
+            },
+            {
+              "name": "Lady Lynne Arth",
+              "role": "Schiffskapitänin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/lynne-arth.jpg"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wer hat die Bucht als Treffpunkt vorgeschlagen?"
+        }
+      ]
+    }
+  }
+}

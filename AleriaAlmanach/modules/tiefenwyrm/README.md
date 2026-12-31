@@ -16,7 +16,7 @@ Die Raumaufteilung ist ein Spielentwurf. Idwals Kajüte mit dem schlafenden wei�
 
 | Schlafort | Fest | Bei Bedarf zusätzlich | Begründung und Belegung |
 | --- | ---: | ---: | --- |
-| Kapitänskajüte | 1 | 0 | Nur Idwal braucht zwingend einen verschließbaren Raum für vertrauliche Befehle, Besprechungen und Ruhe. Talon erreicht ihn vom vorderen Wachquartier aus über das Hauptdeck. |
+| Kapitänskajüte | 1 | 0 | Nur Idwal braucht zwingend einen verschließbaren Raum für vertrauliche Befehle, Besprechungen und Ruhe. Talon erreicht ihn vom vorderen Wachquartier aus über das Oberdeck. |
 | Kammer des Ersten Maats | 1 | 0 | Trevor erhält wegen der Stellvertretung und der versetzten Ruhezeiten eine kleine Einzelkammer am Steuerstand. Dies ist eine bewusste Zugabe. |
 | Wachkammer | 4 | 0 | Cederic, Ifor, Sindre und Llewarch teilen vier feste Kojen am Niedergang. Vorhänge schützen den Schlaf der abgelösten Wache. |
 | Quartier der Bordwache | 8 | 0 | Rhodri, Afan und Talon wohnen mit der vorderen Wache in Rufweite der Waffenkammer. Fünf Plätze bleiben ohne feste Namenszuweisung. |
@@ -25,25 +25,36 @@ Die Raumaufteilung ist ein Spielentwurf. Idwals Kajüte mit dem schlafenden wei�
 
 Cadell und Caradog brauchen eine abschließbare Schreibstube mit gesicherter Kasse und trockenen Karten. Sie teilen diesen Arbeitsraum mit der Navigation. Ausguck und Steuerstand bleiben Wachposten. Der Koch schläft fern vom Herd, der Proviantmeister außerhalb des Vorratsraums. Der Schiffsbarde sitzt bei der Mannschaft. Die Liege für Verwundete, die Laufwege zu den Luken und der Zugang zur Pumpe bleiben auch bei 60 Menschen frei. Unbesetzte Ämter erfordern einsatzbereite Ausrüstung und Arbeitsflächen, keine leeren Einzelkajüten.
 
-## Wege und Spielanlässe
+## Wo beginnt ein neuer Gesprächsverlauf?
 
-- Vom **Hauptdeck** führen die Wanten zum Krähennest und die seitliche Pforte zum Beiboot. Die Ladeluke verbindet den Mastfuß mit dem Stauraum. Die Bordleiter kann zum Übersetzen oder zum Anbordnehmen eines Geretteten dienen.
-- Auf dem **Vorderkastell** liegen Ankerwinde und der Zugang zum geschützten Waffenraum. Das seeseitige Abtrittsbrett am Bug bleibt vom Trinkwasser getrennt.
-- Das **Achterkastell** verbindet Ruderpinne, Kapitän, Stellvertretung und Kartenstube. Der weiße Drache erinnert an die Geschichte des gefallenen Uffyrmael. Die Überlieferung zu Cahir dem Schwarzen bleibt als solche erkennbar.
-- Auf dem **Zwischendeck** bleiben Kojen, Mahlzeiten, Kochen und Versorgung Verwundeter räumlich unterscheidbar. Wachkammer und Wachquartier schließen an ihre jeweiligen Aufgänge an. Ein Schirm aus Segeltuch schützt die Behandlungsliege.
-- Im **Unterraum** trennen Holzroste und Laschungen den Proviant von der Bilge. Tauwerk, Segel und Reparaturgerät liegen griffbereit. Ein freier Weg an den Ballaststeinen entlang führt zur Lenzpumpe.
+Wer einander über das offene Deck zurufen kann, spielt in derselben Szene. Ein Wechsel des Bildes lässt Beiträge, Besetzung, Redereihenfolge und Uhr am selben Ort. Der Deckplan im **Schiffsbuch** öffnet elf Szenen. Zum Kojenplan gehören fünf Schlaforte, zur Hierarchie vier Reiter.
 
-Bug- und Achterkastell sind Aufbauten. Der Unterraum liegt im Rumpf. Die fünf Module bilden Spielbereiche einer kompakten Kogge ab und setzen keine fünf durchgehenden Geschosse voraus. Die Szenen eröffnen Möglichkeiten für das Spiel, ohne eine Reise, einen Schaden, eine Person am Dienstort oder ein Datum als geschehen festzusetzen.
+| Modul | Interaktive Szenen | Weitere Ansichten im selben Gespräch |
+| --- | --- | --- |
+| Oberdeck | Auf dem offenen Deck | Großmast, Krähennest, Steuerstand und Fallreep. Bug, Ankerwinde und die offenen Kastelle gehören dazu. Die Galionsfigur ist Teil des Schiffsbildes. |
+| Kajüten und Kartenstube | Idwals Kajüte, Trevors Kammer, Kartenstube und Schiffskasse | Drei geschlossene Räume im Achterkastell |
+| Zwischendeck | Mannschaftslogis mit Verbandsplatz, Wachkammer, Quartier der Bordwache, Kombüse, Waffenkammer | Am Verbandsplatz trennt nur ein Tuch die Liege vom Logis. Die Waffenkammer liegt unter der Back. |
+| Unterraum | Proviant und Segellast, Bilge und Lenzpumpe | Vorräte und Segellast liegen einander gegenüber. Eine Leiter führt auf die tiefere Ebene der Bilge. |
+
+In der Szene führt **Einleitung anzeigen** über die benachbarten Räume zurück zum Deckplan. Auf schmalen Bildschirmen zuerst **Szene & Zeit** aufklappen und in der Einleitung bis zu den Wegen scrollen.
+
+## Szenen und ältere Verweise
+
+- [Aufbauten](aufbauten.mjs) und [Räume unter Deck](unter-deck.mjs) beschreiben die Räume und ihre Besetzung. Für ein weiteres Bild in derselben Szene dient `views`. Eine neue Szene erhält eine eigene Kennung. Der [Modulaufbau](tiefenwyrm-module.mjs) überträgt die Ansichten nach `imageTabLabel` und `imageTabs`.
+- Der [Deckplan](deckplan.mjs) erfasst jeden der 15 Wege einmal und leitet beide Richtungen daraus ab. Die [Besatzung](besatzung.mjs) ordnet die 15 Figuren ihren Kojen und den vorhandenen Figurenakten zu. Die Hierarchie stammt aus der versionierten Mannschaftsakte.
+- Die alte Kennung `tiefenwyrm-hauptdeck::session:hauptmast` bleibt für das Oberdeck erhalten. Die früheren Verweise für Bug, Krähennest, Pinne und Beiboot öffnen diese Szene. Drei weitere Aliase führen zur Waffenkammer im Zwischendeck, zum Logis und zum Proviant. Alte Links mit `thread` öffnen die Zielszene mit dem ersten Bild.
+- Bei der lesenden Prüfung am 30.12.2026 um 19:23 Uhr MEZ gab es zu den 17 bisherigen Szenen keine öffentlichen Beiträge oder Spielzüge und zu den sechs bisherigen Modulen keine gespeicherten Online-Überschreibungen. Die Aliase vermitteln Links. Sie verschieben keine Beiträge und verändern keine lokalen Entwürfe. Der [frühere Modulbestand](../../docs/art/tiefenwyrm-20261228/module-import-20261228.json) dient dem Vergleich.
+
+## Bilder
+
+Die Tiefenwyrm verbindet den hohen Klinkerrumpf und die Wehrplattformen einer Kogge mit der dreimastigen Takelung einer Karacke. Vorne und mittschiffs stehen schwarzrote Rahsegel, achtern ein Lateinersegel. Die weiße Drachenfigur am Vorsteven gehört zum Schiff. Das Schnitzwerk über Idwals Tür zeigt den schlafenden Uffyrmael. Die [Schiffbaustudien](../../docs/art/tiefenwyrm-20261228/referenzen/schiffbau-20261230.json) enthalten Quellen und Prüfsummen der extern aufbewahrten Vorlagen.
+
+- Das [Bildmanifest](../../assets/tiefenwyrm/manifest.json) verwaltet die Versionen. [Dreimaster und 16 Innen- und Deckansichten](../../docs/art/tiefenwyrm-20261228/generation-receipts-dreimaster.json) verwenden den freigegebenen Szenenstil. Das Logisbild erscheint auch im Kojenplan. Die verworfenen Entwürfe sind ausschließlich als Arbeitsquellen archiviert.
+- Die fünf [Handbuchsymbole](../../docs/art/tiefenwyrm-20261228/generation-receipts-sidebar.json) erscheinen über `previewImage` in der Seitenleiste. Die [Kartenausschnitte](../../docs/art/tiefenwyrm-20261228/card-previews.json) sind getrennt davon in [archive-scene-preview-art.js](../archive/archive-scene-preview-art.js) registriert. Das Familienzeichen und die Mannschaftsbildnisse bleiben erhalten.
+- Zum Stand vom 28.12.2026 gehören [erste Bildserie](../../docs/art/tiefenwyrm-20261228/generation-receipts.json), [weitere Decks](../../docs/art/tiefenwyrm-20261228/generation-receipts-decks.json), [Bildquellen](../../docs/art/tiefenwyrm-20261228/referenzen/inventar.json) und die frühere Abnahme.
 
 ## Einbau und Pflege
 
-Im **Schiffsbuch** führt der Deckplan direkt zu allen 17 Szenen. Der Kojenplan verlinkt die fünf Schlafräume. Die dritte Seite enthält die vier Reiter der Mannschaftsakte. In den Szenen führt **Einleitung anzeigen** über die benachbarten Räume zurück zum Deckplan. Auf schmalen Bildschirmen zuerst **Szene & Zeit** aufklappen und in der Einleitung bis zu den Wegen scrollen.
+Aus der Projektwurzel erzeugt `node AleriaAlmanach/scripts/build-tiefenwyrm.mjs` die lokale Archivregistrierung, die [fünf Einzelpakete](<../../../Charakter Archiv Exporte/Module/Tiefenwyrm/2026-12-30/>) und den [gemeinsamen Modulbestand](../../docs/art/tiefenwyrm-20261228/module-import.json). Die Pakete verweisen auf die installierten Illustrationen und Registerbilder. Für den normalen Einstieg ist kein Import nötig.
 
-- [Aufbauten](aufbauten.mjs) und [Räume unter Deck](unter-deck.mjs) enthalten die Szenen, die Besetzung und bei Bedarf den Bildausschnitt. Die Kennungen bestimmen die Szenenverläufe und die Bildauswahl. Bei Umbenennungen der Räume bleiben die Kennungen erhalten.
-- [Deckplan](deckplan.mjs) erfasst jeden der 23 Wege einmal und leitet beide Richtungen daraus ab. Die [Besatzung](besatzung.mjs) ordnet die 15 Figuren ihren Kojen und den vorhandenen Figurenakten zu. Die Hierarchie stammt aus der versionierten Mannschaftsakte. Änderungen an dieser Quelle erfordern einen neuen Build.
-- [Schiffsbuch](schiffsbuch.mjs) und [Bordmodule](tiefenwyrm-module.mjs) nutzen die Almanach-Vorlagen für Szenenblöcke, interaktive Szenen und Hierarchien. Die Archivregistrierung folgt derselben Zuordnung zum Spielbereich wie Cenyr.
-- [Bildmanifest](../../assets/tiefenwyrm/manifest.json), [erste Bildserie](../../docs/art/tiefenwyrm-20261228/generation-receipts.json), [weitere Decks](../../docs/art/tiefenwyrm-20261228/generation-receipts-decks.json) und [Bildquellen](../../docs/art/tiefenwyrm-20261228/referenzen/inventar.json) dokumentieren die Aufnahmen. Das Schiffsbuch nutzt für den Kojenplan das Logisbild. Das Schiffssymbol und die Mannschaftsbildnisse bleiben die vorhandenen Motive.
-
-Aus der Projektwurzel erzeugt `node AleriaAlmanach/scripts/build-tiefenwyrm.mjs` die lokale Archivregistrierung, die [sechs Einzelpakete](<../../../Charakter Archiv Exporte/Module/Tiefenwyrm/>) und den [gemeinsamen Modulbestand](../../docs/art/tiefenwyrm-20261228/module-import.json). Die Einzelpakete enthalten Verweise auf die Bilder im Projekt. Die Dateien unter `assets/tiefenwyrm` gehören zur Installation. Für den normalen Einstieg ist kein Import nötig.
-
-Der Zusatz `--check` prüft die Ausgaben und die Bilddateien ohne Schreibzugriff. Die [Abnahme vom 28.12.2026](../../../diagnostics/tiefenwyrm-20261228/PRUEFUNG.md) enthält Aufrufe, Browseransichten und den getrennten Befund zum übergreifenden Build-Test.
+Der Zusatz `--check` prüft die Ausgaben und die Bilddateien ohne Schreibzugriff. Die Abnahme vom 30.12.2026 beschreibt die lokalen Prüfungen und Browseransichten.

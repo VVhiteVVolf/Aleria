@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "id": "arians-schiff",
+  "title": "Adroddwr straeon",
+  "date": "2026-12-31",
+  "source": {
+    "title": "Arians Schiffsmannschaft",
+    "file": "Eingefügter Text.txt",
+    "sha256": "60ff964ff80159a0732614a2959d2d05f6a377fcd7e41e7bc5fc8de152b8de02",
+    "lines": {
+      "command": 25,
+      "captain": [
+        211,
+        222
+      ],
+      "mates": [
+        234,
+        248
+      ],
+      "specialists": [
+        258,
+        291
+      ]
+    }
+  },
+  "group": {
+    "id": "modul-1782120382311",
+    "commentThreadKey": "anaraut-arian-ship-hierarchy",
+    "publicUpdateTime": "2026-10-16T16:31:10.211541Z",
+    "matchesLocal": true,
+    "read": "2026-12-31T16:03:27Z",
+    "shipOverrides": 0
+  },
+  "notes": [
+    "Der Schiffsname Adroddwr straeon folgt der Nutzervorgabe vom 31.12.2026. Der frühere Registerpfad Arians Schiff führt zum neuen Ordner. Modul- und Szenenkennungen bleiben erhalten.",
+    "Die Tabelle ordnet die Mannschaft Anarauts Gefolge unter und bestätigt Arian als Kapitänin. Die Bordposten gehen älteren offenen Angaben vor. Gethin und Elidyr bleiben Ritter.",
+    "Saithyr ist im erweiterten Stammbaum der Penwaigs belegt. Die gleichnamig klingende Figur Saithor hat eine eigene Kennung. Lebensjahre und Verwandtschaft aus dem Entwurf werden nicht übernommen.",
+    "Die zehn mit Fragezeichen besetzten Fachstellen bleiben vakant. Matrosen und Ex-Mitglieder enthalten keine weiteren Namen. Unbelegte Tabellenfelder, Beispielfiguren und fremde Platzhalterbilder entfallen.",
+    "Die Stellenverteilung folgt auf Nutzerwunsch Idwals Mannschaft. Von 54 Einzelstellen sind 5 besetzt und 49 vakant. Führung hat 16 Plätze, Kämpfer 16 und Besatzung 22, darunter sechs Matrosen. Die Stellenzahl lässt die tatsächliche Besatzungsstärke offen. Idwals Tiere und leere Felder für ehemalige Mitglieder bleiben außerhalb des Dienstplans.",
+    "Alle fünf Bildpfade der Tabelle führen zu bytegleichen lokalen Porträts. Für Arian und Nerys sind Almanach-Akten belegt, für die übrigen drei werden manuelle Szenenvorlagen genutzt. Saithyrs Koje im Logis ist eine Spielzuordnung."
+  ],
+  "members": [
+    {
+      "name": "Arian Saethwyr",
+      "role": "Schiffskapitänin",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-saethwyr/arian-saethwyr.jpg",
+      "characterId": "bFUmD1snc4TSIGLRPuSx",
+      "worldPersonId": "person--haus-saethwyr--arian-saethwyr",
+      "source": "Stammbäume/assets/data/published-families/haus-saethwyr.json",
+      "portraitSha256": "f9d463b07c58af18d716debd131d1550a8d289e4cb99ffdaee1404f01f797512"
+    },
+    {
+      "name": "Nerys Macrell",
+      "role": "Erster Maat",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-macrell/nerys-macrell.jpeg",
+      "characterId": "person--haus-macrell--nerys-macrell",
+      "worldPersonId": "person--haus-macrell--nerys-macrell",
+      "source": "Stammbäume/assets/data/published-families/haus-macrell.json",
+      "portraitSha256": "7fb0f100b3fc8188e0b21669369477f37ba965a23383a7e7f276a0adafbbeab7"
+    },
+    {
+      "name": "Gethin Tymestl",
+      "role": "Zweiter Maat",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg",
+      "characterId": "",
+      "worldPersonId": "person--tymestl--person-a0ba4c7d",
+      "source": "Stammbäume/assets/data/published-families/tymestl.json",
+      "portraitSha256": "6dfcca2548dd9d0e9b5c26a4a2e43edf3d1df5113f177080e54b6af5747894b7"
+    },
+    {
+      "name": "Saithyr Penwaig",
+      "role": "Quartiermeister",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-penwaig/saithyr-penwaig-v2.webp",
+      "characterId": "",
+      "worldPersonId": "person--haus-penwaig--planung-penwaig-rhydens-aeltester-sohn",
+      "source": "Stammbäume/assets/js/data/celtigerns-wacht-families/family-records.js",
+      "portraitSha256": "eacebc3506bf5279f7eaf2552488f3827e047ce9f1052ed3586bc5701d22b09c"
+    },
+    {
+      "name": "Elidyr Gorwel",
+      "role": "Navigator",
+      "portrait": "../Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg",
+      "characterId": "",
+      "worldPersonId": "person--gorwel-1--person-8487aaa7",
+      "source": "Stammbäume/assets/data/published-families/gorwel-1.json",
+      "portraitSha256": "879989c06d2fb4ed764abb1ccba1610d8b85cdeb91b2aadda4c63ea61508eb34"
+    }
+  ]
+}

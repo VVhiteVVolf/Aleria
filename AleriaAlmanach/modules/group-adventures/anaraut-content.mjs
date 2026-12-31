@@ -1,4 +1,6 @@
-const ARIAN_PORTRAIT = 'https://i.imgur.com/ciPc4TR.jpeg';
+import { ARIAN_SHIP_PAGE } from '../bordorte/arians-mannschaft.mjs';
+import { ARIAN_SHIP_NAME } from '../bordorte/arians-schiff.mjs';
+
 export const ARIAN_HIERARCHY_KEY = 'anaraut-arian-ship-hierarchy';
 
 const duties = {
@@ -8,46 +10,19 @@ const duties = {
   knappe: 'Begleitet den Ritter im Dienst, hält Ausrüstung und Pferde bereit und lernt Führung, Waffendienst und den Umgang mit Verantwortung. Eigenständige Aufgaben bleiben seinem Ausbildungsstand angemessen.',
   page: 'Lernt den Alltag des Gefolges, unterstützt bei Botengängen und einfachen Vorbereitungen. Schutz und Ausbildung gehen einer Verwendung in gefährlichen Aufträgen vor.'
 };
-const vacant = (title, description) => ({ portrait: '', title, subtitle: 'VAKANT', text: description });
 
-export function buildArianShipHierarchy(emblem = '') {
-  return {
-    schemaVersion: 1, hierarchyPage: true, pageTitle: 'Arians Schiffskommando', commentThreadKey: ARIAN_HIERARCHY_KEY,
-    hierarchy: {
-      layoutMode: 'vertical', treeDisplayMode: 'tabs', portraitScale: 100, chartScale: 100,
-      eyebrow: 'Anarauts Gefolge · Dienst zur See', organizationTitle: 'Arians Schiffskommando',
-      centerLabel: 'Schiffskommando', subtitle: 'Arian Saethwyr · Kapitänin', emblem,
-      description: 'Zur See führt Arian Saethwyr das Kommando. Unter ihrer Verantwortung stehen Kurs, Mannschaft und die sichere Ausführung des Auftrags. Anarauts Landgefolge folgt seinem eigenen Dienstweg; gemeinsame Unternehmungen verlangen eine klare Absprache zwischen beiden Führungen.',
-      chartTitle: 'Kommando, Schutz und Besatzung',
-      chartIntro: 'Eine überschaubare Bordordnung nach dem Vorbild der Tiefenwyrm: Führung und Kurs auf der Brücke, sichere Hände an Deck, verlässliche Versorgung unter Deck. Unterhalb der Kapitänin warten die Posten noch auf ihre Besetzung.',
-      trees: [
-        { id: 'arian-command', label: 'Führung', levels: [
-          { label: 'Kommando', nodes: [{ title: 'Schiffskapitänin', subtitle: 'Arian Saethwyr', portrait: ARIAN_PORTRAIT,
-            text: 'Führt das Schiff und trägt die Verantwortung für Kurs, Besatzung und den erteilten Auftrag. Stimmt den Einsatz mit Anaraut ab; die Führung seines Landgefolges wird dadurch nicht ersetzt.' }] },
-          { label: 'Deck und Kurs', nodes: [vacant('Erster Maat', 'Vertritt die Kapitänin nach ihrer Weisung, koordiniert Wachen und hält den Borddienst zusammen.'), vacant('Steuermann', 'Hält den befohlenen Kurs und arbeitet bei Wetter, Strömung und Ansteuerung mit der Kapitänin zusammen.')] },
-          { label: 'Ordnung und Vorräte', nodes: [vacant('Bootsmann', 'Leitet Arbeiten an Deck und an der Takelage und achtet auf sichere Manöver.'), vacant('Quartiermeister', 'Führt den Überblick über Vorräte und Bordausrüstung. Verteilung und Verbrauch werden nachvollziehbar aufgezeichnet.')] }
-        ] },
-        { id: 'arian-defense', label: 'Schutz zur See', levels: [
-          { label: 'Bewaffneter Dienst', nodes: [vacant('Ritter zur See', 'Führt den bewaffneten Schutz im erteilten Auftrag und unterstützt die Kapitänin bei Gefahr.'), vacant('Waffenknecht zur See', 'Stellt Bordwachen, schützt Mannschaft und Ladung und unterstützt beim Abwehren von Enterern.')] }
-        ] },
-        { id: 'arian-crew', label: 'Besatzung', levels: [
-          { label: 'Versorgung und Instandhaltung', nodes: [vacant('Schiffskoch', 'Bereitet die Verpflegung zu und stimmt den Bedarf mit der Vorratshaltung ab.'), vacant('Schiffszimmermann', 'Prüft Rumpf, Deck und Masten und führt notwendige Reparaturen aus.'), vacant('Feldscher', 'Versorgt Kranke und Verwundete und meldet, wenn eine Person nicht dienstfähig ist.')] },
-          { label: 'Decksdienst', nodes: [vacant('Matrose', 'Arbeitet an Segeln und Leinen, hält Deckswache und unterstützt die täglichen Manöver.'), vacant('Matrose', 'Arbeitet an Segeln und Leinen, hält Deckswache und unterstützt die täglichen Manöver.')] }
-        ] }
-      ],
-      footerNote: 'Ein Mitglied des Landgefolges kann zugleich einen Bordposten übernehmen. Für jede Fahrt muss feststehen, in wessen Auftrag und unter welchem Kommando es handelt.'
-    }, commentSequence: []
-  };
+export function buildArianShipHierarchy() {
+  return { ...structuredClone(ARIAN_SHIP_PAGE), commentThreadKey: ARIAN_HIERARCHY_KEY, commentSequence: [] };
 }
 
 export function enrichAnaraut(entry) {
   const intro = entry.pages[0];
   const introduction = '<p>Anaraut Draig ist der Erbe von Celtigerns Wacht und dient als Adjutant des Marschalls. Sein Gefolge steht dort bereit, wo eine Meldung verlässlich geprüft, ein Schutzauftrag übernommen oder eine Entscheidung ohne unnötigen Aufschub ausgeführt werden muss.</p><p>Die Arbeit führt zwischen Hof, Wegen und Dienststellen hindurch: Berichte aufnehmen, die Lage vor Ort klären, gefährdete Menschen schützen und Aufträge mit nachvollziehbarem Ergebnis zurückmelden. Rang und Familienname nehmen den Beteiligten diese Verantwortung nicht ab.</p><p>An Land verbinden Führung, Ritter und Knappen den bewaffneten Dienst mit der Ausbildung der Jüngeren. Zur See trägt Arian Saethwyr das Kommando. Wo ihre Wege zusammenführen, müssen Auftrag und Zuständigkeit ebenso klar sein wie der Kurs: Ein dringender Befehl verträgt keine Ungewissheit darüber, wer ihn ausführt.</p>';
   if (/^Erzählerischer Einstieg:/.test(intro.description || '') || !intro.description) intro.description = introduction;
-  else intro.description += introduction;
+  else if (!intro.description.includes(introduction)) intro.description += introduction;
   if ((intro.stats || []).every(row => row[1] === 'Wert')) intro.stats = [
     ['Anführer', 'Anaraut Draig'], ['Stellung', 'Erbe von Celtigerns Wacht'], ['Dienst', 'Adjutant des Marschalls'],
-    ['Auftrag', 'Verlässliche Meldungen · Schutz · dringende Einsätze'], ['Zur See', 'Arian Saethwyr · gesondertes Schiffskommando']
+    ['Auftrag', 'Verlässliche Meldungen · Schutz · dringende Einsätze'], ['Zur See', `Arian Saethwyr · ${ARIAN_SHIP_NAME}`]
   ];
   const hierarchy = entry.pages.find(page => page.hierarchyPage)?.hierarchy;
   if (hierarchy) {
@@ -73,7 +48,7 @@ export function enrichAnaraut(entry) {
   }
   if (!entry.pages.some(page => page.commentThreadKey === ARIAN_HIERARCHY_KEY)) {
     const landingIndex = entry.pages.findIndex(page => page.landingPage);
-    entry.pages.splice(landingIndex + 1, 0, buildArianShipHierarchy(hierarchy?.emblem || entry.symbol || ''));
+    entry.pages.splice(landingIndex + 1, 0, buildArianShipHierarchy());
   }
   return entry;
 }

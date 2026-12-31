@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
 import vm from 'node:vm';
@@ -30,7 +31,7 @@ function destinations(html) {
   }).filter(Boolean);
 }
 
-test('Mobile Orte and Schiff are archive folders and all six built-ins match the imports', async () => {
+test('Mobile Orte and Schiff are archive folders and all five built-ins match the imports', async () => {
   const script = await read('modules/tiefenwyrm/tiefenwyrm-data.js');
   const sections = [];
   vm.runInNewContext(script, { SECTIONS: sections });
@@ -38,13 +39,13 @@ test('Mobile Orte and Schiff are archive folders and all six built-ins match the
   const actual = structuredClone(sections);
   assert.deepEqual(actual.map(s => s.path), [['Mobile Orte'], ['Mobile Orte', 'Schiff'], ['Mobile Orte', 'Schiff', 'Tiefenwyrm']]);
   assert.ok(actual.every(s => s.tab === 'Völker & Kulturen' && s.iconUrl && !s.placeHref));
-  assert.deepEqual(actual.map(s => s.entries.length), [0, 0, 6]);
+  assert.deepEqual(actual.map(s => s.entries.length), [0, 0, 5]);
   assert.deepEqual(actual[2].entries, entries);
   assert.deepEqual((await readJSON(docs + 'module-import.json')).customSections, actual);
   assert.match(await read('AleriaAlmanach.html'), /src="\.\/modules\/tiefenwyrm\/tiefenwyrm-data\.js\?/);
   for (const section of actual) assert.ok((await readFile(new URL(section.iconUrl, root))).length);
   for (const entry of entries) {
-    const file = `Charakter Archiv Exporte/Module/Tiefenwyrm/${entry.id}-2026-12-28.json`;
+    const file = `Charakter Archiv Exporte/Module/Tiefenwyrm/2026-12-30/${entry.id}-2026-12-30.json`;
     const bundle = await readJSON('../' + file);
     assert.equal(bundle.type, 'aleria-module-package');
     assert.deepEqual(bundle.module.entry, entry);
@@ -83,10 +84,10 @@ test('one unchanged crew chart, 15 verified characters, 50 fixed berths and ten 
   assert.deepEqual(names, new Set(roles.keys()));
 });
 
-test('17 unique scene threads with reciprocal passages and a route to every room', () => {
-  assert.deepEqual(decks.map(entry => entry.pages.length), [3, 2, 4, 5, 3]);
+test('11 unique scene threads with reciprocal passages and a route to every room', () => {
+  assert.deepEqual(decks.map(entry => entry.pages.length), [1, 3, 5, 2]);
   const paths = new Map(scenes.map(({ thread, page }) => [thread, destinations(page.sessionIntro)]));
-  assert.equal(paths.size, 17);
+  assert.equal(paths.size, 11);
   assert.deepEqual(destinations(plan.sceneBlocks.map(b => b.text).join('')), [...paths.keys()]);
   for (const { page, thread } of scenes) {
     assert.ok(page.sessionPage && page.sessionLocation.includes('Tiefenwyrm') && page.enableComments);
@@ -95,24 +96,76 @@ test('17 unique scene threads with reciprocal passages and a route to every room
     assert.ok(!thread.includes('idwals-schiffsmannschaft'));
     for (const next of paths.get(thread)) assert.ok(paths.get(next)?.includes(thread), next);
   }
-  const connected = new Set(['tiefenwyrm-hauptdeck::session:beiboot']);
+  const connected = new Set(['tiefenwyrm-hauptdeck::session:hauptmast']);
   for (const room of connected) for (const next of paths.get(room)) connected.add(next);
   assert.deepEqual(connected, new Set(paths.keys()));
 });
 
+test('open areas share one conversation and all former scene links resolve unambiguously', async () => {
+  const original = await readJSON(docs + 'module-import-20261228.json');
+  const previous = original.customSections.flatMap(s => s.entries).flatMap(entry =>
+    entry.pages.filter(p => p.sessionPage).map(p => `${entry.id}::session:${p.commentThreadKey}`));
+  const aliases = entries.flatMap(entry => entry.commentThreadAliases || []);
+  const current = new Set(scenes.map(s => s.thread));
+  assert.equal(previous.length, 17);
+  assert.equal(aliases.length, 7);
+  for (const { from, to } of aliases) {
+    assert.ok(previous.includes(from) && !current.has(from));
+    assert.ok(current.has(to));
+  }
+  const redirects = new Map(aliases.map(a => [a.from, a.to]));
+  assert.equal(redirects.size, aliases.length);
+  for (const old of previous) assert.ok(current.has(redirects.get(old) || old));
+  const deck = 'tiefenwyrm-hauptdeck::session:hauptmast';
+  for (const place of ['hauptdeck::session:kraehennest', 'vorderkastell::session:bug',
+    'hauptdeck::session:beiboot', 'achterkastell::session:pinne']) {
+    assert.equal(redirects.get('tiefenwyrm-' + place), deck);
+  }
+  assert.deepEqual(decks[0].pages[0].imageTabs.map(t => t.label), ['Krähennest', 'Steuerstand', 'Fallreep']);
+  assert.ok(decks[0].pages[0].sessionIntro.includes('Cenric Scandyn'));
+  assert.ok(decks[0].pages[0].sessionIntro.includes('Ifor Beryn'));
+});
+
+test('archive cards match the reviewed crop and current opening image of each module', async () => {
+  const { images } = await readJSON(docs + 'card-previews.json');
+  const digest = async path => createHash('sha256').update(await readFile(new URL('../' + path, root))).digest('hex');
+  assert.equal(images.length, entries.length);
+  for (const entry of entries) {
+    const crop = images.find(item => item.moduleId === entry.id);
+    assert.equal(crop.source, entry.image.replace(/^\.\//, 'AleriaAlmanach/'));
+    assert.equal(crop.target, `AleriaAlmanach/assets/archive-scene-previews/${entry.id}-v1.webp`);
+    assert.equal(await digest(crop.source), crop.sourceSha256);
+    assert.equal(await digest(crop.target), crop.sha256);
+  }
+});
+
 test('scene and icon versions are complete and generator archives stay out of public assets', async () => {
   const { images, active } = await readJSON('assets/tiefenwyrm/manifest.json');
-  const unique = new Set([plan.image, ...scenes.map(({ page }) => page.image)]);
-  assert.equal(unique.size, 18);
-  const activePaths = new Set(active.map(a => a.path));
-  assert.equal(activePaths.size, 19);
-  for (const path of unique) assert.ok(activePaths.has(path.replace(/^\.\//, 'AleriaAlmanach/')));
+  const thumbs = await readJSON('modules/archive/thumbnails/manifest.json');
+  const sceneImages = new Set([plan.image, ...scenes.flatMap(({ page }) =>
+    [page.image, ...(page.imageTabs || []).map(view => view.image)])]);
+  assert.equal(sceneImages.size, 17);
+  for (const path of sceneImages) assert.match(path, /\/scenes\/(?!bug-)[a-z-]+-v[23]\.png$/);
+  const activeByKey = new Map(active.map(a => [a.key, a.path]));
+  const activePaths = new Set(activeByKey.values());
+  assert.equal(new Set(entries.map(e => e.previewImage)).size, entries.length);
+  for (const path of sceneImages) assert.ok(activePaths.has(path.replace(/^\.\//, 'AleriaAlmanach/')));
+  for (const entry of entries) {
+    const key = entry === book ? 'sidebar-schiffsbuch' : entry.id.replace(/^tiefenwyrm-/, 'sidebar-');
+    const thumbnail = thumbs[entry.previewImage.replace('./modules/archive/', '')];
+    assert.ok(thumbnail && activeByKey.has(key));
+    assert.equal(thumbnail.path, activeByKey.get(key));
+    assert.ok((await readFile(new URL(entry.previewImage, root))).length);
+    assert.equal(entry.image, entry.pages[0].image);
+    assert.ok(sceneImages.has(entry.image));
+  }
+  assert.ok(activeByKey.has('mobile-orte'));
   for (const item of images.filter(i => activePaths.has(i.path))) {
-    assert.equal(item.width * (item.key === 'mobile-orte' ? 1 : 1.5), item.height);
+    const icon = item.path.includes('/icons/');
+    assert.equal(item.width * (icon ? 1 : 1.5), item.height, item.key);
+    if (icon) assert.equal((await readFile(new URL('../' + item.path, root)))[25], 6, 'RGBA ' + item.key);
     assert.ok(isAuthoringArchive(item.original));
     assert.equal(isAuthoringArchive(item.path), false);
   }
   assert.ok(isAuthoringArchive('AleriaAlmanach/' + docs + 'generation-receipts.json'));
-  const icon = await readFile(new URL('assets/tiefenwyrm/icons/mobile-orte-v1.png', root));
-  assert.equal(icon[25], 6, 'RGBA compass');
 });

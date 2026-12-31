@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "renderer": "AleriaAlmanach/modules/archive/archive-scene-preview-art.js",
+  "css": {
+    "objectFit": "cover",
+    "objectPosition": "center 25%"
+  },
+  "reviewSizes": [
+    [
+      212,
+      112
+    ],
+    [
+      260,
+      124
+    ],
+    [
+      88,
+      138
+    ]
+  ],
+  "workingDirectory": "Repository root",
+  "encoder": "ffmpeg version 7.1.1-essentials_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers",
+  "images": [
+    {
+      "moduleId": "leere-flasche",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-v2.png",
+      "sourceSha256": "1fc9f4bd811698552b545ac030a8a677df4d2cddf8ad94579602fb45443e424f",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 398,
+        "width": 1024,
+        "height": 1138
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/leere-flasche-v1.webp",
+      "dimensions": [
+        864,
+        960
+      ],
+      "sha256": "e946ffa434ab3657356a7b3bc520fd02968f01a96a82616b6a1490931a50037e",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/leere-flasche-v2.png -vf crop=1024:1138:0:398,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/leere-flasche-v1.webp"
+    },
+    {
+      "moduleId": "leere-flasche-oberdeck",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-oberdeck-v1.png",
+      "sourceSha256": "d99410c4673e4ac9666af94019e00c84c4b6d6a7f720540a4e9e6da6a58ec6fe",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 316,
+        "width": 1024,
+        "height": 1216
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/leere-flasche-oberdeck-v1.webp",
+      "dimensions": [
+        808,
+        960
+      ],
+      "sha256": "f74602d0d0f26d9ae24c4c427a969193a151fccba6a1af9d89e21b48b9661ebd",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/leere-flasche-oberdeck-v1.png -vf crop=1024:1216:0:316,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/leere-flasche-oberdeck-v1.webp"
+    },
+    {
+      "moduleId": "leere-flasche-kajueten",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-kajuete-v1.png",
+      "sourceSha256": "fa8566aade4fd99574f077a277d777699f15af03693d64f89ef3e2b9d7f736ff",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 168,
+        "width": 1024,
+        "height": 1260
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/leere-flasche-kajueten-v1.webp",
+      "dimensions": [
+        780,
+        960
+      ],
+      "sha256": "799e6022c3ed460eb8329498b9ff3bd9f38932ed89e2551ef7d77f9bf39b80c5",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/leere-flasche-kajuete-v1.png -vf crop=1024:1260:0:168,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/leere-flasche-kajueten-v1.webp"
+    },
+    {
+      "moduleId": "leere-flasche-zwischendeck",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-logis-v1.png",
+      "sourceSha256": "f4ccc4b12a6e8f9f3381181c8b49f741362c3d2ad23913c2778e2b89f5aa2442",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 508,
+        "width": 1024,
+        "height": 1028
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/leere-flasche-zwischendeck-v1.webp",
+      "dimensions": [
+        956,
+        960
+      ],
+      "sha256": "ebfa1953e5d48ebad69ba03c25b917ae3bee5ddf49a86893880538781856f880",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/leere-flasche-logis-v1.png -vf crop=1024:1028:0:508,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/leere-flasche-zwischendeck-v1.webp"
+    },
+    {
+      "moduleId": "leere-flasche-unterraum",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/leere-flasche-proviant-v1.png",
+      "sourceSha256": "c79a2a1ac59b52834c0c22f309b8a726f62501d17d9e19decaf36f8b804c7607",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 652,
+        "width": 1024,
+        "height": 884
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/leere-flasche-unterraum-v1.webp",
+      "dimensions": [
+        960,
+        828
+      ],
+      "sha256": "d07e18a6d3a449f133d0cf6982438e9210b5333132daead706090f70bec909a0",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/leere-flasche-proviant-v1.png -vf crop=1024:884:0:652,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/leere-flasche-unterraum-v1.webp"
+    },
+    {
+      "moduleId": "arians-schiff",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-v1.png",
+      "sourceSha256": "951659abbcbafea3f110e44d2fac7cd57ef331813f76c12934cfa8224912af6c",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 272,
+        "width": 1024,
+        "height": 1264
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/arians-schiff-v1.webp",
+      "dimensions": [
+        778,
+        960
+      ],
+      "sha256": "2d6d1edbd837c0a69ff8cac59e093bf28767d7e0e865f9931586b6cec2c5968b",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/arians-schiff-v1.png -vf crop=1024:1264:0:272,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/arians-schiff-v1.webp"
+    },
+    {
+      "moduleId": "arians-schiff-oberdeck",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-oberdeck-v1.png",
+      "sourceSha256": "91a8a1a93db48f36eb0acec2f7e08d4a273d75b65aa78ca22c41bcd9014a2c57",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 374,
+        "width": 1024,
+        "height": 1162
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/arians-schiff-oberdeck-v1.webp",
+      "dimensions": [
+        846,
+        960
+      ],
+      "sha256": "1d706259cbf83d5aaf014c63d8e1e557ae58ee66e907b9b65e189cb41aa139c7",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/arians-schiff-oberdeck-v1.png -vf crop=1024:1162:0:374,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/arians-schiff-oberdeck-v1.webp"
+    },
+    {
+      "moduleId": "arians-schiff-kajueten",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-kajuete-v1.png",
+      "sourceSha256": "16138fc3822b98a946136a68afac513dfd02a27fb1e5d5b3b7b3831b0d7e5512",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 576,
+        "width": 1024,
+        "height": 960
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/arians-schiff-kajueten-v1.webp",
+      "dimensions": [
+        960,
+        900
+      ],
+      "sha256": "cb05810e29fabd7df3e8bbb2cb7a350be4c8aff3ffd6681f5d2c7b573bc2d850",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/arians-schiff-kajuete-v1.png -vf crop=1024:960:0:576,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/arians-schiff-kajueten-v1.webp"
+    },
+    {
+      "moduleId": "arians-schiff-zwischendeck",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-logis-v1.png",
+      "sourceSha256": "7cb5480968db70c1660e41aac32d85962a8383efcab179fe9c4e8c065e889b92",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 376,
+        "width": 1024,
+        "height": 1160
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/arians-schiff-zwischendeck-v1.webp",
+      "dimensions": [
+        848,
+        960
+      ],
+      "sha256": "38c2b02a1508344470e9b81b1c9fd7fe706582eb2742ab60d29c4683d1ceedf8",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/arians-schiff-logis-v1.png -vf crop=1024:1160:0:376,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/arians-schiff-zwischendeck-v1.webp"
+    },
+    {
+      "moduleId": "arians-schiff-unterraum",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/arians-schiff-proviant-v1.png",
+      "sourceSha256": "a6d1ab54fd026754d61e10791f576c596f54d8ad13f2a669d726aeccab619a64",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 552,
+        "width": 1024,
+        "height": 984
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/arians-schiff-unterraum-v1.webp",
+      "dimensions": [
+        960,
+        922
+      ],
+      "sha256": "e2b67f9d30416a67cbb485b9023e19b2d43216199b9151ab38ef70dc554711d9",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/arians-schiff-proviant-v1.png -vf crop=1024:984:0:552,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/arians-schiff-unterraum-v1.webp"
+    },
+    {
+      "moduleId": "seebaer",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/seebaer-v1.png",
+      "sourceSha256": "fe296a035cccb3baeb8137b606aca93bc53ebba2163081c498c6144b39418c47",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 200,
+        "width": 1024,
+        "height": 1336
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/seebaer-v1.webp",
+      "dimensions": [
+        736,
+        960
+      ],
+      "sha256": "d8bdab8203254daaa734c1825461f5461d3928cbd903468efe9ce6b345ffcf70",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/seebaer-v1.png -vf crop=1024:1336:0:200,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/seebaer-v1.webp"
+    },
+    {
+      "moduleId": "seebaer-oberdeck",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/seebaer-oberdeck-v1.png",
+      "sourceSha256": "3a3e1b1dfdfc69b90d60ee25e7443faed34b5f3669ea2c8ab1838832ca6abe3c",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 616,
+        "width": 1024,
+        "height": 920
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/seebaer-oberdeck-v1.webp",
+      "dimensions": [
+        960,
+        862
+      ],
+      "sha256": "cf27c8823501ab578ed1c32cb64caaaae6111e51a2edd1571a7358d14779d4ad",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/seebaer-oberdeck-v1.png -vf crop=1024:920:0:616,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/seebaer-oberdeck-v1.webp"
+    },
+    {
+      "moduleId": "seebaer-kajueten",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/seebaer-kajuete-v1.png",
+      "sourceSha256": "aded9f51689ca142c3d23ddbe6902f161aeafe46935d533e73b6b1311ac7cf48",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 448,
+        "width": 1024,
+        "height": 1088
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/seebaer-kajueten-v1.webp",
+      "dimensions": [
+        904,
+        960
+      ],
+      "sha256": "4fe934d5638c24b2494dafcef39d3f82cb00fa0caeb53a5e5ba6dfc29d3fa8b5",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/seebaer-kajuete-v1.png -vf crop=1024:1088:0:448,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/seebaer-kajueten-v1.webp"
+    },
+    {
+      "moduleId": "seebaer-zwischendeck",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/seebaer-logis-v1.png",
+      "sourceSha256": "6a29ac959b66edd40982b6a331257c255d7d61a03d8afc0331af012bc9736e9c",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 424,
+        "width": 1024,
+        "height": 1112
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/seebaer-zwischendeck-v1.webp",
+      "dimensions": [
+        884,
+        960
+      ],
+      "sha256": "06ecdd991236c9e1f7b27016a2ddbb46bff37061ae7dae5acfa90c0c60fc3cf7",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/seebaer-logis-v1.png -vf crop=1024:1112:0:424,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/seebaer-zwischendeck-v1.webp"
+    },
+    {
+      "moduleId": "seebaer-unterraum",
+      "source": "AleriaAlmanach/assets/bordorte/scenes/seebaer-proviant-v1.png",
+      "sourceSha256": "6d305cd59eddfbddb7540016305a84dfee1caeb521c51ee9ac8ed3c059387f3f",
+      "sourceDimensions": [
+        1024,
+        1536
+      ],
+      "crop": {
+        "x": 0,
+        "y": 588,
+        "width": 1024,
+        "height": 948
+      },
+      "target": "AleriaAlmanach/assets/archive-scene-previews/seebaer-unterraum-v1.webp",
+      "dimensions": [
+        960,
+        888
+      ],
+      "sha256": "b502c7490f81f15e353190c6a5ce0a02ef1d4cb6492a5160754e3b8433d22026",
+      "command": "ffmpeg -nostdin -v error -n -i AleriaAlmanach/assets/bordorte/scenes/seebaer-proviant-v1.png -vf crop=1024:948:0:588,scale=960:960:force_original_aspect_ratio=decrease:force_divisible_by=2:flags=lanczos,setsar=1 -frames:v 1 -c:v libwebp -pix_fmt yuv420p -quality 86 AleriaAlmanach/assets/archive-scene-previews/seebaer-unterraum-v1.webp"
+    }
+  ]
+}

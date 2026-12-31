@@ -1,0 +1,129 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-30T19:00:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Die Leere Flasche",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Die Leere Flasche"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+      "desc": "Lady Lynne Arths schwere Kriegskogge aus Talgarth.",
+      "entries": []
+    },
+    "entry": {
+      "id": "leere-flasche-unterraum",
+      "title": "Unterraum",
+      "subtitle": "Angharads Vorräte und die Lenzpumpe",
+      "type": "Schiff",
+      "category": "Die Leere Flasche",
+      "image": "./assets/bordorte/scenes/leere-flasche-proviant-v1.png",
+      "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-leere-flasche-unterraum-v1.webp",
+      "symbol": "/Stammbäume/assets/images/houses/Klaueninsel/haus-arth.png",
+      "stamp": "Die Leere Flasche",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Vorräte und Werkbank",
+          "commentThreadKey": "proviant",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/leere-flasche-proviant-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 64%",
+          "imageTall": true,
+          "sessionIntro": "<p>Am Rand des Lichtschachts stehen die Säcke auf trockenen Holzrosten. Gegenüber hat Ffion das Brett für die nächste Reparatur zwischen zwei Böcke geklemmt.</p><p>Eine feine Spur Hafer führt bis unter die Werkbank. Beim letzten Sack hält die Naht noch, doch die Schnur ist sauber durchtrennt.</p><p><strong>Hier anzutreffen</strong> · Angharad Morglan, Ffion Bowen, Lowri Arian, Tesni Parry</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-oberdeck&amp;thread=leere-flasche-oberdeck%3A%3Asession%3Aoberdeck\">Zwischen den Felsnadeln</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-zwischendeck&amp;thread=leere-flasche-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-unterraum&amp;thread=leere-flasche-unterraum%3A%3Asession%3Abilge\">Bilge und Lenzpumpe</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+          "sessionLocation": "Die Leere Flasche · Unterraum · Vorräte und Werkbank",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Vorräte und Werkbank",
+          "sessionEmptyText": "Wer war zuletzt mit einem Messer an den Säcken?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Angharad Morglan",
+              "role": "Quartiermeisterin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/angharad-morglan.png"
+            },
+            {
+              "name": "Ffion Bowen",
+              "role": "Schiffszimmerfrau",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/ffion-bowen.png"
+            },
+            {
+              "name": "Lowri Arian",
+              "role": "Schiffsmeierin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/lowri-arian.png"
+            },
+            {
+              "name": "Tesni Parry",
+              "role": "Schiffsköchin",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/tesni-parry.png"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wer war zuletzt mit einem Messer an den Säcken?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Bilge und Lenzpumpe",
+          "commentThreadKey": "bilge",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/leere-flasche-bilge-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 65%",
+          "imageTall": true,
+          "sessionIntro": "<p>Die Leiter endet zwischen den Ballaststeinen. Wer am Pumpenstock kniet, hört das Wasser am Kiel rauschen und spürt das Stampfen der Kogge in den Handflächen.</p><p>Ffion kennt die Spanten aus der Werft ihrer Familie. Dicht neben dem Pumpenfuß glänzt eine frische Spur auf dem Holz.</p><p><strong>Hier anzutreffen</strong> · Ffion Bowen, Mabli Morgwynt, Una Dyfrgi</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=leere-flasche-unterraum&amp;thread=leere-flasche-unterraum%3A%3Asession%3Aproviant\">Vorräte und Werkbank</a></p><p><a href=\"./AleriaAlmanach.html?entry=leere-flasche\">Zum Deckplan</a></p>",
+          "sessionLocation": "Die Leere Flasche · Unterraum · Bilge und Lenzpumpe",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Bilge und Lenzpumpe",
+          "sessionEmptyText": "Wohin führt die Spur, wenn die Kogge sich nach Backbord neigt?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionGuests": [
+            {
+              "name": "Ffion Bowen",
+              "role": "Schiffszimmerfrau",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/anime-2026-10-04/ffion-bowen.png"
+            },
+            {
+              "name": "Mabli Morgwynt",
+              "role": "Bootsfrau",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/revised-2026-10-05/mabli-morgwynt.png"
+            },
+            {
+              "name": "Una Dyfrgi",
+              "role": "Knappin zur See",
+              "portrait": "/AleriaAlmanach/assets/ship-crews/lynnes-schiffsmannschaft/una-dyfrgi.jpg"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wohin führt die Spur, wenn die Kogge sich nach Backbord neigt?"
+        }
+      ]
+    }
+  }
+}

@@ -42,8 +42,7 @@
           "type": "Schiff",
           "category": "Schwere Kriegskogge",
           "stamp": "Haus Draig · Heimathafen Gwynthor",
-          "image": "./assets/tiefenwyrm/scenes/tiefenwyrm-v1.png",
-          "previewImage": "./assets/tiefenwyrm/scenes/tiefenwyrm-v1.png",
+          "image": "./assets/tiefenwyrm/scenes/tiefenwyrm-v3.png",
           "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
           "moduleWidth": 100,
           "moduleHeight": 100,
@@ -56,12 +55,12 @@
               "pageTitle": "Deckplan",
               "commentThreadKey": "deckplan",
               "enableComments": false,
-              "image": "./assets/tiefenwyrm/scenes/tiefenwyrm-v1.png",
-              "imageWidth": 32,
+              "image": "./assets/tiefenwyrm/scenes/tiefenwyrm-v3.png",
+              "imageWidth": 37,
               "imageTall": true,
               "imageFit": "cover",
-              "imagePosition": "center 74%",
-              "description": "Von <strong>Gwynthor</strong> aus jagt Sir Idwal Draig Piraten vor der Küste von Celtigerns Wacht und geleitet Handelsschiffe durch die westlichen Gewässer. Die Seeleute erzählen, schon sein Urgroßvater Cahir der Schwarze sei mit dieser schnellen Kogge gefahren. Ihren Namen gab ihr Idwal zur Erinnerung an den gefallenen Drachenfürsten Uffyrmael.",
+              "imagePosition": "center 52%",
+              "description": "Die Tiefenwyrm trägt schwarzrote Segel an drei Masten. Am Vorsteven reckt ein geschnitzter weißer Drache mit roten Augen den schmalen Kopf über die Gischt. Von <strong>Gwynthor</strong> aus jagt Sir Idwal Draig Piraten vor der Küste von Celtigerns Wacht und geleitet Handelsschiffe durch die westlichen Gewässer. Die Seeleute erzählen, schon sein Urgroßvater Cahir der Schwarze sei mit dieser schnellen Kogge gefahren. Ihren Namen gab ihr Idwal zur Erinnerung an den gefallenen Drachenfürsten Uffyrmael.",
               "stats": [
                 [
                   "Kapitän",
@@ -79,23 +78,19 @@
               "sceneBlocks": [
                 {
                   "type": "intro",
-                  "text": "<strong>Hauptdeck</strong><p>Hier kommt man an Bord. Am Mast teilen sich die Wege zum Bug, zum Heck und hinunter ins Logis.</p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Abeiboot\">Fallreep und Beiboot</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Akraehennest\">Krähennest</a></p>"
+                  "text": "<strong>Oberdeck</strong><p>An der Ankerwinde vorn und an der Pinne achtern hört man den Ruf aus dem Krähennest. Neben dem Großmast führen die Luken hinunter ins Schiff.</p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Auf dem offenen Deck</a></p>"
                 },
                 {
                   "type": "intro",
-                  "text": "<strong>Vorderkastell</strong><p>Auf der Back läuft das Ankertau aus. Unter ihren Planken hält die Wache die Waffen bereit.</p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Abug\">Back und Ankerwinde</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a></p>"
+                  "text": "<strong>Kajüten und Kartenstube</strong><p>Vom Steuerstand sind es nur ein paar Stufen zu Idwals Kajüte, zur Kammer des Ersten Maats und zur Kartenstube.</p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Atrevors-kammer\">Trevors Kammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a></p>"
                 },
                 {
                   "type": "intro",
-                  "text": "<strong>Achterkastell</strong><p>Vom Steuerstand sind es nur ein paar Stufen bis zu den Karten und den Türen des Kapitäns und seines Ersten Maats.</p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Atrevors-kammer\">Trevors Kammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a></p>"
+                  "text": "<strong>Zwischendeck</strong><p>Die Wachen schlafen in eigenen Kammern an den Enden des Logis. Vorn unter der Back liegt die Waffenkammer. Durch die Tür der Kombüse zieht der Duft von Kohlsuppe.</p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Verbandsplatz</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awachkammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Abordwache\">Quartier der Bordwache</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a></p>"
                 },
                 {
                   "type": "intro",
-                  "text": "<strong>Zwischendeck</strong><p>An den beiden Enden des Logis schlafen die Wachen. Der Geruch aus der Kombüse zieht bis zur vordersten Koje.</p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awachkammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Abordwache\">Quartier der Bordwache</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Averbandsplatz\">Verbandsplatz</a></p>"
-                },
-                {
-                  "type": "intro",
-                  "text": "<strong>Unterraum</strong><p>Durch die Ladeluke geht es an die Wasserfässer. Hinter der Segellast führt eine Leiter bis hinunter zum Kiel.</p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Wasser und Proviant</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Asegellast\">Segellast und Werkbank</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Abilge\">Bilge und Lenzpumpe</a></p>"
+                  "text": "<strong>Unterraum</strong><p>Durch die Ladeluke geht es an die Wasserfässer. Hinter der Segellast führt eine Leiter bis hinunter zum Kiel.</p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Proviant und Segellast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Abilge\">Bilge und Lenzpumpe</a></p>"
                 }
               ]
             },
@@ -104,7 +99,7 @@
               "pageTitle": "Kojenplan",
               "commentThreadKey": "kojenplan",
               "enableComments": false,
-              "image": "./assets/tiefenwyrm/scenes/logis-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/logis-v2.png",
               "imageWidth": 32,
               "imageTall": true,
               "imageFit": "cover",
@@ -143,7 +138,7 @@
                 },
                 {
                   "type": "intro",
-                  "text": "<strong><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a> · 36 Kojen und 10 Hängematten</strong><p>Cadell Ysgrif, Caradog Tonnarth, Rhy Dyger, Cenric Scandyn, Murdo Marlòn, Angus Lònan</p><p>Schiffsmeier, Schreiber, Barde, Ausguck, Koch und Proviantmeister schlafen bei den Seeleuten, Handwerkern, Pagen und Schiffsjungen. Kommt Verstärkung an Bord, hängen über den hochgeklappten Tischen je fünf Hängematten an Backbord und Steuerbord.</p>"
+                  "text": "<strong><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Verbandsplatz</a> · 36 Kojen und 10 Hängematten</strong><p>Cadell Ysgrif, Caradog Tonnarth, Rhy Dyger, Cenric Scandyn, Murdo Marlòn, Angus Lònan</p><p>Schiffsmeier, Schreiber, Barde, Ausguck, Koch und Proviantmeister schlafen bei den Seeleuten, Handwerkern, Pagen und Schiffsjungen. Kommt Verstärkung an Bord, hängen über den hochgeklappten Tischen je fünf Hängematten an Backbord und Steuerbord.</p>"
                 }
               ]
             },
@@ -773,18 +768,19 @@
               },
               "enableComments": false
             }
-          ]
+          ],
+          "previewImage": "./modules/archive/thumbnails/tiefenwyrm-icons-sidebar-schiffsbuch-v1.webp"
         },
         {
           "id": "tiefenwyrm-hauptdeck",
-          "title": "Hauptdeck",
+          "title": "Oberdeck",
           "subtitle": "Vom Fallreep bis ins Krähennest",
           "type": "Schiff",
           "category": "Tiefenwyrm",
-          "image": "./assets/tiefenwyrm/scenes/hauptmast-v1.png",
-          "previewImage": "./assets/tiefenwyrm/scenes/hauptmast-v1.png",
+          "image": "./assets/tiefenwyrm/scenes/hauptmast-v2.png",
+          "previewImage": "./modules/archive/thumbnails/tiefenwyrm-icons-sidebar-hauptdeck-v1.webp",
           "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
-          "stamp": "Tiefenwyrm · Hauptdeck",
+          "stamp": "Tiefenwyrm",
           "moduleWidth": 100,
           "moduleHeight": 100,
           "schemaVersion": 1,
@@ -796,25 +792,40 @@
           "pages": [
             {
               "schemaVersion": 1,
-              "pageTitle": "Am Hauptmast",
+              "pageTitle": "Auf dem offenen Deck",
               "commentThreadKey": "hauptmast",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/hauptmast-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/hauptmast-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
               "imagePosition": "center",
               "imageTall": true,
-              "sessionIntro": "<p>Unter dem Rahsegel trägt der Wind jedes Wort bis zum Bug. Zwischen Mast und Ladeluke bleibt eine Gasse frei. Ein Mann mit einem Sack auf der Schulter kommt gerade an der festgezurrten Jolle vorbei.</p><p>Sindre hat die Angewohnheit, jeden Knoten im Vorübergehen mit der Hand zu prüfen. Manchmal kehrt er eigens um. Diesmal liegt ein kurzes Stück ausgefranstes Tau auf dem Lukendeckel.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Trevor Gwyvern, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Abeiboot\">Fallreep und Beiboot</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Akraehennest\">Krähennest</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Abug\">Back und Ankerwinde</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Wasser und Proviant</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Averbandsplatz\">Verbandsplatz</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Hauptdeck · Am Hauptmast",
+              "sessionIntro": "<p>Vom Krähennest aus ist vor den Klippen ein heller Fleck zu sehen. Mal verschwindet er in der Gischt, mal scheint er sich gegen den Wind zu bewegen. Unten am Großmast sieht man von alledem noch nichts.</p><p>Ein Ruf von oben erreicht die Wache an der Ankerwinde ebenso gut wie den Steuermann an der Pinne. Am Fallreep schlägt die Leiter gegen die Bordwand. Wer von dort in die Jolle steigen will, braucht beide Hände frei.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Trevor Gwyvern, Talon Trydar, Cederic Chwedonol, Rhodri Aelmor, Cenric Scandyn, Ifor Beryn, Idwal Draig</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Atrevors-kammer\">Trevors Kammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awachkammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Verbandsplatz</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Proviant und Segellast</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionLocation": "Tiefenwyrm · Oberdeck · Auf dem offenen Deck",
               "sessionStatus": "active",
               "sessionParticipants": [],
-              "sessionEmptyTitle": "Am Hauptmast",
-              "sessionEmptyText": "Wem zeigst du das Tau, bevor die nächste Last hochkommt?",
+              "sessionEmptyTitle": "Auf dem offenen Deck",
+              "sessionEmptyText": "Was ruft der Ausguck, und wer antwortet ihm vom Deck?",
               "sessionDateAleria": {
                 "year": null,
                 "month": null,
                 "day": null
               },
+              "imageTabLabel": "Großmast",
+              "imageTabs": [
+                {
+                  "label": "Krähennest",
+                  "image": "./assets/tiefenwyrm/scenes/kraehennest-v2.png"
+                },
+                {
+                  "label": "Steuerstand",
+                  "image": "./assets/tiefenwyrm/scenes/pinne-v2.png"
+                },
+                {
+                  "label": "Fallreep",
+                  "image": "./assets/tiefenwyrm/scenes/beiboot-v2.png"
+                }
+              ],
               "sessionCastDetails": [
                 {
                   "schemaVersion": 1,
@@ -830,38 +841,7 @@
                   "schemaVersion": 1,
                   "id": "UGyqVN0iIIHlrLeQaMT6",
                   "role": "Knappe zur See"
-                }
-              ],
-              "sessionCast": [
-                "tiefenwyrm--sindre-brandstolz",
-                "0Sku8euk5jhlWebdsskI",
-                "UGyqVN0iIIHlrLeQaMT6"
-              ],
-              "enableComments": true,
-              "sessionHint": "Wem zeigst du das Tau, bevor die nächste Last hochkommt?"
-            },
-            {
-              "schemaVersion": 1,
-              "pageTitle": "Fallreep und Beiboot",
-              "commentThreadKey": "beiboot",
-              "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/beiboot-v1.png",
-              "imageWidth": 32,
-              "imageFit": "cover",
-              "imagePosition": "center 33%",
-              "imageTall": true,
-              "sessionIntro": "<p>An der schmalen Pforte in der Bordwand endet das feste Deck. Das Fallreep schlägt gegen die Planken. Sobald die Jolle zu Wasser gelassen ist, hebt die nächste Welle ihre Sitzbank fast bis an die unterste Sprosse.</p><p>Von oben kann die Wache eine Leine reichen oder den Zugang sperren. Wer beide Hände an der Leiter braucht, muss sein Gepäck zuerst jemandem anvertrauen.</p><p><strong>Hier anzutreffen</strong> · Cederic Chwedonol, Sindre Brandstolz, Rhodri Aelmor</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Hauptdeck · Fallreep und Beiboot",
-              "sessionStatus": "active",
-              "sessionParticipants": [],
-              "sessionEmptyTitle": "Fallreep und Beiboot",
-              "sessionEmptyText": "Wer wartet an der Pforte, und was soll zuerst an Bord?",
-              "sessionDateAleria": {
-                "year": null,
-                "month": null,
-                "day": null
-              },
-              "sessionCastDetails": [
+                },
                 {
                   "schemaVersion": 1,
                   "id": "03d4RFlsrtZmobcmryW5",
@@ -869,219 +849,14 @@
                 },
                 {
                   "schemaVersion": 1,
-                  "id": "tiefenwyrm--sindre-brandstolz",
-                  "role": "Bootsmann"
-                },
-                {
-                  "schemaVersion": 1,
                   "id": "person--haus-aelmor--rhodri-aelmor",
                   "role": "Wachmeister"
-                }
-              ],
-              "sessionCast": [
-                "03d4RFlsrtZmobcmryW5",
-                "tiefenwyrm--sindre-brandstolz",
-                "person--haus-aelmor--rhodri-aelmor"
-              ],
-              "enableComments": true,
-              "sessionHint": "Wer wartet an der Pforte, und was soll zuerst an Bord?"
-            },
-            {
-              "schemaVersion": 1,
-              "pageTitle": "Krähennest",
-              "commentThreadKey": "kraehennest",
-              "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/kraehennest-v1.png",
-              "imageWidth": 32,
-              "imageFit": "cover",
-              "imagePosition": "center 12%",
-              "imageTall": true,
-              "sessionIntro": "<p>Mit jeder Sprosse der Wanten wird das Rufen an Deck leiser. Hinter der runden Brüstung spürt man, wie weit der Mast bei jeder Welle ausschwingt. Hier oben hat Cenric die ganze Küste im Blick.</p><p>Vor den Klippen steht ein heller Fleck. Mal verschwindet er in der Gischt, mal scheint er sich gegen den Wind zu bewegen. Vom Deck aus ist er noch nicht zu sehen.</p><p><strong>Hier anzutreffen</strong> · Cenric Scandyn, Cederic Chwedonol</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Hauptdeck · Krähennest",
-              "sessionStatus": "active",
-              "sessionParticipants": [],
-              "sessionEmptyTitle": "Krähennest",
-              "sessionEmptyText": "Was meldest du nach unten, und auf welche Antwort wartest du?",
-              "sessionDateAleria": {
-                "year": null,
-                "month": null,
-                "day": null
-              },
-              "sessionCastDetails": [
+                },
                 {
                   "schemaVersion": 1,
                   "id": "Dud4fyF7ds8veV555aq3",
                   "role": "Ausguck auf dem Krähennest"
                 },
-                {
-                  "schemaVersion": 1,
-                  "id": "03d4RFlsrtZmobcmryW5",
-                  "role": "Zweiter Maat"
-                }
-              ],
-              "sessionCast": [
-                "Dud4fyF7ds8veV555aq3",
-                "03d4RFlsrtZmobcmryW5"
-              ],
-              "enableComments": true,
-              "sessionHint": "Was meldest du nach unten, und auf welche Antwort wartest du?"
-            }
-          ]
-        },
-        {
-          "id": "tiefenwyrm-vorderkastell",
-          "title": "Vorderkastell",
-          "subtitle": "Ankergeschirr und bewaffnete Wache",
-          "type": "Schiff",
-          "category": "Tiefenwyrm",
-          "image": "./assets/tiefenwyrm/scenes/bug-v1.png",
-          "previewImage": "./assets/tiefenwyrm/scenes/bug-v1.png",
-          "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
-          "stamp": "Tiefenwyrm · Vorderkastell",
-          "moduleWidth": 100,
-          "moduleHeight": 100,
-          "schemaVersion": 1,
-          "multipage": true,
-          "appendCommentsPage": false,
-          "enablePageComments": true,
-          "sessionCast": [],
-          "sessionCastDetails": [],
-          "pages": [
-            {
-              "schemaVersion": 1,
-              "pageTitle": "Back und Ankerwinde",
-              "commentThreadKey": "bug",
-              "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/bug-v1.png",
-              "imageWidth": 32,
-              "imageFit": "cover",
-              "imagePosition": "center 65%",
-              "imageTall": true,
-              "sessionIntro": "<p>Die Gischt reicht über die vordere Schanz. Wer an den Spaken der Winde steht, spürt am Zug der schweren Trosse, ob der Anker schon frei ist. Ein Zuruf vom Heck kann im nächsten Brecher untergehen.</p><p>Außen am Bug liegt das schmale Abtrittsbrett. Innen bleibt der Weg zwischen Klüse und Winde frei. Selbst die Schiffsjungen wissen, wie schnell eine lose Schlinge um einen Stiefel gerät.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Ifor Beryn, Rhodri Aelmor</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Vorderkastell · Back und Ankerwinde",
-              "sessionStatus": "active",
-              "sessionParticipants": [],
-              "sessionEmptyTitle": "Back und Ankerwinde",
-              "sessionEmptyText": "Von achtern kommt ein Handzeichen. Wer gibt es an die Männer an der Winde weiter?",
-              "sessionDateAleria": {
-                "year": null,
-                "month": null,
-                "day": null
-              },
-              "sessionCastDetails": [
-                {
-                  "schemaVersion": 1,
-                  "id": "tiefenwyrm--sindre-brandstolz",
-                  "role": "Bootsmann"
-                },
-                {
-                  "schemaVersion": 1,
-                  "id": "person--haus-beryn--ifor-beryn",
-                  "role": "Steuermann"
-                },
-                {
-                  "schemaVersion": 1,
-                  "id": "person--haus-aelmor--rhodri-aelmor",
-                  "role": "Wachmeister"
-                }
-              ],
-              "sessionCast": [
-                "tiefenwyrm--sindre-brandstolz",
-                "person--haus-beryn--ifor-beryn",
-                "person--haus-aelmor--rhodri-aelmor"
-              ],
-              "enableComments": true,
-              "sessionHint": "Von achtern kommt ein Handzeichen. Wer gibt es an die Männer an der Winde weiter?"
-            },
-            {
-              "schemaVersion": 1,
-              "pageTitle": "Wachbank und Waffenkammer",
-              "commentThreadKey": "waffenkammer",
-              "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/waffenkammer-v1.png",
-              "imageWidth": 32,
-              "imageFit": "cover",
-              "imagePosition": "center 36%",
-              "imageTall": true,
-              "sessionIntro": "<p>Neben der Tür steht die Wachbank. Von hier sieht man die Pforte am Fallreep und hört, wer die Stufen aus dem vorderen Quartier heraufkommt. Speere sitzen in Lederschlaufen, die Schilde lassen sich mit einem Griff abheben.</p><p>Rhodri Aelmor führt die Bordwache. Solange der Posten des Waffenmeisters frei ist, muss bei der Ablösung besonders genau geklärt werden, wer welche Waffe mitgenommen hat.</p><p><strong>Hier anzutreffen</strong> · Rhodri Aelmor, Afan Gwyntog, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Abug\">Back und Ankerwinde</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Abordwache\">Quartier der Bordwache</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Abeiboot\">Fallreep und Beiboot</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Vorderkastell · Wachbank und Waffenkammer",
-              "sessionStatus": "active",
-              "sessionParticipants": [],
-              "sessionEmptyTitle": "Wachbank und Waffenkammer",
-              "sessionEmptyText": "Zu welchem Mann gehört der Helm, der nach der Ablösung noch auf der Bank liegt?",
-              "sessionDateAleria": {
-                "year": null,
-                "month": null,
-                "day": null
-              },
-              "sessionCastDetails": [
-                {
-                  "schemaVersion": 1,
-                  "id": "person--haus-aelmor--rhodri-aelmor",
-                  "role": "Wachmeister"
-                },
-                {
-                  "schemaVersion": 1,
-                  "id": "person--haus-gwyntog--afan-gwyntog",
-                  "role": "Ritter zur See"
-                },
-                {
-                  "schemaVersion": 1,
-                  "id": "UGyqVN0iIIHlrLeQaMT6",
-                  "role": "Knappe zur See"
-                }
-              ],
-              "sessionCast": [
-                "person--haus-aelmor--rhodri-aelmor",
-                "person--haus-gwyntog--afan-gwyntog",
-                "UGyqVN0iIIHlrLeQaMT6"
-              ],
-              "enableComments": true,
-              "sessionHint": "Zu welchem Mann gehört der Helm, der nach der Ablösung noch auf der Bank liegt?"
-            }
-          ]
-        },
-        {
-          "id": "tiefenwyrm-achterkastell",
-          "title": "Achterkastell",
-          "subtitle": "Kurs, Befehle und die beiden Kajüten",
-          "type": "Schiff",
-          "category": "Tiefenwyrm",
-          "image": "./assets/tiefenwyrm/scenes/pinne-v1.png",
-          "previewImage": "./assets/tiefenwyrm/scenes/pinne-v1.png",
-          "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
-          "stamp": "Tiefenwyrm · Achterkastell",
-          "moduleWidth": 100,
-          "moduleHeight": 100,
-          "schemaVersion": 1,
-          "multipage": true,
-          "appendCommentsPage": false,
-          "enablePageComments": true,
-          "sessionCast": [],
-          "sessionCastDetails": [],
-          "pages": [
-            {
-              "schemaVersion": 1,
-              "pageTitle": "Ruderpinne und Schiffsglocke",
-              "commentThreadKey": "pinne",
-              "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/pinne-v1.png",
-              "imageWidth": 32,
-              "imageFit": "cover",
-              "imagePosition": "center",
-              "imageTall": true,
-              "sessionIntro": "<p>Die Pinne ragt weit über die Heckplanken. Bei schwerer See muss Ifor die Schulter dagegenstemmen. Hinter ihm verrät die helle Spur im Wasser, wie sauber die Tiefenwyrm den letzten Kurs gehalten hat.</p><p>Die Glockenleine hängt neben dem Steuerstand. Vom Krähennest dringt ein halber Ruf herüber. Den Rest holt sich der Wind.</p><p><strong>Hier anzutreffen</strong> · Ifor Beryn, Idwal Draig, Trevor Gwyvern, Cederic Chwedonol</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Atrevors-kammer\">Trevors Kammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awachkammer\">Wachkammer</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Achterkastell · Ruderpinne und Schiffsglocke",
-              "sessionStatus": "active",
-              "sessionParticipants": [],
-              "sessionEmptyTitle": "Ruderpinne und Schiffsglocke",
-              "sessionEmptyText": "Lässt du die Meldung wiederholen oder weckst du den Kapitän?",
-              "sessionDateAleria": {
-                "year": null,
-                "month": null,
-                "day": null
-              },
-              "sessionCastDetails": [
                 {
                   "schemaVersion": 1,
                   "id": "person--haus-beryn--ifor-beryn",
@@ -1091,39 +866,72 @@
                   "schemaVersion": 1,
                   "id": "kJss0DGF1RLuVrrVCBQT",
                   "role": "Schiffskapitän"
-                },
-                {
-                  "schemaVersion": 1,
-                  "id": "0Sku8euk5jhlWebdsskI",
-                  "role": "Erster Maat"
-                },
-                {
-                  "schemaVersion": 1,
-                  "id": "03d4RFlsrtZmobcmryW5",
-                  "role": "Zweiter Maat"
                 }
               ],
               "sessionCast": [
-                "person--haus-beryn--ifor-beryn",
-                "kJss0DGF1RLuVrrVCBQT",
+                "tiefenwyrm--sindre-brandstolz",
                 "0Sku8euk5jhlWebdsskI",
-                "03d4RFlsrtZmobcmryW5"
+                "UGyqVN0iIIHlrLeQaMT6",
+                "03d4RFlsrtZmobcmryW5",
+                "person--haus-aelmor--rhodri-aelmor",
+                "Dud4fyF7ds8veV555aq3",
+                "person--haus-beryn--ifor-beryn",
+                "kJss0DGF1RLuVrrVCBQT"
               ],
               "enableComments": true,
-              "sessionHint": "Lässt du die Meldung wiederholen oder weckst du den Kapitän?"
+              "sessionHint": "Was ruft der Ausguck, und wer antwortet ihm vom Deck?"
+            }
+          ],
+          "commentThreadAliases": [
+            {
+              "from": "tiefenwyrm-hauptdeck::session:beiboot",
+              "to": "tiefenwyrm-hauptdeck::session:hauptmast"
             },
+            {
+              "from": "tiefenwyrm-hauptdeck::session:kraehennest",
+              "to": "tiefenwyrm-hauptdeck::session:hauptmast"
+            },
+            {
+              "from": "tiefenwyrm-vorderkastell::session:bug",
+              "to": "tiefenwyrm-hauptdeck::session:hauptmast"
+            },
+            {
+              "from": "tiefenwyrm-achterkastell::session:pinne",
+              "to": "tiefenwyrm-hauptdeck::session:hauptmast"
+            }
+          ]
+        },
+        {
+          "id": "tiefenwyrm-achterkastell",
+          "title": "Kajüten und Kartenstube",
+          "subtitle": "Hinter den Türen des Achterkastells",
+          "type": "Schiff",
+          "category": "Tiefenwyrm",
+          "image": "./assets/tiefenwyrm/scenes/idwals-kajuete-v2.png",
+          "previewImage": "./modules/archive/thumbnails/tiefenwyrm-icons-sidebar-achterkastell-v1.webp",
+          "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
+          "stamp": "Tiefenwyrm",
+          "moduleWidth": 100,
+          "moduleHeight": 100,
+          "schemaVersion": 1,
+          "multipage": true,
+          "appendCommentsPage": false,
+          "enablePageComments": true,
+          "sessionCast": [],
+          "sessionCastDetails": [],
+          "pages": [
             {
               "schemaVersion": 1,
               "pageTitle": "Idwals Kajüte",
               "commentThreadKey": "idwals-kajuete",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/idwals-kajuete-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/idwals-kajuete-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
-              "imagePosition": "center 22%",
+              "imagePosition": "center 53%",
               "imageTall": true,
-              "sessionIntro": "<p>Über der Tür schläft ein weißer Drache, den Kopf auf den eigenen Schweif gebettet. Neben dem Pfosten steckt Idwals Dreizack in zwei Lederriemen. Zwischen der schmalen Koje und dem Kartentisch müssen sich zwei Besucher schon seitlich aneinander vorbeischieben.</p><p>Wer nach dem Schnitzwerk fragt, hört von Uffyrmael, der den Ruf seines Gottes überging und als Meereswyrm in die Tiefe verbannt wurde. Idwal hat sich die Mahnung dorthin setzen lassen, wo er sie jedes Mal sieht, wenn er zum Dienst hinausgeht.</p><p><strong>Hier anzutreffen</strong> · Idwal Draig, Trevor Gwyvern, Talon Trydar, Llewarch Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Atrevors-kammer\">Trevors Kammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Achterkastell · Idwals Kajüte",
+              "sessionIntro": "<p>Über der Tür schläft ein weißer Drache, den Kopf auf den eigenen Schweif gebettet. Neben dem Pfosten steckt Idwals Dreizack in zwei Lederriemen. Zwischen der schmalen Koje und dem Kartentisch müssen sich zwei Besucher schon seitlich aneinander vorbeischieben.</p><p>Wer nach dem Schnitzwerk fragt, hört von Uffyrmael, der den Ruf seines Gottes überging und als Meereswyrm in die Tiefe verbannt wurde. Idwal hat sich die Mahnung dorthin setzen lassen, wo er sie jedes Mal sieht, wenn er zum Dienst hinausgeht.</p><p><strong>Hier anzutreffen</strong> · Idwal Draig, Trevor Gwyvern, Talon Trydar, Llewarch Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Auf dem offenen Deck</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Atrevors-kammer\">Trevors Kammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Akartenstube\">Kartenstube und Schiffskasse</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionLocation": "Tiefenwyrm · Kajüten und Kartenstube · Idwals Kajüte",
               "sessionStatus": "active",
               "sessionParticipants": [],
               "sessionEmptyTitle": "Idwals Kajüte",
@@ -1169,13 +977,13 @@
               "pageTitle": "Trevors Kammer",
               "commentThreadKey": "trevors-kammer",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/trevors-kammer-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/trevors-kammer-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
               "imagePosition": "center",
               "imageTall": true,
-              "sessionIntro": "<p>Der Erste Maat kann von seiner Koje aus den Riegel erreichen. Die Schritte der ablösenden Wache erkennt er schon an der ersten Stufe. Wo der nasse Mantel tropft, muss man den Kopf einziehen.</p><p>Auf der Truhe bleiben helle und orangefarbene Haare zurück. Bwmbo hält den Deckel für seinen Platz. Uffel war schon auf der Kogge, als Idwal sie übernahm, und kennt wohl noch einen zweiten Weg herein.</p><p><strong>Hier anzutreffen</strong> · Trevor Gwyvern, Ifor Beryn, Cederic Chwedonol</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Achterkastell · Trevors Kammer",
+              "sessionIntro": "<p>Der Erste Maat kann von seiner Koje aus den Riegel erreichen. Die Schritte der ablösenden Wache erkennt er schon an der ersten Stufe. Wo der nasse Mantel tropft, muss man den Kopf einziehen.</p><p>Auf der Truhe bleiben helle und orangefarbene Haare zurück. Bwmbo hält den Deckel für seinen Platz. Uffel war schon auf der Kogge, als Idwal sie übernahm, und kennt wohl noch einen zweiten Weg herein.</p><p><strong>Hier anzutreffen</strong> · Trevor Gwyvern, Ifor Beryn, Cederic Chwedonol</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Auf dem offenen Deck</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionLocation": "Tiefenwyrm · Kajüten und Kartenstube · Trevors Kammer",
               "sessionStatus": "active",
               "sessionParticipants": [],
               "sessionEmptyTitle": "Trevors Kammer",
@@ -1215,13 +1023,13 @@
               "pageTitle": "Kartenstube und Schiffskasse",
               "commentThreadKey": "kartenstube",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/kartenstube-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/kartenstube-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
-              "imagePosition": "center 65%",
+              "imagePosition": "center 55%",
               "imageTall": true,
-              "sessionIntro": "<p>Messinggewichte halten die Küstenkarte flach. Auf der einen Seite der Tafel führt Caradog das Logbuch, auf der anderen rechnet Cadell den Sold aus. Zwischen den beiden wandert ein einziges Tintenfass hin und her.</p><p>Unter den Luken ist die Schiffskasse festgezurrt. Für eine Kursbesprechung räumt Cadell die Bücher fort, schließt die Truhe und überlässt Ifor die ganze Tafel. Auf einer alten Karte läuft eine zweite Linie dicht an den Klippen entlang.</p><p><strong>Hier anzutreffen</strong> · Caradog Tonnarth, Cadell Ysgrif, Ifor Beryn, Idwal Draig</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Achterkastell · Kartenstube und Schiffskasse",
+              "sessionIntro": "<p>Messinggewichte halten die Küstenkarte flach. Auf der einen Seite der Tafel führt Caradog das Logbuch, auf der anderen rechnet Cadell den Sold aus. Zwischen den beiden wandert ein einziges Tintenfass hin und her.</p><p>Unter den Luken ist die Schiffskasse festgezurrt. Für eine Kursbesprechung räumt Cadell die Bücher fort, schließt die Truhe und überlässt Ifor die ganze Tafel. Auf einer alten Karte läuft eine zweite Linie dicht an den Klippen entlang.</p><p><strong>Hier anzutreffen</strong> · Caradog Tonnarth, Cadell Ysgrif, Ifor Beryn, Idwal Draig</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Auf dem offenen Deck</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Aidwals-kajuete\">Idwals Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionLocation": "Tiefenwyrm · Kajüten und Kartenstube · Kartenstube und Schiffskasse",
               "sessionStatus": "active",
               "sessionParticipants": [],
               "sessionEmptyTitle": "Kartenstube und Schiffskasse",
@@ -1267,13 +1075,13 @@
         {
           "id": "tiefenwyrm-zwischendeck",
           "title": "Zwischendeck",
-          "subtitle": "Kojen, Kombüse und Verbandsplatz",
+          "subtitle": "Kojen, Kombüse und Waffenkammer",
           "type": "Schiff",
           "category": "Tiefenwyrm",
-          "image": "./assets/tiefenwyrm/scenes/logis-v1.png",
-          "previewImage": "./assets/tiefenwyrm/scenes/logis-v1.png",
+          "image": "./assets/tiefenwyrm/scenes/logis-v2.png",
+          "previewImage": "./modules/archive/thumbnails/tiefenwyrm-icons-sidebar-zwischendeck-v1.webp",
           "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
-          "stamp": "Tiefenwyrm · Zwischendeck",
+          "stamp": "Tiefenwyrm",
           "moduleWidth": 100,
           "moduleHeight": 100,
           "schemaVersion": 1,
@@ -1285,25 +1093,32 @@
           "pages": [
             {
               "schemaVersion": 1,
-              "pageTitle": "Mannschaftslogis und Backen",
+              "pageTitle": "Mannschaftslogis und Verbandsplatz",
               "commentThreadKey": "logis",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/logis-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/logis-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
-              "imagePosition": "center",
+              "imagePosition": "center 55%",
               "imageTall": true,
-              "sessionIntro": "<p>Unter dem Lukengitter stehen die langen Tische. An einem Pfosten hängt Rhys Laute. Meistens geht der erste Takt schon auf einem Zinnbecher los, und wer beim Essen kleckert, hört sich wenig später im nächsten Vers wieder.</p><p>Nach der letzten Mahlzeit lassen sich die Tische hochklappen. Die Haken in den Balken tragen bei Bedarf zehn weitere Hängematten. Selbst dann bleibt der Gang zum Verbandsplatz frei.</p><p><strong>Hier anzutreffen</strong> · Rhy Dyger, Cenric Scandyn, Murdo Marlòn, Angus Lònan, Cadell Ysgrif, Caradog Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awachkammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Abordwache\">Quartier der Bordwache</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Averbandsplatz\">Verbandsplatz</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Zwischendeck · Mannschaftslogis und Backen",
+              "sessionIntro": "<p>Unter dem Lukengitter stehen die langen Tische. An einem Pfosten hängt Rhys Laute. Meistens geht der erste Takt schon auf einem Zinnbecher los, und wer beim Essen kleckert, hört sich wenig später im nächsten Vers wieder.</p><p>Nach der letzten Mahlzeit lassen sich die Tische hochklappen. Die Haken in den Balken tragen bei Bedarf zehn weitere Hängematten. Neben der Luke schirmen zwei Bahnen Segeltuch die Liege am Verbandsplatz ab. Dahinter hört man jedes Lied. Der Gang zur Liege bleibt auch dann frei, wenn alle Hängematten hängen.</p><p><strong>Hier anzutreffen</strong> · Rhy Dyger, Cenric Scandyn, Murdo Marlòn, Angus Lònan, Cadell Ysgrif, Caradog Tonnarth, Llewarch Tonnarth, Rhodri Aelmor, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Auf dem offenen Deck</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awachkammer\">Wachkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Abordwache\">Quartier der Bordwache</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionLocation": "Tiefenwyrm · Zwischendeck · Mannschaftslogis und Verbandsplatz",
               "sessionStatus": "active",
               "sessionParticipants": [],
-              "sessionEmptyTitle": "Mannschaftslogis und Backen",
+              "sessionEmptyTitle": "Mannschaftslogis und Verbandsplatz",
               "sessionEmptyText": "Welches Missgeschick soll Rhy heute aus seinem Lied streichen?",
               "sessionDateAleria": {
                 "year": null,
                 "month": null,
                 "day": null
               },
+              "imageTabLabel": "Logis",
+              "imageTabs": [
+                {
+                  "label": "Verbandsplatz",
+                  "image": "./assets/tiefenwyrm/scenes/verbandsplatz-v2.png"
+                }
+              ],
               "sessionCastDetails": [
                 {
                   "schemaVersion": 1,
@@ -1334,6 +1149,21 @@
                   "schemaVersion": 1,
                   "id": "person--haus-tonnarth--caradog-bastard-tonnarth",
                   "role": "Schreiber & Adjutant"
+                },
+                {
+                  "schemaVersion": 1,
+                  "id": "Wrp54tDjahx8Re77rweq",
+                  "role": "Quartiermeister"
+                },
+                {
+                  "schemaVersion": 1,
+                  "id": "person--haus-aelmor--rhodri-aelmor",
+                  "role": "Wachmeister"
+                },
+                {
+                  "schemaVersion": 1,
+                  "id": "UGyqVN0iIIHlrLeQaMT6",
+                  "role": "Knappe zur See"
                 }
               ],
               "sessionCast": [
@@ -1342,7 +1172,10 @@
                 "tiefenwyrm--murdo-marlon",
                 "tiefenwyrm--angus-lonan",
                 "person--haus-ysgrif--cadell-ysgrif",
-                "person--haus-tonnarth--caradog-bastard-tonnarth"
+                "person--haus-tonnarth--caradog-bastard-tonnarth",
+                "Wrp54tDjahx8Re77rweq",
+                "person--haus-aelmor--rhodri-aelmor",
+                "UGyqVN0iIIHlrLeQaMT6"
               ],
               "enableComments": true,
               "sessionHint": "Welches Missgeschick soll Rhy heute aus seinem Lied streichen?"
@@ -1352,12 +1185,12 @@
               "pageTitle": "Wachkammer",
               "commentThreadKey": "wachkammer",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/wachkammer-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/wachkammer-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
-              "imagePosition": "center 32%",
+              "imagePosition": "center",
               "imageTall": true,
-              "sessionIntro": "<p>Zwei Kojen übereinander an jeder Seite, dazwischen der Aufgang zum Heck. Zieht jemand im Halbschlaf am falschen Vorhang, hat er schnell den Fuß des Bootsmanns im Gesicht.</p><p>Durch die Luke hört man die Glocke gut. Bei der Ablösung reicht ein Griff nach den Stiefeln und ein kurzer Bericht auf der Leiter. Wer von der nächsten Wache etwas unter vier Augen wissen will, wartet besser oben.</p><p><strong>Hier anzutreffen</strong> · Cederic Chwedonol, Ifor Beryn, Sindre Brandstolz, Llewarch Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-achterkastell&amp;thread=tiefenwyrm-achterkastell%3A%3Asession%3Apinne\">Ruderpinne und Schiffsglocke</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionIntro": "<p>Zwei Kojen übereinander an jeder Seite, dazwischen der Aufgang zum Heck. Zieht jemand im Halbschlaf am falschen Vorhang, hat er schnell den Fuß des Bootsmanns im Gesicht.</p><p>Durch die Luke hört man die Glocke gut. Bei der Ablösung reicht ein Griff nach den Stiefeln und ein kurzer Bericht auf der Leiter. Wer von der nächsten Wache etwas unter vier Augen wissen will, wartet besser oben.</p><p><strong>Hier anzutreffen</strong> · Cederic Chwedonol, Ifor Beryn, Sindre Brandstolz, Llewarch Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Auf dem offenen Deck</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Verbandsplatz</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
               "sessionLocation": "Tiefenwyrm · Zwischendeck · Wachkammer",
               "sessionStatus": "active",
               "sessionParticipants": [],
@@ -1404,12 +1237,12 @@
               "pageTitle": "Quartier der Bordwache",
               "commentThreadKey": "bordwache",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/bordwache-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/bordwache-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
-              "imagePosition": "center",
+              "imagePosition": "center 74%",
               "imageTall": true,
-              "sessionIntro": "<p>Die vordersten Kojen liegen so dicht unter der Back, dass jeder Schlag der Ankerwinde durchs Kopfbrett fährt. Wämser, Gurte und Scheiden hängen an den Pfosten. Vom Fuß der Treppe aus kann Rhodri sehen, wer seine Stiefel schon anhat.</p><p>Talon schläft bei der Wache. Wenn Idwal nach seinem Knappen schickt, läuft der Ruf durch die ganze Kogge, lange bevor der Bote hier unten ist.</p><p><strong>Hier anzutreffen</strong> · Rhodri Aelmor, Afan Gwyntog, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-vorderkastell&amp;thread=tiefenwyrm-vorderkastell%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionIntro": "<p>Die vordersten Kojen liegen so dicht unter der Back, dass jeder Schlag der Ankerwinde durchs Kopfbrett fährt. Wämser, Gurte und Scheiden hängen an den Pfosten. Vom Fuß der Treppe aus kann Rhodri sehen, wer seine Stiefel schon anhat.</p><p>Talon schläft bei der Wache. Wenn Idwal nach seinem Knappen schickt, läuft der Ruf durch die ganze Kogge, lange bevor der Bote hier unten ist.</p><p><strong>Hier anzutreffen</strong> · Rhodri Aelmor, Afan Gwyntog, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Awaffenkammer\">Wachbank und Waffenkammer</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Verbandsplatz</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
               "sessionLocation": "Tiefenwyrm · Zwischendeck · Quartier der Bordwache",
               "sessionStatus": "active",
               "sessionParticipants": [],
@@ -1450,12 +1283,12 @@
               "pageTitle": "Kombüse",
               "commentThreadKey": "kombuese",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/kombuese-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/kombuese-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
-              "imagePosition": "center",
+              "imagePosition": "center 75%",
               "imageTall": true,
-              "sessionIntro": "<p>Über der eingefassten Glut pendelt Murdos Kessel an einer kurzen Kette. Die erste Schale geht an die Wache, die letzte bleibt für den Ausguck warm. Wer sich früher anstellt, darf Kohl schneiden.</p><p>Eine verbeulte Kanne hängt am Balken. Rhy braucht nur auf sie zu zeigen und von der Rosenhecke anzufangen, schon schaut jeder zur Treppe, ob der Kapitän in Hörweite ist.</p><p><strong>Hier anzutreffen</strong> · Murdo Marlòn, Angus Lònan, Rhy Dyger</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Wasser und Proviant</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionIntro": "<p>Über der eingefassten Glut pendelt Murdos Kessel an einer kurzen Kette. Die erste Schale geht an die Wache, die letzte bleibt für den Ausguck warm. Wer sich früher anstellt, darf Kohl schneiden.</p><p>Eine verbeulte Kanne hängt am Balken. Rhy braucht nur auf sie zu zeigen und von der Rosenhecke anzufangen, schon schaut jeder zur Treppe, ob der Kapitän in Hörweite ist.</p><p><strong>Hier anzutreffen</strong> · Murdo Marlòn, Angus Lònan, Rhy Dyger</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Verbandsplatz</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Proviant und Segellast</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
               "sessionLocation": "Tiefenwyrm · Zwischendeck · Kombüse",
               "sessionStatus": "active",
               "sessionParticipants": [],
@@ -1493,20 +1326,20 @@
             },
             {
               "schemaVersion": 1,
-              "pageTitle": "Verbandsplatz",
-              "commentThreadKey": "verbandsplatz",
+              "pageTitle": "Wachbank und Waffenkammer",
+              "commentThreadKey": "waffenkammer",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/verbandsplatz-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/waffenkammer-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
               "imagePosition": "center",
               "imageTall": true,
-              "sessionIntro": "<p>Zwei Bahnen Segeltuch schirmen eine einzelne Liege vom Logis ab. Tageslicht fällt durch die Luke auf die Waschschale. Die Binden liegen zusammengerollt neben dem kleinen Kasten, weit genug vom Spritzwasser entfernt.</p><p>Die Stelle des Feldschers ist frei. Llewarch kennt den Bestand, und Rhodri kann einen Boten von der Wache abstellen. Die Liege bleibt auch dann frei, wenn im Logis die letzten Hängematten hängen.</p><p><strong>Hier anzutreffen</strong> · Llewarch Tonnarth, Rhodri Aelmor, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Alogis\">Mannschaftslogis und Backen</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Zwischendeck · Verbandsplatz",
+              "sessionIntro": "<p>Neben der Tür steht die Wachbank. Von hier sieht man die Pforte am Fallreep und hört, wer die Stufen aus dem vorderen Quartier heraufkommt. Speere sitzen in Lederschlaufen, die Schilde lassen sich mit einem Griff abheben.</p><p>Rhodri Aelmor führt die Bordwache. Solange der Posten des Waffenmeisters frei ist, muss bei der Ablösung besonders genau geklärt werden, wer welche Waffe mitgenommen hat.</p><p><strong>Hier anzutreffen</strong> · Rhodri Aelmor, Afan Gwyntog, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Auf dem offenen Deck</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Abordwache\">Quartier der Bordwache</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionLocation": "Tiefenwyrm · Zwischendeck · Wachbank und Waffenkammer",
               "sessionStatus": "active",
               "sessionParticipants": [],
-              "sessionEmptyTitle": "Verbandsplatz",
-              "sessionEmptyText": "Wer bleibt bei einem Verletzten, während jemand Hilfe holt?",
+              "sessionEmptyTitle": "Wachbank und Waffenkammer",
+              "sessionEmptyText": "Zu welchem Mann gehört der Helm, der nach der Ablösung noch auf der Bank liegt?",
               "sessionDateAleria": {
                 "year": null,
                 "month": null,
@@ -1515,13 +1348,13 @@
               "sessionCastDetails": [
                 {
                   "schemaVersion": 1,
-                  "id": "Wrp54tDjahx8Re77rweq",
-                  "role": "Quartiermeister"
+                  "id": "person--haus-aelmor--rhodri-aelmor",
+                  "role": "Wachmeister"
                 },
                 {
                   "schemaVersion": 1,
-                  "id": "person--haus-aelmor--rhodri-aelmor",
-                  "role": "Wachmeister"
+                  "id": "person--haus-gwyntog--afan-gwyntog",
+                  "role": "Ritter zur See"
                 },
                 {
                   "schemaVersion": 1,
@@ -1530,12 +1363,22 @@
                 }
               ],
               "sessionCast": [
-                "Wrp54tDjahx8Re77rweq",
                 "person--haus-aelmor--rhodri-aelmor",
+                "person--haus-gwyntog--afan-gwyntog",
                 "UGyqVN0iIIHlrLeQaMT6"
               ],
               "enableComments": true,
-              "sessionHint": "Wer bleibt bei einem Verletzten, während jemand Hilfe holt?"
+              "sessionHint": "Zu welchem Mann gehört der Helm, der nach der Ablösung noch auf der Bank liegt?"
+            }
+          ],
+          "commentThreadAliases": [
+            {
+              "from": "tiefenwyrm-zwischendeck::session:verbandsplatz",
+              "to": "tiefenwyrm-zwischendeck::session:logis"
+            },
+            {
+              "from": "tiefenwyrm-vorderkastell::session:waffenkammer",
+              "to": "tiefenwyrm-zwischendeck::session:waffenkammer"
             }
           ]
         },
@@ -1545,10 +1388,10 @@
           "subtitle": "Vorräte, Reparaturen und Bilge",
           "type": "Schiff",
           "category": "Tiefenwyrm",
-          "image": "./assets/tiefenwyrm/scenes/proviant-v1.png",
-          "previewImage": "./assets/tiefenwyrm/scenes/proviant-v1.png",
+          "image": "./assets/tiefenwyrm/scenes/proviant-v2.png",
+          "previewImage": "./modules/archive/thumbnails/tiefenwyrm-icons-sidebar-unterraum-v1.webp",
           "symbol": "../Kontinente/modules/administration/assets/tiefenwyrm-mannschaft.png",
-          "stamp": "Tiefenwyrm · Unterraum",
+          "stamp": "Tiefenwyrm",
           "moduleWidth": 100,
           "moduleHeight": 100,
           "schemaVersion": 1,
@@ -1560,25 +1403,32 @@
           "pages": [
             {
               "schemaVersion": 1,
-              "pageTitle": "Wasser und Proviant",
+              "pageTitle": "Proviant und Segellast",
               "commentThreadKey": "proviant",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/proviant-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/proviant-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
-              "imagePosition": "center",
+              "imagePosition": "center 56%",
               "imageTall": true,
-              "sessionIntro": "<p>Unter der Ladeluke hängen die Taljen still, bis jemand oben am Tau zieht. Seitlich stehen die Wasserfässer zwischen Keilen. Getreidesäcke und Schiffszwieback liegen auf Rosten über den feuchten Planken.</p><p>Angus misst die Ausgabe ab, Llewarch vergleicht sie mit dem Bestand. An einem Fass zieht sich ein nasser Streifen bis unter den untersten Reifen. Sindre würde keinen Tropfen davon einfach versickern lassen.</p><p><strong>Hier anzutreffen</strong> · Angus Lònan, Llewarch Tonnarth, Murdo Marlòn</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Am Hauptmast</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Asegellast\">Segellast und Werkbank</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Unterraum · Wasser und Proviant",
+              "sessionIntro": "<p>Unter der Ladeluke hängen die Taljen still, bis jemand oben am Tau zieht. Seitlich stehen die Wasserfässer zwischen Keilen. Getreidesäcke und Schiffszwieback liegen auf Rosten über den feuchten Planken.</p><p>Gegenüber steht Sindres Werkbank. Unter dem Lukengitter kann er selbst feine Risse im schwarzroten Segeltuch erkennen. Heute fällt ihm von dort ein nasser Streifen auf, der sich an einem Wasserfass bis unter den untersten Reifen zieht.</p><p><strong>Hier anzutreffen</strong> · Angus Lònan, Llewarch Tonnarth, Murdo Marlòn, Sindre Brandstolz, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-hauptdeck&amp;thread=tiefenwyrm-hauptdeck%3A%3Asession%3Ahauptmast\">Auf dem offenen Deck</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-zwischendeck&amp;thread=tiefenwyrm-zwischendeck%3A%3Asession%3Akombuese\">Kombüse</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Abilge\">Bilge und Lenzpumpe</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionLocation": "Tiefenwyrm · Unterraum · Proviant und Segellast",
               "sessionStatus": "active",
               "sessionParticipants": [],
-              "sessionEmptyTitle": "Wasser und Proviant",
+              "sessionEmptyTitle": "Proviant und Segellast",
               "sessionEmptyText": "Ist beim Schöpfen etwas übergelaufen oder gibt eine Daube nach?",
               "sessionDateAleria": {
                 "year": null,
                 "month": null,
                 "day": null
               },
+              "imageTabLabel": "Vorräte",
+              "imageTabs": [
+                {
+                  "label": "Segellast",
+                  "image": "./assets/tiefenwyrm/scenes/segellast-v2.png"
+                }
+              ],
               "sessionCastDetails": [
                 {
                   "schemaVersion": 1,
@@ -1594,47 +1444,11 @@
                   "schemaVersion": 1,
                   "id": "tiefenwyrm--murdo-marlon",
                   "role": "Schiffskoch"
-                }
-              ],
-              "sessionCast": [
-                "tiefenwyrm--angus-lonan",
-                "Wrp54tDjahx8Re77rweq",
-                "tiefenwyrm--murdo-marlon"
-              ],
-              "enableComments": true,
-              "sessionHint": "Ist beim Schöpfen etwas übergelaufen oder gibt eine Daube nach?"
-            },
-            {
-              "schemaVersion": 1,
-              "pageTitle": "Segellast und Werkbank",
-              "commentThreadKey": "segellast",
-              "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/segellast-v1.png",
-              "imageWidth": 32,
-              "imageFit": "cover",
-              "imagePosition": "center 71%",
-              "imageTall": true,
-              "sessionIntro": "<p>Unter dem Gitter erkennt man selbst einen feinen Riss im Segeltuch. Sindre lässt die guten Bahnen verschnüren und die schadhaften auf dem Werktisch ausbreiten. Ein Satz Blöcke hängt nach Größe geordnet an der Wand.</p><p>Neben Schlägel und Kalfateisen ist Platz für eine zweite Hand. Wird oben ein Ersatzfall verlangt, muss hier jemand das richtige Tau aus den Buchten heben und bis zur Luke durchreichen.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Llewarch Tonnarth, Talon Trydar</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Wasser und Proviant</a> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Abilge\">Bilge und Lenzpumpe</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
-              "sessionLocation": "Tiefenwyrm · Unterraum · Segellast und Werkbank",
-              "sessionStatus": "active",
-              "sessionParticipants": [],
-              "sessionEmptyTitle": "Segellast und Werkbank",
-              "sessionEmptyText": "Welches Stück lässt sich noch flicken, und wofür muss das letzte gute Tuch herhalten?",
-              "sessionDateAleria": {
-                "year": null,
-                "month": null,
-                "day": null
-              },
-              "sessionCastDetails": [
+                },
                 {
                   "schemaVersion": 1,
                   "id": "tiefenwyrm--sindre-brandstolz",
                   "role": "Bootsmann"
-                },
-                {
-                  "schemaVersion": 1,
-                  "id": "Wrp54tDjahx8Re77rweq",
-                  "role": "Quartiermeister"
                 },
                 {
                   "schemaVersion": 1,
@@ -1643,24 +1457,26 @@
                 }
               ],
               "sessionCast": [
-                "tiefenwyrm--sindre-brandstolz",
+                "tiefenwyrm--angus-lonan",
                 "Wrp54tDjahx8Re77rweq",
+                "tiefenwyrm--murdo-marlon",
+                "tiefenwyrm--sindre-brandstolz",
                 "UGyqVN0iIIHlrLeQaMT6"
               ],
               "enableComments": true,
-              "sessionHint": "Welches Stück lässt sich noch flicken, und wofür muss das letzte gute Tuch herhalten?"
+              "sessionHint": "Ist beim Schöpfen etwas übergelaufen oder gibt eine Daube nach?"
             },
             {
               "schemaVersion": 1,
               "pageTitle": "Bilge und Lenzpumpe",
               "commentThreadKey": "bilge",
               "sessionPage": true,
-              "image": "./assets/tiefenwyrm/scenes/bilge-v1.png",
+              "image": "./assets/tiefenwyrm/scenes/bilge-v2.png",
               "imageWidth": 32,
               "imageFit": "cover",
-              "imagePosition": "center 33%",
+              "imagePosition": "center 61%",
               "imageTall": true,
-              "sessionIntro": "<p>Unter der letzten Leiter bleibt gerade genug Platz, um sich am Pumpenhebel vorbeizudrehen. Ein schmaler Steg trennt die beiden Reihen Ballaststeine. Durch die offene Bodenplanke glänzt das Wasser über dem Kiel.</p><p>Hier unten hört man die See durch das Holz. Ein dumpfer Schlag kann ein Stein sein, der sich gelöst hat. Wer mit der Geschichte vom schlafenden Wyrm aufgewachsen ist, lauscht beim zweiten Mal ein wenig länger.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Llewarch Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Asegellast\">Segellast und Werkbank</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
+              "sessionIntro": "<p>Unter der letzten Leiter bleibt gerade genug Platz, um sich am Pumpenhebel vorbeizudrehen. Ein schmaler Steg trennt die beiden Reihen Ballaststeine. Durch die offene Bodenplanke glänzt das Wasser über dem Kiel.</p><p>Hier unten hört man die See durch das Holz. Ein dumpfer Schlag kann ein Stein sein, der sich gelöst hat. Wer mit der Geschichte vom schlafenden Wyrm aufgewachsen ist, lauscht beim zweiten Mal ein wenig länger.</p><p><strong>Hier anzutreffen</strong> · Sindre Brandstolz, Llewarch Tonnarth</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=tiefenwyrm-unterraum&amp;thread=tiefenwyrm-unterraum%3A%3Asession%3Aproviant\">Proviant und Segellast</a></p><p><a href=\"./AleriaAlmanach.html?entry=tiefenwyrm\">Zum Deckplan</a></p>",
               "sessionLocation": "Tiefenwyrm · Unterraum · Bilge und Lenzpumpe",
               "sessionStatus": "active",
               "sessionParticipants": [],
@@ -1689,6 +1505,12 @@
               ],
               "enableComments": true,
               "sessionHint": "Hältst du die Laterne tiefer oder rufst du jemanden an die Pumpe?"
+            }
+          ],
+          "commentThreadAliases": [
+            {
+              "from": "tiefenwyrm-unterraum::session:segellast",
+              "to": "tiefenwyrm-unterraum::session:proviant"
             }
           ]
         }

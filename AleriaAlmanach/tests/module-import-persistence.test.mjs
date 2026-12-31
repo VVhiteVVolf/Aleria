@@ -71,6 +71,17 @@ function fixture() {
     direct: (data, options) => context.applySingleModuleImportToSection(data, 'node::root:tab', options) };
 }
 
+test('group editorial revisions survive repeated store and editor normalization', () => {
+  const { context } = fixture();
+  const original = entry('modul-1782120382311');
+  const current = context.sanitizeModuleEntry({ ...original, groupAdventureContentVersion: 1 });
+  assert.equal(context.normalizeEntryForEditor(current).groupAdventureContentVersion, 1);
+  assert.equal(context.sanitizeModuleEntry(current).groupAdventureContentVersion, 1);
+  for (const invalid of [undefined, '1', 0, -1, 1.2]) {
+    assert.ok(!('groupAdventureContentVersion' in context.sanitizeModuleEntry({ ...original, groupAdventureContentVersion: invalid })));
+  }
+});
+
 test('direct imports default to independent file IDs, reject invalid overrides and disclose replacements', async () => {
   const { direct, context, dialogs, calls } = fixture();
   for (const id of ['one', 'two']) {

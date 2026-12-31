@@ -1,0 +1,141 @@
+{
+  "type": "aleria-module-package",
+  "version": 1,
+  "exportedAt": "2026-12-31T16:17:00Z",
+  "module": {
+    "type": "aleria-module",
+    "version": 1,
+    "section": {
+      "key": "Adroddwr straeon",
+      "path": [
+        "Mobile Orte",
+        "Schiff",
+        "Adroddwr straeon"
+      ],
+      "tab": "Völker & Kulturen",
+      "iconUrl": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+      "desc": "Arian Saethwyr führt die Adroddwr straeon im Gefolge Anaraut Draigs.",
+      "entries": []
+    },
+    "entry": {
+      "id": "arians-schiff-kajueten",
+      "title": "Kajüte und Kartenstube",
+      "subtitle": "Arians Schreibtisch und Elidyrs Karten",
+      "type": "Schiff",
+      "category": "Adroddwr straeon",
+      "image": "./assets/bordorte/scenes/arians-schiff-kajuete-v1.png",
+      "previewImage": "./modules/archive/thumbnails/bordorte-icons-sidebar-arians-schiff-kajueten-v1.webp",
+      "symbol": "/Stammbäume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
+      "stamp": "Adroddwr straeon",
+      "moduleWidth": 100,
+      "moduleHeight": 100,
+      "schemaVersion": 1,
+      "multipage": true,
+      "appendCommentsPage": false,
+      "enablePageComments": true,
+      "sessionCast": [],
+      "sessionCastDetails": [],
+      "pages": [
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Arians Kajüte",
+          "commentThreadKey": "kajuete",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/arians-schiff-kajuete-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 61%",
+          "imageTall": true,
+          "sessionIntro": "<p>Auf dem Tisch liegt ein gefalteter Brief. Eine schwarze Schnur verschwindet unter dem Siegel. Das Licht aus dem Heckfenster fällt auf den goldenen Flügel im Wachs.</p><p>Der Bote hat um eine mündliche Antwort gebeten. Durch die geschlossene Tür ist zu hören, wie er auf dem Aufgang Platz für jemanden macht.</p><p><strong>Hier anzutreffen</strong> · Arian Saethwyr, Nerys Macrell, Gethin Tymestl, Elidyr Gorwel</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-oberdeck&amp;thread=arians-schiff-oberdeck%3A%3Asession%3Aoberdeck\">Im Schutz der Klippen</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-kajueten&amp;thread=arians-schiff-kajueten%3A%3Asession%3Akartenstube\">Elidyrs Kartenstube</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+          "sessionLocation": "Adroddwr straeon · Kajüte und Kartenstube · Arians Kajüte",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Arians Kajüte",
+          "sessionEmptyText": "Wem will Arian den Brief zeigen, ehe sie den Boten zurückruft?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "bFUmD1snc4TSIGLRPuSx",
+              "role": "Schiffskapitänin"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-macrell--nerys-macrell",
+              "role": "Erster Maat"
+            }
+          ],
+          "sessionCast": [
+            "bFUmD1snc4TSIGLRPuSx",
+            "person--haus-macrell--nerys-macrell"
+          ],
+          "sessionGuests": [
+            {
+              "name": "Gethin Tymestl",
+              "role": "Zweiter Maat",
+              "portrait": "../Stammbäume/assets/images/portraits/haus-tymestl/person-a0ba4c7d-v1.jpg"
+            },
+            {
+              "name": "Elidyr Gorwel",
+              "role": "Navigator",
+              "portrait": "../Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Wem will Arian den Brief zeigen, ehe sie den Boten zurückruft?"
+        },
+        {
+          "schemaVersion": 1,
+          "pageTitle": "Elidyrs Kartenstube",
+          "commentThreadKey": "kartenstube",
+          "sessionPage": true,
+          "image": "./assets/bordorte/scenes/arians-schiff-kartenstube-v1.png",
+          "imageWidth": 32,
+          "imageFit": "cover",
+          "imagePosition": "center 44%",
+          "imageTall": true,
+          "sessionIntro": "<p>Neben dem Stundenglas hat Elidyr den Zirkel in die Küstenkarte gestochen. Seine beiden letzten Peilungen passen genau auf den Abstand zwischen zwei Landspitzen.</p><p>Jetzt fällt der letzte Sand durchs Glas. Von draußen kommt das Brandungsgeräusch inzwischen von der anderen Seite.</p><p><strong>Hier anzutreffen</strong> · Elidyr Gorwel, Arian Saethwyr, Nerys Macrell</p><p><strong>Wege an Bord</strong> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-oberdeck&amp;thread=arians-schiff-oberdeck%3A%3Asession%3Aoberdeck\">Im Schutz der Klippen</a> · <a href=\"./AleriaAlmanach.html?entry=arians-schiff-kajueten&amp;thread=arians-schiff-kajueten%3A%3Asession%3Akajuete\">Arians Kajüte</a></p><p><a href=\"./AleriaAlmanach.html?entry=arians-schiff\">Zum Deckplan</a></p>",
+          "sessionLocation": "Adroddwr straeon · Kajüte und Kartenstube · Elidyrs Kartenstube",
+          "sessionStatus": "active",
+          "sessionParticipants": [],
+          "sessionEmptyTitle": "Elidyrs Kartenstube",
+          "sessionEmptyText": "Welchen Punkt auf der Karte will Elidyr ein zweites Mal peilen lassen?",
+          "sessionDateAleria": {
+            "year": null,
+            "month": null,
+            "day": null
+          },
+          "sessionCastDetails": [
+            {
+              "schemaVersion": 1,
+              "id": "bFUmD1snc4TSIGLRPuSx",
+              "role": "Schiffskapitänin"
+            },
+            {
+              "schemaVersion": 1,
+              "id": "person--haus-macrell--nerys-macrell",
+              "role": "Erster Maat"
+            }
+          ],
+          "sessionCast": [
+            "bFUmD1snc4TSIGLRPuSx",
+            "person--haus-macrell--nerys-macrell"
+          ],
+          "sessionGuests": [
+            {
+              "name": "Elidyr Gorwel",
+              "role": "Navigator",
+              "portrait": "../Stammbäume/assets/images/portraits/haus-gorwel/person-8487aaa7-v1.jpg"
+            }
+          ],
+          "enableComments": true,
+          "sessionHint": "Welchen Punkt auf der Karte will Elidyr ein zweites Mal peilen lassen?"
+        }
+      ]
+    }
+  }
+}

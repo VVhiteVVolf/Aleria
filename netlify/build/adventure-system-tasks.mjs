@@ -2,6 +2,12 @@
 // possession mechanics. Every generator is validation-only in this pipeline.
 import { readFileSync, readdirSync } from 'node:fs';
 import { BUILTIN_TRADE_SOURCE_FILES } from '../../AleriaAlmanach/modules/scene-trade/scene-trade-builtins.js';
+const crewReceipt = 'AleriaAlmanach/docs/art/bordorte-20261230/arians-schiff/besatzung-20261231.json';
+const crew = JSON.parse(readFileSync(new URL('../../' + crewReceipt, import.meta.url), 'utf8'));
+export const ARIAN_SHIP_INPUTS = [
+  'AleriaAlmanach/modules/bordorte/arians-mannschaft.mjs', 'AleriaAlmanach/modules/bordorte/arians-schiff.mjs',
+  crewReceipt, ...crew.members.flatMap(({ source, portrait }) => [source, portrait.replace(/^\.\.\//, '')])
+];
 const mechanicalSourceInputs = readdirSync(new URL('../../firebase/functions/src/generated/', import.meta.url), { recursive: true })
   .filter(file => /\.(?:m?js|json)$/.test(file)).map(file => `AleriaAlmanach/modules/${file.replaceAll('\\', '/')}`);
 const goodsModuleInputs = [...readFileSync(new URL('../../AleriaAlmanach/AleriaAlmanach.html', import.meta.url), 'utf8')
@@ -35,6 +41,7 @@ export const ADVENTURE_SYSTEM_TASKS = [
   {
     id: 'group-community', label: 'Shared group folios, story descriptions, public Gawain sources and group accounts',
     inputs: ['AleriaAlmanach/modules/landing/', 'AleriaAlmanach/modules/group-adventures/', 'AleriaAlmanach/modules/gawain-duncan/', ...currencyArtInputs,
+      ...ARIAN_SHIP_INPUTS,
       'Anzeigetafeln/assets/js/rewards/notice-rewards-model.mjs',
       'AleriaAlmanach/modules/story/', ...mechanicalFeatures, 'AleriaAlmanach/modules/quests/',
       'AleriaAlmanach/modules/module-store/group-section-migration.js', 'AleriaAlmanach/modules/module-store/group-section-migration.global.js',

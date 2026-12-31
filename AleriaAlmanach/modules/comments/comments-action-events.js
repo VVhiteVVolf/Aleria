@@ -58,6 +58,7 @@ const COMMENT_FORM_CLICK_ACTIONS = new Set([
   'set-comment-kind',
   'toggle-manual-mode',
   'select-comment-character',
+  'select-comment-guest',
   'set-edit-mode',
   'set-edit-comment-kind',
   'toggle-edit-manual-mode',
@@ -340,6 +341,11 @@ function handleCommentFormActionClick(event) {
   if (action === 'select-comment-character') {
     if (trigger.getAttribute('aria-disabled') === 'true') return;
     selectCharForComment(trigger.dataset.id || '');
+    return;
+  }
+  if (action === 'select-comment-guest') {
+    if (trigger.disabled || trigger.getAttribute('aria-disabled') === 'true' || !trigger.closest('#cf-char-picker')) return;
+    selectGuestForComment(trigger.dataset.guestName);
     return;
   }
   if (action === 'set-edit-mode') {

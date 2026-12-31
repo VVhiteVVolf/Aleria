@@ -96,8 +96,8 @@ const AleriaArchiveRegisterSplit = (() => {
         ...(formerRoot ? { iconUrl: move.iconUrl, desc: move.desc, placeHref: move.placeHref, previewImage: move.previewImage } : {}),
         entries: directEntries
       };
-      // The persisted root node supplies its historical title to the label helper.
-      if (!path.length) delete projected.nodeId;
+      // Otherwise path and label helpers prefer the stored node's historical location.
+      if (!path.length || move) delete projected.nodeId;
       storedSections.set(projected, section);
       registers.get(tab).push(projected);
       if (path.length) continue;

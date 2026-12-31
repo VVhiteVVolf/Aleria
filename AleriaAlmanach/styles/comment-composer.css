@@ -228,6 +228,16 @@
   display: none;
 }
 
+#comment-form-overlay [data-session-guests="true"] .cf-char-picker-group:not([hidden]) {
+  display: flex;
+  grid-column: 1 / -1;
+  color: var(--compose-muted);
+  border-color: var(--compose-line);
+  font: 600 .88rem/1.3 var(--handbook-display);
+  letter-spacing: .02em;
+  text-transform: none;
+}
+
 #comment-form-overlay .char-archive-actions,
 #comment-form-overlay .char-archive-toggle {
   flex: 0 0 auto;

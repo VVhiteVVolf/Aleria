@@ -130,6 +130,20 @@ test('keys already handled by a template do not turn or close the module page', 
   assert.equal(calls.closed, 0);
 });
 
+test('arrow keys on a scene image tab cycle images without leaving the current chapter', () => {
+  const { calls, key } = navigation();
+  const picked = [];
+  const button = name => ({ focus: () => picked.push('focus ' + name), click: () => picked.push('select ' + name) });
+  const target = { matches: selector => selector.includes('data-portrait-tab'), nextElementSibling: button('two'),
+    parentElement: { lastElementChild: button('last') } };
+  assert.equal(key('ArrowRight', target).prevented, true);
+  assert.equal(key('ArrowLeft', target).prevented, true);
+  assert.deepEqual(picked, ['focus two', 'select two', 'focus last', 'select last']);
+  assert.deepEqual(calls.flips, []);
+  key('ArrowLeft');
+  assert.deepEqual(calls.flips, [-1]);
+});
+
 test('page navigation reveals an active chapter outside the visible strip', () => {
   const { context } = navigation();
   const tabs = {

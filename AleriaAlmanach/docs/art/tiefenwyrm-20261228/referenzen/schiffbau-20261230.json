@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "feature": "tiefenwyrm",
+  "date": "2026-12-30",
+  "purpose": "Externe Bildstudien für die Schiffskonstruktion. Die Quelldateien bleiben außerhalb der Website. Die Generierungsbelege nennen die tatsächlich je Motiv an ImageGen übergebenen Dateien.",
+  "sources": [
+    {
+      "name": "Bremer Kogge, Deutsches Schifffahrtsmuseum",
+      "url": "https://www.dsm.museum/fileadmin/user_upload/redaktion/bildung/angebot_fuer_kitas_und_schulen/Arbeitsblatt_7_Die_Kogge._Ein_Schiffswrack_und_ein_Gemaelde_im_Vergleich.pdf#page=2",
+      "role": "Verlauf des Klinkerrumpfs und der Steven. lahn.png ist die gerasterte zweite Seite.",
+      "files": [
+        {
+          "file": "lahn.png",
+          "sha256": "b45aa91f3198a440bd01dbdf865982c744abd715d63971a1cc493f3b0f8bc593"
+        },
+        {
+          "file": "rekonstruktion.pdf",
+          "sha256": "a5c27d40532e32dea42070500e60ed796502c134f40cbc13de2ac1e1ff403655"
+        }
+      ]
+    },
+    {
+      "name": "Kieler Hansekogge",
+      "url": "https://www.sy-tongji.de/Segelschiffe/Kieler_Hanse-Kogge/kieler_hanse-kogge.html",
+      "role": "Freibord, Lage im Wasser, Größenverhältnis von Rumpf zu Segel.",
+      "files": [
+        {
+          "file": "kieler_hanse-kogge.jpg",
+          "sha256": "6b4b1208639a2a86b9a1e80138a06059cc0f5f187f54a95c44949ae7d13a6758"
+        },
+        {
+          "file": "kieler_hansekogge.jpg",
+          "sha256": "8c01d8278db5e1fc59eb124f0f4d83ff7c6178f51ae5da76bf8d55c7f3949de8"
+        },
+        {
+          "file": "kieler_kogge.jpg",
+          "sha256": "e5fc138fb01c5683bcb8d272bc897ee8ea0580da69425ed9ca0a5c264d57c032"
+        }
+      ]
+    },
+    {
+      "name": "Kieler Hansekogge von vorn",
+      "url": "https://commons.wikimedia.org/wiki/File:Kieler_Hansekogge_2007_vorne.jpg",
+      "role": "Vordersteven, Takelage und Form des Vorschiffs.",
+      "files": [
+        {
+          "file": "Kieler_Hansekogge_2007_vorne.jpg",
+          "sha256": "f4c58d66ce3fefcbad697892c4f0eeefadd41499193f0ac3f56020f96f0b151f"
+        }
+      ]
+    },
+    {
+      "name": "Elbinger Kogge, Arbeitskreis historischer Schiffbau",
+      "url": "https://www.arbeitskreis-historischer-schiffbau.de/mitglieder/modelle/kogge-1350/",
+      "role": "Wehrplattformen, offene Decksflächen, Anschlüsse der Aufbauten, Pinne und Tauwerk.",
+      "files": [
+        {
+          "file": "MK12k.jpg",
+          "sha256": "0a5a9c0234f20a00a213c755f996a610b64983d1c399f029ec8019a53fd2453a"
+        },
+        {
+          "file": "MK13k.jpg",
+          "sha256": "f90c6717281ceac6bde43024e3ea36abcc7be6a52e29b559d18ed0b6bfffc7e2"
+        },
+        {
+          "file": "MK14k.jpg",
+          "sha256": "a8372ad600a1800717b49a9a19810e1f87e146f2e659ff11e09fb33b86a7de82"
+        },
+        {
+          "file": "MK18k.jpg",
+          "sha256": "647b4447eb88da335dc69f027de481b89d4372b77ac800c803a9981d62bca2a6"
+        },
+        {
+          "file": "MK19k.jpg",
+          "sha256": "5b96aeb3159514b09066fe096de9ab0a318560315bc02803f4763eb77136f43f"
+        },
+        {
+          "file": "MK1k.jpg",
+          "sha256": "41c09b3d601750da39c998b109edc976af9d7274b57acccd0ee6a51d752cb9e6"
+        },
+        {
+          "file": "MK2-7k.jpg",
+          "sha256": "11fb2952a7397dfe3c94a8db30b3b0936142ca54f75b86852a2ab75f9c4e160a"
+        },
+        {
+          "file": "MK2-9k.jpg",
+          "sha256": "8dd17d8f8b2a592508846012a9247e1a8f300f69e69977faf11288d3987dba5b"
+        },
+        {
+          "file": "MK20k.jpg",
+          "sha256": "5d2bfbb52cf9e63f1bd569b7811b8dce7b13cd3ecce69312284845d132ff0e67"
+        },
+        {
+          "file": "MK2k.jpg",
+          "sha256": "c988c37977d970cfb16004b6bd0fdac4dad114e3e1f14608c0be39452efe25d1"
+        },
+        {
+          "file": "MK3-0k.jpg",
+          "sha256": "63c4bfd77832016c32e0407ae6f344aea04f54e0ad9cda4e1bea9d4ebeeda106"
+        },
+        {
+          "file": "MK32k.jpg",
+          "sha256": "7835afc8b447cbb72a69d4e4b454554359cec073b19a988e762415f190ec0637"
+        },
+        {
+          "file": "MK33kn.jpg",
+          "sha256": "20c203356477a5869c8e85c5e0235890ab0ca929a8dd9644262639a54e6b62c6"
+        },
+        {
+          "file": "MK35k.jpg",
+          "sha256": "44766296b32260f61620795f39079eaa42179a8802d4caa33727aec4e4fb341a"
+        },
+        {
+          "file": "MK36k.jpg",
+          "sha256": "c95c5356220312e4a986bbff7c39f95edb6f98d0078c262b8bb1e1b697f96515"
+        },
+        {
+          "file": "mksiegel1k.jpg",
+          "sha256": "c331e22b99ac43d9e87684fcbcfbdedbde389b524eb96fb33227d334e89235fb"
+        }
+      ]
+    },
+    {
+      "name": "Santa María, Museu Marítim de Barcelona",
+      "url": "https://www.mmb.cat/en/colleccions/model-ships/model-carrack-santa-maria/",
+      "role": "Dreimastige Takelung einer Karacke mit zwei Rahsegeln und Lateinersegel achtern als gestalterische Ergänzung zur Kogge.",
+      "files": [
+        {
+          "file": "10784-barco-nave-santa-maria.jpg",
+          "sha256": "19d59ba6fe9c455089bb85b0fefbe7a1c2b52f8a1387c7948ccf8bbfa2f04e23"
+        }
+      ]
+    },
+    {
+      "name": "Royal Museums Greenwich",
+      "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-111321",
+      "role": "Ergänzende Studie für Takelage und Mastkorb.",
+      "files": [
+        {
+          "file": "pu7170.jpg",
+          "sha256": "464baece86413530b19816d82bcd15b8b8d7438012d9b59e7a2a3b374353c7b0"
+        }
+      ]
+    }
+  ]
+}
