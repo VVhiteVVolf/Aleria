@@ -1,5 +1,4 @@
-import { ARIAN_SHIP_PAGE } from '../bordorte/arians-mannschaft.mjs';
-import { ARIAN_SHIP_NAME } from '../bordorte/arians-schiff.mjs';
+import { ARIAN_SHIP_NAME, ARIAN_SHIP_PAGE } from './arian-ship.generated.mjs';
 
 export const ARIAN_HIERARCHY_KEY = 'anaraut-arian-ship-hierarchy';
 

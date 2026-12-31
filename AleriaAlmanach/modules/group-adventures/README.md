@@ -52,10 +52,15 @@ Arians bestehende Identität ist `bFUmD1snc4TSIGLRPuSx`
 zugeordneten Stammbaumeinträgen. Die Browserprüfung
 zeigt beide Aufrufwege.
 
-Der eigene Build verändert nur `group-adventures.global.js`:
+Der Gruppenbuilder erzeugt die öffentliche Seite `arian-ship.generated.mjs`
+und das Browserpaket `group-adventures.global.js`. Die gemeinsame Gruppen-API
+liest die fertige Seite auch in den Functions. So bleiben Stammbaumquellen
+und nicht benötigte Schiffsbereiche außerhalb der Serverprojektion. Nach
+Änderungen an der Seite auch die gemeinsame Kopie aktualisieren.
 
 ```powershell
 node AleriaAlmanach/scripts/build-group-adventures.mjs
+node firebase/functions/scripts/sync-almanach-mechanics.mjs --only group-adventures/anaraut-content.mjs --only group-adventures/arian-ship.generated.mjs
 node AleriaAlmanach/scripts/build-group-adventures.mjs --check
 node --test --experimental-test-isolation=none AleriaAlmanach/tests/group-adventure-content.test.mjs
 ```
