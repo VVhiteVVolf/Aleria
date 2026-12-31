@@ -3,7 +3,7 @@ export const PREPARATION_GROUPS = Object.freeze([
   {id:'concepts',label:'Konzepte',title:'Konzepte'},
   {id:'realms',label:'Länder & Völker',title:'Länder, Völker und Stadtrepubliken',description:'Werkstätten für Geschichte, Gesellschaft, Wappen und politische Ordnung.'},
   {id:'argentum',label:'Argentum',title:'Kaiserreich Argentum',description:'Leukonia, Vardentia und Calidaria sind drei Provinzen desselben Reiches.'},
-  {id:'administration',label:'Verwaltung',title:'Verwaltung und Ratsämter',description:'Besetzungsentwürfe für Cenyrs Krone, Grafschaften und Herrschaften.'},
+  {id:'administration',label:'Verwaltung',title:'Verwaltung und Ratsämter',description:'Ämter, Truppen und Schiffsbesatzungen zusammenstellen.'},
   {id:'archive',label:'Frühere Entwürfe',title:'Frühere Länderentwürfe',description:'Die Vorbereitungshauptseiten der bereits in den Kontinentatlas übernommenen Länder.'},
 ]);
 
@@ -67,6 +67,12 @@ export const PREPARATIONS = Object.freeze([
     {id:'gwendolyns-ufer',name:'Baronie Gwendolyns Ufer'},
     {id:'rhonwens-traenen',name:'Ritterfürstentum Rhonwens Tränen'},
   ]},
+  {
+    id:'truppenwerkstatt',name:'Truppen und Mannschaften',folder:'Truppenwerkstatt',group:'administration',
+    kind:'Truppenwerkstatt',image:'../shared/cenyr-administration/assets/icons/command.webp',
+    summary:'Eigene Rollen entwerfen, Befehlsketten zeichnen und freie Posten mit Figuren aus den Stammbäumen besetzen.',
+    keywords:'Schiff Schiffe Besatzung Hierarchie Heer Wache Garnison Gefolge Truppe Flotte Adroddwr Straeon Seebär Leere Flasche Tiefenwyrm'
+  },
   ...earlierRealms,
 ].map(entry=>Object.freeze({...entry,href:`./${entry.folder}/${entry.route||''}`,image:entry.image||`./${entry.folder}/${entry.crest}`})));
 

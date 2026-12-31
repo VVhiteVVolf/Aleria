@@ -379,7 +379,7 @@ var AleriaGroupAdventures = (() => {
   }
 
   // modules/group-adventures/arian-ship.generated.mjs
-  var ARIAN_SHIP_NAME = "Adroddwr straeon";
+  var ARIAN_SHIP_NAME = "Adroddwr Straeon";
   var ARIAN_SHIP_PAGE = {
     "schemaVersion": 1,
     "hierarchyPage": true,
@@ -391,14 +391,14 @@ var AleriaGroupAdventures = (() => {
       "portraitScale": 100,
       "chartScale": 83,
       "cardFontScale": 92,
-      "eyebrow": "Anarauts Gefolge \xB7 Adroddwr straeon",
+      "eyebrow": "Anarauts Gefolge \xB7 Adroddwr Straeon",
       "organizationTitle": "Arians Schiffskommando",
       "centerLabel": "Schiffskommando",
       "subtitle": "Arian Saethwyr \xB7 Kapit\xE4nin",
       "emblem": "../Stammb\xE4ume/assets/images/houses/Llamreis Ankunft/haus-saethwyr.png",
       "sideImage": "../Stammb\xE4ume/assets/images/portraits/haus-saethwyr/arian-saethwyr.jpg",
       "motto": "Im Dienst von Celtigerns Wacht",
-      "description": "Die Mannschaft der Adroddwr straeon geh\xF6rt zu Anaraut Draigs Gefolge. Zur See f\xFChrt Arian Saethwyr das Kommando. Die beiden Maate vertreten sie im Wachdienst.",
+      "description": "Die Mannschaft der Adroddwr Straeon geh\xF6rt zu Anaraut Draigs Gefolge. Zur See f\xFChrt Arian Saethwyr das Kommando. Die beiden Maate vertreten sie im Wachdienst.",
       "detailsTitle": "Dienst an Bord",
       "details": [
         {

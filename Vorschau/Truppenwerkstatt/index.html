@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Truppen und Mannschaften · Aleria</title>
+  <link rel="icon" href="../../shared/cenyr-administration/assets/icons/command.webp" type="image/webp">
+  <link rel="stylesheet" href="../../shared/cenyr-administration/administration-materials.css">
+  <link rel="stylesheet" href="workshop.css">
+  <link rel="stylesheet" href="chart.css">
+  <link rel="stylesheet" href="candidates.css">
+  <link rel="stylesheet" href="badge-catalog.css">
+  <script type="module" src="app.mjs"></script>
+</head>
+<body>
+  <main class="workshop" data-workshop>
+    <header class="mast">
+      <div class="brand">
+        <img src="../../shared/cenyr-administration/assets/icons/command.webp" width="56" height="56" alt="">
+        <div><a href="../index.html#administration">‹ Vorbereitungen</a>
+        <h1>Truppen und Mannschaften</h1></div>
+      </div>
+      <div class="actions">
+        <button data-action="files"><img src="../../shared/cenyr-administration/assets/icons/records.webp" alt="">Entwürfe</button>
+        <button data-action="new" class="brass">＋ Neuer Entwurf</button>
+      </div>
+    </header>
+    <section class="summary" aria-label="Aktueller Entwurf">
+      <div class="identity">
+        <button data-action="rename" title="Entwurf umbenennen"><span data-role="name">Entwurf wird geladen …</span>
+          <img src="../../shared/cenyr-administration/assets/icons/quill.webp" alt="Umbenennen"></button>
+        <span data-role="counts"></span>
+      </div>
+      <div class="actions">
+        <button data-action="undo" aria-label="Rückgängig" title="Rückgängig (Strg+Z)" disabled>↶</button>
+        <button data-action="redo" aria-label="Wiederholen" title="Wiederholen (Strg+Y)" disabled>↷</button>
+        <button data-action="find" title="Posten finden"><img src="../../shared/cenyr-administration/assets/icons/search.webp" alt="">Posten finden</button>
+        <button data-action="add" class="primary">＋ Rolle</button>
+      </div>
+    </section>
+    <div class="workspace">
+      <button class="scrim" data-action="close-panel" aria-label="Seitenleiste schließen" hidden></button>
+      <aside class="panel people" aria-labelledby="people-title">
+        <header><h2 id="people-title">Figuren</h2><button data-action="close-panel" aria-label="Figuren schließen">×</button></header>
+        <div data-role="people"></div>
+      </aside>
+      <section class="stage" aria-label="Hierarchie">
+        <nav class="chart-tools" aria-label="Aufbau">
+          <button data-action="roster">Figuren</button>
+          <button data-action="rows" title="Karten pro Reihe festlegen">▤ Reihen</button>
+          <button data-action="vertical" title="Von oben nach unten neu ausrichten">↕ Senkrecht</button>
+          <button data-action="horizontal" title="Von links nach rechts neu ausrichten">↔ Waagerecht</button>
+          <button data-action="compact" title="Führung, erste Ebene und ausgewählten Posten zeigen">Kompakt</button>
+          <button data-action="expand">Alle öffnen</button>
+          <button data-action="inspect">Posten</button>
+        </nav>
+        <div class="edge-tools" role="group" aria-label="Verbindung bearbeiten" hidden>
+          <div class="edge-title"><strong data-role="edge-label" role="status"></strong><small>Neue Führung anklicken oder Verbindung lösen</small></div>
+          <button data-edge-action="list">Aus Liste</button>
+          <button data-edge-action="detach" title="Verbindung lösen (Entf)" aria-keyshortcuts="Delete">Lösen</button>
+          <button data-edge-action="cancel" aria-label="Abbrechen" title="Abbrechen (Esc)">×</button>
+        </div>
+        <div class="board" tabindex="0" aria-label="Hierarchie verschieben. Mit Pfeiltasten die Ansicht bewegen.">
+          <div class="plane">
+            <svg aria-hidden="true">
+              <defs><marker id="joint" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="6" refY="6">
+                <circle cx="6" cy="6" r="4" fill="#d3a360" stroke="#67472b" stroke-width="1.5"/>
+              </marker></defs>
+              <g class="connections"></g>
+            </svg>
+            <div class="nodes"></div>
+          </div>
+          <div class="drop-info" role="status" hidden></div>
+          <div class="blank" hidden>
+            <img src="../../shared/cenyr-administration/assets/icons/command.webp" width="80" alt="">
+            <h2>Wer führt die Einheit?</h2>
+            <button data-action="add" class="primary">Erste Rolle anlegen</button>
+          </div>
+        </div>
+        <div class="map-tools">
+          <button data-action="out" aria-label="Verkleinern">−</button>
+          <button data-action="scale" title="Auf 100 Prozent zurücksetzen">100 %</button>
+          <button data-action="in" aria-label="Vergrößern">+</button>
+          <button data-action="fit">Einpassen</button>
+          <button data-action="center">Zum Posten</button>
+        </div>
+        <div class="branch">
+          <label title="Auf eine Karte ziehen zum Unterstellen, weit nach unten zum Lösen. Mit Alt bleibt die Führung erhalten."><input type="checkbox" data-role="snap" checked> Einrasten</label>
+          <label title="Den ganzen Zweig frei bewegen"><input type="checkbox" data-role="branch"> Unterstellte mitbewegen</label>
+        </div>
+      </section>
+      <aside class="panel office" aria-labelledby="post-title">
+        <header><h2 id="post-title">Posten</h2><button data-action="close-panel" aria-label="Posten schließen">×</button></header>
+        <div data-role="inspector"></div>
+      </aside>
+    </div>
+    <footer><span data-role="hint">Kartenmitte zum Andocken · Rand zum Einreihen · Linie oder Raute anklicken oder ziehen · Ins Freie ziehen zum Lösen</span><span data-role="saved"></span></footer>
+    <div role="status" class="notice" hidden></div>
+    <dialog aria-labelledby="dialog-title"></dialog>
+    <dialog data-role="badge-catalog" aria-labelledby="badge-title"></dialog>
+    <input type="file" data-role="file" accept=".json,application/json" hidden>
+    <noscript>Zum Bearbeiten der Mannschaften wird JavaScript benötigt.</noscript>
+  </main>
+</body>
+</html>

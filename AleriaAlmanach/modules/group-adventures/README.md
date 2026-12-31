@@ -22,7 +22,7 @@ Einfügen einer Landingseite durch die bestehende Gruppenmigration verankert.
 und Adjutant des Marschalls. Die bisherige Gefolgehierarchie behält sämtliche
 Rangplätze, Titel, Namen und Porträts; nur leere Beschreibungen bekommen ihren
 Dienstzweck. Die Seite `anaraut-arian-ship-hierarchy` verwendet dieselbe
-[Schiffshierarchie](../bordorte/arians-mannschaft.mjs) wie das Schiffsbuch der **Adroddwr straeon**.
+[Schiffshierarchie](../bordorte/arians-mannschaft.mjs) wie das Schiffsbuch der **Adroddwr Straeon**.
 In der Führung stehen Arian Saethwyr, Nerys Macrell und Gethin Tymestl
 sowie Saithyr Penwaig und Elidyr Gorwel. Die
 [Belegung vom 31.12.2026](../../docs/art/bordorte-20261230/arians-schiff/besatzung-20261231.json)

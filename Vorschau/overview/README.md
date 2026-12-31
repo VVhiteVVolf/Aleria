@@ -4,6 +4,7 @@
 [Herrschaftswerkstatt von Cenyr](../Herrschaftsverwaltung/Cenyr/). Die drei
 Argentum-Provinzen besitzen eine eigene Gruppe. Der Einstieg „Verwaltung und
 Ratsämter“ führt zur königlichen Übersicht und zu den neun Grafschaften.
+Die [Truppenwerkstatt](../Truppenwerkstatt/README.md) ergänzt die Verwaltung um frei anordenbare Posten für Truppen und Mannschaften.
 Die Direkteinstiege für Celtigerns Wacht und seine Baronien bleiben darunter.
 Die sichtbare Bezeichnung Vardentia verwendet weiterhin den bestehenden Pfad
 `Sylvarant/` und die stabile Entwurfskennung.

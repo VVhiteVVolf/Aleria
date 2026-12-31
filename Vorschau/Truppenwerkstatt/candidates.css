@@ -1,0 +1,121 @@
+.troop-candidates {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+  color: var(--ink);
+  overflow: hidden;
+}
+
+.troop-candidates .troop-search {
+  flex: none;
+  padding: 10px 11px 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  max-height: 62%;
+}
+
+.troop-candidates .troop-search :is(input:not([type="checkbox"]), select) {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 6px;
+  min-height: 32px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  color: var(--ink);
+  background: var(--light);
+  font: inherit;
+}
+
+.troop-candidates input[type="search"] { font-size: .88rem; }
+.troop-candidates details { font-size: .82rem; }
+.troop-candidates summary {
+  cursor: pointer;
+  padding: 7px 0 3px;
+  color: var(--wine);
+  font-weight: 700;
+}
+.troop-candidates .troop-filters {
+  display: grid;
+  gap: 7px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 5px 0;
+}
+.troop-candidates .troop-filters label { min-width: 0; }
+.troop-candidates .troop-filters :is(label:has(select), label:has([type="checkbox"]), button) {
+  grid-column: 1 / -1;
+}
+.troop-candidates [type="checkbox"] { accent-color: var(--wine); }
+.troop-candidates .troop-findings {
+  padding: 4px 11px 7px;
+  font-size: .8rem;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+.troop-candidates [data-retry] { margin-top: 6px; }
+
+.troop-candidates .troop-results {
+  flex: 1;
+  min-height: 0;
+  margin: 0;
+  padding: 7px 8px 14px;
+  list-style: none;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+
+.troop-candidates li + li { margin-top: 5px; }
+.troop-candidates [data-candidate-id] {
+  display: grid;
+  align-items: center;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 7px;
+  width: 100%;
+  padding: 7px 4px 7px 7px;
+  text-align: left;
+  white-space: normal;
+  font: inherit;
+  color: inherit;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--light);
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.troop-candidates [data-candidate-id]:is(:hover, [aria-current]) {
+  border-color: var(--wine);
+  background: var(--paper);
+}
+.troop-candidates [data-candidate-id]:focus-visible {
+  outline: 2px solid var(--wine);
+  outline-offset: 1px;
+}
+.troop-candidates [data-candidate-id] img {
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  object-position: center 28%;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  pointer-events: none;
+}
+.troop-candidates [data-candidate-id] :is(strong, small) {
+  display: block;
+  overflow-wrap: anywhere;
+  line-height: 1.24;
+}
+.troop-candidates strong { font-size: .9rem; }
+.troop-candidates small { margin-top: 2px; font-size: .77rem; color: var(--muted); }
+.troop-candidates .troop-assigned { color: var(--wine); font-weight: 600; }
+.troop-candidates [data-more] { width: 100%; }
+.troop-candidates [data-drag-handle] { padding: 10px 3px; touch-action: none; color: var(--wine); }
+@media (pointer: coarse) {
+  .troop-candidates [data-candidate-id] { cursor: pointer; }
+  .troop-candidates [data-drag-handle] { display: none; }
+  .troop-candidates .troop-search input[type="search"] { font-size: 1rem; }
+}

@@ -18,7 +18,7 @@ const digest = async path => createHash('sha256').update(await readFile(new URL(
 const projectPath = src => src.replace(/^\.\//, 'AleriaAlmanach/');
 const ships = [
   { id: 'leere-flasche', title: 'Die Leere Flasche', pages: [3, 1, 3, 4, 2], people: 18 },
-  { id: 'arians-schiff', title: 'Adroddwr straeon', pages: [3, 1, 2, 3, 2], people: 5 },
+  { id: 'arians-schiff', title: 'Adroddwr Straeon', pages: [3, 1, 2, 3, 2], people: 5 },
   { id: 'seebaer', title: 'Der Seebär', pages: [3, 1, 3, 4, 2], people: 28 }
 ].map(ship => {
   const entries = modulesOf(buildShipRegistrations(ship.id));
@@ -48,15 +48,19 @@ test('Alle vier Schiffe teilen eine Registerwurzel und wiederholtes Laden erhäl
   assert.match(await read('AleriaAlmanach.html'), /src="\.\/modules\/bordorte\/bordorte-data\.js\?/);
 });
 
-test('Adroddwr straeon erhält alte Ordnerlinks, gespeicherte Unterordner und alle Szenenkennungen', async () => {
+test('Adroddwr Straeon erhält alte Ordnerlinks, gespeicherte Unterordner und alle Szenenkennungen', async () => {
   const { title, entries } = ships.find(ship => ship.id === 'arians-schiff');
   const oldFolder = (await readJSON(docs + 'arians-schiff/module-import-20261230.json')).customSections.at(-1);
   const keys = items => items.map(entry => [entry.id, ...entry.pages.map(page => page.commentThreadKey)]);
   assert.deepEqual(keys(entries), keys(oldFolder.entries));
   const saved = { ...oldFolder, nodeId: 'original-ship', entries: [{ id: 'eigene-notizen' }] };
+  const priorPath = ['Mobile Orte', 'Schiff', 'Adroddwr straeon'];
+  const savedChild = { tab: oldFolder.tab, key: 'Reisen', path: [...priorPath, 'Reisen'],
+    nodeId: 'prior-child', entries: [{ id: 'bordtagebuch' }] };
   const context = vm.createContext({
-    SECTIONS: [saved], window: { addEventListener() {} }, normalizeSearchText: text => text.toLowerCase(),
-    getModuleNodePathParts: () => oldFolder.path, findModuleSectionNodeById: () => ({ title: oldFolder.key })
+    SECTIONS: [saved, savedChild], window: { addEventListener() {} }, normalizeSearchText: text => text.toLowerCase(),
+    getModuleNodePathParts: id => id === savedChild.nodeId ? savedChild.path : oldFolder.path,
+    findModuleSectionNodeById: () => ({ title: oldFolder.key })
   });
   for (const script of ['core/app-core', 'archive/archive-register-split', 'bordorte/bordorte-data']) {
     vm.runInContext(await read('modules/' + script + '.js'), context);
@@ -65,7 +69,14 @@ test('Adroddwr straeon erhält alte Ordnerlinks, gespeicherte Unterordner und al
   const path = ['Mobile Orte', 'Schiff', title];
   assert.deepEqual(Array.from(api.resolvePath('Spielbereich', oldFolder.path)), path);
   assert.deepEqual(Array.from(api.resolvePath('Spielbereich', [...oldFolder.path, 'Reisen'])), [...path, 'Reisen']);
-  const display = api.projectSections(context.SECTIONS).find(section => api.getStoredSection(section) === saved);
+  assert.deepEqual(Array.from(api.resolvePath('Spielbereich', priorPath)), path);
+  assert.deepEqual(Array.from(api.resolvePath('Spielbereich', savedChild.path)), [...path, 'Reisen']);
+  const projected = api.projectSections(context.SECTIONS);
+  const display = projected.find(section => api.getStoredSection(section) === saved);
+  const child = projected.find(section => api.getStoredSection(section) === savedChild);
+  assert.deepEqual(Array.from(context.getSectionPathParts(child)), [...path, 'Reisen']);
+  assert.equal(child.entries[0].id, 'bordtagebuch');
+  assert.deepEqual(savedChild.path, [...priorPath, 'Reisen']);
   assert.deepEqual(Array.from(context.getSectionPathParts(display)), path);
   assert.equal(context.getSectionLeafLabel(display), title);
   assert.equal(display.entries[0].id, 'eigene-notizen');
@@ -195,7 +206,7 @@ test('Arians Schiffsbuch und Anarauts Gruppe zeigen dieselben fünf Stammbaumpor
   assert.ok(!nodes.some(node => node.title === 'Bordposten offen'));
 });
 
-test('Die Adroddwr straeon hat Idwals 54 Einzelstellen mit 49 unabhängig besetzbaren Vakanzen', async () => {
+test('Die Adroddwr Straeon hat Idwals 54 Einzelstellen mit 49 unabhängig besetzbaren Vakanzen', async () => {
   const [idwal] = modulesOf(buildTiefenwyrmRegistrations());
   const { hierarchyPage, members } = crewOf('arians-schiff');
   const { hierarchy } = hierarchyPage;

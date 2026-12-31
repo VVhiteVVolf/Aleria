@@ -70,8 +70,8 @@ test('Arians Schiffskommando zeigt die fünf belegten Bordposten und erhält off
   assert.equal(next.pages.filter(page => page.hierarchyPage).length, 2);
   const ship = next.pages.find(page => page.commentThreadKey === ARIAN_HIERARCHY_KEY);
   assert.ok(ship);
-  assert.match(ship.hierarchy.description, /Adroddwr straeon/);
-  assert.ok(next.pages[0].stats.some(([label, value]) => label === 'Zur See' && value.includes('Adroddwr straeon')));
+  assert.match(ship.hierarchy.description, /Adroddwr Straeon/);
+  assert.ok(next.pages[0].stats.some(([label, value]) => label === 'Zur See' && value.includes('Adroddwr Straeon')));
   const people = collectGroupRoster({ pages: [ship] });
   assert.deepEqual(people.map(({ name, role }) => [name, role]), [
     ['Arian Saethwyr', 'Schiffskapitänin'], ['Nerys Macrell', 'Erster Maat'],

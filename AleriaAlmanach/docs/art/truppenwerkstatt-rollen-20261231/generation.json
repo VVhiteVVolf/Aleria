@@ -1,0 +1,122 @@
+{
+  "generator": "image_gen.imagegen",
+  "styleReference": "AleriaAlmanach/docs/art/cenyr-administration-icons-20261126/originals/amtsdienste-v2.png",
+  "promptSource": "AleriaAlmanach/docs/art/cenyr-administration-icons-20261126/generation.json#amtsdienste-v2",
+  "records": [
+    {
+      "id": "fuehrung",
+      "version": 1,
+      "selected": true,
+      "icons": [
+        "role-crown",
+        "role-baton",
+        "role-standard",
+        "role-seal",
+        "role-keys",
+        "role-horn",
+        "role-tower",
+        "role-treaty",
+        "role-drum"
+      ],
+      "original": "originals/fuehrung-v1.png",
+      "imageInputs": [
+        "AleriaAlmanach/docs/art/cenyr-administration-icons-20261126/originals/amtsdienste-v2.png"
+      ],
+      "prompt": "Use case: style-transfer. Produce one square, transparent, high-resolution PNG sprite atlas for Aleria’s medieval fantasy handbook. Image 1 (amtsdienste v2) is the authoritative reference for the hand-drawn style, ink, color and grid ONLY. Draw nine entirely NEW motifs given below. Exactly three columns and three rows. One emblem per cell. All silhouettes neatly centered in nine identical square cells, same visual mass. Keep every detail inside the center 71% of each cell, with equally generous clear air around every drawing. Outer margins are also transparent. No grid lines, no background. \nThe style is a classic early-2000s fantasy RPG printed handbook, with old woodcut and illustrated grimoire ink marks: bold, lightly wobbly dark sepia dip-pen contours, blocks of warm creamy parchment wash, simple decisive black shadow and just a little cross-hatching. Flat like illustrations printed onto a pale page, ornament very restrained. Use selectively muted brick-red pigment or muted ink-blue touches on just a few motifs across the sheet, with deep warm umber and ivory as the main palette. Matte ink, only three or four tonal values per symbol. All metallic objects should look drawn in ink with ocher wash, with zero metallic shine, specular glitter, dimensional embossing or photography. Remove all generic fleur-de-lis ornament from all objects and replace it with plain surface. Small handmade engraved icon silhouettes readable at 24 pixels. Both negative space inside each object and the paper-colored areas distinguish the form. The space around each separate full silhouette is genuinely transparent RGBA. Keep each full graphic inside its cell with plenty of empty padding. No letters, captions, numbers, backdrop, border, shadow outside or watermark.\nRead left to right with | separating the three cells in each row.\nTOP: a squat golden crown with five simple points and red gems, front view | a short field marshal’s dark blue ceremonial baton with golden ends slanting up | a ragged burgundy forked field standard hanging from a crossbar on a lance.\nMIDDLE: a round red wax seal with a simple star impression and hanging ribbon tails | ring carrying three heavy antique keys | a curving natural ox horn for sounding war signals, small red cord and bronze mouthpiece.\nBOTTOM: a compact stone keep with battlements and a dark arched gate | a folded angular cream parchment charter, with a red wax seal dangling at bottom on blue ribbons, no text | a cylindrical infantry drum with red and ivory laces and two small drumsticks.\nNothing else. No duplicate motifs, no labels. Exactly 9 separate emblems on fully transparent alpha.",
+      "transparentBackground": true,
+      "generatorFilename": "exec-ab6a5a29-fad5-4280-bbe0-1e2d4d4c666b.png"
+    },
+    {
+      "id": "kampf",
+      "version": 1,
+      "selected": true,
+      "icons": [
+        "role-helmet",
+        "role-shield",
+        "role-bow",
+        "role-pike",
+        "role-axe",
+        "role-crossbow",
+        "role-gauntlet",
+        "role-saddle",
+        "role-dagger"
+      ],
+      "original": "originals/kampf-v1.png",
+      "imageInputs": [
+        "AleriaAlmanach/docs/art/cenyr-administration-icons-20261126/originals/amtsdienste-v2.png"
+      ],
+      "prompt": "Use case: style-transfer. Produce one square, transparent, high-resolution PNG sprite atlas for Aleria’s medieval fantasy handbook. Image 1 (amtsdienste v2) is the authoritative reference for the hand-drawn style, ink, color and grid ONLY. Draw nine entirely NEW motifs given below. Exactly three columns and three rows. One emblem per cell. All silhouettes neatly centered in nine identical square cells, same visual mass. Keep every detail inside the center 71% of each cell, with equally generous clear air around every drawing. Outer margins are also transparent. No grid lines, no background. \nThe style is a classic early-2000s fantasy RPG printed handbook, with old woodcut and illustrated grimoire ink marks: bold, lightly wobbly dark sepia dip-pen contours, blocks of warm creamy parchment wash, simple decisive black shadow and just a little cross-hatching. Flat like illustrations printed onto a pale page, ornament very restrained. Use selectively muted brick-red pigment or muted ink-blue touches on just a few motifs across the sheet, with deep warm umber and ivory as the main palette. Matte ink, only three or four tonal values per symbol. All metallic objects should look drawn in ink with ocher wash, with zero metallic shine, specular glitter, dimensional embossing or photography. Remove all generic fleur-de-lis ornament from all objects and replace it with plain surface. Small handmade engraved icon silhouettes readable at 24 pixels. Both negative space inside each object and the paper-colored areas distinguish the form. The space around each separate full silhouette is genuinely transparent RGBA. Keep each full graphic inside its cell with plenty of empty padding. No letters, captions, numbers, backdrop, border, shadow outside or watermark.\nRead left to right with | separating the three cells in each row.\nTOP: a closed medieval great helm with narrow eye slit | a heater shield emblazoned with a bold brick-red diagonal stripe | a curved wooden bow with single taut bowstring and nocked fletched arrow.\nMIDDLE: a pair of crossed broad-tipped short spears | one broad-bladed battle axe tilted diagonally | a medieval wood-and-iron crossbow seen from above at a three-quarter angle.\nBOTTOM: a single articulated plate gauntlet | a brown leather riding saddle with a blue blanket and stirrup | a straight double-edged steel dagger, red leather grip, diagonal.\nNothing else. No duplicate motifs, no labels. Exactly 9 separate emblems on fully transparent alpha.",
+      "transparentBackground": true,
+      "generatorFilename": "exec-e22d9f85-165f-40a5-b720-9a5c3f3a45dd.png"
+    },
+    {
+      "id": "seefahrt",
+      "version": 1,
+      "selected": true,
+      "icons": [
+        "role-anchor",
+        "role-wheel",
+        "role-compass",
+        "role-knot",
+        "role-sail",
+        "role-bell",
+        "role-oars",
+        "role-harpoon",
+        "role-lantern"
+      ],
+      "original": "originals/seefahrt-v1.png",
+      "imageInputs": [
+        "AleriaAlmanach/docs/art/cenyr-administration-icons-20261126/originals/amtsdienste-v2.png"
+      ],
+      "prompt": "Use case: style-transfer. Produce one square, transparent, high-resolution PNG sprite atlas for Aleria’s medieval fantasy handbook. Image 1 (amtsdienste v2) is the authoritative reference for the hand-drawn style, ink, color and grid ONLY. Draw nine entirely NEW motifs given below. Exactly three columns and three rows. One emblem per cell. All silhouettes neatly centered in nine identical square cells, same visual mass. Keep every detail inside the center 71% of each cell, with equally generous clear air around every drawing. Outer margins are also transparent. No grid lines, no background. \nThe style is a classic early-2000s fantasy RPG printed handbook, with old woodcut and illustrated grimoire ink marks: bold, lightly wobbly dark sepia dip-pen contours, blocks of warm creamy parchment wash, simple decisive black shadow and just a little cross-hatching. Flat like illustrations printed onto a pale page, ornament very restrained. Use selectively muted brick-red pigment or muted ink-blue touches on just a few motifs across the sheet, with deep warm umber and ivory as the main palette. Matte ink, only three or four tonal values per symbol. All metallic objects should look drawn in ink with ocher wash, with zero metallic shine, specular glitter, dimensional embossing or photography. Remove all generic fleur-de-lis ornament from all objects and replace it with plain surface. Small handmade engraved icon silhouettes readable at 24 pixels. Both negative space inside each object and the paper-colored areas distinguish the form. The space around each separate full silhouette is genuinely transparent RGBA. Keep each full graphic inside its cell with plenty of empty padding. No letters, captions, numbers, backdrop, border, shadow outside or watermark.\nRead left to right with | separating the three cells in each row.\nTOP: a large iron ship’s anchor with a broad wooden stock | a ship’s wooden steering wheel with eight handles | an open round nautical compass with a red and blue needle above a wind rose, no letters.\nMIDDLE: a compact recognizable square knot in thick hemp rope with short loose ends | a single billowing square sail with a central dark red stripe hanging from its yardarm on a short mast, no hull | a hanging bronze ship’s bell with clapper and red pull cord.\nBOTTOM: a crossed pair of broad wooden rowing oars | a diagonal whaler’s harpoon with sharp barbs and a short loop of rope | a small enclosed hanging ship’s lantern with handle, brass cage and amber candle.\nNothing else. No duplicate motifs, no labels. Exactly 9 separate emblems on fully transparent alpha.",
+      "transparentBackground": true,
+      "generatorFilename": "exec-f60c0533-b1fb-450c-b316-4bea12f67fe3.png"
+    },
+    {
+      "id": "handwerk",
+      "version": 1,
+      "selected": true,
+      "icons": [
+        "role-anvil",
+        "role-saw",
+        "role-needle",
+        "role-barrel",
+        "role-stew",
+        "role-bread",
+        "role-wheat",
+        "role-pickaxe",
+        "role-wagon"
+      ],
+      "original": "originals/handwerk-v1.png",
+      "imageInputs": [
+        "AleriaAlmanach/docs/art/cenyr-administration-icons-20261126/originals/amtsdienste-v2.png"
+      ],
+      "prompt": "Use case: style-transfer. Produce one square, transparent, high-resolution PNG sprite atlas for Aleria’s medieval fantasy handbook. Image 1 (amtsdienste v2) is the authoritative reference for the hand-drawn style, ink, color and grid ONLY. Draw nine entirely NEW motifs given below. Exactly three columns and three rows. One emblem per cell. All silhouettes neatly centered in nine identical square cells, same visual mass. Keep every detail inside the center 71% of each cell, with equally generous clear air around every drawing. Outer margins are also transparent. No grid lines, no background. \nThe style is a classic early-2000s fantasy RPG printed handbook, with old woodcut and illustrated grimoire ink marks: bold, lightly wobbly dark sepia dip-pen contours, blocks of warm creamy parchment wash, simple decisive black shadow and just a little cross-hatching. Flat like illustrations printed onto a pale page, ornament very restrained. Use selectively muted brick-red pigment or muted ink-blue touches on just a few motifs across the sheet, with deep warm umber and ivory as the main palette. Matte ink, only three or four tonal values per symbol. All metallic objects should look drawn in ink with ocher wash, with zero metallic shine, specular glitter, dimensional embossing or photography. Remove all generic fleur-de-lis ornament from all objects and replace it with plain surface. Small handmade engraved icon silhouettes readable at 24 pixels. Both negative space inside each object and the paper-colored areas distinguish the form. The space around each separate full silhouette is genuinely transparent RGBA. Keep each full graphic inside its cell with plenty of empty padding. No letters, captions, numbers, backdrop, border, shadow outside or watermark.\nRead left to right with | separating the three cells in each row.\nTOP: a stout horned blacksmith’s iron anvil | a broad toothed woodworker’s handsaw and simple wooden handle | a large steel sewing needle through a spool of red thread with a single trailing loop.\nMIDDLE: a fat upright coopered wooden barrel with iron hoops | a squat iron three-legged cooking cauldron with arched bail and warm stew | a scored crusty oval bread loaf with one slice.\nBOTTOM: a tied sheaf of golden wheat ears | a diagonal iron pickaxe with a sturdy wooden shaft | a medieval wooden freight wagon with two visible spoked wheels and a simple cargo box, no horse.\nNothing else. No duplicate motifs, no labels. Exactly 9 separate emblems on fully transparent alpha.",
+      "transparentBackground": true,
+      "generatorFilename": "exec-ce91557c-3e66-4f7c-b761-dbb94ca754a6.png"
+    },
+    {
+      "id": "wissen",
+      "version": 1,
+      "selected": true,
+      "icons": [
+        "role-scroll",
+        "role-hourglass",
+        "role-potion",
+        "role-herbs",
+        "role-staff",
+        "role-crystal",
+        "role-candle",
+        "role-raven",
+        "role-lute"
+      ],
+      "original": "originals/wissen-v1.png",
+      "imageInputs": [
+        "AleriaAlmanach/docs/art/cenyr-administration-icons-20261126/originals/amtsdienste-v2.png"
+      ],
+      "prompt": "Use case: style-transfer. Produce one square, transparent, high-resolution PNG sprite atlas for Aleria’s medieval fantasy handbook. Image 1 (amtsdienste v2) is the authoritative reference for the hand-drawn style, ink, color and grid ONLY. Draw nine entirely NEW motifs given below. Exactly three columns and three rows. One emblem per cell. All silhouettes neatly centered in nine identical square cells, same visual mass. Keep every detail inside the center 71% of each cell, with equally generous clear air around every drawing. Outer margins are also transparent. No grid lines, no background. \nThe style is a classic early-2000s fantasy RPG printed handbook, with old woodcut and illustrated grimoire ink marks: bold, lightly wobbly dark sepia dip-pen contours, blocks of warm creamy parchment wash, simple decisive black shadow and just a little cross-hatching. Flat like illustrations printed onto a pale page, ornament very restrained. Use selectively muted brick-red pigment or muted ink-blue touches on just a few motifs across the sheet, with deep warm umber and ivory as the main palette. Matte ink, only three or four tonal values per symbol. All metallic objects should look drawn in ink with ocher wash, with zero metallic shine, specular glitter, dimensional embossing or photography. Remove all generic fleur-de-lis ornament from all objects and replace it with plain surface. Small handmade engraved icon silhouettes readable at 24 pixels. Both negative space inside each object and the paper-colored areas distinguish the form. The space around each separate full silhouette is genuinely transparent RGBA. Keep each full graphic inside its cell with plenty of empty padding. No letters, captions, numbers, backdrop, border, shadow outside or watermark.\nRead left to right with | separating the three cells in each row.\nTOP: a furled ivory parchment scroll tied with blue cord | a glass sand hourglass in plain turned wood | a squat round stoppered potion flask holding red liquid.\nMIDDLE: a tied bundle of medicinal sage and leaves in soft blue green ink wash | a short gnarled wizard’s wand holding a small blue gemstone, diagonal | an angular cluster of three translucent ink-blue quartz crystals.\nBOTTOM: a single burning beeswax candle with dripping wax on a low brass holder | a solitary raven in profile with folded wings and dark blue-black feathers | a medieval pear-shaped wooden lute with short neck, diagonal.\nNothing else. No duplicate motifs, no labels. Exactly 9 separate emblems on fully transparent alpha.",
+      "transparentBackground": true,
+      "generatorFilename": "exec-4fa4fed5-e6e9-4b90-862e-8e9ae6c384b1.png"
+    }
+  ]
+}

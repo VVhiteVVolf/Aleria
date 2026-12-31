@@ -1,4 +1,4 @@
-export const ARIAN_SHIP_NAME = 'Adroddwr straeon';
+export const ARIAN_SHIP_NAME = 'Adroddwr Straeon';
 
 export const ariansSchiff = {
   id: 'arians-schiff', title: ARIAN_SHIP_NAME, previousTitle: 'Arians Schiff', type: 'Schiff', category: 'Schiffskommando',

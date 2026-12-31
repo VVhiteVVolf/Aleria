@@ -37,8 +37,16 @@ const AleriaArchiveRegisterSplit = (() => {
   }
 
   function findPathMove(tab, path, moves) {
-    return moves.find(section => section.tab === getStoredTab(tab) && section.previousPath.length <= path.length
+    const storedTab = getStoredTab(tab);
+    const previous = moves.find(section => section.tab === storedTab && section.previousPath.length <= path.length
       && section.previousPath.every((part, index) => normalizeSearchText(part) === normalizeSearchText(path[index])));
+    if (previous) return previous;
+    // Older links may already use the new name with different capitalization.
+    // Match its own prefix length and leave the canonical folder itself untouched.
+    const current = moves.find(section => section.tab === storedTab && section.path.length <= path.length
+      && section.path.every((part, index) => part.toLowerCase() === String(path[index]).toLowerCase())
+      && section.path.some((part, index) => part !== path[index]));
+    return current && { ...current, previousPath: current.path };
   }
 
   function movedPath(path, move) {

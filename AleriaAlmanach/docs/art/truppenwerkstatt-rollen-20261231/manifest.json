@@ -1,0 +1,507 @@
+{
+  "version": 1,
+  "originals": [
+    {
+      "id": "fuehrung",
+      "version": 1,
+      "selected": true,
+      "file": "AleriaAlmanach/docs/art/truppenwerkstatt-rollen-20261231/originals/fuehrung-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1710489,
+      "sha256": "23d302b5493a9aed36558b8f37fb13766414b5fb5ef2afb74cab46f913ae27be"
+    },
+    {
+      "id": "kampf",
+      "version": 1,
+      "selected": true,
+      "file": "AleriaAlmanach/docs/art/truppenwerkstatt-rollen-20261231/originals/kampf-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1597922,
+      "sha256": "7d3481b53de937b4fa164cbac25c59ad3976191bfe0be8c606eb638c0e482930"
+    },
+    {
+      "id": "seefahrt",
+      "version": 1,
+      "selected": true,
+      "file": "AleriaAlmanach/docs/art/truppenwerkstatt-rollen-20261231/originals/seefahrt-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1611556,
+      "sha256": "e6c1aadae7d7f10a30f60d6af207b749db34acb620aeb476a811b0df58953d63"
+    },
+    {
+      "id": "handwerk",
+      "version": 1,
+      "selected": true,
+      "file": "AleriaAlmanach/docs/art/truppenwerkstatt-rollen-20261231/originals/handwerk-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1969517,
+      "sha256": "657e5c7d903672da76297712b8f39b01efb116ed4ec38b055ff0c8650f4c34b6"
+    },
+    {
+      "id": "wissen",
+      "version": 1,
+      "selected": true,
+      "file": "AleriaAlmanach/docs/art/truppenwerkstatt-rollen-20261231/originals/wissen-v1.png",
+      "width": 1254,
+      "height": 1254,
+      "bytes": 1668097,
+      "sha256": "c13053e78f8d21d92b03f1bd4068c97d547c8012bc88a6aca4f7ff319c993d4e"
+    }
+  ],
+  "icons": {
+    "role-crown": {
+      "file": "shared/cenyr-administration/assets/icons/role-crown.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 10750,
+      "sha256": "52ec1960d425fc0bf63f5f7449a474efe0d359dcbdfb9baccd028feb7a31ca10",
+      "original": "originals/fuehrung-v1.png",
+      "row": 1,
+      "column": 1
+    },
+    "role-baton": {
+      "file": "shared/cenyr-administration/assets/icons/role-baton.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 6798,
+      "sha256": "dea83ebc669a818825a9b05aaf384d21e839d0404d29d7ac089c4d17e6d81461",
+      "original": "originals/fuehrung-v1.png",
+      "row": 1,
+      "column": 2
+    },
+    "role-standard": {
+      "file": "shared/cenyr-administration/assets/icons/role-standard.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8576,
+      "sha256": "0c252df520d0b581dcdedc441beacfc2b856443bde636305e790a2d8832906c8",
+      "original": "originals/fuehrung-v1.png",
+      "row": 1,
+      "column": 3
+    },
+    "role-seal": {
+      "file": "shared/cenyr-administration/assets/icons/role-seal.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 10010,
+      "sha256": "6384f5c2e9d5213e43a19fa3b13928966aa9c7595e336af5e748dc9cfc751639",
+      "original": "originals/fuehrung-v1.png",
+      "row": 2,
+      "column": 1
+    },
+    "role-keys": {
+      "file": "shared/cenyr-administration/assets/icons/role-keys.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 10218,
+      "sha256": "58e47ebf7f40248049278a7e0e37c4b51d3d386dd4afa0aa4341578696458961",
+      "original": "originals/fuehrung-v1.png",
+      "row": 2,
+      "column": 2
+    },
+    "role-horn": {
+      "file": "shared/cenyr-administration/assets/icons/role-horn.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8356,
+      "sha256": "23e80cec8663132bd2590bf4115948a205ddf00e12fa83d8c2c2d5df2305dc1b",
+      "original": "originals/fuehrung-v1.png",
+      "row": 2,
+      "column": 3
+    },
+    "role-tower": {
+      "file": "shared/cenyr-administration/assets/icons/role-tower.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 13676,
+      "sha256": "af559075ac31d95e7cf615f3ffdcd01fe36c5580e329fd9b064811eb1ad0305f",
+      "original": "originals/fuehrung-v1.png",
+      "row": 3,
+      "column": 1
+    },
+    "role-treaty": {
+      "file": "shared/cenyr-administration/assets/icons/role-treaty.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 11642,
+      "sha256": "0f7b4312cfbe6be1a86e9c125c68afd3c069edca26d38d534930301e21fce839",
+      "original": "originals/fuehrung-v1.png",
+      "row": 3,
+      "column": 2
+    },
+    "role-drum": {
+      "file": "shared/cenyr-administration/assets/icons/role-drum.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 14128,
+      "sha256": "9b0e4adcf0aa7f0bcdc18854120e0139b856c1a86ade8cdf99ba6d68dd69b232",
+      "original": "originals/fuehrung-v1.png",
+      "row": 3,
+      "column": 3
+    },
+    "role-helmet": {
+      "file": "shared/cenyr-administration/assets/icons/role-helmet.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 10394,
+      "sha256": "37806d3aa38f765884f15cded2cc6c0ebe44fe27343be698a988dfb0e2efe137",
+      "original": "originals/kampf-v1.png",
+      "row": 1,
+      "column": 1
+    },
+    "role-shield": {
+      "file": "shared/cenyr-administration/assets/icons/role-shield.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 10650,
+      "sha256": "590eaab8ee86e7914e915ded0ddb69c95df1d92e30cde82515b1a5c66443b46e",
+      "original": "originals/kampf-v1.png",
+      "row": 1,
+      "column": 2
+    },
+    "role-bow": {
+      "file": "shared/cenyr-administration/assets/icons/role-bow.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 7056,
+      "sha256": "3f14df055f201904e4b820a73b89fa9bfbc5d82549be7b76e68bba7e2d025b78",
+      "original": "originals/kampf-v1.png",
+      "row": 1,
+      "column": 3
+    },
+    "role-pike": {
+      "file": "shared/cenyr-administration/assets/icons/role-pike.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8220,
+      "sha256": "2c18bd01737724d7f66e6d3f44649b1c52c7a96ca162f7902655a6b8b9f83c45",
+      "original": "originals/kampf-v1.png",
+      "row": 2,
+      "column": 1
+    },
+    "role-axe": {
+      "file": "shared/cenyr-administration/assets/icons/role-axe.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8852,
+      "sha256": "aad98ab002f8e4e76de4707d712cbb60457f05002165bf2faa73b9e030012e46",
+      "original": "originals/kampf-v1.png",
+      "row": 2,
+      "column": 2
+    },
+    "role-crossbow": {
+      "file": "shared/cenyr-administration/assets/icons/role-crossbow.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8350,
+      "sha256": "64f17f32f605d322709459e4c610b4dfca2a528ef27ca1fcc8c3fa64458aaa26",
+      "original": "originals/kampf-v1.png",
+      "row": 2,
+      "column": 3
+    },
+    "role-gauntlet": {
+      "file": "shared/cenyr-administration/assets/icons/role-gauntlet.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 9954,
+      "sha256": "4bb97aeb64fa5562996fb9c432e6a57eb806af0fb8defa10a617aed00bb1a64b",
+      "original": "originals/kampf-v1.png",
+      "row": 3,
+      "column": 1
+    },
+    "role-saddle": {
+      "file": "shared/cenyr-administration/assets/icons/role-saddle.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 12492,
+      "sha256": "7fa2bba622bf5df259562bef763139b01207381dbed99e03fe288966568ffc82",
+      "original": "originals/kampf-v1.png",
+      "row": 3,
+      "column": 2
+    },
+    "role-dagger": {
+      "file": "shared/cenyr-administration/assets/icons/role-dagger.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 5816,
+      "sha256": "38ce92ad23f7f689f758664846332fcc35f4617a824fbf36ffd7bea4403c2547",
+      "original": "originals/kampf-v1.png",
+      "row": 3,
+      "column": 3
+    },
+    "role-anchor": {
+      "file": "shared/cenyr-administration/assets/icons/role-anchor.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8658,
+      "sha256": "7978cec8c450023ff673a1e932f8c84798eb60f230c86e5bccc64905f6248c55",
+      "original": "originals/seefahrt-v1.png",
+      "row": 1,
+      "column": 1
+    },
+    "role-wheel": {
+      "file": "shared/cenyr-administration/assets/icons/role-wheel.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 11074,
+      "sha256": "131615132f015863891a27c4b1a4b68d80ccbcfafad7dd275b02673fef6d0875",
+      "original": "originals/seefahrt-v1.png",
+      "row": 1,
+      "column": 2
+    },
+    "role-compass": {
+      "file": "shared/cenyr-administration/assets/icons/role-compass.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 10332,
+      "sha256": "0a8b323580feb943de9827e606085a2b2eca897c9076ae38265aafa43a459893",
+      "original": "originals/seefahrt-v1.png",
+      "row": 1,
+      "column": 3
+    },
+    "role-knot": {
+      "file": "shared/cenyr-administration/assets/icons/role-knot.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 7916,
+      "sha256": "34309b7d4b60d7d79558601579514353a75b47a3960385f8020b7f8a5d401150",
+      "original": "originals/seefahrt-v1.png",
+      "row": 2,
+      "column": 1
+    },
+    "role-sail": {
+      "file": "shared/cenyr-administration/assets/icons/role-sail.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 11122,
+      "sha256": "5e5985bb53f0f769e7f6a9082539ea3d7ceef6076b6c8fc5d3c43213a564df64",
+      "original": "originals/seefahrt-v1.png",
+      "row": 2,
+      "column": 2
+    },
+    "role-bell": {
+      "file": "shared/cenyr-administration/assets/icons/role-bell.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8656,
+      "sha256": "589627064c19bc88fa5abb6967560840eb606b76a22eb7f582ab23629d81262f",
+      "original": "originals/seefahrt-v1.png",
+      "row": 2,
+      "column": 3
+    },
+    "role-oars": {
+      "file": "shared/cenyr-administration/assets/icons/role-oars.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8876,
+      "sha256": "0b0474347e17434d7e16760a0491142038d25af9d22e53dfe691d94c16da02ac",
+      "original": "originals/seefahrt-v1.png",
+      "row": 3,
+      "column": 1
+    },
+    "role-harpoon": {
+      "file": "shared/cenyr-administration/assets/icons/role-harpoon.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 6306,
+      "sha256": "d35bc6ba43023a65eda41357d61e40c47d26bcf5b69d37d36b6ca37e6e2006cc",
+      "original": "originals/seefahrt-v1.png",
+      "row": 3,
+      "column": 2
+    },
+    "role-lantern": {
+      "file": "shared/cenyr-administration/assets/icons/role-lantern.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 9554,
+      "sha256": "f836a0ca03fcd259d37960f7f58c75280a73524e909f6c8c66197cc46492b130",
+      "original": "originals/seefahrt-v1.png",
+      "row": 3,
+      "column": 3
+    },
+    "role-anvil": {
+      "file": "shared/cenyr-administration/assets/icons/role-anvil.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8616,
+      "sha256": "aedcc9b01ee6c886f42ea53fd8242fef1513794983ce655ac1b4eb4662b283ca",
+      "original": "originals/handwerk-v1.png",
+      "row": 1,
+      "column": 1
+    },
+    "role-saw": {
+      "file": "shared/cenyr-administration/assets/icons/role-saw.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 7666,
+      "sha256": "b71280c5ecc24f99294524341180b5e0870c273ceff142edfabc6143bf5eca3a",
+      "original": "originals/handwerk-v1.png",
+      "row": 1,
+      "column": 2
+    },
+    "role-needle": {
+      "file": "shared/cenyr-administration/assets/icons/role-needle.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 12766,
+      "sha256": "8e908272721cfa7eda572086056f19f8ec40df5c9d879d16974e007cd5c69a1e",
+      "original": "originals/handwerk-v1.png",
+      "row": 1,
+      "column": 3
+    },
+    "role-barrel": {
+      "file": "shared/cenyr-administration/assets/icons/role-barrel.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 12284,
+      "sha256": "55d605af3777c372ca096bcab8ecff0a1858a07b499b643c723e3a1f35affb6b",
+      "original": "originals/handwerk-v1.png",
+      "row": 2,
+      "column": 1
+    },
+    "role-stew": {
+      "file": "shared/cenyr-administration/assets/icons/role-stew.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 11746,
+      "sha256": "5a41a2727f22cf409dd7701726dad863c670fd6608eae6e3964b8a6b515c02de",
+      "original": "originals/handwerk-v1.png",
+      "row": 2,
+      "column": 2
+    },
+    "role-bread": {
+      "file": "shared/cenyr-administration/assets/icons/role-bread.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 11812,
+      "sha256": "443424e7f43b551b03792135ac24a25e9d46de3aeb22301d4df892d175947065",
+      "original": "originals/handwerk-v1.png",
+      "row": 2,
+      "column": 3
+    },
+    "role-wheat": {
+      "file": "shared/cenyr-administration/assets/icons/role-wheat.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 12240,
+      "sha256": "5387cc59475be582869f96c6ded45d48edc416719777f0270ac5d08e22d5f5b2",
+      "original": "originals/handwerk-v1.png",
+      "row": 3,
+      "column": 1
+    },
+    "role-pickaxe": {
+      "file": "shared/cenyr-administration/assets/icons/role-pickaxe.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 6850,
+      "sha256": "1db5dd466a5fb86f7f08f293f450bda21a7ba952452de089e64e4aff464cbbf1",
+      "original": "originals/handwerk-v1.png",
+      "row": 3,
+      "column": 2
+    },
+    "role-wagon": {
+      "file": "shared/cenyr-administration/assets/icons/role-wagon.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 12870,
+      "sha256": "e727067fb18293f3aed9fcf2b8cae02382e8200e2288ba0748c62d9d2f6ad65b",
+      "original": "originals/handwerk-v1.png",
+      "row": 3,
+      "column": 3
+    },
+    "role-scroll": {
+      "file": "shared/cenyr-administration/assets/icons/role-scroll.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 10044,
+      "sha256": "779261e4a3f7ac6f6787171e6ecab680fdd920a31498eb3ae5db52b37a8c55cc",
+      "original": "originals/wissen-v1.png",
+      "row": 1,
+      "column": 1
+    },
+    "role-hourglass": {
+      "file": "shared/cenyr-administration/assets/icons/role-hourglass.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 10540,
+      "sha256": "70f1ef6bd8ccf05f8a33a02f2434661719b3abc6e080f3754b0e57a0a151d6d1",
+      "original": "originals/wissen-v1.png",
+      "row": 1,
+      "column": 2
+    },
+    "role-potion": {
+      "file": "shared/cenyr-administration/assets/icons/role-potion.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 9248,
+      "sha256": "37c4a95766c92bfd162152466195aee4bac72c767d079691a88dd37df8cf266f",
+      "original": "originals/wissen-v1.png",
+      "row": 1,
+      "column": 3
+    },
+    "role-herbs": {
+      "file": "shared/cenyr-administration/assets/icons/role-herbs.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 12030,
+      "sha256": "2769df4891d5ac2aecb1d4b25d26146979874e256f9d5bd9baa73eac4bb1a8a0",
+      "original": "originals/wissen-v1.png",
+      "row": 2,
+      "column": 1
+    },
+    "role-staff": {
+      "file": "shared/cenyr-administration/assets/icons/role-staff.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 5492,
+      "sha256": "032a44bfeeaa71dae0e22167ef75c772f72f7fa2a1d6c84c49e44d4f75e95942",
+      "original": "originals/wissen-v1.png",
+      "row": 2,
+      "column": 2
+    },
+    "role-crystal": {
+      "file": "shared/cenyr-administration/assets/icons/role-crystal.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 10112,
+      "sha256": "bc13f38e04ee38372988e8ea7823269cef3ec8fa2cfac9799accdd3a001423b0",
+      "original": "originals/wissen-v1.png",
+      "row": 2,
+      "column": 3
+    },
+    "role-candle": {
+      "file": "shared/cenyr-administration/assets/icons/role-candle.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8486,
+      "sha256": "e1b81f1a93baf1ba2516f673b6ecde54424a0e98199beee6fde8fe50c68914ff",
+      "original": "originals/wissen-v1.png",
+      "row": 3,
+      "column": 1
+    },
+    "role-raven": {
+      "file": "shared/cenyr-administration/assets/icons/role-raven.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 9734,
+      "sha256": "3b6c49903f7c643236bfbcb7c5a852a1b6634822fe9223c44e95ec3e077e8eec",
+      "original": "originals/wissen-v1.png",
+      "row": 3,
+      "column": 2
+    },
+    "role-lute": {
+      "file": "shared/cenyr-administration/assets/icons/role-lute.webp",
+      "width": 96,
+      "height": 96,
+      "bytes": 8390,
+      "sha256": "b5afd1459069303088fbe154d4debc4e334db9c13391add160eda8ee19ce8530",
+      "original": "originals/wissen-v1.png",
+      "row": 3,
+      "column": 3
+    }
+  }
+}

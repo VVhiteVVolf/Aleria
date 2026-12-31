@@ -24,6 +24,9 @@ test('the overview includes every preparation entrance and groups the admitted l
  const cenyr=PREPARATIONS.find(entry=>entry.group==='administration');
  assert.equal(cenyr.href,'./Herrschaftsverwaltung/Cenyr/');
  assert.equal(cenyr.scopeLinks.length,4);
+ const [troops] = filterPreparations(PREPARATIONS,'Schiffe Hierarchie','administration');
+ assert.equal(troops.href,'./Truppenwerkstatt/');
+ assert.equal(troops.id,'truppenwerkstatt');
 });
 
 test('all overview page and crest links resolve to the current local country assets',async()=>{
